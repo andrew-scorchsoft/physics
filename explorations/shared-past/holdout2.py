@@ -210,7 +210,7 @@ def part2(out):
         v = np.einsum("ni,nj->nij", a, b).reshape(len(ph), -1)
         eff[g, k] = v.T @ v.conj()/len(ph)
     S = eff.sum((0, 1)); rem = np.eye(M*M)-S; dg = np.diag(rem).real
-    print(f"  remainder: largest off-diagonal {abs(rem-np.diag(np.diag(rem))).max():.1e}, smallest diagonal {dg.min():.4f}, "
+    print(f"  remainder: largest off-diagonal {abs(rem-np.diag(np.diag(rem))).max():.1e}, smallest diagonal {dg.min()+0.:.4f}, "
           f"largest on equal labels {max(abs(dg[i*(M+1)]) for i in range(M)):.1e}", file=out)
     full = np.zeros((M**3, M**3), complex); P = np.zeros((2, 3)); err = np.zeros((M, M, M, 2)); tot = np.zeros((M, M, M))
     r = np.clip(dg, 0, None)

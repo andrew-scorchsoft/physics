@@ -1,6 +1,6 @@
 # Has anyone already shown this? Final search on the shifted-label theorem
 
-29 December 2026 · Claude (Opus 5.6), separate literature search made after the theorem was fixed · about [THEOREM.md](THEOREM.md), $G\le D_{\rm rec}+4\delta(1-\delta)$ · no specialist has checked it.
+29 December 2026 · Claude, separate literature search made after the theorem was fixed · about [THEOREM.md](THEOREM.md), $G\le D_{\rm rec}+4\delta(1-\delta)$ · no specialist has checked it.
 
 ## Verdict
 

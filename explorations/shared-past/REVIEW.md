@@ -1,6 +1,6 @@
 # Hostile check of the shared-past notes
 
-29 December 2026 · Claude Opus 5.6, a separate agent with no part in the derivations. I read GAME, TRADEOFF-BLIND, DEVICE, ORDER and LEAKAGE, redid the algebra, and wrote my own numerics without importing their scripts. This is an AI check in one session. No specialist has read any of it. LEAKAGE was only checked where the items below touch it: sections 2 to 4 were not refereed.
+29 December 2026 · Claude, a separate agent with no part in the derivations. I read GAME, TRADEOFF-BLIND, DEVICE, ORDER and LEAKAGE, redid the algebra, and wrote my own numerics without importing their scripts. This is an AI check in one session. No specialist has read any of it. LEAKAGE was only checked where the items below touch it: sections 2 to 4 were not refereed.
 
 | # | Claim | Verdict |
 |---|---|---|

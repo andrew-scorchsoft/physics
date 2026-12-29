@@ -1,6 +1,6 @@
 # Referee report on THEOREM.md
 
-29 December 2026 · Claude (Opus 5.6), fresh AI referee, asked to refute it. Read only THEOREM.md, GAME.md and MESSAGES.md. No specialist has checked this.
+29 December 2026 · Claude, fresh AI referee, asked to refute it. Read only THEOREM.md, GAME.md and MESSAGES.md. No specialist has checked this.
 
 **Verdict: the theorem is correct. Two statements around it need fixing, and its main limit needs saying.**
 

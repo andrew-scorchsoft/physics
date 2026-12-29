@@ -1,4 +1,4 @@
-"""Checks for ORDER.md. numpy only, under a minute. Claude Opus 5.6, 29 December 2026.
+"""Checks for ORDER.md. numpy only, under a minute. Claude, 29 December 2026.
 Every line printed is a number quoted in ORDER.md; asserts guard the PROVED formulas."""
 import numpy as np
 from math import comb

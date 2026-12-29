@@ -4353,3 +4353,51 @@ why = "Specialisation of conformal scalar gravity and rapid-motion averaging to 
 [[skip]]
 result = "R636"
 why = "Benchmark scale using G43 and the stated clock law. No material second-order calibration."
+
+[[find]]
+id = "N284"
+title = "How much can two observers learn about a hidden influence if their records are locked?"
+size = "small"
+results = ["R645"]
+use = "People who study what separated parties can find by local operations and messages without spoiling records, or who design audits for quantum memories."
+closest = "Vaseghi, Zenodo 24217280, Theorem 1, and Mordarski and Akhalwaya, 2612.39952, Theorem 4, cover two alternatives. Lim, Hhan and Kwon, 2308.16032, Theorem 1, bounds guessing times state fidelity."
+ours = "A bound that holds for any number of alternatives and any influence on the signal, asking only that two address labels survive. We found no earlier example."
+search = "full"
+searched = "29 December 2026. FINAL-SEARCH.md lists arXiv, Zenodo, GitHub and web searches on non-destructive local discrimination, data hiding, coherence distillation, erasers and quantum Darwinism. Zenodo 25174983 could not be opened."
+paper = "no"
+paper_note = "A short lemma with standard tools. Worth folding into a paper if D261 shows that a real medium locks its records."
+notes = "explorations/shared-past/THEOREM.md"
+
+[[find]]
+id = "N285"
+title = "Can phone calls alone expose a hidden influence and leave the records readable?"
+size = "small"
+results = ["R646"]
+use = "Specialists in what local operations and messages can do compared with joint quantum operations."
+closest = "Lim, Hhan and Kwon, 2308.16032, and Das and others, 2610.10143, on local tests that must return the state. Neither asks only for the labels."
+ours = "Explicit protocols with a gap of Mδ at small error and a perfect gap at error of order one over the square root of M. We found no earlier example."
+search = "full"
+searched = "29 December 2026. PRIOR.md and FINAL-SEARCH.md, same subject. The protocols were found after the first search, and the final search covered the same question."
+paper = "no"
+paper_note = "The best possible rate is unknown. D262 asks for it."
+notes = "explorations/shared-past/MESSAGES.md"
+
+[[skip]]
+result = "R647"
+why = "Two-path product trade-off with published relatives. Kept as a control."
+
+[[skip]]
+result = "R648"
+why = "Complementarity with R413 and a standard speed bound, applied to F20's contact."
+
+[[skip]]
+result = "R649"
+why = "The functional is Regula and others'. The evaluations are elementary."
+
+[[skip]]
+result = "R650"
+why = "Elementary bounds and a hidden recorder. Useful as a limit on what we may claim."
+
+[[skip]]
+result = "R651"
+why = "A limit on the lemma with no separate referee. Its main use is as a warning."

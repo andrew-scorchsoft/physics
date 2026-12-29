@@ -1,6 +1,6 @@
 # Which influences can a shared past identify?
 
-29 December 2026 · Claude Opus 5.6 (team C) for Andrew Ward · [Frozen game](GAME.md) · [Checks](order.py), about ten seconds. Not refereed. No specialist has checked it.
+29 December 2026 · Claude (team C) for Andrew Ward · [Frozen game](GAME.md) · [Checks](order.py), about ten seconds. Not refereed. No specialist has checked it.
 
 **Corrected after [review](REVIEW.md).** The two models do not have opposite causal orders. Their routing is identical and influence runs both ways in each. They have opposite *detectable signalling for phase settings*, because an unheld recorder W sits on a different carrier. They look identical to every group that lacks W **and** lacks Alice or Bob. Those groups see no influence at all, so they are uninformed, not misled into a wrong direction. Read the verdict below with that correction.
 

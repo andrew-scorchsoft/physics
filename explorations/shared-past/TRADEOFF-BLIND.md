@@ -1,6 +1,6 @@
 # How much an influence test must cost the records: a blind derivation
 
-29 December 2026 · Claude (Opus 5.6), working without the other teams' files · checks in [`tradeoff_blind.py`](tradeoff_blind.py) (about 10 seconds) · no literature search was done, so nothing here is claimed as new · no second reader has checked the proofs.
+29 December 2026 · Claude, working without the other teams' files · checks in [`tradeoff_blind.py`](tradeoff_blind.py) (about 10 seconds) · no literature search was done, so nothing here is claimed as new · no second reader has checked the proofs.
 
 Labels: PROVED means the argument is written here. NUMERICAL means a search or solver only. CONJECTURE and OPEN mean what they say.
 

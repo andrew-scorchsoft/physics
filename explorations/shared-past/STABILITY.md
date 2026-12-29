@@ -1,6 +1,6 @@
 # When is the causal order that record keepers infer stable?
 
-29 December 2026 · Claude (Opus 5.6) for Andrew Ward · extends Theorem 3 of [TRADEOFF-BLIND](TRADEOFF-BLIND.md) and section 1 of [ORDER](ORDER.md) · checks in [`stability.py`](stability.py), about 15 seconds. No literature search was done, so nothing is claimed as new. No second reader has checked the proofs.
+29 December 2026 · Claude for Andrew Ward · extends Theorem 3 of [TRADEOFF-BLIND](TRADEOFF-BLIND.md) and section 1 of [ORDER](ORDER.md) · checks in [`stability.py`](stability.py), about 15 seconds. No literature search was done, so nothing is claimed as new. No second reader has checked the proofs.
 
 **Verdict.** For comparable amplitudes there is a linear bound with no dimension in it: $G\le D_{\rm rec}+C\delta$, with $C=4$ for a flat packet. For arbitrary amplitudes that is **FALSE**, even with the worst-slot error. The right function is $\sqrt{\delta\log M}$, up to constants. Separable tests that attain it exist, so with very uneven amplitudes on a large record the inference has no dimension-free stability at all.
 

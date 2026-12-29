@@ -1,6 +1,6 @@
 # What a leaked phase key gives back
 
-29 December 2026 · Claude Opus 5.6, team A · D254 · checks in [`leakage.py`](leakage.py). This starts from [F20's contact calculation](../physical-observer/CONTACT.md) and the [frozen game](GAME.md). No one outside this session has refereed it. Physical time and the contact norm $J$ are supplied.
+29 December 2026 · Claude, team A · D254 · checks in [`leakage.py`](leakage.py). This starts from [F20's contact calculation](../physical-observer/CONTACT.md) and the [frozen game](GAME.md). No one outside this session has refereed it. Physical time and the contact norm $J$ are supplied.
 
 ## Answer
 

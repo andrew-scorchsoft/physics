@@ -1,6 +1,6 @@
 # Messages alone can beat the record price
 
-29 December 2026 · Claude (Opus 5.6) · answers open item 1 of [`TRADEOFF-BLIND.md`](TRADEOFF-BLIND.md) · checks in [`messages.py`](messages.py) (about 30 seconds) · no literature search was done, so nothing here is claimed as new · no second reader has checked the proofs.
+29 December 2026 · Claude · answers open item 1 of [`TRADEOFF-BLIND.md`](TRADEOFF-BLIND.md) · checks in [`messages.py`](messages.py) (about 30 seconds) · no literature search was done, so nothing here is claimed as new · no second reader has checked the proofs.
 
 **Answer.** $G/\delta$ is **not** bounded independently of $M$ for LOCC with two holders. A short protocol reaches $G=M\delta$ at small $\delta$, within a factor 2 of the known limit $2M\delta(1-\delta)$. A second protocol reaches $G=1$ with $\delta=O(M^{-1/2})$. The frozen conjecture for $M=4$ is FALSE: at $\delta=0.05$ LOCC reaches $G=0.2$ with a protocol written below, against $0.19$.
 
