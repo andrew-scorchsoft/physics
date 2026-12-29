@@ -1,0 +1,3 @@
+de Sitter [(0.1, 1.0), (1, 1.0), (3, 1.0), (1000, 1.0)] (expansion factor minus 1, ratio)
+radiation a~eta [(0.1, 0.9964), (1, 0.8346), (3, 0.5328), (1000, 0.0026)] (expansion factor minus 1, ratio)
+matter a~eta^2 [(0.1, 0.9973), (1, 0.8708), (3, 0.6063), (1000, 0.0042)] (expansion factor minus 1, ratio)
