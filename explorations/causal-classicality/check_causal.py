@@ -210,7 +210,7 @@ def memory(d, e, n, copied):
     check("memory reader error", errors - e)
     v = signed_scores(effects)
     factor = sqrt(e * (1-e))
-    check("memory copied" if copied else "memory independent",
+    check("memory copied" if copied else "memory fresh given edge",
           v - (factor if copied else (2*factor)**n/2))
     print(case, f"max_error={errors.max():.10f} v={v.min():.10f}")
 

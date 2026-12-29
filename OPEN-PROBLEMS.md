@@ -231,9 +231,11 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D209 · Is the longest chain a good enough clock for matter in an expanding universe?](DIRECTIONS.md#d209) 🌱 Ours | Not linked to one yet |
 | [D214 · Can one marked event replace four supplied clocks in a curvature experiment?](DIRECTIONS.md#d214) 🌱 Ours | Not linked to one yet |
 | [D217 · What is the read cost at a specified storage rate?](DIRECTIONS.md#d217) 🌱 Ours | Not linked to one yet |
-| [D220 · Can one reader keep the path while another recovers a later choice of fringe?](DIRECTIONS.md#d220) 🌱 Ours | Not linked to one yet |
 | [D221 · What is the exact one-qubit limit for five possible phase comparisons?](DIRECTIONS.md#d221) 🌱 Ours | Not linked to one yet |
 | [D222 · How many events does the 50-event Weyl test actually need?](DIRECTIONS.md#d222) 🌱 Ours | Not linked to one yet |
+| [D224 · Can realistic calibration certify how fast records hide a fringe?](DIRECTIONS.md#d224) 🌱 Ours | Not linked to one yet |
+| [D225 · Does one-bit recovery survive a deadline for processing the evidence?](DIRECTIONS.md#d225) 🌱 Ours | Not linked to one yet |
+| [D226 · Can four return labels attain an exact intermediate archive trade-off?](DIRECTIONS.md#d226) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

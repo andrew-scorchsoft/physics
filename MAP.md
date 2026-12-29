@@ -72,6 +72,7 @@ flowchart TD
     F09["F09<br/>Incomplete causal orders"]
     F10["F10<br/>Shared storage and decoding"]
     F11["F11<br/>Local conformal flatness from 50 events"]
+    F12["F12<br/>One bit after many path records"]
   end
   ORIGINAL["2024 experiment"]
   ORIGINAL --> DS09
@@ -138,6 +139,7 @@ flowchart TD
   G27 --> G34
   G29 --> G34
   G35 --> G38
+  F08 --> F12
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed
@@ -423,6 +425,13 @@ Red outline: failed. Dashed outline: superseded.
 | [R507](RESULTS.md#r507) For d orthogonally marked paths send one of M labels and a q-dimensional register before the reader chooses which two paths to interfere. For each fixed path the sum of squared recoverable visibilities against all paths, including itself, is at most Mq². Perfect recovery on any requested graph is possible exactly when every component has at most Mq² paths. | None | [D220](DIRECTIONS.md#d220) |
 | [R508](RESULTS.md#r508) In R507 let the later question be any neighbour pair around a cycle of d paths. For K = Mq² ≤ d, split d as evenly as possible into K integers h. The mean and minimum visibilities are bounded by the sum of sin(πh/d) divided by d sin(π/d). Both bounds can be attained exactly when q divides d. | None | [D220](DIRECTIONS.md#d220), [D221](DIRECTIONS.md#d221) |
 | [R514](RESULTS.md#r514) One fixed 50-event induced order occurs arbitrarily near every point of nonzero Weyl curvature in smooth strongly causal four-dimensional spacetime. Local absence around each point is equivalent to local conformal flatness. For the constructed geometry-dependent windows of scale l a sufficient intensity is of order l^-10 under independent retention above a floor. | None | [D222](DIRECTIONS.md#d222) |
+| [R518](RESULTS.md#r518) On every even cycle of at least four paths the exact worst-edge frontier for one bit returned before the choice and one separate sealed path guess is the parametric curve in BINARY. The D219 peak persists through path success 1/2. | None | [D226](DIRECTIONS.md#d226) |
+| [R519](RESULTS.md#r519) For K = Mq² between 2 and d with q dividing d, maximum ring visibility is compatible with a sealed uniform path success up to exactly the sum of the K balanced squared loads divided by d². When K divides d the threshold is 1/K and loss above it starts quadratically at fixed d,K. | None | [D226](DIRECTIONS.md#d226) |
+| [R520](RESULTS.md#r520) For n finite path reports with error at most e in (0,1/2) on every possible prefix, optimal minimum visibility has nth-root limit 2√(e(1−e)) on a fixed nonempty comparison graph. For independent reports given the path the limit equals the largest single-report minimum edge affinity. They differ exactly at maximum degree at least two. One returned bit suffices. | None | [D224](DIRECTIONS.md#d224) |
+| [R521](RESULTS.md#r521) On cycles a one-bit reply reaches at least 1−C exp(−cn) times the optimum minimum visibility for independent reports and unrestricted transmission. C and c depend only on the fixed error e, uniformly for all d at least three. | None | [D224](DIRECTIONS.md#d224), [D225](DIRECTIONS.md#d225) |
+| [R522](RESULTS.md#r522) Under the prefix condition of the graph theorem, every subsequent output test after marking is within D = min(1,(d−1)s/2,√s+s) in total variation of the path-dephased comparison even with a reference, s = (2√(e(1−e)))ⁿ. Pulled-back effects are within D of one diagonal algebra and their commutators have norm at most 2D. | None | [D224](DIRECTIONS.md#d224) |
+| [R527](RESULTS.md#r527) Twelve pooled five-path markers with twelve qubits or 4¹² labels permit visibility (45+√5)/50 on every single-coordinate neighbour question, above the one-use four-label optimum. | None | [D225](DIRECTIONS.md#d225) |
+| [R528](RESULTS.md#r528) On n cyclic d-path sites, d at least three, the limiting optimal minimum visibility for one late coordinate edge equals the uniform cyclic cosine rate–distortion reward at rate lim log(Mq²)/n. The optimum mean has the same limit for any finite rate. | None | [D225](DIRECTIONS.md#d225) |
 
 ## The thread running through it
 

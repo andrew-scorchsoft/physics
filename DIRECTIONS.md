@@ -25,8 +25,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D193 · Can a pair of mobile clocks implement an annular measurement?](#d193)
 - [D203 · How much calibration buys curvature alone?](#d203)
 - [D204 · Can a scheduled pulse certify the losses of ordinary events?](#d204)
-- [D220 · Can one reader keep the path while another recovers a later choice of fringe?](#d220)
+- [D221 · What is the exact one-qubit limit for five possible phase comparisons?](#d221)
 - [D222 · How many events does the 50-event Weyl test actually need?](#d222)
+- [D224 · Can realistic calibration certify how fast records hide a fringe?](#d224)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -180,9 +181,12 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D217 · What is the read cost at a specified storage rate?](#d217) | Idea | For independent binary flips and m at most k/R at fixed 0<R<capacity, what is the infimum of L/(k ln k) under 90% simultaneous success? Can overlapping supports beat separate short codes? |
 | Not yet | [D218 · How can a reset be certified without assuming the neighbourhood it is meant to reveal?](#d218) | Done | In a recorder with bounded interaction strength, unknown sparse pair phases and a trusted independent reference, what spectator coverage and precision suffice to certify that a real reset is close enough to an operation on just one cell to infer an influence gap? |
 | Not yet | [D219 · When can bringing records back into reach restore an interference test?](#d219) | Done | What can an observer test about an earlier superposition when some records cannot reach the observer before a deadline and the phase question may be chosen after a communication bottleneck? |
-| Not yet | [D220 · Can one reader keep the path while another recovers a later choice of fringe?](#d220) | Next | Split an orthogonal path marker once between a reader with an irreversible log and a second reader with a bounded return link and coherent paths. What late-choice ring visibility is possible at a fixed worst-case error for the first reader on path inputs? |
-| Not yet | [D221 · What is the exact one-qubit limit for five possible phase comparisons?](#d221) | Idea | Five orthogonal path tags are compressed to one qubit before the reader chooses an edge of a five-cycle. What is the optimal worst-edge visibility? |
+| Not yet | [D220 · Can one reader keep the path while another recovers a later choice of fringe?](#d220) | Done | Split an orthogonal path marker once between a reader with an irreversible log and a second reader with a bounded return link and coherent paths. What late-choice ring visibility is possible at a fixed worst-case error for the first reader on path inputs? |
+| Not yet | [D221 · What is the exact one-qubit limit for five possible phase comparisons?](#d221) | Next | Five orthogonal path tags are compressed to one qubit before the reader chooses an edge of a five-cycle. What is the optimal worst-edge visibility? |
 | Not yet | [D222 · How many events does the 50-event Weyl test actually need?](#d222) | Next | For the symmetric plane wave in a fixed bounded pre-focus window, what retained count gives 95% power to the five-anchor certificate scan as amplitude tends to zero, uniformly over independent measurable retention above a fixed floor? |
+| Not yet | [D224 · Can realistic calibration certify how fast records hide a fringe?](#d224) | Next | Which testable constraints on a finite-memory detector give sharp intermediate visibility rates and a finite-record prefactor between independent and prefix-calibrated reports? |
+| Not yet | [D225 · Does one-bit recovery survive a deadline for processing the evidence?](#d225) | Idea | How close to the leading factor can a detector get if it can inspect only a bounded number of cells before a single bit must leave? What if a collective decoder can use only the requested path register? |
+| Not yet | [D226 · Can four return labels attain an exact intermediate archive trade-off?](#d226) | Idea | What is the entire eight-path frontier beyond path success 1/4 for four classical labels and for one qubit? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -2571,32 +2575,34 @@ What can an observer test about an earlier superposition when some records canno
 <a id="d220"></a>
 ### D220 · Can one reader keep the path while another recovers a later choice of fringe?
 
-**Not scored yet · Next**
+**Not scored yet · Done**
 
 Split an orthogonal path marker once between a reader with an irreversible log and a second reader with a bounded return link and coherent paths. What late-choice ring visibility is possible at a fixed worst-case error for the first reader on path inputs?
 
 - **Why it matters:** A quantitative answer would say how much of the earlier evidence must cease to be independently verifiable before the interference can be recovered. That links the two observer experiments.
 - **First step:** Use eight paths and two or four classical return labels. Fix one joint instrument before either question. Require the first reader to decode each path with error at most e and the second to handle each neighbour pair. Derive a converse and a matching construction or an explicit compatibility gap.
 - **What would kill it:** The usual pairwise complementarity bound and R508 already have a common attaining instrument, or a reported gain sorts the runs by the later question. Keep every failed transfer and every log.
+- **How it ended:** R518–523, F12. Exact even-cycle one-bit curve, sharp peak threshold, quadratic loss at equal loads and two distinct repeated-record rates. Four-label curve away from the peak remains open.
 - **Grows from:** [R507](RESULTS.md#r507), [R508](RESULTS.md#r508), [R444](RESULTS.md#r444)
 - **What we saw:** The same one-bit wire can deliver a path report or a complementary phase report. A second perfect sealed copy eliminates the latter. What happens in between when the question is not known in advance?
 - **Closest published work:** Bagan et al. 1509.04592 relate path discrimination to coherence. Miatto et al. 1502.07030 optimise the accessible fringe for a specified pair. R508 bounds a whole ring of later choices without requiring a separate path report. Searched: 29 December 2026. Screened multipath discrimination, single-pair erasure and simultaneous channel constraints in PRIOR-ACCESS and PRIOR-CYCLE, and checked Bagan et al. Search the combined constraint again before starting.
-- **Working notes:** [explorations/record-access-and-interference/RESTART.md](explorations/record-access-and-interference/RESTART.md)
+- **Working notes:** [explorations/causal-classicality/RESTART.md](explorations/causal-classicality/RESTART.md)
 
 <a id="d221"></a>
 ### D221 · What is the exact one-qubit limit for five possible phase comparisons?
 
-**Not scored yet · Idea**
+**Not scored yet · Next**
 
 Five orthogonal path tags are compressed to one qubit before the reader chooses an edge of a five-cycle. What is the optimal worst-edge visibility?
 
 - **Why it matters:** This is the smallest ring where the qubit provably falls short of four classical labels. The size of the gap matters for a practical discrimination experiment.
 - **First step:** Keep the partial trace in the channel optimisation. Either prove a symmetry reduction without sending an extra classical label, or bound all possible net unitary twists for the mean and exhibit a constant-edge channel.
 - **What would kill it:** A candidate uses an uncounted common random seed, supplies advance notice of the edge, or optimises a mean without controlling the weakest edge.
+- **How it ended:** R524–529. Fixed five-path minimum above 0.8676175501519871 and at most 0.889983. P40 failed on the mean. P41 improved every edge. Pooled one-site tests have a common limiting answer for bits and qubits.
 - **Grows from:** [R508](RESULTS.md#r508)
 - **What we saw:** The copies of one spectral list cannot adopt the two different offsets needed by the balanced integer bound. The relaxed optimum may itself be unreachable.
 - **Closest published work:** The twisted spectrum and eigenvalue filling methods in PRIOR-CYCLE are known. R508 and REVIEW-RING give an explicit strict gap from the four-label result without a matching channel. Searched: 29 December 2026. Focused search for cyclic erasers, weighted shifts and bounded-outcome coherence in PRIOR-CYCLE. The odd-dimensional optimisation needs its own fresh search.
-- **Working notes:** [explorations/record-access-and-interference/RING-EXTENSION.md](explorations/record-access-and-interference/RING-EXTENSION.md)
+- **Working notes:** [explorations/causal-classicality/RESTART.md](explorations/causal-classicality/RESTART.md)
 
 <a id="d222"></a>
 ### D222 · How many events does the 50-event Weyl test actually need?
@@ -2612,6 +2618,51 @@ For the symmetric plane wave in a fixed bounded pre-focus window, what retained 
 - **What we saw:** Varying one parameter at each event already improved the sufficient intensity from fourth to third inverse power of the wave amplitude.
 - **Closest published work:** Meyer counts flat profiles. Nenashev and Baranovskii use exact nulls. The D213 power guarantee needs only one product of arcs. Searched: 29 December 2026. PLANE-PRIOR and WEYL-PRIOR cover partial-order support, local Weyl tests and plane waves. No rate for this fixed certificate found.
 - **Working notes:** [explorations/histories-select-geometry/PLANE.md](explorations/histories-select-geometry/PLANE.md)
+
+<a id="d224"></a>
+### D224 · Can realistic calibration certify how fast records hide a fringe?
+
+**Not scored yet · Next**
+
+Which testable constraints on a finite-memory detector give sharp intermediate visibility rates and a finite-record prefactor between independent and prefix-calibrated reports?
+
+- **Why it matters:** A rare shared failure can dominate a claimed exponential suppression. Testing every possible prefix can itself be exponentially expensive.
+- **First step:** On the five-ring with four readers, limit the controller to a small hidden memory with a calibrated refresh channel. Fix single-reader response laws. Bound the tilted transition matrices uniformly and construct a common late eraser.
+- **What would kill it:** An exact controlled-sensing or hidden Markov result already answers this score, or a hidden flag can reproduce all calibration laws while evading any improved bound.
+- **Grows from:** [R520](RESULTS.md#r520), [R521](RESULTS.md#r521), [R522](RESULTS.md#r522)
+- **What we saw:** Errors can be independent as binary indicators while every wrong answer refers to the same shared alternative.
+- **Closest published work:** Strasberg 2610.09845 after Eq. (35), Nitinawarat et al. 1205.0858 on controlled sensing. Different objectives. Searched: 29 December 2026. PRIOR-RECORDS and PRIOR-FINAL on correlations, controlled sensing and privacy. No matching common-eraser calculation found.
+- **Working notes:** [explorations/causal-classicality/RESTART.md](explorations/causal-classicality/RESTART.md)
+
+<a id="d225"></a>
+### D225 · Does one-bit recovery survive a deadline for processing the evidence?
+
+**Not scored yet · Idea**
+
+How close to the leading factor can a detector get if it can inspect only a bounded number of cells before a single bit must leave? What if a collective decoder can use only the requested path register?
+
+- **Why it matters:** The rate result permits global counting and the block argument permits large joint controls. These resources can decide which lab protocol is physically available.
+- **First step:** Fix a finite fan-in, depth and ordered release of the records. Compare reading a prefix, reading a sparse sample and keeping a short counter. Keep total error, misses and available blank cells explicit.
+- **What would kill it:** The optimal leading factor already follows at constant depth without any record-dependent choice, or an existing local decoding theorem settles this model.
+- **Grows from:** [R521](RESULTS.md#r521), [R527](RESULTS.md#r527), [R528](RESULTS.md#r528)
+- **What we saw:** A detector can choose an internal pair from its evidence without ever hearing the later question. The computational cost of this step is outside the one-bit accounting.
+- **Closest published work:** D219 and Foundations 10 address return size and shared dependencies separately. PRIOR-BLOCK reviews quantum compression. Searched: 29 December 2026. Searches on low-dimensional simulation, communication with later information, local storage and collective rate distortion did not settle the deadline.
+- **Working notes:** [explorations/causal-classicality/RESTART.md](explorations/causal-classicality/RESTART.md)
+
+<a id="d226"></a>
+### D226 · Can four return labels attain an exact intermediate archive trade-off?
+
+**Not scored yet · Idea**
+
+What is the entire eight-path frontier beyond path success 1/4 for four classical labels and for one qubit?
+
+- **Why it matters:** The two resources have the same peak and archive threshold. A difference at a matched intermediate log fidelity would give a further single-use witness.
+- **First step:** Try a common dual covering four independently twisted spectral lists, keeping the input partial trace. Test covariance before imposing it.
+- **What would kill it:** A general compatibility or compression theorem gives the same full answer already, or the candidate silently grants a public seed.
+- **Grows from:** [R518](RESULTS.md#r518), [R519](RESULTS.md#r519)
+- **What we saw:** The binary proof uses opposite off-diagonal entries, a property lost at four labels.
+- **Closest published work:** Werner 1601.03843 and Kiukas et al. 2011.07239 plus R508. See PRIOR-FINAL. Searched: 29 December 2026. PRIOR and PRIOR-FINAL. No capped common instrument solution for four labels found.
+- **Working notes:** [explorations/causal-classicality/RESTART.md](explorations/causal-classicality/RESTART.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

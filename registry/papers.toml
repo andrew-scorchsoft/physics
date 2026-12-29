@@ -926,3 +926,20 @@ ai = "OpenAI Codex"
 ai_work = ["OpenAI Codex: literature searches, proofs, independent constructions, code, numerical checks, manuscript, figure and final readings"]
 read = "final"
 checks = "Separate readers checked the five-anchor proof and the one-sided construction. A fresh reader checked all eight sources and reread the revised paper. The original derivative failure and corrected numerical checks are reproducible. See explorations/histories-select-geometry/PAPER-CHECK.md. No external specialist review."
+
+[[paper]]
+id = "F12"
+title = "One bit after many path records"
+date = "2026-12-29"
+line = "foundations"
+status = "current"
+folder = "explorations/causal-classicality"
+pdf = "one-bit-records.pdf"
+summary = "A detector keeps several reports and sends one bit before anyone chooses a pair of paths. When do correlations among the reports change the remaining interference?"
+verdict = "The optimal decay rates differ exactly when one path has two possible partners. On cycles a bit recovers the full independent leading factor asymptotically, uniformly in the path count. There is a five-path test. No collapse law follows."
+leaves_open = "Can accessible calibration certify intermediate memory dependence and the best prefactor? What survives a short processing deadline?"
+builds_on = ["F08"]
+ai = "OpenAI Codex"
+ai_work = ["OpenAI Codex: literature searches, proofs, constructions, adversarial reviews, simulations, writing, figure and final reading. Andrew Ward set the question and directed the programme."]
+read = "final"
+checks = "Separate reviews of the graph bounds, uniform recovery and dephased comparison. Fresh reader checked the seven-page manuscript, five-path design and sources. One related deposit was accessible only as a description. No external specialist review."

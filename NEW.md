@@ -197,6 +197,9 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N242](#n242) | When linear storage doubles the leading cost of reliable decoding | ✅ Proved | 🔎 Full search | In [F10](PAPERS.md#f10) |
 | [N247](#n247) | How many interference questions can one detector message keep open? | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N249](#n249) | A strict 50-event order distinguishes local conformal flatness in four dimensions | ✅ Proved | 🔎 Full search | In [F11](PAPERS.md#f11) |
+| [N250](#n250) | How accurate an archive can be at the maximum late-choice fringe | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N251](#n251) | When independence changes the decay rate of recoverable interference | ✅ Proved | 🔎 Full search | In [F12](PAPERS.md#f12) |
+| [N253](#n253) | Bits and qubits become equivalent for a single late phase question on a large block | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -269,6 +272,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N240](#n240) | A definite random web would give away where an atom is | 🔗 Conditional | 🔍 Light search | Too small for a paper |
 | [N244](#n244) | Influence can be stable even when one site lacks a phase reference | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N248](#n248) | When sparse comparisons certify a reset on coherent inputs | ✅ Proved | 🔎 Full search | Too small for a paper |
+| [N252](#n252) | A qubit on an odd ring has less room than its spectral bound allows | ✅ Proved | 🔎 Full search | Too small for a paper |
 
 ## Papers worth writing next
 
@@ -3561,6 +3565,58 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R513](RESULTS.md#r513), [R514](RESULTS.md#r514), [R515](RESULTS.md#r515)
 - **Working notes:** [explorations/histories-select-geometry/PLANE.md](explorations/histories-select-geometry/PLANE.md)
 
+<a id="n250"></a>
+### N250 · How accurate an archive can be at the maximum late-choice fringe
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** An eraser designer can now price a surviving path log and choose a bit or a qubit. Best-case specifications for two separate devices can be incompatible.
+- **Closest earlier work:** Kiukas et al. 2011.07239, Prop. 1, give the overlap bound. Werner 1601.03843 treats unrestricted Fourier-pair errors. D219 studies limited returns without the retained guess.
+- **What we add:** We found no earlier example of the exact even-cycle one-bit curve or the hybrid peak threshold and quadratic departure for one capped instrument with a sealed guess.
+- **What we searched:** 29 December 2026. PRIOR, PRIOR-RECORDS and PRIOR-FINAL in causal-classicality. Partial erasure, budgets, compatibility, spectra, classical side channels and citation searches.
+- **Paper:** Keep alongside the finite return problem. The four-label trade-off away from the peak is still incomplete.
+- **The full record:** [R518](RESULTS.md#r518), [R519](RESULTS.md#r519)
+- **Working notes:** [explorations/causal-classicality/HYBRID.md](explorations/causal-classicality/HYBRID.md)
+
+<a id="n251"></a>
+### N251 · When independence changes the decay rate of recoverable interference
+
+✅ Proved · 🔎 Full search · In [F12](PAPERS.md#f12)
+
+- **Who could use it:** A five-path test separates fresh errors with a shared alternative from full conditional independence, even with matching marginal accuracy. It tests the detector's record model.
+- **Closest earlier work:** Strasberg 2610.09845 Eq. (35) gives the independent affinity product. Nageswaran and Narayan 1802.07851 obtain the binary exponent for decision error. Patekar and Hofmann 1905.09978 relate pairwise coherence and affinity.
+- **What we add:** We found no earlier example of the exact graph criterion for this difference together with a single-bit recovery of the full leading factor uniformly in cycle length.
+- **What we searched:** 29 December 2026. Independent initial and final screens in causal-classicality. One related Bavaro deposit could be checked only from its public description.
+- **Paper:** Theorems 1 and 2, with an operational all-output corollary and a five-path design. No human specialist check or observations.
+- **The full record:** [R520](RESULTS.md#r520), [R521](RESULTS.md#r521)
+- **Working notes:** [explorations/causal-classicality/GRAPHS.md](explorations/causal-classicality/GRAPHS.md)
+
+<a id="n252"></a>
+### N252 · A qubit on an odd ring has less room than its spectral bound allows
+
+✅ Proved · 🔎 Full search · Too small for a paper
+
+- **Who could use it:** A detector designer has a tighter contrast ceiling and a verified five-path channel beyond the rotating analyser.
+- **Closest earlier work:** R508 left the input marginal unused in the upper bound. The reference papers on cyclic spectra, isometries and readout compression are listed in PRIOR-FINAL.
+- **What we add:** We found no earlier example of the residual support bound on every odd ring or the specified five-path implementation with the verified minimum. We do not know the unrestricted optimum.
+- **What we searched:** 29 December 2026. PRIOR and PRIOR-FINAL, including compression, resource counts, twists, compatibility and quantum measurement simulations.
+- **Paper:** Retain both failed arguments and the exact witnesses. Revisit if the remaining interval closes.
+- **The full record:** [R524](RESULTS.md#r524), [R526](RESULTS.md#r526)
+- **Working notes:** [explorations/causal-classicality/QUBIT.md](explorations/causal-classicality/QUBIT.md)
+
+<a id="n253"></a>
+### N253 · Bits and qubits become equivalent for a single late phase question on a large block
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Dimension witnesses using a single interference question must control batching. The resource is the log of the hybrid block dimension sum of squares per site.
+- **Closest earlier work:** Classical cyclic rate distortion, represented graph trace domination, frame bounds, linear coding and a perfect Lee code are established. See PRIOR-BLOCK and PRIOR-COMPOSITE.
+- **What we add:** We found no earlier example combining arbitrary quantum edge readouts with this hybrid ceiling and a fixed worst-edge attaining sequence for every cyclic alphabet. This is operational equivalence only for this score.
+- **What we searched:** 29 December 2026. Separate searches on the compression model, closed walks, hybrid memory, letter distortion, exact Fourier codes, weighted partitions and polar factors.
+- **Paper:** Separate technical note. Seek a further priority check against quantum source coding and an efficient implementation before proposing another paper.
+- **The full record:** [R527](RESULTS.md#r527), [R528](RESULTS.md#r528)
+- **Working notes:** [explorations/causal-classicality/ASYMPTOTIC.md](explorations/causal-classicality/ASYMPTOTIC.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -3623,3 +3679,5 @@ Every result that still stands is either above or here.
 | [R501](RESULTS.md#r501) | The gate dilation and loss of access to discarded information are standard. The example identifies how little the learner test can certify. |
 | [R511](RESULTS.md#r511) | A useful application of R486 and the standard spectral arc rule for discriminating unitary operations. The three-phase counterexample is already in D211. |
 | [R517](RESULTS.md#r517) | Deterministic controls for the analytic construction. The separate failed prescription is retained at R516 and P37. |
+| [R522](RESULTS.md#r522) | Applies outside-witness, voting and operator-norm estimates. Useful for scope. No independent priority claim. |
+| [R529](RESULTS.md#r529) | The prescribed simulations check the device formulas and the search procedures. The stronger P41 witness has its own exact verification. |
