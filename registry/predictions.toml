@@ -365,3 +365,16 @@ rivals = "Ordinary quantum mechanics and elementary conditional probability pred
 status = "waiting"
 date = "2026-12-29"
 by = "OpenAI Codex, D211 lead, before independent implementation"
+
+[[prediction]]
+id = "P29"
+title = "Weak phase links give different contrasts with blank and freely prepared memories"
+expect = "At the six signed angles the full and blank contrasts are sin(min(|θ|,π/2)) and sin(|θ|/2). The reset echo against zero phase gives the latter. Three equally weighted phase roots give perfect discrimination, pairs give √3/2. A conjugated reset removes the effect."
+because = "R482–483. Supplement motivated by P28 testing only the endpoints for the full distance."
+from = ["R482","R483"]
+where = "explorations/records-select-locality/SUPPLEMENT.md. Six two-block tables and one three-block table. Deterministic."
+fails_if = "Any absolute error above 1e-10 in the added distance tests."
+rivals = "Standard unitary discrimination predicts the same answers. These are checks of the model only."
+status = "waiting"
+date = "2026-12-29"
+by = "D211 lead before supplemental outputs"

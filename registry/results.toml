@@ -4070,3 +4070,21 @@ checked = "author"
 claim = "Suppose that gravity's kicks happen at single points, respect cause and effect whatever people do, leave empty space, stable particles and ground-state atoms dark, and give Einstein's response of stress to stress, drags included. Then at first order the graviton noise and force are there in full. Other quantum fields, random couplings and contact terms can only be added."
 why = "Darkness puts the noise on the cone where matter gives up energy, positivity removes the cross terms, and Einstein's response fixes what's left."
 weak = "Nobody has refereed it. Single-point kicks are assumed and do most of the work. It also assumes that some dark state sees every part of the stress tensor. Mostly known physics: the spectrum condition, positivity and fluctuation-dissipation."
+
+[[result]]
+id = "R482"
+exploration = "explorations/records-select-locality/ECHO.md"
+status = "proved"
+checked = "again"
+claim = "A reversible two-archive copier with arbitrary hidden phases on one archive can have any simple graph of full quantum influence between blocks. Without calibrated writes to that archive every allowed transcript agrees, even with coherent source controls. With trusted bit resets, the remaining ambiguity is exactly a phase on the unresettable bits times individual phases. All but one address suffice and are needed in the worst case."
+why = "Conjugations cancel through an adaptive experiment. Reset one bit between two calls and the phase around a square becomes readable. The maximum absolute square angle α gives full replacement contrast sin(min(α,π/2)) and blank-input contrast sin(α/2)."
+weak = "This compares full candidate matrix algebras or distinct channels in fixed ports. No common experiment can distinguish two descriptions of one device. A reset needs calibration on coherent spectators."
+
+[[result]]
+id = "R483"
+exploration = "explorations/records-select-locality/RESET.md"
+status = "proved"
+checked = "author"
+claim = "In the same phase family, the best distinction with one trusted reset and arbitrary calls equals the half diamond distance of the transformed reset from the nearest operation confined to the addressed bit. Two calls and at most three coherent words attain it."
+why = "All device differences move to one reset. On its occupied branch the spectator phase reduces to unitary discrimination. The returned sources attain the extremal convex average."
+weak = "Two specified alternatives, a coherent source controller and a joint decision on the sources. Finding the best words from unrestricted tables may require exponential work."
