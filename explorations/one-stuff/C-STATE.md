@@ -64,6 +64,8 @@ So neither $\Delta S$ nor $S_{\rm rel}$ alone can be what gravity answers to, if
 
 [Jacobson](https://arxiv.org/abs/1505.04753) (section VI) says his argument covers first-order changes. Coherent states carry energy with no entropy change, so Einstein's equation "does not appear to follow from it in all generality" unless the hypothesis is strengthened. Varadarajan calls this open. [Casini, Galante and Myers](https://arxiv.org/abs/1601.00528) (section 3) suggest it may cover only linear variations.
 
+> **Correction by the lead, after a [referee's report](C3-REFEREE.md).** C3 is too strong as worded below. It also needs $\Delta\langle K\rangle$ to be finite: "every state with finite relative entropy" is **FALSE**. The mixtures only go one way from the vacuum, and at a maximum of entropy that gives an inequality, as Jacobson says himself. So premise 3 strengthens his hypothesis, and "closes the gap" is wrong. The conclusion is already implied by [Jensen, Sorce and Speranza](https://arxiv.org/abs/2306.01837) (eq. 5.46 and section 6.1). On Dorau and Much, the fair wording is that relative entropy alone can't extend to states whose entropy changes. The text below is kept as first written. **Parked.**
+
 **C3. PROVED, given these premises. Not refereed.**
 
 1. The mean area change at fixed volume is a function $F(\omega)$ of the ball's state alone.
