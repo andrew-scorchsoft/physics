@@ -29,6 +29,9 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P20](#p20) | A spin sensing a random field phase should lose high harmonics below a fixed interaction time | ✅ Came true | R421 |
 | [P22](#p22) | An engineered spin chain should turn a charge cat into a parity signal at half the mirror time | ✅ Came true | R420 |
 | [P23](#p23) | A bounded five-setting sensor keeps contrast at the first harmonic deadline | ✅ Came true | R422 |
+| [P25](#p25) | Using order improves a count from two incomplete archives in two finite simulations | ✅ Came true | R456 |
+| [P26](#p26) | A timed interference test separates two matching passive histories | ✅ Came true | R413, R414 |
+| [P27](#p27) | At two clock durations a hidden gate mimics a smaller cavity until readers replay the matched events | ✅ Came true | R458, R459 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P16](#p16) | DESI should show that old Sloan redshifts hide part of gravity's pull on light in galaxy clusters | 🌫️ No result | A03, P05 |
@@ -48,6 +51,8 @@ These need two or more of our results together, so neither gives them alone.
 - [P19](#p19): A large outer speed excess survives even an optimally chosen local average in SPARC
 - [P21](#p21): Three logical records can pass an endpoint test that rules out a comparably reliable sealed witness
 - [P24](#p24): An eight-qubit record stays about 90% readable at a hidden moment while a phase test sees the superposition of all its words
+- [P26](#p26): A timed interference test separates two matching passive histories
+- [P27](#p27): At two clock durations a hidden gate mimics a smaller cavity until readers replay the matched events
 
 ## What the labels mean
 
@@ -356,3 +361,42 @@ These need two or more of our results together, so neither gives them alone.
 - **Where to look:** explorations/persistent-histories/EXPERIMENT.md. 18 settings, 4,000 shots each, secret interleaving, phase setting fixed beforehand, no discarded runs. Tolerances are simultaneous 99% margins plus calibration allowances, which are a judgement.
 - **We'd be wrong if:** On a calibrated device, the lower limit on the gap doesn't exceed the sealed-record ceiling S₂₅₆ at the upper limit on word error, unread or with the random reader. Or a gap beyond 0.07 appears with a reading before the pulse. Or watching doesn't lower the split-pulse error. If calibration misses its allowances, report unclear.
 - **Who else would predict it:** Ordinary quantum theory predicts all of it, so passing supports nothing new. It would rule out the blunt rule that a word which could be read has lost its coherence. The inequality in R444 is not seriously tested at this noise. Collapse models make no useful prediction for these qubits.
+
+<a id="p25"></a>
+### P25 · Using order improves a count from two incomplete archives in two finite simulations
+
+**✅ Came true** · written down 2026-12-28
+
+- **What we'd expect:** Smaller mean absolute volume error than pooling, separately on a null square and a flat torus slab, at density 2048.
+- **Why:** Nearby relations to shared points can bring similar retention probabilities together. Pooling confuses shared variation with overlap.
+- **Follows from:** [R456](RESULTS.md#r456)
+- **Where to look:** Forty frozen seeds per geometry and fixed group sizes, populations and clocks as specified in explorations/shared-geometry/FREEZE.md.
+- **We'd be wrong if:** Tie or larger mean absolute error in either setting.
+- **Who else would predict it:** Localisation could be too poor or sampling noise too large at this density. A finite failure would leave the asymptotic question open.
+- **What happened (2026-12-28):** Frozen at 926cdfef. Mean absolute errors 0.04988 versus 0.18445 in two dimensions and 0.07345 versus 0.23886 in four. Both estimated volumes still ran low. See TESTS.md for controls.
+
+<a id="p26"></a>
+### P26 · A timed interference test separates two matching passive histories
+
+**✅ Came true** · written down 2026-12-28
+
+- **What we'd expect:** Three-bit flag gap 7/64 versus 63/128 before either return and 7/8 after both. At each deadline multiply 7/8 by the probability every enabled copy has returned. Source word error 7/32. A permanent extra copy kills the gap.
+- **Why:** F08 applied after reversible delay lines. Only unreturned records remove the source off-diagonals.
+- **Follows from:** [R413](RESULTS.md#r413), [R414](RESULTS.md#r414)
+- **Where to look:** Synthetic quantum circuit in explorations/shared-geometry/FREEZE.md. Change both placement and available depth.
+- **We'd be wrong if:** Any absolute error above 1e-10 in the frozen circuit scores.
+- **Who else would predict it:** Ordinary unitary theory. The test uses a scheduled input absent from the passive histories.
+- **What happened (2026-12-28):** Frozen as P24 at 926cdfef before #101 merged. Only the ID changed. All placements, deadlines, words and permanent-copy controls passed in simulation with maximum error 2.22e-16. See TESTS.md.
+
+<a id="p27"></a>
+### P27 · At two clock durations a hidden gate mimics a smaller cavity until readers replay the matched events
+
+**✅ Came true** · written down 2026-12-28
+
+- **What we'd expect:** For both shell pairs the passive contrast favours a smaller cavity. With replays each recovered contrast lies within half the predicted gap of the correct value.
+- **Why:** The gate exactly cancels the volume change in the passive law. Repeating through a joint success measures the reciprocal inclusion probability in expectation.
+- **Follows from:** [R458](RESULTS.md#r458), [R459](RESULTS.md#r459)
+- **Where to look:** Frozen synthetic radial shell benchmark, six seeds per setting, intensity four million. See explorations/shared-geometry/calibration/FREEZE.md.
+- **We'd be wrong if:** Any half-gap miss or tie, trial budget overrun, or integration check error above 1e-10.
+- **Who else would predict it:** A gate that recognises calibration traffic can defeat the test. No data on physical gravity.
+- **What happened (2026-12-28):** Frozen at 46642736. Passed at both durations. All 24 seeds within budget. Largest contrast error 0.000192 rounded upwards, below the smaller half-gap 0.001276. See calibration/TEST-SHELL.md. Synthetic only.

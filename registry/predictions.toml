@@ -352,3 +352,51 @@ rivals = "Ordinary quantum theory predicts all of it, so passing supports nothin
 status = "waiting"
 date = "2026-12-28"
 by = "D194 experiment design agent. For a future independent hardware test."
+
+[[prediction]]
+id = "P25"
+title = "Using order improves a count from two incomplete archives in two finite simulations"
+expect = "Smaller mean absolute volume error than pooling, separately on a null square and a flat torus slab, at density 2048."
+because = "Nearby relations to shared points can bring similar retention probabilities together. Pooling confuses shared variation with overlap."
+from = ["R456"]
+where = "Forty frozen seeds per geometry and fixed group sizes, populations and clocks as specified in explorations/shared-geometry/FREEZE.md."
+fails_if = "Tie or larger mean absolute error in either setting."
+rivals = "Localisation could be too poor or sampling noise too large at this density. A finite failure would leave the asymptotic question open."
+status = "passed"
+date = "2026-12-28"
+by = "D197 lead before simulation"
+tested_on = "2026-12-28"
+tested_by = "Separate D197 order tester"
+outcome = "Frozen at 926cdfef. Mean absolute errors 0.04988 versus 0.18445 in two dimensions and 0.07345 versus 0.23886 in four. Both estimated volumes still ran low. See TESTS.md for controls."
+
+[[prediction]]
+id = "P26"
+title = "A timed interference test separates two matching passive histories"
+expect = "Three-bit flag gap 7/64 versus 63/128 before either return and 7/8 after both. At each deadline multiply 7/8 by the probability every enabled copy has returned. Source word error 7/32. A permanent extra copy kills the gap."
+because = "F08 applied after reversible delay lines. Only unreturned records remove the source off-diagonals."
+from = ["R413","R414"]
+where = "Synthetic quantum circuit in explorations/shared-geometry/FREEZE.md. Change both placement and available depth."
+fails_if = "Any absolute error above 1e-10 in the frozen circuit scores."
+rivals = "Ordinary unitary theory. The test uses a scheduled input absent from the passive histories."
+status = "passed"
+date = "2026-12-28"
+by = "D197 lead before simulation"
+tested_on = "2026-12-28"
+tested_by = "Separate D197 circuit tester"
+outcome = "Frozen as P24 at 926cdfef before #101 merged. Only the ID changed. All placements, deadlines, words and permanent-copy controls passed in simulation with maximum error 2.22e-16. See TESTS.md."
+
+[[prediction]]
+id = "P27"
+title = "At two clock durations a hidden gate mimics a smaller cavity until readers replay the matched events"
+expect = "For both shell pairs the passive contrast favours a smaller cavity. With replays each recovered contrast lies within half the predicted gap of the correct value."
+because = "The gate exactly cancels the volume change in the passive law. Repeating through a joint success measures the reciprocal inclusion probability in expectation."
+from = ["R458","R459"]
+where = "Frozen synthetic radial shell benchmark, six seeds per setting, intensity four million. See explorations/shared-geometry/calibration/FREEZE.md."
+fails_if = "Any half-gap miss or tie, trial budget overrun, or integration check error above 1e-10."
+rivals = "A gate that recognises calibration traffic can defeat the test. No data on physical gravity."
+status = "passed"
+date = "2026-12-28"
+by = "D201 lead before simulation"
+tested_on = "2026-12-28"
+tested_by = "Separate D201 shell tester"
+outcome = "Frozen at 46642736. Passed at both durations. All 24 seeds within budget. Largest contrast error 0.000192 rounded upwards, below the smaller half-gap 0.001276. See calibration/TEST-SHELL.md. Synthetic only."

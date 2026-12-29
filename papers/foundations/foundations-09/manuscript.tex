@@ -1,0 +1,275 @@
+\input{style}
+\newcommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{2pt}}
+\begin{document}
+\raggedbottom\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}MATHEMATICAL PHYSICS \hfill FOUNDATIONS 09\quad / \quad WORKING PAPER}
+\vspace{7mm}
+
+{\sffamily\bfseries\fontsize{26}{30}\selectfont\color{ink}Recovering geometry from two\\incomplete causal orders\par}
+\vspace{3mm}
+{\sffamily\large\color{teal}When missed events can imitate curvature\par}
+\vspace{4mm}
+{\small Andrew Ward's research programme\enspace $\cdot$\enspace Version 1, 28 December 2026\par}
+{\small Research, proofs, text and checks by OpenAI Codex. No external specialist review.\par}
+\vspace{3mm}
+{\color{teal}\hrule height 1pt}
+\ssec{Abstract}
+Two observers each record a partial list of events. Each knows the chronological order within their list. They can match common entries but have no positions. We study Poisson events at known density per unit spacetime volume. Independent capture at each location and full support of the overlap identify a smooth metric in law under the hypotheses below. A common gate can hide even a smooth change of volume.
+
+Our main finite result concerns a four-dimensional conformal Minkowski diamond. Under conditional independence ($j=pq$ for joint and marginal capture probabilities), a joint detection floor and regularity in a comparison distance, one positive measure estimates the true volume of all bounded-boost test diamonds, even with unseen tips. Its error at volume $v$ is $O(\sqrt{v\log\rho/\rho}+\log\rho/\rho)$ at intensity $\rho$. A random subset then meets the deterministic counting hypotheses of Madsen's curvature reconstruction preprint. Under unknown shared losses, independent representative replays at matched events suffice to recover an exactly homogeneous sample. The worst-case replay cost of simultaneous volume accuracy is linear in $\rho$, even allowing adaptive designs.
+
+\section{Which experiment determines the metric?}
+A flash can leave two lasting records. It can also vanish from both lists before either record is written. If an entire region contains twice as many potential flashes but a common gate admits only half of them at random, the resulting lists have exactly the original distribution. The difficulty persists for a spatially varying gate and for arbitrarily precise retention of the surviving records.
+
+\take{Our inputs include true induced chronology, event identity on the overlap and a calibrated source rate. We address selection after these inputs are given. Persistence alone supplies none of them.}
+\newpage
+\ssec{Theorem 1. Identification from the complete law}
+
+Take two connected, smooth, time-oriented, globally hyperbolic spacetimes without boundary, of the same dimension \(d\ge3\) and finite positive volumes. On each fixed spacetime sprinkle a Poisson process with the same known constant density \(\rho>0\) per physical volume \(V\). Keep each point independently across events and, conditional on its location, independently in lists A and B with probabilities \(p,q\). The lists report their full induced strict chronological orders, their sizes and the exact partial bijection of common events, up to relabelling. No comparison between A-only and B-only points is supplied.
+
+For continuous strictly positive responses, \textbf{the laws agree if and only if a time-orientation-preserving isometry transports both response functions}. More generally, measurable responses in \([0,1]\) suffice if the matched measure has full support \textbf{in both models}. Responses are then identified up to volume-null sets. Full support means positive matched intensity on every nonempty open set. There need be no uniform lower bound.
+
+\textbf{Proof.} Write the three intensity measures, including matches in both marginals, as
+
+\[
+ A=\rho p V,\qquad B=\rho q V,\qquad C=\rho pq V.
+\]
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Glue each match into one vertex. The resulting marks are A-only, B-only and both, with respective Poisson intensities \(A-C,B-C,C\). The law gives the union mean \(L=(A+B-C)(M)>0\). Conditional on union size \(n\), label the vertices uniformly at random. This produces exactly the censored orders of \(n\) independent identically distributed marked points with these three measures divided by \(L\). Exchangeability makes every labelling in a finite orbit equally likely, even with automorphisms. Every \(n\) has positive probability.
+\item
+  The finite labelled arrays are consistent under restriction, since we have induced orders. Hence the infinite censored arrays of two iid sequences have the same law. Couple the sequences over that common array by sampling from their two regular conditional laws given the array (all spaces are standard Borel). Almost surely each sequence has distinct locations and dense matched locations, by atomlessness and a countable open base. For \textbf{every} missing comparison, \(x_i\ll x_j\) iff some matched \(x_k\) satisfies \(x_i\ll x_k\ll x_j\). The forward implication uses the nonempty open timelike interval and density. The reverse uses transitivity. Both tests involving \(k\) are visible. Thus the infinite arrays determine the full chronology on the sampled union.
+\item
+  Fix a coupled realisation also satisfying weak empirical convergence of both marked sequences to their respective sampling laws, an almost sure event. The map \(x_i\mapsto x'_i\) preserves chronology both ways between dense sets. \href{https://iopscience.iop.org/article/10.1088/1361-6382/ae456c/pdf\#page=11}{Braun, Theorems 3.3 and 1.1, §§3.3--3.4} gives a smooth conformal isomorphism \(F\) extending it. Since \(F\) is continuous and preserves every sample mark, taking empirical limits and restoring \(L\) gives \(F_*A=A'\), \(F_*B=B'\) and \(F_*C=C'\) \textbf{for this same map}. Choosing the map after seeing the sequences is harmless because weak convergence holds for all bounded continuous tests on the chosen realisation.
+\item
+  Put \(F^*g'=s^{2/d}g\), with \(s>0\) smooth, and write \(P=p'\circ F\), \(Q=q'\circ F\). Pulling the three identities back gives \(p=sP\), \(q=sQ\), \(pq=sPQ\) volume-almost everywhere. Multiplication therefore gives \(pq=s\,pq\). Thus \(s=1\) almost everywhere for \(C\), hence everywhere by full support and continuity. This gives isometry and equality of responses almost everywhere, upgraded to pointwise equality for continuous responses. The converse follows by transporting the marked Poisson process. \(\square\)
+\end{enumerate}
+
+The reconstruction of the conformal map is known. The extra steps are completion of the missing comparisons through dense matches and simultaneous transport of the selection measures. In fact one can discard all comparisons between two singly recorded points, even within a list, using the same witness argument.
+
+\subsection{Three ways to lose scale}\label{three-ways-to-lose-scale}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{An open gap in the matches.} If \(C(U)=0\) for nonempty open \(U\), take a nontrivial smooth \(s\ge1\) equal to one outside a compact subset of \(U\). Replace \((g,p,q)\) by \((s^{2/d}g,p/s,q/s)\). All three measures agree, since \(pq=0\) almost everywhere in \(U\). Global hyperbolicity survives and total volume increases. Thus every such gap permits non-identification in the enlarged class allowing zeros.
+\item
+  \textbf{Shared loss.} On the enlarged metric, pass each event through a common gate of probability \(1/s\) before applying the original independent detectors. All visible mark intensities agree even with strictly positive responses. Conditional independence at the physical event is doing real work.
+\item
+  \textbf{Scale.} With unknown constant density, the data determine \(\rho V\) and allow \(g\mapsto a^2g,\ \rho\mapsto a^{-d}\rho\). Keeping only the laws conditional on union size also loses the overall volume scale, even for known density.
+\end{itemize}
+
+\section{The finite experiment}
+In a single realisation we cannot take the dense limit of Theorem 1. Even pooling two large lists can fail. The product of the two counts divided by the overlap and the intensity converges, for independent captures, to
+\[
+ \frac{\int p\,d\mu\int q\,d\mu}{\int pq\,d\mu}.
+\]
+This equals the total volume only when the two efficiencies have zero spatial covariance under normalised volume. The task is to infer enough local information to correct the counts without fitting a coordinate chart first.
+Write \(h=\log(2+\rho)/\rho\), \(R=h^{1/4}\) and \(b=h^{1/6}\). Potential events have intensity \(\rho\mu\), with known \(\rho\) per unit volume, on a fixed compact four-dimensional region \(D\). Use the two-list observation law of Theorem 1, including true induced orders and exact matches. More generally allow dependence \textbf{within} a pair of readings, independent marks across events with single-reader probabilities \(p,q\), joint \(j\ge a_0>0\) (known floor), union \(s=p+q-j\), and visible probabilities \[
+z=(u,v,w)=(p-j,q-j,j)/s.
+\] For independent readers with floor \(a\), take \(a_0=a^2\). Assume \(z\) Lipschitz in \(d\), the probability of unequal ternary relations to an anchor of law \(j\,d\mu/\int j\,d\mu\). Denote by \(M(x)\) the probability of a comparable anchor, with either time orientation.
+
+\subsection{Theorem 2. One fit for all windows}\label{theorem-2.-one-fit-for-all-windows}
+
+The target is \(W=(pq/j)\mu\), equal to \(\mu\) under conditional independence. We construct \textbf{one weight between 1 and a finite constant \(B(a_0)\) for each matched point}, in units \(1/\rho\). For any fixed \(A>0\), except with probability \(O_A(\rho^{-A})\), for the total and all regular windows \(E\) at once, \[
+ |\widehat W(E)-W(E)|\le C_A\{\sqrt{\mu(E)h}+h\}. \tag{1}
+\] This is a property of the output measure in its actual embedding. Locating the members of an unnamed continuum window is a separate problem. The algorithm can also return an \textbf{ordinary subset} with the same guarantee using plain counts at nominal density \(\lambda=\rho/B\). It need not be a Poisson sample.
+
+We establish this for the full closed Minkowski diamond \(D\) with tips \((\pm1,0)\), allowing a smooth positive conformal factor on a neighbourhood and the corresponding physical volume. No external buffer of sampled points. Windows include every contained small fixed-axis test diamond of \href{https://arxiv.org/abs/2610.36695v1}{Madsen, Definition 2.1}, for a fixed smooth unit timelike field. More generally take all contained flat-coordinate causal diamonds of Euclidean diameter at most a fixed constant times the fourth root of their volume. Constants may depend on the fixed geometry, regularity, boost bound, floor and Lipschitz constant. The class includes nonconstant efficiencies depending smoothly on past and future volume fractions. Arbitrary coordinate-Lipschitz efficiencies near a null edge need not qualify.
+
+\subsection{Why direct extrapolation is dangerous}\label{why-direct-extrapolation-is-dangerous}
+
+At the two-sphere \(t=0,|\mathbf x|=1\) both cones have zero four-volume inside \(D\). Opposite points have identical comparison profiles almost surely. Near that sphere no uniform inverse Lipschitz bound on the profile holds. Nor is a typical nearest sampled tip accurate enough to move a large window by \(O(\sqrt h)\). The fit only asks where the \textbf{groups} can cross a boundary.
+
+\subsection{Proof of Theorem 2. A bounded local rule}\label{proof-of-theorem-2.-a-bounded-local-rule}
+
+Independently assign each visible point to one of three equally likely colours, once per match. Rotate the roles of anchor, pilot and target so each point is a target once. Use only matches of the anchor colour to form ternary comparison rows. On pilots and targets let \(\hat d\) be the fraction of unequal entries between rows, \(\hat M\) the fraction in a row comparable to the anchors. Given the locations and anchors these do not depend on the pilot or target marks, since either list gives the same relation. This property is essential.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Connect two targets if \[
+   \hat d(x,y)\le r(\sqrt{\hat M(x)}+\sqrt{\hat M(y)}+r).
+  \] Take the least \(r\ge0\) giving a connected graph. Use independent random indices to fix ties, a rooted spanning tree and a depth-first traversal, writing even-depth vertices on entry and odd-depth vertices on exit. Successive written vertices are within three tree edges. Indeed going down omits at most one successive entry, going up omits at most one successive exit, and at a turn through a parent one of its two adjacent child visits is written within one edge of the turn and the other within two (the child depths have the same parity, with opposite entry and exit rules). Equivalently each rooted subtree starts and ends within one edge of its root, with just one of those distances potentially nonzero according to depth.
+\item
+  Set \(n=1+\lceil3/a_0\rceil\), \(k=2(n+1)+1\). Take consecutive disjoint groups of \(k\). Give leftover matches weight 1. For each group take the fraction of matched pilots among pilots within \(\hat d\le b\) of its first vertex, clipped to \([a_0,1]\), as a common number \(c\). Use 1 for empty pilot sets and zero distances and fractions for absent anchors. Empty target sets contribute zero.
+\item
+  For each matched target randomly order the other group members uniformly. Use two disjoint lots of \(n+1\) members. In the first take \(I=1\) if its first member is A-only, 0 otherwise, and count \(m\) matches among its remaining \(n\). Form \[
+   1+I P_c(m),\qquad
+   P_c(m)=\frac{3}{c}-\frac{3m}{nc^2}+\frac{m(m-1)}{n(n-1)c^3}.
+  \] Do the same with B-only in the second lot and use the \textbf{product} as the target weight. Use independent permutations. All randomisation can be shared by the readers. For the subset version independently retain a match with probability its weight divided by \(B\).
+\end{enumerate}
+
+With \(y=m/(nc)\), \(cP_c(m)\ge 3-(3+1/3)y+y^2>0\) by the choice of \(n\), so \(B=(1+3/a_0+1/a_0^3)^2\) suffices. Constants can be very poor at small coverage. For homogeneous visible probabilities the expected polynomial is \[
+ P_c^*(w)=3/c-3w/c^2+w^2/c^3,\qquad
+ wP_c^*(w)=1-(1-w/c)^3.
+\] Including the indicator that the target matches, its expected contribution is \[
+ w(1+uP_c^*)(1+vP_c^*)=F(z)+O(|w-c|^3),\qquad
+ F(z)=w(1+u/w)(1+v/w)=pq/(js).
+\] The Poisson integral of \(F\) over \textbf{visible} points divided by \(\rho\) therefore has mean \(W(E)\) on each \(E\). Bounded coefficients are what allow thinning to a simple order.
+
+\subsection{Controlling groups right up to the null edge}\label{controlling-groups-right-up-to-the-null-edge}
+
+Write \(e(x)=1-|\mathbf x|\) and use Euclidean norm for spatial and spacetime coordinates in this proof only. Uniformly, \[
+ M(x)\asymp e(x)^2,\qquad
+ c_1 e(x)^2 |x-y|\le d(x,y)\le C_1(e(x)+|x-y|)|x-y|. \tag{2}
+\]
+
+\textbf{Geometric estimate.} Anchor density is bounded above and below relative to Lebesgue volume. The past and future inside \(D\) are diamonds between \(x\) and the corresponding outer tips. Their flat volumes are \(\pi/24\) times \([(1\pm t)^2-|\mathbf x|^2]^2\). The larger is comparable to \(e^2\) since \(|t|\le e\). A change of orientation counts at most twice in the sum of the two symmetric differences. Take the larger diamond at \(x\) and the same orientation at \(y\). Its Lebesgue centroid is the midpoint with the common outer tip by reflection. Subtract the centroid of the second set in both integrals. The first volume times \(|x-y|/2\) is bounded by the diameter of \(D\) times the symmetric difference. For a zero-volume second set take the formal midpoint. This proves the lower bound even for weighted anchors.
+
+For the upper bound let \(\delta=2|x-y|\). Bracket both future cones by those of \(x\) shifted in time by \(\pm\delta\), intersecting with the past of the upper tip and dropping the other outer constraint for an upper bound on the difference. The bounding volumes are \(\pi/24\) times \([(1-t\pm\delta)^2-|\mathbf x|^2]_+^2\) with negative time lengths set to zero. The bracket difference is \(O((e+\delta)\delta)\) by the derivative bound for bounded lengths. Reverse time for the past. This proves (2).
+
+In each rotation the three point processes are independent. Except with probability \(O_A(\rho^{-A})\) their counts (matched anchors, visible pilots and visible targets) are between fixed positive multiples of \(\rho\). Conditional on the counts and pilot and target locations, Hoeffding over all pairs and single rows bounds the errors of \(\hat d,\hat M\) by \(O_A(R^2)\). In particular \(\sqrt{\hat M}\) differs from \(\sqrt M\) by \(O_A(R)\).
+
+The target positions form a \(C_A R\)-net in ordinary distance at the same confidence. A mesh with \(O(R^{-4})\) centres suffices by a packing argument. Each ball of small radius \(l\) centred in \(D\) contains volume at least \(c l^4\) in \(D\) by contracting the convex diamond about its centre of sampling (the centre of the ball) by \(l/\operatorname{diam}(D)\). Use the Poisson empty-ball bound. Along any straight segment successive nearby targets thus connect using ordinary steps of size \(O_A(R)\). By (2) the graph connects by \(r=C'_A R\), a threshold the algorithm need never know.
+
+Consequently on each edge, \[
+ d(x,y)\le C R(e(x)+e(y)+R).
+\] Also \(|M(x)-M(y)|\le d(x,y)\). Solving the resulting quadratic for \(\sqrt{M(y)}\) gives \(e(y)\le C(e(x)+R)\). Chaining over at most \(3k\) edges gives for \textbf{every} group member \(x\) and its companions \(y\) \[
+ d(x,y)\le C R(e(x)+R),\qquad
+ |x-y|\le C R/e(x)\quad(e(x)\ge R). \tag{3}
+\] Constants hereafter can depend on \(A\). Finally every group pilot neighbourhood contains an ordinary ball intersected with \(D\) of radius \(c'b\) about its first member, by (2) and the row error. At least \(c''\rho b^4\) pilots lie there with the stated confidence by Poisson concentration over the target centres. Conditional on all locations and anchors, pilot marks are independent. Hoeffding, \(b^6=h\), the Lipschitz condition and (3) give \(|c-w_i|\le C b\) simultaneously at all group members. Clipping preserves this bound. No conditioning here has selected target marks.
+
+\subsection{Cancellation, crossing and concentration}\label{cancellation-crossing-and-concentration}
+
+Condition on the rotation's unmarked target locations, tree choices, anchors and pilots. For a complete group let \(\bar z\) be its average vector. If the entire group belongs to \(E\), the expected group contribution minus \(\sum_i F(z_i)\) is \[
+ O_k\big(b^3+\max_i\|z_i-\bar z\|^2\big)=O_k(R^2).
+\] Indeed the difference is a smooth symmetric function of the \(k\) probability vectors for fixed \(c\), with bounded second derivatives on \(w_i\ge a_0\). The random permutations give symmetry even though the pilot centre was selected by the tree. Hold \(c\) fixed throughout the Taylor expansion. On the diagonal the preceding polynomial identity bounds the error by \(O_k(b^3)\). First derivatives agree across indices and their linear terms sum to zero. For a group cut by the boundary this cancellation is unavailable. For each member \(x\) inside, compare its expected score instead to the diagonal with \textbf{all} probabilities equal to \(z(x)\). Bounded first derivatives and (3) cost at most \[
+ C\{R^2+R e(x)\}.
+\] Each leftover contributes \(O(1)\) error and there are fewer than \(k\) per rotation.
+
+Here is the needed boundary estimate. Write \(l=\mu(E)^{1/4}\). For \(e(x)<R\) charge \(R^2\) directly. For the other inside members of cut groups one of the two inequalities \[
+ t-t_- \ge |\mathbf x-\mathbf x_-|,\qquad
+ t_+-t \ge |\mathbf x_+-\mathbf x|
+\] has slack at most \(CR/e(x)\) by (3), since another member violates it. At each fixed spatial position the union of these strips inside the interval has time length at most \(2CR/e(x)\). Thus the integral of \(e\) over their union is at most \(C R l^3\) by the spatial projection bound. This cancels the apparent singularity at the waist.
+
+For clarity, uniformity requires no independence between window selection and the fit. Use the following deterministic meshes \textbf{only in the analysis}.
+
+\begin{itemize}
+\tightlist
+\item
+  Round the eight tip coordinates on a grid of step \(\gamma=\rho^{-3}\), enlarging and contracting the rounded time endpoints by \(4\gamma\) to bracket each window. Intersect with \(D\). These polynomially many pairs have volume gaps \(O(\gamma)\) by time integration over a fixed spatial box, including for degenerate or empty inner sets. The number of distinct memberships of targets in the \emph{unrounded} sets is also polynomial. For each tip, its time constraints and squared cone constraints against all \(N\) targets are affine sign tests after adjoining \(t^2-|\mathbf x|^2\) as a fifth variable. An arrangement of \(O(N)\) hyperplanes in fixed dimension has polynomially many faces of all dimensions, by choosing independent equalities and then adding the other planes one at a time (each new plane splits at most the number of regions on that plane). This includes closed boundaries.
+\item
+  For strips take the outer bracket, \(e\ge R\) and slack at most \(CR/e+O(\gamma)\) in either rounded inequality. This covers the actual inside crossing points. Its spatial projection lies in a ball of radius \(O(l+\gamma)\) since the original time extent is \(O(l)\). Its integral of \(e\) is at most \(C R(l+\gamma)^3\). The same argument applies to open windows. No bracket is needed for the total.
+\item
+  A Poisson sum of jumps \(0\le Y\le C\) with mean \(m\) differs from its mean by \(O_A(\sqrt{m\log(2+\rho)}+\log(2+\rho))\) at the required confidence, by Poisson Bernstein concentration. Union bound over the meshes, raising the tail exponent by a fixed amount. Hence uniformly the visible counts are \(O(\rho l^4+\log(2+\rho))\), the sums of \(e\) on crossing strips are \(O(\rho R(l+\gamma)^3+\log(2+\rho))\), and the oracle sums of \(F\) have error (1) after scaling (mean \(W(E)/3\) per rotation). Positivity extends the oracle brackets to the actual windows.
+\end{itemize}
+
+The conditional bias after division by \(\rho\) is therefore \(O(R^2 l^4+R^2 l^3+h)\), at most \(C(\sqrt h\,l^2+h)\) since \(l\) is bounded. Conditional fluctuations are sums of independent bounded group contributions, including any thinning coins. At most the visible count in the window many groups contribute, counting leftovers separately. Hoeffding and the polynomial membership bound give (1) for these fluctuations as well. The subset uses scores \(B\) or zero in the same units, preserving conditional means. Sum the three rotation bounds by the triangle inequality, with no independence across rotations required. This proves (1).
+
+\subsection{Corollary 2.1. The curvature estimate}\label{corollary-2.1.-the-curvature-estimate}
+
+Assume now \(j=pq\). Take the retained distinct labels with their original induced order. Almost surely no two potential events are null-related, so strict chronology on distinct labels suffices. Add reflexivity if needed. At density \(\lambda=\rho/B\), \(\log(e+\lambda)/\lambda\) is comparable to \(h\). In the geometric setting of Madsen, §2, an axis height \(s'\) gives volume comparable to \((s')^4\) and the tips have Euclidean separation \(O(s')\) by compactness and smoothness. For the conformal example choose the ambient causal structure to agree with Minkowski on the whole diamond, with no exterior shortcuts. For \(s'\ge \lambda^{-1/4}\log(e+\lambda)^{1/2}\), (1) absorbs the additive \(h\) into its square-root term for every such test, including the smallest ones. Hence \textbf{the unweighted subset satisfies both V1 and V2 of Definition 2.1} with the required fixed constants at \(\lambda\). No duplication of points, weighting of covariances or Poisson assertion for this subset is involved.
+
+Here V1 means relative error at most \(K\sqrt{\log(e+\lambda)/(\lambda (s^\prime)^4)}\) simultaneously for all contained axis tests up to a fixed small height. V2 means total absolute error at most \(K\sqrt{\log(e+\lambda)/\lambda}\). Take the closed causal sampling diamond in a smooth time-oriented globally hyperbolic spacetime with a smooth unit future field on a neighbourhood. The field and the embedding serve only in the accuracy argument.
+
+Invoke \textbf{the deterministic} \href{https://arxiv.org/abs/2610.36695v1}{Theorem 4.9 and Corollary 4.11} with their dimension, fixed geometric hypotheses, thresholds and interior choice \(\theta\) with nonempty \(\{\min(V^-,V^+)>6\theta\}\). With the corresponding constants, at the retained bases with both empirical past and future volumes at least \(4\theta\) the full Riemann tensor in the paper's sample-dependent coarse frames, and scalar curvature without that frame choice, have uniform error \(O_A(h^{1/32})\). This corollary relies on a preprint. It inherits its geometry-dependent parameter choices and slow exponent. It gives neither the curvature at a specified absent event nor a coupling valid for all real densities. A nonempty eligible set follows also by applying (1) to a small open interior neighbourhood and to the past and future of a fixed smaller pair of tips bracketing that neighbourhood (fixed nondegenerate intervals to the outer tips have bounded boost).
+
+With dependent readings the passive procedure targets \(W\). If \(j/(pq)\) is smooth and positive, the conformally changed metric \((pq/j)^{1/2}g\) in four dimensions has exactly that volume and the same chronology. False curvature can survive arbitrarily dense passive observation. Even uniformly small error in the multiplier gives no derivative control.
+
+\take{A bound can be expensive. If each independent reader has efficiency at least $1/2$, the conservative cap is $B=5929$. The guaranteed subset density is then just $\rho/5929$. Neither this constant nor the exponent $1/32$ establishes practical sensitivity.}
+\section{How much calibration is necessary?}
+At each \textbf{already matched event} the apparatus can repeat a trial of the same local channel. Independent fresh attempts, including double misses, have the original probabilities conditional on the location and setting. There is no list of missing ports. Repetition is a physical assumption about repeatable hardware, an accessible address and a trusted clock and attempt log. An event in the past cannot literally be revisited. No continuous clock, position or timing side channel is available unless stated. Costs count attempted probes. They omit building, preserving or reaching ports, communicating results and computation.
+
+\begin{itemize}
+\tightlist
+\item
+  If the gate recognises a test, use identical test probabilities in both passively indistinguishable models. Every adaptive transcript then has identical law by induction. A common outage drawn once and held throughout all replays, with tests only at surviving sites, can do the same.
+\item
+  If an open region is always dark, make a smooth conformal change there. With no address in the region and identical channels elsewhere, the transcript again agrees. A calibrated density and a positive floor cannot be certified from the surviving events alone.
+\item
+  We require independent marking \textbf{between} events and known intensity. Agreement of archived words or scheduled labels alone implies neither.
+\end{itemize}
+
+\subsection{Theorem 3. Exact homogeneous sampling}\label{theorem-3.-exact-homogeneous-sampling}
+
+Let \(j(x)\in[a_0,1]\) be the unknown measurable probability of joint success with supplied \(a_0>0\). The matched process has intensity \(\rho j\,d\mu\). At each match independently run a Bernoulli factory, a procedure turning tosses of a coin of unknown bias into a bit with a prescribed function of that bias as its probability. A fair random choice between a fresh joint-success bit and an independent fair bit gives a coin of probability \(t=1/4+j/2\). Put \(c=a_0/2\). The desired output probability \(c/(2t-1/2)\) lies in \([c,1/2]\) and is analytic on a neighbourhood of the closed interval \([1/4+a_0/2,3/4]\subset(0,1)\). \href{https://arxiv.org/pdf/math/0309222\#page=2}{Nacu and Peres, Theorem 2 and Proposition 21} supply an exact simulator with uniform exponentially decaying toss tail. For \(a_0=1\) no calibration is needed. Count at most one trial per toss.
+
+Retain a match if the output is one. Independent thinning gives \textbf{exactly} a Poisson process of intensity \(c\rho\,d\mu\) with its induced order. The product of the probabilities of matching and then keeping is \(j(c/j)=c\) at every position, independently across potential events. Cross-reader dependence, arbitrary heterogeneity and absence of a port map do not change this. Unlike the subset of Theorem 2, this sample is genuinely Poisson before any cost cap. Hence Madsen's Poisson curvature result (Corollaries 4.10 and 4.11) on its general fixed smooth sampling diamonds applies at the reduced density. In conformal diamonds, divide retained counts by $c\rho$. For all bounded-boost intervals this estimates the true $\mu$ in place of $W$ with the error in (1), by the deterministic mesh and Poisson bound in Theorem 2.
+
+For some fixed \(\xi>0\) the cost per match has conditional exponential moment at most \(K<\infty\). The total cost has moment at most \(\exp(\rho\mu(D)(K-1))\) at \(\xi\) by conditioning on positions and summing the Poisson series. Given an upper volume bound a sufficiently large \(C\rho\) cap fails with probability \(e^{-\Omega(\rho)}\). On overrun report failure. This coupling gives a fixed-budget guarantee without claiming that conditioning on completion preserves a Poisson law. To target a lower nominal density \(\lambda\le c\rho\), preselect each match independently with probability \(\lambda/(c\rho)\). A cap of $C\lambda$ has overflow probability at most $\exp(-c^{\prime}\lambda)$ for suitable constants. The cost is $O(\lambda)$ with high probability as $\lambda\to\infty$.
+
+\clearpage
+\subsection{Theorem 4. Lower bound even with adaptive port choice}\label{theorem-4.-lower-bound-even-with-adaptive-port-choice}
+
+Fix a joint floor $0<a_0<1$ and a required constant \(C_*\) in (1), targeting \textbf{true} volume. Demand success at least \(3/4\) uniformly over the following class, hence also on each finite subfamily. Under arbitrary shared losses a worst-case expected \(\Omega(\rho)\) trials are necessary. This is a bound for simultaneous accuracy, \textbf{not} for curvature alone. It holds even with coordinate labels, the queried windows supplied and tests allowed at arbitrary positions. The apparatus gives no extra metric or clock readings apart from the unchanged ones specified below.
+
+Put \(l=\rho^{-1/12}\), \(h=\log(2+\rho)/\rho\). Fit \(K\asymp l^{-4}\) disjoint axis diamonds of coordinate duration \(l\) on a grid in a fixed interior box of a flat sampling diamond. Within each put a scaled translate \(\phi_i\) of a fixed nonzero smooth bump \(0\le\phi\le1\) strictly supported inside the unit diamond, away from its central axis. For independent fair bits \(b_i\) take \[
+ f=1+\delta\sum_i b_i\phi_i,\qquad \delta=D_*\sqrt h/l^2,\qquad
+ g=f^{1/2}\eta,\qquad H=H_0/f .
+\] \(D_*\) is a sufficiently large fixed constant depending on \(C_*\) and the bump. \(H\) is a common gate followed by fixed independent readers in \((0,1)\), e.g.~all three base probabilities \(3/4\). Any prescribed joint floor below one is possible by choosing base probabilities closer to one. The family has uniformly bounded derivatives through order three since \(\delta/l^3\to0\). Its response is uniformly profile-Lipschitz by (2) with one point in the fixed interior, and visible conditional probabilities are constant. The central time axes remain unit-speed geodesics, all tip intervals unchanged as sets. A fixed interior reference clock can also be avoided by the entire box. Each volume differs between its two alternatives by \(\delta l^4\int\phi\), more than twice the required tolerance since \(\mu(E_i)\asymp l^4\). Thus simultaneous success recovers every bit by thresholding. This claim is uniform over smooth models with stated bounds, not a pointwise lower bound on one fixed spacetime.
+
+The factor \(f\) cancels \(1/f\) exactly in \textbf{all} visible mark intensities. The complete passive experiment including coordinates is independent of the bits. A fresh trial inside a bump sees just one bit. Its four probabilities stay separated from zero and differ by \(O(\delta)\). In either direction its log likelihood ratio is bounded by \(C\delta\) in absolute value and has signed mean of magnitude at most \(C\delta^2\) by \(\log x\le x-1\) in the relative entropy sum. Elsewhere it has no information.
+
+Conditioning on the private random seed, the posterior given the transcript is a product. The rule selecting a location or stopping has the same probability given any fixed past under every model, so the likelihood factors by queried cells. Write \(L_i\) for the log likelihood of bit one versus zero from cell \(i\). If the expected number of trials under the prior is \(B_0<\infty\), conditioning on the true bits before each observation gives \[
+ \mathbb E\sum_i (2b_i-1)L_i\le C\delta^2 B_0 .
+\] Bounded increments and finite expected length justify summing over stopping times. Conditional on the transcript each term has expectation \(|L_i|\tanh(|L_i|/2)\ge |L_i|-2\). Thus \(\mathbb E\sum |L_i|\le C\delta^2 B_0+2K\). The best possible conditional probability of all bits correct is \[
+ \prod_i (1-(1+e^{|L_i|})^{-1})
+ \le\exp[-(K/2)\exp(-\textstyle\sum_i|L_i|/K)]
+\] by Jensen. Success at least \(3/4\) forces probability at least \(1/2\) of \(\sum |L_i|\ge (K/2)\log K\) for large \(K\), since otherwise the conditional success on the complement is at most \(\exp(-\sqrt K/2)\). Hence \(B_0\gtrsim K\log K/\delta^2\asymp \rho\). The proof allows adaptive search and random stopping. Compare \href{https://arxiv.org/pdf/2502.04632}{Gu et al.} on fixed noise. The argument above directly handles the weakening, spatially varying bit channels needed here.
+
+\clearpage
+\section{What the experiment would have to measure}
+For a fixed selectable interval of volume $v$ the replays need not produce a geometric sample. At each match count attempts $G$ up to and including the next joint success. Conditional on position,
+\[
+ {\mathbb E}G=1/j,\qquad {\mathbb E}G^2=(2-j)/j^2.
+\]
+Thus the Poisson sum $\widehat v=\rho^{-1}\sum G$ has expectation $v$ and variance $\rho^{-1}\int_E(2-j)/j\,d\mu$. The expected number of attempts is exactly $\rho v$. These statements are for uncapped runs. This is geometric resampling, used by \href{https://www.jmlr.org/papers/volume17/15-091/15-091.pdf}{Neu and Bartók, eq.\ (3)} and in \href{https://www.houqiming.net/res/UPG.pdf}{photon gathering, eq.\ (11)}.
+
+\subsection{A synthetic clock comparison}
+Take an axis diamond of central proper duration $T$ with reference volume $V_0=\pi T^4/24$. Compare two explanations of a radial deficit $0<f_b(r)\le1$. In C the volume form is $f_b$ times flat volume with the same cones. In G the region is flat with common gate $f_b$. Both have two independent downstream readers of efficiency $0.9$. The shared passive law includes all three visible marks. On replay the joint probabilities are $0.81$ and $0.81f_b$, respectively. If G opens its gate for calibration, the test loses this distinction.
+
+We use a linearised spherical-shell profile as an exact input to a statistical simulation. In units with inverse range and Newton's constant one, choose $\alpha=1/6$ and gain $\epsilon=1/4$. Put mass $140u^3(1-u)^3\,du$ at radii $r=b+0.2u$, $0<u<1$, for $b=1.1$ or $2.1$. The mass is one for either profile. Set
+\[
+ S_{0,b}=2\int e^{-r}r^{-1}\,dM_b,\qquad
+ f_b(r)=1-4\epsilon\alpha S_{0,b}\left(\frac{\sinh r}{r}-1\right).
+\]
+The central clock is unchanged. The radial law under flat volume has $r/(T/2)\sim\mathrm{Beta}(3,2)$ since the time available at radius $r$ is $T-2r$. Integration gives the near-minus-far contrast in C, in units of $V_0$, as
+\[
+ -4\epsilon\alpha(S_{0,1.1}-S_{0,2.1})
+ \left[\frac{12(z\sinh z-2\cosh z+2)}{z^4}-1\right],\qquad z=T/2.
+\]
+\begin{center}
+\begin{tabular}{rrrrrr}
+\toprule
+$T$ & True C & True G & Passive, both & Replayed C & Replayed G\\
+\midrule
+2.0 & $-0.4591\%$ & $0$ & $-0.4601\%$ & $-0.4517\%$ & $-0.0139\%$\\
+1.5 & $-0.2552\%$ & $0$ & $-0.2428\%$ & $-0.2402\%$ & $+0.0191\%$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The \href{https://github.com/andrew-scorchsoft/physics/commit/46642736eca05abc0e81f2e1e593ac0102bcfd42}{frozen protocol} uses $\rho=4\times10^6$, six replicates per duration and shell, a cap of $2\rho V_0$ attempts per run and a tolerance of half the model gap. Passive counts use the known downstream factor $0.81$ alone. Both durations passed without a cap overrun. This tests the selection correction in a synthetic model. It does not test finite-field dynamics, the passive subset construction or experimental reach.
+
+\clearpage
+\section{Scope and related results}
+Braun's dense extension theorem (DOI 10.1088/1361-6382/ae456c) supplies the geometric map in Theorem 1. Our use of the matches completes the missing comparisons and places three observable measures on the same map. \href{https://arxiv.org/abs/2104.14091}{Das, Kennedy and Jewell, §§2--4} give the conditional capture identity. \href{https://arxiv.org/abs/1302.0890}{Kurtz, §§2--3} considers local capture patterns. In our experiment the covariates must themselves be constructed from the two induced orders. \href{https://arxiv.org/abs/1906.00494}{Mukherjee and Chakrabarti, §3.1.1} use common vertices to extend distances in partial graphs.
+
+\href{https://arxiv.org/abs/2610.36695v1}{Madsen, arXiv:2610.36695v1, Definition 2.1 and Theorems 2.4 and 4.9} gives the counting conditions, their Poisson verification and the curvature estimate. We supply a way of meeting those conditions without replacing unseen tips by nearby sampled ones. We rely on the cited preprint for the reconstruction itself.
+
+Theorem 3 is an application of known methods. \href{https://arxiv.org/abs/1407.5770}{Lee, Doucet and {\L}atuszy\'nski, Problem 1 and Algorithm 6} already use reciprocal acceptance. \href{https://arxiv.org/abs/2609.14225}{Deng and Yang, Theorem 2.2} use simulated coins for Poisson thinning. The cost of many equal-gap decisions has close precedents in \href{https://www.ambujtewari.com/research/kalyanakrishnan12pac.pdf}{Kalyanakrishnan et al., Theorem 8} and \href{https://arxiv.org/abs/1702.05186}{Simchowitz, Jamieson and Recht, Proposition 3}. Theorem 4 realises the difficulty with smooth conformal perturbations while leaving all passive records and the central clocks unchanged.
+
+\subsection{Which cost applies?}
+A single volume and the largest local recording failure answer different questions. For example, in a four-dimensional region with volume bounded above and below, a fixed positive joint floor below one, and a Lipschitz log ratio $f=|\log(j/(pq))|$, suppose the matched probability of an $e/4$-near maximiser set is at least $c e^4$ for small $e$. At fixed confidence the accompanying \href{https://github.com/andrew-scorchsoft/physics/blob/5a57bc1ee693550be35eeb1c58ca1852f5c9daef/explorations/shared-geometry/calibration/GATE.md}{calibration analysis} distinguishes these tasks.
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Target, absolute error $e$ & Expected matches & Scheduled attempts\\
+\midrule
+One fixed volume & $O(e^{-2})$ & $O(e^{-2})$\\
+Maximum of $f$ & $O(e^{-4})$ & $O(e^{-6})$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For the maximum, $O(e^{-4})$ random ports reach one near-maximal region with high constant probability. Clip the three frequencies at the floor. Hoeffding's inequality and the Lipschitz constant of the clipped logarithm give exponential error tails. Applying the halving rule of \href{https://jmlr.org/papers/volume7/evendar06a/evendar06a.pdf}{Even-Dar, Mannor and Mansour, §3.2} with target errors proportional to $e(3/4)^i$ at stage $i$ costs $O(e^{-6}\sum_{i\ge0}(i+1)(8/9)^i)$. This estimates a single worst value. It does not locate every bad port. The earlier simultaneous bounds instead specify a different tolerance at each volume.
+
+\subsection{What would move the physics forward?}
+The passive proof uses a common causal diamond with straight coordinate cones. Does its boundary estimate survive caustics? The active proof assumes we can reproduce local recording probabilities, including joint failures. A useful experiment would bound the change in these probabilities between ordinary events and scheduled probes below the fractional signal at the chosen clock duration. Finally, how many probes are needed for curvature alone at a prescribed resolution? The linear lower bound answers a stronger volume question.
+
+The source, spacetime and order remain stipulated. The construction does not generate an order from quantum dynamics, select an outcome, or determine how a spacetime responds to matter.
+\end{document}
