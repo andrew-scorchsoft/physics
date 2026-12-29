@@ -4093,9 +4093,9 @@ weak = "It isn't useful with mass times spacing near 1, where one kernel with th
 id = "R474"
 exploration = "explorations/changing-mass/expanding/REPORT.md"
 status = "numerical"
-claim = "Quiet wave rules that read only the number of points between two events, including Gravity 13's, get a massive wave's phase wrong in an expanding universe. The error is about m c H² τ³, with c = −1/24 in four-dimensional de Sitter space and 1/40 in the radiation era, and more points don't cure it."
+claim = "Gravity 13's two quiet rules for a massive wave have the wrong average in an expanding universe, however dense the web. They read time from the number of points. Once the wave has turned many times, and well before the universe's age, its phase is out by about m c H² τ³, with c = −1/24 in four-dimensional de Sitter space and 1/40 in the radiation era."
 why = "A count measures volume, and in curved spacetime volume and elapsed time drift apart. Webs in two dimensions show the wrong average."
-weak = "The clock bias is known (Gibbons and Solodukhin, hep-th/0703098). Four dimensions is by formula only. One agent, no referee."
+weak = "The clock bias is known (Gibbons and Solodukhin, hep-th/0703098). Four dimensions is by formula only. A counting rule that's told a constant expansion rate can be exact in two dimensions, so this isn't about every counting rule. A referee rederived the numbers and ran new webs in two dimensions."
 
 [[result]]
 id = "R475"

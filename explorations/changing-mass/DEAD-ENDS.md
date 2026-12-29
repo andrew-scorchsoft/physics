@@ -11,7 +11,7 @@
 | **An exact order-only rule in three or more dimensions** | There isn't one, even for one constant mass. Partly KNOWN from Gravity 13 | Exactness in four dimensions |
 | **Rebuilding coordinates from the order** | It works, with errors about the size of the wave, but it assumes a flat web from the start | Nothing. It's a cheap yes, not a law |
 | **Rule X, which needs to know left from right** | Quiet at a mild wall, and it blows up at a strong one. Its order-only version is exact but not quiet | Rule X as a general answer |
-| **Counting points as the clock in an expanding universe** | The phase drifts by about m c H² τ³, however many points there are. KNOWN as a clock bias | Every quiet massive rule that reads only the count, including Gravity 13's, when that drift nears one radian |
+| **Counting points as the clock in an expanding universe** | The phase drifts by about m c H² τ³, however many points there are. KNOWN as a clock bias | Gravity 13's two quiet rules, and the frozen rule built on them, once that drift nears one radian. Not a counting rule that's told the expansion rate: in two dimensions one of those is exact |
 | **Longest chain as the clock, in two dimensions** | It fixes the phase, but its jitter wastes the gain | Two dimensions only. [Four is open](../../DIRECTIONS.md#d209) |
 | **Escaping through quantum fields, spin-1/2 or blurring** | The first two carry the same growth, and blurring only delays it | These as cures for the step-by-step rule |
 | **The pair-creation link between the results** | It shrank to a small lemma, and its infinite total is [D121](../../DIRECTIONS.md#d121) again | Nothing new. Don't log it again |

@@ -2,6 +2,8 @@
 
 *29 December 2026. AI work by one agent. **Nobody has refereed it**, and no specialist has checked it. The kill tests in [KILL.md](KILL.md) were written before any run. Random webs only.*
 
+> **Added 29 December 2026, after [the referee's report](../referee-6/REPORT.md).** The five drift numbers are right. "Any rule for one constant mass that reads only the count fails the same way" is FALSE as written: section 3 below has a counting rule, told a constant H, that's exact in 2D. It's true of Gravity 13's two rules. The phase formula holds only when mτ is well above 5 and Hτ is small. "2D radiation" means a scale factor growing as the square root of time.
+
 ## Verdict
 
 **No. It dies on paper, before the mass even changes.**

@@ -17,7 +17,7 @@ In four dimensions, there's a rule using only causal order and the local mass th
 | **A no-go.** Exactly right for every mass, including flicker finer than the points, forces exponential noise | [R471](../../RESULTS.md), PROVED twice, refereed |
 | **A wall at rest can be crossed** by rebuilding positions, with errors of about the size of the wave. That's a cheap yes (K1) | [R472](../../RESULTS.md), NUMERICAL, two programs |
 | **The frozen rule in four dimensions** passes F1, F2 and F3 for a switch and a drift, and fails for a wall | [R473](../../RESULTS.md), NUMERICAL, two programs. [Test](four-d/REPORT.md), [referee](referee-3/REPORT.md) |
-| **It fails in an expanding universe.** Counting points is a poor clock there. This hits Gravity 13's own quiet kernels too | [R474](../../RESULTS.md), NUMERICAL, not refereed. [Report](expanding/REPORT.md) |
+| **It fails in an expanding universe.** Counting points is a poor clock there. This hits Gravity 13's own quiet kernels too | [R474](../../RESULTS.md), NUMERICAL. [Report](expanding/REPORT.md), [referee](referee-6/REPORT.md) |
 | **Exactly right on every nearly flat web** forces the step-by-step rule, and its noise | [R475](../../RESULTS.md) and [R476](../../RESULTS.md), PROVED, refereed. [Referee](referee-4/REPORT.md) |
 | **A quantum field or a spin-1/2 particle doesn't escape** the step-by-step noise | [R477](../../RESULTS.md), PROVED, not refereed |
 | **A definite web would give away where an atom is** | [R478](../../RESULTS.md), CONDITIONAL. [Breaker's report](breaker/REPORT.md) |
