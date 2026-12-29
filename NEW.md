@@ -199,6 +199,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N249](#n249) | A strict 50-event order distinguishes local conformal flatness in four dimensions | ✅ Proved | 🔎 Full search | In [F11](PAPERS.md#f11) |
 | [N254](#n254) | What one slow propagation scale costs on a connected random wiring | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N256](#n256) | The price of many separate witnesses and the shape of their neighbourhoods | ✅ Proved | 🔎 Full search | In [F13](PAPERS.md#f13) |
+| [N260](#n260) | How well can a finite clock read a signal while keeping a network on time? | ✅ Proved | 🔎 Full search | Worth a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -303,6 +304,7 @@ The strongest case comes first. None of these is ready yet.
 | **Which finite comparisons can occur in an arbitrarily weak vacuum wave?** | [N241](#n241) | A smooth four-dimensional vacuum can have all two-layer orders arbitrarily close to a point with the flat metric jet. An analytic metric has a sharp local polynomial bound. | A specialist check of local vacuum interpolation, the infinite construction and the analytic comparison. Keep the statistical example explicitly separate. |
 | **Small curvature does not bound the VC dimension of fixed-radius balls** | [N246](#n246) | A direct response to the open question at the end of Do et al. §3.5, with a three-dimensional version and one compact four-dimensional metric. | Check for a subsequent solution including the companion paper. Independently review the curvature norms and vanishing margins before formal publication. |
 | **The probability of small balls at one growing radius in connected regular graphs** | [N254](#n254) | Matching leading growth cost with partial coverage and connected lower examples, plus an application to separate records. | Check for a general counting theorem with these hypotheses, review the connected constructions and distinguish the standard purity bound. Commission a fresh read of the complete manuscript before any publication decision. |
+| **One finite reference for two timing tests** | [N260](#n260) | An exact finite optimum and sharp crossover separate phase control from disturbance of neighbouring clocks. | Check the spectral priority with a specialist, identify a concrete restricted analyser and give finite onset examples. Keep universal gravitational claims out. |
 
 ## Details
 
@@ -3619,6 +3621,19 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R540](RESULTS.md#r540)
 - **Working notes:** [explorations/joint-witness-cones/BLIND.md](explorations/joint-witness-cones/BLIND.md)
 
+<a id="n260"></a>
+### N260 · How well can a finite clock read a signal while keeping a network on time?
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Quantum reference and clock-network researchers can optimise one finite preparation across interaction times while controlling disturbance to an external array.
+- **Closest earlier work:** Giovanakis et al. classify the algebra. Bartlett et al. solve the unperturbed phase test. Massar and Spindel use cyclic Harper operators. Berger treats gravitational visibility under a different readout.
+- **What we add:** We found no earlier example of this joint hard-ladder optimum, the constrained finite-interval crossover and exact eventual equality of the two analyser optima. The independent mark factor is standard.
+- **What we searched:** 29 December 2026. SEARCH, FINAL-SEARCH, PRIOR-CHANNEL and REVIEW cover clocks, batteries, Harper operators, channel correction, recent preprints, GitHub and Zenodo. Incomplete index coverage.
+- **Paper:** A focused mathematical paper on the constrained crossover and exact eventual centring, with the gravity assumptions explicit.
+- **The full record:** [R553](RESULTS.md#r553), [R554](RESULTS.md#r554), [R555](RESULTS.md#r555)
+- **Working notes:** [explorations/finite-gravitating-clocks/README.md](explorations/finite-gravitating-clocks/README.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -3687,3 +3702,5 @@ Every result that still stands is either above or here.
 | [R542](RESULTS.md#r542) | A direct product and waiting-time obstruction for this specific noise process. |
 | [R543](RESULTS.md#r543) | A pilot illustrating the coupling and a finite-time application of jump-chain weighting. |
 | [R544](RESULTS.md#r544) | Independent checks of the finite model, without empirical data. |
+| [R556](RESULTS.md#r556) | The unrestricted binary result follows from Picozzi's unitary correction theorem. The product comparison is a useful protocol control. |
+| [R557](RESULTS.md#r557) | A frozen synthetic check of the finite protocol and a standard distinction between independent and copied marks. |

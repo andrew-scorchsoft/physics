@@ -3599,3 +3599,17 @@ spark = "The paired pilot changes finite reach, yet its trigger becomes rare and
 closest = "Jump-chain reweighting and adaptive graph models are covered in final_search.md and priorB.md. Their hypotheses do not supply this resource-limited comparison."
 searched = "29 December 2026. Checked failure-driven updates, adaptive networks, location-dependent repair, local flips, jump chains and conditioned graph costs including indexed arXiv, Zenodo and GitHub results. No matched protocol located."
 notes = "explorations/joint-witness-cones/RESTART.md"
+
+[[direction]]
+id = "D234"
+title = "How much shared phase reference does a collective clock test consume?"
+status = "idea"
+question = "With local energy conservation and a finite shared reference as the only coherent link, what is the minimum excitation cutoff for an unconditional two-site extreme-mode comparison at error δ, returning the reference within trace distance η and preserving specified sealed timing records?"
+why = "A coherent test can reject one deterministic timing law even when separate returns pass. Its relevance depends on whether the observers can afford that preparation and comparison."
+first = "Fix two finite ladders sharing a fixed number of excitations and product local ancillas. Compare invariant local exchanges and classical parity with the unrestricted return. Count aborts as failures and require the returned link to be nearly uncorrelated with the transcript."
+kill = "An existing superselection conversion theorem already gives the optimum with these return and transcript conditions, or the apparent advantage uses an undeclared shared phase or selected successes."
+from = ["R553","R556"]
+spark = "The coherent extreme comparison needs collective preparation but permits local parity readout. Treating the link as free hides the main physical cost."
+closest = "Schuch et al. quant-ph/0404079 on particle conservation and 2307.07758 on network metrology."
+searched = "29 December 2026. REVIEW lists the distributed metrology and reference search. No full reusable-link answer located."
+notes = "explorations/finite-gravitating-clocks/REVIEW.md"

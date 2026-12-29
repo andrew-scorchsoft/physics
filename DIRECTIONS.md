@@ -190,6 +190,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D222 · How many events does the 50-event Weyl test actually need?](#d222) | Next | For the symmetric plane wave in a fixed bounded pre-focus window, what retained count gives 95% power to the five-anchor certificate scan as amplitude tends to zero, uniformly over independent measurable retention above a fixed floor? |
 | Not yet | [D228 · Can a physical receiver bound the delay of a first front?](#d228) | Idea | With finite bandwidth, energy and integration time, can independent calibration of a specified dispersive field and latch give a delay bound small enough for the six-flash gap under the flat null? |
 | Not yet | [D232 · Can the identity of a failed witness steer local rewiring at scale?](#d232) | Next | Can a fixed reversible parallel controller use which independently challenged readers disagree to change the leading graph probability cost, under the same detector law, clean budget and traffic as a split-frame control? |
+| Not yet | [D234 · How much shared phase reference does a collective clock test consume?](#d234) | Idea | With local energy conservation and a finite shared reference as the only coherent link, what is the minimum excitation cutoff for an unconditional two-site extreme-mode comparison at error δ, returning the reference within trace distance η and preserving specified sealed timing records? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -2700,6 +2701,21 @@ Can a fixed reversible parallel controller use which independently challenged re
 - **What we saw:** The paired pilot changes finite reach, yet its trigger becomes rare and its uniform-preserving switch cannot pay the counting cost.
 - **Closest published work:** Jump-chain reweighting and adaptive graph models are covered in final_search.md and priorB.md. Their hypotheses do not supply this resource-limited comparison. Searched: 29 December 2026. Checked failure-driven updates, adaptive networks, location-dependent repair, local flips, jump chains and conditioned graph costs including indexed arXiv, Zenodo and GitHub results. No matched protocol located.
 - **Working notes:** [explorations/joint-witness-cones/RESTART.md](explorations/joint-witness-cones/RESTART.md)
+
+<a id="d234"></a>
+### D234 · How much shared phase reference does a collective clock test consume?
+
+**Not scored yet · Idea**
+
+With local energy conservation and a finite shared reference as the only coherent link, what is the minimum excitation cutoff for an unconditional two-site extreme-mode comparison at error δ, returning the reference within trace distance η and preserving specified sealed timing records?
+
+- **Why it matters:** A coherent test can reject one deterministic timing law even when separate returns pass. Its relevance depends on whether the observers can afford that preparation and comparison.
+- **First step:** Fix two finite ladders sharing a fixed number of excitations and product local ancillas. Compare invariant local exchanges and classical parity with the unrestricted return. Count aborts as failures and require the returned link to be nearly uncorrelated with the transcript.
+- **What would kill it:** An existing superselection conversion theorem already gives the optimum with these return and transcript conditions, or the apparent advantage uses an undeclared shared phase or selected successes.
+- **Grows from:** [R553](RESULTS.md#r553), [R556](RESULTS.md#r556)
+- **What we saw:** The coherent extreme comparison needs collective preparation but permits local parity readout. Treating the link as free hides the main physical cost.
+- **Closest published work:** Schuch et al. quant-ph/0404079 on particle conservation and 2307.07758 on network metrology. Searched: 29 December 2026. REVIEW lists the distributed metrology and reference search. No full reusable-link answer located.
+- **Working notes:** [explorations/finite-gravitating-clocks/REVIEW.md](explorations/finite-gravitating-clocks/REVIEW.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

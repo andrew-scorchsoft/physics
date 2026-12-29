@@ -4718,3 +4718,54 @@ exploration = "explorations/joint-witness-cones/AUDIT.md"
 status = "false"
 claim = "Two swappable propagation probes, matching final seed responses and complete report laws always identify whether microscopic wiring changed."
 why = "Two four-regular blocks differ in triangle count. Their gateway distances and long-radius balls agree. A common gate hides the changed bonds from every public policy. A trusted one-hop bypass detects them."
+
+[[result]]
+id = "R553"
+exploration = "explorations/finite-gravitating-clocks/FRONTIER.md"
+status = "proved"
+checked = "read"
+claim = "For a hard ladder measuring a qubit sign with one repeated relational effect across sectors, the prescribed worst bias under a fixed network disturbance cap is a tridiagonal spectral dual. Adjustable readout admits an exact one-angle semidefinite programme. Independent sealed pure branch records multiply either bias by their joint overlap modulus."
+why = "Extreme-mode return is necessary and exact on symmetric populations within the phase arc. Reflection and positive adjacent coherences attain the prescribed bound. A separate calculation recovered the adjustable programme. Review challenged asymmetric inputs, battery phases and mixed marks."
+weak = "Separate tests on identical preparations, charged external control assumptions, short phase arcs, fixed midpoint and no leaked sector label. General Q0755 remains open."
+
+[[result]]
+id = "R554"
+exploration = "explorations/finite-gravitating-clocks/LADDER.md"
+status = "proved"
+checked = "read"
+claim = "Without the network cap a path with cosine edge weights gives the exact two-setting bias. Across an interval of small shear h, the large-ladder bias deficit crosses from π²/(2M²) to h/4 through a Dirichlet oscillator at fixed hM², with M two above maximum occupation."
+why = "Endpoint averaging and recursively chosen phases agree. A separate reader checked the centring, the boundary interpolation and the large-window cutoff. The Weyl inequality is known."
+weak = "Single-copy product-twirl sign test. Full invariant readout removes the shear cost."
+
+[[result]]
+id = "R555"
+exploration = "explorations/finite-gravitating-clocks/EQUALITY.md"
+status = "proved"
+checked = "read"
+claim = "At bounded scaled shear and scaled network width and tolerance in compact positive ranges, the prescribed and adjustable optima coincide exactly for all sufficiently large finite ladders. The common bias deficit is the constrained Dirichlet energy divided by M² with uniform O(M⁻⁴) error."
+why = "Two routes reached the continuum limit. A uniform spectral gap and positive shift curvature enforce exact finite centring. Separate reviews checked the interpolation rate, transition budget, derivatives and both boundary arguments."
+weak = "No explicit onset. Width and error scale as M⁻². No implication for proximity to collapse."
+
+[[result]]
+id = "R556"
+exploration = "explorations/finite-gravitating-clocks/NETWORK.md"
+status = "proved"
+checked = "read"
+claim = "For the calibrated balanced two-branch array at summed absolute phase difference at most π, product Ramsey rejection is one minus the product of squared quarter-angle cosines. The optimal deterministic half-diamond error is the squared sine of one quarter the sum of absolute differences."
+why = "Balanced inputs maximise product rejection. A coherent superposition of extreme strings witnesses the unrestricted optimum. A reader checked both minimax steps, the source retention test and local parity implementation."
+weak = "One conserved source and a restricted product test. A shared random classical phase law fits the discarded-source channel exactly."
+
+[[result]]
+id = "R557"
+exploration = "explorations/finite-gravitating-clocks/TESTS.md"
+status = "numerical"
+claim = "P45 matched all 86 numerical checks and 12 exact symbolic biases. Independent records left 36% contrast while copies left 60% at the same 10% marginal error."
+why = "A separate implementation evolved and traced the joint state, then checked exact projection amplitudes. The balanced return costs were 1/8 and 1/4."
+weak = "Synthetic phase gates only."
+
+[[result]]
+id = "R558"
+exploration = "explorations/finite-gravitating-clocks/REVIEW.md"
+status = "false"
+claim = "Arbitrarily small worst rejection in the product Ramsey test guarantees small error against one deterministic timing law for coherent network probes uniformly in network size."
+why = "With m equal phase differences π/m the product rejection tends to zero but the best deterministic unitary stays at half-diamond distance 1/2."

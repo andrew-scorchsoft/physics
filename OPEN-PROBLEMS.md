@@ -237,6 +237,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D227 · Can a reversible local update approach the cost of slow reach?](DIRECTIONS.md#d227) 🌱 Ours | Not linked to one yet |
 | [D228 · Can a physical receiver bound the delay of a first front?](DIRECTIONS.md#d228) 🌱 Ours | Not linked to one yet |
 | [D232 · Can the identity of a failed witness steer local rewiring at scale?](DIRECTIONS.md#d232) 🌱 Ours | Not linked to one yet |
+| [D234 · How much shared phase reference does a collective clock test consume?](DIRECTIONS.md#d234) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

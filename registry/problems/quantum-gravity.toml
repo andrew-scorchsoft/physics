@@ -1471,7 +1471,9 @@ score_note = "Deep formal obstruction with no finite first calculation, though s
 
 [[problem]]
 id = "Q0755"
-status = "active"
+status = "done"
+outcome = "Partial answer. A finite ladder has an exact timing and disturbance trade-off, including the cost of independent retained marks. A size limit alone supplies neither that spectrum nor the measurement algebra. [Derivation and limits](../../finite-gravitating-clocks/README.md)"
+verdict = "Conditional finite protocol solved. The general gravity-limited information problem remains open."
 title = "How much can an observer learn before their clock collapses into a black hole?"
 question = "A better clock or ruler needs more energy, but too much energy in a small space makes a black hole. So gravity limits how good a quantum observer's reference frame can be. What information does that put out of reach?"
 quote = "Studying the information accessible relative to QRFs whose resources are bounded by gravity is an important direction for future work."
@@ -1483,8 +1485,8 @@ settled_by = "A formula for the most information available in a region of given 
 also = []
 state = "open"
 state_note = "Searched for information limits set by gravity on a frame. 2612.31257 gives a rough bound on clock size, and 2607.12032 links finite frames to uncertain probabilities. No general formula found."
-looked = "2026-12-26"
-latest = ["2612.31257", "2607.12032", "2612.29554"]
+looked = "2026-12-29"
+latest = ["2612.31257", "2607.12032", "2612.29554", "2612.16548"]
 scores = [3, 3, 3, 1, 4, 3, 3]
 scorers = 1
 score_note = "First calculation: combine known frame-size limits with a black hole bound. Easy estimates, unclear exact statement."
