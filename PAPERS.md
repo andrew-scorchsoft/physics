@@ -1087,3 +1087,20 @@ How much vibration energy can stay in discrete modes of a body and its fields wh
 - **AI used:** OpenAI Codex
   - OpenAI Codex: prior-art searches, elastic model, spectral proofs, two solvers, hostile checks, astronomical budgets and manuscript. Andrew Ward posed the production question and specified a closed budget and retention test.
 - **Checks so far:** Independent high-band and resonance derivations, separate checks of the mixture limit, preparation law and complete manuscript, two line solvers and finite-box diagnostics. No external specialist review.
+
+<a id="g44"></a>
+## G44 · From a prescribed layer to a signed signal
+
+🟢 Current · 2026-12-29 · [PDF](explorations/kaneko-tube/paper.pdf) · [Source and files](explorations/kaneko-tube)
+
+Can an initially falling signed median recover in Kaneko’s retarded experiment?
+
+**Verdict:** A certified early decrease, conditional terminal growth and a lower bound on return to fixed amplitude. The midpoint volume control has its own growing modes. The finite-noise onset is unresolved.
+
+- **Builds on:** [G13](PAPERS.md#g13), [G21](PAPERS.md#g21)
+- **Results:** [R619](RESULTS.md#r619), [R620](RESULTS.md#r620), [R621](RESULTS.md#r621), [R622](RESULTS.md#r622), [R623](RESULTS.md#r623), [R626](RESULTS.md#r626), [R627](RESULTS.md#r627), [R628](RESULTS.md#r628)
+- **What it leaves open:** Find the finite-window signed law and the scale of first recovery (D256).
+- **Questions it raised:** [D256](DIRECTIONS.md#d256)
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: research design, derivations, interval certificates, simulations, prior-art comparison, writing and internal checks. Andrew Ward specified the experiment and research questions.
+- **Checks so far:** Independent reduction, interval and dense checks, separate mathematical reviews. No specialist validation. Conditional on stated point estimates.
