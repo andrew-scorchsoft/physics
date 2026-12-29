@@ -72,6 +72,7 @@ flowchart TD
     F09["F09<br/>Incomplete causal orders"]
     F10["F10<br/>Shared storage and decoding"]
     F11["F11<br/>Local conformal flatness from 50 events"]
+    F14["F14<br/>The finite cost of modular dilation"]
   end
   ORIGINAL["2024 experiment"]
   ORIGINAL --> DS09
@@ -428,6 +429,8 @@ Red outline: failed. Dashed outline: superseded.
 | [R532](RESULTS.md#r532) The six-source test survives arbitrary early closures that preserve complete arrival prefixes. Allowing one internal omission per receiver suffices to reproduce all 56 target rows in flat space with a stationary triangular prism, one deadline and one angular blind spot per receiver. | None | [D228](DIRECTIONS.md#d228) |
 | [R533](RESULTS.md#r533) For six common flashes, a listener for each subset of sizes two to five receiving all members strictly before all others rules out an inherited flat four-dimensional front model. Any flat fit needs within-listener residual spread at least the minimum observed cut gap. The universal bound is sharp. | None | [D228](DIRECTIONS.md#d228) |
 | [R534](RESULTS.md#r534) A non-conformally-flat ultrastatic spacetime and a flat lab with one scalar refractive index have identical laws for every finite adaptive stationary-clock and ray experiment with the stated matched local instruments. A second carrier coupled to the background separates the pair. | None | [D228](DIRECTIONS.md#d228) |
+| [R546](RESULTS.md#r546) For a calibrated energy E, translation window A, boost window S, AE and S at least one and small vector error ε, put F=AE exp(S)/ε. The optimal joint dimension is of order SF and boost bandwidth of order F. | None | [D233](DIRECTIONS.md#d233) |
+| [R549](RESULTS.md#r549) In the accessible near-inclusion setting the optimal matrix side length is of order SF for algebra error at most ε/160, even without any translation cap. | None | [D233](DIRECTIONS.md#d233) |
 
 ## The thread running through it
 

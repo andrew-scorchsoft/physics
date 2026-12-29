@@ -236,6 +236,8 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D222 · How many events does the 50-event Weyl test actually need?](DIRECTIONS.md#d222) 🌱 Ours | Not linked to one yet |
 | [D227 · Can a reversible local update approach the cost of slow reach?](DIRECTIONS.md#d227) 🌱 Ours | Not linked to one yet |
 | [D228 · Can a physical receiver bound the delay of a first front?](DIRECTIONS.md#d228) 🌱 Ours | Not linked to one yet |
+| [D231 · Can a local finite simulator keep a nontrivial interval as the modular error shrinks?](DIRECTIONS.md#d231) 🌱 Ours | Not linked to one yet |
+| [D233 · How much does a finite energy width reduce the cost of a boost?](DIRECTIONS.md#d233) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

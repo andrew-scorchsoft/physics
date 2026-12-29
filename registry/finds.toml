@@ -3799,3 +3799,39 @@ why = "Known optical-metric degeneracy plus conditional coupling. A control agai
 [[skip]]
 result = "R535"
 why = "Frozen synthetic verification of the arrival construction. No independent observation."
+
+[[find]]
+id = "N258"
+title = "How the last part of a boost sets the cost of the whole clock"
+size = "useful"
+results = ["R546","R547"]
+use = "Quantum simulator designers can separate a programmed boost from a state-derived motion and price the rare levels in a proposed finite regulator."
+closest = "Guido and Longo on exact dilation, Yang et al. on stopwatch dimension, Bužek et al. on sine clocks, Lim and Kim on implementing modular flow."
+ours = "We found no earlier example of the matching continuous-window bounds for a resolved translation probe together with the matrix construction and copy-only obstruction."
+search = "full"
+searched = "29 December 2026. PRIOR and FINAL-SEARCH cover affine relations, finite clocks, energy estimation, approximate representations and state access. Some recent records could not be opened."
+paper = "F14"
+paper_note = "Sections 1–4 and 7 derive the costs. No general continuum reconstruction."
+notes = "explorations/finite-modular-dilation/MODULAR.md"
+
+[[find]]
+id = "N259"
+title = "When an accessible modular clock needs twice the translation range"
+size = "useful"
+results = ["R548","R549"]
+use = "A finite implementation can be tested against an energy cap and a matrix-size requirement before an apparent inclusion is interpreted geometrically."
+closest = "Christensen corrects near inclusions, Borchers–Arveson treats exact positive implementers, and modular overhead bounds price local preparations."
+ours = "We found no earlier example of the asymptotically sharp factor two under the stated one-sided preparation and reflection conditions, or the matching matrix-size bound without a cap."
+search = "full"
+searched = "29 December 2026. FINAL-SEARCH includes a fresh check after the stronger proof, covering algebras, perturbation, semicausal unitaries, modular clocks and finite-N approximations."
+paper = "F14"
+paper_note = "Sections 5–6. The attaining construction nearly preserves the algebra in both directions."
+notes = "explorations/finite-modular-dilation/LEFT.md"
+
+[[skip]]
+result = "R550"
+why = "Short fixed-observable consequence of established algebra projection and averaged commutator identities. Included as a practical control."
+
+[[skip]]
+result = "R551"
+why = "Two numerical checks of a designed construction, not an independent empirical signal."

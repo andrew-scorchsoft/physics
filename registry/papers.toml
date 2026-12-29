@@ -926,3 +926,20 @@ ai = "OpenAI Codex"
 ai_work = ["OpenAI Codex: literature searches, proofs, independent constructions, code, numerical checks, manuscript, figure and final readings"]
 read = "final"
 checks = "Separate readers checked the five-anchor proof and the one-sided construction. A fresh reader checked all eight sources and reread the revised paper. The original derivative failure and corrected numerical checks are reproducible. See explorations/histories-select-geometry/PAPER-CHECK.md. No external specialist review."
+
+[[paper]]
+id = "F14"
+title = "The finite cost of modular dilation"
+date = "2026-12-29"
+line = "foundations"
+status = "current"
+folder = "explorations/finite-modular-dilation"
+pdf = "finite-modular-dilation.pdf"
+summary = "How large must a quantum device be to make a boost rescale translations on one calibrated probe?"
+verdict = "The finest resolution costs memory across the entire boost interval. With reflection, an invariant vector, near inclusion and one easily prepared probe, the minimum translation cap approaches twice the final target. Almost equal algebras attain the rate without giving a spacetime interval."
+leaves_open = "Can local interactions preserve a visible interval on accessible states (D231)? What if the probe has a finite width or the algebra error is much larger than the phase error (D233)?"
+builds_on = []
+ai = "OpenAI Codex"
+ai_work = ["OpenAI Codex: source searches, independent mathematical derivations, construction, hostile proof reviews, two blind numerical implementations, manuscript, figure and final reading. Andrew Ward asked the inverse question and directed the programme."]
+read = "final"
+checks = "Independent clock solution and check of corrected constants. Separate readers examined standard form, the cap, removal of the cap, full manuscript, references and revised text. See explorations/finite-modular-dilation/RESTART.md. No external specialist review."

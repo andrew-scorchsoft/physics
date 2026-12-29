@@ -3559,16 +3559,24 @@ notes = "explorations/records-complexity-spacetime-synthesis/RESTART.md"
 [[direction]]
 id = "D230"
 title = "What does a finite test of modular dilation cost?"
-status = "active"
+status = "done"
+importance = 3
+tractable = 4
+checkable = 5
+data = 1
+novel = 3
+fit = 4
+outcome = "F14, R546–552 and P44. Matched dimension, translation cap and conditioning bounds. Two independent numerical checks. A test on both species still admits unequal propagation."
+verdict = "A quantitative limit for a calibrated finite simulator. No proper interval, common geometry or gravity law follows."
 question = "Which resources does a finite quantum system need to pass a calibrated boost and positive translation test on fixed inputs, and what geometry could that certify?"
 why = "A bottom-up model needs a falsifiable relativistic target that distinguishes a code from a whole observable algebra."
 first = "Audit modular reconstruction and finite approximations. Try spectral obstructions and hidden implementations before testing a construction."
 kill = "Existing approximation theory settles the resource trade-off, or a free phase, suppressed input or relabelled generator explains the pass."
-from = ["Q0011","D116","D213"]
+from = ["D116","D213"]
 spark = "Andrew proposed working backwards from the continuum signature, separately from the investigation of records and reach."
 closest = "Half-sided modular inclusions and geometric modular action. See the search in the linked exploration."
-searched = "29 December 2026. Initial repository and source check. Independent priority review under way."
-notes = "explorations/finite-modular-dilation/START.md"
+searched = "29 December 2026. See PRIOR and FINAL-SEARCH for independent initial and claim-specific searches."
+notes = "explorations/finite-modular-dilation/README.md"
 
 [[direction]]
 id = "D231"
@@ -3583,3 +3591,17 @@ spark = "The constructed clock passes arbitrarily accurate algebra tests in both
 closest = "Christensen near inclusions, Zanardi and Lewis on algebra leakage, local Gibbs learning and lattice modular models. See FINAL-SEARCH."
 searched = "29 December 2026. Two sweeps including finite-N inclusions, clocks, locality, quantum state learning and relative commutants. No matching result located."
 notes = "explorations/finite-modular-dilation/NEAR.md"
+
+[[direction]]
+id = "D233"
+title = "How much does a finite energy width reduce the cost of a boost?"
+status = "idea"
+question = "At fixed initial signal scale, how does the minimum accessible matrix size depend on probe energy spread and the relative tolerances of the phase and near-inclusion tests?"
+why = "A continuum field may not supply the normalisable eigenvector used for the finite clock. A broad probe can wash out the very phase that drives the lower bound."
+first = "Fix a measured spectral band and lower bound on the weight surviving coherent filtering. Charge the preparation and compare the entire controlled translation on that packet. Vary the near-inclusion time interval separately."
+kill = "A prior estimation theorem already gives the matching two-resource law, or energy filtering necessarily makes the tested component inaccessible at the quoted budget."
+from = ["D230","R546","R549"]
+spark = "The scalar replacement loses up to A exp(S) times the rms energy error. The uncapped row count uses near-inclusion error at most one part in 160 of the phase tolerance."
+closest = "Yang et al. bound clock memory, while the present proofs transport the terminal resolution of a sharp reference and use a fixed right marginal."
+searched = "29 December 2026. PRIOR and FINAL-SEARCH include quantum clocks, nonlinear readout, near inclusions and the stronger cap-free estimate. No complete trade-off located."
+notes = "explorations/finite-modular-dilation/RESTART.md"

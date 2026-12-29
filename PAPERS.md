@@ -897,3 +897,18 @@ Can a finite pattern of causal relations detect failure of local conformal flatn
 - **AI used:** OpenAI Codex
   - OpenAI Codex: literature searches, proofs, independent constructions, code, numerical checks, manuscript, figure and final readings
 - **Checks so far:** Separate readers checked the five-anchor proof and the one-sided construction. A fresh reader checked all eight sources and reread the revised paper. The original derivative failure and corrected numerical checks are reproducible. See explorations/histories-select-geometry/PAPER-CHECK.md. No external specialist review.
+
+<a id="f14"></a>
+## F14 · The finite cost of modular dilation
+
+🟢 Current · 2026-12-29 · [PDF](explorations/finite-modular-dilation/finite-modular-dilation.pdf) · [Source and files](explorations/finite-modular-dilation)
+
+How large must a quantum device be to make a boost rescale translations on one calibrated probe?
+
+**Verdict:** The finest resolution costs memory across the entire boost interval. With reflection, an invariant vector, near inclusion and one easily prepared probe, the minimum translation cap approaches twice the final target. Almost equal algebras attain the rate without giving a spacetime interval.
+
+- **Results:** [R546](RESULTS.md#r546), [R547](RESULTS.md#r547), [R548](RESULTS.md#r548), [R549](RESULTS.md#r549)
+- **What it leaves open:** Can local interactions preserve a visible interval on accessible states (D231)? What if the probe has a finite width or the algebra error is much larger than the phase error (D233)?
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: source searches, independent mathematical derivations, construction, hostile proof reviews, two blind numerical implementations, manuscript, figure and final reading. Andrew Ward asked the inverse question and directed the programme.
+- **Checks so far:** Independent clock solution and check of corrected constants. Separate readers examined standard form, the cap, removal of the cap, full manuscript, references and revised text. See explorations/finite-modular-dilation/RESTART.md. No external specialist review.

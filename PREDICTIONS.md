@@ -41,6 +41,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P36](#p36) | Two resets that agree on classical-input spectator fringes can have different coherent errors | ✅ Came true | R486, R509 |
 | [P38](#p38) | Correcting the transverse shift restores the full derivative and predicts a fresh pentagon and two wave profiles | ✅ Came true | P37 |
 | [P42](#p42) | Six flashes give forbidden arrival rankings in a static product and a vacuum wave | ✅ Came true | R515 |
+| [P44](#p44) | A small change of state destroys an accurate finite modular clock | ✅ Came true | R285 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P37](#p37) | One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave | ❌ Wrong | R513 |
@@ -559,3 +560,16 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** Any wrong sign, missing guard margin, unbracketed wave root, precision disagreement or failed control.
 - **Who else would predict it:** A flat refracting medium can also give the static rankings. These simulations could check the geometry and readout, without certifying the physical origin of the cone.
 - **What happened (2026-12-29):** Frozen at 2b07fff5. All 336 timings and 56 rankings per family passed with guard margins at both precisions. Each bare flat control lost 48 rankings. The static optical twin preserved all of them. See TESTS.md. Synthetic only.
+
+<a id="p44"></a>
+### P44 · A small change of state destroys an accurate finite modular clock
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** On all five fixed sizes the scaled peak lies between 0.1 and 3π/2 plus tolerance and the peak falls within each family. An exp(−16) mixture takes it above 0.7 in unscaled units. See FREEZE for all controls.
+- **Why:** Reversing the question behind R285, a finite clock can track an exponential through a broad log spectrum. The mixture hides most of this spectrum.
+- **Follows from:** [R285](RESULTS.md#r285)
+- **Where to look:** explorations/finite-modular-dilation/FREEZE.md and MENU.md. Designed finite matrices, two held-out sizes.
+- **We'd be wrong if:** Any bound, control, monotonicity or independent implementation tolerance fails.
+- **Who else would predict it:** An externally programmed boost can keep working after changing the state. This tests the boost computed from the reference.
+- **What happened (2026-12-29):** Frozen as P43 at 80ad03d0 and renumbered to avoid the earlier D229 reservation. Five cases passed, including both held-out sizes. Scaled peaks 0.9716 to 0.9969 (outward rounded). The mixture gave peaks above 1.29. Independent reports agreed within 1.1e−13. Synthetic only.
