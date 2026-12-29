@@ -1,0 +1,13 @@
+eps(Hartree)   <eps s|r^2|1s>   <eps d|r^2|1s>   (second method)
+   0.001        -4.310585         8.646943     4.31100 8.64997
+    0.05        -3.465085         7.818286     3.46495 7.81817
+     0.5       -0.8322958          2.63195     0.83230 2.63195
+     2.0      -0.08649758        0.3189873     0.08650 0.31899
+    10.0      -0.00217405        0.0085395     0.00217 0.00854
+signs on eps=1e-3..30 (s then d): [-1, -1, -1, -1, -1, -1, -1, -1, -1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+3d->1s by graviton emission: 5.705e-40 per s
+ionisation of 1s, one graviton in every mode up to 20.4 eV: 5.3e-38 per s
+ionisation of 1s, one graviton in every mode up to 27.2 eV: 1.4e-37 per s
+ionisation of 1s, one graviton in every mode up to 40.8 eV: 3.5e-37 per s
+ionisation of 1s, one graviton in every mode up to 68.0 eV: 8.6e-37 per s
+ionisation of 1s, one graviton in every mode up to 122.5 eV: 2.0e-36 per s

@@ -1,0 +1,58 @@
+== reading_b.py
+Part 1: qubits, V'=Z1+Z2 against V=cos(t)(Z1+Z2)+i sin(t) Z1 Z2
+  t=0.3: largest one-species mismatch 1.8e-15, two-species mismatch 5.81, H=[0.282 0.282 0.   ]
+  t=0.8: largest one-species mismatch 1.0e-15, two-species mismatch 35.20, H=[0.5 0.5 0. ]
+  t=1.2: largest one-species mismatch 9.9e-16, two-species mismatch 24.87, H=[0.338 0.338 0.   ]
+Part 2: several kicks V_a = w_a T1 + x_a T2 + y_a T1T2. Same one-species noise needs
+  sum_a |w_a + y_a t|^2 = 1 at every eigenvalue t of T2. Largest |y|^2 allowed:
+  2 levels: solutions beyond (1,0,0) form a space of dimension 1 -> joint kicks possible
+  3 levels: solutions beyond (1,0,0) form a space of dimension 0 -> y=0
+  5 levels: solutions beyond (1,0,0) form a space of dimension 0 -> y=0
+Part 3: cross noise. V=(sum over labels) w T1 + x T2, w,x isometries, T1=a, T2=b (cold modes)
+  m recovered from the two one-species laws: True
+  mismatch at (m,h)=(1,0): 0.0e+00; (0.9,0): 1.27; (0.9,0.05i): 2.54; (0.9,-0.05i): 2.31
+== dark_kicks.py
+Law J
+  dark: vacuum 0e+00, any one particle of 1 0e+00, of 2 0e+00, superposed with vacuum 0e+00
+  one of each: change 0.25; two of species 2: change 0.00
+  with two of species 2 there: d<N1>=0.000 (s^2=0.250), d<N2>=0.0e+00, average push on 1 0.0e+00
+Law H
+  dark: vacuum 0e+00, any one particle of 1 0e+00, of 2 0e+00, superposed with vacuum 0e+00
+  one of each: change 0.00; two of species 2: change 0.22
+  with two of species 2 there: d<N1>=0.250 (s^2=0.250), d<N2>=6.2e-17, average push on 1 5.2e-17
+Entangling at first order: least eigenvalue of the partly transposed change, on the input's null space
+  law J: worst over 60 random product inputs -0.0622
+  law H: worst over 60 random product inputs -0.0000
+== scatter_law.py
+Part 1. total chance per unit lambda for one particle of each species
+  boost rapidity 0: direct sum over space-time 0.00157, momentum-space formula 0.00157
+  boost rapidity 0.5: direct sum over space-time 0.00157, momentum-space formula 0.00157
+  boost rapidity 1.0: direct sum over space-time 0.00157, momentum-space formula 0.00157
+Part 2. mean energy given to the particle of species 1 per unit lambda: 0.0004 (mean energy per event 0.270)
+Part 3. slow matter on a ring of 9 sites, V_x = g(x1-x) g(x2-x)
+  entangling: least eigenvalue of the partly transposed change over 200 product inputs -0.1029 (below 0 means it entangles)
+  d<x-density> 0.0e+00, d<p> 3.7e-17, d<p^2> 0.3911
+== cone_swap.py
+Distance from i*f to the real span of the cone's data at depth T (1 = no help at all)
+ gap      T=20       T=40       T=80       T=160      T=300      
+ 1.00  2.90e-01   1.06e-04   5.78e-13   1.38e-14   2.36e-14   
+ 0.50  8.95e-01   3.72e-01   2.03e-02   5.51e-06   6.35e-12   
+ 0.25  9.37e-01   8.56e-01   4.66e-01   1.72e-01   1.48e-02   
+ 0.00  1.00e+00   1.00e+00   1.00e+00   1.00e+00   1.00e+00   
+
+Full three-shear swap: quanta made from the vacuum (0 = exactly dark)
+  gap 1.00  depths 8,20,120: total 9.06e-02, left in the memory (false clicks) 2.62e-02
+  gap 1.00  depths 8,30,180: total 8.68e-05, left in the memory (false clicks) 2.17e-05
+  gap 1.00  depths 8,40,240: total 1.12e-08, left in the memory (false clicks) 2.80e-09
+  gap 1.00  depths 8,60,400: total -1.14e-13, left in the memory (false clicks) -5.55e-17
+  gap 1.00  depths 8,90,600: total -1.14e-13, left in the memory (false clicks) 3.33e-16
+  gap 0.00  depths 8,20,120: total 5.01e-01, left in the memory (false clicks) 2.50e-01
+  gap 0.00  depths 8,40,240: total 5.00e-01, left in the memory (false clicks) 2.50e-01
+  gap 0.00  depths 8,90,600: total 5.00e-01, left in the memory (false clicks) 2.50e-01
+
+Somebody acts (M, a squeeze at one place) in the middle of the middle shear; someone else (N) reads the field
+  M at (-40,10), N at (-39, 14): <phi^2> 0.557925 -> 0.557925, change -1.1e-16  (spacelike)
+  M at (-40,10), N at (-37, 16): <phi^2> 0.553882 -> 0.553882, change +0.0e+00  (spacelike)
+  M at (-40,10), N at (-37, 3): <phi^2> 0.546442 -> 0.546442, change +0.0e+00  (spacelike)
+  M at (-40,10), N at (-36, 11): <phi^2> 0.603217 -> 0.700515, change +9.7e-02  (in M's future)
+  M at (-40,10), N at (5, 9): <phi^2> 0.542625 -> 0.544518, change +1.9e-03  (in M's future)

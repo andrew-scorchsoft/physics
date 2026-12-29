@@ -1,0 +1,4 @@
+tau=5 order-only averaged rule: mean -0.0777(0.0029), K2 0.03305(0.00096); unaveraged K_m0 K2 0.03997; n=4000 x 2 x 60
+tau=10 order-only averaged rule: mean -0.0242(0.0023), K2 0.007827(0.00047); unaveraged K_m0 K2 0.03491; n=1500 x 2 x 100
+tau=15 order-only averaged rule: mean -0.0099(0.0027), K2 0.005638(0.0005); unaveraged K_m0 K2 0.0707; n=800 x 2 x 200
+tau=20 order-only averaged rule: mean -0.0155(0.0027), K2 0.002256(0.00031); unaveraged K_m0 K2 0.1507; n=300 x 2 x 300

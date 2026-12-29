@@ -1,0 +1,4 @@
+max error of w (noise AND joint kicks) rebuilt from F: 1.1562971189995088e-06
+|L from F only - L from vacuum field| / |L| = 1.5508814320938637e-05
+eps 0.01 |exact-L|/|L| with <h_i h_j> = 0.027329076169792705  rebuilt from F: 0.027315000873074712
+eps 0.003 |exact-L|/|L| with <h_i h_j> = 0.0024381659473375395  rebuilt from F: 0.002424437371699301

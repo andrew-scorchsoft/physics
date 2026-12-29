@@ -1,0 +1,8 @@
+K_e null step 1|2: tau 5 target 0.09165 mean 0.09204+-0.00071 EK2 0.02847
+K_e null step 1|2: tau 10 target 0.05021 mean 0.05133+-0.00073 EK2 0.01333
+K_e null step 1|2: tau 20 target 0.01144 mean 0.01045+-0.00087 EK2 0.006172
+K_e null step 1|2: tau 40 target -0.02697 mean -0.02761+-0.00114 EK2 0.003341
+K_e null step 1|2: tau 80 target -0.03953 mean -0.03804+-0.00151 EK2 0.002128
+K_e null step 1|2: tau 160 target 0.02631 mean 0.02402+-0.00244 EK2 0.0009327
+mu=1+0 cos 2t: max|G| in tau windows [(20, 0.125), (40, 0.0703), (60, 0.0558), (80, 0.0471), (100, 0.0416)] Mathieu rate A/4m = 0.0
+mu=1+0.5 cos 2t: max|G| in tau windows [(20, 0.695), (40, 9.17), (60, 87.9), (80, 851.0), (100, 12200.0)] Mathieu rate A/4m = 0.125

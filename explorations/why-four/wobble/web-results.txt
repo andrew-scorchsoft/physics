@@ -1,0 +1,38 @@
+D=2 R=5 V=50 A=2 runs=2000 | chain mean 11.20 sd 1.633(0.028)  sd(A)=0.000 | maximal mean 4.54 mean/A 2.272 sd 1.687(0.028) sd/sqrt(mean) 0.791 sd(A)=0.742 | gap mean*D*V/R 1.035 | action mean 0.75(0.99) mean/A 0.377 sd 44.2(0.8)
+D=2 R=10 V=200 A=2 runs=2000 | chain mean 24.49 sd 2.147(0.036)  sd(A)=0.000 | maximal mean 5.88 mean/A 2.939 sd 2.075(0.033) sd/sqrt(mean) 0.856 sd(A)=0.706 | gap mean*D*V/R 1.013 | action mean -1.59(2.68) mean/A -0.796 sd 120.0(2.0)
+D=2 R=20 V=800 A=2 runs=2000 | chain mean 51.62 sd 2.692(0.041)  sd(A)=0.000 | maximal mean 7.30 mean/A 3.651 sd 2.305(0.038) sd/sqrt(mean) 0.853 sd(A)=0.631 | gap mean*D*V/R 1.010 | action mean 14.48(6.50) mean/A 7.242 sd 290.8(4.6)
+D=2 R=40 V=3200 A=2 runs=2000 | chain mean 106.80 sd 3.392(0.052)  sd(A)=0.000 | maximal mean 8.69 mean/A 4.346 sd 2.601(0.043) sd/sqrt(mean) 0.882 sd(A)=0.599 | gap mean*D*V/R 0.965 | action mean -8.26(15.25) mean/A -4.129 sd 682.1(10.7)
+D=2 R=70 V=9800 A=2 runs=600 | chain mean 190.08 sd 4.093(0.122)  sd(A)=0.000 | maximal mean 9.89 mean/A 4.946 sd 2.822(0.087) sd/sqrt(mean) 0.897 sd(A)=0.571 | gap mean*D*V/R 0.961
+   D=2 chain sd: power of R, all sizes 0.35+-0.01; largest three 0.33+-0.02
+   D=2 maximal mean: power of R, all sizes 0.30+-0.00; largest three 0.25+-0.01
+   D=2 maximal sd: power of R, all sizes 0.20+-0.01; largest three 0.17+-0.02
+   D=2 action sd: power of R, all sizes 1.31+-0.01; largest three 1.25+-0.02
+D=3 R=3 V=57 A=18.85 runs=2000 | chain mean 5.99 sd 0.918(0.015)  sd(A)=2.890 | maximal mean 13.74 mean/A 0.729 sd 4.060(0.070) sd/sqrt(mean) 1.095 sd(A)=5.568 | gap mean*D*V/R 0.967 | action mean 12.99(0.90) mean/A 0.689 sd 40.3(0.7)
+D=3 R=4 V=134 A=25.13 runs=2000 | chain mean 8.62 sd 1.017(0.020)  sd(A)=2.964 | maximal mean 20.38 mean/A 0.811 sd 5.399(0.086) sd/sqrt(mean) 1.196 sd(A)=6.658 | gap mean*D*V/R 0.994 | action mean 17.19(2.06) mean/A 0.684 sd 91.9(1.6)
+D=3 R=6 V=452 A=37.7 runs=2000 | chain mean 13.95 sd 1.110(0.018)  sd(A)=3.001 | maximal mean 34.37 mean/A 0.912 sd 7.572(0.117) sd/sqrt(mean) 1.292 sd(A)=8.306 | gap mean*D*V/R 0.987 | action mean 34.12(5.72) mean/A 0.905 sd 255.8(4.0)
+D=3 R=8 V=1072 A=50.27 runs=2000 | chain mean 19.39 sd 1.224(0.020)  sd(A)=3.174 | maximal mean 47.38 mean/A 0.943 sd 9.433(0.151) sd/sqrt(mean) 1.370 sd(A)=10.007 | gap mean*D*V/R 1.011 | action mean 56.80(11.29) mean/A 1.130 sd 504.9(7.8)
+D=3 R=11 V=2788 A=69.12 runs=2000 | chain mean 27.66 sd 1.261(0.020)  sd(A)=3.151 | maximal mean 68.27 mean/A 0.988 sd 11.678(0.196) sd/sqrt(mean) 1.413 sd(A)=11.822 | gap mean*D*V/R 0.982
+D=3 R=14 V=5747 A=87.96 runs=2000 | chain mean 35.92 sd 1.402(0.023)  sd(A)=3.433 | maximal mean 89.81 mean/A 1.021 sd 13.041(0.220) sd/sqrt(mean) 1.376 sd(A)=12.773 | gap mean*D*V/R 1.023
+D=3 R=20 V=16755 A=125.7 runs=300 | chain mean 52.79 sd 1.541(0.062)  sd(A)=3.669 | maximal mean 130.19 mean/A 1.036 sd 14.057(0.622) sd/sqrt(mean) 1.232 sd(A)=13.569 | gap mean*D*V/R 1.053
+   D=3 chain sd: power of R, all sizes 0.26+-0.01; largest three 0.37+-0.06
+   D=3 maximal mean: power of R, all sizes 1.18+-0.00; largest three 1.09+-0.01
+   D=3 maximal sd: power of R, all sizes 0.74+-0.01; largest three 0.36+-0.07
+   D=3 action sd: power of R, all sizes 2.56+-0.02; largest three 2.46+-0.03
+D=4 R=2 V=34 A=50.27 runs=2000 | chain mean 3.27 sd 0.636(0.011)  sd(A)=19.520 | maximal mean 18.11 mean/A 0.360 sd 4.517(0.070) sd/sqrt(mean) 1.061 sd(A)=12.534 | gap mean*D*V/R 1.026 | action mean 18.94(0.85) mean/A 0.377 sd 37.9(1.0)
+D=4 R=3 V=170 A=113.1 runs=2000 | chain mean 5.71 sd 0.710(0.011)  sd(A)=28.154 | maximal mean 52.34 mean/A 0.463 sd 9.580(0.158) sd/sqrt(mean) 1.324 sd(A)=20.700 | gap mean*D*V/R 1.017 | action mean 44.12(5.80) mean/A 0.390 sd 259.6(4.4)
+D=4 R=4 V=536 A=201.1 runs=2000 | chain mean 8.25 sd 0.775(0.014)  sd(A)=37.767 | maximal mean 102.56 mean/A 0.510 sd 15.871(0.277) sd/sqrt(mean) 1.567 sd(A)=31.114 | gap mean*D*V/R 1.019 | action mean 108.54(18.15) mean/A 0.540 sd 811.9(12.5)
+D=4 R=5 V=1309 A=314.2 runs=2000 | chain mean 10.82 sd 0.767(0.013)  sd(A)=44.534 | maximal mean 168.94 mean/A 0.538 sd 22.221(0.453) sd/sqrt(mean) 1.710 sd(A)=41.323 | gap mean*D*V/R 1.058 | action mean 153.55(42.10) mean/A 0.489 sd 1883.0(30.4)
+D=4 R=6 V=2714 A=452.4 runs=2000 | chain mean 13.48 sd 0.802(0.014)  sd(A)=53.810 | maximal mean 252.28 mean/A 0.558 sd 27.678(0.491) sd/sqrt(mean) 1.743 sd(A)=49.632 | gap mean*D*V/R 1.033 | action mean 323.75(81.18) mean/A 0.716 sd 3630.3(54.8)
+D=4 R=8 V=8579 A=804.2 runs=800 | chain mean 18.81 sd 0.876(0.023)  sd(A)=74.914 | maximal mean 462.68 mean/A 0.575 sd 41.350(1.032) sd/sqrt(mean) 1.922 sd(A)=71.876 | gap mean*D*V/R 0.982
+D=4 R=11 V=30664 A=1521 runs=150 | chain mean 26.87 sd 0.864(0.042)  sd(A)=97.843 | maximal mean 892.28 mean/A 0.587 sd 67.734(6.508) sd/sqrt(mean) 2.268 sd(A)=115.426 | gap mean*D*V/R 1.000
+   D=4 chain sd: power of R, all sizes 0.20+-0.02; largest three 0.19+-0.07
+   D=4 maximal mean: power of R, all sizes 2.26+-0.00; largest three 2.09+-0.01
+   D=4 maximal sd: power of R, all sizes 1.62+-0.02; largest three 1.42+-0.09
+   D=4 action sd: power of R, all sizes 4.04+-0.02; largest three 3.70+-0.05
+molecules D=3 R=7 runs=400 mean/A 9.051 sd 62.80(2.29) var/mean 9.91 sd(A)=6.938
+molecules D=3 R=10 runs=400 mean/A 9.659 sd 76.45(2.55) var/mean 9.63 sd(A)=7.915
+molecules D=3 R=15 runs=400 mean/A 10.087 sd 103.83(3.61) var/mean 11.34 sd(A)=10.294
+molecules D=3 R=20 runs=400 mean/A 10.399 sd 122.55(4.72) var/mean 11.49 sd(A)=11.785
+molecules D=3 R=30 runs=400 mean/A 10.574 sd 140.24(4.61) var/mean 9.87 sd(A)=13.262
+molecules D=3 R=45 runs=400 mean/A 10.794 sd 176.62(6.47) var/mean 10.22 sd(A)=16.362
+   molecules sd: power of R 0.55+-0.02

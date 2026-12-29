@@ -1,0 +1,23 @@
+ rho  T  webs |  |psi|: rms     median | average field is of size m/sqrt2*|J|
+   2   4  1500 |      1.518     0.7332 | mean R 0.665 mean L 0.0871
+   2   8  1500 |      7.595      3.971 | mean R 2.35 mean L 0.502
+   2  12  1500 |      37.91      21.31 | mean R 9.15 mean L 3.91
+   2  16  1500 |      225.9      106.5 | mean R 30.5 mean L 30.8
+   2  20  1500 |       1193      538.5 | mean R 109 mean L 115
+   fitted rate per unit time from T=8: rms 0.424, median 0.408; theory rms 0.354
+   6   4  1500 |       2.37      1.047 | mean R 0.3 mean L 0.535
+   6   8  1500 |         10      5.131 | mean R 0.63 mean L 1.05
+   6  12  1500 |      44.41      24.88 | mean R 2.12 mean L 0.361
+   6  16   508 |      188.2      112.6 | mean R 8.78 mean L 5.43
+   6  20   208 |      841.3      571.2 | mean R 42.3 mean L 52.2
+   fitted rate per unit time from T=8: rms 0.369, median 0.391; theory rms 0.354
+  18   4  1500 |      3.519      1.188 | mean R 0.123 mean L 0.321
+  18   8   904 |      14.89      6.197 | mean R 0.454 mean L 0.458
+  18  12   178 |      59.27      28.98 | mean R 0.0502 mean L 1.43
+  18  16    56 |      175.1      108.6 | mean R 10.8 mean L 9.58
+  18  20    40 |      874.5      554.4 | mean R 50.3 mean L 140
+   fitted rate per unit time from T=8: rms 0.333, median 0.370; theory rms 0.354
+
+real	1m24.336s
+user	0m59.799s
+sys	0m24.220s

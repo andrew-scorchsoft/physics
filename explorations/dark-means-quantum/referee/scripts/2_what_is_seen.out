@@ -1,0 +1,14 @@
+spacelike P, elastic one-particle elements (6 = everything seen)
+  scalar minimal, P^2=1                rank 6  smallest/largest 5.7e-02
+  scalar minimal, P^2=2m^2             rank 5  smallest/largest 1.4e-16
+  scalar xi=0.1, P^2=2m^2/(1-6xi)      rank 5  smallest/largest 1.2e-16
+  scalar xi=1/6, P^2=1                 rank 6  smallest/largest 1.1e-01
+  scalar xi=1/6, massless              rank 5  smallest/largest 1.0e-16
+  scalar minimal, massless             rank 6  smallest/largest 2.3e-01
+  spin half, P^2=1.0m^2                    rank 6  smallest/largest 2.0e-01
+  spin half, P^2=2.0m^2                    rank 6  smallest/largest 1.8e-01
+  spin half, P^2=7.0m^2                    rank 6  smallest/largest 2.2e-01
+  light                                  rank 5  (5 = all but the trace, which is zero as an operator)
+P=0: a constant kick e^{ab}T_ab acts on |k> as e(k,k)/E. Dimension of e for which that's constant on the mass shell:
+  m=1: 0 (none)
+  m=0: 1 (the trace, zero for massless matter)

@@ -281,7 +281,7 @@ helps = [
 [[direction]]
 id = "D17"
 title = "Can matter on a discrete spacetime cope when the field that gives it mass changes?"
-status = "idea"
+status = "done"
 importance = 2
 tractable = 3
 checkable = 4
@@ -293,11 +293,13 @@ why = "Real particles get their mass from the Higgs field, which has changed sin
 first = "In two dimensions, build the mass into the step rule on each side of a boundary, with a different mass on each side. Work out the average exactly, then measure whether the noise grows near the join."
 kill = "A proof that every order-only rule that handles two masses grows exponentially at the join. That would be a result in itself."
 from = ["R101", "R100"]
-notes = "explorations/named-problems"
+notes = "explorations/changing-mass/README.md"
 spark = "explorations/named-problems/q0031/escape/REPORT.md, section 5: a uniform background is the worst case for noise, it must be absorbed into the rule, and 'nobody has a rule for changing the kernel when a background changes'. The referee added that it's also the case nature uses."
 closest = "arXiv 2306.12484 (searched, not read in full) sets up interacting fields on causal sets. We saw nothing in it on the growth of noise from a changing background. arXiv 2407.03395 (abstract and parts) treats the size of fluctuations in causal sets, not this."
 searched = "27 December 2026, a light search. arXiv abstracts and the web for causal sets with varying mass, outside potentials and interactions, plus Zenodo. No rule for a changing mass found."
 was = "T04-107"   # its number on the retired list
+outcome = "Yes for a mass that switches a few times or drifts one way in time. No simple rule yet for one that goes up and down for ever, or for a wall standing still in space (R484). In two dimensions the rule is exact on average and proved quiet for a switch or a steady drift (R469). In four it's approximate and useful only when the mass is well below the grain scale (R473). It fails in an expanding universe, because counting points is a poor clock (R474). Asking to be exact for every mass or every nearly flat web forces growing noise (R471, R475)."
+verdict = "A narrow step for people who put fields on causal sets, not a breakthrough. The method is known in other fields. Carries on as D208 and D209."
 
 [[direction]]
 id = "D18"
@@ -2136,7 +2138,7 @@ helps = [
 [[direction]]
 id = "D124"
 title = "Does a charged star in an uneven, accelerating trap give the exact gap?"
-status = "idea"
+status = "parked"
 question = "Solve for the critical charged star in the trap found at the balance point of a driven AdS4 universe, with its real unevenness and acceleration. Does it give the measured critical charge, and does it still work with a dilaton that the star's particle doesn't feel?"
 why = "We can say why the charge needed lands near the weak gravity value, but the size of the gap rests on multiplying two effects with no derivation. Doing it properly would turn a partial reason into a theory of the gap, or show that the reason is wrong."
 first = "Treat the unevenness as a small change to the round star in empty anti-de Sitter space, and work out the first shift in its critical charge. Compare with 0.9857 at lowest energy 4 and 1.0022 at 7."
@@ -2149,6 +2151,8 @@ searched = "27 December 2026. The full search in explorations/charge-limit/why-c
 helps = [
   { id = "Q0976", how = "narrows", why = "It asks why the two limits agree so closely. This would calculate the difference." },
 ]
+outcome = "The first shift from unevenness is about 26 times too small to matter, and the formula never crosses the weak gravity charge, so the kill condition was met (R481). Only the limit of very heavy particles survives. Its blind test at lowest energy 16 hit the predicted height and just missed the position (R480)."
+verdict = "There isn't one exact reason. Come back only for a proof of the heavy limit, or if someone needs the gap for one particular edge field."
 
 [[direction]]
 id = "D137"
@@ -3077,22 +3081,24 @@ closest = "Jacobson (1505.04753) gets Einstein's equations from entanglement in 
 searched = "28 December 2026: explorations/quiet-principle/SEARCH.md. arXiv, INSPIRE, Zenodo and the web. GitHub wasn't searched, and about 15 of 50 INSPIRE queries failed."
 from = ["R219", "R308", "R370"]
 notes = "explorations/quiet-principle/README.md"
-outcome = "No. The last step is circular, because G37 already assumes Einstein's equations, and the link to G33 fails. The step from a dark vacuum to the noise of quantum gravitons holds in G23's first-order setting after two repairs, by an argument nobody has refereed."
+outcome = "No. The last step is circular, because G37 already assumes Einstein's equations, and the link to G33 fails. The step from a dark vacuum to the noise of quantum gravitons holds in G23's first-order setting after two repairs, by an argument that a referee later found to hold with repairs."
 verdict = "Keep as a map, not a result. The later steps were already joined for a flat horizon. The step from a dark vacuum to gravitons carries on as D196."
 
 [[direction]]
 id = "D196"
 title = "If gravity leaves everything dark, can it be anything but quantum?"
-status = "idea"
+status = "done"
 question = "Suppose gravity acts linearly on quantum matter, to first order in Newton's constant, and its average effect is that of Einstein's linear theory. Suppose empty space, single particles and atoms in their ground states all stay exactly dark. Must the whole law, including random kicks that hit two kinds of matter at once, be the one given by exchanging and emitting quantum gravitons?"
 why = "It assumes nothing quantum about gravity. If it's true, showing that matter stays dark counts as evidence for gravitons, alongside tabletop entanglement tests. If it's false, the counterexample is a consistent gravity that isn't quantum, and people who build such models would want it."
 first = "Try to build the counterexample: joint kicks spread over all of spacetime that are causal, exactly dark, have the same average and carry different noise. Separately, referee the case without joint kicks in BREAK.md."
 kill = "A joint-kick law that does all of that, or a paper that already gets gravitons from a dark vacuum without assuming that nothing is lost to noise."
 spark = "The agent breaking D195 found that a dark vacuum fixes the whole first-order law in the case without joint kicks, and that joint kicks are the one gap left. The agent searching found Carney calling the lossy case an open problem."
 closest = "Carney (2108.06320) gets massless carriers from entangling, relativity and unitarity, and calls the case without unitarity 'a difficult problem left to future work'. Layton and Panella (2612.39828) show that a slow classical model with non-local noise can entangle, so entangling alone doesn't mean gravitons."
-searched = "28 December 2026: explorations/quiet-principle/SEARCH.md. No earlier example found from a dark vacuum. GitHub wasn't searched, so it needs a full search before a proof."
+searched = "28 December 2026, full: explorations/dark-means-quantum/search/SEARCH.md and test/REPORT.md. arXiv, INSPIRE, OpenAlex, Zenodo, GitHub and the web. Three passivity and detailed-balance papers were blocked."
 from = ["R176", "R177", "R219"]
-notes = "explorations/quiet-principle/BREAK.md"
+notes = "explorations/dark-means-quantum/README.md"
+outcome = "False as worded. A second hidden quantum field in its vacuum, coupled to two kinds of matter at one point, has the same pull of stress on stress, is causal and stays dark. But it is quantum, so this is not a non-quantum gravity. If kicks happen at single points, the graviton noise and force are still there in full (R463, not refereed)."
+verdict = "Stop here. What fails is 'only gravitons', not 'quantum'. Most of what survives is known physics. The one open door is a dark law with kicks that are not at single points (D202)."
 
 [[direction]]
 id = "D194"
@@ -3241,3 +3247,60 @@ spark = "A widening boundary strip cancels a small comparison probability in fla
 closest = "Madsen 2610.36695 Lemma 2.11 needs an interior point for its inverse comparison. Chruściel, Grant and Minguzzi 1301.2909 treat weighted volume regularity."
 searched = "28 December 2026. See FOLLOWUP and SEARCH-CURVATURE under shared-geometry/calibration."
 notes = "explorations/shared-geometry/calibration/FOLLOWUP.md"
+
+[[direction]]
+id = "D202"
+title = "Is there a dark law that isn't the shadow of a quantum field?"
+status = "idea"
+question = "Swap two packets of matter into a memory inside the past light cone, test them, kick if both are there, and swap back. Summed over all places and velocities, does the total effect stay finite when somebody makes and moves matter in the middle?"
+why = "If it does, there's a causal, exactly dark law that no quantum field in its vacuum gives, and it can heat matter from nowhere. If it can't, the assumption that kicks happen at single points might be derived, and darkness would then force the graviton part for every law."
+first = "Bound how fast the swap steps must weaken with depth in the past for a massive free field, for one velocity. The sum needs them to fall faster than about depth to the minus four. Then sum over velocities."
+kill = "A proof that somebody acting in the middle always makes the sum diverge, or a paper that already derives single-point kicks from causality."
+from = ["R461", "R463"]
+spark = "One swap event was proved exactly dark and causal, but it picks out a place, so it isn't a law. The checker could neither prove nor break the sum."
+closest = "Oppenheim and Reznik (0902.2361) have noise that acts only on pairs, with no exact darkness for fields. Buchholz and Roberts (1304.2794) have the fact about past cones that the swap uses."
+searched = "28 December 2026: explorations/dark-means-quantum/test/REPORT.md covers pair-only noise. The swap over all events wasn't searched on its own, so search again before starting."
+notes = "explorations/dark-means-quantum/counterexample/REPORT.md"
+
+
+[[direction]]
+id = "D207"
+title = "Can a growing causal set let one mass be in two places?"
+status = "idea"
+question = "Which quantum rule for growing a causal set, with matter in it, lets a mass stay in two places at once and still gives Einstein's field? If a rule only ever adds points, and treats different webs as orthogonal states, can it do so at all?"
+why = "Atoms are seen in two places at once. If a web keeps a permanent record of where matter was, that couldn't happen, so any quantum theory of causal sets has to say how webs with different pasts interfere. It gives a pass or fail test for proposed rules."
+first = "Take a published growth rule in which webs do interfere, such as complex percolation (1007.2725), add the simplest label that stands for a mass in one of two places, and work out the coherence left after a few hundred points."
+kill = "A published rule that already does this with matter, or a short proof that no growth rule can."
+from = ["R478"]
+notes = "explorations/changing-mass/breaker/REPORT.md"
+spark = "The agent breaking our link found that adding up webs in amplitudes isn't enough. If past webs never change, the same loss of coherence follows in one line."
+closest = "Dowker, Johnston and Surya (1007.2725) have a growth rule with interference but no matter. Surya's review (1903.11544, section 6) takes the quantum measure as the route. Oppenheim and others (2203.01982) have the trade-off for classical gravity."
+searched = "29 December 2026, light: arXiv, INSPIRE, Zenodo and the web, by the breaker and again before logging. Nothing found on a mass in two places. It needs a full search first."
+
+[[direction]]
+id = "D208"
+title = "Can a wave cross a wall that stands still on a random web?"
+status = "idea"
+question = "Is there one rule, using only causal order and the mass at each point, that carries a wave past a boundary standing still in space, with the right average and noise that stays below the signal, in two and then four dimensions? The same question stands for a mass that goes up and down in time for ever."
+why = "A mass that differs from place to place for ever is the hard case that our rule for a changing mass can't handle. Without it, a random web can't hold matter in a background that varies in space."
+first = "Try the referee's two cheap changes in four dimensions: scale the link term by the one number that removes a false massless wave, and treat the mass at both ends alike. See whether the average at a wall stops growing."
+kill = "A proof that every exact rule using order and local masses grows at a wall standing still, or a published rule that already copes."
+from = ["R469", "R472", "R473", "R484"]
+notes = "explorations/changing-mass/referee-3/REPORT.md"
+spark = "The same rule is quiet for a switch in time and grows at a wall. In four dimensions even its average grows there, and the referee traced much of the error elsewhere to one false massless wave with a one-number fix."
+closest = "Šikula (zenodo.24427611, section 25) evolves a field with a kink on a web, step by step. Pellegrin (zenodo.23007130) rebuilds positions for one constant mass."
+searched = "28 December 2026: explorations/changing-mass/search. arXiv, INSPIRE, Zenodo, GitHub listings and the web. No rule for this found."
+
+[[direction]]
+id = "D209"
+title = "Is the longest chain a good enough clock for matter in an expanding universe?"
+status = "idea"
+question = "On a four-dimensional random web in an expanding universe, does a massive wave keep the right phase and size if the rule reads time from the longest chain of points and not from their number?"
+why = "Counting points gives the wrong time once space expands, so our quiet rules lose the beat of a Higgs field almost at once. The longest chain is made from order alone. If it works, matter with mass could live on a web in a universe like ours."
+first = "Simulate four-dimensional webs in de Sitter space and the radiation era with one constant mass. Compare the average with the exact wave, then measure how the clock's jitter shrinks as points are added."
+kill = "The jitter spoils the wave no later than noise spoils the step-by-step rule, as it does in two dimensions, or the wave's size stays wrong by a factor of two or more."
+from = ["R474"]
+notes = "explorations/changing-mass/expanding/REPORT.md"
+spark = "In two dimensions the longest chain fixes the phase but its jitter wastes the gain. A rough scaling says that the jitter should be tiny in four."
+closest = "X, Dowker and Surya (1701.07212) use the longest chain as a clock for a massless wave in flat 2+1 dimensions. Rideout and Wallden warn that it reads low at finite size. Xu (2607.26672, section 17.4) has a cut-up clock with no waves."
+searched = "29 December 2026: explorations/changing-mass/search/PRIOR-WORK-CURVED.md. No use in a massive kernel in curved space found."

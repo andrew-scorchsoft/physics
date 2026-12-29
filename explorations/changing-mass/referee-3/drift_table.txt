@@ -1,0 +1,24 @@
+drift rho=1 T=8 webs=300 signal=2.609e-03 true=-1.656e-03 averaged frozen=7.080e-04   (webs keep the label at 2 after T; solver too)
+  frozen            mean  7.624e-04 ± 4.0e-05  noise/signal    0.266  full error/signal    0.964
+  average mass 1.5  mean -1.560e-03 ± 3.4e-05  noise/signal    0.228  full error/signal    0.231
+  step              mean  4.700e-03 ± 1.2e-03  noise/signal    7.932  full error/signal    8.285
+  old+ins           mean -3.773e-03 ± 7.2e-05  noise/signal    0.480  full error/signal    0.943
+  new+ins           mean -7.144e-04 ± 7.1e-05  noise/signal    0.472  full error/signal    0.593
+drift rho=1 T=12 webs=120 signal=1.493e-03 true=-1.246e-03 averaged frozen=-4.057e-04   (webs keep the label at 2 after T; solver too)
+  frozen            mean -2.969e-04 ± 3.9e-05  noise/signal    0.289  full error/signal    0.698
+  average mass 1.5  mean -1.229e-03 ± 3.3e-05  noise/signal    0.245  full error/signal    0.245
+  step              mean  1.704e-01 ± 6.9e-03  noise/signal   50.591  full error/signal  125.516
+  old+ins           mean -1.198e-03 ± 5.6e-05  noise/signal    0.412  full error/signal    0.412
+  new+ins           mean -3.052e-03 ± 1.2e-04  noise/signal    0.897  full error/signal    1.503
+drift rho=4 T=8 webs=60 signal=2.609e-03 true=-1.656e-03 averaged frozen=-7.649e-04   (webs keep the label at 2 after T; solver too)
+  frozen            mean -8.195e-04 ± 3.1e-05  noise/signal    0.092  full error/signal    0.333
+  average mass 1.5  mean -1.605e-03 ± 3.4e-05  noise/signal    0.103  full error/signal    0.104
+  step              mean -4.046e-02 ± 1.1e-03  noise/signal    3.427  full error/signal   15.256
+  old+ins           mean -3.476e-03 ± 7.5e-05  noise/signal    0.224  full error/signal    0.732
+  new+ins           mean -3.460e-04 ± 3.8e-05  noise/signal    0.115  full error/signal    0.515
+drift rho=1 T=16 webs=25 signal=9.032e-04 true=2.193e-04 averaged frozen=3.718e-05   (webs keep the label at 2 after T; solver too)
+  frozen            mean -3.707e-05 ± 4.9e-05  noise/signal    0.277  full error/signal    0.393
+  average mass 1.5  mean  7.879e-05 ± 1.8e-05  noise/signal    0.104  full error/signal    0.186
+  step              mean -5.488e-01 ± 5.3e-02  noise/signal  298.582  full error/signal  674.626
+  old+ins           mean  6.906e-04 ± 1.1e-04  noise/signal    0.599  full error/signal    0.786
+  new+ins           mean -7.867e-04 ± 2.0e-04  noise/signal    1.106  full error/signal    1.554

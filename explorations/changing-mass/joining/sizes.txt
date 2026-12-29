@@ -1,0 +1,7 @@
+Planck length 1.6161793069233017e-35
+integral/d 12.566103947479526 4pi 12.566370614359172
+Rb: X at Planck density 7.9e+43; time for X=1: 1.3e-44 s; smallest spacing allowed 1.4e-24 m = 8.9e+10 l_P
+Rb, cautious order-only guess (1e-4, 0.1 m): X 5.2e+38; spacing 7.3e-26 m
+LISA Pathfinder: spacing below 3.0e-16 m
+web's total disturbance over the least possible at 1/k = 0.54 m: 1.9e+70
+rms volume scatter needed, over Poisson, at least 7.9e+21 cautious 2.0e+19

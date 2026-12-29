@@ -1,0 +1,3 @@
+N=5: 22 orders, failures of the class claims 0, wrong number of rankings 0, largest rank move after a flip 1
+N=6: 154 orders, failures of the class claims 0, wrong number of rankings 0, largest rank move after a flip 1
+N=7: 1194 orders, failures of the class claims 0

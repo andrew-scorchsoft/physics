@@ -1,0 +1,7 @@
+packets at 0.0,0.0: chance/lam 0.00428  prob. kept -2.3e-17  d<p1> +0.00000 d<p2> -0.00000 d<E1> +0.00061 d<E2> +0.00037
+packets at 0.8,-0.8: chance/lam 0.00085  prob. kept -4.5e-18  d<p1> +0.00007 d<p2> -0.00003 d<E1> +0.00014 d<E2> +0.00008
+packets at 1.5,0.0: chance/lam 0.00075  prob. kept -4.0e-18  d<p1> +0.00005 d<p2> +0.00000 d<E1> +0.00010 d<E2> +0.00007
+spacelike commutator size at distance 0.5 : 0.1355090751439805
+spacelike commutator size at distance 1 : 0.10344030497662332
+spacelike commutator size at distance 2 : 0.045257589875863445
+spacelike commutator size at distance 4 : 0.006103360618120517

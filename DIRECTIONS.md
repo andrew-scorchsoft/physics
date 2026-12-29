@@ -49,7 +49,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | 21 | [D05 · The true minimum speed of chaos with charge](#d05) | Parked | How slowly can chaos spread in a charged brane that's stable in every way? |
 | 21 | [D07 · Make the instability count watertight](#d07) | Idea | Can computer-assisted proof show that the starting solutions in G06 exist? |
 | 21 | [D16 · What does a strongly driven charged star turn into when smooth solutions run out?](#d16) | Idea | As the edge field is slowly turned up past the last smooth solution, does a hidden black hole form, or does curvature keep growing in plain view? |
-| 21 | [D17 · Can matter on a discrete spacetime cope when the field that gives it mass changes?](#d17) | Idea | If spacetime is a random web of points, is there a rule for how a field moves on it, using only the order of cause and effect, that stays stable when the particle's mass changes from place to place or over time? |
+| 21 | [D17 · Can matter on a discrete spacetime cope when the field that gives it mass changes?](#d17) | Done | If spacetime is a random web of points, is there a rule for how a field moves on it, using only the order of cause and effect, that stays stable when the particle's mass changes from place to place or over time? |
 | 21 | [D21 · How badly must non-quantum gravity break relativity to drag space around a planet?](#d21) | Done | A classical gravity that treats all observers alike and leaves pairs of matter states some coherence can't produce frame dragging. If it has a slightly preferred state of rest instead, how large must that preference be to give the frame dragging we see, and how much of it leaks into ordinary matter? |
 | 21 | [D29 · Can a hidden state of rest hide by jittering at the network's own spacing?](#d29) | Idea | Networks with finite links pick out a hidden state of rest. That should give different particles slightly different top speeds, far more than experiments allow. If the hidden frame changes at random from one link to the next, does the mismatch shrink, or does it stay? |
 | 20 | [D08 · Get direction from entanglement alone](#d08) | Idea | Can a quantum state supply the directional information that G01 needs, without assuming any geometry? |
@@ -85,7 +85,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D121 · Is one cause behind the noise on random spacetimes and the glow of classical gravity?](#d121) | Dropped | Exact relativity has no fastest boost. Is there one theorem that says when a random but relativistic law must have growing noise or a glowing vacuum, and exactly what lets it escape? |
 | Not yet | [D122 · Is there one law for when a limited observer stops seeing quantum behaviour?](#d122) | Done | For additive readouts of many independent entangled pairs, does the size of the commutator inside the largest jointly measured block set the noise at which every Bell signal disappears, for any pair state, count noise, block size and error rate per pair? |
 | Not yet | [D123 · Does removing heat force every error-corrected machine to grow like its surface?](#d123) | Done | If each physical qubit suffers errors at a fixed rate and entropy can leave only through the boundary, how many protected qubits can a region of radius R hold, whatever the code and layout, and which machines escape? |
-| Not yet | [D124 · Does a charged star in an uneven, accelerating trap give the exact gap?](#d124) | Idea | Solve for the critical charged star in the trap found at the balance point of a driven AdS4 universe, with its real unevenness and acceleration. Does it give the measured critical charge, and does it still work with a dilaton that the star's particle doesn't feel? |
+| Not yet | [D124 · Does a charged star in an uneven, accelerating trap give the exact gap?](#d124) | Parked | Solve for the critical charged star in the trap found at the balance point of a driven AdS4 universe, with its real unevenness and acceleration. Does it give the measured critical charge, and does it still work with a dilaton that the star's particle doesn't feel? |
 | Not yet | [D125 · Does empty space light up on a spacetime made of random points?](#d125) | Dropped | On a random, relativistic web of points, no rule conserves energy and momentum. If fields on it interact by the published rules, does the chance per volume of making particles from nothing go to zero, to a finite number or to infinity as the region grows? And would ordinary matter notice? |
 | Not yet | [D126 · Does a noisy counter have a finite critical constant with three or more settings?](#d126) | Idea | At count noise c n^(1/4), is there a finite c beyond which no Bell inequality with m binned settings on Alice's side is violated, and does it stay finite as m grows? |
 | Not yet | [D127 · What fraction of the pairs must Bob join at a given count noise?](#d127) | Idea | At s = c n^(1/4), what is the smallest fraction of pairs Bob must measure jointly, as a function of c? Do two halves suffice at c = 0.05? |
@@ -154,16 +154,20 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D193 · Can a pair of mobile clocks implement an annular measurement?](#d193) | Next | Does a two-body reference with continuous invariant mass permit R442 scaling with finite spatial resolution under exact translation invariance? |
 | Not yet | [D194 · Do records that stay readable make a many-step quantum process look classical?](#d194) | Done | If every recorded word stays readable to error e at every step of a circuit, how far can any experiment that keeps the record differ from a model where the word was definite all along? Does the bound survive when the number of possible histories is exponential? |
 | Not yet | [D195 · Does a quiet empty space force gravity to be quantum, and Einstein's equations with it?](#d195) | Done | Suppose gravity's average effect looks the same to every observer and matches Newton's, and empty space stays dark. Do our results on glow (G23), entanglement in a ball (G37) and random webs (G33) then join into one argument that gravity's noise, its quantum waves, the area rule for entropy and Einstein's equations all follow together? |
-| Not yet | [D196 · If gravity leaves everything dark, can it be anything but quantum?](#d196) | Idea | Suppose gravity acts linearly on quantum matter, to first order in Newton's constant, and its average effect is that of Einstein's linear theory. Suppose empty space, single particles and atoms in their ground states all stay exactly dark. Must the whole law, including random kicks that hit two kinds of matter at once, be the one given by exchanging and emitting quantum gravitons? |
+| Not yet | [D196 · If gravity leaves everything dark, can it be anything but quantum?](#d196) | Done | Suppose gravity acts linearly on quantum matter, to first order in Newton's constant, and its average effect is that of Einstein's linear theory. Suppose empty space, single particles and atoms in their ground states all stay exactly dark. Must the whole law, including random kicks that hit two kinds of matter at once, be the one given by exchanging and emitting quantum gravitons? |
 | Not yet | [D197 · When can separate quantum records certify the same distances?](#d197) | Done | Under which finite communication, protection and timing assumptions can observers who later agree on a history certify the same causal distances, and which changes of geometry and response are invisible even then? |
 | Not yet | [D198 · What does a readable record cost when time is continuous?](#d198) | Idea | For a local Hamiltonian of coupling strength J, what is the least word error, held at all times, that still allows a gap of one half between a superposition of n-bit words and their mixture after time t? |
 | Not yet | [D199 · Do records still add up safely when events share the same fragment?](#d199) | Idea | If several events write imperfect records into one shared environment that is never fully read, does the error of the whole history still grow as the square root of the number of events? |
 | Not yet | [D200 · Can two incomplete orders calibrate diamonds with unseen tips?](#d200) | Done | Can one positive measure on matched events achieve the simultaneous relative error O(√(log ρ/(ρv))) for every regular test diamond of volume v at least log²(ρ)/ρ in a fixed regular four-dimensional domain with heterogeneous independent captures, without knowing coordinates? |
 | Not yet | [D201 · Which independent checks can distinguish shared loss from weak curvature?](#d201) | Done | Given local clocks and representative injected events but no map of unobserved ports, can observers bound the joint-to-product ratio uniformly tightly enough to resolve a small fixed-clock volume response? |
+| Not yet | [D202 · Is there a dark law that isn't the shadow of a quantum field?](#d202) | Idea | Swap two packets of matter into a memory inside the past light cone, test them, kick if both are there, and swap back. Summed over all places and velocities, does the total effect stay finite when somebody makes and moves matter in the middle? |
 | Not yet | [D203 · How much calibration buys curvature alone?](#d203) | Next | What is the minimax replay cost for scalar curvature to stated accuracy at the same designated interior targets, under quantitative smoothness and unknown shared losses? |
 | Not yet | [D204 · Can a scheduled pulse certify the losses of ordinary events?](#d204) | Next | How accurately do repeat trials at previously successful addresses measure ordinary joint detection when a common transport gate has memory? |
 | Not yet | [D205 · Can rough shared losses hide nonzero Weyl curvature from a finite order?](#d205) | Idea | Can a finite induced order separate a conformally flat patch from a specified alternative with nonzero Weyl curvature at controlled error, uniformly over measurable detection above a floor? |
 | Not yet | [D206 · Does the volume fit survive focused null cones?](#d206) | Parked | Can order-only positive weights reach the R464 guarantee in a general four-dimensional sampling diamond with caustics and no outside anchors? |
+| Not yet | [D207 · Can a growing causal set let one mass be in two places?](#d207) | Idea | Which quantum rule for growing a causal set, with matter in it, lets a mass stay in two places at once and still gives Einstein's field? If a rule only ever adds points, and treats different webs as orthogonal states, can it do so at all? |
+| Not yet | [D208 · Can a wave cross a wall that stands still on a random web?](#d208) | Idea | Is there one rule, using only causal order and the mass at each point, that carries a wave past a boundary standing still in space, with the right average and noise that stays below the signal, in two and then four dimensions? The same question stands for a mass that goes up and down in time for ever. |
+| Not yet | [D209 · Is the longest chain a good enough clock for matter in an expanding universe?](#d209) | Idea | On a four-dimensional random web in an expanding universe, does a massive wave keep the right phase and size if the rule reads time from the longest chain of points and not from their number? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -542,17 +546,18 @@ As the edge field is slowly turned up past the last smooth solution, does a hidd
 <a id="d17"></a>
 ### D17 · Can matter on a discrete spacetime cope when the field that gives it mass changes?
 
-**21 out of 35 · Idea**
+**21 out of 35 · Done**
 
 If spacetime is a random web of points, is there a rule for how a field moves on it, using only the order of cause and effect, that stays stable when the particle's mass changes from place to place or over time?
 
 - **Why it matters:** Real particles get their mass from the Higgs field, which has changed since the Big Bang. The only stable rule we have fixes the mass once and for all. Without a rule that lets it change, causal set theory can't carry ordinary matter through the early universe. A no-go would steer people to other kernels or to a quantum sum.
 - **First step:** In two dimensions, build the mass into the step rule on each side of a boundary, with a different mass on each side. Work out the average exactly, then measure whether the noise grows near the join.
 - **What would kill it:** A proof that every order-only rule that handles two masses grows exponentially at the join. That would be a result in itself.
+- **How it ended:** Yes for a mass that switches a few times or drifts one way in time. No simple rule yet for one that goes up and down for ever, or for a wall standing still in space (R484). In two dimensions the rule is exact on average and proved quiet for a switch or a steady drift (R469). In four it's approximate and useful only when the mass is well below the grain scale (R473). It fails in an expanding universe, because counting points is a poor clock (R474). Asking to be exact for every mass or every nearly flat web forces growing noise (R471, R475).
 - **Grows from:** [R101](RESULTS.md#r101), [R100](RESULTS.md#r100)
 - **What we saw:** explorations/named-problems/q0031/escape/REPORT.md, section 5: a uniform background is the worst case for noise, it must be absorbed into the rule, and 'nobody has a rule for changing the kernel when a background changes'. The referee added that it's also the case nature uses.
 - **Closest published work:** arXiv 2306.12484 (searched, not read in full) sets up interacting fields on causal sets. We saw nothing in it on the growth of noise from a changing background. arXiv 2407.03395 (abstract and parts) treats the size of fluctuations in causal sets, not this. Searched: 27 December 2026, a light search. arXiv abstracts and the web for causal sets with varying mass, outside potentials and interactions, plus Zenodo. No rule for a changing mass found.
-- **Working notes:** [explorations/named-problems](explorations/named-problems)
+- **Working notes:** [explorations/changing-mass/README.md](explorations/changing-mass/README.md)
 
 <a id="d21"></a>
 ### D21 · How badly must non-quantum gravity break relativity to drag space around a planet?
@@ -1100,13 +1105,14 @@ If each physical qubit suffers errors at a fixed rate and entropy can leave only
 <a id="d124"></a>
 ### D124 · Does a charged star in an uneven, accelerating trap give the exact gap?
 
-**Not scored yet · Idea**
+**Not scored yet · Parked**
 
 Solve for the critical charged star in the trap found at the balance point of a driven AdS4 universe, with its real unevenness and acceleration. Does it give the measured critical charge, and does it still work with a dilaton that the star's particle doesn't feel?
 
 - **Why it matters:** We can say why the charge needed lands near the weak gravity value, but the size of the gap rests on multiplying two effects with no derivation. Doing it properly would turn a partial reason into a theory of the gap, or show that the reason is wrong.
 - **First step:** Treat the unevenness as a small change to the round star in empty anti-de Sitter space, and work out the first shift in its critical charge. Compare with 0.9857 at lowest energy 4 and 1.0022 at 7.
 - **What would kill it:** The first shift has the wrong sign, or doesn't put the crossing of the weak gravity charge just above 6.
+- **How it ended:** The first shift from unevenness is about 26 times too small to matter, and the formula never crosses the weak gravity charge, so the kill condition was met (R481). Only the limit of very heavy particles survives. Its blind test at lowest energy 16 hit the predicted height and just missed the position (R480).
 - **Grows from:** [G32](PAPERS.md#g32), [R292](RESULTS.md#r292), [R293](RESULTS.md#r293)
 - **What we saw:** explorations/charge-limit/why-close/REPORT.md: the leftover error is the same for every edge shape at lowest energy 4 to 6, so it belongs to the star and not to the edge.
 - **Closest published work:** 1709.07880, section V (opened), suggests a small charged black hole as the reason but calculates nothing. 1412.1830 (opened) has the hovering condition. Searched: 27 December 2026. The full search in explorations/charge-limit/why-close/PRIOR-WORK.md.
@@ -2168,7 +2174,7 @@ Suppose gravity's average effect looks the same to every observer and matches Ne
 - **Why it matters:** Three separate results each lean on the same assumption, that empty space is quiet for everyone. If they join up, one simple principle would do the work of several. If they don't, the broken link shows which assumption gravity really needs.
 - **First step:** Write the chain as numbered steps with the source of each. Give it to a fresh agent to break, looking first for circular steps. A second agent searches for anyone who has already joined them.
 - **What would kill it:** A step assumes what the chain sets out to prove, a step fails, or the joined argument is already published.
-- **How it ended:** No. The last step is circular, because G37 already assumes Einstein's equations, and the link to G33 fails. The step from a dark vacuum to the noise of quantum gravitons holds in G23's first-order setting after two repairs, by an argument nobody has refereed.
+- **How it ended:** No. The last step is circular, because G37 already assumes Einstein's equations, and the link to G33 fails. The step from a dark vacuum to the noise of quantum gravitons holds in G23's first-order setting after two repairs, by an argument that a referee later found to hold with repairs.
 - **Grows from:** [R219](RESULTS.md#r219), [R308](RESULTS.md#r308), [R370](RESULTS.md#r370)
 - **What we saw:** Reading all 425 results together on 28 December 2026. G23 says a non-quantum gravity makes empty space glow. G37 says empty space has the most entropy only once quantum gravitons count. G33 says a relativistic web can't supply a quiet flat vacuum. Nothing in the repo linked the first two.
 - **Closest published work:** Jacobson (1505.04753) gets Einstein's equations from entanglement in small balls, assuming the vacuum and the area rule. Bianchi (1211.0522) and Chirco, Haggard, Riello and Rovelli (1401.5262) join gravitons, thermality and area over 4G for a flat horizon. Searched: 28 December 2026: explorations/quiet-principle/SEARCH.md. arXiv, INSPIRE, Zenodo and the web. GitHub wasn't searched, and about 15 of 50 INSPIRE queries failed.
@@ -2177,17 +2183,18 @@ Suppose gravity's average effect looks the same to every observer and matches Ne
 <a id="d196"></a>
 ### D196 · If gravity leaves everything dark, can it be anything but quantum?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Suppose gravity acts linearly on quantum matter, to first order in Newton's constant, and its average effect is that of Einstein's linear theory. Suppose empty space, single particles and atoms in their ground states all stay exactly dark. Must the whole law, including random kicks that hit two kinds of matter at once, be the one given by exchanging and emitting quantum gravitons?
 
 - **Why it matters:** It assumes nothing quantum about gravity. If it's true, showing that matter stays dark counts as evidence for gravitons, alongside tabletop entanglement tests. If it's false, the counterexample is a consistent gravity that isn't quantum, and people who build such models would want it.
 - **First step:** Try to build the counterexample: joint kicks spread over all of spacetime that are causal, exactly dark, have the same average and carry different noise. Separately, referee the case without joint kicks in BREAK.md.
 - **What would kill it:** A joint-kick law that does all of that, or a paper that already gets gravitons from a dark vacuum without assuming that nothing is lost to noise.
+- **How it ended:** False as worded. A second hidden quantum field in its vacuum, coupled to two kinds of matter at one point, has the same pull of stress on stress, is causal and stays dark. But it is quantum, so this is not a non-quantum gravity. If kicks happen at single points, the graviton noise and force are still there in full (R463, not refereed).
 - **Grows from:** [R176](RESULTS.md#r176), [R177](RESULTS.md#r177), [R219](RESULTS.md#r219)
 - **What we saw:** The agent breaking D195 found that a dark vacuum fixes the whole first-order law in the case without joint kicks, and that joint kicks are the one gap left. The agent searching found Carney calling the lossy case an open problem.
-- **Closest published work:** Carney (2108.06320) gets massless carriers from entangling, relativity and unitarity, and calls the case without unitarity 'a difficult problem left to future work'. Layton and Panella (2612.39828) show that a slow classical model with non-local noise can entangle, so entangling alone doesn't mean gravitons. Searched: 28 December 2026: explorations/quiet-principle/SEARCH.md. No earlier example found from a dark vacuum. GitHub wasn't searched, so it needs a full search before a proof.
-- **Working notes:** [explorations/quiet-principle/BREAK.md](explorations/quiet-principle/BREAK.md)
+- **Closest published work:** Carney (2108.06320) gets massless carriers from entangling, relativity and unitarity, and calls the case without unitarity 'a difficult problem left to future work'. Layton and Panella (2612.39828) show that a slow classical model with non-local noise can entangle, so entangling alone doesn't mean gravitons. Searched: 28 December 2026, full: explorations/dark-means-quantum/search/SEARCH.md and test/REPORT.md. arXiv, INSPIRE, OpenAlex, Zenodo, GitHub and the web. Three passivity and detailed-balance papers were blocked.
+- **Working notes:** [explorations/dark-means-quantum/README.md](explorations/dark-means-quantum/README.md)
 
 <a id="d197"></a>
 ### D197 · When can separate quantum records certify the same distances?
@@ -2267,6 +2274,21 @@ Given local clocks and representative injected events but no map of unobserved p
 - **Closest published work:** Conditional capture–recapture and coefficient-of-dependence sensitivity analyses use additional calibration or covariates. Searched: 28 December 2026. See REVIEW-LOSS, PRIOR-COUNTS and PRIOR-FINAL in explorations/shared-geometry.
 - **Working notes:** [explorations/shared-geometry/calibration/GATE.md](explorations/shared-geometry/calibration/GATE.md)
 
+<a id="d202"></a>
+### D202 · Is there a dark law that isn't the shadow of a quantum field?
+
+**Not scored yet · Idea**
+
+Swap two packets of matter into a memory inside the past light cone, test them, kick if both are there, and swap back. Summed over all places and velocities, does the total effect stay finite when somebody makes and moves matter in the middle?
+
+- **Why it matters:** If it does, there's a causal, exactly dark law that no quantum field in its vacuum gives, and it can heat matter from nowhere. If it can't, the assumption that kicks happen at single points might be derived, and darkness would then force the graviton part for every law.
+- **First step:** Bound how fast the swap steps must weaken with depth in the past for a massive free field, for one velocity. The sum needs them to fall faster than about depth to the minus four. Then sum over velocities.
+- **What would kill it:** A proof that somebody acting in the middle always makes the sum diverge, or a paper that already derives single-point kicks from causality.
+- **Grows from:** [R461](RESULTS.md#r461), [R463](RESULTS.md#r463)
+- **What we saw:** One swap event was proved exactly dark and causal, but it picks out a place, so it isn't a law. The checker could neither prove nor break the sum.
+- **Closest published work:** Oppenheim and Reznik (0902.2361) have noise that acts only on pairs, with no exact darkness for fields. Buchholz and Roberts (1304.2794) have the fact about past cones that the swap uses. Searched: 28 December 2026: explorations/dark-means-quantum/test/REPORT.md covers pair-only noise. The swap over all events wasn't searched on its own, so search again before starting.
+- **Working notes:** [explorations/dark-means-quantum/counterexample/REPORT.md](explorations/dark-means-quantum/counterexample/REPORT.md)
+
 <a id="d203"></a>
 ### D203 · How much calibration buys curvature alone?
 
@@ -2326,6 +2348,51 @@ Can order-only positive weights reach the R464 guarantee in a general four-dimen
 - **What we saw:** A widening boundary strip cancels a small comparison probability in flat coordinates. The comparison geometry can change at a focus.
 - **Closest published work:** Madsen 2610.36695 Lemma 2.11 needs an interior point for its inverse comparison. Chruściel, Grant and Minguzzi 1301.2909 treat weighted volume regularity. Searched: 28 December 2026. See FOLLOWUP and SEARCH-CURVATURE under shared-geometry/calibration.
 - **Working notes:** [explorations/shared-geometry/calibration/FOLLOWUP.md](explorations/shared-geometry/calibration/FOLLOWUP.md)
+
+<a id="d207"></a>
+### D207 · Can a growing causal set let one mass be in two places?
+
+**Not scored yet · Idea**
+
+Which quantum rule for growing a causal set, with matter in it, lets a mass stay in two places at once and still gives Einstein's field? If a rule only ever adds points, and treats different webs as orthogonal states, can it do so at all?
+
+- **Why it matters:** Atoms are seen in two places at once. If a web keeps a permanent record of where matter was, that couldn't happen, so any quantum theory of causal sets has to say how webs with different pasts interfere. It gives a pass or fail test for proposed rules.
+- **First step:** Take a published growth rule in which webs do interfere, such as complex percolation (1007.2725), add the simplest label that stands for a mass in one of two places, and work out the coherence left after a few hundred points.
+- **What would kill it:** A published rule that already does this with matter, or a short proof that no growth rule can.
+- **Grows from:** [R478](RESULTS.md#r478)
+- **What we saw:** The agent breaking our link found that adding up webs in amplitudes isn't enough. If past webs never change, the same loss of coherence follows in one line.
+- **Closest published work:** Dowker, Johnston and Surya (1007.2725) have a growth rule with interference but no matter. Surya's review (1903.11544, section 6) takes the quantum measure as the route. Oppenheim and others (2203.01982) have the trade-off for classical gravity. Searched: 29 December 2026, light: arXiv, INSPIRE, Zenodo and the web, by the breaker and again before logging. Nothing found on a mass in two places. It needs a full search first.
+- **Working notes:** [explorations/changing-mass/breaker/REPORT.md](explorations/changing-mass/breaker/REPORT.md)
+
+<a id="d208"></a>
+### D208 · Can a wave cross a wall that stands still on a random web?
+
+**Not scored yet · Idea**
+
+Is there one rule, using only causal order and the mass at each point, that carries a wave past a boundary standing still in space, with the right average and noise that stays below the signal, in two and then four dimensions? The same question stands for a mass that goes up and down in time for ever.
+
+- **Why it matters:** A mass that differs from place to place for ever is the hard case that our rule for a changing mass can't handle. Without it, a random web can't hold matter in a background that varies in space.
+- **First step:** Try the referee's two cheap changes in four dimensions: scale the link term by the one number that removes a false massless wave, and treat the mass at both ends alike. See whether the average at a wall stops growing.
+- **What would kill it:** A proof that every exact rule using order and local masses grows at a wall standing still, or a published rule that already copes.
+- **Grows from:** [R469](RESULTS.md#r469), [R472](RESULTS.md#r472), [R473](RESULTS.md#r473), [R484](RESULTS.md#r484)
+- **What we saw:** The same rule is quiet for a switch in time and grows at a wall. In four dimensions even its average grows there, and the referee traced much of the error elsewhere to one false massless wave with a one-number fix.
+- **Closest published work:** Šikula (zenodo.24427611, section 25) evolves a field with a kink on a web, step by step. Pellegrin (zenodo.23007130) rebuilds positions for one constant mass. Searched: 28 December 2026: explorations/changing-mass/search. arXiv, INSPIRE, Zenodo, GitHub listings and the web. No rule for this found.
+- **Working notes:** [explorations/changing-mass/referee-3/REPORT.md](explorations/changing-mass/referee-3/REPORT.md)
+
+<a id="d209"></a>
+### D209 · Is the longest chain a good enough clock for matter in an expanding universe?
+
+**Not scored yet · Idea**
+
+On a four-dimensional random web in an expanding universe, does a massive wave keep the right phase and size if the rule reads time from the longest chain of points and not from their number?
+
+- **Why it matters:** Counting points gives the wrong time once space expands, so our quiet rules lose the beat of a Higgs field almost at once. The longest chain is made from order alone. If it works, matter with mass could live on a web in a universe like ours.
+- **First step:** Simulate four-dimensional webs in de Sitter space and the radiation era with one constant mass. Compare the average with the exact wave, then measure how the clock's jitter shrinks as points are added.
+- **What would kill it:** The jitter spoils the wave no later than noise spoils the step-by-step rule, as it does in two dimensions, or the wave's size stays wrong by a factor of two or more.
+- **Grows from:** [R474](RESULTS.md#r474)
+- **What we saw:** In two dimensions the longest chain fixes the phase but its jitter wastes the gain. A rough scaling says that the jitter should be tiny in four.
+- **Closest published work:** X, Dowker and Surya (1701.07212) use the longest chain as a clock for a massless wave in flat 2+1 dimensions. Rideout and Wallden warn that it reads low at finite size. Xu (2607.26672, section 17.4) has a cut-up clock with no waves. Searched: 29 December 2026: explorations/changing-mass/search/PRIOR-WORK-CURVED.md. No use in a massive kernel in curved space found.
+- **Working notes:** [explorations/changing-mass/expanding/REPORT.md](explorations/changing-mass/expanding/REPORT.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?
