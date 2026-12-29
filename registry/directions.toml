@@ -4081,3 +4081,17 @@ spark = "An inverse-square pattern of support displacements spoofs the three-clo
 closest = "Coll and Pozo on emission coordinates, G45 section 4 and the D257 support counterexample. This asks about prescribed spherical exterior dynamics and finite trajectory data."
 searched = "29 December 2026. D257 SEARCH and FINAL-SEARCH on positioning, station keeping, scalar radiation, accelerometry and clock transfer. No matching identifiability theorem located."
 notes = "explorations/oscillating-phase/REFEREE.md"
+
+[[direction]]
+id = "D259"
+title = "At fixed total energy, does a body's inner motion change the passage of time around it?"
+status = "active"
+question = "Can the dynamics that binds matter generate a persistent equilibrium field that sets the rate of other clocks, and does any prediction then depend on the internal frequencies once total rest energy, centre and shape are fixed?"
+why = "It separates an explanation of gravitational time dilation from a small extra effect and from a rewording of known gravity. A theorem or a measurable correction would tell people testing clocks and the equivalence principle which source swaps are worth making."
+first = "Derive the static charge, the propagator pole, the clock response and the light response from one explicit action. Compare a bound quantum system, a radiation cavity with dynamical walls, the G43 sphere and a structureless source at equal energy."
+kill = "If a structureless source of equal energy gives every prediction, the oscillation adds nothing to the universal law. If the inverse-distance pole, the universal coupling or the light cone enters as an input, it isn't derived. A published equivalent ends any priority claim."
+from = ["D257","G45","G43","R631","R635"]
+spark = "Andrew Ward, 29 December 2026 (paraphrase). The equilibrium field in G45 stayed when the vibration stopped. Could the dynamics that lets matter exist also make a field that sets its own rate of time, even in a ground state?"
+closest = "G45 SOURCE uses the stress identity for the mean charge. D237 record section 2 covers the closed-box trace. Neither derives the pole or treats frequency changes at fixed energy. D250, D255 and D258 are left alone."
+searched = "29 December 2026. Repository search only at the time of the claim. The full literature search is wave zero of this work."
+notes = "explorations/same-mass-clocks/README.md"

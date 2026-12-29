@@ -503,6 +503,8 @@ Red outline: failed. Dashed outline: superseded.
 | [R621](RESULTS.md#r621) At weak noise L=1/√ε a fixed amplitude cannot typically return in full signed bins between a sufficiently late fixed time and A L log L for any 0<A<1/(2c), c the G13 coefficient. | None | [D256](DIRECTIONS.md#d256) |
 | [R624](RESULTS.md#r624) The pooled signed values of every bin and the full signed values of each cloud in each window determine whether the signed K fit rises. | None | [D256](DIRECTIONS.md#d256) |
 | [R630](RESULTS.md#r630) At fixed radii a, 2a and 4a, the quiet-subtracted log count combination with weights 1, −3, 2 averaged over reversed leading histories of zero gate mean is 3 Var(Q)/(16a²) through second weak order. Holding physical circumference instead of Einstein radius triples it. | None | [D258](DIRECTIONS.md#d258) |
+| [R631](RESULTS.md#r631) For a positive quadratic full-sphere response diagonal in frequency and mass to free outgoing or decaying Klein–Gordon fields, the two successive radial drops at r, qr, q²r have first at least q² times second for q>1. Faking a positive inverse-radius law requires a relative correction of at least (q−1)²/(q²+1) somewhere. This is sharp. | None | [D259](DIRECTIONS.md#d259) |
+| [R635](RESULTS.md#r635) In a flat variable-mass scalar model with matched rapid motion, the averaged force on a slow free body has an extra positive gradient-energy contribution to its effective potential compared with the held clock. A common scalar mass scaling still yields no vacuum light bending. | None | [D259](DIRECTIONS.md#d259) |
 
 ## The thread running through it
 

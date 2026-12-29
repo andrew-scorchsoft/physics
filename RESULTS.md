@@ -7058,6 +7058,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Positive radial powers times attenuation are convex in inverse squared radius. The extremal corrections to a monopole alternate in sign. For doubling radii two coherent propagating monopoles of distinct mass can imitate the differences with minimum visibility 3√2/19.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Flat three-space, common response, stationary spectral average or complete square-integrable signal. The visibility threshold concerns only the two-mode example.
+- **Used in:** [D259](DIRECTIONS.md#d259)
 - **Source:** [notes](explorations/oscillating-phase/ATTACK.md)
 
 <a id="r632"></a>
@@ -7096,6 +7097,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Expand the free trajectory including its oscillatory displacement before averaging. The Maxwell characteristics are unchanged by a pure conformal factor.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Ideal scale limit, matched launch, weak periodic drive and given background cone. Neither the common scaling nor the tensor dynamics follows from these assumptions.
+- **Used in:** [D259](DIRECTIONS.md#d259)
 - **Source:** [notes](explorations/oscillating-phase/GEOMETRY.md)
 
 <a id="r636"></a>

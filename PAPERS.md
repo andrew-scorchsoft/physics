@@ -1083,7 +1083,7 @@ How much vibration energy can stay in discrete modes of a body and its fields wh
 - **Builds on:** [G42](PAPERS.md#g42)
 - **Results:** [R612](RESULTS.md#r612), [R613](RESULTS.md#r613), [R614](RESULTS.md#r614)
 - **What it leaves open:** Does a finite release with a resolved interface keep appreciable energy outside a chosen radius after damping and frequency drift (D255)?
-- **Questions it raised:** [D255](DIRECTIONS.md#d255)
+- **Questions it raised:** [D255](DIRECTIONS.md#d255), [D259](DIRECTIONS.md#d259)
 - **AI used:** OpenAI Codex
   - OpenAI Codex: prior-art searches, elastic model, spectral proofs, two solvers, hostile checks, astronomical budgets and manuscript. Andrew Ward posed the production question and specified a closed budget and retention test.
 - **Checks so far:** Independent high-band and resonance derivations, separate checks of the mixture limit, preparation law and complete manuscript, two line solvers and finite-box diagnostics. No external specialist review.
@@ -1117,7 +1117,7 @@ Can a resolved two-clock waveform predict the mean phase measured with a third c
 - **Builds on:** [G42](PAPERS.md#g42), [G43](PAPERS.md#g43)
 - **Results:** [R629](RESULTS.md#r629), [R630](RESULTS.md#r630), [R633](RESULTS.md#r633), [R634](RESULTS.md#r634)
 - **What it leaves open:** Can two-way light and acceleration measurements distinguish the pulse from motion of the supports (D258)? Can a material source reverse its whole leading waveform?
-- **Questions it raised:** [D258](DIRECTIONS.md#d258)
+- **Questions it raised:** [D258](DIRECTIONS.md#d258), [D259](DIRECTIONS.md#d259)
 - **AI used:** OpenAI Codex
   - OpenAI Codex: literature searches, mathematical derivations, simulations, writing and internal reviews. Andrew Ward proposed the phase and geometry questions and specified the experimental comparison.
 - **Checks so far:** Independent derivation of the large-radius comparison, second fixed-radius derivation with the forecast disclosed, two independent numerical methods and manuscript review. Internal AI checks only.
