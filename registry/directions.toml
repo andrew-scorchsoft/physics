@@ -3589,7 +3589,9 @@ notes = "explorations/joint-witness-cones/README.md"
 [[direction]]
 id = "D232"
 title = "Can the identity of a failed witness steer local rewiring at scale?"
-status = "active"
+status = "done"
+outcome = "R559–562 and P46–47. Genuine addresses can move correlations and identify packing, but the short experiment cannot concentrate. Fixed sockets fail at every horizon."
+verdict = "PARTIAL. An obstruction for explicit controller classes and a growing passive ambiguity. No sufficient feedback time is known."
 question = "Can a fixed reversible parallel controller use which independently challenged readers disagree to change the leading graph probability cost, under the same detector law, clean budget and traffic as a split-frame control?"
 why = "Changing only the rate of an unbiased proposal leaves a severe concentration bound. A directional response would couple the operational need to the topology."
 first = "Give the controller only local error syndromes and fresh blinded challenges, with no radius input or quality oracle. Bound the change in the probability of high fractional packing by measuring how far the conditional proposal moves uniform measure. Compare a permutation of the same syndrome addresses."
@@ -3598,7 +3600,7 @@ from = ["F13","D227","D229"]
 spark = "The paired pilot changes finite reach, yet its trigger becomes rare and its uniform-preserving switch cannot pay the counting cost."
 closest = "Jump-chain reweighting and adaptive graph models are covered in final_search.md and priorB.md. Their hypotheses do not supply this resource-limited comparison."
 searched = "29 December 2026. Checked failure-driven updates, adaptive networks, location-dependent repair, local flips, jump chains and conditioned graph costs including indexed arXiv, Zenodo and GitHub results. No matched protocol located."
-notes = "explorations/joint-witness-cones/RESTART.md"
+notes = "explorations/joint-network-limit/README.md"
 
 [[direction]]
 id = "D230"
@@ -3625,7 +3627,9 @@ notes = "explorations/finite-modular-dilation/README.md"
 [[direction]]
 id = "D231"
 title = "Can a local finite simulator keep a nontrivial interval as the modular error shrinks?"
-status = "active"
+status = "done"
+outcome = "F15, R563–568 and P46–47. An autonomous fixed-support obstruction and matching forward errors across a window for a compiled parity interaction. A shared reference can limit the measurement."
+verdict = "PARTIAL. A proper interval survives for restricted operations under engineered controls. Local dynamics producing this access while carrying independent signals remain open. The P47 numerical threshold failed."
 question = "For bounded-degree interactions and bounded local terms, can one fixed family of faithful states and generators pass the resolved modular comparison, approximate inclusion on physically reachable words and keep a non-scalar relative-commutant witness visible on those states?"
 why = "Faithful simulation of a proper interval needs an observable that is not washed out by treating the two algebras as the same. Uniform whole-factor tests obstruct that limit."
 first = "Fix the range, total pulse budget, preparation probability and word length. Seek a lower bound on how many independent excitations must be inaccessible. Compare the heavy-level clock with a local thermal chain at matched generator width."
@@ -3634,7 +3638,7 @@ from = ["D230"]
 spark = "The constructed clock passes arbitrarily accurate algebra tests in both directions at once. The finite average test exposes this failure of properness."
 closest = "Christensen near inclusions, Zanardi and Lewis on algebra leakage, local Gibbs learning and lattice modular models. See FINAL-SEARCH."
 searched = "29 December 2026. Two sweeps including finite-N inclusions, clocks, locality, quantum state learning and relative commutants. No matching result located."
-notes = "explorations/finite-modular-dilation/NEAR.md"
+notes = "explorations/joint-network-limit/README.md"
 
 [[direction]]
 id = "D233"
@@ -3663,3 +3667,31 @@ spark = "The coherent extreme comparison needs collective preparation but permit
 closest = "Schuch et al. quant-ph/0404079 on particle conservation and 2307.07758 on network metrology."
 searched = "29 December 2026. REVIEW lists the distributed metrology and reference search. No full reusable-link answer located."
 notes = "explorations/finite-gravitating-clocks/REVIEW.md"
+
+[[direction]]
+id = "D235"
+title = "Can a changing socket schedule generate the required packing?"
+status = "idea"
+question = "On a random four-regular graph, can a local reversible switch with changing roles and fresh labelled pilot failures create fractional packing of at least N/(5r) at r=ceil((ln N)²) with probability at least one half in C log N epochs for some fixed C?"
+why = "The addresses contain enough information in order of magnitude. No result converts that information into favourable rewiring without programming a preferred geometry."
+first = "Randomise socket roles independently at each epoch. Analyse drift of neighbourhood intersections under the exact switch, the reverse-mask count and a possible invariant law. Hold out long floods and compare matched shuffled addresses."
+kill = "The transition admits a stationary density of subleading log range relative to uniform, or every fixed C has a subleading effective inverse count. Reject a rule which encodes a target layout."
+from = ["D232","R559","R560","R561"]
+spark = "Fixed sockets confine the graph to exponentially small orbits. Changing them defeats that proof but the sparse-mask bound still imposes a minimum coefficient."
+closest = "F13, adaptive network rewiring and regular-graph switches in GRAPH-SEARCH. The passive inverse problem need not yield an active controller."
+searched = "29 December 2026. Graph, sensor and adversarial searches including feedback, graph switching and packing. No sufficient law located."
+notes = "explorations/joint-network-limit/RESTART.md"
+
+[[direction]]
+id = "D236"
+title = "Does the cost of a visible interval survive a change of interaction?"
+status = "idea"
+question = "Can a non-parity coupling or physically restricted set of verifier inputs beat the square-root logarithmic penalty at one query while exposing a fixed interval throughout a window?"
+why = "The matched rates use a shared parity sector and comparisons on every input column. An effective observer may access only a small subset of the columns used to prove necessity."
+first = "Keep positive translation, sharp phase calibration, detector bank and uniform reverse signal. Allow mode-dependent right controls. Bound the Schmidt rank or construct a counterexample and charge every preparation and reusable filter."
+kill = "A calibrated adversarial input restores the parity lower bound for all allowed couplings, or the apparent improvement relies on changing the observer, weakening separation or silently excluding a reusable filter."
+from = ["D231","R564","R565","R566"]
+spark = "F15 obtains logarithmic effective rank by following the same packet for a continuum of cuts. The conversion to a cost for forward inclusion depends on the common sign action."
+closest = "Time-band restrictions, geometric modular action, fermionic mode estimates and full-algebra commutator averages. See LAST-REVIEW and ALGEBRA-SEARCH."
+searched = "29 December 2026. Independent searches for finite inclusions, approximate time-band commutants, multibody access and coherent queries. No general transfer located."
+notes = "explorations/joint-network-limit/RESTART.md"

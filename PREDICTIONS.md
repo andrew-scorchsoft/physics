@@ -44,9 +44,11 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P43](#p43) | A paired failure check alters reach and the next sealed record law | ✅ Came true | R543 |
 | [P44](#p44) | A small change of state destroys an accurate finite modular clock | ✅ Came true | R285 |
 | [P45](#p45) | Two independent marks and two copies of one mark give different clock fringes | ✅ Came true | R553 |
+| [P46](#p46) | Where a failed reader sits and which way an interval moves | ✅ Came true | R543, R550 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P37](#p37) | One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave | ❌ Wrong | R513 |
+| [P47](#p47) | A hidden sheet and a coherent choice of detector | ❌ Wrong | R561, R564 |
 | [P16](#p16) | DESI should show that old Sloan redshifts hide part of gravity's pull on light in galaxy clusters | 🌫️ No result | A03, P05 |
 | [P34](#p34) | After-the-fact arithmetic check of the shared-cell inequality | 🕰️ Already seen | R497 |
 
@@ -72,6 +74,8 @@ These need two or more of our results together, so neither gives them alone.
 - [P33](#p33): Weak phase links give different contrasts with blank and freely prepared memories
 - [P35](#p35): An eight-path eraser with a late choice distinguishes one returning bit from one returning qubit
 - [P36](#p36): Two resets that agree on classical-input spectator fringes can have different coherent errors
+- [P46](#p46): Where a failed reader sits and which way an interval moves
+- [P47](#p47): A hidden sheet and a coherent choice of detector
 
 ## What the labels mean
 
@@ -601,3 +605,29 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** Any specified bias, error or return differs by more than 1e-11 or disagrees with exact arithmetic.
 - **Who else would predict it:** Ordinary gates produce these phases. They do not identify gravity.
 - **What happened (2026-12-29):** Frozen at 2e949c65. All 86 numerical checks and 12 symbolic biases matched. Return failure 1/8 and 1/4. Synthetic only. See TESTS.md.
+
+<a id="p46"></a>
+### P46 · Where a failed reader sits and which way an interval moves
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** On the specified two-graph fixtures the pair affinity falls by 2^−15, the walk hit by 2^−12, with all-site affinity 2^−N. A dressed packet has forward error ≤4q^m and reverse error ≥2−2q^m.
+- **Why:** Intersections change a trigger rate. A coherent reflection couples to a backwards packet.
+- **Follows from:** [R543](RESULTS.md#r543), [R550](RESULTS.md#r550)
+- **Where to look:** explorations/joint-network-limit/FREEZE.md. Synthetic cases including withheld sizes.
+- **We'd be wrong if:** Any exact graph discrepancy or packet tolerance violation.
+- **Who else would predict it:** A clock and a wired controller can simulate these controls without selecting spacetime.
+- **What happened (2026-12-29):** Frozen at dd20d7db. Four sizes and 35 settings passed. The graph change is a relabelling. See TESTS.md.
+
+<a id="p47"></a>
+### P47 · A hidden sheet and a coherent choice of detector
+
+**❌ Wrong** · written down 2026-12-29
+
+- **What we'd expect:** Identical packing but different short odd-radius reach on growing pairs. For L=floor(√M/2) the coherent minus probability exceeds 0.70 and the random product stays below 0.07 on all specified sizes.
+- **Why:** Source permutations alternate in the powers of the incidence matrix. Coherent reflections accumulate an angle while unobserved random letters average their signs.
+- **Follows from:** [R561](RESULTS.md#r561), [R564](RESULTS.md#r564)
+- **Where to look:** explorations/joint-network-limit/MENU.md. Two synthetic tests with held-out sizes.
+- **We'd be wrong if:** Any graph identity, threshold or 1e−10 probability tolerance fails.
+- **Who else would predict it:** Engineered gates and ports suffice. No natural geometry is predicted.
+- **What happened (2026-12-29):** Frozen at 98c3f2f0. All 40 requested graph rows and 15 distinct probability settings matched the formulas. The coherent threshold failed at every final budget. Probabilities near 0.23, ordinary below 0.07. See R569 and TESTS.md.

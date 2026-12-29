@@ -202,6 +202,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N258](#n258) | How the last part of a boost sets the cost of the whole clock | ✅ Proved | 🔎 Full search | In [F14](PAPERS.md#f14) |
 | [N259](#n259) | When an accessible modular clock needs twice the translation range | ✅ Proved | 🔎 Full search | In [F14](PAPERS.md#f14) |
 | [N260](#n260) | How well can a finite clock read a signal while keeping a network on time? | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N261](#n261) | The price of keeping an interval visible throughout a finite window | ✅ Proved | 🔎 Full search | In [F15](PAPERS.md#f15) |
+| [N262](#n262) | When a pilot report can identify packing but cannot produce it | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -3662,6 +3664,32 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R553](RESULTS.md#r553), [R554](RESULTS.md#r554), [R555](RESULTS.md#r555)
 - **Working notes:** [explorations/finite-gravitating-clocks/README.md](explorations/finite-gravitating-clocks/README.md)
 
+<a id="n261"></a>
+### N261 · The price of keeping an interval visible throughout a finite window
+
+✅ Proved · 🔎 Full search · In [F15](PAPERS.md#f15)
+
+- **Who could use it:** A designer of a finite modular simulator can calculate which test sequences expose a failure of inclusion and how an address register changes the required accuracy.
+- **Closest earlier work:** Araki and Zsidó on exact inclusions, Banerjee et al. on simple time-band products and the vacuum filter, amplitude amplification, and one-body estimates in fermionic linear optics.
+- **What we add:** We found no earlier example of the simultaneous matched forward operator errors for ordinary and coherent access with uniform near-maximal reverse separation in this class of finite parity implementations.
+- **What we searched:** 29 December 2026. ALGEBRA-SEARCH, REFEREE, PAPER-REVIEW and LAST-REVIEW cover finite modular theory, time bands, analytic continuation, query access, fermion estimates and recent indexed results. Some recent full texts unavailable.
+- **Paper:** Sections 2–11 derive the detector tests, construction and matched rates. These require an engineered translation and restricted access.
+- **The full record:** [R564](RESULTS.md#r564), [R565](RESULTS.md#r565), [R566](RESULTS.md#r566)
+- **Working notes:** [explorations/joint-network-limit/README.md](explorations/joint-network-limit/README.md)
+
+<a id="n262"></a>
+### N262 · When a pilot report can identify packing but cannot produce it
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Researchers studying adaptive networks can distinguish learning the effect of shared sources from steering a rare network through feedback.
+- **Closest earlier work:** Maximal leakage and adaptive group testing, read-k bounds, Chen and Shao on local dependence, incidence reconstruction, neighbourhood reconstruction and two-fold isomorphism.
+- **What we add:** We found no earlier example of this specific labelled and shuffled pilot comparison for the F13 packing event coupled to a logarithmic acquisition bound and the even and odd reach ambiguity.
+- **What we searched:** 29 December 2026. GRAPH-SEARCH and GRAPH-REVIEW compare equivalent channel and graph problems, adjacent fields and indexed recent work. Individual information bounds and inversion methods have precedents.
+- **Paper:** Pursue D235 before deciding whether a separate paper would help.
+- **The full record:** [R559](RESULTS.md#r559), [R560](RESULTS.md#r560), [R561](RESULTS.md#r561)
+- **Working notes:** [explorations/joint-network-limit/GRAPH.md](explorations/joint-network-limit/GRAPH.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -3734,3 +3762,7 @@ Every result that still stands is either above or here.
 | [R551](RESULTS.md#r551) | Two numerical checks of a designed construction, not an independent empirical signal. |
 | [R556](RESULTS.md#r556) | The unrestricted binary result follows from Picozzi's unitary correction theorem. The product comparison is a useful protocol control. |
 | [R557](RESULTS.md#r557) | A frozen synthetic check of the finite protocol and a standard distinction between independent and copied marks. |
+| [R562](RESULTS.md#r562) | Frozen synthetic checks of a relabelling and a compression. |
+| [R563](RESULTS.md#r563) | Application of established local analyticity and interpolation to this test. The saturating example concerns only a necessary condition. |
+| [R567](RESULTS.md#r567) | Binary testing and a single-copy local twirl give protocol controls. The general D234 question remains open. |
+| [R568](RESULTS.md#r568) | A simple controlled-delay counterexample to a proposed inference, with no gravitational dynamics. |
