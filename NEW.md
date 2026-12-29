@@ -214,6 +214,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N270](#n270) | A sharp exterior slope test for thick sources and a tolerance for stray mass | ✅ Proved | 🔎 Full search | In [G41](PAPERS.md#g41) |
 | [N272](#n272) | How many settings can imitate a slower clock with several tuned modes? | ✅ Proved | 🔎 Full search | In [F19](PAPERS.md#f19) |
 | [N273](#n273) | When does a static clock comparison limit the production of slow scalar waves? | ✅ Proved | 🔎 Full search | In [G42](PAPERS.md#g42) |
+| [N275](#n275) | The all-input cost of one fixed two-field verifier | ✅ Proved | 🔎 Full search | In [F20](PAPERS.md#f20) |
 
 ## Small, but we found nobody who'd done it
 
@@ -291,6 +292,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N252](#n252) | A qubit on an odd ring has less room than its spectral bound allows | ✅ Proved | 🔎 Full search | Too small for a paper |
 | [N271](#n271) | A noisy static and pulsed test for a planar field | ✅ Proved | 🔎 Full search | In [F18](PAPERS.md#f18) |
 | [N274](#n274) | A finite disk pulse and steady mask with a sharp common cost | ✅ Proved | 🔎 Full search | Too small for a paper |
+| [N276](#n276) | When a bounded ordinary write defeats a calibrated dark detector | ✅ Proved | 🔎 Full search | Too small for a paper |
 
 ## Papers worth writing next
 
@@ -3874,6 +3876,32 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R601](RESULTS.md#r601)
 - **Working notes:** [explorations/common-modes/APERTURE.md](explorations/common-modes/APERTURE.md)
 
+<a id="n275"></a>
+### N275 · The all-input cost of one fixed two-field verifier
+
+✅ Proved · 🔎 Full search · In [F20](PAPERS.md#f20)
+
+- **Who could use it:** Researchers comparing restricted algebra tests and finite controllers can separate a single reusable witness from a separately optimised witness at each time.
+- **Closest earlier work:** F16 gives the path lower bound, Tal studies scalar block sensitivity, and commutant averaging is known. F15 gives the restricted parity comparison.
+- **What we add:** We found no earlier example of this matching occupation construction, the two allocation laws or the matching single-group interaction action in the stated class.
+- **What we searched:** 29 December 2026. Time bands, approximate inclusions, CAR influences, localised frames, block sensitivity and charged controllers, including arXiv and indexed GitHub and Zenodo. See PRIOR and UPPER.
+- **Paper:** Keep the probability fixed and distinguish right control action from the total apparatus.
+- **The full record:** [R606](RESULTS.md#r606), [R607](RESULTS.md#r607)
+- **Working notes:** [explorations/physical-observer/UPPER.md](explorations/physical-observer/UPPER.md)
+
+<a id="n276"></a>
+### N276 · When a bounded ordinary write defeats a calibrated dark detector
+
+✅ Proved · 🔎 Full search · Too small for a paper
+
+- **Who could use it:** Detector designers pricing isolation, calibrated collective effects and independent occupation records.
+- **Closest earlier work:** Channel speed limits and the phase versus path discrimination bound are known. F16 analyses fixed masks and retained reports.
+- **What we add:** We found no earlier example of the exact bounded-contact game with this calibrated effect and its all-cut comparison with fresh writes.
+- **What we searched:** 29 December 2026. Autonomous detectors, balanced signs, coherence distillation, multipath discrimination, Hamiltonian speed and constrained recovery. See CONTACT and PRIOR.
+- **Paper:** Keep the physical benchmark with F20 until the leakage and interface assumptions are better justified.
+- **The full record:** [R608](RESULTS.md#r608), [R609](RESULTS.md#r609)
+- **Working notes:** [explorations/physical-observer/CONTACT.md](explorations/physical-observer/CONTACT.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -3956,3 +3984,4 @@ Every result that still stands is either above or here.
 | [R588](RESULTS.md#r588) | A test of the formulas with synthetic spectra. The exact comparison and its verification are included with F17. |
 | [R600](RESULTS.md#r600) | A conditional corollary combining the independent-boson line formula with the comparison in G42. Separate priority is uncertain. |
 | [R602](RESULTS.md#r602) | The propagation of deterministic errors is a method for testing G41. The prospective test has no outcome yet. |
+| [R610](RESULTS.md#r610) | Conditional application of the established weighted computation path and an explicitly supplied receiver. This tests a proposed mechanism without claiming a new clock construction. |

@@ -5079,7 +5079,7 @@ status = "proved"
 checked = "read"
 claim = "For the binomial family a fixed input and fixed right operation with constant positive mean reverse minus probability require one-letter forward error at least of order (log M)^(1/12)/√M."
 why = "Transfer the whole orbit to one unitary and compare paths of anticommuting fields using the second moment of packet directions. An independent proof check covered conditional sampling."
-weak = "Requires a full free column, all-input norm estimates and uniform cuts. The exponent is a lower bound only."
+weak = "Requires a full free column, all-input norm estimates and uniform cuts. F16 gives a lower bound. F20 later matches it for refined copies."
 
 [[result]]
 id = "R575"
@@ -5304,3 +5304,55 @@ checked = "read"
 claim = "For two fast controls, fixed w<a and positive slope gap κ=η−a, the sharp fifth-root cost involves B ε/κ with a whole-spectrum ceiling and B ε/κ² when only the second mean is bounded. The lengths saturate at order one."
 why = "Three separated settings constrain the residual. The whole-spectrum ceiling controls the norm of its action on the hidden vector. Mean control alone needs a form estimate. Explicit chains match both, with a separate check of the gap powers."
 weak = "Constants are uniform in κ for fixed a,w and bounded slopes, with B sufficiently large. They need not be uniform as w approaches a."
+
+[[result]]
+id = "R606"
+paper = "F20"
+status = "proved"
+checked = "read"
+claim = "For a fixed positive success target below one, a single input and right operation on the F16 binomial orbit cost Θ(β(1+l√r)^(1/6)) in all-input one-letter error over a uniform interval of length l. Full-window log powers are 1/12 with refined copies and 1/3 with equal copies."
+why = "Trim the field-path comparison to the populated energy lines. A localised list of packet directions and a joint occupation flag with a linear taper attain the bound even at high occupation."
+weak = "β is peak group amplitude. Requires the free vacuum column, specified multiplicities and a fixed probability target. A separate suffix preserves window distance."
+
+[[result]]
+id = "R607"
+paper = "F20"
+status = "proved"
+checked = "read"
+claim = "At the optimal error scale θ, a fixed comparison of constant probability requires and admits total charged right-group action of order 1/θ."
+why = "The free column and conjugation transfer the left tests to right groups. Commutant averaging and integration allow shared auxiliary control. A prefix of field flips attains the order."
+weak = "Prices integrated interaction norms for individual group terms. It does not charge the full translation or imply local spin access to odd fields."
+
+[[result]]
+id = "R608"
+exploration = "explorations/physical-observer/CONTACT.md"
+status = "proved"
+checked = "read"
+claim = "For an even flat bank with named miss e≥1/M, the least worst miss after private occupation-preserving contact is e+(1−e) max(0,(M cos²α−1)/(M−1)), α=min(2Jt/ℏ,π/2)."
+why = "The relative speed from the blank limits packet survival. A collective dark effect gives the converse. A balanced private phase list attains it. Repeated lines admit a single all-cut bracket."
+weak = "Each site can use strength J. Requires an isolated controller and a common binary decoder with the same spectator. The adversarial effect is abstract."
+
+[[result]]
+id = "R609"
+exploration = "explorations/physical-observer/CONTACT.md"
+status = "proved"
+checked = "read"
+claim = "K separately charged direct dark writes of miss ε at every slot cost exactly Kℏ arccos(√ε)/(2 min(J,JΣ/M)) in contact time. The retained marks alone guarantee a downstream hit of at least (1−e)(1−ε^K) in the specified rotation model."
+why = "Sum the separate conditional ray angles. Equal simultaneous rotations attain them. Two different occupied sites differ at two pointers in each row."
+weak = "No relay or unpriced multi-pointer operation. A copied write need not improve the score. Delivery and preparation are separate."
+
+[[result]]
+id = "R610"
+exploration = "explorations/physical-observer/MACHINE.md"
+status = "proved"
+checked = "read"
+claim = "In the specified autonomous one-head machine, minimum ordinary error and maximum delivered packet gap at a designated mailbox are 1−d and d, where d is the binomial delivery tail."
+why = "Tracing the orthogonal head gives one common erased sector. A path-preserving write and OR on the same ports attain both bounds. A common lapse changes both deadlines together."
+weak = "Requires valid delivery, the stated input and output interactions, and one fixed inspection. The graph, time and phase controls are supplied. This is an exclusion on that apparatus."
+
+[[result]]
+id = "R611"
+exploration = "explorations/physical-observer/TESTS.md"
+status = "false"
+claim = "P51 predicted that the later 128-hop port would deliver below 63/64 at five sixths of peak time."
+why = "The delivery probability is between 0.9946473704 and 0.9946473707 by an integer enclosure. The 32-hop port is below threshold. All 480 ideal packet cuts passed their separate forecast."

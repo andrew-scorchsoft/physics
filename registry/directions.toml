@@ -3693,7 +3693,7 @@ id = "D236"
 title = "Does the cost of a visible interval survive a change of interaction?"
 status = "done"
 outcome = "F16, R572–576. A non-parity interaction attains the no-log rates. A fixed comparison pays extra for the binomial orbit. Calibrated mirror or local record access can already expose the failure."
-verdict = "Solved for window distance in the free-column family. The fixed-comparison optimum and an autonomous physical restriction remain open."
+verdict = "Solved for window distance in the free-column family. F20 later settles the fixed-comparison optimum for both F15 allocations. A general autonomous physical restriction remains open."
 question = "Can a non-parity coupling or physically restricted set of verifier inputs beat the square-root logarithmic penalty at one query while exposing a fixed interval throughout a window?"
 why = "The matched rates use a shared parity sector and comparisons on every input column. An effective observer may access only a small subset of the columns used to prove necessity."
 first = "Keep positive translation, sharp phase calibration, detector bank and uniform reverse signal. Allow mode-dependent right controls. Bound the Schmidt rank or construct a counterexample and charge every preparation and reusable filter."
@@ -3749,7 +3749,9 @@ notes = "explorations/causal-classicality/RESTART.md"
 [[direction]]
 id = "D238"
 title = "How much does one fixed reverse comparison cost?"
-status = "idea"
+status = "done"
+outcome = "F20 and R606–607. The matching full-window powers on log M are 1/12 for refined copies and 1/3 for equal copies. The same construction covers shrinking uniform windows and has a matching right action cost."
+verdict = "Solved for fixed success in the stated free-column model. A target tending to one and general nonuniform cut laws require further estimates."
 question = "For the F16 binomial orbit what is the least all-input one-letter error allowing one fixed preparation and one fixed right operation to sustain constant mean reverse probability?"
 why = "It decides whether an apparent interval can be tested without manufacturing a different witness for each cut."
 first = "Try controlled rotations with a smoothly decreasing dependence on total occupation. Test the same initial state and right unitary for all cuts."
@@ -3758,7 +3760,7 @@ from = ["R573", "R574"]
 spark = "The exponent on log M is between 1/12 and 1/2. Varying the right program eliminates this cost."
 closest = "Tal on block sensitivity and fermionic gradient bounds do not give the same conditional path estimate."
 searched = "29 December 2026. See SEARCH, GRAPH-SEARCH and FINAL-SEARCH in records-and-access. No solution found under these hypotheses."
-notes = "explorations/records-and-access/RESTART.md"
+notes = "explorations/physical-observer/README.md"
 
 [[direction]]
 id = "D239"
@@ -3777,7 +3779,9 @@ notes = "explorations/records-and-access/RESTART.md"
 [[direction]]
 id = "D240"
 title = "Can the transport hardware enforce an asymmetric choice of controls?"
-status = "idea"
+status = "next"
+outcome = "R608–611. A sharp contact law and a shared autonomous processor exclude this explanation for calibrated direct writes and the specified source. A single forward translation per shot also suffices with the two reusable transports."
+verdict = "No separation on these devices. Still open for autonomous media without the prescribed readout path or a supplied compiler. Test partial leakage in D254."
 question = "Can one coupled local dynamics carry the record payload and modular probe and supply a reproducible reverse comparison while physically excluding the reusable mirror and phase controls at the same deadline?"
 why = "Transporting two reference operations already gives an inclusion countertest. Local record taps and short phase programs can expose a supposedly hidden excitation even when the verifier cannot reverse the interaction."
 first = "Begin with a supplied spin walk. Specify the actual preparation, sealed outputs and conserved charges, then derive the reachable controls before testing the two transport residuals. Include an unknown phase on the joint input."
@@ -3786,7 +3790,7 @@ from = ["R572","R575","R576"]
 spark = "F16 needs no physical inversion if two linear transport controls exist. The all-cut Walsh blind subspace fails against richer tied local phases."
 closest = "Forward correlator protocols and toric phase designs supply ingredients, without pricing this common transport and sealed reader."
 searched = "29 December 2026. SEARCH and FINAL-SEARCH in records-and-access, with F15 and F14 interface comparisons. No general physical implication found."
-notes = "explorations/records-and-access/RESTART.md"
+notes = "explorations/physical-observer/README.md"
 
 [[direction]]
 id = "D245"
@@ -3893,6 +3897,34 @@ spark = "Increasing the gate delay from 0.01 to 0.05 already erases the unit-bud
 closest = "Positive quadrature and noisy spectral reconstruction in PLANE-SEARCH. Those tools leave the particular mask and time constraints open."
 searched = "29 December 2026. Smeared positive spectra, finite-time passive response, retarded fields, signed dual filters and robust discrimination."
 notes = "explorations/common-modes/APERTURE.md"
+
+[[direction]]
+id = "D253"
+title = "How much does a nearly perfect fixed comparison cost?"
+status = "idea"
+question = "For the refined F16 binomial orbit, what is the minimum all-input error when a single fixed preparation and right operation must give probability at least 1−M^(-γ) at every cut for fixed γ>0?"
+why = "A fixed positive probability and a near-perfect comparison could require different interaction costs, even though both directions already have large operator distance."
+first = "Optimise the width and spectral taper of a localised packet frame as the required missed weight shrinks. Compare it with the common parity construction on the entire interval."
+kill = "A fixed-probability construction has a uniform error constant at vanishing defect, or an existing time-band theorem already gives the sharp high-confidence order."
+from = ["D238","R606"]
+spark = "The localisation constants in the matched fixed-p proof deteriorate when more and more packet mass must be captured. The suffix controls operator distance only."
+closest = "F15 Theorem 6 treats common parity. R574 and F20 use a single fixed pair without that assumption."
+searched = "29 December 2026. Physical-observer PRIOR and UPPER, including the paired-field, block sensitivity, localisation and time-band checks. No general high-confidence law located."
+notes = "explorations/physical-observer/LOWER.md"
+
+[[direction]]
+id = "D254"
+title = "When does leakage from a recorder restore a dark packet?"
+status = "idea"
+question = "What is the sharp guaranteed downstream hit at a fixed contact deadline when the same coupling must leave usable records and a bounded part of their controller transcript reaches the decoder?"
+why = "A hidden phase programme can defeat all calibrated dark effects, while a fully disclosed programme can let a collective detector undo the operation."
+first = "Use an even flat bank, direct occupation contacts and a binary noisy side channel of measured trace-distance leakage. Calibrate named, quiet and packet inputs with the same spectator and require two separately readable acquisitions."
+kill = "A general instrument trade-off already fixes the full value, or the best countertest needs neither the records nor the hidden phases and reaches the same deadline."
+from = ["D240","R608","R609"]
+spark = "A private mask gives an exactly invertible hit curve, but the very clock that delivers the answer could disclose the mask. A marginal return test does not detect this."
+closest = "Bagan et al. 1708.03968 Theorem 2 covers path and phase discrimination. It does not include the apparatus contact budget or partial leakage to this adversarial effect."
+searched = "29 December 2026. Physical-observer PRIOR, CONTACT and PHYSICAL-REVIEW include coherent recovery, reference return, multipath marking and quantum speed limits. No solution for this joint score located."
+notes = "explorations/physical-observer/CONTACT.md"
 
 [[direction]]
 id = "D252"

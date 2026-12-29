@@ -82,6 +82,7 @@ flowchart TD
     F17["F17<br/>A tunable clock and hidden modes"]
     F18["F18<br/>Planar spectral weight"]
     F19["F19<br/>A second tuned mode"]
+    F20["F20<br/>Optimal error for a fixed verifier"]
   end
   ORIGINAL["2024 experiment"]
   ORIGINAL --> DS09
@@ -154,6 +155,8 @@ flowchart TD
   F15 --> F16
   F17 --> F19
   G41 --> G42
+  F15 --> F20
+  F16 --> F20
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed
@@ -235,9 +238,10 @@ Red outline: failed. Dashed outline: superseded.
 | [R126](RESULTS.md#r126) Under R123, for some positive σ the probability of the point response falling in any interval of radius exp(σT) is O(T^−1/8), uniformly over centres. This includes every fixed nontrivial smearing in G13 (4). At a possibly smaller exponential threshold the limiting probability of a small compact-source response is exactly the empty active sample probability. | None | [D41](DIRECTIONS.md#d41) |
 | [R127](RESULTS.md#r127) For every bounded nonnegative nonzero count weight at fixed positive density in four-dimensional Minkowski space the point response has a deterministic strictly positive finite limiting log rate in probability. The regularised log rate also converges in every finite positive moment of order at least one. | None | [D41](DIRECTIONS.md#d41) |
 | [R140](RESULTS.md#r140) Under R123, log |F_T| divided by T converges in probability to a deterministic positive finite g for the signed point response. The rate with log(1+|F_T|) converges in every finite L^p, p ≥ 1. For fixed weights g scales as the fourth root of the density. At ε = 0.03 the six- and eight-layer rules satisfy g ℓ_k < 2.04 and < 1.91 respectively. | None | [D48](DIRECTIONS.md#d48) |
+| [R141](RESULTS.md#r141) For the three archived sprinklings at ε = 0.03, replacing the median field by the median magnitude changes the seven-window slope from −0.0818 to +0.0592 for six count layers and from −0.1179 to +0.0024 for eight. | None | [D252](DIRECTIONS.md#d252) |
 | [R150](RESULTS.md#r150) At ε = 0.03, the six- and eight-layer count rules have point-response upper log rates strictly below 1.38 and 1.28 per nonlocality length, respectively. This holds for the RMS and almost surely for the limsup along one fixed ray. Thus it bounds the typical exponents in R140. The specific sufficient test of Appendix I fails at or below 1.35 and 1.25 respectively. | None | [D48](DIRECTIONS.md#d48), [D55](DIRECTIONS.md#d55) |
 | [R155](RESULTS.md#r155) For both signed count rules of G13 Section 5, the late-time lower and upper log rates of the root mean square divided by √ε tend to s*/2 as ε tends to zero. The upper log rate equals (s*/2)√ε + O(ε log²(1/ε)). The coefficient is between 1.259323971 and 1.259323973 for six layers and between 1.039822804 and 1.039822806 for eight, in smearing units. | None | [D56](DIRECTIONS.md#d56) |
-| [R156](RESULTS.md#r156) Under R155 the typical point rate g also satisfies g/√ε → s*/2. At any deterministic time T ≥ L log² L in smearing units, L = 1/√ε, the scaled log magnitude L log|F_T|/T converges to the same coefficient in probability as ε decreases. All positive moment norms up to order two have this leading growth rate. | None | [D56](DIRECTIONS.md#d56) |
+| [R156](RESULTS.md#r156) Under R155 the typical point rate g also satisfies g/√ε → s*/2. At any deterministic time T ≥ L log² L in smearing units, L = 1/√ε, the scaled log magnitude L log|F_T|/T converges to the same coefficient in probability as ε decreases. All positive moment norms up to order two have this leading growth rate. | None | [D56](DIRECTIONS.md#d56), [D252](DIRECTIONS.md#d252) |
 | [R164](RESULTS.md#r164) If gravity is a classical field that matter feels directly, and its average pull on light is causal and relativistic, empty space makes light at an infinite rate at lowest order. Giving the noise a preferred frame doesn't help. | None | [D121](DIRECTIONS.md#d121) |
 | [R166](RESULTS.md#r166) If Einstein's average pull on light held for all changing fields longer than 52 micrometres, up to a total pair energy E, the glow would beat the measured gamma-ray sky unless E is below about 0.7 MeV. | None | [D125](DIRECTIONS.md#d125) |
 | [R169](RESULTS.md#r169) If pressure in a star never passes a third of energy density, and sound never beats light, a stable star has GM/Rc² below 0.312583. So a more compact star would have a negative trace anomaly somewhere inside. | None | [D66](DIRECTIONS.md#d66) |
@@ -477,6 +481,9 @@ Red outline: failed. Dashed outline: superseded.
 | [R599](RESULTS.md#r599) For the bounded densities and internal sources of G42, a nonnegative probe gives uniform linear control precisely when its mean nearby source mass F(r) has positive liminf of F(r)/r³ at zero. With capped couplings the sharp error powers for adjacent boxes and tangent balls with volume probes are 2/3 and 1/2. | None | [D249](DIRECTIONS.md#d249) |
 | [R601](RESULTS.md#r601) For the finite disk pulse and steady gate with errors and delay at most 0.01, either reading alone permits weight below one. The same positive planar spectrum needs about 1.030825 for both, attained by one mass. | None | [D251](DIRECTIONS.md#d251) |
 | [R605](RESULTS.md#r605) For two fast controls, fixed w<a and positive slope gap κ=η−a, the sharp fifth-root cost involves B ε/κ with a whole-spectrum ceiling and B ε/κ² when only the second mean is bounded. The lengths saturate at order one. | None | [D250](DIRECTIONS.md#d250) |
+| [R606](RESULTS.md#r606) For a fixed positive success target below one, a single input and right operation on the F16 binomial orbit cost Θ(β(1+l√r)^(1/6)) in all-input one-letter error over a uniform interval of length l. Full-window log powers are 1/12 with refined copies and 1/3 with equal copies. | None | [D253](DIRECTIONS.md#d253) |
+| [R608](RESULTS.md#r608) For an even flat bank with named miss e≥1/M, the least worst miss after private occupation-preserving contact is e+(1−e) max(0,(M cos²α−1)/(M−1)), α=min(2Jt/ℏ,π/2). | None | [D254](DIRECTIONS.md#d254) |
+| [R609](RESULTS.md#r609) K separately charged direct dark writes of miss ε at every slot cost exactly Kℏ arccos(√ε)/(2 min(J,JΣ/M)) in contact time. The retained marks alone guarantee a downstream hit of at least (1−e)(1−ε^K) in the specified rotation model. | None | [D254](DIRECTIONS.md#d254) |
 
 ## The thread running through it
 

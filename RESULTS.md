@@ -617,6 +617,12 @@ None of this says whether a result matters, or whether specialists already know 
 | [R603](#r603) | A complete isolated clock record uniquely fixes how much energy the same modes receive from arbitrary ordinary sources. | ❌ False |  | [notes](explorations/common-modes/FIELD.md) |
 | [R604](#r604) | Remote redshift forces a material clock to stop locally at a regular Schwarzschild horizon, and a number-conserving exchange produces Hawking radiation from its vacuum. | ❌ False |  | [notes](explorations/common-modes/HORIZON.md) |
 | [R605](#r605) | For two fast controls, fixed w<a and positive slope gap κ=η−a, the sharp fifth-root cost involves B ε/κ with a whole-spectrum ceiling and B ε/κ² when only the second mean is bounded. The lengths saturate at order one. | ✅ Proved | 👀 Read only | [notes](explorations/common-modes/THREE-POINT.md) |
+| [R606](#r606) | For a fixed positive success target below one, a single input and right operation on the F16 binomial orbit cost Θ(β(1+l√r)^(1/6)) in all-input one-letter error over a uniform interval of length l. Full-window log powers are 1/12 with refined copies and 1/3 with equal copies. | ✅ Proved | 👀 Read only | [F20](PAPERS.md#f20) |
+| [R607](#r607) | At the optimal error scale θ, a fixed comparison of constant probability requires and admits total charged right-group action of order 1/θ. | ✅ Proved | 👀 Read only | [F20](PAPERS.md#f20) |
+| [R608](#r608) | For an even flat bank with named miss e≥1/M, the least worst miss after private occupation-preserving contact is e+(1−e) max(0,(M cos²α−1)/(M−1)), α=min(2Jt/ℏ,π/2). | ✅ Proved | 👀 Read only | [notes](explorations/physical-observer/CONTACT.md) |
+| [R609](#r609) | K separately charged direct dark writes of miss ε at every slot cost exactly Kℏ arccos(√ε)/(2 min(J,JΣ/M)) in contact time. The retained marks alone guarantee a downstream hit of at least (1−e)(1−ε^K) in the specified rotation model. | ✅ Proved | 👀 Read only | [notes](explorations/physical-observer/CONTACT.md) |
+| [R610](#r610) | In the specified autonomous one-head machine, minimum ordinary error and maximum delivered packet gap at a designated mailbox are 1−d and d, where d is the binomial delivery tail. | ✅ Proved | 👀 Read only | [notes](explorations/physical-observer/MACHINE.md) |
+| [R611](#r611) | P51 predicted that the later 128-hop port would deliver below 63/64 at five sixths of peak time. | ❌ False |  | [notes](explorations/physical-observer/TESTS.md) |
 
 ## Details
 
@@ -2112,6 +2118,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Hold the tube, bins, sprinklings and windows fixed. Also take magnitudes just after the median to separate the effect of cancellation across sprinklings. Independent median and regression calculations replicated the fits.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** A descriptive comparison on one finite data set with initial-layer fields. It cannot measure the point exponent in R140 or date the onset of growth.
+- **Used in:** [D252](DIRECTIONS.md#d252)
 - **Source:** [G13](PAPERS.md#g13)
 
 <a id="r150"></a>
@@ -2144,7 +2151,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Two sets of empty pairs transfer D51's Gaussian estimate from a random displacement to prescribed endpoints. Time discounting makes every skipped-point error smaller than the retained scale. The midpoint comparison accumulates the errors on a geometrically shrinking branch. Independent readers tested the insertion law, shifts, overlaps, anti-concentration and accumulated loss. The four-point identity passed 768 exact finite tests.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The bound is uniform in the failure probabilities at prescribed times. It does not give simultaneous success along an entire ray. It neither predicts the onset for finite detectors nor rules out a gap at fixed noise. No specialist review.
-- **Used in:** [D56](DIRECTIONS.md#d56)
+- **Used in:** [D56](DIRECTIONS.md#d56), [D252](DIRECTIONS.md#d252)
 - **Source:** [G13](PAPERS.md#g13)
 
 <a id="r157"></a>
@@ -6444,7 +6451,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Transfer the whole orbit to one unitary and compare paths of anticommuting fields using the second moment of packet directions. An independent proof check covered conditional sampling.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** Requires a full free column, all-input norm estimates and uniform cuts. The exponent is a lower bound only.
+- **Weak point:** Requires a full free column, all-input norm estimates and uniform cuts. F16 gives a lower bound. F20 later matches it for refined copies.
 - **Used in:** [D238](DIRECTIONS.md#d238)
 - **Source:** [F16](PAPERS.md#f16)
 
@@ -6707,3 +6714,64 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Constants are uniform in κ for fixed a,w and bounded slopes, with B sufficiently large. They need not be uniform as w approaches a.
 - **Used in:** [D250](DIRECTIONS.md#d250)
 - **Source:** [notes](explorations/common-modes/THREE-POINT.md)
+
+<a id="r606"></a>
+### R606 · ✅ Proved
+
+**For a fixed positive success target below one, a single input and right operation on the F16 binomial orbit cost Θ(β(1+l√r)^(1/6)) in all-input one-letter error over a uniform interval of length l. Full-window log powers are 1/12 with refined copies and 1/3 with equal copies.**
+
+- **Why:** Trim the field-path comparison to the populated energy lines. A localised list of packet directions and a joint occupation flag with a linear taper attain the bound even at high occupation.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** β is peak group amplitude. Requires the free vacuum column, specified multiplicities and a fixed probability target. A separate suffix preserves window distance.
+- **Used in:** [D253](DIRECTIONS.md#d253)
+- **Source:** [F20](PAPERS.md#f20)
+
+<a id="r607"></a>
+### R607 · ✅ Proved
+
+**At the optimal error scale θ, a fixed comparison of constant probability requires and admits total charged right-group action of order 1/θ.**
+
+- **Why:** The free column and conjugation transfer the left tests to right groups. Commutant averaging and integration allow shared auxiliary control. A prefix of field flips attains the order.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Prices integrated interaction norms for individual group terms. It does not charge the full translation or imply local spin access to odd fields.
+- **Source:** [F20](PAPERS.md#f20)
+
+<a id="r608"></a>
+### R608 · ✅ Proved
+
+**For an even flat bank with named miss e≥1/M, the least worst miss after private occupation-preserving contact is e+(1−e) max(0,(M cos²α−1)/(M−1)), α=min(2Jt/ℏ,π/2).**
+
+- **Why:** The relative speed from the blank limits packet survival. A collective dark effect gives the converse. A balanced private phase list attains it. Repeated lines admit a single all-cut bracket.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Each site can use strength J. Requires an isolated controller and a common binary decoder with the same spectator. The adversarial effect is abstract.
+- **Used in:** [D254](DIRECTIONS.md#d254)
+- **Source:** [notes](explorations/physical-observer/CONTACT.md)
+
+<a id="r609"></a>
+### R609 · ✅ Proved
+
+**K separately charged direct dark writes of miss ε at every slot cost exactly Kℏ arccos(√ε)/(2 min(J,JΣ/M)) in contact time. The retained marks alone guarantee a downstream hit of at least (1−e)(1−ε^K) in the specified rotation model.**
+
+- **Why:** Sum the separate conditional ray angles. Equal simultaneous rotations attain them. Two different occupied sites differ at two pointers in each row.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** No relay or unpriced multi-pointer operation. A copied write need not improve the score. Delivery and preparation are separate.
+- **Used in:** [D254](DIRECTIONS.md#d254)
+- **Source:** [notes](explorations/physical-observer/CONTACT.md)
+
+<a id="r610"></a>
+### R610 · ✅ Proved
+
+**In the specified autonomous one-head machine, minimum ordinary error and maximum delivered packet gap at a designated mailbox are 1−d and d, where d is the binomial delivery tail.**
+
+- **Why:** Tracing the orthogonal head gives one common erased sector. A path-preserving write and OR on the same ports attain both bounds. A common lapse changes both deadlines together.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Requires valid delivery, the stated input and output interactions, and one fixed inspection. The graph, time and phase controls are supplied. This is an exclusion on that apparatus.
+- **Source:** [notes](explorations/physical-observer/MACHINE.md)
+
+<a id="r611"></a>
+### R611 · ❌ False
+
+**P51 predicted that the later 128-hop port would deliver below 63/64 at five sixths of peak time.**
+
+- **Why:** The delivery probability is between 0.9946473704 and 0.9946473707 by an integer enclosure. The 32-hop port is below threshold. All 480 ideal packet cuts passed their separate forecast.
+- **Source:** [notes](explorations/physical-observer/TESTS.md)

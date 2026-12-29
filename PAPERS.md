@@ -311,7 +311,7 @@ On a spacetime made of randomly scattered points, a wide class of step-by-step r
 
 - **Results:** [R123](RESULTS.md#r123), [R124](RESULTS.md#r124), [R126](RESULTS.md#r126), [R140](RESULTS.md#r140), [R141](RESULTS.md#r141), [R150](RESULTS.md#r150), [R155](RESULTS.md#r155), [R156](RESULTS.md#r156), [R157](RESULTS.md#r157), [R469](RESULTS.md#r469), [R471](RESULTS.md#r471), [R473](RESULTS.md#r473), [R474](RESULTS.md#r474), [R483](RESULTS.md#r483), [R484](RESULTS.md#r484)
 - **What it leaves open:** Whether a rule that uses only the order can cope with a mass that differs from place to place (D208). Whether a quiet massive rule can work in an expanding universe without being told how fast it expands (D209). Whether noise breaks up a bound state on a typical random spacetime, or only on rare ones (D31). Whether a quantum sum over many of them cancels the growth. How tightly we can bound the signed point rate (D48), whether an RMS limit exists at fixed smearing (D56), whether the two rates differ there, and how detector averaging changes them.
-- **Questions it raised:** [D48](DIRECTIONS.md#d48), [D56](DIRECTIONS.md#d56)
+- **Questions it raised:** [D48](DIRECTIONS.md#d48), [D56](DIRECTIONS.md#d56), [D252](DIRECTIONS.md#d252)
 - **AI used:** Claude and OpenAI Codex, with separate agents for the proofs, code, searches and refereeing
   - Claude: Wrote version 11, with separate Claude agents for the proofs, runs, searches and refereeing behind Section 9. The record doesn't say clearly who did which part of versions 1 to 10.
 - **Checks so far:** Two referees read the finished paper cold, half each. They found no error in a theorem, one constant with too wide a range in a proof, and one false side remark. Both are fixed, and a fresh agent checked the fixes. Another opened every cited source. The exact formulas agree with separate simulations. An earlier proof of the growth rate had a gap and was replaced. An agent given only the question proved the growth its own way. The exact rate with true volumes was added last, and a third referee found no error in it. Andrew's review then found a false inequality in the proof of Theorem 4 that the referees had missed. The theorem stands, and a fourth referee checked the corrections. Two fresh AI readers checked the typical bounds in Appendix F. Separate readers checked the midpoint comparison and the shortfall estimate in Appendix G. There are 24 exact finite checks of the product identity. Two readers found a boundary gap in Appendix H. Two fresh AI readers checked the repair and the limiting argument. Separate calculations replicated the eight upper bounds and the 60 fitted slopes. Appendix I was checked separately for its ordered expansion, shared volume and conversion to point and ray bounds. Independent calculations checked the interval certificates. Readers checked the D49 and D51 inputs to Appendix J, the prescribed-point argument, error accumulation and both coefficient enclosures. The four-point identity passed 768 exact tests. Five fresh AI referees then read the whole of version 8, one block of proofs each, and found no error in a theorem. Version 9 corrects claims that went further than the evidence, above all about bound states. Version 10 adds a one-line example, checked by two agents, and a credit. Version 11 adds Section 9, on masses that change. Its theorem and its no-go were rederived by a fresh referee, its two warnings by another with new code, and its four-dimensional runs by a second program. A cold reader found no wrong formula but 20 places where the wording, a condition or a credit was wrong. Those are fixed, a second program confirmed the reader's main counterexample, and only the drafting agent has read the fixes.
@@ -972,7 +972,7 @@ Can a finite modular experiment hide forward errors while the same verifier cons
 
 - **Builds on:** [F15](PAPERS.md#f15)
 - **Results:** [R572](RESULTS.md#r572), [R573](RESULTS.md#r573), [R574](RESULTS.md#r574)
-- **What it leaves open:** Is the fixed-verifier exponent optimal? Can a propagating device provide these calibrations while restricting the reusable operations?
+- **What it leaves open:** F20 later matches the fixed-verifier exponent for refined copies. Can a propagating device provide these calibrations while restricting the reusable operations?
 - **AI used:** OpenAI Codex
   - OpenAI Codex: under Andrew Ward’s direction the agents supplied the derivations, literature comparison, counterexamples, experiments, manuscript and internal checks.
 - **Checks so far:** Separate AI readers checked the programmable coupling, fixed-input estimate, physical interfaces and revised manuscript. No human specialist review.
@@ -1055,3 +1055,19 @@ Can a bound on a static clock shift limit the energy the same source puts into s
 - **AI used:** OpenAI Codex
   - OpenAI Codex: common-field model, source calculations, literature comparisons, independent derivations and criticisms, computation, manuscript and internal review. Andrew Ward supplied the common-interaction question.
 - **Checks so far:** Rechecked the stress example, energy normalisation and translation term. Independent derivation of the aperture criterion and rates. Final reader checked the proofs. No specialist validation or measured halo.
+
+<a id="f20"></a>
+## F20 · The optimal error for a fixed verifier
+
+🟢 Current · 2026-12-29 · [PDF](explorations/physical-observer/fixed-observer.pdf) · [Source and files](explorations/physical-observer)
+
+How well can a translation pass every single-operation test when one prepared state and one right operation must expose the reverse error at a time chosen later?
+
+**Verdict:** A tapered test of two nearby occupations attains the fixed-probability bound. For the full binomial window the power of log M is 1/12 with refined copies and 1/3 with equal copies. The specified right control action has a matching order.
+
+- **Builds on:** [F15](PAPERS.md#f15), [F16](PAPERS.md#f16)
+- **Results:** [R606](RESULTS.md#r606), [R607](RESULTS.md#r607)
+- **What it leaves open:** What if the success probability must approach one (D253)? Can finite-range spin controls reach this cost, and can a common physical apparatus keep every alternative comparison inaccessible (D240, D254)?
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: search, paired occupation construction, trimmed lower bound, control analysis, numerical tests, writing and independent internal proof reviews. Andrew Ward set the physical question and requested the fixed and late-choice comparisons.
+- **Checks so far:** Separate AI readers checked the derivations and final manuscript. Independent packet and clock replays retain the failed P51 delivery forecast. No external specialist review.

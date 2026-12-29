@@ -1,0 +1,12 @@
+r=144 end=2 cuts=54 min0=0.463593709 min2=0.925378640
+r=144 end=2.25 cuts=58 min0=0.463982999 min2=0.926581844
+r=576 end=2 cuts=70 min0=0.463711876 min2=0.925720596
+r=576 end=2.25 cuts=78 min0=0.463200992 min2=0.925163990
+r=2304 end=2 cuts=102 min0=0.463633535 min2=0.925964264
+r=2304 end=2.25 cuts=118 min0=0.463633535 min2=0.925964264
+L=32 port=24 d(5/6)=0.999815666208
+L=32 port=28 d(5/6)=0.940134539413
+L=128 port=96 d(5/6)=0.999999999987
+L=128 port=112 d(5/6)=0.994647370578
+P51 FAILED: 0.9946473704 < d(128,112,5/6) < 0.9946473707, both endpoints above 63/64.
+Replay agrees with the frozen run including its failed forecast. Max difference 5.23e-13.
