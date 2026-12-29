@@ -52,7 +52,7 @@ The two square-root terms also match known optimal decoding. [Zhou et al., 2501.
 
 ## (b) When each party holds a copy and can only act locally
 
-With perfect copies the joint state is $M^{-1/2}\sum_i(\pm1)^{x z_i}|i\rangle_A|i\rangle_B\cdots$. Across any cut this is one of two orthogonal, maximally entangled states of dimension $M$.
+With perfect copies the joint state is $M^{-1/2}\sum_i z_i^{\,x}|i\rangle_A|i\rangle_B\cdots$, with $z_i=\pm1$ and $x$ the influence bit. Across any cut this is one of two orthogonal, maximally entangled states of dimension $M$.
 
 | Source, opened | Exact statement | What it leaves |
 |---|---|---|
@@ -78,7 +78,7 @@ With perfect copies the joint state is $M^{-1/2}\sum_i(\pm1)^{x z_i}|i\rangle_A|
 3. She uses the instrument from (a). She gets $G=1$ with address error $1-[1-(2-\sqrt2)/M]^2$, the joint optimum.
 4. She reads her address and phones it to Bob, who rewrites his row.
 
-On named runs both rows now pass the audit with that same small error. I simulated the whole protocol at $M=2,4,8,16,64$. It gave $G=1$ and exactly the collective error each time. The proof is one line, because step 1 leaves Alice's row in $M^{-1/2}\sum_i(\pm1)^{z_i}|i\rangle$ after the correction. Teleporting isn't needed, and neither is entanglement.
+On named runs both rows now pass the audit with that same small error. I simulated the whole protocol at $M=2,4,8,16,64$. It gave $G=1$ and exactly the collective error each time. The proof is one line, because step 1 leaves Alice's row in $M^{-1/2}\sum_i z_i^{\,x}|i\rangle$ after the correction. Shared entanglement isn't needed. The signal S can be measured the same way as Bob's row.
 
 Bob's record is then a **substitute** in the game's sense. No audit of the address can show that (compare R453). Only custody can, or a finer score:
 
