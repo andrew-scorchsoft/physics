@@ -29,3 +29,15 @@ What would be interesting is something in between: a price set by how the patter
 ## Rules
 
 One agent searches and another works on the kill tests. Nothing is called proved until the search reports. A fresh agent referees whatever survives.
+
+## Added the same day: is the clock itself an observer?
+
+Andrew asked this while the first two agents were at work ("Isn't the clock itself an observer"). It is a fair hit on the model. We treated a clock as a number that somebody doesn't know. A real clock is a physical system that meets the event. The lead's first reading, not checked:
+
+* **A clock can hold the key.** If Alice's record says $i+g$, the value of $g$ is in her clock's hand. Leaving the clock out of the meeting is what makes $g$ unknown.
+* **A clock can be a witness.** If stamping the event changes the clock in a way that depends on the slot, the clock is one more record. Round one showed that one unnoticed record hides the influence even from the full joint test.
+* **There is no outside frame.** We fixed the sign "in the event's own frame". Physically that frame is another clock: the one belonging to whatever caused the influence. Only differences between clocks can be observed.
+
+**Question.** Put every clock in as a finite quantum system, with nothing outside. Which clocks must come to the meeting, how much does stamping the event tell a clock of a given size and energy, and is there then a least total cost for finding the influence?
+
+**Kill tests.** It reduces to known results (reference frames, Salecker–Wigner clocks, conservation-law limits on measurement) or to our own R669 and the hidden-recorder result in [ORDER](../ORDER.md). Or a clock can stamp an event for free, so that calling it an observer changes nothing.
