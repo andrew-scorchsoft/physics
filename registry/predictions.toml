@@ -352,3 +352,16 @@ rivals = "Ordinary quantum theory predicts all of it, so passing supports nothin
 status = "waiting"
 date = "2026-12-28"
 by = "D194 experiment design agent. For a future independent hardware test."
+
+[[prediction]]
+id = "P28"
+title = "Shared loss changes the chance that every learner answers correctly"
+expect = "Exact repetition, shared gate, isolated and parity hub probabilities in explorations/requirements-for-complexity/FREEZE.md. In particular the hub predicts p 2^(−k) + (1−p)(1−p/2)^(k−1)."
+because = "D212. Faults on separate cells are independent, repeated uses of one cell share a fault."
+from = ["D212"]
+where = "Simulation only. Enumerate erasures and flips on the fixed grids including the separate 6-port and parity tests in FREEZE.md."
+fails_if = "Any exact difference on the grid, including the negative controls."
+rivals = "Elementary probability predicts all of these. No test of an asymptotic converse or of real hardware."
+status = "ready"
+date = "2026-12-29"
+by = "D212 lead before testing"
