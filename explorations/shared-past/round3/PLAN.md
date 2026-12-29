@@ -49,3 +49,19 @@ Andrew asked this while the first two agents were at work ("Isn't the clock itse
 | Search | [Detection with an unknown pattern is KNOWN](SEARCH-CLOCK.md): Deutsch and Jozsa. Only the price in record error looks open |
 | The signal's clock | **Kill condition 1 is met** ([note](CLOCK.md)). S can read its slot as a wave. Its clock error is then an overall phase and drops out. What sets the price is how well the two *records agree with each other*, not whether anyone knows the true time. The test becomes almost certain and not certain. A referee is checking it |
 | The clock as an observer | An agent is building the model with every clock inside it |
+
+## The classical clock (Andrew, 29 December 2026)
+
+**Andrew's idea (paraphrase).** The clocks we experience are classical, as we are. Many paths have already converged before a clock exists that anyone can read. So that convergence is itself an act of observation, made before anyone looks. He linked it to Stephen Wolfram's picture, in which observers are inside the thing they observe.
+
+**What Wolfram says, opened 29 December 2026.** In ["Observer Theory"](https://writings.stephenwolfram.com/2023/12/observer-theory/) (2023): "In observation, one's equivalencing together different states", and "all we perceive is a single thread of history". In ["On the Nature of Time"](https://writings.stephenwolfram.com/2024/10/on-the-nature-of-time/) (2024) a clock's uniform time is compared with heat: the details of how it works drop out. These are a framework and not a tested theory. Nothing below depends on it.
+
+**A sharp version we can test (lead's reading, CONJECTURE until checked).** Call a clock classical if many things around it already hold its reading.
+
+* *That helps.* It is why Alice's and Bob's clocks agree, and [agreement is all they need](CLOCK.md).
+* *It also hurts.* Once the surroundings hold the *event's* time to within a tick of $T$ slots, alternatives in different ticks can no longer interfere. That part of the past is settled before anyone looks.
+* *What is left* is the influence that acts between alternatives which the classical clock counts as the same moment. If the sign balances inside each tick, the event behaves like a packet of $T$ slots and not $M$, so the price should be of order $w/T$. If the sign is constant across each tick it is hidden from everyone.
+
+So the claim would be: **a hidden cause can be found only through differences too fine for the classical clock to have noticed, by observers whose records agree more finely than that.**
+
+**What would kill it.** It is ordinary which-path complementarity with a new name and gives no new number. Or a clock can be classical without its surroundings learning the event's time at all, in which case the second point fails.
