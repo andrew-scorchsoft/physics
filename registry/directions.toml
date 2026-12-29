@@ -4103,7 +4103,7 @@ verdict = "No mechanism, and not a breakthrough. The main arguments were already
 [[direction]]
 id = "D260"
 title = "Do lattice models with emergent gravitons drag frames Einstein's way?"
-status = "active"
+status = "done"
 question = "In a local lattice model whose low-energy waves are gravitons, let the matter be the model's own excitations. Does a pair of spinning lumps show Einstein's frame dragging, a true 1/r pull and one speed of light, without any of these being put in?"
 why = "Frame dragging rules out an ordinary medium that merely settles around matter. The live route is matter that carries the charge of a momentum constraint. A yes would be a working example of gravity from ordinary quantum parts. A no would tell people building these models what is still missing."
 first = "Take one published model with a momentum constraint and work out which of its excitations carry momentum charge. Compute the energy of two of them, moving the same way and opposite ways, before asking about universality."
@@ -4112,8 +4112,9 @@ from = ["D259","R637"]
 spark = "The sign of frame dragging comes from a constraint in Einstein's theory, and a hostile review confirmed that an ordinary settling medium gets it backwards."
 closest = "Gu and Wen 0907.1203 have the helicity-2 waves. Pretko 1702.07613 couples immobile excitations to such a field and finds attraction, usually short-ranged. Neither abstract mentions frame dragging or a shared light cone."
 searched = "29 December 2026. Seven short arXiv abstract searches, and what our prior-art files had already opened. Pretko was read as an abstract only. This is not a full search."
-notes = "explorations/one-stuff/START.md"
-
+notes = "explorations/one-stuff/README.md"
+outcome = "The signs were already in print: like masses attract only in Gu and Wen's less reliable model, and momentum charges behave as Einstein says. We add that a moving body's real momentum can't be an exact charge on a lattice with finitely many states per site."
+verdict = "Answered. No lattice model derives equal coupling or one light speed. Gravity that emerges only at long wavelength isn't excluded."
 
 [[direction]]
 id = "D261"
@@ -4146,7 +4147,7 @@ notes = "explorations/shared-past/MESSAGES.md"
 [[direction]]
 id = "D263"
 title = "Which routes from matter's own dynamics to gravity survive a first hard test?"
-status = "active"
+status = "done"
 question = "Of the published and home-made ideas in which matter, its quantum state or the vacuum makes the field that sets the rate of time, which can give attraction, light bending and Einstein's frame dragging at once without putting them in by hand?"
 why = "D259 closed the simplest route. People working on emergent gravity compare these ideas one at a time. The same tests applied to all of them would show which one deserves a long effort, or a shared reason why they fail."
 first = "One agent per route. Search first, try the kill condition second, then do a single deciding calculation."
@@ -4155,4 +4156,34 @@ from = ["D259","D260"]
 spark = "Andrew Ward, 29 December 2026 (paraphrase). Asked whether gravity could still be explained by a related idea once inner frequencies had dropped out, and asked for several routes to be tried in parallel."
 closest = "Carlip 1207.2504 reviews the challenges for emergent gravity. D259 LIGHT has a shorter table for the ideas closest to vibration."
 searched = "29 December 2026. Repository search only at the time of the claim. Each route begins with its own literature search."
-notes = "explorations/one-stuff/START.md"
+notes = "explorations/one-stuff/README.md"
+outcome = "None of nine routes gives a mechanism. Each needs a geometry or an exact rule for energy and momentum put in by hand. Two small theorems came out: waves are at least as strong as frame dragging, and finitely many states per site rule out exact boosts."
+verdict = "No breakthrough. The two theorems are small and sound. What's left is why an exact shared rule should arise at all."
+
+[[direction]]
+id = "D264"
+title = "How hot can matter get before relativity must fail on a lattice?"
+status = "idea"
+question = "For a lattice with a given number of states per site and a given strength of interaction, what is the highest temperature at which matter can still behave as a relativistic fluid?"
+why = "Exact relativity is impossible with finitely many states per site, but the failure is unseen at low energy. A proved ceiling would tell people simulating field theories on qubits how many states they need, and give proposals for a finite-state universe something to be tested against."
+first = "A relativistic fluid at rest has momentum fluctuations of temperature squared times entropy density. Bound both sides for a finite-range lattice model, starting with free fermions in one dimension."
+kill = "The ceiling is just the temperature at which the lattice spacing is resolved, with no use for the number of states, or someone has already proved one."
+from = ["D260","R655"]
+spark = "The blind proof showed that the algebra fails by at least the size of the energy itself once every state counts, though it can hold at low energy. Something must give in between."
+closest = "Shao and Sopenko 2611.05329 need infinitely many states per site for exact symmetry. We found no temperature limit there."
+searched = "29 December 2026. T-BLIND.md's search on lattice relativity. No separate search for a temperature ceiling yet, so start with one."
+notes = "explorations/one-stuff/T-BLIND.md"
+
+[[direction]]
+id = "D265"
+title = "Can satellite maps of Earth's gravity limit dark energy that hides everywhere else?"
+status = "idea"
+question = "In dark-energy theories whose extra force is screened in the Solar System, how tightly do Earth's gravity harmonics, measured at several heights, limit the couplings that leave a body's uneven shape unscreened?"
+why = "These theories pass light bending and planetary tests by design. If Earth's bulge isn't screened, satellite data already in hand could test them, with no new mission."
+first = "Take the published unscreened quadrupole and work out how Earth's J2 would seem to change between low orbit, LAGEOS height and the Moon."
+kill = "The effect has the same dependence on height as an ordinary quadrupole, so it only rescales J2, or gravitational-wave limits on these couplings are already tighter."
+from = ["D263","R654"]
+spark = "We tried to use frame dragging to limit these theories, found it 35 times too weak, and noticed a 2026 paper saying their quadrupoles aren't screened."
+closest = "2607.09098 finds the unscreened quadrupole. We found no use of satellite gravity harmonics."
+searched = "29 December 2026. X-SEARCH.md, a search on frame dragging in these theories. The harmonics question itself hasn't had a full search."
+notes = "explorations/one-stuff/X-SEARCH.md"

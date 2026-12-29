@@ -223,10 +223,12 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D257 · Can field oscillations made by matter explain the phase counts of distant clocks?](#d257) | Done | At fixed exterior mass, can a time-dependent field yield universal additive redshift over several radii, with the same free fall and light transfer? |
 | Not yet | [D258 · Can a clock network distinguish a spherical pulse from motion of its supports?](#d258) | Idea | Do calibrated proper accelerations and finite two-way optical links at three radii identify the second-order count residual of G45 without assuming scalar calibration or exact station keeping? |
 | Not yet | [D259 · At fixed total energy, does a body's inner motion change the passage of time around it?](#d259) | Done | Can the dynamics that binds matter generate a persistent equilibrium field that sets the rate of other clocks, and does any prediction then depend on the internal frequencies once total rest energy, centre and shape are fixed? |
-| Not yet | [D260 · Do lattice models with emergent gravitons drag frames Einstein's way?](#d260) | Active | In a local lattice model whose low-energy waves are gravitons, let the matter be the model's own excitations. Does a pair of spinning lumps show Einstein's frame dragging, a true 1/r pull and one speed of light, without any of these being put in? |
+| Not yet | [D260 · Do lattice models with emergent gravitons drag frames Einstein's way?](#d260) | Done | In a local lattice model whose low-energy waves are gravitons, let the matter be the model's own excitations. Does a pair of spinning lumps show Einstein's frame dragging, a true 1/r pull and one speed of light, without any of these being put in? |
 | Not yet | [D261 · Does lacking a common clock lock observers' records?](#d261) | Next | Two laboratories record the same event in time slots, each with its own unknown clock origin. Does their real recording medium produce near-uniform independent shifts of the labels, and what is the smallest shared time or phase reference that lets messages expose a hidden influence at gap G while each record keeps error at most δ? |
 | Not yet | [D262 · What does a perfect message-only test cost two readable records?](#d262) | Idea | With two holders who can read their own labels and messages only, what is the smallest worst-case address error for a perfect test between two flat packets that differ by a balanced sign on M slots? |
-| Not yet | [D263 · Which routes from matter's own dynamics to gravity survive a first hard test?](#d263) | Active | Of the published and home-made ideas in which matter, its quantum state or the vacuum makes the field that sets the rate of time, which can give attraction, light bending and Einstein's frame dragging at once without putting them in by hand? |
+| Not yet | [D263 · Which routes from matter's own dynamics to gravity survive a first hard test?](#d263) | Done | Of the published and home-made ideas in which matter, its quantum state or the vacuum makes the field that sets the rate of time, which can give attraction, light bending and Einstein's frame dragging at once without putting them in by hand? |
+| Not yet | [D264 · How hot can matter get before relativity must fail on a lattice?](#d264) | Idea | For a lattice with a given number of states per site and a given strength of interaction, what is the highest temperature at which matter can still behave as a relativistic fluid? |
+| Not yet | [D265 · Can satellite maps of Earth's gravity limit dark energy that hides everywhere else?](#d265) | Idea | In dark-energy theories whose extra force is screened in the Solar System, how tightly do Earth's gravity harmonics, measured at several heights, limit the couplings that leave a body's uneven shape unscreened? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -3245,17 +3247,18 @@ Can the dynamics that binds matter generate a persistent equilibrium field that 
 <a id="d260"></a>
 ### D260 · Do lattice models with emergent gravitons drag frames Einstein's way?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 In a local lattice model whose low-energy waves are gravitons, let the matter be the model's own excitations. Does a pair of spinning lumps show Einstein's frame dragging, a true 1/r pull and one speed of light, without any of these being put in?
 
 - **Why it matters:** Frame dragging rules out an ordinary medium that merely settles around matter. The live route is matter that carries the charge of a momentum constraint. A yes would be a working example of gravity from ordinary quantum parts. A no would tell people building these models what is still missing.
 - **First step:** Take one published model with a momentum constraint and work out which of its excitations carry momentum charge. Compute the energy of two of them, moving the same way and opposite ways, before asking about universality.
 - **What would kill it:** The model's matter can't move or carries no momentum charge, the pull isn't 1/r, or someone has already computed the sign.
+- **How it ended:** The signs were already in print: like masses attract only in Gu and Wen's less reliable model, and momentum charges behave as Einstein says. We add that a moving body's real momentum can't be an exact charge on a lattice with finitely many states per site.
 - **Grows from:** [D259](DIRECTIONS.md#d259), [R637](RESULTS.md#r637)
 - **What we saw:** The sign of frame dragging comes from a constraint in Einstein's theory, and a hostile review confirmed that an ordinary settling medium gets it backwards.
 - **Closest published work:** Gu and Wen 0907.1203 have the helicity-2 waves. Pretko 1702.07613 couples immobile excitations to such a field and finds attraction, usually short-ranged. Neither abstract mentions frame dragging or a shared light cone. Searched: 29 December 2026. Seven short arXiv abstract searches, and what our prior-art files had already opened. Pretko was read as an abstract only. This is not a full search.
-- **Working notes:** [explorations/one-stuff/START.md](explorations/one-stuff/START.md)
+- **Working notes:** [explorations/one-stuff/README.md](explorations/one-stuff/README.md)
 
 <a id="d261"></a>
 ### D261 · Does lacking a common clock lock observers' records?
@@ -3290,17 +3293,48 @@ With two holders who can read their own labels and messages only, what is the sm
 <a id="d263"></a>
 ### D263 · Which routes from matter's own dynamics to gravity survive a first hard test?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 Of the published and home-made ideas in which matter, its quantum state or the vacuum makes the field that sets the rate of time, which can give attraction, light bending and Einstein's frame dragging at once without putting them in by hand?
 
 - **Why it matters:** D259 closed the simplest route. People working on emergent gravity compare these ideas one at a time. The same tests applied to all of them would show which one deserves a long effort, or a shared reason why they fail.
 - **First step:** One agent per route. Search first, try the kill condition second, then do a single deciding calculation.
 - **What would kill it:** Each route has its own kill condition in the starting note. The round ends if none leaves a calculation that specialists would want.
+- **How it ended:** None of nine routes gives a mechanism. Each needs a geometry or an exact rule for energy and momentum put in by hand. Two small theorems came out: waves are at least as strong as frame dragging, and finitely many states per site rule out exact boosts.
 - **Grows from:** [D259](DIRECTIONS.md#d259), [D260](DIRECTIONS.md#d260)
 - **What we saw:** Andrew Ward, 29 December 2026 (paraphrase). Asked whether gravity could still be explained by a related idea once inner frequencies had dropped out, and asked for several routes to be tried in parallel.
 - **Closest published work:** Carlip 1207.2504 reviews the challenges for emergent gravity. D259 LIGHT has a shorter table for the ideas closest to vibration. Searched: 29 December 2026. Repository search only at the time of the claim. Each route begins with its own literature search.
-- **Working notes:** [explorations/one-stuff/START.md](explorations/one-stuff/START.md)
+- **Working notes:** [explorations/one-stuff/README.md](explorations/one-stuff/README.md)
+
+<a id="d264"></a>
+### D264 · How hot can matter get before relativity must fail on a lattice?
+
+**Not scored yet · Idea**
+
+For a lattice with a given number of states per site and a given strength of interaction, what is the highest temperature at which matter can still behave as a relativistic fluid?
+
+- **Why it matters:** Exact relativity is impossible with finitely many states per site, but the failure is unseen at low energy. A proved ceiling would tell people simulating field theories on qubits how many states they need, and give proposals for a finite-state universe something to be tested against.
+- **First step:** A relativistic fluid at rest has momentum fluctuations of temperature squared times entropy density. Bound both sides for a finite-range lattice model, starting with free fermions in one dimension.
+- **What would kill it:** The ceiling is just the temperature at which the lattice spacing is resolved, with no use for the number of states, or someone has already proved one.
+- **Grows from:** [D260](DIRECTIONS.md#d260), [R655](RESULTS.md#r655)
+- **What we saw:** The blind proof showed that the algebra fails by at least the size of the energy itself once every state counts, though it can hold at low energy. Something must give in between.
+- **Closest published work:** Shao and Sopenko 2611.05329 need infinitely many states per site for exact symmetry. We found no temperature limit there. Searched: 29 December 2026. T-BLIND.md's search on lattice relativity. No separate search for a temperature ceiling yet, so start with one.
+- **Working notes:** [explorations/one-stuff/T-BLIND.md](explorations/one-stuff/T-BLIND.md)
+
+<a id="d265"></a>
+### D265 · Can satellite maps of Earth's gravity limit dark energy that hides everywhere else?
+
+**Not scored yet · Idea**
+
+In dark-energy theories whose extra force is screened in the Solar System, how tightly do Earth's gravity harmonics, measured at several heights, limit the couplings that leave a body's uneven shape unscreened?
+
+- **Why it matters:** These theories pass light bending and planetary tests by design. If Earth's bulge isn't screened, satellite data already in hand could test them, with no new mission.
+- **First step:** Take the published unscreened quadrupole and work out how Earth's J2 would seem to change between low orbit, LAGEOS height and the Moon.
+- **What would kill it:** The effect has the same dependence on height as an ordinary quadrupole, so it only rescales J2, or gravitational-wave limits on these couplings are already tighter.
+- **Grows from:** [D263](DIRECTIONS.md#d263), [R654](RESULTS.md#r654)
+- **What we saw:** We tried to use frame dragging to limit these theories, found it 35 times too weak, and noticed a 2026 paper saying their quadrupoles aren't screened.
+- **Closest published work:** 2607.09098 finds the unscreened quadrupole. We found no use of satellite gravity harmonics. Searched: 29 December 2026. X-SEARCH.md, a search on frame dragging in these theories. The harmonics question itself hasn't had a full search.
+- **Working notes:** [explorations/one-stuff/X-SEARCH.md](explorations/one-stuff/X-SEARCH.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

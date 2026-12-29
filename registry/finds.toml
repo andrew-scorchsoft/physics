@@ -4440,3 +4440,71 @@ why = "Elementary bounds and a hidden recorder. Useful as a limit on what we may
 [[skip]]
 result = "R651"
 why = "A limit on the lemma with no separate referee. Its main use is as a warning."
+
+[[find]]
+id = "N286"
+title = "If space is dragged by moving matter, gravitational waves must be at least as strong, each measured against Einstein's theory, in any causal theory of a broad class."
+size = "small"
+results = ["R654"]
+use = "People who build or test alternatives to general relativity. A theory with ordinary frame dragging and weaker tensor waves must break a named assumption."
+closest = "Saito, Yao and Kobayashi, 2402.10459, whose equations combine to the equality case. Creminelli and others, 2405.09614, use the method for light in media."
+ours = "The inequality for any light bending, its proof from causality and positive energy, and the list of ways out. We found no earlier example."
+search = "full"
+searched = "29 December 2026. W-SEARCH.md and L-REFEREE.md: arXiv, INSPIRE, Zenodo and the web, with the closest papers opened. Will 1977 was read as an abstract only."
+paper = "maybe"
+paper_note = "A short note at most. Existing limits on γ and α₁ already say more in practice."
+notes = "explorations/one-stuff/WAVE-DRAG.md"
+
+[[find]]
+id = "N287"
+title = "A lattice with finitely many states per site can't have exact boosts or exact momentum charges for gravity, however its matter interacts."
+size = "useful"
+results = ["R655", "R656"]
+use = "People building relativity or gravity from qubits and spin lattices, who can stop looking for exact rules with finite sites."
+closest = "Ranard, Walter and Witteveen, 2012.00741, Corollary 6.1, on local momentum densities that generate the lattice shift. Shao and Sopenko, 2611.05329, show that infinitely many states per site escape."
+ours = "A two-line argument from averaging over all states, covering interacting matter in any dimension, and what it means for gravity's rules. We found no earlier example."
+search = "light"
+searched = "29 December 2026. T-BLIND.md, A3-REFEREE.md and N-REFEREE.md: about 80 arXiv, web and Zenodo queries. Several papers were read in part, and citations weren't followed."
+paper = "maybe"
+paper_note = "A short theorem note. It first needs the citation lists read, Thacker 1986 and Verstraete-Cirac opened, and a fresh referee for the gravity step."
+notes = "explorations/one-stuff/FINITE-STATES.md"
+
+[[find]]
+id = "N288"
+title = "If gravity is a medium that merely settles around mass, the speed of the waves carrying its pull sets a least amount of extra radiation, and for simple couplings a least preferred-frame effect."
+size = "small"
+results = ["R658", "R659"]
+use = "People building gravity from condensed-matter models without an exact mass constraint."
+closest = "Baryshev, gr-qc/9911081, has a formula of the same shape for one theory. Blas and Sanctuary, 1105.5149, limit wave speeds in Hořava gravity."
+ours = "The two inequalities, from stability alone. We found no earlier example."
+search = "light"
+searched = "29 December 2026. R-FLOOR.md, R-REFEREE.md and W-SEARCH.md. Will 1977, Deser and Laurent weren't opened."
+paper = "no"
+paper_note = "The pulsar limits lean on extra assumptions, and tuned media avoid both."
+notes = "explorations/one-stuff/R-FLOOR.md"
+
+[[find]]
+id = "N289"
+title = "A self-adjusting-vacuum model of dark energy with no free shape is excluded by DESI and the CMB."
+size = "small"
+results = ["R664"]
+use = "The few people using that q-theory model."
+closest = "Alavirad's 2014 thesis fits the model to earlier data without comparing it with ΛCDM."
+ours = "The DESI DR2 test. We found no earlier example."
+search = "light"
+searched = "29 December 2026. D-REFEREE.md: the model's citing papers and a search of DESI fits to modified gravity."
+paper = "no"
+paper_note = "One narrow model."
+notes = "explorations/one-stuff/D-VACUUM.md"
+
+[[skip]]
+result = "R661"
+why = "The core lemma is Kirzhnits's and the ground-state case is Suassuna's. Our repaired wording has no fresh referee."
+
+[[skip]]
+result = "R662"
+why = "One evaluation with no referee. Useful as a warning about that model's vacuum."
+
+[[skip]]
+result = "R663"
+why = "Largely implied by earlier work, and it doesn't cover the authors' final model."

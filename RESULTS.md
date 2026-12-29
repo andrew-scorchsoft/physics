@@ -670,6 +670,18 @@ None of this says whether a result matters, or whether specialists already know 
 | [R651](#r651) | With public labels and a transcript that hides the address, the message-only gap is at most D_rec + 4δ for flat packets, but no bound linear in δ holds for uneven ones. A packet with half its weight on one slot and N light slots gives a ratio near 0.4√N. | ✅ Proved | ⚪ No separate check | [notes](explorations/shared-past/STABILITY.md) |
 | [R652](#r652) | Two independent original records, audited in the worst case over latch settings, limit every message-only test to 4δ(1−δ) at any number of slots. | ❌ False |  | [notes](explorations/shared-past/MESSAGES.md) |
 | [R653](#r653) | Observers who can read independent, lasting and checkable records of an event must fail to find, or must agree about, every influence that existed by the same deadline. | ❌ False |  | [notes](explorations/shared-past/README.md) |
+| [R654](#r654) | If gravity is a causal, linear response that is the same in all directions, treats all matter alike, has no built-in scale and carries positive-energy waves, then a slow binary's tensor-wave power is at least μ/c_T³ of Einstein's for the same motion. Here μ is the frame-dragging strength and c_T the tensor waves' speed. | ✅ Proved | ✍️ Worked out again | [notes](explorations/one-stuff/WAVE-DRAG.md) |
+| [R655](#r655) | With finitely many states per site and short-range interactions, a regular lattice can't have energy, momentum and boosts, built as sums and first moments of local densities, that obey the Poincaré algebra exactly. | ✅ Proved | 👥 Found twice | [notes](explorations/one-stuff/FINITE-STATES.md) |
+| [R656](#r656) | On a regular lattice with finitely many states per site and finite-range rules, matter's momentum can't be the charge of an exact Gauss law that has the continuum's brackets. | ✅ Proved | ✍️ Worked out again | [notes](explorations/one-stuff/A3-REFEREE.md) |
+| [R657](#r657) | Any stable medium that passes the static tests of gravity must over-radiate by a fixed minimum amount. | ❌ False |  | [notes](explorations/one-stuff/R-FLOOR.md) |
+| [R658](#r658) | In a stable, scale-free linear medium where mass and stress are ordinary settled sources, with light bending right, active mass equal to total energy and Einstein-strength tensor waves, a binary radiates at least 1 + K(e)/u of Einstein's power. Here u is the mean speed of the waves carrying the pull, in units of c. | ✅ Proved | ✍️ Worked out again | [notes](explorations/one-stuff/R-FLOOR.md) |
+| [R659](#r659) | If mass is a settled source of scalar waves with speeds u, stress couples only through its trace, and momentum is the charge of one symmetric positive field, then the preferred-frame number α₂ is at least the average of c²/u², weighted by each wave's share of the static force. | ✅ Proved | 👥 Found twice | [notes](explorations/one-stuff/S-BLIND.md) |
+| [R660](#r660) | A medium with only a momentum law and no wave faster than light gives off too many gravitational waves, and pulsars rule it out. | ❌ False |  | [notes](explorations/one-stuff/L-BLIND.md) |
+| [R661](#r661) | If no on-and-off cycle of any source can take work out of a medium, as judged in the body's own frame, then the medium drags frames the wrong way, unless it has an instantaneous part at least as strong as Einstein's. | ✅ Proved | ⚪ No separate check | [notes](explorations/one-stuff/P-REFEREE.md) |
+| [R662](#r662) | In the lattice Hamiltonian of Gu and Wen's 2009 N-type model, a uniform trace state meets both constraints and lies about 0.098 n_G J per site below the vacuum the linear waves are expanded around. | 🔢 Numerical |  | [notes](explorations/one-stuff/A-PRIOR.md) |
+| [R663](#r663) | In the Emelyanov-Klinkhamer class of growing vector fields that cancel any cosmological constant, keeping the late shift in Newton's constant bounded makes a short-wavelength vector wave a ghost. | ✅ Proved | ✍️ Worked out again | [notes](explorations/one-stuff/D-VACUUM.md) |
+| [R664](#r664) | The q-theory dark-energy model with a square-root-of-curvature term fits DESI DR2 with a CMB prior worse than ΛCDM by a chi-squared of about 380 in its simplest form. | 🔢 Numerical |  | [notes](explorations/one-stuff/D-VACUUM.md) |
+| [R665](#r665) | If one species has a slightly different top speed, Einstein's local energy rule makes time stop wherever it flows. | ❌ False |  | [notes](explorations/one-stuff/F-BEAT.md) |
 
 ## Details
 
@@ -7294,3 +7306,117 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Every incomplete group sees nothing and agrees, while the signal and all rows together carry the full influence. Messages find it at a record cost that vanishes as the number of alternatives grows.
 - **Source:** [notes](explorations/shared-past/README.md)
+
+<a id="r654"></a>
+### R654 · ✅ Proved
+
+**If gravity is a causal, linear response that is the same in all directions, treats all matter alike, has no built-in scale and carries positive-energy waves, then a slow binary's tensor-wave power is at least μ/c_T³ of Einstein's for the same motion. Here μ is the frame-dragging strength and c_T the tensor waves' speed.**
+
+- **Why:** At zero wave number a uniform stress picks out no direction, so one number fixes both the tensor and the sideways response. Momentum conservation turns the sideways one into dragging, and real spin-1 waves can only weaken it. A fresh referee rederived it and tested it on Einstein-aether theory and others.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Fails for bigravity in a window of ranges, for instantaneous vector responses, and in its simple form for neutron stars with charges of their own. In common scalar-tensor theories it is an equality, implicit in Saito, Yao and Kobayashi 2024.
+- **Used in:** [D265](DIRECTIONS.md#d265)
+- **Source:** [notes](explorations/one-stuff/WAVE-DRAG.md)
+
+<a id="r655"></a>
+### R655 · ✅ Proved
+
+**With finitely many states per site and short-range interactions, a regular lattice can't have energy, momentum and boosts, built as sums and first moments of local densities, that obey the Poincaré algebra exactly.**
+
+- **Why:** Averaged over all states, the boosted momentum overlaps energy with the wrong sign: minus two times the size of the momentum squared, where the algebra needs plus the size of the energy squared.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Continuous time and regular lattices. Infinitely many states per site escape (Shao and Sopenko 2026). It doesn't rule out relativity that emerges at low energy. Many experts would expect it.
+- **Used in:** [D264](DIRECTIONS.md#d264)
+- **Source:** [notes](explorations/one-stuff/FINITE-STATES.md)
+
+<a id="r656"></a>
+### R656 · ✅ Proved
+
+**On a regular lattice with finitely many states per site and finite-range rules, matter's momentum can't be the charge of an exact Gauss law that has the continuum's brackets.**
+
+- **Why:** A steady field pays out momentum without end, but a lattice particle returns to where it started after each cycle. The same average over all states covers interacting matter.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** For interacting matter, the step from the gravity rules to the momentum bracket has no fresh referee. General field-dependent brackets aren't covered. Rules that close only at long wavelength aren't excluded.
+- **Source:** [notes](explorations/one-stuff/A3-REFEREE.md)
+
+<a id="r657"></a>
+### R657 · ❌ False
+
+**Any stable medium that passes the static tests of gravity must over-radiate by a fixed minimum amount.**
+
+- **Why:** An explicit tuned medium with faster-than-light waves brings the excess as low as you like.
+- **Source:** [notes](explorations/one-stuff/R-FLOOR.md)
+
+<a id="r658"></a>
+### R658 · ✅ Proved
+
+**In a stable, scale-free linear medium where mass and stress are ordinary settled sources, with light bending right, active mass equal to total energy and Einstein-strength tensor waves, a binary radiates at least 1 + K(e)/u of Einstein's power. Here u is the mean speed of the waves carrying the pull, in units of c.**
+
+- **Why:** A stable medium's static answers form a positive matrix, so light bending forces stress to attract stress. The same couplings set the radiation.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** K is minimised numerically: 5.2e-4 for the Double Pulsar and 1.3e-2 for Hulse-Taylor. The Double Pulsar limit u > 4 assumes its orbit obeys Einstein's equations to 5e-5. Baryshev 1999 has a formula of the same shape.
+- **Source:** [notes](explorations/one-stuff/R-FLOOR.md)
+
+<a id="r659"></a>
+### R659 · ✅ Proved
+
+**If mass is a settled source of scalar waves with speeds u, stress couples only through its trace, and momentum is the charge of one symmetric positive field, then the preferred-frame number α₂ is at least the average of c²/u², weighted by each wave's share of the static force.**
+
+- **Why:** A settled field has inertia, so a moving mass drags it along and shows the medium's rest frame.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** A narrow class whose assumptions clash at long range. Longitudinal stress, a non-symmetric momentum field or an extra vector avoids it with one tuning. The pulsar limit u > 25,000 applies a weak-field formula to neutron stars.
+- **Source:** [notes](explorations/one-stuff/S-BLIND.md)
+
+<a id="r660"></a>
+### R660 · ❌ False
+
+**A medium with only a momentum law and no wave faster than light gives off too many gravitational waves, and pulsars rule it out.**
+
+- **Why:** Remove the energy law from Einstein's action and the missing law survives as a starting condition. The waves are then exactly Einstein's.
+- **Source:** [notes](explorations/one-stuff/L-BLIND.md)
+
+<a id="r661"></a>
+### R661 · ✅ Proved
+
+**If no on-and-off cycle of any source can take work out of a medium, as judged in the body's own frame, then the medium drags frames the wrong way, unless it has an instantaneous part at least as strong as Einstein's.**
+
+- **Why:** Switching a source on, holding it and switching it off costs exactly the source times the change in the field. That holds for non-linear media too.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** Written by the referee who broke our first version, and not refereed since. The core lemma is Kirzhnits's (1987), and Suassuna has the ground-state case.
+- **Source:** [notes](explorations/one-stuff/P-REFEREE.md)
+
+<a id="r662"></a>
+### R662 · 🔢 Numerical
+
+**In the lattice Hamiltonian of Gu and Wen's 2009 N-type model, a uniform trace state meets both constraints and lies about 0.098 n_G J per site below the vacuum the linear waves are expanded around.**
+
+- **Why:** Direct evaluation at the point π/6, where the trace weight becomes zero.
+- **Weak point:** No referee. Classical, large n_G. Gu and Wen themselves call the linear waves unreliable.
+- **Source:** [notes](explorations/one-stuff/A-PRIOR.md)
+
+<a id="r663"></a>
+### R663 · ✅ Proved
+
+**In the Emelyanov-Klinkhamer class of growing vector fields that cancel any cosmological constant, keeping the late shift in Newton's constant bounded makes a short-wavelength vector wave a ghost.**
+
+- **Why:** The kinetic signs and the shift in Newton's constant come from the same coefficients.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Largely implied by earlier work, including the authors' own warning about the one-vector version. It doesn't cover their final model.
+- **Source:** [notes](explorations/one-stuff/D-VACUUM.md)
+
+<a id="r664"></a>
+### R664 · 🔢 Numerical
+
+**The q-theory dark-energy model with a square-root-of-curvature term fits DESI DR2 with a CMB prior worse than ΛCDM by a chi-squared of about 380 in its simplest form.**
+
+- **Why:** Two separate codes give 378 and 380. With DESI's distances alone the gap is about 15.5.
+- **Weak point:** The paper's own extension, at ζ = 1, is worse by 55. The large gap leans on the CMB prior.
+- **Source:** [notes](explorations/one-stuff/D-VACUUM.md)
+
+<a id="r665"></a>
+### R665 · ❌ False
+
+**If one species has a slightly different top speed, Einstein's local energy rule makes time stop wherever it flows.**
+
+- **Why:** The rule stops the flow instead: wherever time runs, a single real scalar with another speed is static or uniform. Similar results were already published.
+- **Source:** [notes](explorations/one-stuff/F-BEAT.md)
