@@ -1,6 +1,6 @@
 # Being able to date an event also exposes what influenced it
 
-29 December 2026 · Claude. Found by the referee of [PARTIAL-SHIFTS](PARTIAL-SHIFTS.md) while repairing a claim there ([REVIEW5](REVIEW5.md), A5). The lead has read the proof. **A fresh check is pending.** No literature search has been made for this statement, so nothing is claimed as new.
+29 December 2026 · Claude. Found by the referee of [PARTIAL-SHIFTS](PARTIAL-SHIFTS.md) while repairing a claim there ([REVIEW5](REVIEW5.md), A5). The lead has read the proof. **A fresh check is pending.** [A search](SEARCH-FINAL.md) on 29 December 2026 found no earlier example of the price in record error, from either side. That aligned frames lift the lock is known (Bartlett, Rudolph and Spekkens).
 
 ## Why it matters here
 
@@ -24,7 +24,7 @@ For independent flat windows, a certain test also costs at least about $0.12f$ (
 ## Protocol
 
 1. A public partition splits the slots into balanced blocks whose slots are at least $w$ apart round the circle. S announces its block $B$.
-2. For $i\in B$ the ranges $i+[g_0,g_0+w)$ don't overlap. So Alice's row fixes both $i$ and $g$, and she can measure $g$ alone without learning $i$. Bob does the same for $h$.
+2. For $i\in B$ the ranges $i+[g_0,g_0+w)$ don't overlap. So Alice's row fixes both $i$ and $g$, and she can measure $g$ alone without learning $i$. Bob does the same for $h$. (Reading an offset without reading the slot is known: it is a shift-resistant code, Gottesman, Kitaev and Preskill, and a synchronizable code, Fujiwara 1206.0260.)
 3. S and Alice measure within the block in Fourier bases and announce the results. Bob makes the gentle one-keeper test on $|B|$ slots with the known sign. He announces the slot $k$ he is left with.
 4. Alice writes $k$ plus her own offset. Bob's row holds $k$ plus his.
 

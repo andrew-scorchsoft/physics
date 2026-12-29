@@ -8,6 +8,8 @@ Separable instruments reach $2.24/M$, so the ratio of the LOCC cost to the separ
 
 **What is gained, and what isn't.** The ratio grows but the difference doesn't: both costs go to zero, and the largest proved difference is about $5\times10^{-11}$. An unbounded ratio is not new in itself. The domino states have separable error 0 and LOCC error at least $1.9\times10^{-8}$ ([Childs et al.](https://arxiv.org/abs/1206.5822), Corollary 1). What we add is a proved power of $M$, for any number of rounds, in a flat two-state family where messages alone make the test itself perfect.
 
+**Credit, from [the final search](SEARCH-FINAL.md).** Much larger gaps between LOCC and separable operations are published for other tasks: Dong ([Zenodo 25434370](https://zenodo.org/records/25434370), Theorem 1) has one where a separable channel is perfect and LOCC tends to complete failure. Abel ([SSRN 7573038](https://doi.org/10.2139/ssrn.7573038), abstract only) gives the exact domino value, a success of $(15+2\sqrt{30})/27$, so the error there is about 0.039 and the figure above is far from tight. Abel's paper may also bear on this theorem and must be read in full before any claim. The stopping device is due to Kleinmann, Kampermann and Bruß.
+
 The best protocol has exponent 1/2. **What is left is the exponent between 1/2 and 2/3.** I believe 1/2 (CONJECTURE, reasons below). Theorem B proves 1/2 for a natural class.
 
 ## Setting
@@ -103,7 +105,7 @@ Lemma 5 looks at one moment. At that moment its cheapest case is this: each hold
 
 This is a sketch, not a proof. The directions may turn as the tree grows, and different directions don't commute.
 
-**A candidate price function.** Following the suggestion in the search note I looked for a function that no single message can improve. Take the operator mean $\mu(P)=D^{1/2}(D^{-1/2}PD^{-1/2})^\gamma D^{1/2}$ with $D=\mathrm{diag}P$ and $\gamma=1/\ln M$. It is operator concave, equals $P$ when $P$ is diagonal, and is at most $e_0D$, with $e_0=2.718\ldots$ Let $F=\sum_{kl}g_kg_l\,\mu(P)_{kl}\,\mu(Q)_{kl}$. When A splits $P$, $F$ falls by at most $e_0\max_kQ_{kk}$ times the rise in $\mathrm{Tr}P-\mathrm{Tr}\,\mu(P)$. If all labels have similar weight, that is the $1/n$ exchange rate we want, however large the step. It would give $e\,u\gtrsim1/(M\ln M)$. It is not a proof, for two reasons:
+**A candidate price function.** (The idea is not ours. Abel's abstract, SSRN 7573038, describes the general form, and Lemma 8 of [Zenodo 25634525](https://zenodo.org/records/25634525) is a relative for diagonals.) Following the suggestion in the search note I looked for a function that no single message can improve. Take the operator mean $\mu(P)=D^{1/2}(D^{-1/2}PD^{-1/2})^\gamma D^{1/2}$ with $D=\mathrm{diag}P$ and $\gamma=1/\ln M$. It is operator concave, equals $P$ when $P$ is diagonal, and is at most $e_0D$, with $e_0=2.718\ldots$ Let $F=\sum_{kl}g_kg_l\,\mu(P)_{kl}\,\mu(Q)_{kl}$. When A splits $P$, $F$ falls by at most $e_0\max_kQ_{kk}$ times the rise in $\mathrm{Tr}P-\mathrm{Tr}\,\mu(P)$. If all labels have similar weight, that is the $1/n$ exchange rate we want, however large the step. It would give $e\,u\gtrsim1/(M\ln M)$. It is not a proof, for two reasons:
 
 1. $\mathrm{Tr}P-\mathrm{Tr}\,\mu(P)$ doesn't bound the real damage. It is near its maximum for a label state with a vanishing tail, which spoils nothing.
 2. The exchange rate fails for labels that have become heavy for one holder, and every path ends with such labels.
