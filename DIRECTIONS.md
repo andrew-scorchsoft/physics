@@ -199,7 +199,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D234 · How much shared phase reference does a collective clock test consume?](#d234) | Idea | With local energy conservation and a finite shared reference as the only coherent link, what is the minimum excitation cutoff for an unconditional two-site extreme-mode comparison at error δ, returning the reference within trace distance η and preserving specified sealed timing records? |
 | Not yet | [D235 · Can a changing socket schedule generate the required packing?](#d235) | Idea | On a random four-regular graph, can a local reversible switch with changing roles and fresh labelled pilot failures create fractional packing of at least N/(5r) at r=ceil((ln N)²) with probability at least one half in C log N epochs for some fixed C? |
 | Not yet | [D236 · Does the cost of a visible interval survive a change of interaction?](#d236) | Idea | Can a non-parity coupling or physically restricted set of verifier inputs beat the square-root logarithmic penalty at one query while exposing a fixed interval throughout a window? |
-| Not yet | [D237 · Does a record of energy that nobody can erase force gravity?](#d237) | Active | Suppose energy in any region can always be read from outside, no operation inside can erase or fake that record, all forms of energy can be converted into each other, and observers who slice history differently must agree. Is the low-energy response of geometry then Einstein's, up to G and the cosmological constant? |
+| Not yet | [D237 · Does a record of energy that nobody can erase force gravity?](#d237) | Done | Suppose energy in any region can always be read from outside, no operation inside can erase or fake that record, all forms of energy can be converted into each other, and observers who slice history differently must agree. Is the low-energy response of geometry then Einstein's, up to G and the cosmological constant? |
 | Not yet | [D241 · Does entanglement through gravity prove as much if matter and field aren't separate systems?](#d241) | Active | With gravity's constraints imposed, so that a mass can't be separated from its field, does it still follow that a classical mediator can't entangle two masses? Is the correction small compared with the entangling phase, or as large as the phase? |
 | Not yet | [D242 · Does exact agreement on a network always stop signals?](#d242) | Active | If the points of a finite-range network can be advanced in any order with exactly the same result, up to relabelling, must every signal stop within a few cells? Does that still hold for pure gravity, where no site owns its own clock? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
@@ -2857,17 +2857,18 @@ Can a non-parity coupling or physically restricted set of verifier inputs beat t
 <a id="d237"></a>
 ### D237 · Does a record of energy that nobody can erase force gravity?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 Suppose energy in any region can always be read from outside, no operation inside can erase or fake that record, all forms of energy can be converted into each other, and observers who slice history differently must agree. Is the low-energy response of geometry then Einstein's, up to G and the cosmological constant?
 
 - **Why it matters:** The bridge from quantum records to gravity stops because geometry alone doesn't fix how it responds to energy. A record principle would supply the missing step without counting states.
 - **First step:** Search for the whole chain and each link. Separately test whether free conversion of energy forces a universal response, whether an unerasable outside record excludes scalar and vector fields, and whether agreement between slicings fixes the dynamics.
 - **What would kill it:** It's already published, the record condition is the constraint in other words, or a relativistic rival to general relativity passes every condition.
+- **How it ended:** No, as worded. Free conversion leaves room for an extra field. An exact, prompt record needs a massless graviton in a simple linear setting, but scalar-tensor gravity passes too. Agreement between slicings gives general relativity only with inputs we cannot derive from records, and that is published. A slightly wrong record can live on local parts.
 - **Grows from:** [R568](RESULTS.md#r568), [R413](RESULTS.md#r413), [R482](RESULTS.md#r482)
 - **What we saw:** F08 needs a witness outside the experimenter's control. The field outside a box already witnesses its total energy, whatever is done inside.
-- **Closest published work:** Marvian on time-translation asymmetry, Zongmin Liu zenodo.21907559 on finite codes, Marolf 1409.2509 and Zych and Brukner on energy and equivalence. The full search is under way. Searched: 29 December 2026. Partial searches by the link agents. A full search is under way.
-- **Working notes:** [explorations/unerasable-energy/QUESTION.md](explorations/unerasable-energy/QUESTION.md)
+- **Closest published work:** Gomes and Butterfield 2010.16199, Gomes and Shyam 1608.08236, Hinterbichler et al. 2205.12272, Marolf 1409.2509, Andrade, Marolf and Deffayet 1010.2535, Zongmin Liu zenodo.21907559. Searched: 29 December 2026. arXiv, INSPIRE, Zenodo and the web. GitHub search returned nothing usable. Several older papers read as abstracts only.
+- **Working notes:** [explorations/unerasable-energy/README.md](explorations/unerasable-energy/README.md)
 
 <a id="d241"></a>
 ### D241 · Does entanglement through gravity prove as much if matter and field aren't separate systems?

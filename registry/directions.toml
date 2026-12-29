@@ -3745,16 +3745,18 @@ notes = "explorations/causal-classicality/RESTART.md"
 [[direction]]
 id = "D237"
 title = "Does a record of energy that nobody can erase force gravity?"
-status = "active"
+status = "done"
 question = "Suppose energy in any region can always be read from outside, no operation inside can erase or fake that record, all forms of energy can be converted into each other, and observers who slice history differently must agree. Is the low-energy response of geometry then Einstein's, up to G and the cosmological constant?"
 why = "The bridge from quantum records to gravity stops because geometry alone doesn't fix how it responds to energy. A record principle would supply the missing step without counting states."
 first = "Search for the whole chain and each link. Separately test whether free conversion of energy forces a universal response, whether an unerasable outside record excludes scalar and vector fields, and whether agreement between slicings fixes the dynamics."
 kill = "It's already published, the record condition is the constraint in other words, or a relativistic rival to general relativity passes every condition."
 from = ["R568", "R413", "R482"]
 spark = "F08 needs a witness outside the experimenter's control. The field outside a box already witnesses its total energy, whatever is done inside."
-closest = "Marvian on time-translation asymmetry, Zongmin Liu zenodo.21907559 on finite codes, Marolf 1409.2509 and Zych and Brukner on energy and equivalence. The full search is under way."
-searched = "29 December 2026. Partial searches by the link agents. A full search is under way."
-notes = "explorations/unerasable-energy/QUESTION.md"
+closest = "Gomes and Butterfield 2010.16199, Gomes and Shyam 1608.08236, Hinterbichler et al. 2205.12272, Marolf 1409.2509, Andrade, Marolf and Deffayet 1010.2535, Zongmin Liu zenodo.21907559."
+searched = "29 December 2026. arXiv, INSPIRE, Zenodo and the web. GitHub search returned nothing usable. Several older papers read as abstracts only."
+notes = "explorations/unerasable-energy/README.md"
+outcome = "No, as worded. Free conversion leaves room for an extra field. An exact, prompt record needs a massless graviton in a simple linear setting, but scalar-tensor gravity passes too. Agreement between slicings gives general relativity only with inputs we cannot derive from records, and that is published. A slightly wrong record can live on local parts."
+verdict = "Failed as a route to Einstein's equations. It produced D241 and D242."
 
 [[direction]]
 id = "D241"

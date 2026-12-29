@@ -1,0 +1,19 @@
+{'method': 'tempered', 'alpha': '0.004,0.006,0.009', 'step': 0.02, 'distances': 'bracket', 'walkers': 1000, 'draws': 1000000}
+LCDM DESI: best chi2 10.32 at Omega_m 0.298
+LCDM DESI+angle: best chi2 10.38 at Omega_m 0.296
+DESI       alpha 0.004 seed 1: lnB -11.5 (crashes count as failures), -11.4 (survivors only); chi2 median 8.6, min 3.3
+DESI       alpha 0.004 seed 2: lnB -11.6 (crashes count as failures), -11.6 (survivors only); chi2 median 9.1, min 3.4
+DESI+angle alpha 0.004 seed 1: lnB -16.7 (crashes count as failures), -16.7 (survivors only); chi2 median 9.4, min 3.5
+DESI+angle alpha 0.004 seed 2: lnB -17.2 (crashes count as failures), -17.1 (survivors only); chi2 median 9.7, min 3.2
+DESI       alpha 0.006 seed 1: lnB -8.1 (crashes count as failures), -7.8 (survivors only); chi2 median 8.5, min 3.0
+DESI       alpha 0.006 seed 2: lnB -8.4 (crashes count as failures), -8.1 (survivors only); chi2 median 8.8, min 2.0
+DESI+angle alpha 0.006 seed 1: lnB -11.9 (crashes count as failures), -11.6 (survivors only); chi2 median 8.5, min 2.7
+DESI+angle alpha 0.006 seed 2: lnB -11.6 (crashes count as failures), -11.2 (survivors only); chi2 median 9.1, min 2.1
+DESI       alpha 0.009 seed 1: lnB -8.8 (crashes count as failures), -7.3 (survivors only); chi2 median 8.2, min 2.7
+DESI       alpha 0.009 seed 2: lnB -9.0 (crashes count as failures), -7.5 (survivors only); chi2 median 9.0, min 2.6
+DESI+angle alpha 0.009 seed 1: lnB -12.7 (crashes count as failures), -11.2 (survivors only); chi2 median 9.6, min 3.0
+DESI+angle alpha 0.009 seed 2: lnB -11.5 (crashes count as failures), -10.0 (survivors only); chi2 median 9.8, min 3.1
+
+real	1m18.075s
+user	1m7.954s
+sys	0m6.383s
