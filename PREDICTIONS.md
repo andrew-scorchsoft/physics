@@ -42,10 +42,16 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P38](#p38) | Correcting the transverse shift restores the full derivative and predicts a fresh pentagon and two wave profiles | ✅ Came true | P37 |
 | [P39](#p39) | A permanent path guess and a later phase test can share a finite detector message | ✅ Came true | R507, R508 |
 | [P41](#p41) | Can one fixed five-path channel beat the rotating detector on all five edges? | ✅ Came true | P40 |
+| [P42](#p42) | Six flashes give forbidden arrival rankings in a static product and a vacuum wave | ✅ Came true | R515 |
+| [P43](#p43) | A paired failure check alters reach and the next sealed record law | ✅ Came true | R543 |
+| [P44](#p44) | A small change of state destroys an accurate finite modular clock | ✅ Came true | R285 |
+| [P45](#p45) | Two independent marks and two copies of one mark give different clock fringes | ✅ Came true | R553 |
+| [P46](#p46) | Where a failed reader sits and which way an interval moves | ✅ Came true | R543, R550 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P37](#p37) | One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave | ❌ Wrong | R513 |
 | [P40](#p40) | Can an arbitrary qubit readout beat the five-path rotating analyser? | ❌ Wrong | R508, P39 |
+| [P47](#p47) | A hidden sheet and a coherent choice of detector | ❌ Wrong | R561, R564 |
 | [P16](#p16) | DESI should show that old Sloan redshifts hide part of gravity's pull on light in galaxy clusters | 🌫️ No result | A03, P05 |
 | [P34](#p34) | After-the-fact arithmetic check of the shared-cell inequality | 🕰️ Already seen | R497 |
 
@@ -71,6 +77,8 @@ These need two or more of our results together, so neither gives them alone.
 - [P33](#p33): Weak phase links give different contrasts with blank and freely prepared memories
 - [P35](#p35): An eight-path eraser with a late choice distinguishes one returning bit from one returning qubit
 - [P36](#p36): Two resets that agree on classical-input spectator fringes can have different coherent errors
+- [P46](#p46): Where a failed reader sits and which way an interval moves
+- [P47](#p47): A hidden sheet and a coherent choice of detector
 - [P39](#p39): A permanent path guess and a later phase test can share a finite detector message
 - [P40](#p40): Can an arbitrary qubit readout beat the five-path rotating analyser?
 
@@ -550,6 +558,84 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** Any required bound, sign, orientation, margin, derivative check or flat control fails.
 - **Who else would predict it:** Missing signals can be engineered by filters in a flat lab. An induced order requires separate certification.
 - **What happened (2026-12-29):** The corrected equality passed, every requested sign passed in both profiles at four settings, minimum exact normalised margin 0.1309887421. Matched flat placements missed 59 per setting. See PLANE-RETEST-RESULTS.md. No laboratory data.
+
+<a id="p42"></a>
+### P42 · Six flashes give forbidden arrival rankings in a static product and a vacuum wave
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** All 336 local time offsets per model have the required signs beyond four guard widths. The rankings withstand one guard width of jitter. Both bare flat controls lose a prefix. Erasing a required arrival across 16 bursts forces abstention.
+- **Why:** The one-sided construction predicts strict order signs. The proposed audit uses all six positive arrivals on each worldline, which should give a local separation even on a clock with an unknown origin.
+- **Follows from:** [R515](RESULTS.md#r515)
+- **Where to look:** explorations/records-complexity-spacetime-synthesis/FREEZE.md. Deterministic propagation at fixed settings, with the vacuum wave held out.
+- **We'd be wrong if:** Any wrong sign, missing guard margin, unbracketed wave root, precision disagreement or failed control.
+- **Who else would predict it:** A flat refracting medium can also give the static rankings. These simulations could check the geometry and readout, without certifying the physical origin of the cone.
+- **What happened (2026-12-29):** Frozen at 2b07fff5. All 336 timings and 56 rankings per family passed with guard margins at both precisions. Each bare flat control lost 48 rankings. The static optical twin preserved all of them. See TESTS.md. Synthetic only.
+
+<a id="p43"></a>
+### P43 · A paired failure check alters reach and the next sealed record law
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** On a two-state switch orbit at fixed reader accuracies the paired demand lowers the fresh joint affinity by 2^-21, flood size by 3/2048 and withheld walk probability by 1/32768 versus split demand.
+- **Why:** Overlapping one-step fault cones raise simultaneous loss and hence the probability of triggering the same reversible switch.
+- **Follows from:** [R543](RESULTS.md#r543)
+- **Where to look:** explorations/joint-witness-cones/FREEZE.md. Exhaustive synthetic experiment, with memory and fractional controls.
+- **We'd be wrong if:** Any frozen gap, matched control, refresh affinity or held-out probability fails the specified comparison.
+- **Who else would predict it:** A common routing gate can give both species the same effective wiring on an unchanged substrate.
+- **What happened (2026-12-29):** Frozen at f7045d4e. Both implementations matched the three gaps, zero-shift controls, octahedron and all four-write overlaps. See TESTS.md. Synthetic only.
+
+<a id="p44"></a>
+### P44 · A small change of state destroys an accurate finite modular clock
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** On all five fixed sizes the scaled peak lies between 0.1 and 3π/2 plus tolerance and the peak falls within each family. An exp(−16) mixture takes it above 0.7 in unscaled units. See FREEZE for all controls.
+- **Why:** Reversing the question behind R285, a finite clock can track an exponential through a broad log spectrum. The mixture hides most of this spectrum.
+- **Follows from:** [R285](RESULTS.md#r285)
+- **Where to look:** explorations/finite-modular-dilation/FREEZE.md and MENU.md. Designed finite matrices, two held-out sizes.
+- **We'd be wrong if:** Any bound, control, monotonicity or independent implementation tolerance fails.
+- **Who else would predict it:** An externally programmed boost can keep working after changing the state. This tests the boost computed from the reference.
+- **What happened (2026-12-29):** Frozen as P43 at 80ad03d0 and renumbered to avoid the earlier D229 reservation. Five cases passed, including both held-out sizes. Scaled peaks 0.9716 to 0.9969 (outward rounded). The mixture gave peaks above 1.29. Independent reports agreed within 1.1e−13. Synthetic only.
+
+<a id="p45"></a>
+### P45 · Two independent marks and two copies of one mark give different clock fringes
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** At network error 1/8, a three-level reference gives endpoint bias √3/4. Two sealed marks with 10% read error reduce it by 9/25 if independent, by 3/5 if copied.
+- **Why:** The same adjacent coherences govern the two readouts. Tracing the memories multiplies those coherences by the joint overlap.
+- **Follows from:** [R553](RESULTS.md#r553)
+- **Where to look:** explorations/finite-gravitating-clocks/FREEZE.md. Synthetic controlled phases and calibrated memories.
+- **We'd be wrong if:** Any specified bias, error or return differs by more than 1e-11 or disagrees with exact arithmetic.
+- **Who else would predict it:** Ordinary gates produce these phases. They do not identify gravity.
+- **What happened (2026-12-29):** Frozen at 2e949c65. All 86 numerical checks and 12 symbolic biases matched. Return failure 1/8 and 1/4. Synthetic only. See TESTS.md.
+
+<a id="p46"></a>
+### P46 · Where a failed reader sits and which way an interval moves
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** On the specified two-graph fixtures the pair affinity falls by 2^−15, the walk hit by 2^−12, with all-site affinity 2^−N. A dressed packet has forward error ≤4q^m and reverse error ≥2−2q^m.
+- **Why:** Intersections change a trigger rate. A coherent reflection couples to a backwards packet.
+- **Follows from:** [R543](RESULTS.md#r543), [R550](RESULTS.md#r550)
+- **Where to look:** explorations/joint-network-limit/FREEZE.md. Synthetic cases including withheld sizes.
+- **We'd be wrong if:** Any exact graph discrepancy or packet tolerance violation.
+- **Who else would predict it:** A clock and a wired controller can simulate these controls without selecting spacetime.
+- **What happened (2026-12-29):** Frozen at dd20d7db. Four sizes and 35 settings passed. The graph change is a relabelling. See TESTS.md.
+
+<a id="p47"></a>
+### P47 · A hidden sheet and a coherent choice of detector
+
+**❌ Wrong** · written down 2026-12-29
+
+- **What we'd expect:** Identical packing but different short odd-radius reach on growing pairs. For L=floor(√M/2) the coherent minus probability exceeds 0.70 and the random product stays below 0.07 on all specified sizes.
+- **Why:** Source permutations alternate in the powers of the incidence matrix. Coherent reflections accumulate an angle while unobserved random letters average their signs.
+- **Follows from:** [R561](RESULTS.md#r561), [R564](RESULTS.md#r564)
+- **Where to look:** explorations/joint-network-limit/MENU.md. Two synthetic tests with held-out sizes.
+- **We'd be wrong if:** Any graph identity, threshold or 1e−10 probability tolerance fails.
+- **Who else would predict it:** Engineered gates and ports suffice. No natural geometry is predicted.
+- **What happened (2026-12-29):** Frozen at 98c3f2f0. All 40 requested graph rows and 15 distinct probability settings matched the formulas. The coherent threshold failed at every final budget. Probabilities near 0.23, ordinary below 0.07. See R569 and TESTS.md.
 
 <a id="p39"></a>
 ### P39 · A permanent path guess and a later phase test can share a finite detector message

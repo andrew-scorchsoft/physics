@@ -562,6 +562,102 @@ tested_on = "2026-12-29"
 tested_by = "OpenAI Codex, separate P38 implementation and check"
 
 [[prediction]]
+id = "P42"
+title = "Six flashes give forbidden arrival rankings in a static product and a vacuum wave"
+expect = "All 336 local time offsets per model have the required signs beyond four guard widths. The rankings withstand one guard width of jitter. Both bare flat controls lose a prefix. Erasing a required arrival across 16 bursts forces abstention."
+because = "The one-sided construction predicts strict order signs. The proposed audit uses all six positive arrivals on each worldline, which should give a local separation even on a clock with an unknown origin."
+from = ["R515"]
+where = "explorations/records-complexity-spacetime-synthesis/FREEZE.md. Deterministic propagation at fixed settings, with the vacuum wave held out."
+fails_if = "Any wrong sign, missing guard margin, unbracketed wave root, precision disagreement or failed control."
+rivals = "A flat refracting medium can also give the static rankings. These simulations could check the geometry and readout, without certifying the physical origin of the cone."
+status = "passed"
+date = "2026-12-29"
+by = "OpenAI Codex, D223 lead"
+tested_on = "2026-12-29"
+tested_by = "OpenAI Codex, independent P42 propagation tester"
+outcome = "Frozen at 2b07fff5. All 336 timings and 56 rankings per family passed with guard margins at both precisions. Each bare flat control lost 48 rankings. The static optical twin preserved all of them. See TESTS.md. Synthetic only."
+
+[[prediction]]
+id = "P43"
+title = "A paired failure check alters reach and the next sealed record law"
+expect = "On a two-state switch orbit at fixed reader accuracies the paired demand lowers the fresh joint affinity by 2^-21, flood size by 3/2048 and withheld walk probability by 1/32768 versus split demand."
+because = "Overlapping one-step fault cones raise simultaneous loss and hence the probability of triggering the same reversible switch."
+from = ["R543"]
+where = "explorations/joint-witness-cones/FREEZE.md. Exhaustive synthetic experiment, with memory and fractional controls."
+fails_if = "Any frozen gap, matched control, refresh affinity or held-out probability fails the specified comparison."
+rivals = "A common routing gate can give both species the same effective wiring on an unchanged substrate."
+status = "passed"
+date = "2026-12-29"
+by = "OpenAI Codex, D229 lead"
+tested_on = "2026-12-29"
+tested_by = "OpenAI Codex, blind enumerator and separate forward-filter tester"
+outcome = "Frozen at f7045d4e. Both implementations matched the three gaps, zero-shift controls, octahedron and all four-write overlaps. See TESTS.md. Synthetic only."
+
+[[prediction]]
+id = "P44"
+title = "A small change of state destroys an accurate finite modular clock"
+expect = "On all five fixed sizes the scaled peak lies between 0.1 and 3π/2 plus tolerance and the peak falls within each family. An exp(−16) mixture takes it above 0.7 in unscaled units. See FREEZE for all controls."
+because = "Reversing the question behind R285, a finite clock can track an exponential through a broad log spectrum. The mixture hides most of this spectrum."
+from = ["R285"]
+where = "explorations/finite-modular-dilation/FREEZE.md and MENU.md. Designed finite matrices, two held-out sizes."
+fails_if = "Any bound, control, monotonicity or independent implementation tolerance fails."
+rivals = "An externally programmed boost can keep working after changing the state. This tests the boost computed from the reference."
+status = "passed"
+date = "2026-12-29"
+by = "OpenAI Codex, D230 lead"
+tested_on = "2026-12-29"
+tested_by = "OpenAI Codex, separate blind spectral and power-series implementations"
+outcome = "Frozen as P43 at 80ad03d0 and renumbered to avoid the earlier D229 reservation. Five cases passed, including both held-out sizes. Scaled peaks 0.9716 to 0.9969 (outward rounded). The mixture gave peaks above 1.29. Independent reports agreed within 1.1e−13. Synthetic only."
+
+[[prediction]]
+id = "P45"
+title = "Two independent marks and two copies of one mark give different clock fringes"
+expect = "At network error 1/8, a three-level reference gives endpoint bias √3/4. Two sealed marks with 10% read error reduce it by 9/25 if independent, by 3/5 if copied."
+because = "The same adjacent coherences govern the two readouts. Tracing the memories multiplies those coherences by the joint overlap."
+from = ["R553"]
+where = "explorations/finite-gravitating-clocks/FREEZE.md. Synthetic controlled phases and calibrated memories."
+fails_if = "Any specified bias, error or return differs by more than 1e-11 or disagrees with exact arithmetic."
+rivals = "Ordinary gates produce these phases. They do not identify gravity."
+status = "passed"
+date = "2026-12-29"
+by = "OpenAI Codex, Q0755"
+tested_on = "2026-12-29"
+tested_by = "OpenAI Codex, separate full-state and symbolic implementation"
+outcome = "Frozen at 2e949c65. All 86 numerical checks and 12 symbolic biases matched. Return failure 1/8 and 1/4. Synthetic only. See TESTS.md."
+
+[[prediction]]
+id = "P46"
+title = "Where a failed reader sits and which way an interval moves"
+expect = "On the specified two-graph fixtures the pair affinity falls by 2^−15, the walk hit by 2^−12, with all-site affinity 2^−N. A dressed packet has forward error ≤4q^m and reverse error ≥2−2q^m."
+because = "Intersections change a trigger rate. A coherent reflection couples to a backwards packet."
+from = ["R543","R550"]
+where = "explorations/joint-network-limit/FREEZE.md. Synthetic cases including withheld sizes."
+fails_if = "Any exact graph discrepancy or packet tolerance violation."
+rivals = "A clock and a wired controller can simulate these controls without selecting spacetime."
+status = "passed"
+date = "2026-12-29"
+by = "OpenAI Codex, joint benchmark"
+tested_on = "2026-12-29"
+tested_by = "OpenAI Codex, full joint vectors and enumeration versus scalar overlaps and intersection counting"
+outcome = "Frozen at dd20d7db. Four sizes and 35 settings passed. The graph change is a relabelling. See TESTS.md."
+
+[[prediction]]
+id = "P47"
+title = "A hidden sheet and a coherent choice of detector"
+expect = "Identical packing but different short odd-radius reach on growing pairs. For L=floor(√M/2) the coherent minus probability exceeds 0.70 and the random product stays below 0.07 on all specified sizes."
+because = "Source permutations alternate in the powers of the incidence matrix. Coherent reflections accumulate an angle while unobserved random letters average their signs."
+from = ["R561","R564"]
+where = "explorations/joint-network-limit/MENU.md. Two synthetic tests with held-out sizes."
+fails_if = "Any graph identity, threshold or 1e−10 probability tolerance fails."
+rivals = "Engineered gates and ports suffice. No natural geometry is predicted."
+status = "failed"
+date = "2026-12-29"
+by = "OpenAI Codex, joint benchmark"
+tested_on = "2026-12-29"
+tested_by = "OpenAI Codex, integer address vectors and all-pair searches versus rational recurrences and closed distances"
+outcome = "Frozen at 98c3f2f0. All 40 requested graph rows and 15 distinct probability settings matched the formulas. The coherent threshold failed at every final budget. Probabilities near 0.23, ordinary below 0.07. See R569 and TESTS.md."
+
+[[prediction]]
 id = "P39"
 title = "A permanent path guess and a later phase test can share a finite detector message"
 expect = "On eight paths peak visibility allows uniform path success 1/2 with one bit and 1/4 with two bits or one qubit. The softened devices, binary frontier, five-path channel and copied-error controls in FREEZE.md meet all specified equalities within 1e-9."

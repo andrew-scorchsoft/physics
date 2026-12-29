@@ -1,0 +1,82 @@
+P47 at 98c3f2f0. Synthetic networks and ideal one-particle detector sector.
+m=17 N=68 initial audit radius=18 same-sheet neighbour distances=[1, 2]
+  r  ball_A ball_B packing_A packing_B mismatched_entries
+  1       5      5      68/5      68/5                408
+  2      12     12      17/3      17/3                  0
+  3      20     20      17/5      17/5                544
+  5      36     36      17/9      17/9                544
+  9      66     66     34/33     34/33                272
+ 17      68     68         1         1                  0
+ 18      68     68         1         1                  0
+ 19      68     68         1         1                  0
+ 33      68     68         1         1                  0
+ 65      68     68         1         1                  0
+  PASS all radii 0..65 including every short odd radius
+m=33 N=132 initial audit radius=24 same-sheet neighbour distances=[1, 2]
+  r  ball_A ball_B packing_A packing_B mismatched_entries
+  1       5      5     132/5     132/5                792
+  2      12     12        11        11                  0
+  3      20     20      33/5      33/5               1056
+  5      36     36      11/3      11/3               1056
+  9      68     68     33/17     33/17               1056
+ 17     130    130     66/65     66/65                528
+ 24     132    132         1         1                  0
+ 25     132    132         1         1                  0
+ 33     132    132         1         1                  0
+ 65     132    132         1         1                  0
+  PASS all radii 0..65 including every short odd radius
+m=65 N=260 held out audit radius=31 same-sheet neighbour distances=[1, 2]
+  r  ball_A ball_B packing_A packing_B mismatched_entries
+  1       5      5        52        52               1560
+  2      12     12      65/3      65/3                  0
+  3      20     20        13        13               2080
+  5      36     36      65/9      65/9               2080
+  9      68     68     65/17     65/17               2080
+ 17     132    132     65/33     65/33               2080
+ 31     244    244     65/61     65/61               2080
+ 32     252    252     65/63     65/63                  0
+ 33     258    258   130/129   130/129               1040
+ 65     260    260         1         1                  0
+  PASS all radii 0..65 including every short odd radius
+m=129 N=516 held out audit radius=40 same-sheet neighbour distances=[1, 2]
+  r  ball_A ball_B packing_A packing_B mismatched_entries
+  1       5      5     516/5     516/5               3096
+  2      12     12        43        43                  0
+  3      20     20     129/5     129/5               4128
+  5      36     36      43/3      43/3               4128
+  9      68     68    129/17    129/17               4128
+ 17     132    132     43/11     43/11               4128
+ 33     260    260    129/65    129/65               4128
+ 40     316    316    129/79    129/79                  0
+ 41     324    324     43/27     43/27               4128
+ 65     514    514   258/257   258/257               2064
+  PASS all radii 0..66 including every short odd radius
+M=16 initial final L=2
+  L coherent ordinary | coherent decimal ordinary decimal | abs errors C O
+  1 1/16 1/32 | 0.062500000000000 0.031250000000000 | 0 0
+  2 15/64 31/512 | 0.234375000000000 0.060546875000000 | 2.78e-17 0
+  3 121/256 721/8192 | 0.472656250000000 0.088012695312500 | 0 0
+  Final coherent > 0.70 FAIL ordinary < 0.07 PASS
+M=64 initial final L=4
+  L coherent ordinary | coherent decimal ordinary decimal | abs errors C O
+  1 1/64 1/128 | 0.015625000000000 0.007812500000000 | 0 0
+  2 63/1024 127/8192 | 0.061523437500000 0.015502929687500 | 6.94e-18 0
+  3 2209/16384 12097/524288 | 0.134826660156250 0.023073196411133 | 0 0
+  4 60543/262144 1024255/33554432 | 0.230953216552734 0.030525177717209 | 2.78e-17 0
+  Final coherent > 0.70 FAIL ordinary < 0.07 PASS
+M=256 held out final L=8
+  L coherent ordinary | coherent decimal ordinary decimal | abs errors C O
+  1 1/256 1/512 | 0.003906250000000 0.001953125000000 | 8.67e-19 0
+  2 255/16384 511/131072 | 0.015563964843750 0.003898620605469 | 1.73e-18 0
+  3 36481/1048576 195841/33554432 | 0.034790992736816 0.005836516618729 | 0 0
+  8 259095805920255/1125899906842624 568640725896660991/36893488147419103232 | 0.230123303453182 0.015413037759522 | 0 0
+  Final coherent > 0.70 FAIL ordinary < 0.07 PASS
+M=1024 held out final L=16
+  L coherent ordinary | coherent decimal ordinary decimal | abs errors C O
+  1 1/1024 1/2048 | 0.000976562500000 0.000488281250000 | 0 0
+  2 1023/262144 2047/2097152 | 0.003902435302734 0.000976085662842 | 0 0
+  3 588289/67108864 3142657/2147483648 | 0.008766189217567 0.001463413704187 | 0 0
+ 16 312947293612938076537929764812469837823/1361129467683753853853498429727072845824 22669467313273179966984401874418569257924182015/2923003274661805836407369665432566039311865085952 | 0.229917359841958 0.007755539485633 | 0 2.6e-17
+  Final coherent > 0.70 FAIL ordinary < 0.07 PASS
+Graph identities, controls and probability expressions PASS
+P47 including frozen thresholds FAIL

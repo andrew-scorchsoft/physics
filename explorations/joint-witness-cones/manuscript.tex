@@ -1,0 +1,188 @@
+\input{style}
+\newcommand{\lead}[1]{\par\smallskip\boldlead{#1}\enspace}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\card}[1]{\lvert #1\rvert}
+\newcommand{\repo}[2]{\href{https://github.com/andrew-scorchsoft/physics/blob/#1}{#2}}
+\begin{document}
+\raggedbottom\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}RANDOM GRAPHS AND QUANTUM RECORDS \hfill FOUNDATIONS 13}
+\vspace{5mm}
+
+{\sffamily\bfseries\fontsize{24}{27}\selectfont\color{ink}Upper tails for ball packings and\\coverings in regular graphs\par}
+\vspace{2mm}
+{\sffamily\large\color{teal}How many witnesses can a network guarantee?\par}
+\vspace{3mm}
+{\small Andrew Lee Ward's research programme \enspace / \enspace 29 December 2026 \enspace / \enspace Version 1\par}
+{\small Andrew Ward posed the physical question. OpenAI Codex carried out the derivations, searches, writing and internal checks. No external specialist has reviewed this draft.\par}
+\vspace{3mm}
+{\color{teal}\hrule height 1pt}
+\ssec{Abstract}
+A measurement network may contain many records but few independent sources of error. We calculate the logarithmic probability that a uniformly chosen connected regular graph can guarantee many effective witnesses against faults with a given range. The same rate describes three different graph statistics, for every diverging sublinear radius. Under a packing constraint, a predictable fraction of shorter balls converge after rescaling to intervals. A second result limits the ability of a controller that changes only the frequency of unbiased rewiring to select those graphs. We supply the propagation rule and the initial independence of local sources.
+
+\section{Three questions, one rate}
+Choose $G$ uniformly among connected simple labelled $D$-regular graphs on $N$ sites, with fixed $D\ge3$ and $DN$ even. Write $B_r(v)$ for a closed graph ball. Let $P_r$ be the maximum number of disjoint radius-$r$ balls and $C_r$ the minimum number covering all sites. Between them lies the fractional packing
+\[
+ P_r\le \nu_r=\max_{w_v\ge0}\left\{\sum_v w_v:\ \sum_{v:\,u\in B_r(v)} w_v\le1\ \text{for each }u\right\}\le C_r .
+\]
+An integral packing is feasible. Every cover counts each weight at least once.
+
+\take{\textbf{Theorem 1.} Let $r=r(N)$ be integer, $r\to\infty$, $r=o(N)$. For $X=P_r,\nu_r$ or $C_r$ and fixed $0<c<3/(D+1)$,
+\[
+ -\log_2 \Prob\{X\ge cN/r\}=
+ \left[\left(\frac D2-1\right)\frac{D+1}{3}\,c+o(1)\right]N\log_2 N.
+\]
+For $h=\min(\lfloor\sqrt r\rfloor,\lfloor\ln N\rfloor)$, conditional on any one of these events the fraction of sites with $\card{B_h(v)}\le h^3$ converges in probability to $(D+1)c/3$.}
+
+At degree four the packing demand $N/(5r)$ costs one third of $N\log_2 N$ bits to leading order. The guarantee is across devices. A particular device with private faults can write independent records on a highly connected network.
+
+\clearpage
+\section{Localising a distance domination bound}
+Dankelmann and Erwin [1, Lemma 12, Theorem 13 and Corollary 16] give a distance-three construction and the asymptotic ceiling $3N/((D+1)r)$ for distance domination. Their ceiling already rules out larger fixed $c$. We need to know where the cost lies in a graph near that scale. A count of small balls at a much shorter radius will suffice.
+
+\lead{Lemma 2.} Put $L=h^3$ and $S=\#\{v:\card{B_h(v)}\le L\}$. For $r>4h+9$,
+\begin{equation}
+ C_r \ \le\ 1+\frac{3S/(D+1)+(4h+7)N/L}{r-2-(4h+7)} .
+\end{equation}
+
+\lead{Proof.} Start with any vertex. Add a centre at distance exactly three from the current set until impossible. Connectedness puts every vertex within two steps of a centre. Distinct centres have disjoint closed one-step balls. Joining centres at distance three gives a connected auxiliary graph.
+
+Call a centre slow when $\card{B_{h+1}(v)}\le L$. Its entire one-step ball contributes to $S$, so there are at most $S/(D+1)$ slow centres. Keep each as a singleton group. Among other centres take a maximal set with mutual distances greater than $2(h+1)$. Their disjoint $(h+1)$-balls each contain more than $L$ vertices. Assign every nonslow centre to such a representative within $2(h+1)$. There are at most $N/L$ resulting groups, each of diameter at most $4(h+1)$ in $G$.
+
+Pass to the connected quotient of the auxiliary graph on these groups, joining two groups if an auxiliary edge crosses between them. Root a spanning tree of the quotient. Give slow groups cost 3 and the others cost $M=4h+7$. For any tree path the distance in $G$ between \emph{any} centres in its endpoint groups is bounded by the sum of costs on the path, endpoints included. Indeed we can travel at most the diameter within each group and pay three per crossing. Shortcuts through other groups cause no problem.
+
+\ssec{Pruning the weighted tree}
+Let $T=r-2-M>0$. Define height as the greatest sum of costs along a downward path starting at the node, including the node. Select a deepest node among those of height at least $T$. Each child has height below $T$, so the selected subtree has height at most $T+M=r-2$. One centre of its root group covers every centre there within $r-2$ steps. Delete this subtree, charging at least $T$ units of removed cost, and repeat with recomputed heights. If a tree remains it needs only one more centre.
+
+The original two steps from arbitrary sites to the net bring the total radius to $r$. The total available cost is at most $3S/(D+1)+MN/L$, proving (1).\done
+
+\take{Since $h=o(r)$, $h/L=o(1)$ and $r=o(N)$, even the weakest event $C_r\ge cN/r$ forces $S/N\ge (D+1)c/3-o(1)$. Grouping the fast centres avoids paying a whole covering ball per group when $r$ is large.}
+
+\clearpage
+\section{Counting the labelled graphs}
+All logarithms of counts use base two. Write $A=D/2-1$. We give the counting argument from the programme's earlier graph calculation [4] for completeness.
+
+\lead{Denominator.} The number $M_N$ of connected simple labelled regular graphs satisfies $\log M_N=(D/2)N\log N+O_D(N)$. Pairing $DN$ sockets gives the upper bound. For $N=2m$ large, choose a Hamilton cycle and then $D-2$ perfect matchings across a fixed bisection, avoiding all earlier edges.
+
+There are at most $D$ forbidden partners per row and column. Choose partners for the first $m-2D$ rows greedily in order. This gives at least $(m-D)!/D!$ partial lists. On the remaining $2D$ rows and columns the minimum degree is at least $D$, so Hall's condition holds. Each partial list has a completion. There are $(N-1)!/2$ cycles and at most $D^{DN}$ edge colourings per resulting graph, which proves the estimate. For odd $N$ and even $D$, subdivide $D/2$ disjoint edges of the cycle on $N-1$ vertices using a single new labelled vertex. Pairing its neighbours bounds the multiplicity by a constant depending on $D$.
+
+\lead{Lemma 3.} For fixed $0<\alpha\le1$,
+\[
+ \Prob\{S\ge\alpha N\}\le 2^{[-A\alpha+o(1)]N\log N}.
+\]
+
+\lead{Proof.} Choose a remaining site counted by $S$. In the induced remainder the size of its radius-$h$ ball still does not exceed $L$. Some consecutive size ratio through radius $h$ is at most $L^{1/h}$. Remove the smaller-radius ball as a connected piece. At most $D(L^{1/h}-1)$ times its size in edges leave the piece in the remainder. Repeat until no qualifying site remains. Since $\ln L=o(h)$, only $o(N)$ edges connect different pieces or go from the removed set to the remainder. Each piece has at most $L$ vertices.
+
+For $s\ge\alpha N$ removed sites in $b$ pieces, specify the sites, then a rooted forest spanning the pieces. A choice of roots and a parent label per nonroot costs at most $2^{2N}N^{s-b}$ possibilities including the site set. Use numbered sockets and a canonical assignment of tree edges. Mark sockets for the exceptional crossing edges and pair them in at most $2^{DN}(DN)^{o(N)}$ ways. The still unpaired sockets in pieces form at most $Ds/2-(s-b)=As+b$ pairs. Each first unpaired socket has at most $DL$ partners in its own piece. The final remainder has at most $D(N-s)/2$ pairs, with at most $DN$ choices each.
+
+Since $\log L=o(\log N)$, the log count, even summed over $s,b$, is at most
+\[
+ \max_{s\ge\alpha N}\{s+D(N-s)/2\}\log N+o(N\log N).
+\]
+Subtract the denominator to obtain the claim.\done
+
+Lemmas 2 and 3 with any fixed $\alpha<(D+1)c/3$ give the required upper probability. No independence of nearby balls has been used. For comparison, the upper tail of a prescribed triangle count in [3] uses a different constraint.
+
+\clearpage
+\section{A matching family with disjoint balls}
+Put $t=\lceil cN/r\rceil$. A piece has $\ell=3k+2$ layers, where $\ell$ is the smallest such number at least $r+1$. Use $k$ triples of widths $2,D-2,1$, followed by $2,D-2$. Put a clique inside each layer and complete links between successive layers. Interior degrees are $D$. The end vertices have one missing edge each. Layered chains have familiar extremal uses [1,2]. The freedom to vary a large regular core supplies the entropy.
+
+\begin{center}
+\begin{tikzpicture}[x=1.21cm,y=.70cm, every node/.style={font=\sffamily\small}]
+\fill[mist,rounded corners] (-.6,-1.0) rectangle (.45,1.0);
+\fill[mist,rounded corners] (8.54,-1.0) rectangle (9.6,1.0);
+\foreach \i in {0,1,2,4,5,7,8,9}{
+ \coordinate (a\i) at (\i,.53); \coordinate (b\i) at (\i,-.53);
+ \ifnum\i>0 \ifnum\i<9 \draw[ink] (a\i)--(b\i);\fi\fi}
+\foreach \i/\j in {1/2,4/5,7/8}{
+ \foreach \u in {a,b} \foreach \v in {a,b} \draw[ink!75] (\u\i)--(\v\j);}
+\foreach \i/\j/\l in {2/3/4,5/6/7}{
+ \foreach \u in {a,b} \draw[ink!75] (\u\i)--(\j,0)--(\u\l);
+ \fill[teal] (\j,0) circle (2.3pt);}
+\foreach \u in {a,b}{\draw[rust,thick] (\u0)--(\u1); \draw[rust,thick] (\u8)--(\u9);}
+\foreach \i in {0,1,2,4,5,7,8,9} \foreach \u in {a,b} \fill[teal] (\u\i) circle (2.3pt);
+\node at (0,0) [ink] {core}; \node at (9,0) [ink] {cap};
+\node[teal] at (4.5,-1.45) {Eight layers at degree four. Only the attachment vertices of the core and cap are shown.};
+\end{tikzpicture}
+\end{center}
+
+\lead{Closing the far end.} In $K_{D+2}$ delete the edges of a path on $D$ vertices and the edge on the other two. The $D-2$ internal vertices of the path each need one edge and all other vertices have degree $D$. The graph is connected since the last two vertices are joined to every path vertex. Match the deficient vertices to the final layer. This gives $(k+2)(D+1)$ vertices in the piece including the cap.
+
+\lead{Attaching the near end.} The $t$ pieces occupy $s=[(D+1)c/3+o(1)]N$ vertices. Use a connected simple regular core on $N-s$ sites. Its size is linear and has the required parity, since $D(D+1)$ is even. Choose $t$ different core edges deterministically. Delete each chosen edge and connect its two endpoints to distinct vertices of the first layer of its assigned piece. All deleted connections have replacement paths. Degrees, simplicity and connectedness hold. A cap vertex must travel more than $r$ steps to reach the core. Choosing one per cap gives $t$ disjoint balls.
+
+\lead{Counting.} Fix the core labels. All $s!$ assignments of the remaining labels to the ordered templates are allowed. Recording the ordered attachment edges takes $O(t\log N)$ bits and recovers the core by undoing the attachments. Given a root image, a connected template has at most $D$ choices per spanning-tree step for the other images. Thus overcount costs $O(N+t\log N)=o(N\log N)$ bits. The lower log count is
+\[
+ \tfrac D2(N-s)\log(N-s)+\log(s!)-o(N\log N)
+ =\big[\tfrac D2-A(D+1)c/3+o(1)\big]N\log N .
+\]
+This proves the matching bound even for packing. Lemma 2 gives the lower limit on $S/N$ under conditioning. Dividing the probability in Lemma 3 at any larger fraction by the event probability proves the upper limit, completing Theorem 1.\done
+
+\lead{Endpoint.} If a geodesic reaches depth $r$, the one-step balls centred at depths $0,3,\ldots\le r-1$ give $(D+1)\lceil r/3\rceil$ distinct sites. For $3\mid r$ the depth-$r$ site is additional. If depth $r$ is unavailable the ball is all of $G$. Thus each ball eventually exceeds $(D+1)r/3$ in size. Summing the packing constraints excludes the endpoint for $P_r$ and $\nu_r$.
+
+\clearpage
+\section{A typical short ball becomes an interval}
+Write $b=(D+1)/3$, $\alpha=bc$, and $\mathcal S=\{x:\card{B_h(x)}\le h^3\}$. Benjamini and Hutchcroft [8] obtain local line limits for graphs of linear diameter at scales that need not be prescribed. Here the packing event gives a common scale and volume density.
+
+\lead{Theorem 4.} Condition on $P_r\ge cN/r$ or $\nu_r\ge cN/r$. For all but $o_{\Prob}(N)$ sites $x$ in $\mathcal S$, the volume ratio $\card{B_h(x)}/h$ approaches $2b$. With graph distances restricted to the ball and divided by $h$, these rooted balls approach $[-1,1]$ rooted at zero in pointed Gromov--Hausdorff distance. Both statements count exceptions at each fixed positive tolerance. The remaining $N-S$ sites have volume ratio above $h^2$.
+
+\lead{Proof.} Choose feasible packing weights summing to $cN/r$. Discard centres with eccentricity below $r$. Their total weight is at most one since each ball is the whole graph. From each other centre $v$ take a geodesic $z_0=v,\ldots,z_r$. Let $T_v$ be the union of the disjoint closed one-step balls, called stars, about $z_j$ for $0\le j<r$ divisible by three. Then
+\[
+ T_v\subseteq B_r(v),\qquad \card{T_v}=br+O_D(1),\qquad
+ \sum_v w_v\card{T_v}=\alpha N+o(N).
+\]
+Keep only stars at least $3h$ in index from either end, giving $I_v$. The weighted loss is $O_D(hN/r)=o(N)$. Every $q$-ball intersects $T_v$ in $O_D(q+1)$ sites since contributing indices span at most $2q+2$ steps. As $B_{2h}(x)\subseteq B_r(v)$ for $x\in I_v$, double counting gives
+\[
+ \sum_{x\in I_v}\card{B_{2h}(x)}\le O_D(h)\card{B_r(v)},\qquad
+ \sum_v w_v\card{B_r(v)}\le N.
+\]
+Drop sites with $\card{B_{2h}(x)}>h^3$, losing weighted mass $O_D(N/h^2)$. For the retained sets $J_v$, every $x\in J_v$ has $B_h(x)\subseteq\mathcal S\cap B_r(v)$. Define $A_v=(\mathcal S\cap B_r(v))\setminus T_v$. By Theorem 1 and the packing constraints,
+\[
+ \sum_v w_v\card{A_v}\le S-\sum_vw_v\card{J_v}=o_{\Prob}(N).
+\]
+The same intersection estimate gives $\sum_v w_v\sum_{x\in J_v}\card{A_v\cap B_h(x)}=o_{\Prob}(Nh)$. Hence for each fixed $\eta>0$ all but $o_{\Prob}(N)$ weighted incidences have at most $\eta h$ sites of the ball outside $T_v$. Their good sites exhaust $\mathcal S$ up to $o_{\Prob}(N)$ because a site carries at most unit weight.
+
+For such $x$ in star $j$, stars within $h-2$ indices are included and none beyond $h+2$ meets the ball. This gives $2bh+O_D(1)$ sites in $T_v$. Along a shortest path to $x$, every site in the ball reaches $T_v$ within $\eta h$ steps. The geodesic segment from $j-h+1$ to $j+h-1$ lies inside the ball, at Hausdorff distance at most $\eta h+4$ from it, with midpoint within one of $x$. Scale by $h$ and let $\eta$ decrease to zero.\done
+
+\clearpage
+\section{The guarantee for quantum records}
+On a fixed graph a system retains $d$ paths and gives an orthogonal marking register to a detector. A fixed instrument acts only on that register and its own apparatus. It seals a jointly readable report at every site, including explicit misses, and returns a signal. A later test may use the retained paths, return and an untouched reference. The device must be the same on calibration and interference trials [5].
+
+For two definite input paths let $P,Q$ be the laws of the entire sealed word and $B(P,Q)=\sum_z\sqrt{P(z)Q(z)}$ their affinity. Write $P_v,Q_v$ for their individual marginals. Assume $B(P_v,Q_v)\le p$ for fixed $0<p<1$. Assume also that, conditional on a definite path, each report is a function of independent site inputs in $B_r(v)$. The same site input can affect many reports. The propagation interval starts after distribution of the marked basis label.
+
+\lead{Proposition 5.} The largest possible $B(P,Q)$ is $p^{\nu_r}$. Indeed set $f_v=\sqrt{Q_v/P_v}$ and $g_v=\sqrt{P_v/Q_v}$ on common marginal support, zero elsewhere. For feasible $w$, Cauchy--Schwarz on common joint support gives, omitting zero weights,
+\[
+ B(P,Q)^2\le \mathbb E_P\prod_v f_v^{w_v}\ \mathbb E_Q\prod_v g_v^{w_v}
+ \le \prod_v B(P_v,Q_v)^{2w_v}.
+\]
+The last step is the classical Finner inequality [6]. Integrate one site variable at a time, applying H\"older with exponents $1/w_v$ on its incident factors, filling unused weight with a constant. This replaces each local function by its average in that variable and preserves its exponent. Iterate under each law separately.
+
+By linear programming duality choose $y_u\ge0$ with sum $\nu_r$ and $\sum_{u\in B_r(v)}y_u\ge1$ everywhere. Site $u$ stays silent independently with probability $p^{y_u}$. Otherwise it emits a pulse. In $r$ synchronous steps each vertex forwards the logical OR over its previous flag and incoming flags. A reader writes the correct label if reached and a miss otherwise. Only complete silence contributes to the affinity, and it has probability $p^{\nu_r}$. This uses the established simultaneous-event extremiser [6, Appendix F].\done
+
+\lead{The physical cut.} Dilate the detector, grouping its vectors by sealed word. The trace norm of the returned off-diagonal block for a path pair is at most $B$ by the triangle inequality on the outer products before discarding the inaccessible part. For a pure input $\sum_i |i\rangle |a_i\rangle$ with reference, summing all ordered pairs and dividing by two bounds trace distance to input dephasing by $(d-1)p^{\nu_r}/2$ if the caps hold on every pair. Here $\sum_i\|a_i\|\le\sqrt d$. Purification covers mixed inputs.
+
+The flood attains the pair bound with a coherent return. Copy the marked basis value coherently for the writes, undo that distribution and return the marker. Leave no extra path information in the seed apparatus. The off-diagonal multiplier is the probability of total silence. Equal path amplitudes give distance $(1-1/d)p^{\nu_r}$. Another inaccessible perfect path tag would give zero.
+
+\clearpage
+\section{What a physical controller would have to do}
+Even if intermediate interactions invalidate the classical source model, suppose that disjoint backwards balls give mutually independent reports on every definite path. This follows, for example, from disjoint circuit pasts on a product preparation conditional on the path. Assume also that the class includes one independently biased pulse per selected cover site with an ordinary OR flood. Then the worst joint affinity $B_*$ satisfies
+\[
+ p^{C_r}\le B_*\le p^{P_r}.
+\]
+For the lower bound put independent coins of silence probability $p$ on a minimum cover and silence all other sites. For the upper bound keep only disjoint reports. Discarding reports can only increase affinity by Cauchy--Schwarz. Theorem 1 therefore applies unchanged to $\log B_*/\log p$. For the worst output distance the probability rate follows at fixed $d\ge2$ and $p$ if the coherent construction is allowed. Constant multipliers shift the threshold by $O_{d,p}(1)$, absorbed by using nearby fixed values of $c$. The interval conclusion requires the stronger packing premise.
+
+\lead{Formation and feedback.} If a closed reversible apparatus starts with a uniform graph, $b$ pure bits and otherwise independent uniform bits, its maximum density relative to uniform is $2^b$. A unital update preserves this upper bound. Thus attaining the graph event with fixed positive probability costs at least its negative log probability up to an additive constant. Two disjoint raw copies of a fresh independent uniform $k$-bit payload cost another $k$ bits [4]. Detector preparations, clocks and communications are additional. A rank bound does not construct local dynamics.
+
+Suppose each epoch activates a uniform-preserving proposal with fixed probability function $a(G)>0$ and otherwise holds. The proposal kernel given activation and current graph may vary by epoch. Starting uniform, at every predetermined epoch an event of uniform measure $q$ has probability at most $q\max a/\min a$. Indeed the measure proportional to $1/a$ is invariant by direct substitution [7], and each evolution preserves domination by that measure. If activation uses only $O(N)$ fair bits and deterministic logic, this bias cannot cancel the $N\log_2 N$ cost in Theorem 1.
+
+\lead{Open.} Can a reversible controller use the identities of failed readers to select affordable wiring at the predicted cost? Can an experiment certify every relevant fault cone without already trusting the carriers? A graph ball describes a stipulated propagation law. Nothing here identifies a spacetime metric, a particular outcome or a universal gravitational response.
+
+\ssec{Sources and scope}
+{\small
+[1] P. Dankelmann and D. J. Erwin, \href{https://doi.org/10.1002/jgt.22503}{J. Graph Theory 94 (2020), 5--19}, esp. Corollary 16.\\
+{[2]} M. Abdi and E. Ghorbani, \arx{2008.03144}, Theorem 3.2, on quartic chains.\\
+{[3]} P. van der Hoorn, G. Lippner and E. Mossel, \arx{1904.02212}, Theorem 1.1, on the different upper tail for triangle counts.\\
+{[4]} \repo{79cfe7cd5e6ae8a74c13a66af1e925eedc21009f/explorations/records-complexity-spacetime-synthesis/EMERGENCE.md}{Programme D223}, equations (1)--(4), on small balls and joint formation.\\
+{[5]} \repo{2c7692a62bb5ec74d947f4a95274257dd16dbf64/explorations/causal-classicality/RECORDS.md}{Foundations 12, retained records}, equations (4)--(5), on the output cut.\\
+{[6]} M.-O. Renou et al., \arx{1901.08287}, esp. Theorem 5 and Appendix F.\\
+{[7]} J. S. Rosenthal et al., \arx{1910.13316}, Proposition 5, on jump-chain weighting.\\
+{[8]} I. Benjamini and T. Hutchcroft, \arx{1905.00316}, Theorem 1.1 and Figure 1.\par}
+\end{document}

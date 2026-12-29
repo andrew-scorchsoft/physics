@@ -534,6 +534,46 @@ None of this says whether a result matters, or whether specialists already know 
 | [R515](#r515) | The original six-source 62-event two-layer order also occurs in a constant-profile vacuum wave and near every nonzero Weyl point in the same local setting. It needs only the future side of the anchors. | ✅ Proved | 👀 Read only | [F11](PAPERS.md#f11) |
 | [R516](#r516) | The P37 displacements give the prescribed complete first derivative for every anchor and witness. | ❌ False |  | [notes](explorations/histories-select-geometry/PLANE-TESTS.md) |
 | [R517](#r517) | P38 reproduced all 250 required comparisons and ten anchor pairs in both constant and oscillating waves at four settings. The smallest exact constant-wave cross-margin divided by amplitude was 0.1309887421. | 🔢 Numerical |  | [notes](explorations/histories-select-geometry/PLANE-RETEST-RESULTS.md) |
+| [R530](#r530) | For uniform labelled connected simple d-regular graphs, the cost in bits of having at least a fraction α of the vertices reach at most L sites in r hops is [α(d/2−1)(1−γ)+o(1)]n log₂ n. Here d≥3 and 0<α≤1 are fixed, ln L=o(r), r=o(L), and log base n of L tends to γ<1. | ✅ Proved | ✍️ Worked out again | [notes](explorations/records-complexity-spacetime-synthesis/EMERGENCE.md) |
+| [R531](#r531) | If a wiring event has uniform frequency q, the maximum joint probability of that event and j correct disjoint raw copies of a fresh uniform k-bit word under unrestricted closed permutations with b clean bits is min(1, 2^(b−(j−1)k) q). The upper bound holds for unital evolution with the same raw readers. | ✅ Proved | 👀 Read only | [notes](explorations/records-complexity-spacetime-synthesis/EMERGENCE.md) |
+| [R532](#r532) | The six-source test survives arbitrary early closures that preserve complete arrival prefixes. Allowing one internal omission per receiver suffices to reproduce all 56 target rows in flat space with a stationary triangular prism, one deadline and one angular blind spot per receiver. | ✅ Proved | ✍️ Worked out again | [notes](explorations/records-complexity-spacetime-synthesis/BLIND.md) |
+| [R533](#r533) | For six common flashes, a listener for each subset of sizes two to five receiving all members strictly before all others rules out an inherited flat four-dimensional front model. Any flat fit needs within-listener residual spread at least the minimum observed cut gap. The universal bound is sharp. | ✅ Proved | 👀 Read only | [notes](explorations/records-complexity-spacetime-synthesis/FRONTS.md) |
+| [R534](#r534) | A non-conformally-flat ultrastatic spacetime and a flat lab with one scalar refractive index have identical laws for every finite adaptive stationary-clock and ray experiment with the stated matched local instruments. A second carrier coupled to the background separates the pair. | ✅ Proved | 👀 Read only | [notes](explorations/records-complexity-spacetime-synthesis/TWINS.md) |
+| [R535](#r535) | P42 passed all 336 timing comparisons per family. Minimum arrival gaps exceeded 31 and 58 guard widths in the static product and the vacuum wave respectively. Both bare flat controls lost 48 of the 56 rankings. | 🔢 Numerical |  | [notes](explorations/records-complexity-spacetime-synthesis/TESTS.md) |
+| [R536](#r536) | Demanding persistent, separately readable computational records forces short-range geometry, identifies its background cone and fixes universal gravity. | ❌ False |  | [notes](explorations/records-complexity-spacetime-synthesis/LEDGER.md) |
+| [R537](#r537) | At fixed degree D at least three, growing sublinear radius r and 0<c<3/(D+1), the negative log probability of packing, fractionally packing or needing to cover with at least cN/r balls is asymptotic to (D/2−1)(D+1)c N log₂ N/3. | ✅ Proved | 👀 Read only | [F13](PAPERS.md#f13) |
+| [R538](#r538) | Conditional on either packing event in R537, a fraction (D+1)c/3 of sites have shorter h-balls approaching a rooted interval after rescaling, with size asymptotic to 2(D+1)h/3. | ✅ Proved | ✍️ Worked out again | [F13](PAPERS.md#f13) |
+| [R539](#r539) | For independent site sources on a fixed graph and common marginal affinity cap p, the largest joint affinity is p to the fractional packing number of the source cones. | ✅ Proved | 👥 Found twice | [F13](PAPERS.md#f13) |
+| [R540](#r540) | For a five-path detector with a persistent hidden neighbour the observable guesses have an exact renewal rate and prefactor. A five-dimensional coherent return achieves the maximum distance to input dephasing at every length. | ✅ Proved | 👀 Read only | [notes](explorations/joint-witness-cones/BLIND.md) |
+| [R541](#r541) | At least (1/20−o(1))N log₂ N actual four-port path flips are necessary to form the all-site D227 event with probability bounded away from zero under a work cap. | ✅ Proved | 👀 Read only | [notes](explorations/joint-witness-cones/LOCAL.md) |
+| [R542](#r542) | In the fixed OR detector, all-site transcript affinity equals the probability of the first paired failure opportunity per frame on any graph of diameter at most r. Informative slow outputs can make activation exponentially rare. | ✅ Proved | 👀 Read only | [notes](explorations/joint-witness-cones/LOCAL.md) |
+| [R543](#r543) | A paid simultaneous check changes the unconditional graph and fresh pair affinity under a fixed reversible proposal. Positive activation from O(N) fair bits alone cannot make the R537 event typical at any predetermined epoch. | ✅ Proved | 👀 Read only | [notes](explorations/joint-witness-cones/FEEDBACK.md) |
+| [R544](#r544) | P43 passed. On the two-state fixture, paired checking reduces the fresh affinity by 1/2097152 and the held-out walk probability by 1/32768. | 🔢 Numerical |  | [notes](explorations/joint-witness-cones/TESTS.md) |
+| [R545](#r545) | Two swappable propagation probes, matching final seed responses and complete report laws always identify whether microscopic wiring changed. | ❌ False |  | [notes](explorations/joint-witness-cones/AUDIT.md) |
+| [R546](#r546) | For a calibrated energy E, translation window A, boost window S, AE and S at least one and small vector error ε, put F=AE exp(S)/ε. The optimal joint dimension is of order SF and boost bandwidth of order F. | ✅ Proved | 👥 Found twice | [F14](PAPERS.md#f14) |
+| [R547](#r547) | In the standard representation of a matrix factor, size of order √(SF) and log condition number of order F suffice and are necessary, even with vacuum and reflection. Certifying the promised phase error from copies alone costs at least exp(πF/32)/(3d) copies for d no larger than exp(πF/32). | ✅ Proved | 👀 Read only | [F14](PAPERS.md#f14) |
+| [R548](#r548) | Under positive translations, vacuum invariance, modular reflection, one-sided whole-factor near inclusion and left preparation of success at least one half, the minimum translation cap approaches twice E exp(S) as both errors vanish. | ✅ Proved | ✍️ Worked out again | [F14](PAPERS.md#f14) |
+| [R549](#r549) | In the accessible near-inclusion setting the optimal matrix side length is of order SF for algebra error at most ε/160, even without any translation cap. | ✅ Proved | 👀 Read only | [F14](PAPERS.md#f14) |
+| [R550](#r550) | A contraction in a finite factor has normalised trace variance at most its mean half squared commutator with a translated factor plus twice the mean leakage of that factor back out of the original. | ✅ Proved | 👀 Read only | [notes](explorations/finite-modular-dilation/NEAR.md) |
+| [R551](#r551) | P44 passed all five frozen clock cases. In the largest hold-out a trace-distance perturbation below 1.1 times ten to the minus seven took the peak phase comparison error from 0.0183 to 1.904. | 🔢 Numerical |  | [notes](explorations/finite-modular-dilation/RESTART.md) |
+| [R552](#r552) | Matching controlled dilation tests on a fixed code for two species determines whether they travel equally far in one tick on the marked network. | ❌ False |  | [notes](explorations/finite-modular-dilation/TWINS.md) |
+| [R553](#r553) | For a hard ladder measuring a qubit sign with one repeated relational effect across sectors, the prescribed worst bias under a fixed network disturbance cap is a tridiagonal spectral dual. Adjustable readout admits an exact one-angle semidefinite programme. Independent sealed pure branch records multiply either bias by their joint overlap modulus. | ✅ Proved | 👀 Read only | [notes](explorations/finite-gravitating-clocks/FRONTIER.md) |
+| [R554](#r554) | Without the network cap a path with cosine edge weights gives the exact two-setting bias. Across an interval of small shear h, the large-ladder bias deficit crosses from π²/(2M²) to h/4 through a Dirichlet oscillator at fixed hM², with M two above maximum occupation. | ✅ Proved | 👀 Read only | [notes](explorations/finite-gravitating-clocks/LADDER.md) |
+| [R555](#r555) | At bounded scaled shear and scaled network width and tolerance in compact positive ranges, the prescribed and adjustable optima coincide exactly for all sufficiently large finite ladders. The common bias deficit is the constrained Dirichlet energy divided by M² with uniform O(M⁻⁴) error. | ✅ Proved | 👀 Read only | [notes](explorations/finite-gravitating-clocks/EQUALITY.md) |
+| [R556](#r556) | For the calibrated balanced two-branch array at summed absolute phase difference at most π, product Ramsey rejection is one minus the product of squared quarter-angle cosines. The optimal deterministic half-diamond error is the squared sine of one quarter the sum of absolute differences. | ✅ Proved | 👀 Read only | [notes](explorations/finite-gravitating-clocks/NETWORK.md) |
+| [R557](#r557) | P45 matched all 86 numerical checks and 12 exact symbolic biases. Independent records left 36% contrast while copies left 60% at the same 10% marginal error. | 🔢 Numerical |  | [notes](explorations/finite-gravitating-clocks/TESTS.md) |
+| [R558](#r558) | Arbitrarily small worst rejection in the product Ramsey test guarantees small error against one deterministic timing law for coherent network probes uniformly in network size. | ❌ False |  | [notes](explorations/finite-gravitating-clocks/REVIEW.md) |
+| [R559](#r559) | On the uniform four-regular ensemble with fresh fair one-hop OR frames, fixed-history inverse-image cost o(N log N) and the F13 one-third event, two full labelled frames per epoch for floor(log₂ N) epochs fail with probability tending to one. Shuffled addresses require Ω(N log N) frames. The single-frame maximal leakages have orders N and one bit. | ✅ Proved | 👀 Read only | [notes](explorations/joint-network-limit/GRAPH.md) |
+| [R560](#r560) | A parallel conditional switch changes fresh pair overlap and a second carrier's endpoint probability. With fixed socket indices its orbit has at most 2^floor(N/5) elements at any horizon, insufficient for the packing target. A sparse inverse code also constrains changing schedules. | ✅ Proved | 👀 Read only | [notes](explorations/joint-network-limit/GRAPH.md) |
+| [R561](#r561) | On any fixed simple four-regular graph, O(log(N/risk)) labelled fair one-hop OR frames recover the fractional packing profile at every radius and all labelled even-radius reach tables. Logarithmically many frames are necessary for the labelled square under the uniform prior. Some odd-radius tables stay ambiguous forever. | ✅ Proved | 👀 Read only | [notes](explorations/joint-network-limit/GRAPH.md) |
+| [R562](#r562) | P46 passed both replays. The graph fixture changes pair overlap by −1/32768 and the withheld walk by −1/4096 but merely transposes two labels. The one-particle packet passed the 35 settings. | 🔢 Numerical |  | [notes](explorations/joint-network-limit/TESTS.md) |
+| [R563](#r563) | At fixed positive translation offset, bounded arity and bounded incident strength, a fixed-support observable with a visible present commutator cannot have vanishing commutator throughout a later fixed window. A prescribed finite grid suffices. The largest negative log error for this test alone scales as support times log(1+offset/width) for short windows. | ✅ Proved | 👀 Read only | [notes](explorations/joint-network-limit/ALT.md) |
+| [R564](#r564) | A quiet detector bank with spectral weight above or at one on the backwards excitation exposes an interval commutator of at least order √(L/M) for ordinary products and min(L/√M,1) for coherent choices, in the stated ranges. Both orders are attained with a positive calibrated modular translation comparison and visible reverse separation. | ✅ Proved | 👀 Read only | [F15](PAPERS.md#f15) |
+| [R565](#r565) | For the specified parity coupling, polynomially close to maximal separation throughout the window forces logarithmic effective rank when forward error is polynomially small. With one operation the optimal forward error has order √(log M/M). | ✅ Proved | 👀 Read only | [F15](PAPERS.md#f15) |
+| [R566](#r566) | For K=log M and 1≤L≤(M/2)^(1/3), the optimal forward error in that family is of order min(L√(K/M), K√(L/M)) for products and L√(K/M) for coherent queries. The same witness and a fixed right test can separate every cut. | ✅ Proved | 👀 Read only | [F15](PAPERS.md#f15) |
+| [R567](#r567) | The binary phase comparison's calibrated shot cost is of order ((1−v)+vε²)/(v²ε⁴). With one nondegenerate fixed-total-charge ladder pair, invariant product ancillas and only local invariant operations and classical messages, the worst Bell parity probability error in the one-call hidden phase test is at least 1/4, attained with exact return. | ✅ Proved | 👀 Read only | [notes](explorations/joint-network-limit/REFERENCE.md) |
+| [R568](#r568) | Two conservative buffer rules agree on the entire specified reference subspace and every calibration of source A, yet give respectively one tick or zero extra delay per excitation of B on both dedicated edge probes with A in its ground state. | ✅ Proved | 👀 Read only | [notes](explorations/joint-network-limit/LEDGER.md) |
+| [R569](#r569) | At L=floor(√M/2) the P47 coherent probability exceeds 0.70 on the frozen sizes. | ❌ False |  | [notes](explorations/joint-network-limit/TESTS.md) |
 | [R518](#r518) | On every even cycle of at least four paths the exact worst-edge frontier for one bit returned before the choice and one separate sealed path guess is the parametric curve in BINARY. The D219 peak persists through path success 1/2. | ✅ Proved | 👀 Read only | [notes](explorations/causal-classicality/BINARY.md) |
 | [R519](#r519) | For K = Mq² between 2 and d with q dividing d, maximum ring visibility is compatible with a sealed uniform path success up to exactly the sum of the K balanced squared loads divided by d². When K divides d the threshold is 1/K and loss above it starts quadratically at fixed d,K. | ✅ Proved | 👀 Read only | [notes](explorations/causal-classicality/HYBRID.md) |
 | [R520](#r520) | For n finite path reports with error at most e in (0,1/2) on every possible prefix, optimal minimum visibility has nth-root limit 2√(e(1−e)) on a fixed nonempty comparison graph. For independent reports given the path the limit equals the largest single-report minimum edge affinity. They differ exactly at maximum degree at least two. One returned bit suffices. | ✅ Proved | 👀 Read only | [F12](PAPERS.md#f12) |
@@ -5798,6 +5838,406 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** A separately implemented retest used closed-form endpoints, Taylor shooting, differentiation and all-path bounds. Each flat coordinate control missed 59 comparisons. The lead reran the scripts.
 - **Weak point:** This checks the partial mask construction at finite amplitudes. The proof of the full order uses additional perturbations. No observations of a physical wave.
 - **Source:** [notes](explorations/histories-select-geometry/PLANE-RETEST-RESULTS.md)
+
+<a id="r530"></a>
+### R530 · ✅ Proved
+
+**For uniform labelled connected simple d-regular graphs, the cost in bits of having at least a fraction α of the vertices reach at most L sites in r hops is [α(d/2−1)(1−γ)+o(1)]n log₂ n. Here d≥3 and 0<α≤1 are fixed, ln L=o(r), r=o(L), and log base n of L tends to γ<1.**
+
+- **Why:** Peel small balls with few outgoing edges, encode their internal wirings, and match the rate with connected chains of blocks. A second reader given the coefficient independently counted partitions and switched edges, then checked the finite bound.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** One radius and one graph prior. The event permits bottlenecks and implies neither a manifold nor a dynamics that selects one.
+- **Used in:** [D227](DIRECTIONS.md#d227)
+- **Source:** [notes](explorations/records-complexity-spacetime-synthesis/EMERGENCE.md)
+
+<a id="r531"></a>
+### R531 · ✅ Proved
+
+**If a wiring event has uniform frequency q, the maximum joint probability of that event and j correct disjoint raw copies of a fresh uniform k-bit word under unrestricted closed permutations with b clean bits is min(1, 2^(b−(j−1)k) q). The upper bound holds for unital evolution with the same raw readers.**
+
+- **Why:** Condition on the input, bound the largest state weight and count the accepted subspace. Disjoint injections attain the bound. A reviewer checked the separate product-measurement extension and the cyclic budget.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The permutation may encode the desired event at great implementation cost. Requires a uniform graph register, otherwise mixed auxiliaries and no uncharged entropy export. Read support and energy are different costs.
+- **Used in:** [D227](DIRECTIONS.md#d227)
+- **Source:** [notes](explorations/records-complexity-spacetime-synthesis/EMERGENCE.md)
+
+<a id="r532"></a>
+### R532 · ✅ Proved
+
+**The six-source test survives arbitrary early closures that preserve complete arrival prefixes. Allowing one internal omission per receiver suffices to reproduce all 56 target rows in flat space with a stationary triangular prism, one deadline and one angular blind spot per receiver.**
+
+- **Why:** The genuine prefixes supply flat cuts. The prism exposes each requested set up to one extra ray. A separate proof uses affine heights on three vertical columns. A finite integer fixture also works. Opposite heads restore coverage in this local cap model.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** This concerns one possible omitted ray per receiver, not one error across the entire array. The equivalence for binary logs excludes first arrival times and access upstream of the obstruction.
+- **Used in:** [D228](DIRECTIONS.md#d228)
+- **Source:** [notes](explorations/records-complexity-spacetime-synthesis/BLIND.md)
+
+<a id="r533"></a>
+### R533 · ✅ Proved
+
+**For six common flashes, a listener for each subset of sizes two to five receiving all members strictly before all others rules out an inherited flat four-dimensional front model. Any flat fit needs within-listener residual spread at least the minimum observed cut gap. The universal bound is sharp.**
+
+- **Why:** A cut in each open gap invokes the R515 affine obstruction. A forced weak inversion costs the gap. Reciprocal scalar indices attain it with stationary clocks. Separate readers checked motion, clock scale, front existence and the examples.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Order alone needs direct geometric fronts or a certified prefix. Quantitative spread also needs calibrated units. A common medium can select a different cone.
+- **Used in:** [D228](DIRECTIONS.md#d228)
+- **Source:** [notes](explorations/records-complexity-spacetime-synthesis/FRONTS.md)
+
+<a id="r534"></a>
+### R534 · ✅ Proved
+
+**A non-conformally-flat ultrastatic spacetime and a flat lab with one scalar refractive index have identical laws for every finite adaptive stationary-clock and ray experiment with the stated matched local instruments. A second carrier coupled to the background separates the pair.**
+
+- **Why:** The same spatial length supplies both travel times. The product shell has unequal spatial Ricci eigenvalues. A reviewer checked the clock restriction, coupling, shell boundary and independent radial return.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Ideal nondispersive ray model. This does not match moving proper clocks, all fields, energy or beam expansion.
+- **Used in:** [D228](DIRECTIONS.md#d228)
+- **Source:** [notes](explorations/records-complexity-spacetime-synthesis/TWINS.md)
+
+<a id="r535"></a>
+### R535 · 🔢 Numerical
+
+**P42 passed all 336 timing comparisons per family. Minimum arrival gaps exceeded 31 and 58 guard widths in the static product and the vacuum wave respectively. Both bare flat controls lost 48 of the 56 rankings.**
+
+- **Why:** Independently implemented sphere distances and exact plane-wave endpoint action at 70 and 100 digits, with a separate retrospective check of the equal flat failure sets.
+- **Weak point:** Numerical propagation of prescribed profiles. No certified rounding, instrument data or test that the operational cone is the background cone.
+- **Source:** [notes](explorations/records-complexity-spacetime-synthesis/TESTS.md)
+
+<a id="r536"></a>
+### R536 · ❌ False
+
+**Demanding persistent, separately readable computational records forces short-range geometry, identifies its background cone and fixes universal gravity.**
+
+- **Why:** The copying update can leave a uniform wiring unchanged. Matching ray laws hide a different background. The already calibrated stress control R495 still predicts different held-out responses.
+- **Source:** [notes](explorations/records-complexity-spacetime-synthesis/LEDGER.md)
+
+<a id="r537"></a>
+### R537 · ✅ Proved
+
+**At fixed degree D at least three, growing sublinear radius r and 0<c<3/(D+1), the negative log probability of packing, fractionally packing or needing to cover with at least cN/r balls is asymptotic to (D/2−1)(D+1)c N log₂ N/3.**
+
+- **Why:** Localise the distance-three net by grouping fast centres, charge their tree heights, count the slow fraction and attach many thin regular pieces to an arbitrary regular core.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Uniform connected simple labelled ensemble. This prices a graph event and supplies no local generator.
+- **Source:** [F13](PAPERS.md#f13)
+
+<a id="r538"></a>
+### R538 · ✅ Proved
+
+**Conditional on either packing event in R537, a fraction (D+1)c/3 of sites have shorter h-balls approaching a rooted interval after rescaling, with size asymptotic to 2(D+1)h/3.**
+
+- **Why:** Geodesic stars exhaust the weighted slow mass. Excess volume and distance to the geodesic vanish relatively. A separate argument and a paper review checked the interval estimate.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** h is the smaller of the integer parts of √r and ln N. The metric is the restricted graph metric. This does not describe the remaining sites or force a dimension globally.
+- **Source:** [F13](PAPERS.md#f13)
+
+<a id="r539"></a>
+### R539 · ✅ Proved
+
+**For independent site sources on a fixed graph and common marginal affinity cap p, the largest joint affinity is p to the fractional packing number of the source cones.**
+
+- **Why:** Independent weighted Cauchy and Finner derivations. The known simultaneous-event extremiser, applied to erasures, attains the value with a coherent marker return.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Backward supports and independent inputs are supplied. One particular detector can do much better.
+- **Source:** [F13](PAPERS.md#f13)
+
+<a id="r540"></a>
+### R540 · ✅ Proved
+
+**For a five-path detector with a persistent hidden neighbour the observable guesses have an exact renewal rate and prefactor. A five-dimensional coherent return achieves the maximum distance to input dephasing at every length.**
+
+- **Why:** Separate alternating runs, diagonalise the difference for each sealed word and combine words with disjoint supports or aligned differences. An independent filter tested eighteen cases.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The controller needs coherent seed control for the attainment example. No claim about a one-bit optimum or general hidden Markov devices.
+- **Source:** [notes](explorations/joint-witness-cones/BLIND.md)
+
+<a id="r541"></a>
+### R541 · ✅ Proved
+
+**At least (1/20−o(1))N log₂ N actual four-port path flips are necessary to form the all-site D227 event with probability bounded away from zero under a work cap.**
+
+- **Why:** Encode inverse local moves by participant lists of 32 symbols, then use the D223 labelled event probability.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A graph grammar counting application. This permits highly parallel schedules.
+- **Source:** [notes](explorations/joint-witness-cones/LOCAL.md)
+
+<a id="r542"></a>
+### R542 · ✅ Proved
+
+**In the fixed OR detector, all-site transcript affinity equals the probability of the first paired failure opportunity per frame on any graph of diameter at most r. Informative slow outputs can make activation exponentially rare.**
+
+- **Why:** Every site sees every seed on the initial fast graphs. On a qualifying slow graph the product of individual erasure probabilities controls total silence.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Fixed independent seed probabilities, no switch before a failure and predetermined trial allowance.
+- **Source:** [notes](explorations/joint-witness-cones/LOCAL.md)
+
+<a id="r543"></a>
+### R543 · ✅ Proved
+
+**A paid simultaneous check changes the unconditional graph and fresh pair affinity under a fixed reversible proposal. Positive activation from O(N) fair bits alone cannot make the R537 event typical at any predetermined epoch.**
+
+- **Why:** Pair a graph with its involution. For the scale obstruction the uniform measure divided by the activation function is invariant.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The conditional proposal must preserve uniform measure, with the same positive activation function through time. Address-dependent repair can escape this argument.
+- **Source:** [notes](explorations/joint-witness-cones/FEEDBACK.md)
+
+<a id="r544"></a>
+### R544 · 🔢 Numerical
+
+**P43 passed. On the two-state fixture, paired checking reduces the fresh affinity by 1/2097152 and the held-out walk probability by 1/32768.**
+
+- **Why:** A blind enumerator and an independent matrix and filtering calculation matched the frozen values and controls.
+- **Weak point:** Synthetic, under fixed matched slots and paid auxiliary registers.
+- **Source:** [notes](explorations/joint-witness-cones/TESTS.md)
+
+<a id="r545"></a>
+### R545 · ❌ False
+
+**Two swappable propagation probes, matching final seed responses and complete report laws always identify whether microscopic wiring changed.**
+
+- **Why:** Two four-regular blocks differ in triangle count. Their gateway distances and long-radius balls agree. A common gate hides the changed bonds from every public policy. A trusted one-hop bypass detects them.
+- **Source:** [notes](explorations/joint-witness-cones/AUDIT.md)
+
+<a id="r546"></a>
+### R546 · ✅ Proved
+
+**For a calibrated energy E, translation window A, boost window S, AE and S at least one and small vector error ε, put F=AE exp(S)/ε. The optimal joint dimension is of order SF and boost bandwidth of order F.**
+
+- **Why:** Transport a terminal family of orthogonal approximants to disjoint earlier bands by the same group. A sine clock with a compressed positive readout matches both orders. An independent solver received only the problem and a fresh reader checked the corrected estimates.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** A phase-sensitive comparison with fixed groups and a sharp input. Boosted vectors can leave the original code. The exact finite obstruction and clock ingredients are known.
+- **Used in:** [D233](DIRECTIONS.md#d233)
+- **Source:** [F14](PAPERS.md#f14)
+
+<a id="r547"></a>
+### R547 · ✅ Proved
+
+**In the standard representation of a matrix factor, size of order √(SF) and log condition number of order F suffice and are necessary, even with vacuum and reflection. Certifying the promised phase error from copies alone costs at least exp(πF/32)/(3d) copies for d no larger than exp(πF/32).**
+
+- **Why:** Two blocks encode consecutive log differences. A small admixture of the flat state forces failure at double the tolerance. A hostile read checked both blocks, the promise, the spectral floor and the worse-of-two preparation penalty.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** No inclusion is imposed. Other operations are held fixed in the copy test. Direct access to the true modular flow or a restricted state family changes that experiment.
+- **Source:** [F14](PAPERS.md#f14)
+
+<a id="r548"></a>
+### R548 · ✅ Proved
+
+**Under positive translations, vacuum invariance, modular reflection, one-sided whole-factor near inclusion and left preparation of success at least one half, the minimum translation cap approaches twice E exp(S) as both errors vanish.**
+
+- **Why:** Taking a short-step logarithm isolates two equal one-sided terms. The accessible input can barely excite the right term. A rotated heavy-level construction attains the bound. A separate reader derived the mechanism independently and checked the constants.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Requires uniform operator accuracy on a whole finite factor at the stated times. The generator norm is not a heat or gravitational energy prediction.
+- **Source:** [F14](PAPERS.md#f14)
+
+<a id="r549"></a>
+### R549 · ✅ Proved
+
+**In the accessible near-inclusion setting the optimal matrix side length is of order SF for algebra error at most ε/160, even without any translation cap.**
+
+- **Why:** Correct each half-time unitary to a product, use reflection and the vacuum, then replace the right marginal before counting left effects. A fresh reader checked the product correction, transpose, two error transfers and trace bound.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Only the calibrated probe is required. The result does not settle larger relative tolerances or bounded-degree implementation.
+- **Used in:** [D233](DIRECTIONS.md#d233)
+- **Source:** [F14](PAPERS.md#f14)
+
+<a id="r550"></a>
+### R550 · ✅ Proved
+
+**A contraction in a finite factor has normalised trace variance at most its mean half squared commutator with a translated factor plus twice the mean leakage of that factor back out of the original.**
+
+- **Why:** The commutator and its adjoint preserve the original operator space. Trace against its projection and bound the lost block by the norm. Two readers checked the normalisation and the finite Weyl test.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Known averaged commutator geometry. A witness supported on a vanishing trace fraction can escape.
+- **Source:** [notes](explorations/finite-modular-dilation/NEAR.md)
+
+<a id="r551"></a>
+### R551 · 🔢 Numerical
+
+**P44 passed all five frozen clock cases. In the largest hold-out a trace-distance perturbation below 1.1 times ten to the minus seven took the peak phase comparison error from 0.0183 to 1.904.**
+
+- **Why:** Separate blind implementations using Hermitian diagonalisation and matrix-free propagation agreed on all reported values within 1.1 times ten to the minus thirteen.
+- **Weak point:** Designed matrices and finite grids only. No certified rounding, device measurements or test of a gravitational effect.
+- **Source:** [notes](explorations/finite-modular-dilation/RESTART.md)
+
+<a id="r552"></a>
+### R552 · ❌ False
+
+**Matching controlled dilation tests on a fixed code for two species determines whether they travel equally far in one tick on the marked network.**
+
+- **Why:** Two fixed successor dynamics agree exactly on every permitted transcript including controlled words. A localised input in the previously uniform coordinate gives different verified displacements. A separate near-inclusion construction can pass in both directions at once.
+- **Source:** [notes](explorations/finite-modular-dilation/TWINS.md)
+
+<a id="r553"></a>
+### R553 · ✅ Proved
+
+**For a hard ladder measuring a qubit sign with one repeated relational effect across sectors, the prescribed worst bias under a fixed network disturbance cap is a tridiagonal spectral dual. Adjustable readout admits an exact one-angle semidefinite programme. Independent sealed pure branch records multiply either bias by their joint overlap modulus.**
+
+- **Why:** Extreme-mode return is necessary and exact on symmetric populations within the phase arc. Reflection and positive adjacent coherences attain the prescribed bound. A separate calculation recovered the adjustable programme. Review challenged asymmetric inputs, battery phases and mixed marks.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Separate tests on identical preparations, charged external control assumptions, short phase arcs, fixed midpoint and no leaked sector label. General Q0755 remains open.
+- **Used in:** [D234](DIRECTIONS.md#d234)
+- **Source:** [notes](explorations/finite-gravitating-clocks/FRONTIER.md)
+
+<a id="r554"></a>
+### R554 · ✅ Proved
+
+**Without the network cap a path with cosine edge weights gives the exact two-setting bias. Across an interval of small shear h, the large-ladder bias deficit crosses from π²/(2M²) to h/4 through a Dirichlet oscillator at fixed hM², with M two above maximum occupation.**
+
+- **Why:** Endpoint averaging and recursively chosen phases agree. A separate reader checked the centring, the boundary interpolation and the large-window cutoff. The Weyl inequality is known.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Single-copy product-twirl sign test. Full invariant readout removes the shear cost.
+- **Source:** [notes](explorations/finite-gravitating-clocks/LADDER.md)
+
+<a id="r555"></a>
+### R555 · ✅ Proved
+
+**At bounded scaled shear and scaled network width and tolerance in compact positive ranges, the prescribed and adjustable optima coincide exactly for all sufficiently large finite ladders. The common bias deficit is the constrained Dirichlet energy divided by M² with uniform O(M⁻⁴) error.**
+
+- **Why:** Two routes reached the continuum limit. A uniform spectral gap and positive shift curvature enforce exact finite centring. Separate reviews checked the interpolation rate, transition budget, derivatives and both boundary arguments.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** No explicit onset. Width and error scale as M⁻². No implication for proximity to collapse.
+- **Source:** [notes](explorations/finite-gravitating-clocks/EQUALITY.md)
+
+<a id="r556"></a>
+### R556 · ✅ Proved
+
+**For the calibrated balanced two-branch array at summed absolute phase difference at most π, product Ramsey rejection is one minus the product of squared quarter-angle cosines. The optimal deterministic half-diamond error is the squared sine of one quarter the sum of absolute differences.**
+
+- **Why:** Balanced inputs maximise product rejection. A coherent superposition of extreme strings witnesses the unrestricted optimum. A reader checked both minimax steps, the source retention test and local parity implementation.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** One conserved source and a restricted product test. A shared random classical phase law fits the discarded-source channel exactly.
+- **Used in:** [D234](DIRECTIONS.md#d234)
+- **Source:** [notes](explorations/finite-gravitating-clocks/NETWORK.md)
+
+<a id="r557"></a>
+### R557 · 🔢 Numerical
+
+**P45 matched all 86 numerical checks and 12 exact symbolic biases. Independent records left 36% contrast while copies left 60% at the same 10% marginal error.**
+
+- **Why:** A separate implementation evolved and traced the joint state, then checked exact projection amplitudes. The balanced return costs were 1/8 and 1/4.
+- **Weak point:** Synthetic phase gates only.
+- **Source:** [notes](explorations/finite-gravitating-clocks/TESTS.md)
+
+<a id="r558"></a>
+### R558 · ❌ False
+
+**Arbitrarily small worst rejection in the product Ramsey test guarantees small error against one deterministic timing law for coherent network probes uniformly in network size.**
+
+- **Why:** With m equal phase differences π/m the product rejection tends to zero but the best deterministic unitary stays at half-diamond distance 1/2.
+- **Source:** [notes](explorations/finite-gravitating-clocks/REVIEW.md)
+
+<a id="r559"></a>
+### R559 · ✅ Proved
+
+**On the uniform four-regular ensemble with fresh fair one-hop OR frames, fixed-history inverse-image cost o(N log N) and the F13 one-third event, two full labelled frames per epoch for floor(log₂ N) epochs fail with probability tending to one. Shuffled addresses require Ω(N log N) frames. The single-frame maximal leakages have orders N and one bit.**
+
+- **Why:** Compare complete instruction histories with independent reports. A read-five tail controls labelled likelihoods. Two independent smoothing sets give a summable count envelope. A separate review checked the exponents and hidden-memory premise.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Two necessary budgets. No successful adaptation time follows. Access to hidden source labels or a graph-writing controller can evade the model.
+- **Used in:** [D235](DIRECTIONS.md#d235)
+- **Source:** [notes](explorations/joint-network-limit/GRAPH.md)
+
+<a id="r560"></a>
+### R560 · ✅ Proved
+
+**A parallel conditional switch changes fresh pair overlap and a second carrier's endpoint probability. With fixed socket indices its orbit has at most 2^floor(N/5) elements at any horizon, insufficient for the packing target. A sparse inverse code also constrains changing schedules.**
+
+- **Why:** Central edges and dedicated leaf pairs are invariant. Count reversible toggles or decode sparse masks backwards. A separate reader challenged changes of roles, shared triggers and inverse eligibility.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A supplied rewiring primitive and restricted socket rule. No conclusion about arbitrary switching laws.
+- **Used in:** [D235](DIRECTIONS.md#d235)
+- **Source:** [notes](explorations/joint-network-limit/GRAPH.md)
+
+<a id="r561"></a>
+### R561 · ✅ Proved
+
+**On any fixed simple four-regular graph, O(log(N/risk)) labelled fair one-hop OR frames recover the fractional packing profile at every radius and all labelled even-radius reach tables. Logarithmically many frames are necessary for the labelled square under the uniform prior. Some odd-radius tables stay ambiguous forever.**
+
+- **Why:** Invert bounded-order miss probabilities to learn the incidence columns with multiplicity. Alternating products cancel the unknown permutation on even powers and preserve it on odd ones. A separate reader checked the lifts, sample count and random graph argument.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Requires the homogeneous sensor law and a frozen network. The sample lower bound is for the labelled square. The constants and computational costs can be large.
+- **Used in:** [D235](DIRECTIONS.md#d235)
+- **Source:** [notes](explorations/joint-network-limit/GRAPH.md)
+
+<a id="r562"></a>
+### R562 · 🔢 Numerical
+
+**P46 passed both replays. The graph fixture changes pair overlap by −1/32768 and the withheld walk by −1/4096 but merely transposes two labels. The one-particle packet passed the 35 settings.**
+
+- **Why:** Exact seed enumeration versus intersection counts, joint-state evolution versus scalar overlaps.
+- **Weak point:** Small synthetic fixtures. No improvement of unlabelled geometry or full-radius packing.
+- **Source:** [notes](explorations/joint-network-limit/TESTS.md)
+
+<a id="r563"></a>
+### R563 · ✅ Proved
+
+**At fixed positive translation offset, bounded arity and bounded incident strength, a fixed-support observable with a visible present commutator cannot have vanishing commutator throughout a later fixed window. A prescribed finite grid suffices. The largest negative log error for this test alone scales as support times log(1+offset/width) for short windows.**
+
+- **Why:** Strip analyticity, finite Blaschke interpolation and matching block reflections. A second reader checked the residue coefficients, support and stationarity restrictions.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Autonomous translation with a fixed time convention. The examples attain a necessary test alone. The analytic mechanism is established.
+- **Source:** [notes](explorations/joint-network-limit/ALT.md)
+
+<a id="r564"></a>
+### R564 · ✅ Proved
+
+**A quiet detector bank with spectral weight above or at one on the backwards excitation exposes an interval commutator of at least order √(L/M) for ordinary products and min(L/√M,1) for coherent choices, in the stated ranges. Both orders are attained with a positive calibrated modular translation comparison and visible reverse separation.**
+
+- **Why:** Average products and two-reflection rotations give vacuum tests. Two independent packet constructions and operator estimates give upper bounds. Readers checked the full manuscript and enlarged access counterexamples.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Requires fixed positive weight and vanishing total reference occupation. Ordinary matching for L³≤M/2. Query costs differ and a reusable vacuum filter defeats the example.
+- **Used in:** [D236](DIRECTIONS.md#d236)
+- **Source:** [F15](PAPERS.md#f15)
+
+<a id="r565"></a>
+### R565 · ✅ Proved
+
+**For the specified parity coupling, polynomially close to maximal separation throughout the window forces logarithmic effective rank when forward error is polynomially small. With one operation the optimal forward error has order √(log M/M).**
+
+- **Why:** A column test bounds parity on wedges. A low-rank subspace cannot approximate an entire unitary orbit segment and miss its extrapolation to the reference time with exponentially better accuracy. Separate root-reflection and Cayley–Hamilton arguments and hostile checks.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** One common parity dressing, calibrated modes and operator-norm verification. An isolated cut or weaker separation changes the problem.
+- **Used in:** [D236](DIRECTIONS.md#d236)
+- **Source:** [F15](PAPERS.md#f15)
+
+<a id="r566"></a>
+### R566 · ✅ Proved
+
+**For K=log M and 1≤L≤(M/2)^(1/3), the optimal forward error in that family is of order min(L√(K/M), K√(L/M)) for products and L√(K/M) for coherent queries. The same witness and a fixed right test can separate every cut.**
+
+- **Why:** Compare right columns, add principal angles in exterior powers and select modes by principal minors. Independent coherent arguments use a filled wedge or a random subset. A symmetric-spin and a Fourier construction meet the orders. Separate readers checked both estimates.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Uniform strong reverse distance and universal operator testing. Externally compiled group action and private controls. No inference of a microscopic translation or spacetime.
+- **Used in:** [D236](DIRECTIONS.md#d236)
+- **Source:** [F15](PAPERS.md#f15)
+
+<a id="r567"></a>
+### R567 · ✅ Proved
+
+**The binary phase comparison's calibrated shot cost is of order ((1−v)+vε²)/(v²ε⁴). With one nondegenerate fixed-total-charge ladder pair, invariant product ancillas and only local invariant operations and classical messages, the worst Bell parity probability error in the one-call hidden phase test is at least 1/4, attained with exact return.**
+
+- **Why:** Bernoulli affinity gives the testing rate. A local twirl leaves a separable input and four hidden phases isolate a single coherence. The reference calculation was checked against the clock frontier.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Known techniques. The one-call task is narrower than general D234. A charged quantum path or extra resources change it.
+- **Source:** [notes](explorations/joint-network-limit/REFERENCE.md)
+
+<a id="r568"></a>
+### R568 · ✅ Proved
+
+**Two conservative buffer rules agree on the entire specified reference subspace and every calibration of source A, yet give respectively one tick or zero extra delay per excitation of B on both dedicated edge probes with A in its ground state.**
+
+- **Why:** The source-controlled swaps are identical when B is unoccupied. Direct one-edge launch and upstream timing separate them.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A response counterexample for a circuit with supplied clocks and controls. No gravitational interpretation of the delay.
+- **Source:** [notes](explorations/joint-network-limit/LEDGER.md)
+
+<a id="r569"></a>
+### R569 · ❌ False
+
+**At L=floor(√M/2) the P47 coherent probability exceeds 0.70 on the frozen sizes.**
+
+- **Why:** The formula is sin²(L arcsin(1/√M)). The argument tends to half a radian, not one radian. The actual probabilities are about 0.23.
+- **Source:** [notes](explorations/joint-network-limit/TESTS.md)
 
 <a id="r518"></a>
 ### R518 · ✅ Proved

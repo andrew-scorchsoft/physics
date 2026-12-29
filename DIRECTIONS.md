@@ -13,6 +13,7 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 
 These questions are marked **Next** in the registry, in score order. Each link includes a first step and a test that could stop the project.
 
+- [D227 · Can a reversible local update approach the cost of slow reach?](#d227)
 - [D46 · Can a horizon change state before shear reveals its area?](#d46)
 - [D134 · Can a simulator afford a certified duration measurement?](#d134)
 - [D172 · Can a finite set of tilted scans separate both directions of energy flow?](#d172)
@@ -37,17 +38,21 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | 28 | [D03 · Use one star to test the speed of sound in dense matter](#d03) | Done | What mass and radius would prove that sound beats the 1/3 limit inside a neutron star? |
 | 27 | [D01 · Prove how compact a star can be when sound is slower](#d01) | Done | If sound inside a star never passes a given speed, how compact can the star be and stay stable? |
 | 26 | [D12 · Prove the exact limit for every sound speed cap at once](#d12) | Done | For any cap on the speed of sound, is the stiffest matter always what makes the most compact stable star, in full relativity? |
+| 25 | [D223 · When can fallible devices exclude a flat causal order?](#d223) | Done | Can an embedded observer certify the signs of a flat-forbidden pattern despite incomplete delivery, and which physical access distinguishes a lost report from an unavailable path? |
+| 25 | [D229 · Can the same physical probes certify independent evidence and restricted reach?](#d229) | Done | Under one paid dynamics can verification change unconditional reach, and can the probes also certify the noise correlations that limit interference? |
 | 25 | [D24 · Does a redshift fault hide part of gravity's pull on light in galaxy clusters?](#d24) | Parked | Light from the middle of a galaxy cluster should arrive slightly redder than light from its edge. How much do the published Sloan measurements of this move once each galaxy's redshift is corrected for the error we found in galaxies full of old stars? |
 | 25 | [D25 · Which claims about galaxy flows change if 34,000 Sloan distances are reversed?](#d25) | Parked | About 34,000 Sloan distances in the public copy of the Cosmicflows-4 list look reversed: nearer galaxies are listed as farther. Which published results on large-scale galaxy motion change when they're flipped, and by how much? |
 | 24 | [D04 · The least squeezable star](#d04) | Parked | What's the smallest tidal deformability a stable star can have? |
 | 24 | [D15 · Which charge rule keeps space smooth: small black holes or large ones?](#d15) | Done | Two different charge conditions could protect against exposed singularities: one from small charged lumps (charge about equal to the lowest energy of the particle) and one from large flat black holes. When the edge field is pushed very hard, do smooth solutions need the larger of the two? |
 | 24 | [D22 · Does the limit on how compact a star can be survive if its matter changes slowly?](#d22) | Idea | For every cap on the speed of sound below light speed, is a stable star no more compact than our limit allows even when a layer of its matter takes longer to change form than the star takes to wobble? |
 | 23 | [D11 · Is the critical gas cloud the most compact stable cloud?](#d11) | Done | If sound in a gas cloud never passes a set speed, is the Bonnor-Ebert sphere the most compact one that can resist collapse? |
+| 23 | [D230 · What does a finite test of modular dilation cost?](#d230) | Done | Which resources does a finite quantum system need to pass a calibrated boost and positive translation test on fixed inputs, and what geometry could that certify? |
 | 23 | [D49 · Can changing the smearing recover a reliable wave?](#d49) | Done | For a stable-mean smeared recursion, which density-dependent choices of the nonlocality scale recover a continuum pulse in probability between two fixed smooth windows? |
 | 22 | [D02 · Repair the 'heaviest is most compact' rule](#d02) | Idea | Is the heaviest star always the most compact one within a single connected family? |
 | 22 | [D06 · Close the horizon area gap](#d06) | Parked | What's the exact area limit between 74.7664% and 75.09%? |
 | 22 | [D10 · Redo the galaxy warp test with full surroundings](#d10) | Parked | Does the dark force limit survive a realistic map of what surrounds each galaxy? |
 | 22 | [D19 · Can less familiar symmetry groups give an even smaller string theory?](#d19) | Idea | The smallest known string models with eight supersymmetries have two photon-like and neutral matter fields in total in five dimensions, and three in four dimensions. Most of those models divide space by simple cyclic symmetries. Do groups whose order of operations matters, such as the quaternion group, give fewer? |
+| 22 | [D227 · Can a reversible local update approach the cost of slow reach?](#d227) | Next | On a uniform connected labelled four-regular graph, can a uniform, relabelling-covariant, bounded-radius reversible rule generate a graph with all radius r balls at most r³ for r=ceil((ln n)²), while retaining two separate n-bit copies, at leading clean cost n log₂ n and in polylogarithmic time? |
 | 22 | [D50 · Can short Bell questions extract nearly one bit per pair?](#d50) | Done | Can n Bell pairs give n minus a sublinear number of bits of evidence with only O(n) bits of entropy in each setting? |
 | 21 | [D05 · The true minimum speed of chaos with charge](#d05) | Parked | How slowly can chaos spread in a charged brane that's stable in every way? |
 | 21 | [D07 · Make the instability count watertight](#d07) | Idea | Can computer-assisted proof show that the starting solutions in G06 exist? |
@@ -187,6 +192,13 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D224 · Can realistic calibration certify how fast records hide a fringe?](#d224) | Next | Which testable constraints on a finite-memory detector give sharp intermediate visibility rates and a finite-record prefactor between independent and prefix-calibrated reports? |
 | Not yet | [D225 · Does one-bit recovery survive a deadline for processing the evidence?](#d225) | Idea | How close to the leading factor can a detector get if it can inspect only a bounded number of cells before a single bit must leave? What if a collective decoder can use only the requested path register? |
 | Not yet | [D226 · Can four return labels attain an exact intermediate archive trade-off?](#d226) | Idea | What is the entire eight-path frontier beyond path success 1/4 for four classical labels and for one qubit? |
+| Not yet | [D228 · Can a physical receiver bound the delay of a first front?](#d228) | Idea | With finite bandwidth, energy and integration time, can independent calibration of a specified dispersive field and latch give a delay bound small enough for the six-flash gap under the flat null? |
+| Not yet | [D231 · Can a local finite simulator keep a nontrivial interval as the modular error shrinks?](#d231) | Done | For bounded-degree interactions and bounded local terms, can one fixed family of faithful states and generators pass the resolved modular comparison, approximate inclusion on physically reachable words and keep a non-scalar relative-commutant witness visible on those states? |
+| Not yet | [D232 · Can the identity of a failed witness steer local rewiring at scale?](#d232) | Done | Can a fixed reversible parallel controller use which independently challenged readers disagree to change the leading graph probability cost, under the same detector law, clean budget and traffic as a split-frame control? |
+| Not yet | [D233 · How much does a finite energy width reduce the cost of a boost?](#d233) | Idea | At fixed initial signal scale, how does the minimum accessible matrix size depend on probe energy spread and the relative tolerances of the phase and near-inclusion tests? |
+| Not yet | [D234 · How much shared phase reference does a collective clock test consume?](#d234) | Idea | With local energy conservation and a finite shared reference as the only coherent link, what is the minimum excitation cutoff for an unconditional two-site extreme-mode comparison at error δ, returning the reference within trace distance η and preserving specified sealed timing records? |
+| Not yet | [D235 · Can a changing socket schedule generate the required packing?](#d235) | Idea | On a random four-regular graph, can a local reversible switch with changing roles and fresh labelled pilot failures create fractional packing of at least N/(5r) at r=ceil((ln N)²) with probability at least one half in C log N epochs for some fixed C? |
+| Not yet | [D236 · Does the cost of a visible interval survive a change of interaction?](#d236) | Idea | Can a non-parity coupling or physically restricted set of verifier inputs beat the square-root logarithmic penalty at one query while exposing a fixed interval throughout a window? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -276,17 +288,21 @@ Each question gets 1 to 5. Importance counts twice, so the maximum is 35.
 | [D03](#d03) | 5 | 3 | 4 | 5 | 2 | 4 | **28** |
 | [D01](#d01) | 4 | 3 | 5 | 4 | 3 | 4 | **27** |
 | [D12](#d12) | 3 | 4 | 5 | 3 | 3 | 5 | **26** |
+| [D223](#d223) | 3 | 4 | 5 | 2 | 3 | 5 | **25** |
+| [D229](#d229) | 3 | 4 | 5 | 2 | 3 | 5 | **25** |
 | [D24](#d24) | 3 | 3 | 4 | 5 | 3 | 4 | **25** |
 | [D25](#d25) | 3 | 3 | 4 | 5 | 3 | 4 | **25** |
 | [D04](#d04) | 4 | 2 | 4 | 4 | 3 | 3 | **24** |
 | [D15](#d15) | 3 | 4 | 4 | 1 | 4 | 5 | **24** |
 | [D22](#d22) | 2 | 4 | 5 | 3 | 3 | 5 | **24** |
 | [D11](#d11) | 2 | 4 | 5 | 2 | 3 | 5 | **23** |
+| [D230](#d230) | 3 | 4 | 5 | 1 | 3 | 4 | **23** |
 | [D49](#d49) | 3 | 3 | 4 | 1 | 4 | 5 | **23** |
 | [D02](#d02) | 2 | 4 | 5 | 3 | 2 | 4 | **22** |
 | [D06](#d06) | 2 | 3 | 5 | 1 | 4 | 5 | **22** |
 | [D10](#d10) | 3 | 2 | 4 | 5 | 3 | 2 | **22** |
 | [D19](#d19) | 3 | 3 | 4 | 1 | 3 | 5 | **22** |
+| [D227](#d227) | 3 | 3 | 4 | 1 | 3 | 5 | **22** |
 | [D50](#d50) | 3 | 2 | 4 | 2 | 4 | 4 | **22** |
 | [D05](#d05) | 2 | 3 | 4 | 1 | 4 | 5 | **21** |
 | [D07](#d07) | 2 | 3 | 5 | 1 | 4 | 4 | **21** |
@@ -346,6 +362,38 @@ For any cap on the speed of sound, is the stiffest matter always what makes the 
 - **What would kill it:** A gap in the reduction, a linear star that breaks the sign condition, or an earlier proof.
 - **Grows from:** [G08](PAPERS.md#g08), [D11](DIRECTIONS.md#d11)
 - **Working notes:** [explorations/all-caps](explorations/all-caps)
+
+<a id="d223"></a>
+### D223 · When can fallible devices exclude a flat causal order?
+
+**25 out of 35 · Done**
+
+Can an embedded observer certify the signs of a flat-forbidden pattern despite incomplete delivery, and which physical access distinguishes a lost report from an unavailable path?
+
+- **Why it matters:** A spacetime test based on records needs a way to rule out silent timelike routes. This affects proposals to infer geometry from communications.
+- **First step:** Check the actual comparisons and their observation law. Test a restricted flat rival and a positive experiment at matched budgets, including failed attempts.
+- **What would kill it:** A published result covers the operational comparison, or the experiment supplies its answer through clocks, routing or a trusted order oracle.
+- **How it ended:** R530–536. Slow reach costs clean states in a specified ensemble. Six flashes can exclude a flat front law. One angular hole per receiver defeats binary masks, and a single smooth medium defeats background inference even with arrival times.
+- **Grows from:** [D211](DIRECTIONS.md#d211), [D212](DIRECTIONS.md#d212), [D213](DIRECTIONS.md#d213), [D219](DIRECTIONS.md#d219)
+- **What we saw:** Foundations 11 tests an inherited order. The other experiments only promise outcomes of allowed interventions. Andrew asked whether persistent verification closes the gap.
+- **Closest published work:** Foundations 11 §8 and the D210 interface. Earliest-light inverse problems and silence on given networks use different physical inputs. Searched: 29 December 2026. See PRIOR, FINAL-SEARCH and EMERGENCE in the synthesis directory.
+- **Working notes:** [explorations/records-complexity-spacetime-synthesis/README.md](explorations/records-complexity-spacetime-synthesis/README.md)
+
+<a id="d229"></a>
+### D229 · Can the same physical probes certify independent evidence and restricted reach?
+
+**25 out of 35 · Done**
+
+Under one paid dynamics can verification change unconditional reach, and can the probes also certify the noise correlations that limit interference?
+
+- **Why it matters:** An observer using evidence to infer a geometry needs to distinguish shared acquisition and shared transport from genuinely independent records of a common influence structure.
+- **First step:** Use a five-path marked input, refreshed faults and swappable recorders. Hold out a second propagation test. Charge formation, comparison and failed probes separately.
+- **What would kill it:** An existing result covers the joint experiment, the geometry is programmed into the score, or a shared layer matches the entire intervention law.
+- **How it ended:** F13 and R537–545. The sharp guarantee across independent-site fault laws has a graph-counting price and a conditional interval limit. A paid verification request changes wiring on a finite example. A shared gate defeats physical identification.
+- **Grows from:** [D211](DIRECTIONS.md#d211), [D219](DIRECTIONS.md#d219), [D223](DIRECTIONS.md#d223), [D227](DIRECTIONS.md#d227)
+- **What we saw:** Andrew asked for a common physical origin of reliable histories and causal reach. The two predecessor bounds condition on different physical inputs.
+- **Closest published work:** D223 and the pinned Foundations 12 in PR 112. The restricted graph experiment is a precursor to the emergence question in Q0034. Searched: 29 December 2026. Independent screens on acquisition, adaptive networks, graph counting, upper tails, calibration and interval limits. See the searches in the exploration.
+- **Working notes:** [explorations/joint-witness-cones/README.md](explorations/joint-witness-cones/README.md)
 
 <a id="d24"></a>
 ### D24 · Does a redshift fault hide part of gravity's pull on light in galaxy clusters?
@@ -435,6 +483,22 @@ If sound in a gas cloud never passes a set speed, is the Bonnor-Ebert sphere the
 - **Grows from:** [G08](PAPERS.md#g08), [R28](RESULTS.md#r28)
 - **Working notes:** [explorations/critical-cloud](explorations/critical-cloud)
 
+<a id="d230"></a>
+### D230 · What does a finite test of modular dilation cost?
+
+**23 out of 35 · Done**
+
+Which resources does a finite quantum system need to pass a calibrated boost and positive translation test on fixed inputs, and what geometry could that certify?
+
+- **Why it matters:** A bottom-up model needs a falsifiable relativistic target that distinguishes a code from a whole observable algebra.
+- **First step:** Audit modular reconstruction and finite approximations. Try spectral obstructions and hidden implementations before testing a construction.
+- **What would kill it:** Existing approximation theory settles the resource trade-off, or a free phase, suppressed input or relabelled generator explains the pass.
+- **How it ended:** F14, R546–552 and P44. Matched dimension, translation cap and conditioning bounds. Two independent numerical checks. A test on both species still admits unequal propagation.
+- **Grows from:** [D116](DIRECTIONS.md#d116), [D213](DIRECTIONS.md#d213)
+- **What we saw:** Andrew proposed working backwards from the continuum signature, separately from the investigation of records and reach.
+- **Closest published work:** Half-sided modular inclusions and geometric modular action. See the search in the linked exploration. Searched: 29 December 2026. See PRIOR and FINAL-SEARCH for independent initial and claim-specific searches.
+- **Working notes:** [explorations/finite-modular-dilation/README.md](explorations/finite-modular-dilation/README.md)
+
 <a id="d49"></a>
 ### D49 · Can changing the smearing recover a reliable wave?
 
@@ -505,6 +569,22 @@ The smallest known string models with eight supersymmetries have two photon-like
 - **Closest published work:** arXiv 2309.15152 (Table 3 and sections 4 and 5 read) finds a five-dimensional model with two vector multiplets and no hypermultiplets, and a minimum of three in four dimensions, using cyclic groups. It couldn't build smaller ones or rule them out. arXiv 2602.22354 (section 4.3.3) has a five-dimensional model with two as well. arXiv 2607.15349 (parts read) classifies non-cyclic groups, including the quaternion group, but for models with no supersymmetry. Searched: 27 December 2026, a light search. arXiv abstracts and the web for non-abelian asymmetric orbifolds in five dimensions with eight supercharges, plus Zenodo. None with a smaller total found. An earlier version of this entry wrongly gave three as the five-dimensional minimum.
 - **Published problems it would move:** [Q0215 · What is the smallest possible string theory with eight supersymmetries?](explorations/open-problems/areas/strings.md#q0215) (narrow it: A smaller model settles it. A scan with no hit only narrows it, because other constructions exist.)
 - **Working notes:** [explorations/named-problems](explorations/named-problems)
+
+<a id="d227"></a>
+### D227 · Can a reversible local update approach the cost of slow reach?
+
+**22 out of 35 · Next**
+
+On a uniform connected labelled four-regular graph, can a uniform, relabelling-covariant, bounded-radius reversible rule generate a graph with all radius r balls at most r³ for r=ceil((ln n)²), while retaining two separate n-bit copies, at leading clean cost n log₂ n and in polylogarithmic time?
+
+- **Why it matters:** The best unconstrained permutation explicitly selects the desired event. A local cost gap would limit proposed dynamical explanations of locality.
+- **First step:** Specify the local degree-preserving switches, charge selector and workspace bits and prove a finite-depth obstruction or construction. Use independent floods on the final wiring. Compare the same update with verification disabled.
+- **What would kill it:** An existing reversible construction already meets these resources, or the only evidence is conditioned on rare verification success, a preloaded target layout or suppressed forwarding.
+- **How it ended:** R541–542. A path-flip library costs at least (1/20−o(1))N log₂ N actual flips on high-probability success. Fixed double-loss feedback can need exponentially many fresh trials.
+- **Grows from:** [R530](RESULTS.md#r530), [R531](RESULTS.md#r531)
+- **What we saw:** Connected chains attain the counting exponent, but a table implementing the attaining permutation can be exponentially large. The equal-log control leaves the graph distribution unchanged.
+- **Closest published work:** Konopka 0805.2283 studies graph entropy. Arrighi and Martiel 1607.06700 consider localisability. Neither provides this simultaneous cost and depth. Searched: 29 December 2026. EMERGENCE and FINAL-SEARCH. Checked graphity, local graph dynamics, rewiring and graph counting. No resolution located.
+- **Working notes:** [explorations/joint-witness-cones/LOCAL.md](explorations/joint-witness-cones/LOCAL.md)
 
 <a id="d50"></a>
 ### D50 · Can short Bell questions extract nearly one bit per pair?
@@ -2663,6 +2743,113 @@ What is the entire eight-path frontier beyond path success 1/4 for four classica
 - **What we saw:** The binary proof uses opposite off-diagonal entries, a property lost at four labels.
 - **Closest published work:** Werner 1601.03843 and Kiukas et al. 2011.07239 plus R508. See PRIOR-FINAL. Searched: 29 December 2026. PRIOR and PRIOR-FINAL. No capped common instrument solution for four labels found.
 - **Working notes:** [explorations/causal-classicality/RESTART.md](explorations/causal-classicality/RESTART.md)
+
+<a id="d228"></a>
+### D228 · Can a physical receiver bound the delay of a first front?
+
+**Not scored yet · Idea**
+
+With finite bandwidth, energy and integration time, can independent calibration of a specified dispersive field and latch give a delay bound small enough for the six-flash gap under the flat null?
+
+- **Why it matters:** The front test otherwise diagnoses the shared propagation law. A calibrated lag bound could exclude an identified class of material rivals.
+- **First step:** Fix a passive transfer family with a measured error band and an independent clock, then optimise worst admissible front-to-detection lag, keeping missed and late pulses. Challenge the result with a weak fast precursor.
+- **What would kill it:** Admissible media with indistinguishable calibration and arbitrarily weak early responses can still invert the rankings. A vacuum front stipulated to be detected at once would assume the answer.
+- **Grows from:** [R532](RESULTS.md#r532), [R533](RESULTS.md#r533), [R534](RESULTS.md#r534)
+- **What we saw:** The static optical twin matches every scheduled stationary probe. The projection bound uses speed and turning controls over the entire received flight.
+- **Closest published work:** Gordon optical geometry and Fathi and Thompson 1602.08341 distinguish matching optical metrics from arbitrary beam data. Earliest-light reconstruction starts from a stronger observation law. Searched: 29 December 2026. PRIOR and FINAL-SEARCH cover propagation, delay, timing, inverse geometry and optical analogues. No complete calibrated protocol located.
+- **Working notes:** [explorations/records-complexity-spacetime-synthesis/RESTART.md](explorations/records-complexity-spacetime-synthesis/RESTART.md)
+
+<a id="d231"></a>
+### D231 · Can a local finite simulator keep a nontrivial interval as the modular error shrinks?
+
+**Not scored yet · Done**
+
+For bounded-degree interactions and bounded local terms, can one fixed family of faithful states and generators pass the resolved modular comparison, approximate inclusion on physically reachable words and keep a non-scalar relative-commutant witness visible on those states?
+
+- **Why it matters:** Faithful simulation of a proper interval needs an observable that is not washed out by treating the two algebras as the same. Uniform whole-factor tests obstruct that limit.
+- **First step:** Fix the range, total pulse budget, preparation probability and word length. Seek a lower bound on how many independent excitations must be inaccessible. Compare the heavy-level clock with a local thermal chain at matched generator width.
+- **What would kill it:** An existing local approximation meets the same sharp input and budgets, or the chosen ensemble is rich enough that the whole-factor variance obstruction already rules out the interval.
+- **How it ended:** F15, R563–568 and P46–47. An autonomous fixed-support obstruction and matching forward errors across a window for a compiled parity interaction. A shared reference can limit the measurement.
+- **Grows from:** [D230](DIRECTIONS.md#d230)
+- **What we saw:** The constructed clock passes arbitrarily accurate algebra tests in both directions at once. The finite average test exposes this failure of properness.
+- **Closest published work:** Christensen near inclusions, Zanardi and Lewis on algebra leakage, local Gibbs learning and lattice modular models. See FINAL-SEARCH. Searched: 29 December 2026. Two sweeps including finite-N inclusions, clocks, locality, quantum state learning and relative commutants. No matching result located.
+- **Working notes:** [explorations/joint-network-limit/README.md](explorations/joint-network-limit/README.md)
+
+<a id="d232"></a>
+### D232 · Can the identity of a failed witness steer local rewiring at scale?
+
+**Not scored yet · Done**
+
+Can a fixed reversible parallel controller use which independently challenged readers disagree to change the leading graph probability cost, under the same detector law, clean budget and traffic as a split-frame control?
+
+- **Why it matters:** Changing only the rate of an unbiased proposal leaves a severe concentration bound. A directional response would couple the operational need to the topology.
+- **First step:** Give the controller only local error syndromes and fresh blinded challenges, with no radius input or quality oracle. Bound the change in the probability of high fractional packing by measuring how far the conditional proposal moves uniform measure. Compare a permutation of the same syndrome addresses.
+- **What would kill it:** A likelihood-ratio bound forces subleading bias at every allowed horizon, or the controller embeds a preferred network, loses failures or needs an unpaid choice of fault geometry.
+- **How it ended:** R559–562 and P46–47. Genuine addresses can move correlations and identify packing, but the short experiment cannot concentrate. Fixed sockets fail at every horizon.
+- **Grows from:** [F13](PAPERS.md#f13), [D227](DIRECTIONS.md#d227), [D229](DIRECTIONS.md#d229)
+- **What we saw:** The paired pilot changes finite reach, yet its trigger becomes rare and its uniform-preserving switch cannot pay the counting cost.
+- **Closest published work:** Jump-chain reweighting and adaptive graph models are covered in final_search.md and priorB.md. Their hypotheses do not supply this resource-limited comparison. Searched: 29 December 2026. Checked failure-driven updates, adaptive networks, location-dependent repair, local flips, jump chains and conditioned graph costs including indexed arXiv, Zenodo and GitHub results. No matched protocol located.
+- **Working notes:** [explorations/joint-network-limit/README.md](explorations/joint-network-limit/README.md)
+
+<a id="d233"></a>
+### D233 · How much does a finite energy width reduce the cost of a boost?
+
+**Not scored yet · Idea**
+
+At fixed initial signal scale, how does the minimum accessible matrix size depend on probe energy spread and the relative tolerances of the phase and near-inclusion tests?
+
+- **Why it matters:** A continuum field may not supply the normalisable eigenvector used for the finite clock. A broad probe can wash out the very phase that drives the lower bound.
+- **First step:** Fix a measured spectral band and lower bound on the weight surviving coherent filtering. Charge the preparation and compare the entire controlled translation on that packet. Vary the near-inclusion time interval separately.
+- **What would kill it:** A prior estimation theorem already gives the matching two-resource law, or energy filtering necessarily makes the tested component inaccessible at the quoted budget.
+- **Grows from:** [D230](DIRECTIONS.md#d230), [R546](RESULTS.md#r546), [R549](RESULTS.md#r549)
+- **What we saw:** The scalar replacement loses up to A exp(S) times the rms energy error. The uncapped row count uses near-inclusion error at most one part in 160 of the phase tolerance.
+- **Closest published work:** Yang et al. bound clock memory, while the present proofs transport the terminal resolution of a sharp reference and use a fixed right marginal. Searched: 29 December 2026. PRIOR and FINAL-SEARCH include quantum clocks, nonlinear readout, near inclusions and the stronger cap-free estimate. No complete trade-off located.
+- **Working notes:** [explorations/finite-modular-dilation/RESTART.md](explorations/finite-modular-dilation/RESTART.md)
+
+<a id="d234"></a>
+### D234 · How much shared phase reference does a collective clock test consume?
+
+**Not scored yet · Idea**
+
+With local energy conservation and a finite shared reference as the only coherent link, what is the minimum excitation cutoff for an unconditional two-site extreme-mode comparison at error δ, returning the reference within trace distance η and preserving specified sealed timing records?
+
+- **Why it matters:** A coherent test can reject one deterministic timing law even when separate returns pass. Its relevance depends on whether the observers can afford that preparation and comparison.
+- **First step:** Fix two finite ladders sharing a fixed number of excitations and product local ancillas. Compare invariant local exchanges and classical parity with the unrestricted return. Count aborts as failures and require the returned link to be nearly uncorrelated with the transcript.
+- **What would kill it:** An existing superselection conversion theorem already gives the optimum with these return and transcript conditions, or the apparent advantage uses an undeclared shared phase or selected successes.
+- **Grows from:** [R553](RESULTS.md#r553), [R556](RESULTS.md#r556)
+- **What we saw:** The coherent extreme comparison needs collective preparation but permits local parity readout. Treating the link as free hides the main physical cost.
+- **Closest published work:** Schuch et al. quant-ph/0404079 on particle conservation and 2307.07758 on network metrology. Searched: 29 December 2026. REVIEW lists the distributed metrology and reference search. No full reusable-link answer located.
+- **Working notes:** [explorations/finite-gravitating-clocks/REVIEW.md](explorations/finite-gravitating-clocks/REVIEW.md)
+
+<a id="d235"></a>
+### D235 · Can a changing socket schedule generate the required packing?
+
+**Not scored yet · Idea**
+
+On a random four-regular graph, can a local reversible switch with changing roles and fresh labelled pilot failures create fractional packing of at least N/(5r) at r=ceil((ln N)²) with probability at least one half in C log N epochs for some fixed C?
+
+- **Why it matters:** The addresses contain enough information in order of magnitude. No result converts that information into favourable rewiring without programming a preferred geometry.
+- **First step:** Randomise socket roles independently at each epoch. Analyse drift of neighbourhood intersections under the exact switch, the reverse-mask count and a possible invariant law. Hold out long floods and compare matched shuffled addresses.
+- **What would kill it:** The transition admits a stationary density of subleading log range relative to uniform, or every fixed C has a subleading effective inverse count. Reject a rule which encodes a target layout.
+- **Grows from:** [D232](DIRECTIONS.md#d232), [R559](RESULTS.md#r559), [R560](RESULTS.md#r560), [R561](RESULTS.md#r561)
+- **What we saw:** Fixed sockets confine the graph to exponentially small orbits. Changing them defeats that proof but the sparse-mask bound still imposes a minimum coefficient.
+- **Closest published work:** F13, adaptive network rewiring and regular-graph switches in GRAPH-SEARCH. The passive inverse problem need not yield an active controller. Searched: 29 December 2026. Graph, sensor and adversarial searches including feedback, graph switching and packing. No sufficient law located.
+- **Working notes:** [explorations/joint-network-limit/RESTART.md](explorations/joint-network-limit/RESTART.md)
+
+<a id="d236"></a>
+### D236 · Does the cost of a visible interval survive a change of interaction?
+
+**Not scored yet · Idea**
+
+Can a non-parity coupling or physically restricted set of verifier inputs beat the square-root logarithmic penalty at one query while exposing a fixed interval throughout a window?
+
+- **Why it matters:** The matched rates use a shared parity sector and comparisons on every input column. An effective observer may access only a small subset of the columns used to prove necessity.
+- **First step:** Keep positive translation, sharp phase calibration, detector bank and uniform reverse signal. Allow mode-dependent right controls. Bound the Schmidt rank or construct a counterexample and charge every preparation and reusable filter.
+- **What would kill it:** A calibrated adversarial input restores the parity lower bound for all allowed couplings, or the apparent improvement relies on changing the observer, weakening separation or silently excluding a reusable filter.
+- **Grows from:** [D231](DIRECTIONS.md#d231), [R564](RESULTS.md#r564), [R565](RESULTS.md#r565), [R566](RESULTS.md#r566)
+- **What we saw:** F15 obtains logarithmic effective rank by following the same packet for a continuum of cuts. The conversion to a cost for forward inclusion depends on the common sign action.
+- **Closest published work:** Time-band restrictions, geometric modular action, fermionic mode estimates and full-algebra commutator averages. See LAST-REVIEW and ALGEBRA-SEARCH. Searched: 29 December 2026. Independent searches for finite inclusions, approximate time-band commutants, multibody access and coherent queries. No general transfer located.
+- **Working notes:** [explorations/joint-network-limit/RESTART.md](explorations/joint-network-limit/RESTART.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

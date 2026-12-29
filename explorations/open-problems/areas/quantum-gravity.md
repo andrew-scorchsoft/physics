@@ -1193,14 +1193,15 @@
 <a id="q0755"></a>
 ### Q0755 · How much can an observer learn before their clock collapses into a black hole?
 
-**56 out of 100 · rank 604 · Still open · Not started**
+**56 out of 100 · rank 604 · Still open · Done**
 
 - **The question:** A better clock or ruler needs more energy, but too much energy in a small space makes a black hole. So gravity limits how good a quantum observer's reference frame can be. What information does that put out of reach?
 - **In the authors' words:** "Studying the information accessible relative to QRFs whose resources are bounded by gravity is an important direction for future work." [2612.29554](https://arxiv.org/abs/2612.29554) (2026), Discussion and Outlook.
 - **What would settle it:** A formula for the most information available in a region of given size when gravity limits the frame.
-- **Is it still open?** Searched for information limits set by gravity on a frame. 2612.31257 gives a rough bound on clock size, and 2607.12032 links finite frames to uncertain probabilities. No general formula found. Looked on 2026-12-26.
+- **Is it still open?** Searched for information limits set by gravity on a frame. 2612.31257 gives a rough bound on clock size, and 2607.12032 links finite frames to uncertain probabilities. No general formula found. Looked on 2026-12-29.
 - **Scores:** step towards unification 3, chance of real progress by ai agents 3, clear finish line 3, do physicists want it? 1, how sure are we that it's open? 4, suits ai agents 3, worth it even if we fall short 3. First calculation: combine known frame-size limits with a black hole bound. Easy estimates, unclear exact statement.
-- **Later papers opened:** [2612.31257](https://arxiv.org/abs/2612.31257), [2607.12032](https://arxiv.org/abs/2607.12032), [2612.29554](https://arxiv.org/abs/2612.29554)
+- **Later papers opened:** [2612.31257](https://arxiv.org/abs/2612.31257), [2607.12032](https://arxiv.org/abs/2607.12032), [2612.29554](https://arxiv.org/abs/2612.29554), [2612.16548](https://arxiv.org/abs/2612.16548)
+- **What happened:** Partial answer. A finite ladder has an exact timing and disturbance trade-off, including the cost of independent retained marks. A size limit alone supplies neither that spectrum nor the measurement algebra. [Derivation and limits](../../finite-gravitating-clocks/README.md)
 
 <a id="q0019"></a>
 ### Q0019 · Is supersymmetric higher-spin gravity consistent in an expanding universe?

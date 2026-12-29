@@ -3510,6 +3510,197 @@ searched = "29 December 2026. PLANE-PRIOR and WEYL-PRIOR cover partial-order sup
 notes = "explorations/histories-select-geometry/PLANE.md"
 
 [[direction]]
+id = "D223"
+title = "When can fallible devices exclude a flat causal order?"
+status = "done"
+# Independent score from the original question in the D223 SCORE file.
+importance = 3
+tractable = 4
+checkable = 5
+data = 2
+novel = 3
+fit = 5
+outcome = "R530–536. Slow reach costs clean states in a specified ensemble. Six flashes can exclude a flat front law. One angular hole per receiver defeats binary masks, and a single smooth medium defeats background inference even with arrival times."
+verdict = "A conditional diagnostic and a graph counting theorem. Neither forces spacetime or predicts universal gravitation."
+question = "Can an embedded observer certify the signs of a flat-forbidden pattern despite incomplete delivery, and which physical access distinguishes a lost report from an unavailable path?"
+why = "A spacetime test based on records needs a way to rule out silent timelike routes. This affects proposals to infer geometry from communications."
+first = "Check the actual comparisons and their observation law. Test a restricted flat rival and a positive experiment at matched budgets, including failed attempts."
+kill = "A published result covers the operational comparison, or the experiment supplies its answer through clocks, routing or a trusted order oracle."
+from = ["D211","D212","D213","D219"]
+spark = "Foundations 11 tests an inherited order. The other experiments only promise outcomes of allowed interventions. Andrew asked whether persistent verification closes the gap."
+closest = "Foundations 11 §8 and the D210 interface. Earliest-light inverse problems and silence on given networks use different physical inputs."
+searched = "29 December 2026. See PRIOR, FINAL-SEARCH and EMERGENCE in the synthesis directory."
+notes = "explorations/records-complexity-spacetime-synthesis/README.md"
+
+[[direction]]
+id = "D227"
+title = "Can a reversible local update approach the cost of slow reach?"
+status = "next"
+importance = 3
+tractable = 3
+checkable = 4
+data = 1
+novel = 3
+fit = 5
+outcome = "R541–542. A path-flip library costs at least (1/20−o(1))N log₂ N actual flips on high-probability success. Fixed double-loss feedback can need exponentially many fresh trials."
+verdict = "PARTIAL. Sparse schedules and this feedback mechanism fail. The leading-clean-cost question for unrestricted parallel local controllers stays open."
+question = "On a uniform connected labelled four-regular graph, can a uniform, relabelling-covariant, bounded-radius reversible rule generate a graph with all radius r balls at most r³ for r=ceil((ln n)²), while retaining two separate n-bit copies, at leading clean cost n log₂ n and in polylogarithmic time?"
+why = "The best unconstrained permutation explicitly selects the desired event. A local cost gap would limit proposed dynamical explanations of locality."
+first = "Specify the local degree-preserving switches, charge selector and workspace bits and prove a finite-depth obstruction or construction. Use independent floods on the final wiring. Compare the same update with verification disabled."
+kill = "An existing reversible construction already meets these resources, or the only evidence is conditioned on rare verification success, a preloaded target layout or suppressed forwarding."
+from = ["R530","R531"]
+spark = "Connected chains attain the counting exponent, but a table implementing the attaining permutation can be exponentially large. The equal-log control leaves the graph distribution unchanged."
+closest = "Konopka 0805.2283 studies graph entropy. Arrighi and Martiel 1607.06700 consider localisability. Neither provides this simultaneous cost and depth."
+searched = "29 December 2026. EMERGENCE and FINAL-SEARCH. Checked graphity, local graph dynamics, rewiring and graph counting. No resolution located."
+notes = "explorations/joint-witness-cones/LOCAL.md"
+
+[[direction]]
+id = "D228"
+title = "Can a physical receiver bound the delay of a first front?"
+status = "idea"
+question = "With finite bandwidth, energy and integration time, can independent calibration of a specified dispersive field and latch give a delay bound small enough for the six-flash gap under the flat null?"
+why = "The front test otherwise diagnoses the shared propagation law. A calibrated lag bound could exclude an identified class of material rivals."
+first = "Fix a passive transfer family with a measured error band and an independent clock, then optimise worst admissible front-to-detection lag, keeping missed and late pulses. Challenge the result with a weak fast precursor."
+kill = "Admissible media with indistinguishable calibration and arbitrarily weak early responses can still invert the rankings. A vacuum front stipulated to be detected at once would assume the answer."
+from = ["R532","R533","R534"]
+spark = "The static optical twin matches every scheduled stationary probe. The projection bound uses speed and turning controls over the entire received flight."
+closest = "Gordon optical geometry and Fathi and Thompson 1602.08341 distinguish matching optical metrics from arbitrary beam data. Earliest-light reconstruction starts from a stronger observation law."
+searched = "29 December 2026. PRIOR and FINAL-SEARCH cover propagation, delay, timing, inverse geometry and optical analogues. No complete calibrated protocol located."
+notes = "explorations/records-complexity-spacetime-synthesis/RESTART.md"
+
+[[direction]]
+id = "D229"
+title = "Can the same physical probes certify independent evidence and restricted reach?"
+status = "done"
+importance = 3
+tractable = 4
+checkable = 5
+data = 2
+novel = 3
+fit = 5
+outcome = "F13 and R537–545. The sharp guarantee across independent-site fault laws has a graph-counting price and a conditional interval limit. A paid verification request changes wiring on a finite example. A shared gate defeats physical identification."
+verdict = "PARTIAL. A conditional mathematical link and a feedback obstruction. Neither the rare ensemble nor independent sources have been derived from fundamental physics."
+question = "Under one paid dynamics can verification change unconditional reach, and can the probes also certify the noise correlations that limit interference?"
+why = "An observer using evidence to infer a geometry needs to distinguish shared acquisition and shared transport from genuinely independent records of a common influence structure."
+first = "Use a five-path marked input, refreshed faults and swappable recorders. Hold out a second propagation test. Charge formation, comparison and failed probes separately."
+kill = "An existing result covers the joint experiment, the geometry is programmed into the score, or a shared layer matches the entire intervention law."
+from = ["D211","D219","D223","D227"]
+spark = "Andrew asked for a common physical origin of reliable histories and causal reach. The two predecessor bounds condition on different physical inputs."
+closest = "D223 and the pinned Foundations 12 in PR 112. The restricted graph experiment is a precursor to the emergence question in Q0034."
+searched = "29 December 2026. Independent screens on acquisition, adaptive networks, graph counting, upper tails, calibration and interval limits. See the searches in the exploration."
+notes = "explorations/joint-witness-cones/README.md"
+
+[[direction]]
+id = "D232"
+title = "Can the identity of a failed witness steer local rewiring at scale?"
+status = "done"
+outcome = "R559–562 and P46–47. Genuine addresses can move correlations and identify packing, but the short experiment cannot concentrate. Fixed sockets fail at every horizon."
+verdict = "PARTIAL. An obstruction for explicit controller classes and a growing passive ambiguity. No sufficient feedback time is known."
+question = "Can a fixed reversible parallel controller use which independently challenged readers disagree to change the leading graph probability cost, under the same detector law, clean budget and traffic as a split-frame control?"
+why = "Changing only the rate of an unbiased proposal leaves a severe concentration bound. A directional response would couple the operational need to the topology."
+first = "Give the controller only local error syndromes and fresh blinded challenges, with no radius input or quality oracle. Bound the change in the probability of high fractional packing by measuring how far the conditional proposal moves uniform measure. Compare a permutation of the same syndrome addresses."
+kill = "A likelihood-ratio bound forces subleading bias at every allowed horizon, or the controller embeds a preferred network, loses failures or needs an unpaid choice of fault geometry."
+from = ["F13","D227","D229"]
+spark = "The paired pilot changes finite reach, yet its trigger becomes rare and its uniform-preserving switch cannot pay the counting cost."
+closest = "Jump-chain reweighting and adaptive graph models are covered in final_search.md and priorB.md. Their hypotheses do not supply this resource-limited comparison."
+searched = "29 December 2026. Checked failure-driven updates, adaptive networks, location-dependent repair, local flips, jump chains and conditioned graph costs including indexed arXiv, Zenodo and GitHub results. No matched protocol located."
+notes = "explorations/joint-network-limit/README.md"
+
+[[direction]]
+id = "D230"
+title = "What does a finite test of modular dilation cost?"
+status = "done"
+importance = 3
+tractable = 4
+checkable = 5
+data = 1
+novel = 3
+fit = 4
+outcome = "F14, R546–552 and P44. Matched dimension, translation cap and conditioning bounds. Two independent numerical checks. A test on both species still admits unequal propagation."
+verdict = "A quantitative limit for a calibrated finite simulator. No proper interval, common geometry or gravity law follows."
+question = "Which resources does a finite quantum system need to pass a calibrated boost and positive translation test on fixed inputs, and what geometry could that certify?"
+why = "A bottom-up model needs a falsifiable relativistic target that distinguishes a code from a whole observable algebra."
+first = "Audit modular reconstruction and finite approximations. Try spectral obstructions and hidden implementations before testing a construction."
+kill = "Existing approximation theory settles the resource trade-off, or a free phase, suppressed input or relabelled generator explains the pass."
+from = ["D116","D213"]
+spark = "Andrew proposed working backwards from the continuum signature, separately from the investigation of records and reach."
+closest = "Half-sided modular inclusions and geometric modular action. See the search in the linked exploration."
+searched = "29 December 2026. See PRIOR and FINAL-SEARCH for independent initial and claim-specific searches."
+notes = "explorations/finite-modular-dilation/README.md"
+
+[[direction]]
+id = "D231"
+title = "Can a local finite simulator keep a nontrivial interval as the modular error shrinks?"
+status = "done"
+outcome = "F15, R563–568 and P46–47. An autonomous fixed-support obstruction and matching forward errors across a window for a compiled parity interaction. A shared reference can limit the measurement."
+verdict = "PARTIAL. A proper interval survives for restricted operations under engineered controls. Local dynamics producing this access while carrying independent signals remain open. The P47 numerical threshold failed."
+question = "For bounded-degree interactions and bounded local terms, can one fixed family of faithful states and generators pass the resolved modular comparison, approximate inclusion on physically reachable words and keep a non-scalar relative-commutant witness visible on those states?"
+why = "Faithful simulation of a proper interval needs an observable that is not washed out by treating the two algebras as the same. Uniform whole-factor tests obstruct that limit."
+first = "Fix the range, total pulse budget, preparation probability and word length. Seek a lower bound on how many independent excitations must be inaccessible. Compare the heavy-level clock with a local thermal chain at matched generator width."
+kill = "An existing local approximation meets the same sharp input and budgets, or the chosen ensemble is rich enough that the whole-factor variance obstruction already rules out the interval."
+from = ["D230"]
+spark = "The constructed clock passes arbitrarily accurate algebra tests in both directions at once. The finite average test exposes this failure of properness."
+closest = "Christensen near inclusions, Zanardi and Lewis on algebra leakage, local Gibbs learning and lattice modular models. See FINAL-SEARCH."
+searched = "29 December 2026. Two sweeps including finite-N inclusions, clocks, locality, quantum state learning and relative commutants. No matching result located."
+notes = "explorations/joint-network-limit/README.md"
+
+[[direction]]
+id = "D233"
+title = "How much does a finite energy width reduce the cost of a boost?"
+status = "idea"
+question = "At fixed initial signal scale, how does the minimum accessible matrix size depend on probe energy spread and the relative tolerances of the phase and near-inclusion tests?"
+why = "A continuum field may not supply the normalisable eigenvector used for the finite clock. A broad probe can wash out the very phase that drives the lower bound."
+first = "Fix a measured spectral band and lower bound on the weight surviving coherent filtering. Charge the preparation and compare the entire controlled translation on that packet. Vary the near-inclusion time interval separately."
+kill = "A prior estimation theorem already gives the matching two-resource law, or energy filtering necessarily makes the tested component inaccessible at the quoted budget."
+from = ["D230","R546","R549"]
+spark = "The scalar replacement loses up to A exp(S) times the rms energy error. The uncapped row count uses near-inclusion error at most one part in 160 of the phase tolerance."
+closest = "Yang et al. bound clock memory, while the present proofs transport the terminal resolution of a sharp reference and use a fixed right marginal."
+searched = "29 December 2026. PRIOR and FINAL-SEARCH include quantum clocks, nonlinear readout, near inclusions and the stronger cap-free estimate. No complete trade-off located."
+notes = "explorations/finite-modular-dilation/RESTART.md"
+
+[[direction]]
+id = "D234"
+title = "How much shared phase reference does a collective clock test consume?"
+status = "idea"
+question = "With local energy conservation and a finite shared reference as the only coherent link, what is the minimum excitation cutoff for an unconditional two-site extreme-mode comparison at error δ, returning the reference within trace distance η and preserving specified sealed timing records?"
+why = "A coherent test can reject one deterministic timing law even when separate returns pass. Its relevance depends on whether the observers can afford that preparation and comparison."
+first = "Fix two finite ladders sharing a fixed number of excitations and product local ancillas. Compare invariant local exchanges and classical parity with the unrestricted return. Count aborts as failures and require the returned link to be nearly uncorrelated with the transcript."
+kill = "An existing superselection conversion theorem already gives the optimum with these return and transcript conditions, or the apparent advantage uses an undeclared shared phase or selected successes."
+from = ["R553","R556"]
+spark = "The coherent extreme comparison needs collective preparation but permits local parity readout. Treating the link as free hides the main physical cost."
+closest = "Schuch et al. quant-ph/0404079 on particle conservation and 2307.07758 on network metrology."
+searched = "29 December 2026. REVIEW lists the distributed metrology and reference search. No full reusable-link answer located."
+notes = "explorations/finite-gravitating-clocks/REVIEW.md"
+
+[[direction]]
+id = "D235"
+title = "Can a changing socket schedule generate the required packing?"
+status = "idea"
+question = "On a random four-regular graph, can a local reversible switch with changing roles and fresh labelled pilot failures create fractional packing of at least N/(5r) at r=ceil((ln N)²) with probability at least one half in C log N epochs for some fixed C?"
+why = "The addresses contain enough information in order of magnitude. No result converts that information into favourable rewiring without programming a preferred geometry."
+first = "Randomise socket roles independently at each epoch. Analyse drift of neighbourhood intersections under the exact switch, the reverse-mask count and a possible invariant law. Hold out long floods and compare matched shuffled addresses."
+kill = "The transition admits a stationary density of subleading log range relative to uniform, or every fixed C has a subleading effective inverse count. Reject a rule which encodes a target layout."
+from = ["D232","R559","R560","R561"]
+spark = "Fixed sockets confine the graph to exponentially small orbits. Changing them defeats that proof but the sparse-mask bound still imposes a minimum coefficient."
+closest = "F13, adaptive network rewiring and regular-graph switches in GRAPH-SEARCH. The passive inverse problem need not yield an active controller."
+searched = "29 December 2026. Graph, sensor and adversarial searches including feedback, graph switching and packing. No sufficient law located."
+notes = "explorations/joint-network-limit/RESTART.md"
+
+[[direction]]
+id = "D236"
+title = "Does the cost of a visible interval survive a change of interaction?"
+status = "idea"
+question = "Can a non-parity coupling or physically restricted set of verifier inputs beat the square-root logarithmic penalty at one query while exposing a fixed interval throughout a window?"
+why = "The matched rates use a shared parity sector and comparisons on every input column. An effective observer may access only a small subset of the columns used to prove necessity."
+first = "Keep positive translation, sharp phase calibration, detector bank and uniform reverse signal. Allow mode-dependent right controls. Bound the Schmidt rank or construct a counterexample and charge every preparation and reusable filter."
+kill = "A calibrated adversarial input restores the parity lower bound for all allowed couplings, or the apparent improvement relies on changing the observer, weakening separation or silently excluding a reusable filter."
+from = ["D231","R564","R565","R566"]
+spark = "F15 obtains logarithmic effective rank by following the same packet for a continuum of cuts. The conversion to a cost for forward inclusion depends on the common sign action."
+closest = "Time-band restrictions, geometric modular action, fermionic mode estimates and full-algebra commutator averages. See LAST-REVIEW and ALGEBRA-SEARCH."
+searched = "29 December 2026. Independent searches for finite inclusions, approximate time-band commutants, multibody access and coherent queries. No general transfer located."
+notes = "explorations/joint-network-limit/RESTART.md"
+
+[[direction]]
 id = "D224"
 title = "Can realistic calibration certify how fast records hide a fringe?"
 status = "next"

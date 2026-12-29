@@ -197,6 +197,13 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N242](#n242) | When linear storage doubles the leading cost of reliable decoding | ✅ Proved | 🔎 Full search | In [F10](PAPERS.md#f10) |
 | [N247](#n247) | How many interference questions can one detector message keep open? | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N249](#n249) | A strict 50-event order distinguishes local conformal flatness in four dimensions | ✅ Proved | 🔎 Full search | In [F11](PAPERS.md#f11) |
+| [N254](#n254) | What one slow propagation scale costs on a connected random wiring | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N256](#n256) | The price of many separate witnesses and the shape of their neighbourhoods | ✅ Proved | 🔎 Full search | In [F13](PAPERS.md#f13) |
+| [N258](#n258) | How the last part of a boost sets the cost of the whole clock | ✅ Proved | 🔎 Full search | In [F14](PAPERS.md#f14) |
+| [N259](#n259) | When an accessible modular clock needs twice the translation range | ✅ Proved | 🔎 Full search | In [F14](PAPERS.md#f14) |
+| [N260](#n260) | How well can a finite clock read a signal while keeping a network on time? | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N261](#n261) | The price of keeping an interval visible throughout a finite window | ✅ Proved | 🔎 Full search | In [F15](PAPERS.md#f15) |
+| [N262](#n262) | When a pilot report can identify packing but cannot produce it | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N250](#n250) | How accurate an archive can be at the maximum late-choice fringe | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N251](#n251) | When independence changes the decay rate of recoverable interference | ✅ Proved | 🔎 Full search | In [F12](PAPERS.md#f12) |
 | [N253](#n253) | Bits and qubits become equivalent for a single late phase question on a large block | ✅ Proved | 🔎 Full search | Maybe a paper |
@@ -272,6 +279,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N240](#n240) | A definite random web would give away where an atom is | 🔗 Conditional | 🔍 Light search | Too small for a paper |
 | [N244](#n244) | Influence can be stable even when one site lacks a phase reference | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N248](#n248) | When sparse comparisons certify a reset on coherent inputs | ✅ Proved | 🔎 Full search | Too small for a paper |
+| [N255](#n255) | When a missing flash matters in a finite test of flat geometry | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N257](#n257) | A hidden memory rate and a five-dimensional coherent return | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N252](#n252) | A qubit on an odd ring has less room than its spectral bound allows | ✅ Proved | 🔎 Full search | Too small for a paper |
 
 ## Papers worth writing next
@@ -302,6 +311,8 @@ The strongest case comes first. None of these is ready yet.
 | **How fast can charge cross one occupied spin chain?** | [N230](#n230) | A uniform finite-time current bound, a matching order of excess for a prescribed domain wall and two-sided subleading interference bounds make a single transport question. | Check the full priority record with a transport specialist, especially homogeneous counting statistics. Keep the logarithmic mean and the fixed-gap bounds distinct. Obtain a fresh manuscript review. |
 | **Which finite comparisons can occur in an arbitrarily weak vacuum wave?** | [N241](#n241) | A smooth four-dimensional vacuum can have all two-layer orders arbitrarily close to a point with the flat metric jet. An analytic metric has a sharp local polynomial bound. | A specialist check of local vacuum interpolation, the infinite construction and the analytic comparison. Keep the statistical example explicitly separate. |
 | **Small curvature does not bound the VC dimension of fixed-radius balls** | [N246](#n246) | A direct response to the open question at the end of Do et al. §3.5, with a three-dimensional version and one compact four-dimensional metric. | Check for a subsequent solution including the companion paper. Independently review the curvature norms and vanishing margins before formal publication. |
+| **The probability of small balls at one growing radius in connected regular graphs** | [N254](#n254) | Matching leading growth cost with partial coverage and connected lower examples, plus an application to separate records. | Check for a general counting theorem with these hypotheses, review the connected constructions and distinguish the standard purity bound. Commission a fresh read of the complete manuscript before any publication decision. |
+| **One finite reference for two timing tests** | [N260](#n260) | An exact finite optimum and sharp crossover separate phase control from disturbance of neighbouring clocks. | Check the spectral priority with a specialist, identify a concrete restricted analyser and give finite onset examples. Keep universal gravitational claims out. |
 
 ## Details
 
@@ -3565,6 +3576,124 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R513](RESULTS.md#r513), [R514](RESULTS.md#r514), [R515](RESULTS.md#r515)
 - **Working notes:** [explorations/histories-select-geometry/PLANE.md](explorations/histories-select-geometry/PLANE.md)
 
+<a id="n254"></a>
+### N254 · What one slow propagation scale costs on a connected random wiring
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Random graph and graphity researchers can bound the price of producing slow growth and separate archives from a specified high-entropy starting state.
+- **Closest earlier work:** Dvořák and Norine bound labelled classes under uniform growth restrictions. Konopka compares graph entropies. Gour et al. give the rank cost of state formation.
+- **What we add:** We found no earlier example of the matching partial-population rate at one growing radius, including the factor 1−γ for mesoscopic ball sizes and connected realisations. The separate-reader bound applies that count.
+- **What we searched:** 29 December 2026. EMERGENCE and FINAL-SEARCH cover graphity, labelled counting, fragmentation, local deviations, purity and recent work. Indexed repositories are incomplete.
+- **Paper:** Focus on the counting theorem. The saturating operation encodes the event. A theory of spacetime generation would need a different result.
+- **The full record:** [R530](RESULTS.md#r530), [R531](RESULTS.md#r531)
+- **Working notes:** [explorations/records-complexity-spacetime-synthesis/EMERGENCE.md](explorations/records-complexity-spacetime-synthesis/EMERGENCE.md)
+
+<a id="n255"></a>
+### N255 · When a missing flash matters in a finite test of flat geometry
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Researchers using a finite order test can audit directional holes or record late arrivals and bound the allowable spread in delays.
+- **Closest earlier work:** F11 already proves the six-anchor geometry. Kurylev, Lassas and Uhlmann use earliest light sets. Nenashev and Baranovskii test exact null relations.
+- **What we add:** We found no earlier example of the stationary one-hole prism counterexample or the sharp delay-spread examples for these 56 prefixes. The conversion of a genuine front ranking into cuts follows directly from F11.
+- **What we searched:** 29 December 2026. PRIOR and FINAL-SEARCH cover causal discovery, silence, optical metrics, rankings and detection failures, with incomplete repository and citation coverage.
+- **Paper:** A methods extension to F11 if a concrete receiver can establish the timing premise. No combined unification paper.
+- **The full record:** [R532](RESULTS.md#r532), [R533](RESULTS.md#r533)
+- **Working notes:** [explorations/records-complexity-spacetime-synthesis/FRONTS.md](explorations/records-complexity-spacetime-synthesis/FRONTS.md)
+
+<a id="n256"></a>
+### N256 · The price of many separate witnesses and the shape of their neighbourhoods
+
+✅ Proved · 🔎 Full search · In [F13](PAPERS.md#f13)
+
+- **Who could use it:** Random graph researchers can compare packing and covering costs. A detector designer can turn trusted source limits into a worst-case interference ceiling.
+- **Closest earlier work:** Dankelmann and Erwin give the deterministic covering bound. Benjamini and Hutchcroft obtain local line limits for graphs of linear diameter. Renou and colleagues give the simultaneous-event extremiser. D223 counts small balls.
+- **What we add:** We found no earlier example of this sharp common probability rate for diverging sublinear radii with a prescribed local scale, fraction and volume coefficient under the two packing events. The record calculation applies known probability inequalities.
+- **What we searched:** 29 December 2026. Separate network, graph enumeration, extremal distance, local metric limit and record screens, then the finished paper search. Coverage limits in paper_prior.md.
+- **Paper:** The seven-page draft includes the general degree proof and the conditional interval limit. No external review.
+- **The full record:** [R537](RESULTS.md#r537), [R538](RESULTS.md#r538), [R539](RESULTS.md#r539)
+- **Working notes:** [explorations/joint-witness-cones/README.md](explorations/joint-witness-cones/README.md)
+
+<a id="n257"></a>
+### N257 · A hidden memory rate and a five-dimensional coherent return
+
+✅ Proved · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** Interference experiments that see guesses but cannot read a detector's memory.
+- **Closest earlier work:** Hidden Markov rate theory, the least disturbing channel and the pure-state distance formula give the starting ingredients.
+- **What we add:** An explicit observable renewal sum, leading coefficient and compression for the particular five-path response. We found no earlier example of the combined calculation.
+- **What we searched:** 29 December 2026. Hidden Markov affinity, record complementarity and channel compatibility in priorA.md and final_search.md. Incomplete comparison with recent deposits.
+- **Weak point:** The controller needs coherent seed control for the attainment example. No claim about a one-bit optimum or general hidden Markov devices.
+- **Paper:** Separate from the graph paper. A useful further test would constrain irreversible loss in the detector.
+- **The full record:** [R540](RESULTS.md#r540)
+- **Working notes:** [explorations/joint-witness-cones/BLIND.md](explorations/joint-witness-cones/BLIND.md)
+
+<a id="n258"></a>
+### N258 · How the last part of a boost sets the cost of the whole clock
+
+✅ Proved · 🔎 Full search · In [F14](PAPERS.md#f14)
+
+- **Who could use it:** Quantum simulator designers can separate a programmed boost from a state-derived motion and price the rare levels in a proposed finite regulator.
+- **Closest earlier work:** Guido and Longo on exact dilation, Yang et al. on stopwatch dimension, Bužek et al. on sine clocks, Lim and Kim on implementing modular flow.
+- **What we add:** We found no earlier example of the matching continuous-window bounds for a resolved translation probe together with the matrix construction and copy-only obstruction.
+- **What we searched:** 29 December 2026. PRIOR and FINAL-SEARCH cover affine relations, finite clocks, energy estimation, approximate representations and state access. Some recent records could not be opened.
+- **Paper:** Sections 1–4 and 7 derive the costs. No general continuum reconstruction.
+- **The full record:** [R546](RESULTS.md#r546), [R547](RESULTS.md#r547)
+- **Working notes:** [explorations/finite-modular-dilation/MODULAR.md](explorations/finite-modular-dilation/MODULAR.md)
+
+<a id="n259"></a>
+### N259 · When an accessible modular clock needs twice the translation range
+
+✅ Proved · 🔎 Full search · In [F14](PAPERS.md#f14)
+
+- **Who could use it:** A finite implementation can be tested against an energy cap and a matrix-size requirement before an apparent inclusion is interpreted geometrically.
+- **Closest earlier work:** Christensen corrects near inclusions, Borchers–Arveson treats exact positive implementers, and modular overhead bounds price local preparations.
+- **What we add:** We found no earlier example of the asymptotically sharp factor two under the stated one-sided preparation and reflection conditions, or the matching matrix-size bound without a cap.
+- **What we searched:** 29 December 2026. FINAL-SEARCH includes a fresh check after the stronger proof, covering algebras, perturbation, semicausal unitaries, modular clocks and finite-N approximations.
+- **Paper:** Sections 5–6. The attaining construction nearly preserves the algebra in both directions.
+- **The full record:** [R548](RESULTS.md#r548), [R549](RESULTS.md#r549)
+- **Working notes:** [explorations/finite-modular-dilation/LEFT.md](explorations/finite-modular-dilation/LEFT.md)
+
+<a id="n260"></a>
+### N260 · How well can a finite clock read a signal while keeping a network on time?
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Quantum reference and clock-network researchers can optimise one finite preparation across interaction times while controlling disturbance to an external array.
+- **Closest earlier work:** Giovanakis et al. classify the algebra. Bartlett et al. solve the unperturbed phase test. Massar and Spindel use cyclic Harper operators. Berger treats gravitational visibility under a different readout.
+- **What we add:** We found no earlier example of this joint hard-ladder optimum, the constrained finite-interval crossover and exact eventual equality of the two analyser optima. The independent mark factor is standard.
+- **What we searched:** 29 December 2026. SEARCH, FINAL-SEARCH, PRIOR-CHANNEL and REVIEW cover clocks, batteries, Harper operators, channel correction, recent preprints, GitHub and Zenodo. Incomplete index coverage.
+- **Paper:** A focused mathematical paper on the constrained crossover and exact eventual centring, with the gravity assumptions explicit.
+- **The full record:** [R553](RESULTS.md#r553), [R554](RESULTS.md#r554), [R555](RESULTS.md#r555)
+- **Working notes:** [explorations/finite-gravitating-clocks/README.md](explorations/finite-gravitating-clocks/README.md)
+
+<a id="n261"></a>
+### N261 · The price of keeping an interval visible throughout a finite window
+
+✅ Proved · 🔎 Full search · In [F15](PAPERS.md#f15)
+
+- **Who could use it:** A designer of a finite modular simulator can calculate which test sequences expose a failure of inclusion and how an address register changes the required accuracy.
+- **Closest earlier work:** Araki and Zsidó on exact inclusions, Banerjee et al. on simple time-band products and the vacuum filter, amplitude amplification, and one-body estimates in fermionic linear optics.
+- **What we add:** We found no earlier example of the simultaneous matched forward operator errors for ordinary and coherent access with uniform near-maximal reverse separation in this class of finite parity implementations.
+- **What we searched:** 29 December 2026. ALGEBRA-SEARCH, REFEREE, PAPER-REVIEW and LAST-REVIEW cover finite modular theory, time bands, analytic continuation, query access, fermion estimates and recent indexed results. Some recent full texts unavailable.
+- **Paper:** Sections 2–11 derive the detector tests, construction and matched rates. These require an engineered translation and restricted access.
+- **The full record:** [R564](RESULTS.md#r564), [R565](RESULTS.md#r565), [R566](RESULTS.md#r566)
+- **Working notes:** [explorations/joint-network-limit/README.md](explorations/joint-network-limit/README.md)
+
+<a id="n262"></a>
+### N262 · When a pilot report can identify packing but cannot produce it
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Researchers studying adaptive networks can distinguish learning the effect of shared sources from steering a rare network through feedback.
+- **Closest earlier work:** Maximal leakage and adaptive group testing, read-k bounds, Chen and Shao on local dependence, incidence reconstruction, neighbourhood reconstruction and two-fold isomorphism.
+- **What we add:** We found no earlier example of this specific labelled and shuffled pilot comparison for the F13 packing event coupled to a logarithmic acquisition bound and the even and odd reach ambiguity.
+- **What we searched:** 29 December 2026. GRAPH-SEARCH and GRAPH-REVIEW compare equivalent channel and graph problems, adjacent fields and indexed recent work. Individual information bounds and inversion methods have precedents.
+- **Paper:** Pursue D235 before deciding whether a separate paper would help.
+- **The full record:** [R559](RESULTS.md#r559), [R560](RESULTS.md#r560), [R561](RESULTS.md#r561)
+- **Working notes:** [explorations/joint-network-limit/GRAPH.md](explorations/joint-network-limit/GRAPH.md)
+
 <a id="n250"></a>
 ### N250 · How accurate an archive can be at the maximum late-choice fringe
 
@@ -3681,3 +3810,17 @@ Every result that still stands is either above or here.
 | [R517](RESULTS.md#r517) | Deterministic controls for the analytic construction. The separate failed prescription is retained at R516 and P37. |
 | [R522](RESULTS.md#r522) | Applies outside-witness, voting and operator-norm estimates. Useful for scope. No independent priority claim. |
 | [R529](RESULTS.md#r529) | The prescribed simulations check the device formulas and the search procedures. The stronger P41 witness has its own exact verification. |
+| [R534](RESULTS.md#r534) | Known optical-metric degeneracy plus conditional coupling. A control against overinterpreting the arrival result. |
+| [R535](RESULTS.md#r535) | Frozen synthetic verification of the arrival construction. No independent observation. |
+| [R541](RESULTS.md#r541) | Explicit constants for a path-flip instance of the graph grammar count of Sleator, Tarjan and Thurston. |
+| [R542](RESULTS.md#r542) | A direct product and waiting-time obstruction for this specific noise process. |
+| [R543](RESULTS.md#r543) | A pilot illustrating the coupling and a finite-time application of jump-chain weighting. |
+| [R544](RESULTS.md#r544) | Independent checks of the finite model, without empirical data. |
+| [R550](RESULTS.md#r550) | Short fixed-observable consequence of established algebra projection and averaged commutator identities. Included as a practical control. |
+| [R551](RESULTS.md#r551) | Two numerical checks of a designed construction, not an independent empirical signal. |
+| [R556](RESULTS.md#r556) | The unrestricted binary result follows from Picozzi's unitary correction theorem. The product comparison is a useful protocol control. |
+| [R557](RESULTS.md#r557) | A frozen synthetic check of the finite protocol and a standard distinction between independent and copied marks. |
+| [R562](RESULTS.md#r562) | Frozen synthetic checks of a relabelling and a compression. |
+| [R563](RESULTS.md#r563) | Application of established local analyticity and interpolation to this test. The saturating example concerns only a necessary condition. |
+| [R567](RESULTS.md#r567) | Binary testing and a single-copy local twirl give protocol controls. The general D234 question remains open. |
+| [R568](RESULTS.md#r568) | A simple controlled-delay counterexample to a proposed inference, with no gravitational dynamics. |

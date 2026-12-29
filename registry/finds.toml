@@ -3759,6 +3759,200 @@ result = "R517"
 why = "Deterministic controls for the analytic construction. The separate failed prescription is retained at R516 and P37."
 
 [[find]]
+id = "N254"
+title = "What one slow propagation scale costs on a connected random wiring"
+size = "useful"
+results = ["R530","R531"]
+use = "Random graph and graphity researchers can bound the price of producing slow growth and separate archives from a specified high-entropy starting state."
+closest = "Dvořák and Norine bound labelled classes under uniform growth restrictions. Konopka compares graph entropies. Gour et al. give the rank cost of state formation."
+ours = "We found no earlier example of the matching partial-population rate at one growing radius, including the factor 1−γ for mesoscopic ball sizes and connected realisations. The separate-reader bound applies that count."
+search = "full"
+searched = "29 December 2026. EMERGENCE and FINAL-SEARCH cover graphity, labelled counting, fragmentation, local deviations, purity and recent work. Indexed repositories are incomplete."
+paper = "worth writing"
+paper_note = "Focus on the counting theorem. The saturating operation encodes the event. A theory of spacetime generation would need a different result."
+notes = "explorations/records-complexity-spacetime-synthesis/EMERGENCE.md"
+
+[[write]]
+title = "The probability of small balls at one growing radius in connected regular graphs"
+finds = ["N254"]
+why = "Matching leading growth cost with partial coverage and connected lower examples, plus an application to separate records."
+needs = "Check for a general counting theorem with these hypotheses, review the connected constructions and distinguish the standard purity bound. Commission a fresh read of the complete manuscript before any publication decision."
+
+[[find]]
+id = "N255"
+title = "When a missing flash matters in a finite test of flat geometry"
+size = "small"
+results = ["R532","R533"]
+use = "Researchers using a finite order test can audit directional holes or record late arrivals and bound the allowable spread in delays."
+closest = "F11 already proves the six-anchor geometry. Kurylev, Lassas and Uhlmann use earliest light sets. Nenashev and Baranovskii test exact null relations."
+ours = "We found no earlier example of the stationary one-hole prism counterexample or the sharp delay-spread examples for these 56 prefixes. The conversion of a genuine front ranking into cuts follows directly from F11."
+search = "full"
+searched = "29 December 2026. PRIOR and FINAL-SEARCH cover causal discovery, silence, optical metrics, rankings and detection failures, with incomplete repository and citation coverage."
+paper = "maybe"
+paper_note = "A methods extension to F11 if a concrete receiver can establish the timing premise. No combined unification paper."
+notes = "explorations/records-complexity-spacetime-synthesis/FRONTS.md"
+
+[[skip]]
+result = "R534"
+why = "Known optical-metric degeneracy plus conditional coupling. A control against overinterpreting the arrival result."
+
+[[skip]]
+result = "R535"
+why = "Frozen synthetic verification of the arrival construction. No independent observation."
+
+[[find]]
+id = "N256"
+size = "useful"
+title = "The price of many separate witnesses and the shape of their neighbourhoods"
+results = ["R537","R538","R539"]
+use = "Random graph researchers can compare packing and covering costs. A detector designer can turn trusted source limits into a worst-case interference ceiling."
+closest = "Dankelmann and Erwin give the deterministic covering bound. Benjamini and Hutchcroft obtain local line limits for graphs of linear diameter. Renou and colleagues give the simultaneous-event extremiser. D223 counts small balls."
+ours = "We found no earlier example of this sharp common probability rate for diverging sublinear radii with a prescribed local scale, fraction and volume coefficient under the two packing events. The record calculation applies known probability inequalities."
+search = "full"
+searched = "29 December 2026. Separate network, graph enumeration, extremal distance, local metric limit and record screens, then the finished paper search. Coverage limits in paper_prior.md."
+paper = "F13"
+paper_note = "The seven-page draft includes the general degree proof and the conditional interval limit. No external review."
+notes = "explorations/joint-witness-cones/README.md"
+
+[[find]]
+id = "N257"
+size = "small"
+title = "A hidden memory rate and a five-dimensional coherent return"
+results = ["R540"]
+use = "Interference experiments that see guesses but cannot read a detector's memory."
+closest = "Hidden Markov rate theory, the least disturbing channel and the pure-state distance formula give the starting ingredients."
+ours = "An explicit observable renewal sum, leading coefficient and compression for the particular five-path response. We found no earlier example of the combined calculation."
+search = "light"
+searched = "29 December 2026. Hidden Markov affinity, record complementarity and channel compatibility in priorA.md and final_search.md. Incomplete comparison with recent deposits."
+paper = "maybe"
+paper_note = "Separate from the graph paper. A useful further test would constrain irreversible loss in the detector."
+notes = "explorations/joint-witness-cones/BLIND.md"
+
+[[skip]]
+result = "R541"
+why = "Explicit constants for a path-flip instance of the graph grammar count of Sleator, Tarjan and Thurston."
+
+[[skip]]
+result = "R542"
+why = "A direct product and waiting-time obstruction for this specific noise process."
+
+[[skip]]
+result = "R543"
+why = "A pilot illustrating the coupling and a finite-time application of jump-chain weighting."
+
+[[skip]]
+result = "R544"
+why = "Independent checks of the finite model, without empirical data."
+
+[[find]]
+id = "N258"
+title = "How the last part of a boost sets the cost of the whole clock"
+size = "useful"
+results = ["R546","R547"]
+use = "Quantum simulator designers can separate a programmed boost from a state-derived motion and price the rare levels in a proposed finite regulator."
+closest = "Guido and Longo on exact dilation, Yang et al. on stopwatch dimension, Bužek et al. on sine clocks, Lim and Kim on implementing modular flow."
+ours = "We found no earlier example of the matching continuous-window bounds for a resolved translation probe together with the matrix construction and copy-only obstruction."
+search = "full"
+searched = "29 December 2026. PRIOR and FINAL-SEARCH cover affine relations, finite clocks, energy estimation, approximate representations and state access. Some recent records could not be opened."
+paper = "F14"
+paper_note = "Sections 1–4 and 7 derive the costs. No general continuum reconstruction."
+notes = "explorations/finite-modular-dilation/MODULAR.md"
+
+[[find]]
+id = "N259"
+title = "When an accessible modular clock needs twice the translation range"
+size = "useful"
+results = ["R548","R549"]
+use = "A finite implementation can be tested against an energy cap and a matrix-size requirement before an apparent inclusion is interpreted geometrically."
+closest = "Christensen corrects near inclusions, Borchers–Arveson treats exact positive implementers, and modular overhead bounds price local preparations."
+ours = "We found no earlier example of the asymptotically sharp factor two under the stated one-sided preparation and reflection conditions, or the matching matrix-size bound without a cap."
+search = "full"
+searched = "29 December 2026. FINAL-SEARCH includes a fresh check after the stronger proof, covering algebras, perturbation, semicausal unitaries, modular clocks and finite-N approximations."
+paper = "F14"
+paper_note = "Sections 5–6. The attaining construction nearly preserves the algebra in both directions."
+notes = "explorations/finite-modular-dilation/LEFT.md"
+
+[[skip]]
+result = "R550"
+why = "Short fixed-observable consequence of established algebra projection and averaged commutator identities. Included as a practical control."
+
+[[skip]]
+result = "R551"
+why = "Two numerical checks of a designed construction, not an independent empirical signal."
+
+[[find]]
+id = "N260"
+title = "How well can a finite clock read a signal while keeping a network on time?"
+size = "useful"
+results = ["R553","R554","R555"]
+use = "Quantum reference and clock-network researchers can optimise one finite preparation across interaction times while controlling disturbance to an external array."
+closest = "Giovanakis et al. classify the algebra. Bartlett et al. solve the unperturbed phase test. Massar and Spindel use cyclic Harper operators. Berger treats gravitational visibility under a different readout."
+ours = "We found no earlier example of this joint hard-ladder optimum, the constrained finite-interval crossover and exact eventual equality of the two analyser optima. The independent mark factor is standard."
+search = "full"
+searched = "29 December 2026. SEARCH, FINAL-SEARCH, PRIOR-CHANNEL and REVIEW cover clocks, batteries, Harper operators, channel correction, recent preprints, GitHub and Zenodo. Incomplete index coverage."
+paper = "worth writing"
+paper_note = "A focused mathematical paper on the constrained crossover and exact eventual centring, with the gravity assumptions explicit."
+notes = "explorations/finite-gravitating-clocks/README.md"
+
+[[write]]
+title = "One finite reference for two timing tests"
+finds = ["N260"]
+why = "An exact finite optimum and sharp crossover separate phase control from disturbance of neighbouring clocks."
+needs = "Check the spectral priority with a specialist, identify a concrete restricted analyser and give finite onset examples. Keep universal gravitational claims out."
+
+[[skip]]
+result = "R556"
+why = "The unrestricted binary result follows from Picozzi's unitary correction theorem. The product comparison is a useful protocol control."
+
+[[skip]]
+result = "R557"
+why = "A frozen synthetic check of the finite protocol and a standard distinction between independent and copied marks."
+
+[[find]]
+id = "N261"
+title = "The price of keeping an interval visible throughout a finite window"
+size = "useful"
+results = ["R564","R565","R566"]
+use = "A designer of a finite modular simulator can calculate which test sequences expose a failure of inclusion and how an address register changes the required accuracy."
+closest = "Araki and Zsidó on exact inclusions, Banerjee et al. on simple time-band products and the vacuum filter, amplitude amplification, and one-body estimates in fermionic linear optics."
+ours = "We found no earlier example of the simultaneous matched forward operator errors for ordinary and coherent access with uniform near-maximal reverse separation in this class of finite parity implementations."
+search = "full"
+searched = "29 December 2026. ALGEBRA-SEARCH, REFEREE, PAPER-REVIEW and LAST-REVIEW cover finite modular theory, time bands, analytic continuation, query access, fermion estimates and recent indexed results. Some recent full texts unavailable."
+paper = "F15"
+paper_note = "Sections 2–11 derive the detector tests, construction and matched rates. These require an engineered translation and restricted access."
+notes = "explorations/joint-network-limit/README.md"
+
+[[find]]
+id = "N262"
+title = "When a pilot report can identify packing but cannot produce it"
+size = "useful"
+results = ["R559","R560","R561"]
+use = "Researchers studying adaptive networks can distinguish learning the effect of shared sources from steering a rare network through feedback."
+closest = "Maximal leakage and adaptive group testing, read-k bounds, Chen and Shao on local dependence, incidence reconstruction, neighbourhood reconstruction and two-fold isomorphism."
+ours = "We found no earlier example of this specific labelled and shuffled pilot comparison for the F13 packing event coupled to a logarithmic acquisition bound and the even and odd reach ambiguity."
+search = "full"
+searched = "29 December 2026. GRAPH-SEARCH and GRAPH-REVIEW compare equivalent channel and graph problems, adjacent fields and indexed recent work. Individual information bounds and inversion methods have precedents."
+paper = "maybe"
+paper_note = "Pursue D235 before deciding whether a separate paper would help."
+notes = "explorations/joint-network-limit/GRAPH.md"
+
+[[skip]]
+result = "R562"
+why = "Frozen synthetic checks of a relabelling and a compression."
+
+[[skip]]
+result = "R563"
+why = "Application of established local analyticity and interpolation to this test. The saturating example concerns only a necessary condition."
+
+[[skip]]
+result = "R567"
+why = "Binary testing and a single-copy local twirl give protocol controls. The general D234 question remains open."
+
+[[skip]]
+result = "R568"
+why = "A simple controlled-delay counterexample to a proposed inference, with no gravitational dynamics."
+
+[[find]]
 id = "N250"
 title = "How accurate an archive can be at the maximum late-choice fringe"
 size = "useful"
@@ -3785,10 +3979,6 @@ searched = "29 December 2026. Independent initial and final screens in causal-cl
 paper = "F12"
 paper_note = "Theorems 1 and 2, with an operational all-output corollary and a five-path design. No human specialist check or observations."
 notes = "explorations/causal-classicality/GRAPHS.md"
-
-[[skip]]
-result = "R522"
-why = "Applies outside-witness, voting and operator-norm estimates. Useful for scope. No independent priority claim."
 
 [[find]]
 id = "N252"
@@ -3817,6 +4007,10 @@ searched = "29 December 2026. Separate searches on the compression model, closed
 paper = "maybe"
 paper_note = "Separate technical note. Seek a further priority check against quantum source coding and an efficient implementation before proposing another paper."
 notes = "explorations/causal-classicality/ASYMPTOTIC.md"
+
+[[skip]]
+result = "R522"
+why = "Applies outside-witness, voting and operator-norm estimates. Useful for scope. No independent priority claim."
 
 [[skip]]
 result = "R529"

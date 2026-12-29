@@ -1,0 +1,297 @@
+\input{style}
+\newcommand{\M}{\mathcal M}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\Ad}{\operatorname{Ad}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\gav}{\gamma}
+\begin{document}
+\raggedbottom\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}MATHEMATICAL PHYSICS \hfill FOUNDATIONS 15\quad / \quad WORKING PAPER}
+\vspace{6mm}
+
+{\sffamily\bfseries\fontsize{26}{29}\selectfont\color{ink}How access limits a finite interval\par}
+\vspace{2mm}
+{\sffamily\large\color{teal}Detecting a failure of commutation under modular dilation\par}
+\vspace{4mm}
+{\small Andrew Ward's research programme\enspace $\cdot$\enspace Version 1, 29 December 2026\par}
+{\small Andrew Ward posed the physical question and directed the investigation. OpenAI Codex supplied the derivations, writing and internal checks. No external specialist review.\par}
+\vspace{3mm}
+{\color{teal}\hrule height 1pt}
+
+\ssec{Abstract}
+A proposed interval observable should commute with what a later observer can do. How does that test depend on the observer's access? We prove bounds for products of detector operations and for coherent address control. A finite fermion construction attains both orders while a single positive generator passes a calibrated modular dilation comparison, approximately maps the allowed words into the left factor and fails the reverse inclusion by order one at prescribed cuts. A second construction separates the same observable from the translated factor throughout a compact interval. We prove matching rates for forward error, including a logarithmic penalty for the whole window, within a class of parity couplings. Both require collective controls. These operational tests impose much less than an inclusion of von Neumann algebras.
+
+\section{What counts as a test?}
+Write $U(a)=e^{iaP}$, $\alpha_a=\Ad_{U(a)}$, $U(a)\Omega=\Omega$ for a unit vector $\Omega$. A unitary $Z\in\M$ is tested against $V\in\M$ by $\norm{[Z,\alpha_a(V)]\Omega}$. For unitary V the squared norm divided by four is the minus probability when the two orders interfere on a balanced control. We take the maximum over a declared list of words. We also bound the distance of their translates to the contraction ball $\M_1$ in operator norm. Separation of $Z$ from $\alpha_a(\M)$ is a third, different test.
+
+\smallskip
+{\small\begin{tabularx}{\linewidth}{@{}Xll@{}}
+\toprule
+\textbf{Access to $M$ detector groups} & \textbf{Commutator scale} & \textbf{Matched range}\\
+\midrule
+At most $L$ elementary operations & $\Theta(\sqrt{L/M})$ & $1\le L\le(M/2)^{1/3}$\\
+$L$ address-controlled queries & $\Theta(\min\{L/\sqrt M,1\})$ & $L\ge1$\\
+Reusable vacuum filter in our example & order one & one operation\\
+\bottomrule
+\end{tabularx}}
+
+The lower bounds require a quiet reference and a detectable excitation after applying $Z$ and translating backwards. The first two upper bounds hold in operator norm on one family, with reverse separation at any fixed finite list of cuts. The continuous-cut extension has a different upper bound. The units in the table are queries. A superposition of addresses costs extra hardware.
+
+\take{An exact inclusion of a finite factor in its unitary conjugate is equality by dimension. The question here is how much of that obstruction a physically restricted test can see.}
+
+\clearpage
+\section{Two ways of interrogating the detectors}
+Fix $U=U(a)$ and $\phi=U^*Z\Omega$. Let $D_j$ be projections, $j=1,\ldots,M$, $H=\sum_jD_j$, $p=\langle\phi,\one_{[1,M]}(H)\phi\rangle$, and $b=\langle\Omega,H\Omega\rangle$. The asymptotic premises are $p\ge p_0>0$ and $b=o(1)$. For commuting detectors p is the probability of at least one click. Even large variance of Z need not imply this premise.
+
+\boldlead{Proposition 1.} Suppose all $I-2D_j$ are available. The maximum commutator norm on $\Omega$ for products of at most L such reflections is at least
+\[
+ \sqrt{2p[1-(1-1/M)^L]}-\sqrt{2Lb/M}.
+\]
+Choose L independent uniform indices and omit each with probability $1/2$. The mean word is $(I-H/M)^L$ without any commutation hypothesis. The mean square of $\norm{(V-I)x}$ is $2\langle x,[I-(I-H/M)^L]x\rangle$. Subtract I in both orders of the commutator, apply the reverse triangle inequality in root mean square and use the spectral theorem on $\phi$ and $\Omega$. \done
+
+\boldlead{Proposition 2.} Give the observer the coherent reflection $I-2D$, with $D=\sum_j|j\rangle\langle j|\otimes D_j$, and address-only unitaries. For $K=\min(L,\lfloor\sqrt M\rfloor)$ the maximum over at most K queries is at least
+\[
+ \frac{K}{\sqrt M}\left(\frac{\sqrt{2p}}{\pi}-2\sqrt b\right).
+\]
+The address starts in the uniform vector s and remains part of the output. Put $R=|s\rangle\langle s|\otimes I$ and $G=(2R-I)(I-2D)$. For $Hx=hx$ the compression $RD(s\otimes x)=(h/M)s\otimes x$. Writing $y=s\otimes x$, $\lambda=h/M$, the vectors $y,(D-\lambda)y/\sqrt{\lambda(1-\lambda)}$ span a plane on which the product rotates through $2\arcsin\sqrt\lambda$ up to orientation. The planes for orthogonal eigenvectors are orthogonal since $D^2=D$. At $\lambda=0,1$ the eigenvalue on y is $+1,-1$ respectively. Thus for general x
+\[
+ \norm{(G^k-I)(s\otimes x)}^2
+ =4\int\sin^2(k\arcsin\sqrt{h/M})\,d\mu_x(h)
+\]
+with $\mu_x$ the spectral measure of H. Average over $1\le k\le K$. The average of $\sin^2(kz)$ for $z\in[0,\pi/2]$ is at least $\min(K^2\sin^2 z,1)/(2\pi^2)$. For $Kz\le\pi/2$ use the upper half of the indices and the sine chord. Otherwise the average is $1/2+1/(4K)-\sin((2K+1)z)/(4K\sin z)\ge1/4$. Use $|\sin(kz)|\le k\sin z$ on the quiet term. The same reverse triangle inequality proves the claim. \done
+
+Random powers and two-reflection amplification are established methods [1--3]. What needs construction is a matching upper bound on \emph{all} the allowed words while the translated factor remains distinguishable.
+
+\clearpage
+\section{One modular clock across all the lines}
+Take $M=2m$ groups, $0\le j<M$, with $E_j=1+\pi j/4$. Each has two flavours A and C. Each flavour has $n=\lceil3\pi e E_{M-1}/(2\xi)\rceil$ modes per group, $\xi=1/m$. The following clock is the finite construction in [4]. In the position basis $x_r=2r/n$, write
+\[
+ f_l(r)=n^{-1/2}e^{2\pi ilr/n},\qquad kf_l=\pi l f_l,\qquad
+ w=\sqrt{2/n}\sum_{l=0}^{n-1}\sin(\pi l/n)f_l.
+\]
+Put $Q=I-ww^*$, $p_r=\exp(\min(x_r,2-x_r))$ and $h_j=E_j(ww^*+Q\,\mathrm{diag}(p_r)Q)$. Then $h_jw=E_jw$ and for $|a|\le1$, $0\le s\le1$,
+\[
+ \norm{(e^{ia h_j}-e^{ia E_j e^s})e^{-isk}w}\le \xi.       \tag{1}
+\]
+Indeed multiplying $e^{-isk}w$ by $e^{i\pi(x_r-s)}-1$ gives squared norm $4\sin^2(\pi/(2n))$ by Parseval and the sine recurrence, with zero wrap coefficient. By the sine chord the rms distance on the circle to s is at most $\pi/(2n)$. The exponential of distance to zero is e-Lipschitz. Compression changes the diagonal generator by at most twice its rms deviation on w at $s=0$ (expand using $I-Q$). Integration of the phase gives (1).
+
+\ssec{Standard form}
+Take the full Fock space on $d=2Mn$ modes, realised on spins allowing odd fields. Let h and $k_*$ be the direct sums of $h_j$ and k, respectively. Write $d\Gamma$ for the sum on occupied particles. On Hilbert--Schmidt matrices use the left factor $\M$, $JX=X^*$ and
+\[
+ \rho\propto e^{-2\pi d\Gamma(k_*+\lambda I)},\qquad
+ \lambda=\log(d m^{12})/(2\pi),\quad
+ \Omega=\sqrt\rho,\quad B(s)X=\rho^{is/(2\pi)}X\rho^{-is/(2\pi)}.
+\]
+The state is faithful. Its vacuum probability is at least $1-m^{-12}$ by a union bound. Put $o=|0\rangle\langle0|$, and let T rotate o to $\Omega$ in their real plane, extended complex linearly and by identity elsewhere. For an A-mode subspace S specified below let N be the projection onto odd occupation of S, and $W X=X-2NXN$. Define
+\[
+ P_0 X=d\Gamma(h) X+X d\Gamma(h),\qquad P=T W P_0 W T^* .
+\]
+W and T commute with J, W fixes o, and $P\Omega=0$, $JPJ=P$, $P\ge0$. Omitting T changes a translated contraction by at most $4\norm{T-I}\le4\sqrt2\,m^{-6}$ uniformly in time. W and T fix all off-diagonal vacuum columns. On the span of the one-particle columns from w in each group the comparison $U(a)B(s)$ versus $B(s)U(ae^s)$ has error at most $\xi$ by (1), including superpositions and any reference. On exterior powers of order r the bound is $r\xi$ by telescoping. No bound on all vectors in a spectral interval is asserted.
+
+\clearpage
+\section{A visible witness with small word commutators}
+Write $\gamma(u)=c^*(u)+c(u)$ for the usual field. Then $\norm{\gamma(u)}=\norm u$, $\{\gamma(u),\gamma(v)\}=2\operatorname{Re}\langle u,v\rangle$. Use the same packet in each flavour,
+\[
+ v_t=\bigoplus_j\sqrt{p_j}\,e^{itE_j}w,\qquad
+ p_j=\Pr\{\mathrm{Uniform}\{0,\ldots,m-1\}+\mathrm{Bin}(m,1/2)=j\}
+\]
+with independent summands. Each $p_j\le1/m$ and $|\langle v_t,v_s\rangle|\le|\cos(\pi(t-s)/8)|^m$. Fix finitely many distinct cuts $a_i\in[1,2]$ including 1. Let S span the A packets $v_{-a_i}$. Their Gram matrix tends exponentially to I. Orthonormalising by its inverse square root uses bounded column sums.
+
+\boldlead{Access.} Allow contractions in the field algebra of any one group (both flavours), the fields $\gamma_A(v_t),\gamma_C(v_t)$ and $Z_t=i\gamma_A(v_t)\gamma_C(v_t)$ for $0\le t\le e$. Take products of length at most L. Address control allows direct sums of unitary letters and address-only gates. No reusable source, compiler, stand-alone inverse dynamics or coherent address is implicit in ordinary products. Put $Z=Z_0$, $X=\gamma_A(v_0)$. Flavour parity gives zero mean of Z on $\Omega$, and $\norm{[Z,X]\Omega}=2$. The two-particle comparison covers $Zo$, within $O(m^{-6})$ of $Z\Omega$.
+
+\boldlead{Theorem 3.} For products with $L^3\le m$, uniformly on the indicated windows,
+\[
+ \operatorname{dist}(\alpha_a(V),\M_1)=O(\sqrt{L/m}) \quad (0\le a\le e),\qquad
+ \norm{[Z,\alpha_a(V)]}=O(\sqrt{L/m})\quad (1\le a\le2).
+\]
+At every prescribed cut $\operatorname{dist}(Z,\alpha_{a_i}(\M))\ge1-o(1)$. The extension with coherent address has the two upper bounds $O(\min(L/\sqrt M,1))$ for all L, with the address factor included in the comparison algebra.
+
+\ssec{Proof of the forward estimates}
+Free translation takes left fields to the evolved fields. To move W past a word before and after free translation it suffices to bound commutators with N and its free pullback. For Z use its free pullback as well. Each is built from a fixed number of even products of fields. The individual target vectors are combinations of $v_{-a_i}$ or $v_{-a_i-a}$ for N, and $v_{-a}$ for Z. Their overlaps with every packet letter are $O(q^m)$ for some fixed $q<1$, since all relevant time differences are in $[1,2e+2]\subset(0,8)$. Each target has norm at most $O(\sqrt{L/m})$ on the union of groups touched by individual group letters.
+
+Remove these groups from each target without renormalising. This changes the products by $O(\sqrt{L/m})$. The truncated even products commute exactly with every individual group letter by the disjoint-support rule [5]. Their factors overlap any packet letter by $O(q^m+L/m)$ by Cauchy--Schwarz on removed groups.
+
+\clearpage
+\section{Why the reverse test matters}
+Anticommuting a field through two factors costs at most twice the sum of their absolute overlaps. This works also for $c,c^*$ by using fields at $u,iu$. Telescope over packet letters. The commutators with the original targets cost
+\[
+ O\big(\sqrt{L/m}+Lq^m+L^2/m\big)=O(\sqrt{L/m}).
+\]
+Since $[W,L_V]X'=-2[N,V]X'N$, with $L_V$ left action, the two W replacements and the T error give the distance to the freely translated left word. Its commutator with Z has the same bound. For coherent choices take the maximum over diagonal blocks at length one and telescope through all queries. Address-only rotations commute with Z and with both translations. Norms are bounded by constants at saturation.
+
+\boldlead{Reverse.} At $-a_i$ move the inner W past Z at exponentially small cost. The free image $Z_{-a_i}$ flips parity in S. Conjugating that left operator by the outer W multiplies it by right parity $I-2N$. It now anticommutes with the right A field at $v_{-a_i}$. The commutator on $\Omega$ has norm $2-o(1)$ even after restoring T. Everything in $\M$ commutes with that right field. Conjugate back to obtain the stated distance. \done
+
+\boldlead{Sharpness.} Let $D_j$ flag any A occupation of group j. On o there are no hits. In $U^*Zo$ with T omitted the right column remains vacuum and there is exactly one A particle. Restoring T and $\Omega$ costs $O(m^{-6})$ in vector norm. Thus $b\le M m^{-12}$ and $p=1-o(1)$. Propositions 1 and 2 match the upper orders for the commutator. In fact the controlled reflection test after k steps gives
+\[
+ \norm{[Z,UG^k U^*](s\otimes\Omega)}
+ =2|\sin(k\arcsin(1/\sqrt M))|+O(m^{-6}).
+\]
+This follows directly from the single occupied group sector. The error is uniform in k since the powers are unitary. The estimates do not optimise the inclusion error separately.
+
+\ssec{Three ways the claim could be overstated}
+\textbf{Reusing preparation.} The left contraction $|u\rangle\langle0|$ prepares any chosen normalised column with probability $\rho_{00}$. As a reusable letter it kills the ideal backwards two-particle column (actual remainder $O(m^{-6})$) whereas the other order has norm $\sqrt{\rho_{00}}$. Even a reusable vacuum projector defeats small commutation. A separate initialisation port or a group field applied to $\Omega$ (error $O(m^{-6})$ for a single line) avoids that operation.
+
+\textbf{Closing the menu.} Without a length cut the group letters generate the full algebra. Repeatedly nesting the free comparison is also illicit. At translation 8 the packet returns up to a phase. A finite list of times cannot by itself enforce a group representation.
+
+\textbf{Moving the cut.} With only cut 1 marked, any other fixed $a\in(1,2]$ makes $v_{-a}$ asymptotically orthogonal to S, so Z is close to $\alpha_a(\M)$. The menu commutator stays small just the same. Genuine separation over a continuum needs another argument.
+
+\clearpage
+\section{Separating every cut in the window}
+Here is a different scaling. Choose a large integer r, $g=\lceil e^{c r}\rceil$ for a sufficiently small fixed $c>0$, $M=(r+1)g$. Use the same $r+1$ distinct energies $1+j\pi/4$, $0\le j\le r$, with g independently addressable copies per energy and flavour. Use $\xi=1/M$ and size n from Section 3 with the largest of these energies. Replace $m^{12}$ in the state by $M^{12}$. Write $e_j$ for the normalised sum over the g copies of w at energy $E_j$. The moving packet now is
+\[
+ v_t=\sum_{j=0}^r\sqrt{\binom rj\,2^{-r}}e^{itE_j}e_j .
+\]
+Identify $e_j$ with the normalised weight-j symmetric tensor of r qubits. Up to phase $v_t$ is the r-fold power of $(|0\rangle+e^{i\pi t/4}|1\rangle)/\sqrt2$. On this A-flavour symmetric space take S to be the spectral subspace where the fraction of spins along the one-spin state at $-3/2$ exceeds the midpoint between
+\[
+ p_-=\cos^2(\pi/16),\qquad
+ p_+=\cos^2\big(\pi(8-2e-3/2)/8\big)<p_- .
+\]
+For $-2\le t\le-1$ the one-spin probability is at least $p_-$. For $0\le t\le2e$ it is at most $p_+$, using distance modulo 8. With $\Pi$ the projection onto S, the binomial tail bound gives, for $\sigma=(p_--p_+)^2/4>0$,
+\[
+ \sup_{[-2,-1]}\norm{(I-\Pi)v_t}\le e^{-\sigma r},
+ \qquad \sup_{[0,2e]}\norm{\Pi v_t}\le e^{-\sigma r}.
+\]
+The projection acts within the symmetric space since the spin count is permutation invariant. The square root converting probability to amplitude is included.
+
+\boldlead{Corollary 4.} The same Z stays at distance $1-o(1)$ from $\alpha_a(\M)$ for \emph{every} $1\le a\le2$. Both forward errors are $O(L\sqrt{\log M/M})$ for ordinary and coherent words. In particular they vanish for $L=o(\sqrt{M/\log M})$.
+
+\boldlead{Proof.} Conjugating a field by parity of S reflects its vector by $I-2\Pi$. Thus the leakage cost for any forward packet field, including after free translation, is at most $2e^{-\sigma r}$ for the parity commutator. At any negative cut the A field instead flips parity up to the same error. Use the right field of any fixed unit vector in S. The proof in Section 5 gives reverse separation uniformly.
+
+For an individual group only one direction can overlap S, with overlap at most $g^{-1/2}$ because the group supplies one copy of one $e_j$. This also holds after free translation, which preserves each group. Choose an orthonormal basis of S with all but one vector perpendicular to the group. Their parities commute with its algebra. Remove the group from the remaining vector, changing its number operator by at most $2/\sqrt g$. This bounds the parity commutator with any group contraction by $O(1/\sqrt g)$ independently of rank.
+
+\clearpage
+For Z itself, commuting past a group uses the same estimate on the group mass of each of its two fields. Against a packet the overlap for $1\le a\le2$ is at most $\cos(\pi/8)^r$ by the binomial formula and $a+t\le 2+e$. Choose $0<c<\min\{\sigma,-\log\cos(\pi/8)\}$. The remaining exponential errors are then $O(1/\sqrt g)$. The length-one proof and telescoping, including for controlled choices, give Corollary 4. \done
+
+\section{A lower bound on the cost of a whole window}
+Can the one-letter forward error in Section 6 be as small as $O(1/\sqrt M)$? We give a converse for the parity construction. This step uses the operator norm on all right inputs. The quiet-state detector test by itself would not imply it.
+
+\boldlead{Proposition 5.} Keep the structure $U(t)=T W F_t W T^*$, $F_t=e^{itP_0}$, $W Y=Y-2NYN$ with N the odd occupation of an arbitrary one-particle projection $\Pi$ in A. Let the packet $v_t$ evolve within the span of one calibrated eigenvector per group, allowing arbitrary energies and multiplicities. Let $1\le L\le M$. Require the single-group fields, X and their products of length at most L to satisfy the forward bound $\theta$ at $t=1$. Suppose
+\[
+ \operatorname{dist}(Z,\alpha_a(\M))\ge 1-\eta \qquad (1\le a\le 2).
+\]
+Write $\tau=4\norm{T-I}$, $\delta=\theta+\tau$. For sufficiently small $\eta,\delta$,
+\[
+ \frac{M\delta^2}{L}\ \ge\ c_0\log\frac1{\eta+\delta},
+                                                        \tag{2}
+\]
+where $c_0>0$ is an absolute constant. In particular for polynomially small $\eta$ and $L=1$ this forces $\delta=\Omega(\sqrt{\log M/M})$, attained by Section 6 with $\tau=O(M^{-6})$.
+
+\boldlead{Proof.} Put $N_t=e^{it d\Gamma(h)}Ne^{-it d\Gamma(h)}$, $W_t=F_t W F_t^*$, $D_t=W W_t$ and $\ell=\norm{N-N_{-1}}$. Then $W_tY=Y-2N_t Y N_{-t}$ and $\norm{D_{\pm1}-I}\le4\ell$. Since $W F_t W=D_tF_t$, the reverse distance at 1 is at most $8\ell+\tau$. Thus $\ell$ is bounded away from zero.
+
+For an allowed unitary product V write $x=V|0\rangle$ on the left Fock space, $x_1=e^{i d\Gamma(h)}x$. On $|0\rangle\langle y|$ the translated product with T omitted gives $D_1(|x_1\rangle\langle y|)$, since $D_1^*$ fixes every left-vacuum row. At $y=|0\rangle$ the outer correction is also inert. Compare both inputs to the same left representative. This gives $\norm{(D_1-I)(|x_1\rangle\langle y|)}\le2\delta$ for every unit y. Multiply by W and take $y\in\ker N$. We get
+\[
+ \norm{Nx}\,\norm{N_{-1}y}\le\delta,\qquad
+ \norm{Nx}\le b_*=\delta/\ell .
+\]
+Here $\norm{N_{-1}(I-N)}=\ell$ by the principal angles of equal-rank projections (the two cross norms coincide by the singular values of projection between the ranges).
+
+Apply this to X, giving $\norm{\Pi v_0}\le b_*$. For products of distinct calibrated group fields the vacuum output is the normalised exterior product of the corresponding modes. Its parity expectation is $\det(I-2C_S)\ge1-2b_*^2$, with $C_S$ the compression of $\Pi$ to that subset S, by the exterior inner product formula. Each diagonal entry is at most $b_*^2$.
+
+\clearpage
+\section{Extrapolating a short piece of a unitary orbit}
+For each $|S|\le L$, the trace cannot reach $1/4$. At the first prefix to do so it would be less than $1/2$, and the determinant would be at most $e^{-1/2}$, a contradiction for small $b_*$. Thus $\tr C_S\le-\frac12\log(1-2b_*^2)$. Average over L-subsets to obtain $\tr C=O(M\delta^2/L)$ for the compression C to all M calibrated A directions.
+
+Commuting the inner W past Z costs at most $2b_*$, by reflection of the A field. At the outer W, the two right parity blocks carry the free $Z_{-a}$ and its parity conjugate. Their midpoint is a left operator within $\norm{\Pi v_{-a}}$ of both. Hence $\norm{\Pi v_{-a}}\ge1-\eta-\tau-2b_*$. Let R be the spectral projection of C for eigenvalues at least $1/2$, of rank D. We have
+\[
+ D\le2\tr C,\quad \norm{Rv_0}\le\sqrt2 b_*,
+ \qquad \sup_{-2\le t\le-1}\norm{(I-R)v_t}\le u=O(\sqrt{\eta+\delta}).
+\]
+In particular $D\ge1$. The packet cannot remain this close to such a subspace for an entire interval and then leave it unless $u$ is at least exponentially large in $-D$.
+
+\boldlead{Elementary orbit estimate.} Set $A=e^{ih/D}$, $z=v_{-2}$. The projections of $z,Az,\ldots,A^Dz$ into R are linearly dependent. There is a polynomial p of degree at most D with coefficient Euclidean norm one such that $\norm{p(A)z}\le\sqrt{D+1}\,u$. Multiply by a monomial to obtain degree D. Reflect all roots outside the unit circle through that circle and take the resulting monic polynomial q. On the circle $|q|$ is a constant multiple of $|p|$ because each reflection changes the modulus by a constant. The multiple is at most $2^D$ by Parseval since the coefficient one-norm of q is at most $2^D$. Consequently $\norm{q(A)z}\le2^D\sqrt{D+1}\,u$.
+
+Divide $x^{2D}=q(x)B(x)+C_0(x)$ with $\deg C_0<D$. If $\zeta_i$ are the roots of q, the quotient coefficients are the terms through degree D of $\prod_i(1-\zeta_i t)^{-1}$ in reverse order. Their absolute sum is at most $\sum_{j=0}^D\binom{D+j-1}j=\binom{2D}D\le4^D$. Thus $\norm{C_0}_1\le1+8^D$ in coefficient norm. Apply the division to A and z and project off R. Since $A^{2D}z=v_0$,
+\[
+ 1-\sqrt2 b_*\le \norm{(I-R)v_0}
+ \le (8^D\sqrt{D+1}+1+8^D)u .
+\]
+This proves (2). For $L=1$, either $\delta\ge M^{-1/4}$ or the logarithm is of order at least $\log M$ for polynomially small $\eta$. \done
+
+The estimate depends on common parity dressing, the calibrated group fields, uniform strong separation and a single orbit. It is not a bound on arbitrary quantum simulators.
+\clearpage
+\section{Matching the forward error for longer tests}
+Write $K=\log M$. Assume the parity family of Proposition 5 with $1\le L\le (M/2)^{1/3}$, $\tau=O(M^{-6})$, $\eta=O(M^{-\gamma})$ for some fixed $\gamma>0$. Require all individual group unitaries, in particular calibrated mode occupation reflections. Keep the single outer translation convention. The error is worst-case operator distance to the left contraction ball over words and $0\le a\le e$.
+
+\boldlead{Theorem 6.} The optimal orders of this error within the specified class, along the growing sizes of Section 6, are
+\[
+ \boxed{\quad \Theta\big(\min\{L\sqrt{K/M},K\sqrt{L/M}\}\big)
+ \quad\text{and}\quad\Theta(L\sqrt{K/M})\quad}
+\]
+for ordinary products and coherent address queries respectively. The examples also achieve the commutator orders on page one. The coherent class permits an M-dimensional address and arbitrary address rotations. Keep its output. The costs are different from the vacuum commutator alone.
+
+\ssec{Extracting a one-particle trace norm}
+Use Sections 7--8, writing $Q_S=I-2N$ for parity and $P_B$ for projection onto a subset B of the M calibrated modes. We can assume $\theta<M^{-1/8}$ since the claimed scales are smaller. Hence $\ell$ is bounded below and $D=\mathrm{rank}\,R\gtrsim\log M$. For any tested unitary V commuting with free translation, the right vacuum makes the two dressings inert on the entire column. Therefore
+$\norm{D_1 V D_1^*-V}\le2\delta$ by using the same left approximant for all columns. Conjugate by W to obtain $\norm{W_1 V W_1-W V W}\le2\delta$. On a right vector in $\ker N$, the difference acts by the difference of V conjugated by $I-2N_1$ and V, tensored with the right projection $N_{-1}$ on that vector. Maximising and using free invariance gives
+\[
+ \norm{[Q_S,V]}\le 2\delta/\ell .                                      \tag{3}
+\]
+This also works with an address factor.
+
+Take $V=\Gamma(I-2P_B)$, the product of at most L occupation reflections. Here $\Gamma$ acts on exterior powers. Let $\sigma_i$ be the nonzero singular values of $\Pi P_B$. The trace estimate of Section 8 gives $\sum_i\sigma_i^2=O(\delta^2)$ for each B. The principal planes of the two projections have cosines $\sigma_i$. Indeed for each orthonormal eigenvector u of $\Pi P_B\Pi$ with eigenvalue $\sigma_i^2>0$, span u and $P_Bu$; different planes are orthogonal. The square of the product of the two one-particle reflections has eigenphase $4\arcsin\sigma_i$ modulo $2\pi$ for one orientation. Taking a wedge of one such eigenvector in each chosen plane adds the phases.
+
+\clearpage
+\section{The cost of coherent choice}
+Hence (3) implies $\sum_i\sigma_i=O(\delta)$. Otherwise a partial sum of the arcsines first reaching $1/8$ would be at most $1/8+O(\delta)$, contradicting $\norm{(Q_S V)^2-I}=O(\delta)$. Below that threshold the sine chord gives the estimate directly.
+
+Since $C\ge R/2$, we obtain $\norm{\Pi P_B}_1\ge\norm{R P_B}_1/\sqrt2$ in trace norm. If $L\le D$, some L-subset has determinant of the compression of R at least $\binom DL/\binom ML$ by the sum of principal minors. If $L\ge D$, some L-subset has determinant of $R P_B R$ on the range of R at least $\binom LD/\binom MD$ by Cauchy--Binet (each D-row minor is included with this probability). Both ratios are at least $(\max(D,L)/(eM))^{\min(D,L)}$. Apply the arithmetic--geometric mean inequality to the singular values to get
+\[
+ \delta\gtrsim\min(D,L)\sqrt{\max(D,L)/M}.
+\]
+This proves the ordinary lower bound.
+
+\boldlead{Coherent lower bound.} Choose $d_0=\Theta(\log M)$ orthonormal eigenvectors $u_i$ of C of eigenvalue $\lambda_i\ge1/2$. Form the normalised wedge x of $\Pi u_i/\sqrt{\lambda_i}$. It has definite parity and expected total occupation of the M calibrated modes at least $d_0/2$, since each vector overlaps $u_i$ by $\sqrt{\lambda_i}$. Let $D_j$ now denote occupation of the single calibrated mode $w_j$ and use Section 2's address projection $\mathcal D=\sum |j\rangle\langle j|\otimes D_j$ and iterate G. These queries commute with free translation. Put $y=s\otimes x$.
+
+On the $d_0$-particle sector $\sum D_j\le d_0 I$. In the rotation planes of Section 2, expansion at $\lambda=0$ gives
+\[
+ (G^L-I)y=2L\mathcal D y+O(L^2 d_0/M)
+\]
+in norm. Indeed the parallel coefficient is $\cos(2Lz)-1$, the transverse one is $\sin(2Lz)$, with $\sin^2 z=\lambda\le d_0/M$. Subtract $2L\lambda$ and $2L\sin z\cos z$ respectively and use $Lz=o(1)$.
+
+The norm of $\mathcal D y$ is at least $\sqrt{d_0/(2M)}$. Annihilation in $w_j$ on x removes a particle from S. Recreating in S has norm at most $\norm{\Pi w_j}=O(\delta)$ times the norm after annihilation, by Section 7. Thus all but an $O(\delta^2)$ fraction of squared norm has opposite parity. Projecting there proves $\norm{[Q_S,G^L]}\gtrsim L\sqrt{d_0/M}$. Equation (3) completes the coherent lower bound.
+
+\clearpage
+\section{Attaining both orders}
+Use the multiplicity refinement of Section 6 below. A single-letter replacement costs $O(\sqrt{K/M})$, so telescoping suffices for controlled queries. For ordinary products let $P_G$ project onto all A modes of the groups used individually in the word. On S, the compression of $P_G$ has rank at most $\min(L,r+1)$ and trace $O(LK/M)$ since each group has only one direction in the line span with squared projection $O(K/M)$. For its eigenvalues $\mu_i$,
+\[
+ \sum_i\sqrt{\mu_i}\lesssim \min(L\sqrt{K/M},K\sqrt{L/M})=:B_L .
+\]
+Take an orthonormal eigenbasis $u_i$ inside S, discard their $P_G$ components and divide by $\sqrt{1-\mu_i}$. The resulting vectors are orthonormal and each moves by at most $\sqrt{2\mu_i}$. Parity changes by $O(B_L)$ by telescoping its number reflections. The replacement parity commutes exactly with the individual group letters.
+
+The projection of any packet at offsets in $[0,2e]$ onto the replacement subspace is at most
+\[
+ (1-\max\mu_i)^{-1/2}
+ \left(\norm{\Pi v_t}+\norm{\Pi P_G}\,\norm{P_G v_t}\right)
+ = O(M^{-6}+L\sqrt K/M).
+\]
+This follows by expanding in the modified basis and using the group mass bound below. It applies before and after free translation. Telescoping the remaining packet letters costs $O(LM^{-6}+L^2\sqrt K/M)=O(B_L)$ in the stated range. Moving both signs past the word as in Section 5 gives the forward estimate. Restoring T costs $O(M^{-6})$. \done
+
+
+\ssec{A refinement with unequal multiplicities}
+In the spin construction let $p_j=2^{-r}\binom rj$. Redistribute the $M=(r+1)g$ groups so that each energy has at least $\lfloor g/2\rfloor+\lfloor M p_j/2\rfloor$ copies. These lower bounds sum to at most M. Thus each group has packet mass at most $2/M$ while the argument of Section 6 still gives $O(L/\sqrt g)$ for forward inclusion. Take c small enough that $e^{-\sigma r}\le M^{-6}$. With parity $Q_S=I-2N$, the backwards observable differs from left $Z_{-a}$ times right $Q_S$ by $O(M^{-6})$ uniformly. In its commutator with a left word the right parity factors out. Truncate the two packet vectors of $Z_{-a}$ on the touched groups as in Section 4. This recovers the sharp commutator orders of Section 1 throughout the window, with the same range of L. The detectors still see one A excitation up to the rotation error. The companion Fourier construction uses a different window. The forward error is a separate quantity.
+
+\clearpage
+\section{Physical scope and open questions}
+\ssec{What the hardware would have to supply}
+The first construction uses $d=2Mn=O(m^3)$ spin modes per side. The translation norm is $2\tr h=O(m^4)$ and $\log\kappa(\rho)=2\pi d(\lambda+\pi(n-1)/2)=\Theta(m^5)$. For the balanced allocation of Section 6, $r=\Theta(\log M)$, $n=\Theta(rM)$, $d=\Theta(rM^2)$, $\norm P=\Theta(r^2 M^2)$ and $\log\kappa=\Theta(r^2 M^3)$. A source specified by exact log weights is a strong assumption. Small trace error alone cannot certify a modular action on rare sectors [4]. The two-reflection detector can use M unary address bits, $O(n)$ reusable scratch and $O(Mn)$ bounded gates per query before routing. Compute each group OR, apply a controlled sign and uncompute. Giving users the private gate array would invalidate the access model.
+
+All comparisons are finite-dimensional and can be compiled with finite resources. For example two-level elimination on b qubits needs $O(b^3 4^b)$ elementary gates with linear scratch by Gray paths and reversible controls. A path of R cells costs $O(R)$ swaps per gate. With $\hbar=1$ a local unitary has a logarithm of norm at most $\pi$ and can be pulsed for $\pi/J_0$ at norm $J_0$. This charges an external drive. The number of physical pulses for a translation depends on the size and precision, whereas a is a group parameter. The circuit does not give a microscopic bounded-strength translation in fixed time. Independent tests consume new preparations. Leakage and missed outcomes must count against the comparison.
+
+\ssec{What can be falsified}
+At a fixed cut the random-word and coherent tests of Section 2 apply even when the projections do not commute. A measured commutator below their floors, after statistical and systematic allowances, challenges the spectral weight, quiet reference, shared unitary or control calibration. In contrast, Theorem 6 uses operator norm and the same approximant on every right input. A successful test on one prepared vector does not verify that premise. The companion notes give a finite-net protocol, an alternative orbit proof by Cayley--Hamilton and a second construction based on Fourier bins.
+
+\ssec{Relation to earlier work}
+Exact half-sided modular theory [6] assumes an actual inclusion. Spectral obstructions to an exact time-band commutant [7,8] and full-algebra averages [9] address stronger or different tests. Our claim concerns the simultaneous finite construction and bounds under the stated access restrictions. It does not identify a relativistic metric. No priority or external validation is asserted.
+
+{\footnotesize
+[1] Boyer et al., Lemma 2, \arx{quant-ph/9605034}. \quad
+[2] Szegedy, Theorem 1, \arx{quant-ph/0401053}.\\
+{}[3] Somma and Boixo, Theorem 1, \arx{1110.2494}. \quad
+[4] \href{https://github.com/andrew-scorchsoft/physics/tree/979cccb4e02699a12adf40c403430957ecd0639a/explorations/finite-modular-dilation}{Foundations 14, finite clock proof}.\\
+{}[5] Nachtergaele, Sims and Young, Proposition 2.1, \arx{1705.08553}. \quad
+[6] Araki and Zsid\'o, Theorem 2.1, \arx{math/0412061}.\\
+{}[7] Gesteau and Liu, \arx{2408.12642}. \quad [8] Saraidaris and Shaposhnik, \arx{2510.20902}. \quad
+[9] Zanardi, \arx{2312.14019}.\par}
+
+\take{Beyond parity couplings, can a different interaction reduce the cost of forward inclusion over a whole window? Can local dynamics enforce the required access restrictions while the same modes carry physical signals?}
+\end{document}

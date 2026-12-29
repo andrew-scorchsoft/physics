@@ -898,6 +898,53 @@ Can a finite pattern of causal relations detect failure of local conformal flatn
   - OpenAI Codex: literature searches, proofs, independent constructions, code, numerical checks, manuscript, figure and final readings
 - **Checks so far:** Separate readers checked the five-anchor proof and the one-sided construction. A fresh reader checked all eight sources and reread the revised paper. The original derivative failure and corrected numerical checks are reproducible. See explorations/histories-select-geometry/PAPER-CHECK.md. No external specialist review.
 
+<a id="f13"></a>
+## F13 · Upper tails for ball packings and coverings in regular graphs
+
+🟢 Current · 2026-12-29 · [PDF](explorations/joint-witness-cones/packing-witnesses.pdf) · [Source and files](explorations/joint-witness-cones)
+
+If errors can spread, how rare is a network that still guarantees many effective witnesses?
+
+**Verdict:** The same sharp logarithmic cost applies to packing, fractional packing and covering. Under the packing conditions, a calculable fraction of shorter neighbourhoods approach intervals. This is conditional geometry.
+
+- **Builds on:** [F08](PAPERS.md#f08)
+- **Results:** [R537](RESULTS.md#r537), [R538](RESULTS.md#r538), [R539](RESULTS.md#r539)
+- **What it leaves open:** Can local feedback using the addresses of failed witnesses select those graphs (D232)? Can the propagation test certify every potential source of shared noise?
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: literature, derivations, independent calculations and proof attacks, paper, diagram, code and final checks. Andrew Ward directed the synthesis.
+- **Checks so far:** Independent counts, a weighted tree argument, a separate short-ball derivation, blind finite tests and a final paper referee. See paper_review.md. No specialist review.
+
+<a id="f14"></a>
+## F14 · The finite cost of modular dilation
+
+🟢 Current · 2026-12-29 · [PDF](explorations/finite-modular-dilation/finite-modular-dilation.pdf) · [Source and files](explorations/finite-modular-dilation)
+
+How large must a quantum device be to make a boost rescale translations on one calibrated probe?
+
+**Verdict:** The finest resolution costs memory across the entire boost interval. With reflection, an invariant vector, near inclusion and one easily prepared probe, the minimum translation cap approaches twice the final target. Almost equal algebras attain the rate without giving a spacetime interval.
+
+- **Results:** [R546](RESULTS.md#r546), [R547](RESULTS.md#r547), [R548](RESULTS.md#r548), [R549](RESULTS.md#r549)
+- **What it leaves open:** Can local interactions preserve a visible interval on accessible states (D231)? What if the probe has a finite width or the algebra error is much larger than the phase error (D233)?
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: source searches, independent mathematical derivations, construction, hostile proof reviews, two blind numerical implementations, manuscript, figure and final reading. Andrew Ward asked the inverse question and directed the programme.
+- **Checks so far:** Independent clock solution and check of corrected constants. Separate readers examined standard form, the cap, removal of the cap, full manuscript, references and revised text. See explorations/finite-modular-dilation/RESTART.md. No external specialist review.
+
+<a id="f15"></a>
+## F15 · How access limits a finite interval
+
+🟢 Current · 2026-12-29 · [PDF](explorations/joint-network-limit/finite-interval-access.pdf) · [Source and files](explorations/joint-network-limit)
+
+How well can a finite modular simulator preserve the operations of one laboratory while leaving an observable outside the translated laboratory throughout a time window?
+
+**Verdict:** For a shared parity coupling we match the optimal forward errors for both ordinary words and coherent detector choices. The latter expose larger errors for long tests. A separate local obstruction excludes the fixed-strength, fixed-support limit.
+
+- **Builds on:** [F14](PAPERS.md#f14)
+- **Results:** [R564](RESULTS.md#r564), [R565](RESULTS.md#r565), [R566](RESULTS.md#r566)
+- **What it leaves open:** Can a physical controller enforce the word restrictions while the same modes actually propagate? Can another coupling avoid the logarithmic cost of sustaining the interval (D236)?
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: literature comparisons, proof and counterexample attempts, finite constructions, independent orbit and detector arguments, adversarial reviews, calculations and manuscript. Andrew Ward posed and steered the shared-system question.
+- **Checks so far:** Separate AI readers checked commutation, parity, spectral multiplicity, rank, the two lower bounds and the revised manuscript. Two independent synthetic replays include a failed numerical threshold. No external specialist review.
+
 <a id="f12"></a>
 ## F12 · One bit after many path records
 
