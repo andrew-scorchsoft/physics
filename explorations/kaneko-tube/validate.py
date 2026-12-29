@@ -68,6 +68,13 @@ if __name__=='__main__':
     for seed,eps,nk in [(1201,.03,8),(1202,.1,31),(1203,.05,26)]:
         p = sim.points(nk,eps,seed)
         x = sim.solve(so,p,eps,4)
+        # Remove all links at fixed positions. Beyond each prescribed layer
+        # this evolution and the propagated point must be identically zero.
+        isolated = sim.solve(so,p,0.,2)
+        expected = np.zeros_like(x)
+        for col,cut in enumerate((1,.7)):
+            expected[p[:,0]<cut,:,:,col] = 1.
+        np.testing.assert_array_equal(isolated,expected)
         y = reference(p,eps)
         print('inverse',len(p),abs(x-y).max())
         np.testing.assert_allclose(x,y,rtol=2e-8,atol=2e-8)
