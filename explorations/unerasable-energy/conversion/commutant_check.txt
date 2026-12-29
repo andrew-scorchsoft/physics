@@ -1,0 +1,18 @@
+== Theorem 1: commutant dimension, null space against sum of squared multiplicities
+ shells (2, 2) full set: 2 expected 2
+ shells (1, 2, 3) full set: 3 expected 3
+ shells (3, 3, 1) full set: 3 expected 3
+ shells (1, 1, 1) full set: 3 expected 3
+ locked (same U on two equal shells): 4 expected 4 (off-diagonal intertwiners)
+ missing one kind (block 1+1 in second shell): 3 expected 3 > 2 shells
+== Two kinds of response with an environment: null space of [U x 1, X]=0
+ dim 8 expected shells*dE^2 = 8
+== Robust bound: ||X-T(X)|| <= sup||[U,X]||; state spread <= sup, sharp
+ largest ratio distance/sampled sup: 0.622 (must be <=1)
+ sharp case spread 1.0 sup 1.0
+== Theorem 4: no first-order splitting <=> A = f(H)+i[H,D]
+  b=0.01 splitting/b: allowed form 3.99e-02, generic 2.824
+  b=0.001 splitting/b: allowed form 4.03e-03, generic 2.849
+  b=0.0001 splitting/b: allowed form 4.03e-04, generic 2.851
+  degenerate perturbation theory for generic: 2.852
+  reconstruction error 9.813077866773595e-18 D hermitian 0.0
