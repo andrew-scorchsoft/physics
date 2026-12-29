@@ -897,3 +897,20 @@ Can a finite pattern of causal relations detect failure of local conformal flatn
 - **AI used:** OpenAI Codex
   - OpenAI Codex: literature searches, proofs, independent constructions, code, numerical checks, manuscript, figure and final readings
 - **Checks so far:** Separate readers checked the five-anchor proof and the one-sided construction. A fresh reader checked all eight sources and reread the revised paper. The original derivative failure and corrected numerical checks are reproducible. See explorations/histories-select-geometry/PAPER-CHECK.md. No external specialist review.
+
+<a id="f13"></a>
+## F13 · Upper tails for ball packings and coverings in regular graphs
+
+🟢 Current · 2026-12-29 · [PDF](explorations/joint-witness-cones/packing-witnesses.pdf) · [Source and files](explorations/joint-witness-cones)
+
+If errors can spread, how rare is a network that still guarantees many effective witnesses?
+
+**Verdict:** The same sharp logarithmic cost applies to packing, fractional packing and covering. Under the packing conditions, a calculable fraction of shorter neighbourhoods approach intervals. This is conditional geometry.
+
+- **Builds on:** [F08](PAPERS.md#f08)
+- **Results:** [R537](RESULTS.md#r537), [R538](RESULTS.md#r538), [R539](RESULTS.md#r539)
+- **What it leaves open:** Can local feedback using the addresses of failed witnesses select those graphs (D232)? Can the propagation test certify every potential source of shared noise?
+- **Questions it raised:** [D232](DIRECTIONS.md#d232)
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: literature, derivations, independent calculations and proof attacks, paper, diagram, code and final checks. Andrew Ward directed the synthesis.
+- **Checks so far:** Independent counts, a weighted tree argument, a separate short-ball derivation, blind finite tests and a final paper referee. See paper_review.md. No specialist review.
