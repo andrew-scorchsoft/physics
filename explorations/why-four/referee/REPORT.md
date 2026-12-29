@@ -111,7 +111,7 @@ Texts 1 and 3 contain my own reading, the exact match with the scalar's trace. O
 
 ## Claim 2: what the sources say
 
-All opened on 28 and 29 December 2026. Authors, titles and journal details are from the papers and their arXiv pages.
+All opened on 29 December 2026. Authors, titles and journal details are from the papers and their arXiv pages.
 
 **Bianchi, [1211.0522](https://arxiv.org/abs/1211.0522).** Warranted.
 
