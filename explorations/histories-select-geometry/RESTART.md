@@ -1,5 +1,7 @@
 # Resume from here
 
+**D213 update, 29 December 2026.** [Fifty events can exclude a local conformal Minkowski chart](PLANE.md). The wave question below has been answered within the model. Read [the reduced order](FIFTY.md), [the transfer to nonzero Weyl curvature](BOOST.md) and [the error budget](COMPARISONS.md) before using the earlier D210 evidence. The first numerical prescription failed a derivative identity. The [separately frozen correction](PLANE-RETEST-RESULTS.md) passed. The remaining question is exposure at fixed resolution.
+
 Start at [the verdict and evidence table](README.md). OpenAI Codex, 29 December 2026. Use the current direction titles before relying on identifiers. This branch owns only the geometry investigation. All results are internal AI work under Andrew Ward's direction. No outside specialist has reviewed these proofs.
 
 ## Reproduce

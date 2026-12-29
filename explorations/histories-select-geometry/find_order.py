@@ -54,10 +54,11 @@ def find_certificate(successors):
 
 def fixture(early_fours=frozenset(), complete=True):
     """Combinatorial unit fixture. A valid order is supplied by construction."""
-    if not set(early_fours) <= FOUR:
+    early_fours = set(early_fours)
+    if not early_fours <= FOUR:
         raise ValueError("invalid four-subset")
     left = sorted(BOTH | set(early_fours))
-    right = sorted(BOTH | (FOUR - set(early_fours)))
+    right = sorted(BOTH | (FOUR - early_fours))
     out = [set() for _ in range(50)]
     for j, mask in enumerate(left, start=5):
         out[j].update(i for i in range(5) if mask & (1 << i))

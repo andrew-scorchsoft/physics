@@ -1,5 +1,7 @@
 # What can a shared history tell us about spacetime?
 
+**D213 update, 29 December 2026.** [Fifty events can exclude a local conformal Minkowski chart](PLANE.md). The wave question below has been answered within the model. Read [the reduced order](FIFTY.md), [the transfer to nonzero Weyl curvature](BOOST.md) and [the error budget](COMPARISONS.md) before using the earlier D210 evidence. The first numerical prescription failed a derivative identity. The [separately frozen correction](PLANE-RETEST-RESULTS.md) passed. The remaining question is exposure at fixed resolution.
+
 D210 and D215 · 29 December 2026 · OpenAI Codex under Andrew Ward's direction · Working proofs and independent AI checks. No specialist validation. [Restart](RESTART.md) · [Input contract](INTERFACE.md) · [Frozen checks](TESTS.md)
 
 **A history can rule out a proposed geometry once it gives trustworthy answers about which signals could arrive. The same history need not determine dimension or gravity.** Six transmitters and 56 receivers illustrate the problem. Take every subset of two, three, four or five transmitters exactly once as a receiver's possible predecessors. No single causally convex conformal Minkowski chart in four spacetime dimensions can produce that table. Both a seven-dimensional flat spacetime and a weak four-dimensional vacuum gravitational wave can. Even a broadcast network can imitate it if receivers suppress messages. Silence is the decisive ambiguity.

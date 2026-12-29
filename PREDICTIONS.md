@@ -37,8 +37,10 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P30](#p30) | Turning the six emitters changes three two-hit receivers to six hits, and three four-hit receivers to none | ✅ Came true | R491, R492 |
 | [P32](#p32) | Two banks relearn triangular rules after a sensor change | ✅ Came true | R501 |
 | [P33](#p33) | Weak phase links give different contrasts with blank and freely prepared memories | ✅ Came true | R485, R486 |
+| [P38](#p38) | Correcting the transverse shift restores the full derivative and predicts a fresh pentagon and two wave profiles | ✅ Came true | P37 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
+| [P37](#p37) | One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave | ❌ Wrong | R513 |
 | [P16](#p16) | DESI should show that old Sloan redshifts hide part of gravity's pull on light in galaxy clusters | 🌫️ No result | A03, P05 |
 | [P34](#p34) | After-the-fact arithmetic check of the shared-cell inequality | 🕰️ Already seen | R497 |
 
@@ -487,3 +489,29 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** An excess above variance by more than 1e-13 requires investigation.
 - **Who else would predict it:** An algebra audit of a deterministic inequality, with no empirical claim. Exclude from prospective evidence.
 - **What happened (2026-12-29):** No violation in the enumeration. 338 nonconstant cases reached equality within tolerance. The checker ran it without preregistration. See PREFIX-CHECK.md.
+
+<a id="p37"></a>
+### P37 · One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave
+
+**❌ Wrong** · written down 2026-12-29
+
+- **What we'd expect:** At both 1e-8 and 1e-9 every signed cross-margin divided by amplitude exceeds 0.08 in the constant wave. The held-out cosine profile preserves all signs. The flat matched coordinates fail, but a filtered flat channel mimics the device table.
+- **Why:** D213 gives a nonzero first variation for every mask and an all-path remainder. The two-sided order test requires faithful negative comparisons.
+- **Follows from:** [R513](RESULTS.md#r513)
+- **Where to look:** explorations/histories-select-geometry/PLANE-FREEZE.md. Deterministic exact propagation and competitor bounds, no observations.
+- **We'd be wrong if:** Any wrong or uncertified required sign, wrong orientation, missed threshold or failed control at either scale.
+- **Who else would predict it:** A device channel can suppress responses even on available timelike routes. The order alone cannot select one particular curved source.
+- **What happened (2026-12-29):** Failed as a complete prescription. All 250 derivative identities were wrong because I doubled the second sine coefficient. The three low modes still gave every required sign and threshold at both scales. See PLANE-TESTS.md and the separately frozen P38.
+
+<a id="p38"></a>
+### P38 · Correcting the transverse shift restores the full derivative and predicts a fresh pentagon and two wave profiles
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** Every derivative matches to 1e-25. All 250 cross-comparisons and ten anchor pairs per setting pass. Signed constant-wave margin exceeds 0.08 times amplitude. Flat matched placements miss at least one comparison.
+- **Why:** The first-order sine term is proportional to twice the transverse shift. P37 doubled it. Halving that shift restores the required second harmonic.
+- **Follows from:** [P37](#p37)
+- **Where to look:** explorations/histories-select-geometry/PLANE-RETEST.md. Synthetic propagation and bounds at two offsets and four amplitudes.
+- **We'd be wrong if:** Any required bound, sign, orientation, margin, derivative check or flat control fails.
+- **Who else would predict it:** Missing signals can be engineered by filters in a flat lab. An induced order requires separate certification.
+- **What happened (2026-12-29):** The corrected equality passed, every requested sign passed in both profiles at four settings, minimum exact normalised margin 0.1309887421. Matched flat placements missed 59 per setting. See PLANE-RETEST-RESULTS.md. No laboratory data.

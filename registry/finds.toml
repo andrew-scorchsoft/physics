@@ -3707,3 +3707,27 @@ notes = "explorations/requirements-for-complexity/SHARING.md"
 [[skip]]
 result = "R501"
 why = "The gate dilation and loss of access to discarded information are standard. The example identifies how little the learner test can certify."
+
+[[find]]
+id = "N249"
+title = "A strict 50-event order distinguishes local conformal flatness in four dimensions"
+size = "useful"
+results = ["R513","R514","R515"]
+use = "Causal-set and Lorentzian geometry researchers can test failure of conformal flatness using open sets of events under independent losses. The one-sided version fits the earlier six-anchor interface."
+closest = "Nenashev and Baranovskii, 2302.12209, Theorems 1–2 use exact null incidence. Meyer counts flat profiles. D210 used a wave tailored to the order."
+ours = "We found no earlier example of one fixed strict induced order forbidden in a flat chart yet present near every nonzero Weyl point. There are two constructions and geometry-dependent bounds on sufficient exposure."
+search = "full"
+searched = "29 December 2026. PLANE-PRIOR and WEYL-PRIOR include primary papers, recent preprints, adjacent terminology and repository searches. Indexing is incomplete."
+paper = "worth writing"
+paper_note = "Combine the five-anchor proof with the independent one-sided proof. Obtain a specialist check of the local quantifiers, full induced order and comparison with exact null incidence."
+notes = "explorations/histories-select-geometry/PLANE.md"
+
+[[skip]]
+result = "R517"
+why = "Deterministic controls for the analytic construction. The separate failed prescription is retained at R516 and P37."
+
+[[write]]
+title = "A finite strict-order criterion for local conformal flatness"
+finds = ["N249"]
+why = "A single forbidden order in dimension four has positive-volume realisations near every nonzero Weyl point without requiring an exact null pair."
+needs = "External mathematical review and a fresh priority check on both flat exclusions and local transfer. State chart and comparison assumptions alongside the theorem."
