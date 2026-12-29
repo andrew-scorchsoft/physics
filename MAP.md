@@ -71,6 +71,7 @@ flowchart TD
     F08["F08<br/>Record survival"]
     F09["F09<br/>Incomplete causal orders"]
     F10["F10<br/>Shared storage and decoding"]
+    F11["F11<br/>Local conformal flatness from 50 events"]
   end
   ORIGINAL["2024 experiment"]
   ORIGINAL --> DS09

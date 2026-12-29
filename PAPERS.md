@@ -881,3 +881,19 @@ With arbitrary joint encoding, how many noisy cells must be able to affect each 
 - **AI used:** OpenAI Codex
   - OpenAI Codex: searches, derivations, independent calculations, proof checks, text, figure and final reading
 - **Checks so far:** Converse derived by separate arguments. Protected-information extension checked independently. Fresh reader checked the revised six-page paper and references. See explorations/requirements-for-complexity/PAPER-CHECK.md. No outside specialist review.
+
+<a id="f11"></a>
+## F11 · A finite order criterion for local conformal flatness in four dimensions
+
+🟢 Current · 2026-12-29 · [PDF](explorations/histories-select-geometry/weyl-order.pdf) · [Source and files](explorations/histories-select-geometry)
+
+Can a finite pattern of causal relations detect failure of local conformal flatness without any exact lightlike coincidences?
+
+**Verdict:** Yes. In smooth, time-oriented, strongly causal four-dimensional spacetime, a point has a conformally flat neighbourhood exactly when some neighbourhood excludes a fixed 50-event order. A finite sample can miss the pattern.
+
+- **Results:** [R513](RESULTS.md#r513), [R514](RESULTS.md#r514), [R515](RESULTS.md#r515)
+- **What it leaves open:** Can fewer events suffice? How many retained events give 95% detection in a weak plane wave (D222)? How could a detector certify a negative comparison?
+- **Questions it raised:** [D222](DIRECTIONS.md#d222)
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: literature searches, proofs, independent constructions, code, numerical checks, manuscript, figure and final readings
+- **Checks so far:** Separate readers checked the five-anchor proof and the one-sided construction. A fresh reader checked all eight sources and reread the revised paper. The original derivative failure and corrected numerical checks are reproducible. See explorations/histories-select-geometry/PAPER-CHECK.md. No external specialist review.
