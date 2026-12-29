@@ -3324,7 +3324,7 @@ notes = "explorations/records-select-locality/README.md"
 [[direction]]
 id = "D218"
 title = "How can a reset be certified without assuming the neighbourhood it is meant to reveal?"
-status = "next"
+status = "active"
 question = "In a recorder with bounded interaction strength, unknown sparse pair phases and a trusted independent reference, what spectator coverage and precision suffice to certify that a real reset is close enough to an operation on just one cell to infer an influence gap?"
 why = "An apparent link can be a disturbance from the switch used to probe it. This determines whether the two-call experiment is usable on physical devices."
 first = "Give the verifier independent reference contacts on a chosen subset for each setting. Withhold coherent multi-bit challenges. Bound the remaining half diamond error or construct a pair of indistinguishable recorder and reset combinations that spoils the inferred gap."
@@ -3334,3 +3334,17 @@ spark = "A conjugated reset looks perfect on every basis input, yet the suppleme
 closest = "Sarovar et al. 1908.09855 detect classes of crosstalk and Lin et al. 1910.07511 use an uncorrelated input to address preparation and measurement ambiguity. The promise and target here are different."
 searched = "29 December 2026. Focused screen for reset and spectator crosstalk, independent preparation calibration, hidden qubit tomography and phase-gauge identification. See PRIOR-FINAL.md and RESTART.md. Needs a fresh search before investing."
 notes = "explorations/records-select-locality/RESET.md"
+
+[[direction]]
+id = "D219"
+title = "When can bringing records back into reach restore an interference test?"
+status = "active"
+question = "What can an observer test about an earlier superposition when some records cannot reach the observer before a deadline and the phase question may be chosen after a communication bottleneck?"
+why = "A reading that appears to settle the past may make a correlation accessible without changing past statistics. Experiments distinguishing these possibilities need to specify what the return path carries."
+first = "Match the ordinary record statistics and causal contacts. Compare what can be recovered before and after a late choice, and which calibration failures could mimic decoherence."
+kill = "A trace norm with unrestricted joint access or the existing single-parity example already implies the answer, or the proposed difference relies on discarding outcomes."
+from = ["R485","R486","D194","D218"]
+spark = "Andrew asked whether a temporarily inaccessible quantum history becomes definite at the moment it can be observed. A reset can appear to reunite histories while silently rotating the reference."
+closest = "Ormrod et al. 2605.07090 §9 ask about approximate causal decoherence. Miatto et al. 1502.07030 address visibility with partial access. Test finite communication and the observer's choice of later question."
+searched = "29 December 2026. Initial survey of causal decoherence and partial environment access. Separate primary-source searches in progress."
+notes = "explorations/record-access-and-interference/PLAN.md"
