@@ -4215,6 +4215,7 @@ weak = "One pair of masses and one period. At four times the density it still gr
 
 [[result]]
 id = "R497"
+paper = "F10"
 exploration = "explorations/requirements-for-complexity/SHARING-CHECK.md"
 status = "proved"
 checked = "again"

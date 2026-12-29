@@ -3561,8 +3561,8 @@ closest = "Lu, He and Tang (2612.37062) give a logarithmic degree requirement. T
 ours = "We found no earlier example of the matching lower trade-off across arbitrary overlapping supports, the second term with unrestricted space or the growing error allowance with a conditional noise floor."
 search = "full"
 searched = "29 December 2026. PRIOR.md, STORAGE-SOURCES.md and FINAL-SEARCH.md in explorations/requirements-for-complexity. Recent preprints can be poorly indexed."
-paper = "maybe"
-paper_note = "Independent review supports a focused coding theory note on R497."
+paper = "F10"
+paper_note = "F10 treats R497. The second term and conditional extension are separate research notes."
 notes = "explorations/requirements-for-complexity/SHARING.md"
 
 [[skip]]

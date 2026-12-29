@@ -1,4 +1,4 @@
-"""Exact channel enumeration for P33. Run with python test_frozen.py [--exact]."""
+"""Exact channel enumeration for P29. Run with python test_frozen.py [--exact]."""
 
 import argparse
 from fractions import Fraction as Q

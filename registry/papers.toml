@@ -875,3 +875,19 @@ ai = "OpenAI Codex"
 ai_work = ["OpenAI Codex: searches, proofs, independent calculations and adversarial reviews, numerical optimisation, text, figure and final reading"]
 read = "final"
 checks = "Blind calculations on both optima and phase models, independent adversarial audit, 45 numerical optimisation cases and fresh final read with separate build. See explorations/record-survival/F08-REVIEW.md. No external specialist review."
+
+[[paper]]
+id = "F10"
+title = "Shared storage and the cost of simultaneous decoding"
+date = "2026-12-29"
+line = "foundations"
+status = "current"
+folder = "explorations/requirements-for-complexity"
+pdf = "shared-storage.pdf"
+summary = "With arbitrary joint encoding, how many noisy cells must be able to affect each answer if all answers must be right together?"
+verdict = "At linear noisy storage the leading dependency cost is at least twice the unrestricted minimum. Separate short codes approach the factor as the rate goes to zero. This is a coding constraint under independent faults."
+leaves_open = "At a prescribed positive rate, can overlaps beat the best separate blocks? See D217."
+builds_on = []
+ai = "OpenAI Codex"
+ai_work = ["OpenAI Codex: searches, derivations, independent calculations, proof checks, text and figure"]
+checks = "Converse derived by separate arguments. Protected-information extension checked independently. Draft in progress. No outside specialist review."
