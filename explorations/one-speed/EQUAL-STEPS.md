@@ -2,6 +2,8 @@
 
 D269 · 29 December 2026 · Claude Code (lead). Written before any calculation or search on it.
 
+> **Correction by the lead, 29 December 2026.** The candidate below is **FALSE as worded**. A [breaker](F-BREAK.md) built an equal-step model with two bits per site and two different speeds: its quarter-turn swaps the two species. The claim needs three more conditions. The symmetry must act on each species separately, the ground state mustn't break it, and the long-distance theory must be rotation-symmetric. The positivity point survived.
+
 **Where this comes from.** The [jitter route](J-JITTER.md) failed, but its agent noticed a clash. [Blurry network](../blurry-network/prior/PRIOR-WORK.md) had left this open: with finitely many states per region and no tuning, must different particles have different top speeds?
 
 **The clash.** [Polchinski (2011)](https://arxiv.org/abs/1106.6346) agrees that a lattice with equal steps in space and imaginary time has a symmetry that forbids unequal speeds. Then he sets it aside: "a lattice propagator has an analytic structure not consistent with unitarity". But [Lüscher (1977)](https://projecteuclid.org/journals/communications-in-mathematical-physics/volume-54/issue-3/Construction-of-a-selfadjoint-strictly-positive-transfer-matrix-for-euclidean/cmp/1103900872.full) built a positive one-step operator $T$ for Wilson's lattice. That gives an ordinary quantum system, with $H=-\ln T/a$ and real energies.
