@@ -2,6 +2,16 @@
 
 29 December 2026 · Claude · line 1b of [ROUND2](../ROUND2.md) · checks in [`reference.py`](reference.py) (about 15 seconds) · no second reader has checked the proofs, and no specialist has read them.
 
+
+> **Corrections, 29 December 2026.** [A separate referee](REVIEW6.md) redid Theorems A and B and tested them with separate code. They stand with these changes. Exact wording is in the review.
+> * **R** counts charge values in each member of a mixture, with a free public label saying which member it is. As worded below, R contradicts Theorem B(ii). Slot labels must be chosen without seeing the draw.
+> * **δ ≥ 1/R needs an audit that conserves the charge too.** If a matching phase standard arrives before the audit it is FALSE: with R = 2 and M = 128 there is a test with G = 0.992 at error 0.189.
+> * **φ₁ is wrong as printed.** Set φ₁ = 0, so that R = 1 gives G ≤ D_rec.
+> * The two keepers' phases must turn in opposite directions. Turning the same way gives no gap.
+> * **FALSE:** "behaves like a record of length min(R, M)". At M = R = 2, G stops at ½.
+> * One earlier packet with a known setting unlocks the test only while that packet is unread.
+> * "1.6 to 1.8 times" should be 1.5 to 1.7, and the constant for charge variance improves from 1/122 to 1/68.
+
 ## Verdict
 
 **The kill condition does not hit for long packets. It very nearly hits at $M=2$.**
