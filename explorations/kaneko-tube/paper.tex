@@ -1,0 +1,118 @@
+\def\running{From a prescribed layer to a signed signal}
+\input{../common-modes/style}
+\usepackage{graphicx}
+\newcommand{\E}{\mathbb E}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\src}[2]{\href{https://github.com/andrew-scorchsoft/physics/blob/83bc5305f49870fe3f212241e2d9261dcbf45185/explorations/kaneko-tube/#1.md}{#2}}
+\begin{document}
+\heading{From a prescribed layer to a signed signal}{Early damping, delayed return and the effect of volume lookup}
+\lead{Abstract}Can a field that initially falls on a random causal set recover even when a signed median suppresses the growing response? We study the specific clamped experiment in Kaneko's Open Problem 4. An interval calculation certifies an early fall for both coefficient lists in the small-noise limit. Conditional on the point estimates in Gravity 13 version 11, the signed signal eventually exceeds any fixed multiple of its initial measured level with high probability in successive limits. We bound how early a fixed amplitude can return and test a separate prediction for the element RMS. We also isolate a growing mode introduced by the numerical volume table. Kaneko varies the noise at fixed size. A turn in time at fixed noise is a different question. The finite-noise threshold remains unresolved.
+
+\section{Which signal is falling?}
+In four-dimensional flat spacetime take the open diamond from zero to $(T,0)$, in units of the nonlocality length $\ell_k$ with light speed one. Its volume is $n_k=\pi T^4/24$. Sample a Poisson process of density $1/\eps$. There is no extra point at either tip. Set the field to one at sampled times $t<1$ and evolve by summing weighted earlier values in strict timelike order. For the two exact lists in Kaneko \S6 write
+\[
+ F_0=3\sum_j a_j H_j,\quad b_j=a_j/F_0,\quad
+ W(n)=\eps\,\E b_{\mathrm{Bin}(n,\eps)},\quad
+ f(V)= e^{-V}\sum_j b_j V^j/j! .
+\]
+Here $H_j$ is harmonic, absent coefficients vanish, $n$ counts the entire open interval and $V=\pi\tau^4/24$ for proper separation $\tau$. The six and eight entries correspond to Kaneko's highest indices 5 and 7. Their $F_0$ are $79403/80000$ and $2148991/1792000$. The analytic volume control uses $\eps f(V)$ instead of $W(n)$.
+
+Use the tube $R<0.4\min(t,T-t)+0.3$ within the diamond. In each full 0.2 grid bin from zero take the signed median in each cloud with at least two events, averaging the two central values for even size. Average those medians and take the RMS over available bins with centres in a window of width 1.25. Call this $K_j$ for window $j$, with left edge $2.5+1.25(j-1)<T-1.7$ included and right edge excluded. Undefined windows count as zero in probability statements. We regress log amplitude on window centre by unweighted least squares with an intercept. Slopes have units $1/\ell_k$. A cloud is one independent sprinkling. The field amplitude has the arbitrary normalisation of the prescribed layer.
+\take{Three distinct questions arise. Does the first measured signal fall? Can a later signal regain a fixed level? When does a short local fit turn positive? We obtain statements about the first two and finite experiments on the third.}
+\newpage
+\section{An early fall verified by intervals}
+Order the vertices by time and use $W$ also for the strictly lower triangular matrix. For layer indices $B$, later indices $D$ and point inverse $F=(I-W)^{-1}$, block substitution gives
+\[
+ \phi_D=F_{DB}(I-W_{BB})\mathbf 1=(I-W_{DD})^{-1}W_{DB}\mathbf 1.
+\]
+The modification of initial rows is familiar from Dable-Heath et al. [2]. The residual here lets us use the original point inverse. For two ordered layer events the emissions are $1,1-W_{21}$. The second subtracts a path already counted by the first. Both the residual and the point columns depend on the same cloud.
+
+\lead{Fixed-duration limit}Let $m$ be the mean at an inserted event. It equals one on the layer and $f*m$ after it, with $f$ understood as a future-cone kernel. This follows by conditioning on the last predecessor and thinning the count on its open outgoing edge. On every fixed diamond the variance equals a positive series $\sum_{n\ge1}\eps^n v_n(x)$, with coefficients independent of $\eps$. To see this, vary the intensity to $q(y)/\eps$. The mean equation acquires a factor $q$ at each vertex and uses $\int_I q$ as the count rule's volume argument. Differentiate $n$ times at $q=1$. The derivatives are $\eps^{-n}$ times expected iterated add-one differences. The Poisson isometry [3] gives the series. The variance at 1 is bounded on compact sets, so the variance is $O(\eps)$ there.
+
+Mecke integration now makes the fraction of readings with a fixed absolute error vanish in probability. The mean is continuous inside each connected receiver bin, so its volume median is uniquely bracketed by strict majorities. Poisson counts on either side of these brackets give convergence of each sample median, without assuming independent field readings. Take RMS over bins to get the limiting signed statistic.
+
+\begin{center}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+List & First window & Third window & Upper ratio \\
+\midrule
+Six & $[0.03396,0.03935]$ & $[0.01362,0.01786]$ & 0.527 \\
+Eight & $[0.02490,0.02975]$ & $[0.01025,0.01453]$ & 0.584 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\lead{Certificate}Use $r=f+f*r$ and $m=r*[\mathbf 1_B(1-f*\mathbf 1_B)]$ above the layer. Angular integration needs only a primitive of $r$ in squared proper time. We enclose its series, project onto degree 53 with uniform error below $10^{-6}$, integrate the resulting polynomials on the clipped layer and control interpolation by moving one derivative onto the layer. A cell counts on either side of a trial threshold only if certified throughout. Require a majority above the lower endpoint and a majority below the upper endpoint. See \src{TURN}{the certificate}, \src{PRIMITIVE}{series proof} and \src{FIXED}{variance and rank bounds}. For all $T\ge13$ these early apertures and pasts are identical.
+\newpage
+\section{Recovery and a lower bound on its delay}
+\lead{Conditional theorem}Use count weights. Take the end window to be the last comparison window or any fixed number of windows before it. Keep a fixed positive finite number of independent clouds. For either list and any fixed $M>1$,
+\[
+ \lim_{\eps\downarrow0}\liminf_{T\to\infty}
+ \PP\{0<K_3< e^{-1/2}K_1,\quad K_{\mathrm{end}}>M K_1\}=1.
+\]
+The early inequality gives a log slope below $-0.20$ over the first three windows when the middle window is positive. The late conclusion compares amplitudes a long time apart.
+
+\lead{Why signed medians survive}Assume the point theorem and uniform boundary comparisons of Gravity 13, Appendices F--H [4]. At fixed noise, an end window is live when a qualifying cloud in a bin has a nonempty layer. On live windows $\log K_{\mathrm{end}}/T$ tends in probability to the positive point rate $g$. Point convergence alone would be insufficient. The additional estimate for fixed inserted end configurations $B,C$ at fixed offsets from the two tips, nonzero fixed source and receiver vectors $u,v$ and $0<d<g$ is
+\[
+ \sup_{z\in\R}\PP\{|v^\mathsf{T} F_{CB}u-z|\le e^{(g-d)T}\}=o(1).
+\]
+Expose nearly null triples in separated directions at each end, successively. An extreme projected source and receiver isolate one nonzero coefficient on each side. Empty tested edges and a proper-time cutoff force the two outer bends. Both inner marks remain differences, including edges jumping over them. Counting all failed triples before selection gives the inserted law needed for the uniform boundary comparison. Independent choices across directions then bound interval probabilities. See \src{BRIDGE}{the full argument} and \src{AUDIT}{input audit}.
+
+Freeze both bounded end regions. Every possible median is a reading or a half-sum of two readings. Take the finite union before selecting ranks. Other clouds give arbitrary shifts. For the upper bound average end positions by Mecke. The conditioning cost is finite at each fixed noise. Empty layers and unavailable bins become negligible in the outer limit. The early readings stay tight, proving the stated recovery.
+
+\lead{A restriction on timing}Write $L=\eps^{-1/2}$ and $c=1.25932\ldots$ or $1.03982\ldots$ respectively. By [4], Theorem 15, $g(\eps)\sim c\sqrt{\eps}$. Couple all durations on a common process. For fixed $b>0$ there is a fixed $t_b$ such that for $0<A<1/(2c)$ the chance that any full bin between $t_b$ and $A L\log L$ has absolute signed median above $b$ tends to zero as $\eps\downarrow0$. The \src{DELAY}{proof} uses the all-order weighted integral in [4], J.3, and variance interpolation on shorter blocks. It counts exceptional elements across whole sets of possible apertures. Use $b=0.02$ to exclude recovery to the initial level there. A rising fit below $b$ is possible.
+\newpage
+\section{A mechanism one can test at finite time}
+For analytic volume weights the centred Poisson measure gives a closed equation for $S(x)=\E[\phi(x)^2]$. A perturbation in the layer cannot propagate through another prescribed vertex. With $B$ now the layer region and $D$ its future part,
+\begin{align*}
+ g_B(x,y)&=r(x-y)-\int_B r(x-z)f(z-y)\dd^4 z,\\
+ S(x)&=m(x)^2+\eps\int_B g_B(x,y)^2\dd^4 y+
+              \eps\int_D r(x-y)^2 S(y)\dd^4 y .
+\end{align*}
+The last term feeds the earlier second moment forward through a positive kernel even while the signed mean falls. The compensated integral is predictable in time. Its isometry retains common emissions in overlapping cones. The equation was already recorded in the repository's earlier \texttt{curve.py}. We use the actual three-dimensional spatial volume law and the changing tube. Replacing $g_B$ by $r$ in the noise term costs at most $1.01\pi/\sqrt{630}<0.127$ relative to the approximated RMS before discretisation, by a Hilbert--Schmidt bound on the layer and positivity of the remaining series [\src{FINITE}{derivation}].
+
+\lead{Prediction before the 0.05 holdout}At $\eps=0.05$, $n_k=6000$, six independent held-out clouds, we forecast all 16 nonterminal RMS amplitudes to within 20\%, the ranges of both minima and lower bounds on both recovery ratios. Square the fields, sum over clouds and divide by the total expected occupancy before taking the square root. This estimates the square root of the volume average of $S$. It is different from averaging the RMS of the individual clouds.
+\begin{center}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+& Minimum & $R_8/R_3$ target & Observed & Mean only \\
+\midrule
+Six & 2 (target 2--3) & $>2.0$ & 2.668 & 0.269 \\
+Eight & 3 (target 2--4) & $>1.6$ & 2.044 & 0.193 \\
+\bottomrule
+\end{tabular}
+\end{center}
+The largest nonterminal relative error was 9.42\% or less. The ninth-window errors were $-11.17\%$ and $-9.21\%$. All 18 measurements were below forecast, with strongly shared data. Refining the numerical grid changed the predictions by less than 0.019\%. The calculation does not bound realised sampling error.
+
+\take{The count rule also changes weights on edges that skip a new point. The \src{PAIRED}{paired variance calculation} proves a strictly positive order-$\eps$ mean-square discrepancy at each fixed later receiver. One cannot use the smooth renewal equation to forecast the count medians.}
+\newpage
+\input{observations}
+\newpage
+\section{A volume table changes the averaged law}
+Kaneko's code evaluates the volume control at midpoints of cells of width $h=0.01$ in four-volume units, cutting off at 60. This changes a moment required to vanish. For a spatially uniform mode of complex temporal frequency $q$ the denominator is
+\[
+ D_h(q)=1-\frac{4\pi}{q}\int_0^\infty s^2 f_h(\pi s^4/24) K_1(qs)\dd s .
+\]
+Here $K_1$ denotes a modified Bessel function. A sum over the table jumps, evaluated in Arb arithmetic, gives one simple zero within $10^{-9}$ of each centre below and another in each conjugate disc. These need not be the rightmost zeros.
+\begin{center}
+\begin{tabular}{@{}llr@{}}
+\toprule
+List & Centre & $\int_0^\infty s f_h(\pi s^4/24)\dd s$ \\
+\midrule
+Six & $0.342854607053+0.387406260006i$ & $-0.00335601$ \\
+Eight & $0.307839091110+0.344833450161i$ & $-0.00240299$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+Kaneko already identified the danger of rounding the constrained coefficients. Here even exact inputs acquire a moment error through evaluation. For an untruncated midpoint grid the leading moment error is of order $h^{3/2}$. Balancing it against the leading quadratic term of the smooth denominator gives a pair of modes of order $h^{3/8}$ [\src{TABLE}{proof and perturbation bounds}]. These roots concern the ideal mathematical table. They do not explain a count run. For a clean control evaluate $f(V)$ at the actual volume on exactly the same points.
+
+\lead{What remains open}Derive a distribution of local slope changes for a specified finite horizon, aperture and number of clouds, and a matching upper scale for recovery. \href{https://github.com/andrew-scorchsoft/physics/tree/0056d506a27572967c15dd32855fb2844014ee3a/papers/gravity/gravity-21}{Gravity 21}, Theorems 1, 2 and 4, gives a logarithmic transition and paired law for a linear detector. Signed medians require joint order statistics. The terminal law does not settle a bulk window of expanding radius. Nothing in this calculation converts amplitude into physical energy.
+
+\subsection{Sources and reproducibility}
+\small
+\PlaneRef{1}{S. Kaneko, \href{https://doi.org/10.5281/zenodo.23091783}{doi:10.5281/zenodo.23091783}, v1, \S6, Table 8 and Fig. 1, \S7 problem 4. See also the released \texttt{retard} and analysis programs.}
+\PlaneRef{2}{E. Dable-Heath, C. J. Fewster, K. Rejzner and N. Woods, \arx{1908.01973}, \S III B 4, equations (64)--(67), boundary data for finite causal sets.}
+\PlaneRef{3}{G. Last and M. Penrose, \arx{0909.3205}, Theorem 1.1.}
+\PlaneRef{4}{A. L. Ward, \href{https://github.com/andrew-scorchsoft/physics/tree/0056d506a27572967c15dd32855fb2844014ee3a/papers/gravity/gravity-13}{Gravity 13 v11}, Theorems 13--15, Appendices F--J and supplements. The dependencies are internal working results, without specialist verification.}
+\medskip
+\href{https://github.com/andrew-scorchsoft/physics/tree/83bc5305f49870fe3f212241e2d9261dcbf45185/explorations/kaneko-tube}{D252 proofs, tests and seed lists}. Andrew Ward set the question and test requirements. OpenAI Codex agents derived, implemented, checked and wrote this study.
+\end{document}

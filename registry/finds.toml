@@ -4258,3 +4258,54 @@ why = "A synthetic test of line projections using established Coulomb and finite
 [[skip]]
 result = "R617"
 why = "A conditional mass and energy comparison with published measurements, without a new observation."
+
+[[find]]
+id = "N278"
+title = "An early signed fall, delayed return and conditional recovery in the same clamped experiment"
+size = "useful"
+results = ["R619","R620","R621","R625"]
+use = "Researchers testing long-time stability of random retarded evolution with prescribed data and a finite batch of signed medians."
+closest = "Kaneko §§6–7 asks the question. Dable-Heath et al. §III B 4 propagate boundary data. G13 treats point magnitudes and G21 treats a linear pulse detector."
+ours = "We found no earlier example of the certified early median drop, simultaneous lower bound on fixed-amplitude return and transfer to the live signed terminal statistic under these hypotheses."
+search = "full"
+searched = "29 December 2026. See D252 PRIOR for the primary-source comparison, earlier attempts, random media and Poisson literature."
+paper = "G44"
+paper_note = "The conditional result concerns the specified count law, successive limits and fixed-depth terminal bins. The deterministic-volume transfer concerns the second moment only."
+tell = "Relevant to Kaneko’s public Open Problem 4. No specialist validation."
+notes = "explorations/kaneko-tube/TURN.md"
+
+[[find]]
+id = "N279"
+title = "Two growing modes in the rounded volume control"
+size = "useful"
+results = ["R623"]
+use = "People replacing Poisson counts by volumes to isolate position noise."
+closest = "Kaneko §6 already warns about rounding coefficients. Cancelling the light-cone moments is established."
+ours = "We found no earlier enclosure of these poles for the public lookup applied after choosing the coefficients, or its refinement law."
+search = "full"
+searched = "29 December 2026. D252 PRIOR, including the code, constrained stability tests and quadrature literature."
+paper = "G44"
+paper_note = "The gridded control and the unrounded equation have different mean symbols."
+notes = "explorations/kaneko-tube/TABLE.md"
+
+[[find]]
+id = "N280"
+title = "Count and analytic-volume discrepancies for a clamped causal-set field"
+size = "small"
+results = ["R622","R626"]
+use = "Analysts of paired simulations and initial-layer shot noise."
+closest = "Last and Penrose provide the isometry. G13 and G21 already study coupled weights. The earlier curve.py contains the volume renewal equation."
+ours = "We found no earlier clamped every-receiver strictness argument or this quantitative control of the first layer in the second-moment equation."
+search = "full"
+searched = "29 December 2026. See D252 PRIOR, FIXED and PAIRED for sources, previous code and the distinctions from the detector problem."
+paper = "G44"
+paper_note = "These are supporting results. They predict no ordering of marginal rates at moderate noise."
+notes = "explorations/kaneko-tube/PAIRED.md"
+
+[[skip]]
+result = "R627"
+why = "A synthetic forward check of R626. Retain in P54 and G44 with the shared bias."
+
+[[skip]]
+result = "R628"
+why = "A prospective synthetic check of the finite response, with detector-specific results in G44 and P52."

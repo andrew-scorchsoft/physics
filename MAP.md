@@ -62,6 +62,7 @@ flowchart TD
     G41["G41<br/>Exterior forces from extended sources"]
     G42["G42<br/>Clock shifts and slow radiation"]
     G43["G43<br/>Bound modes of a plucked sphere"]
+    G44["G44<br/>The signed causal-set signal"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -159,6 +160,8 @@ flowchart TD
   F15 --> F20
   F16 --> F20
   G42 --> G43
+  G13 --> G44
+  G21 --> G44
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed
@@ -493,6 +496,9 @@ Red outline: failed. Dashed outline: superseded.
 | [R613](RESULTS.md#r613) For one heavy field at fixed nonzero weight, changing the initial velocity to follow the static dressing changes the coupled high-band energy fraction from order m⁻³ to m⁻⁷, with explicit constants. | None | [D255](DIRECTIONS.md#d255) |
 | [R614](RESULTS.md#r614) For a tuned ground level in the same weak sphere, the bare bound field can take a fraction tending to one of a velocity pluck as coupling vanishes, then return it. | None | [D255](DIRECTIONS.md#d255) |
 | [R615](RESULTS.md#r615) In the acoustic model, the bound field projector gives a finite-time speed limit including resonances. An exterior clock layer with probability of gap below h comparable to h^η gives sharp high-band order δ^min(1,3/(2+η)) with a coupling cap. | None | [D255](DIRECTIONS.md#d255) |
+| [R620](RESULTS.md#r620) At fixed positive density, a count rule with nonzero link and exponentially bounded tail transfers the point log rate to live signed terminal windows of fixed depth in probability. For the exact two lists, an early fall then eventual recovery holds with high probability in successive limits. | None | [D256](DIRECTIONS.md#d256) |
+| [R621](RESULTS.md#r621) At weak noise L=1/√ε a fixed amplitude cannot typically return in full signed bins between a sufficiently late fixed time and A L log L for any 0<A<1/(2c), c the G13 coefficient. | None | [D256](DIRECTIONS.md#d256) |
+| [R624](RESULTS.md#r624) The pooled signed values of every bin and the full signed values of each cloud in each window determine whether the signed K fit rises. | None | [D256](DIRECTIONS.md#d256) |
 
 ## The thread running through it
 

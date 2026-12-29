@@ -311,7 +311,7 @@ On a spacetime made of randomly scattered points, a wide class of step-by-step r
 
 - **Results:** [R123](RESULTS.md#r123), [R124](RESULTS.md#r124), [R126](RESULTS.md#r126), [R140](RESULTS.md#r140), [R141](RESULTS.md#r141), [R150](RESULTS.md#r150), [R155](RESULTS.md#r155), [R156](RESULTS.md#r156), [R157](RESULTS.md#r157), [R469](RESULTS.md#r469), [R471](RESULTS.md#r471), [R473](RESULTS.md#r473), [R474](RESULTS.md#r474), [R483](RESULTS.md#r483), [R484](RESULTS.md#r484)
 - **What it leaves open:** Whether a rule that uses only the order can cope with a mass that differs from place to place (D208). Whether a quiet massive rule can work in an expanding universe without being told how fast it expands (D209). Whether noise breaks up a bound state on a typical random spacetime, or only on rare ones (D31). Whether a quantum sum over many of them cancels the growth. How tightly we can bound the signed point rate (D48), whether an RMS limit exists at fixed smearing (D56), whether the two rates differ there, and how detector averaging changes them.
-- **Questions it raised:** [D48](DIRECTIONS.md#d48), [D56](DIRECTIONS.md#d56), [D252](DIRECTIONS.md#d252)
+- **Questions it raised:** [D48](DIRECTIONS.md#d48), [D56](DIRECTIONS.md#d56)
 - **AI used:** Claude and OpenAI Codex, with separate agents for the proofs, code, searches and refereeing
   - Claude: Wrote version 11, with separate Claude agents for the proofs, runs, searches and refereeing behind Section 9. The record doesn't say clearly who did which part of versions 1 to 10.
 - **Checks so far:** Two referees read the finished paper cold, half each. They found no error in a theorem, one constant with too wide a range in a proof, and one false side remark. Both are fixed, and a fresh agent checked the fixes. Another opened every cited source. The exact formulas agree with separate simulations. An earlier proof of the growth rate had a gap and was replaced. An agent given only the question proved the growth its own way. The exact rate with true volumes was added last, and a third referee found no error in it. Andrew's review then found a false inequality in the proof of Theorem 4 that the referees had missed. The theorem stands, and a fourth referee checked the corrections. Two fresh AI readers checked the typical bounds in Appendix F. Separate readers checked the midpoint comparison and the shortfall estimate in Appendix G. There are 24 exact finite checks of the product identity. Two readers found a boundary gap in Appendix H. Two fresh AI readers checked the repair and the limiting argument. Separate calculations replicated the eight upper bounds and the 60 fitted slopes. Appendix I was checked separately for its ordered expansion, shared volume and conversion to point and ray bounds. Independent calculations checked the interval certificates. Readers checked the D49 and D51 inputs to Appendix J, the prescribed-point argument, error accumulation and both coefficient enclosures. The four-point identity passed 768 exact tests. Five fresh AI referees then read the whole of version 8, one block of proofs each, and found no error in a theorem. Version 9 corrects claims that went further than the evidence, above all about bound states. Version 10 adds a one-line example, checked by two agents, and a credit. Version 11 adds Section 9, on masses that change. Its theorem and its no-go were rederived by a fresh referee, its two warnings by another with new code, and its four-dimensional runs by a second program. A cold reader found no wrong formula but 20 places where the wording, a condition or a credit was wrong. Those are fixed, a second program confirmed the reader's main counterexample, and only the drafting agent has read the fixes.
@@ -1087,3 +1087,20 @@ How much vibration energy can stay in discrete modes of a body and its fields wh
 - **AI used:** OpenAI Codex
   - OpenAI Codex: prior-art searches, elastic model, spectral proofs, two solvers, hostile checks, astronomical budgets and manuscript. Andrew Ward posed the production question and specified a closed budget and retention test.
 - **Checks so far:** Independent high-band and resonance derivations, separate checks of the mixture limit, preparation law and complete manuscript, two line solvers and finite-box diagnostics. No external specialist review.
+
+<a id="g44"></a>
+## G44 · From a prescribed layer to a signed signal
+
+🟢 Current · 2026-12-29 · [PDF](explorations/kaneko-tube/paper.pdf) · [Source and files](explorations/kaneko-tube)
+
+Can an initially falling signed median recover in Kaneko’s retarded experiment?
+
+**Verdict:** A certified early decrease, conditional terminal growth and a lower bound on return to fixed amplitude. The midpoint volume control has its own growing modes. The finite-noise onset is unresolved.
+
+- **Builds on:** [G13](PAPERS.md#g13), [G21](PAPERS.md#g21)
+- **Results:** [R619](RESULTS.md#r619), [R620](RESULTS.md#r620), [R621](RESULTS.md#r621), [R622](RESULTS.md#r622), [R623](RESULTS.md#r623), [R626](RESULTS.md#r626), [R627](RESULTS.md#r627), [R628](RESULTS.md#r628)
+- **What it leaves open:** Find the finite-window signed law and the scale of first recovery (D256).
+- **Questions it raised:** [D256](DIRECTIONS.md#d256)
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: research design, derivations, interval certificates, simulations, prior-art comparison, writing and internal checks. Andrew Ward specified the experiment and research questions.
+- **Checks so far:** Independent reduction, interval and dense checks, separate mathematical reviews. No specialist validation. Conditional on stated point estimates.

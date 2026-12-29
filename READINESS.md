@@ -17,7 +17,7 @@ This shows what we've recorded for each paper, and what it still needs before it
 | --- | --- |
 | 🟢 A person has checked it | 0 |
 | 🔵 AI checks done | 26 |
-| 🟠 AI checks incomplete | 38 |
+| 🟠 AI checks incomplete | 39 |
 | ⚫ Not for sharing | 6 |
 
 ## The papers
@@ -88,6 +88,7 @@ This shows what we've recorded for each paper, and what it still needs before it
 | **[G32](PAPERS.md#g32)** How much charge keeps a driven universe smooth? | 🟠 AI checks incomplete | ✅ Full | 🟠 7 of 11 | 🟠 Changed since | No | No |
 | **[G36](PAPERS.md#g36)** The flag-space solutions behind M-theory dark bubbles are unstable | 🟠 AI checks incomplete | ✅ Full | 🟠 1 of 2 | ⚪ Not recorded | No | No |
 | **[G37](PAPERS.md#g37)** Is the vacuum the most entangled state of a ball once gravitons count? | 🟠 AI checks incomplete | ✅ Full | ✅ All 5 | 🟠 Changed since | No | No |
+| **[G44](PAPERS.md#g44)** From a prescribed layer to a signed signal | 🟠 AI checks incomplete | ✅ Full | 🟠 6 of 8 | ✅ Final text | No | No |
 
 ## What's on Zenodo, and why
 
@@ -137,5 +138,6 @@ Every other paper has no entry of its own. Checked, but Andrew hasn't said yes t
 - **G32:** a separate check of R271, R273, R275, R293; a fresh read of the changes made since the last read.
 - **G36:** a separate check of R367; a fresh agent to read the finished paper.
 - **G37:** a fresh read of the changes made since the last read.
+- **G44:** a separate check of R627, R628.
 
 Not for sharing: ORIGINAL, DS09, DS10, DS11, G25, G28.

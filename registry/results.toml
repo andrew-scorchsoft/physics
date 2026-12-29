@@ -5461,3 +5461,97 @@ exploration = "explorations/bound-energy/TESTS.md"
 status = "false"
 claim = "Zero asymptotic momentum alone forces zero physical current at the mass threshold in the attractive exterior."
 why = "The threshold outgoing Hankel solution has constant nonzero radial current. A fixed far-field amplitude is an additional condition. The threshold solution is not square integrable."
+
+[[result]]
+id = "R619"
+exploration = "explorations/kaneko-tube/TURN.md"
+paper = "G44"
+status = "proved"
+checked = "read"
+claim = "For Kaneko’s clamped Poisson layer at T ≥ 13, exact six and eight lists, the limiting third signed window is at most 52.7% and 58.4% of the first respectively as noise vanishes. This holds for count and analytic volume weights."
+why = "The positive Poisson variance series controls deviations from volume medians. Arb bounds on the finite-cone resolvent, polynomial integration and strict volume majorities certify both intervals. A second grid and polynomial degree were checked."
+weak = "Fixed finite number of clouds. No rate of convergence usable at 0.03. Excludes the midpoint volume table."
+
+[[result]]
+id = "R620"
+exploration = "explorations/kaneko-tube/BRIDGE.md"
+paper = "G44"
+status = "conditional"
+checked = "read"
+claim = "At fixed positive density, a count rule with nonzero link and exponentially bounded tail transfers the point log rate to live signed terminal windows of fixed depth in probability. For the exact two lists, an early fall then eventual recovery holds with high probability in successive limits."
+why = "Apply the original inverse to the clamped layer residual. Two successive angular exposures control shifted small values before selecting median ranks. Combine with R619."
+weak = "Assumes G13 v11 F–H comparisons including uniformity for inserted boundary differences. No explicit upper time or expanding interior window theorem."
+
+[[result]]
+id = "R621"
+exploration = "explorations/kaneko-tube/DELAY.md"
+paper = "G44"
+status = "conditional"
+checked = "read"
+claim = "At weak noise L=1/√ε a fixed amplitude cannot typically return in full signed bins between a sufficiently late fixed time and A L log L for any 0<A<1/(2c), c the G13 coefficient."
+why = "Use the all-order damped point integral, localise by boost invariance, interpolate the clamped variance across densities and count anomalous elements across dyadic apertures."
+weak = "Conditional on G13 J.2–3. Coupled nested diamonds. Local slopes can rise below the level. No estimate for the starting time at finite noise."
+
+[[result]]
+id = "R622"
+exploration = "explorations/kaneko-tube/PAIRED.md"
+paper = "G44"
+status = "proved"
+checked = "read"
+claim = "For both lists, the paired count minus analytic-volume field on a common cloud at every fixed later timelike receiver has mean square ε C + O(ε²) with C strictly positive."
+why = "Thinning and Poisson differences isolate the skipped edge. A fourth-order discrepancy across the layer excludes cancellation, including axial receivers by analyticity and a nonzero moment."
+weak = "Single inserted probes. Gives no ordering of the marginal variances or formula for a signed median error."
+
+[[result]]
+id = "R623"
+exploration = "explorations/kaneko-tube/TABLE.md"
+paper = "G44"
+status = "proved"
+checked = "read"
+claim = "For the exact two lists the released midpoint volume lookup has growing uniform modes with real parts within 10⁻⁹ of 0.342854607053 and 0.307839091110. Without a fixed cutoff a pair scales as the three-eighths power of the mesh."
+why = "The grid breaks the first moment cancellation. A jump sum, interval evaluation and Rouché bounds enclose both poles. A separate delay quadrature checks them."
+weak = "Mathematical table with exact coefficients. No claim of a rightmost root or explanation of the observed count onset."
+
+[[result]]
+id = "R624"
+exploration = "explorations/kaneko-tube/EXAMPLE.md"
+status = "false"
+claim = "The pooled signed values of every bin and the full signed values of each cloud in each window determine whether the signed K fit rises."
+why = "Four reassignments among 2280 receivers reverse both fitted signs in windows 5–7 with unchanged raw RMS and all those marginals. Exact count geometry, rational sums and independent substitution agree."
+
+[[result]]
+id = "R625"
+exploration = "explorations/kaneko-tube/VOLUME.md"
+status = "conditional"
+checked = "read"
+claim = "For the two volume rules the ensemble RMS of a fixed finite batch’s signed terminal statistic has the corresponding point RMS rate."
+why = "A double insertion on a fixed end event preserves the middle response and forces two-element medians. The upper bound uses the original layer residual."
+weak = "Uses G13 Proposition B4. An ensemble lower bound from rare events does not identify typical volume growth."
+
+[[result]]
+id = "R626"
+exploration = "explorations/kaneko-tube/FINITE.md"
+paper = "G44"
+status = "proved"
+checked = "read"
+claim = "For deterministic volume weights in the clamped problem, omitting the layer subtraction only in the noise forcing changes RMS by at most 1.01π/√630 relative to the resulting continuous approximation."
+why = "Bound the layer operator by its Hilbert–Schmidt norm and propagate the two inequalities through the positive second-moment series."
+weak = "Excludes numerical quadrature and sampling errors. Applies to mean square, not the signed median."
+
+[[result]]
+id = "R627"
+exploration = "explorations/kaneko-tube/README.md"
+paper = "G44"
+status = "numerical"
+claim = "The frozen analytic-volume forecast at 0.05 and 6000 passed the joint 20% test for sixteen nonterminal amplitudes and separately the two terminal amplitudes. All 18 lay below prediction."
+why = "Six untouched Poisson clouds, summed squares divided by expected total count. Independent raw reduction and separate radial solver. The predictions and scores are in P54."
+weak = "Only six independent clouds and a common direction of error. The experiment measures a field statistic, not a signed median or a physical threshold."
+
+[[result]]
+id = "R628"
+exploration = "explorations/kaneko-tube/PRIMARY-REVIEW.md"
+paper = "G44"
+status = "numerical"
+claim = "All 18 new independent six-layer count runs at 0.03 and 4200 passed P52 before the final window. Four of six signed trios met both late signs. For one pooled 18-cloud signal the slope over windows 5–7 was −0.107."
+why = "Independent scoring of the same elements, signed medians and changing aperture. Omitting the terminal window reversed the pooled late sign. Enlarging the window-7 aperture reduced the geometric K/A ratio across trios by 41%."
+weak = "Only the paired element RMS reversal was confirmatory. Trio scatter and the observation schedule prevent inferring a universal signed onset."

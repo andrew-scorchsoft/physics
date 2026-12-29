@@ -1,0 +1,20 @@
+\section{What changed on the same points?}
+\lead{Frozen count test}At $\eps=0.03$, $n_k=4200$, all 18 independent clouds had a negative element RMS slope over windows 1--3 and a slope above $+0.05$ over 5--7 for the six-layer rule. The advance requirement was 14. Against independent success probability at most $1/2$ the one-sided probability is $2^{-18}$. The one-sided 95\% lower limit on the success probability is 0.847. This skips the final window. Every cloud contributed at least 41 readings per bin in window 7 and six in window 8.
+\begin{center}
+\includegraphics[width=\linewidth]{signals.pdf}
+\end{center}
+{\small Thin lines are $K$ for the six disjoint trios. Heavy lines are geometric means across trios. $A$ takes the median of absolute field values before averaging. Element RMS uses exact time windows and each cloud separately. Shading marks the last window.\par}
+\begin{center}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Six-layer slopes & $K$ & $H$ & $A$ & RMS & Pooled $K$ \\
+\midrule
+Windows 1--8 & $-0.026$ & $+0.018$ & $+0.062$ & $+0.064$ & $-0.101$ \\
+Windows 1--7 & $-0.126$ & $-0.061$ & $+0.042$ & $+0.046$ & $-0.169$ \\
+Windows 5--7 & $+0.028$ & $+0.253$ & $+0.145$ & $+0.137$ & $-0.107$ \\
+Windows 5--8 & $+0.266$ & $+0.321$ & $+0.144$ & $+0.138$ & $+0.069$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+$H$ takes the absolute value of each signed median before averaging. The first three columns average slopes across trios. Pooled $K$ averages all 18 clouds before the window RMS. The six-trio standard deviation for $K$ over 5--7 was 0.276.
+\take{Four of six trios fell early and rose over both late spans, meeting the secondary target exactly. This is weak evidence of repeatability ($p=0.344$ against even odds). Pooling and the final aperture both matter. The robust element result does not identify a signed onset.}

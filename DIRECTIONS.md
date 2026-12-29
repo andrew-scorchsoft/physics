@@ -215,10 +215,11 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D249 · Can an isolated source populate slow bound modes at the allowed rate?](#d249) | Done | For a finite elastic body with a universal scalar coupling, how much energy can remain gravitationally bound after an internal excitation with measured frequency content and total mechanical energy? |
 | Not yet | [D250 · What is the scan length near both spectral thresholds with bounded energy?](#d250) | Idea | How does the passing length depend jointly on energy, resolution, retained weight and slope when both thresholds of F19 are approached? |
 | Not yet | [D251 · Can one short unsigned aperture test exclude the planar rival?](#d251) | Idea | Can two gates within twenty travel units using the same nonnegative spatial mask force weight above one in the D247 normalisation at 0.01 errors and delay? |
-| Not yet | [D252 · Can an initial layer explain the apparent onset in the signed tube?](#d252) | Active | What survives from the G13 point response for Kaneko's initial data, signed medians and changing aperture? |
+| Not yet | [D252 · Can an initial layer explain the apparent onset in the signed tube?](#d252) | Done | What survives from the G13 point response for Kaneko's initial data, signed medians and changing aperture? |
 | Not yet | [D253 · How much does a nearly perfect fixed comparison cost?](#d253) | Idea | For the refined F16 binomial orbit, what is the minimum all-input error when a single fixed preparation and right operation must give probability at least 1−M^(-γ) at every cut for fixed γ>0? |
 | Not yet | [D254 · When does leakage from a recorder restore a dark packet?](#d254) | Idea | What is the sharp guaranteed downstream hit at a fixed contact deadline when the same coupling must leave usable records and a bounded part of their controller transcript reaches the decoder? |
 | Not yet | [D255 · Can a finite release excite a resolved, extended bound line before it dephases?](#d255) | Idea | For a stratified radial body with a measured interface thickness, internal actuator stress, damping and drift, bound the scalar energy beyond a specified radius one coherence time after a finite release with no incoming population. |
+| Not yet | [D256 · How late must Kaneko’s signed tube recover at a fixed noise level?](#d256) | Idea | Find a matching upper time for the D252 return bound and predict the distribution of the first sustained local rise under the finite signed measurement. |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -3113,17 +3114,18 @@ Can two gates within twenty travel units using the same nonnegative spatial mask
 <a id="d252"></a>
 ### D252 · Can an initial layer explain the apparent onset in the signed tube?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 What survives from the G13 point response for Kaneko's initial data, signed medians and changing aperture?
 
 - **Why it matters:** This separates a finite observation effect from instability of retarded evolution in Kaneko's Open Problem 4.
 - **First step:** Identify the exact boundary residual and compare nested diamonds on shared events. Freeze predictions before new runs.
 - **What would kill it:** Show that cancellations, conditioning or the changing tube defeat transfer of a point exponent. Test a quantitative window forecast.
+- **How it ended:** G44 certifies an early signed fall and gives conditional terminal growth and a lower bound on the time for a fixed amplitude to return. P52 passed in all 18 primary runs for RMS. Only four of six signed trios passed. P54 passed, with all amplitudes overpredicted.
 - **Grows from:** [G13](PAPERS.md#g13), [R141](RESULTS.md#r141), [R156](RESULTS.md#r156)
 - **What we saw:** Moving the absolute value or dropping one sparse window changes a fitted sign in the published run.
 - **Closest published work:** Kaneko, Zenodo 23091783 §§6–7. Dable-Heath et al. §III B 4 handle boundary data. G13 studies point growth. Searched: 29 December 2026. Retarded causal-set evolution with initial data, signed stability, random propagation and tube medians. See the D252 investigation.
-- **Working notes:** [explorations/kaneko-tube/START.md](explorations/kaneko-tube/START.md)
+- **Working notes:** [explorations/kaneko-tube/README.md](explorations/kaneko-tube/README.md)
 
 <a id="d253"></a>
 ### D253 · How much does a nearly perfect fixed comparison cost?
@@ -3169,6 +3171,21 @@ For a stratified radial body with a measured interface thickness, internal actua
 - **What we saw:** Two initial velocities only order m⁻³ᐟ² apart give different high-mass powers. A perfectly tuned low crossing can exchange almost all of the vibration in the absence of damping.
 - **Closest published work:** Pulsating stars, resonant antennas, stellar basins and gravitational atoms in the G43 comparison treat parts of the problem. Searched: 29 December 2026. Finite source preparation, stratified pressure modes, bound populations, dissipation, avoided crossings and orbital losses. See SEARCH.md and SOURCE.md.
 - **Working notes:** [explorations/bound-energy/README.md](explorations/bound-energy/README.md)
+
+<a id="d256"></a>
+### D256 · How late must Kaneko’s signed tube recover at a fixed noise level?
+
+**Not scored yet · Idea**
+
+Find a matching upper time for the D252 return bound and predict the distribution of the first sustained local rise under the finite signed measurement.
+
+- **Why it matters:** Kaneko §7 problem 4 concerns a finite scan. An eventual rate and a lower bound on return leave the reported crossover undecided.
+- **First step:** Couple exposures with fixed and tapering apertures. Predict a prespecified crossing probability before independent long runs. Control correlated extreme ranks in the growing interior and separate profile mass from support.
+- **What would kill it:** A same-aperture plateau or incompatible quantiles across matched durations defeats a single onset law. A proof of indefinitely broad onset should give detector-specific bounds instead.
+- **Grows from:** [G44](PAPERS.md#g44), [R620](RESULTS.md#r620), [R621](RESULTS.md#r621), [R624](RESULTS.md#r624)
+- **What we saw:** A finite early drop can coexist with conditional terminal growth. Reassigning receivers alone can reverse a late fit.
+- **Closest published work:** Kaneko §6 and §7 problem 4, G13 J.1 for points, G21 Theorems 1–4 for linear detectors and G44 for fixed-depth terminal bins. Searched: 29 December 2026. The D252 prior-art review found no sharp return scale for this nonlinear signal.
+- **Working notes:** [explorations/kaneko-tube/README.md](explorations/kaneko-tube/README.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

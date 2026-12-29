@@ -1130,3 +1130,20 @@ ai = "OpenAI Codex"
 ai_work = ["OpenAI Codex: prior-art searches, elastic model, spectral proofs, two solvers, hostile checks, astronomical budgets and manuscript. Andrew Ward posed the production question and specified a closed budget and retention test."]
 read = "final"
 checks = "Independent high-band and resonance derivations, separate checks of the mixture limit, preparation law and complete manuscript, two line solvers and finite-box diagnostics. No external specialist review."
+
+[[paper]]
+id = "G44"
+title = "From a prescribed layer to a signed signal"
+date = "2026-12-29"
+line = "gravity"
+status = "current"
+folder = "explorations/kaneko-tube"
+pdf = "paper.pdf"
+summary = "Can an initially falling signed median recover in Kaneko’s retarded experiment?"
+verdict = "A certified early decrease, conditional terminal growth and a lower bound on return to fixed amplitude. The midpoint volume control has its own growing modes. The finite-noise onset is unresolved."
+leaves_open = "Find the finite-window signed law and the scale of first recovery (D256)."
+builds_on = ["G13","G21"]
+ai = "OpenAI Codex"
+ai_work = ["OpenAI Codex: research design, derivations, interval certificates, simulations, prior-art comparison, writing and internal checks. Andrew Ward specified the experiment and research questions."]
+read = "final"
+checks = "Independent reduction, interval and dense checks, separate mathematical reviews. No specialist validation. Conditional on stated point estimates."

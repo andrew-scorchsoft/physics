@@ -9,7 +9,6 @@ What we'd expect to see if our results are right. We write these down before loo
 | ID | What we'd expect to see | Status | Follows from |
 | --- | --- | --- | --- |
 | [P15](#p15) | In a large enough simulation, waves on a single causal set start growing again even at a smearing of 0.01 | 🎯 Can be tested now | T04-24 |
-| [P52](#p52) | Does element RMS turn before the last window for a prescribed layer? | 🎯 Can be tested now | G13, R141 |
 | [P01](#p01) | If gravity entangles two small, undriven spheres beyond a negativity of 0.0813, any classical theory of gravity left needs memory (or jumps) and a break with exact relativity (or infinite noise) | ⏳ Waiting | T05-01, T05-34 |
 | [P02](#p02) | If time runs slow because it stops for about a Planck time at a time, wide atom interferometers should go blurry at a fixed rate | ⏳ Waiting | T05-101 |
 | [P03](#p03) | A neutron star lighter than the heaviest one but more tightly packed would mean that its matter goes soft in the core and then stiff again | ⏳ Waiting | R23, R24 |
@@ -51,8 +50,9 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P48](#p48) | Can a well calibrated array miss a whole coherent packet? | ✅ Came true | R564, R561 |
 | [P49](#p49) | How much of a tuned oscillator survives a common fractional shift? | ✅ Came true | R553 |
 | [P50](#p50) | Can a two-channel beam preserve an exterior force exclusion? | ✅ Came true | R589, R590 |
+| [P52](#p52) | Does element RMS turn before the last window for a prescribed layer? | ✅ Came true | R140, R141 |
 | [P53](#p53) | Does the second radial line see the same temporal zero? | ✅ Came true | R597 |
-| [P54](#p54) | Can the analytic-volume layer equation predict the finite turn in RMS without fits? | ✅ Came true | G13, D252 |
+| [P54](#p54) | Can the analytic-volume layer equation predict the finite turn in RMS without fits? | ✅ Came true | R155, R626 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P37](#p37) | One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave | ❌ Wrong | R513 |
@@ -756,14 +756,15 @@ These need two or more of our results together, so neither gives them alone.
 <a id="p52"></a>
 ### P52 · Does element RMS turn before the last window for a prescribed layer?
 
-**🎯 Can be tested now** · written down 2026-12-29
+**✅ Came true** · written down 2026-12-29
 
 - **What we'd expect:** At 0.03 and 4200, six-layer counts, at least 14 of 18 runs fall over windows 1–3 and rise faster than 0.05 over 5–7. Signed trio and aperture forecasts scored separately.
 - **Why:** Earlier finite runs and the narrowing aperture suggest separate scales for the field and the fluctuations of a signed sample median.
-- **Follows from:** [G13](#g13), [R141](RESULTS.md#r141)
+- **Follows from:** [R140](RESULTS.md#r140), [R141](RESULTS.md#r141)
 - **Where to look:** Synthetic only. explorations/kaneko-tube/FREEZE.md fixes the design, all seeds, controls and scoring.
 - **We'd be wrong if:** Fewer than 14 paired reversals on complete valid runs. Missing runs make the test inconclusive.
 - **Who else would predict it:** An apparent increase confined to sparse terminal bins would fail the joint test.
+- **What happened (2026-12-29):** Frozen f9b7c504. All 18 RMS reversals passed. Secondary signed trios 4/6, p=0.344 against even odds. Mean slope gap 0.168 and paired aperture log change −0.528. See G44 and explorations/kaneko-tube/PRIMARY-REVIEW.md.
 
 <a id="p54"></a>
 ### P54 · Can the analytic-volume layer equation predict the finite turn in RMS without fits?
@@ -772,7 +773,7 @@ These need two or more of our results together, so neither gives them alone.
 
 - **What we'd expect:** Noise 0.05, 6000, analytic volumes. All 16 W1–8 amplitudes within 20% of theory.csv, W9 separate. Minima W2–3 and W2–4, W8/W3 above 2 and 1.6.
 - **Why:** The compensated Poisson integral gives a positive renewal equation with a controlled layer approximation.
-- **Follows from:** [G13](#g13), [D252](#d252)
+- **Follows from:** [R155](RESULTS.md#r155), [R626](RESULTS.md#r626)
 - **Where to look:** Synthetic only. explorations/kaneko-tube/FORECAST.md, seeds 1329300–1329305. Sum squares over clouds and divide by expected occupancy before taking roots.
 - **We'd be wrong if:** Any nonterminal miss fails the joint tolerance. Score both shape conditions jointly. Inconclusive if data missing or grid change exceeds 1%.
 - **Who else would predict it:** The squared deterministic mean lacks the renewal term. This forecast does not apply to counts or signed medians.
