@@ -4021,3 +4021,17 @@ spark = "Two initial velocities only order m⁻³ᐟ² apart give different high
 closest = "Pulsating stars, resonant antennas, stellar basins and gravitational atoms in the G43 comparison treat parts of the problem."
 searched = "29 December 2026. Finite source preparation, stratified pressure modes, bound populations, dissipation, avoided crossings and orbital losses. See SEARCH.md and SOURCE.md."
 notes = "explorations/bound-energy/README.md"
+
+[[direction]]
+id = "D257"
+title = "Can field oscillations made by matter explain the phase counts of distant clocks?"
+status = "active"
+question = "At fixed exterior mass, can a time-dependent field yield universal additive redshift over several radii, with the same free fall and light transfer?"
+why = "This would give clock networks a way to distinguish a proposed microscopic source of gravitational time dilation from changes of line strength, modulation and a supplied lapse."
+first = "Compare matched emission and reception counts for two preparations. Test the distance law with several radii and vary coherence. Derive matter and light characteristics independently."
+kill = "Reject a candidate for a wrong sign, non-additivity, wrong radial law, loss in quiet matter, species dependence, no observable, missing bending or a prescribed answer. A counterexample or prior theorem defeats a proposed exclusion."
+from = ["D249","F19","G42","G43"]
+spark = "Andrew Ward, 29 December 2026 (paraphrase). The field might change relative quantum phase without draining the clock. Does the same microphysics also give geometry?"
+closest = "G43 section 7 points to phase accumulation. G42 supplies the conformal coupling. Neither the F19 tuning boundary D250 nor the finite release optimisation D255 is claimed."
+searched = "Pre-flight 29 December 2026. Registry, previous failures and linked searches. Independent primary-source screen required before derivation."
+notes = "explorations/oscillating-phase"
