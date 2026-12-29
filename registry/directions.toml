@@ -3741,3 +3741,15 @@ spark = "The binary proof uses opposite off-diagonal entries, a property lost at
 closest = "Werner 1601.03843 and Kiukas et al. 2011.07239 plus R508. See PRIOR-FINAL."
 searched = "29 December 2026. PRIOR and PRIOR-FINAL. No capped common instrument solution for four labels found."
 notes = "explorations/causal-classicality/RESTART.md"
+
+[[direction]]
+id = "D237"
+title = "Does a record of energy that nobody can erase force gravity?"
+status = "active"
+question = "Suppose energy in any region can always be read from outside, no operation inside can erase or fake that record, all forms of energy can be converted into each other, and observers who slice history differently must agree. Is the low-energy response of geometry then Einstein's, up to G and the cosmological constant?"
+why = "The bridge from quantum records to gravity stops because geometry alone doesn't fix how it responds to energy. A record principle would supply the missing step without counting states."
+first = "Search for the whole chain and each link. Separately test whether free conversion of energy forces a universal response, whether an unerasable outside record excludes scalar and vector fields, and whether agreement between slicings fixes the dynamics."
+kill = "It's already published, the record condition is the constraint in other words, or a relativistic rival to general relativity passes every condition."
+from = ["R568", "R413", "R482"]
+spark = "F08 needs a witness outside the experimenter's control. The field outside a box already witnesses its total energy, whatever is done inside."
+notes = "explorations/unerasable-energy/QUESTION.md"

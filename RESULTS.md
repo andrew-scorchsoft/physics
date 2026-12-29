@@ -4891,7 +4891,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Average over translations and bound the best decoder of each binary effect. A square-root instrument attains the optimum. Phase averaging and weight sectors give the common-phase guarantee. Independent calculation, adversarial check and unrestricted numerical optimisation.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
 - **Weak point:** Unrestricted joint operations. Endpoint accuracy on basis trials does not certify any earlier value on the coherent input. Multiple copies of one bit still have only two logical labels.
-- **Used in:** [D194](DIRECTIONS.md#d194), [D197](DIRECTIONS.md#d197)
+- **Used in:** [D194](DIRECTIONS.md#d194), [D197](DIRECTIONS.md#d197), [D237](DIRECTIONS.md#d237)
 - **Source:** [F08](PAPERS.md#f08)
 
 <a id="r414"></a>
@@ -5513,6 +5513,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** One agent proved it, and a cold reader derived it again. A third had the case with no trace by another route. Exact fractions agree for 70 random sources in three to seven dimensions.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** First order and flat space only. Erices has it for tiny balls (Zenodo 25606173, equation 4). Nobody has searched for the full version, so we don't say it's ours.
+- **Used in:** [D237](DIRECTIONS.md#d237)
 - **Source:** [G37](PAPERS.md#g37)
 
 <a id="r483"></a>
@@ -6229,6 +6230,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** The source-controlled swaps are identical when B is unoccupied. Direct one-edge launch and upstream timing separate them.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** A response counterexample for a circuit with supplied clocks and controls. No gravitational interpretation of the delay.
+- **Used in:** [D237](DIRECTIONS.md#d237)
 - **Source:** [notes](explorations/joint-network-limit/LEDGER.md)
 
 <a id="r569"></a>

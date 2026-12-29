@@ -199,6 +199,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D234 · How much shared phase reference does a collective clock test consume?](#d234) | Idea | With local energy conservation and a finite shared reference as the only coherent link, what is the minimum excitation cutoff for an unconditional two-site extreme-mode comparison at error δ, returning the reference within trace distance η and preserving specified sealed timing records? |
 | Not yet | [D235 · Can a changing socket schedule generate the required packing?](#d235) | Idea | On a random four-regular graph, can a local reversible switch with changing roles and fresh labelled pilot failures create fractional packing of at least N/(5r) at r=ceil((ln N)²) with probability at least one half in C log N epochs for some fixed C? |
 | Not yet | [D236 · Does the cost of a visible interval survive a change of interaction?](#d236) | Idea | Can a non-parity coupling or physically restricted set of verifier inputs beat the square-root logarithmic penalty at one query while exposing a fixed interval throughout a window? |
+| Not yet | [D237 · Does a record of energy that nobody can erase force gravity?](#d237) | Active | Suppose energy in any region can always be read from outside, no operation inside can erase or fake that record, all forms of energy can be converted into each other, and observers who slice history differently must agree. Is the low-energy response of geometry then Einstein's, up to G and the cosmological constant? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -2850,6 +2851,20 @@ Can a non-parity coupling or physically restricted set of verifier inputs beat t
 - **What we saw:** F15 obtains logarithmic effective rank by following the same packet for a continuum of cuts. The conversion to a cost for forward inclusion depends on the common sign action.
 - **Closest published work:** Time-band restrictions, geometric modular action, fermionic mode estimates and full-algebra commutator averages. See LAST-REVIEW and ALGEBRA-SEARCH. Searched: 29 December 2026. Independent searches for finite inclusions, approximate time-band commutants, multibody access and coherent queries. No general transfer located.
 - **Working notes:** [explorations/joint-network-limit/RESTART.md](explorations/joint-network-limit/RESTART.md)
+
+<a id="d237"></a>
+### D237 · Does a record of energy that nobody can erase force gravity?
+
+**Not scored yet · Active**
+
+Suppose energy in any region can always be read from outside, no operation inside can erase or fake that record, all forms of energy can be converted into each other, and observers who slice history differently must agree. Is the low-energy response of geometry then Einstein's, up to G and the cosmological constant?
+
+- **Why it matters:** The bridge from quantum records to gravity stops because geometry alone doesn't fix how it responds to energy. A record principle would supply the missing step without counting states.
+- **First step:** Search for the whole chain and each link. Separately test whether free conversion of energy forces a universal response, whether an unerasable outside record excludes scalar and vector fields, and whether agreement between slicings fixes the dynamics.
+- **What would kill it:** It's already published, the record condition is the constraint in other words, or a relativistic rival to general relativity passes every condition.
+- **Grows from:** [R568](RESULTS.md#r568), [R413](RESULTS.md#r413), [R482](RESULTS.md#r482)
+- **What we saw:** F08 needs a witness outside the experimenter's control. The field outside a box already witnesses its total energy, whatever is done inside.
+- **Working notes:** [explorations/unerasable-energy/QUESTION.md](explorations/unerasable-energy/QUESTION.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?
