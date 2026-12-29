@@ -48,7 +48,7 @@ Andrew asked this while the first two agents were at work ("Isn't the clock itse
 |---|---|
 | Search | [Detection with an unknown pattern is KNOWN](SEARCH-CLOCK.md): Deutsch and Jozsa. Only the price in record error looks open |
 | The signal's clock | **Kill condition 1 is met** ([note](CLOCK.md)). S can read its slot as a wave. Its clock error is then an overall phase and drops out. What sets the price is how well the two *records agree with each other*, not whether anyone knows the true time. The test becomes almost certain and not certain. [The referee](REVIEW8.md) confirms every proof and corrects the wording: finding an influence needs no clock at all, but finding it *and keeping the records* needs them to agree |
-| The clock as an observer | An agent is building the model with every clock inside it |
+| The clock as an observer | [A model with every clock inside it](CLOCK-OBSERVER.md). A clock is an observer of an event only if the event changes it differently depending on *when* it happened. A clock that is only looked at holds the key to the time stamp and keeps no trace, even at finite size. **The lead's step "a classical clock settles the event's time" is FALSE** on the clock's ticks. Between ticks it is partly true. A referee is checking it |
 
 ## The classical clock (Andrew, 29 December 2026)
 
