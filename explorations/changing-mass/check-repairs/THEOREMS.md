@@ -2,7 +2,7 @@
 
 *28 December 2026. Written by a third AI reader, who checked the two referees' repairs and put everything in one notation. No specialist has checked any of it. The originals are [blind/PROOF.md](../blind/PROOF.md) and [build/PROOF.md](../build/PROOF.md); the repairs are in [referee-1](../referee-1/REPORT.md) and [referee-2](../referee-2/REPAIRS.md).*
 
-**[NEW]** marks proof text that I added. **Nobody has checked those parts.** Everything here is about Poisson webs in flat spacetime. None of it is a no-go for all grainy spacetimes.
+**[NEW]** marks proof text that I added. *(29 December 2026: [a fifth referee](../referee-5/REPORT.md) has since checked every [NEW] part. All stand, and the four small fixes asked for are in this version. The end of A's proof is the referee's text.)* Everything here is about Poisson webs in flat spacetime. None of it is a no-go for all grainy spacetimes.
 
 ## In short
 
@@ -39,7 +39,7 @@ Let k_μ(n) = ½L_n(μ/2ρ), with L_n the Laguerre polynomial, and N(z,x) the nu
 
 **For every bounded measurable μ ≥ 0, every ρ and every y ≺ x in 2D, E K(y,x) = G_μ(y,x).**
 
-*Proof.* E[N(N−1)…(N−k+1)] = (ρV)^k, so E k_μ(N) = ½Σ_k(−μV/2)^k/k!² = ½J₀(√(2μV)), the uniform wave. Given z, N(z,x) and K(y,z) depend on disjoint intervals, so they're independent. Mecke's formula turns the rule into (1) with ν the constant μ(x). Iterate. The two series agree term by term, and converge absolutely, because |L_n(s)| ≤ e^{s/2} for s ≥ 0. ∎
+*Proof.* E[N(N−1)…(N−k+1)] = (ρV)^k, so E k_μ(N) = ½Σ_k(−μV/2)^k/k!² = ½J₀(√(2μV)), the uniform wave. Given z, N(z,x) and K(y,z) depend on disjoint intervals, so they're independent. Mecke's formula turns the rule into E K(y,x) = G_{μ(x)}(y,x) − ∫(μ(z)−μ(x)) G_{μ(x)}(z,x) E K(y,z) dz, with G_{μ(x)} the wave for the constant mass squared μ(x). This is allowed, and E K is bounded, because |L_n(s)| ≤ e^{s/2} for s ≥ 0. That gives |k_μ| ≤ C = ½e^{sup μ/4ρ}, so, unrolling the rule over chains, E|K(y,x)| ≤ CΣ_j(C sup μ)^jV^j/j!². By (1), read from the other end, G_μ solves the same equation. The difference D of the two solutions is bounded and has |D(y,x)| ≤ ½ sup μ ∫|D(y,z)|dz. Repeating this m times gives |D| ≤ sup|D|·(½ sup μ)^m V^m/m!² → 0. So D = 0. ∎
 
 *Credit.* Freezing a coefficient at the end point and paying only for differences is the **parametrix method**. With random stops it's in Bally and Kohatsu-Higa ([1510.06909](https://arxiv.org/abs/1510.06909)) and Henry-Labordère, Tan and Touzi ([1504.06107](https://arxiv.org/abs/1504.06107)), for diffusions. The kernel ½L_n is [Gravity 13](../../../papers/gravity/gravity-13/README.md)'s. We found no earlier example on a causal set.
 
@@ -47,7 +47,7 @@ Let k_μ(n) = ½L_n(μ/2ρ), with L_n the Laguerre polynomial, and N(z,x) the nu
 
 Let 0 ≤ μ ≤ μ_max and C = ½e^{μ_max/4ρ}, so |k_μ| ≤ C. All chains below run x = z₀ ≻ z₁ ≻ … ≻ z_j ≻ y, so the label of x counts.
 
-**B1 (steps).** *Suppose that μ changes at most J times along any such chain, and by at most r each time. Then*
+**B1 (steps).** *Suppose that μ changes at most J times along any such chain, and let r be the largest value of |μ(p) − μ(q)| over y ≺ p ≺ q ⪯ x. Then*
 
 ‖K(y,x)‖ ≤ C Σ_{j≤J}(Cr/ρ)^j‖N_j‖, *with N_j the number of j-chains. This is at most a polynomial of degree 2J in τ.* For J = 1 it reads ‖K‖ ≤ C + (C²r/ρ)(ρV + ρ²V²)^{1/2}.
 
@@ -255,7 +255,7 @@ G_{μ_w} − G_{μ₀} = −A∫G_{μ₀}(y,z)ψ_w(z)G_{μ_w}(z,x)d⁴z.
 
 *Proof for D = 3.* **[NEW: the referee gave only the idea.]** Here G_{μ₀} = cos(√μ₀ τ)/2πτ. Fix δ > 0 and let R be the part of the interval with τ(y,z)² > δ and τ(z,x)² > δ. Cut R into small cells of diameter at most η, with φ_c as in Theorem C. Use (2), which holds in any dimension, with the one-cell sets T = {c}. The one-point term of Ĝ({c}) is −A∫_cφ_cG_{μ₀}(y,z)G_{μ₀}(z,x)dz.
 
-In every other term two points of the chain share a cell. All points between them in the chain are then within √2η of the first, so some neighbouring pair is that close. Let H = cosh(aτ)/2πτ bound the kernels. H and its repeated compositions are integrable, with sums that converge. On R, H(y,·), H(·,x) and all compositions starting at y or ending at x are at most some C_δ. A short link can't start at y or end at x. So a term with one point fixed at z in c, and a short link elsewhere, is at most C_δ² times the integral of H over the ball of radius √2η, times convergent factors. Hence |Ĝ({c}) − one-point term| ≤ |c|·o(1), uniformly in c, as η → 0. By (2) and P(h_c = 1) ≤ ρ|c|,
+In every other term two points of the chain share a cell. All points between them in the chain are then within √2η of the first, so some neighbouring pair is that close. Let H = 1/2πτ, so |G_{μ₀}| ≤ H. H and its repeated compositions are integrable, with sums that converge. On R, H(y,·), H(·,x) and all compositions starting at y or ending at x are at most some C_δ. A short link can't start at y or end at x. So a term with one point fixed at z in c, and a short link elsewhere, is at most C_δ² times the integral of H over the ball of radius √2η, times convergent factors. Hence |Ĝ({c}) − one-point term| ≤ |c|·o(1), uniformly in c, as η → 0. By (2) and P(h_c = 1) ≤ ρ|c|,
 
 liminf E_ξE K² ≥ (A²/ρ)∫_R G_{μ₀}(y,z)²G_{μ₀}(z,x)²dz.
 
@@ -271,9 +271,9 @@ Near S the integrand is about 1/((2π)⁴s₁s₂), with s₁ = τ(y,z)², s₂ 
 
 *Proof.* (i) A bump of width w around S can be at most gw high. The argument of H3 gives gw/16π·(1−ρπ²τ²w²) at leading order, because the tube has volume about π²τ²w². The best w is 1/(πτ√(3ρ)). (ii) Give each place the label of the nearest web point in the interval, and let K be the exact wave for that mass. The distance to the nearest point tends to 0 in probability, uniformly over the interval. By (1), |G_μ−G_ν| ≤ C sup|μ−ν|, and everything is bounded. ∎
 
-**[NEW]** A rule that sees only points between y and x misses three quarters of that tube, so for such rules the floor in (i) doubles.
+**[NEW]** A data rule sees only points between y and x, and those miss three quarters of that tube. So the floor in (i) can be doubled, to g/(12√3 π²τ√ρ). The value in (i) also covers rules that see the whole web.
 
-**What H doesn't say.** H3 bounds the error of each run, not the error of the average. H2 and H3 need features far thinner than the web's spacing. Nothing here rules out a good approximate rule in 4D for smooth masses, or finds one. Whether an *order-only* rule achieves H4(ii) is open. The frozen rule's 4D results in [four-d](../four-d) aren't covered here and haven't been refereed.
+**What H doesn't say.** H3 bounds the error of each run, not the error of the average. H2 and H3 need features far thinner than the web's spacing. Nothing here rules out a good approximate rule in 4D for smooth masses, or finds one. Whether an *order-only* rule achieves H4(ii) is open. The frozen rule's 4D results in [four-d](../four-d) aren't covered here. [Referee 3](../referee-3/REPORT.md) has checked them.
 
 ---
 
