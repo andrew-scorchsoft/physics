@@ -560,3 +560,16 @@ by = "OpenAI Codex, D213 lead after P37"
 outcome = "The corrected equality passed, every requested sign passed in both profiles at four settings, minimum exact normalised margin 0.1309887421. Matched flat placements missed 59 per setting. See PLANE-RETEST-RESULTS.md. No laboratory data."
 tested_on = "2026-12-29"
 tested_by = "OpenAI Codex, separate P38 implementation and check"
+
+[[prediction]]
+id = "P42"
+title = "Six flashes give forbidden arrival rankings in a static product and a vacuum wave"
+expect = "All 336 local time offsets per model have the required signs beyond four guard widths. The rankings withstand one guard width of jitter. Both bare flat controls lose a prefix. Erasing a required arrival across 16 bursts forces abstention."
+because = "The one-sided construction predicts strict order signs. The proposed audit uses all six positive arrivals on each worldline, which should give a local separation even on a clock with an unknown origin."
+from = ["R515"]
+where = "explorations/records-complexity-spacetime-synthesis/FREEZE.md. Deterministic propagation at fixed settings, with the vacuum wave held out."
+fails_if = "Any wrong sign, missing guard margin, unbracketed wave root, precision disagreement or failed control."
+rivals = "A flat refracting medium can also give the static rankings. These simulations could check the geometry and readout, without certifying the physical origin of the cone."
+status = "ready"
+date = "2026-12-29"
+by = "OpenAI Codex, D223 lead"
