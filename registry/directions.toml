@@ -3893,3 +3893,17 @@ spark = "Increasing the gate delay from 0.01 to 0.05 already erases the unit-bud
 closest = "Positive quadrature and noisy spectral reconstruction in PLANE-SEARCH. Those tools leave the particular mask and time constraints open."
 searched = "29 December 2026. Smeared positive spectra, finite-time passive response, retarded fields, signed dual filters and robust discrimination."
 notes = "explorations/common-modes/APERTURE.md"
+
+[[direction]]
+id = "D252"
+title = "Can an initial layer explain the apparent onset in the signed tube?"
+status = "active"
+question = "What survives from the G13 point response for Kaneko's initial data, signed medians and changing aperture?"
+why = "This separates a finite observation effect from instability of retarded evolution in Kaneko's Open Problem 4."
+first = "Identify the exact boundary residual and compare nested diamonds on shared events. Freeze predictions before new runs."
+kill = "Show that cancellations, conditioning or the changing tube defeat transfer of a point exponent. Test a quantitative window forecast."
+from = ["G13","R141","R156"]
+spark = "Moving the absolute value or dropping one sparse window changes a fitted sign in the published run."
+closest = "Kaneko, Zenodo 23091783 §§6–7. Dable-Heath et al. §III B 4 handle boundary data. G13 studies point growth."
+searched = "29 December 2026. Retarded causal-set evolution with initial data, signed stability, random propagation and tube medians. See the D252 investigation."
+notes = "explorations/kaneko-tube/START.md"
