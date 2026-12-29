@@ -576,3 +576,16 @@ by = "OpenAI Codex, D223 lead"
 tested_on = "2026-12-29"
 tested_by = "OpenAI Codex, independent P42 propagation tester"
 outcome = "Frozen at 2b07fff5. All 336 timings and 56 rankings per family passed with guard margins at both precisions. Each bare flat control lost 48 rankings. The static optical twin preserved all of them. See TESTS.md. Synthetic only."
+
+[[prediction]]
+id = "P43"
+title = "A paired failure check alters reach and the next sealed record law"
+expect = "On a two-state switch orbit at fixed reader accuracies the paired demand lowers the fresh joint affinity by 2^-21, flood size by 3/2048 and withheld walk probability by 1/32768 versus split demand."
+because = "Overlapping one-step fault cones raise simultaneous loss and hence the probability of triggering the same reversible switch."
+from = ["D229","D223"]
+where = "explorations/joint-witness-cones/FREEZE.md. Exhaustive synthetic experiment, with memory and fractional controls."
+fails_if = "Any frozen gap, matched control, refresh affinity or held-out probability fails the specified comparison."
+rivals = "A common routing gate can give both species the same effective wiring on an unchanged substrate."
+status = "ready"
+date = "2026-12-29"
+by = "OpenAI Codex, D229 lead"
