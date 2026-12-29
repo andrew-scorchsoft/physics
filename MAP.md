@@ -59,6 +59,7 @@ flowchart TD
     G38["G38<br/>Boost and accuracy"]
     G39["G39<br/>Two interval lengths"]
     G40["G40<br/>Finite boundary balls"]
+    G41["G41<br/>Exterior forces from extended sources"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -76,6 +77,8 @@ flowchart TD
     F14["F14<br/>The finite cost of modular dilation"]
     F15["F15<br/>Access to a finite interval"]
     F12["F12<br/>One bit after many path records"]
+    F17["F17<br/>A tunable clock and hidden modes"]
+    F18["F18<br/>Planar spectral weight"]
   end
   ORIGINAL["2024 experiment"]
   ORIGINAL --> DS09
@@ -177,6 +180,7 @@ Red outline: failed. Dashed outline: superseded.
 | [R47](RESULTS.md#r47) For scalar Gauss-Bonnet gravity at gamma = 0.9, solving the wave mixing exactly gives a causality limit of 6.6e-4 on the coupling, not the published 1.1e-5. | None | [D26](DIRECTIONS.md#d26) |
 | [R48](RESULTS.md#r48) If sound's squared speed stays below 1/3 of light's and pulsars reach 2 suns, a 1.4-sun star needs a tidal deformability of about 470 or more when matter changes form quickly. When it changes slowly, the floor is no higher than 34 to 42. | None | [D22](DIRECTIONS.md#d22) |
 | [R49](RESULTS.md#r49) A small, dense 1.4-sun twin star, beyond a first family that reaches 2 suns, needs a squared sound speed above about 0.40 of light's if nuclear matter is trusted to saturation, and 0.58 at 1.5 times. That's for quick changes of form and the SLy model. Slow changes have no such limit. | None | [D22](DIRECTIONS.md#d22) |
+| [R50](RESULTS.md#r50) In 149 galaxies, missing mass follows the strength of the visible matter's pull, not how densely that matter is packed by volume. | None | [D245](DIRECTIONS.md#d245) |
 | [R56](RESULTS.md#r56) For the two Figure 53 readings, the largest possible area ratio lies between 74.7664% and 75.09% in the G06B class. The electrical term exceeds 10.14% of the thermal term. | [C08](CLAIMS.md#c08) | [D06](DIRECTIONS.md#d06) |
 | [R57](RESULTS.md#r57) Two horizons in one theory can have the same mass, charge and two shear readings, yet differ in area by over 10.48 percentage points of the reference. | [C08](CLAIMS.md#c08) | [D06](DIRECTIONS.md#d06) |
 | [R58](RESULTS.md#r58) For any finite observation time there is a pair in one theory with identical optimised shear work up to that time, identical mass, charge and chemical potential, yet different areas. | [C08](CLAIMS.md#c08) | [D06](DIRECTIONS.md#d06) |
@@ -437,7 +441,7 @@ Red outline: failed. Dashed outline: superseded.
 | [R534](RESULTS.md#r534) A non-conformally-flat ultrastatic spacetime and a flat lab with one scalar refractive index have identical laws for every finite adaptive stationary-clock and ray experiment with the stated matched local instruments. A second carrier coupled to the background separates the pair. | None | [D228](DIRECTIONS.md#d228) |
 | [R546](RESULTS.md#r546) For a calibrated energy E, translation window A, boost window S, AE and S at least one and small vector error ε, put F=AE exp(S)/ε. The optimal joint dimension is of order SF and boost bandwidth of order F. | None | [D233](DIRECTIONS.md#d233) |
 | [R549](RESULTS.md#r549) In the accessible near-inclusion setting the optimal matrix side length is of order SF for algebra error at most ε/160, even without any translation cap. | None | [D233](DIRECTIONS.md#d233) |
-| [R553](RESULTS.md#r553) For a hard ladder measuring a qubit sign with one repeated relational effect across sectors, the prescribed worst bias under a fixed network disturbance cap is a tridiagonal spectral dual. Adjustable readout admits an exact one-angle semidefinite programme. Independent sealed pure branch records multiply either bias by their joint overlap modulus. | None | [D234](DIRECTIONS.md#d234) |
+| [R553](RESULTS.md#r553) For a hard ladder measuring a qubit sign with one repeated relational effect across sectors, the prescribed worst bias under a fixed network disturbance cap is a tridiagonal spectral dual. Adjustable readout admits an exact one-angle semidefinite programme. Independent sealed pure branch records multiply either bias by their joint overlap modulus. | None | [D234](DIRECTIONS.md#d234), [D245](DIRECTIONS.md#d245) |
 | [R556](RESULTS.md#r556) For the calibrated balanced two-branch array at summed absolute phase difference at most π, product Ramsey rejection is one minus the product of squared quarter-angle cosines. The optimal deterministic half-diamond error is the squared sine of one quarter the sum of absolute differences. | None | [D234](DIRECTIONS.md#d234) |
 | [R559](RESULTS.md#r559) On the uniform four-regular ensemble with fresh fair one-hop OR frames, fixed-history inverse-image cost o(N log N) and the F13 one-third event, two full labelled frames per epoch for floor(log₂ N) epochs fail with probability tending to one. Shuffled addresses require Ω(N log N) frames. The single-frame maximal leakages have orders N and one bit. | None | [D235](DIRECTIONS.md#d235) |
 | [R560](RESULTS.md#r560) A parallel conditional switch changes fresh pair overlap and a second carrier's endpoint probability. With fixed socket indices its orbit has at most 2^floor(N/5) elements at any horizon, insufficient for the packing target. A sparse inverse code also constrains changing schedules. | None | [D235](DIRECTIONS.md#d235) |
@@ -452,6 +456,9 @@ Red outline: failed. Dashed outline: superseded.
 | [R522](RESULTS.md#r522) Under the prefix condition of the graph theorem, every subsequent output test after marking is within D = min(1,(d−1)s/2,√s+s) in total variation of the path-dephased comparison even with a reference, s = (2√(e(1−e)))ⁿ. Pulled-back effects are within D of one diagonal algebra and their commutators have norm at most 2D. | None | [D224](DIRECTIONS.md#d224) |
 | [R527](RESULTS.md#r527) Twelve pooled five-path markers with twelve qubits or 4¹² labels permit visibility (45+√5)/50 on every single-coordinate neighbour question, above the one-use four-label optimum. | None | [D225](DIRECTIONS.md#d225) |
 | [R528](RESULTS.md#r528) On n cyclic d-path sites, d at least three, the limiting optimal minimum visibility for one late coordinate edge equals the uniform cyclic cosine rate–distortion reward at rate lim log(Mq²)/n. The optimum mean has the same limit for any finite rate. | None | [D225](DIRECTIONS.md#d225) |
+| [R585](RESULTS.md#r585) For fixed 0<a<1 and 0<w<1 the greatest length of the scan retaining weight w within ε of ax is of order ε^(1/3) if w≤a and ε if w>a. | None | [D246](DIRECTIONS.md#d246) |
+| [R589](RESULTS.md#r589) Smooth separated radial averages of the corrected outer force admit a sharp one-sided allowance GM W_L max(k′/R) for arbitrary extra mass at most M under the stated spectral calibration. Abrupt bins can diverge. | None | [D248](DIRECTIONS.md#d248) |
+| [R590](RESULTS.md#r590) In the doubled scalar normalisation, matching finitely many exact static wave numbers and an almost-everywhere band with reflection tolerance ρ costs total planar weight Σq plus bandwidth times log(1/ρ)/π. A finite semidefinite optimisation handles static error bars. | None | [D247](DIRECTIONS.md#d247) |
 
 ## The thread running through it
 
