@@ -83,6 +83,8 @@ That leaves three ways to get Einstein's drag sign from a linear, steady medium.
 | States of negative probability | Allowed only if a gauge symmetry hides them |
 | Gain | Ground-state matter is spontaneously excited |
 
+> **Correction by the lead, after a [follow-up](P-GAIN.md).** The 10 keV cutoff below assumes the noise in each channel is independent. Noise that is matched between the drag channel and the stress channel escapes it. So this limits simple gain, not every driven medium.
+
 **Deciding calculation (NUMERICAL, `i_gain.py`).** Suppose the gain sits on the light cone, as a medium that looks relativistic would need.
 Averaged over directions, the excitation rate through the drag channel **equals** the rate at which the same transition run backwards would emit gravitons. The ratio is exactly 1 for quadrupole transitions.
 As a check, my graviton formula gives $5.70\times10^{-40}$ per second for hydrogen 3d to 1s. [Boughn and Rothman](https://arxiv.org/abs/gr-qc/0605052) give $5.7\times10^{-40}$.
