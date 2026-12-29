@@ -6,6 +6,14 @@
 
 **Kill condition: met for records that are evidence of the event.** Any reference good enough to say *when* the event happened, to within a fraction $f$ of the packet, opens a perfect test at a cost of about $2.3f$. A range with stable records and a locked test does exist, but only where the records tell their keepers almost nothing about the event. [MEDIUM](MEDIUM.md) reached the same verdict from the hardware side, and found the residue protocol below independently.
 
+
+> **Corrections, 29 December 2026.** From [a separate referee](REVIEW5.md), who redid the arguments with separate code. Exact wording is in the review.
+> * The boxed bound is **PROVED** for a pure sign under any shift law, and for any influence if the common shift is uniform and independent of the signal. "Uniform marginals are enough" is **FALSE**.
+> * The 1.17 w/M protocol needs a sign that flips under a step of c ≥ w slots. A sign that sums to zero on every class modulo c costs about 2c/M. For other signs, with only the relative shift known, the price is OPEN.
+> * The floor of about 0.12 w/M is **PROVED**. Its constant falls to 0.10 at w = M/2.
+> * "If both keepers can date the event to f, the price is about 2.3f" was unproved as worded. [A different protocol](DATED.md) gives it for every balanced sign.
+> * G → (1−p) + 4δ(1−δ/p) is reached only as M grows, and only for signs that flip under half a turn.
+
 ## Definitions
 
 Address $i$, Alice's label $l=i+g$, Bob's $l'=i+h$, with $(g,h)$ drawn from $\mu$ afresh on every run, and $\rho=h-g$ with law $\nu$. $G$ is averaged over $\mu$. **$\delta$ is the chance that a row returns the wrong label on named runs, averaged over addresses and over the shifts that $\mu$ really produces.** Two other rules give different answers (part 8, PPT, $M=8$, $\delta=0.05$):

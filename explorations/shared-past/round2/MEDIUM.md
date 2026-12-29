@@ -6,6 +6,11 @@
 
 Notation: $M$ slots of width $\tau$, packet span $M\tau$. $h$ is Bob's clock offset minus Alice's, in slots. $G$ and $\delta$ are as in [THEOREM](../THEOREM.md).
 
+
+> **Corrections, 29 December 2026.** From [a separate referee](REVIEW5.md), who redid the arguments with separate code. Exact wording is in the review.
+> * "Residues modulo 3, 5 and 7 open a lasting offset without losing a run" is **FALSE** in general. They fix it only up to the product of the usable moduli, which is 105 at M = 420 and nothing for the alternating sign at M = 64. Giving up one run always works.
+> * One secret relative offset is enough for the bound, for any influence. The proof needed one more step, given in the review.
+
 ## 1. The kill, tried first
 
 **On one run, reading both rows does give $h$ (PROVED).** Alice reads $i+g$, Bob reads $i+h_B$, and the difference is $h=h_B-g$ exactly, even on an influence run. It costs the slot coherence, so it consumes that run. The theorem averages over the shifts and covers every message protocol, including this one. So with a fresh uniform $h$ on each run the lock holds: $G\le D_{\rm rec}+4\delta(1-\delta)$.

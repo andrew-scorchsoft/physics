@@ -6,6 +6,11 @@
 
 $E$ is the error on equal labels, $U$ on unequal ones, $\delta$ the worse holder's worst case. Everything below is at $G=1$ unless stated.
 
+
+> **Corrections, 29 December 2026.** From [a separate referee](REVIEW5.md), who redid the arguments with separate code. Exact wording is in the review.
+> * Theorem 9 stands, and needs only average errors. Lemma 8 must say that S's label follows one holder's.
+> * In Protocol 3 the two holders' errors differ, so a public coin must swap their roles for the table to give the worse one. From M = 12 up the table rests on the formula, not on simulation.
+
 ## What was tried
 
 | Attempt | Result | Where it sticks |
