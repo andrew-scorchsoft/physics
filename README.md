@@ -58,6 +58,7 @@ We also tried letting each galaxy mix the speeds predicted from its visible matt
 | If you want to | Go to |
 | --- | --- |
 | See how everything connects | [MAP.md](MAP.md) |
+| Follow Andrew’s questions and how the two AI systems contributed | [RESEARCH-JOURNEY.md](RESEARCH-JOURNEY.md) |
 | See what we think is new, big or small, and who could use it | [NEW.md](NEW.md) |
 | See how far each paper has been checked | [READINESS.md](READINESS.md) |
 | Check what we claim, and what failed | [RESULTS.md](RESULTS.md) |
