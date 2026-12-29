@@ -1,0 +1,11 @@
+A. G_lin[chi w dt dt]: 00: 0  0i: [0, 0, 0]
+   xx: -w(t)*Derivative(chi(x, y, z), (y, 2))/2 - w(t)*Derivative(chi(x, y, z), (z, 2))/2   xy: w(t)*Derivative(chi(x, y, z), x, y)/2
+   inside R (chi=1): GR -> True
+   Fierz-Pauli mass term inside R: [[0, 0, 0, 0], [0, m**2*w(t)/2, 0, 0], [0, 0, m**2*w(t)/2, 0], [0, 0, 0, m**2*w(t)/2]]
+   G_00[h] = 0 + (d_i d_j h_ij - lap h_jj)/2, i.e. a spatial divergence
+B. I1 and I2 both annihilate h=kk: True
+   full gauge invariance needs: {b: -a}
+   exchange - [T.S - TS/2 + beta TS] = 0   beta = (a + b)/(2*(a + 3*b))
+   beta at b=-a (GR): 0   b=0 (four Maxwell fields): 1/2
+C. gamma(beta) = -(2*beta - 1)/(2*beta + 1)  beta=1/2 -> 0
+   Cassini |gamma-1| ~ 2.3e-5 -> beta <~ 5.75e-06

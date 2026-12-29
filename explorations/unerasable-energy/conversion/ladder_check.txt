@@ -1,0 +1,22 @@
+two equal                 free couplings by null space 1   rational rank 1
+1,1,2                     free couplings by null space 1   rational rank 1
+1,2 (too few copies)      free couplings by null space 2   rational rank 1
+2,2,2,3,3                 free couplings by null space 1   rational rank 1
+1,1,r2,r2                 free couplings by null space 2   rational rank 2
+1,1,r2,r2,1+r2            free couplings by null space 2   rational rank 2
+operator check, gaps 1,1,sqrt2,sqrt2 with a=(.7,.7,-.4,-.4): random energy-preserving unitary
+  a= [0.7, 0.7, -0.4, -0.4] ||[U,A]|| = 0.0
+  a= [0.7, 0.6, -0.4, -0.4] ||[U,A]|| = 0.087391
+Pexider ladder: a1(n)+a2(m)=f(n+m), solution dimension (3 = two constants and one slope)
+   2 2 dim 3
+   2 5 dim 3
+   4 4 dim 3
+Block bound: worst mismatch allowed |a1/w1-a2/w2| <= (K+|a2|/2)/(N w1); test by scan
+   N=    1 actual max deviation 0.59289  bound 0.80000  feasible True
+   N=   10 actual max deviation nan  bound 0.08000  feasible False
+   N=  100 actual max deviation nan  bound 0.00800  feasible False
+   N= 1000 actual max deviation nan  bound 0.00080  feasible False
+   K=.6 N=    1 actual 0.89289 bound 1.10000 feasible True
+   K=.6 N=   10 actual 0.02711 bound 0.11000 feasible True
+   K=.6 N=  100 actual 0.00140 bound 0.01100 feasible True
+   K=.6 N= 1000 actual 0.00012 bound 0.00110 feasible True

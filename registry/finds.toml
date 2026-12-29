@@ -4063,6 +4063,49 @@ result = "R577"
 why = "Prospective synthetic check of the accompanying analytical bounds and controls."
 
 [[find]]
+id = "N266"
+title = "Exact freedom to slice time, strictly local analytic rules and travelling signals can't all hold on a lattice, but tiny tails are enough"
+size = "useful"
+results = ["R578", "R579"]
+use = "People building canonical gravity on lattices or tetrahedra, who want constraints that close exactly. It says which condition to relax, and by how little."
+closest = "Wall 1201.2489 and Smolin gr-qc/9609034 on ultralocal constraints. Bahr, Dittrich and He 1011.3667 suggest non-local theories may be needed. Lemm and Wessel 2411.19241 for commuting quantum terms. Haah and others 1801.03922 for commutators and tails."
+ours = "We found no earlier example of a proof without site clocks, of analyticity as the deciding condition, or of the pair of results together."
+search = "light"
+searched = "29 December 2026. A full round for the first version of the claim. One short round for these sharper versions. Zenodo record 24561963 was restricted."
+paper = "maybe"
+paper_note = "A short note for the lattice gravity community. It first needs a full search on the sharper claims, a referee for the final wording and a worked gravity example."
+notes = "explorations/exact-agreement/README.md"
+
+[[find]]
+id = "N267"
+title = "A preferred frame in the noise doesn't keep empty space dark in a published classical gravity"
+size = "useful"
+results = ["R580"]
+use = "Groups building classical, noisy theories of gravity. The next version has to change gravity's average response to matter above some energy, because no choice of noise is enough."
+closest = "Oppenheim 1811.03116 eqs 129-130 and Diosi 2404.07723 eq 29 already have infinite heating from local noise. Our Gravity 23 implies the infinity."
+ours = "We found no earlier example of the rate for this kernel, or of a floor for gravity that no coupling can beat."
+search = "light"
+searched = "29 December 2026. arXiv, INSPIRE with citing papers, and the web, by two agents. Zenodo search was of no use."
+tell = "It bears on Oppenheim and Sajjad's Appendix C, which they call brief and leave for future work. Andrew hasn't written to them. Not yet worth an email: it needs a fresh referee and a check of the sky limit first."
+paper = "maybe"
+paper_note = "It could go into the next version of Gravity 23, which needs nine repairs anyway."
+notes = "explorations/preferred-frame-glow/README.md"
+
+[[find]]
+id = "N268"
+title = "On a chain, how far observers' clocks can differ and still agree is set exactly by the signal speed"
+size = "small"
+results = ["R582"]
+use = "People simulating chains with regions at different times, and people building lattice models where each site has its own time. In the records programme, it lets reachability on a chain be read from local rules."
+closest = "Haah and others 1801.03922, Lemma 6, for the cutting tool. Lienert and Tumulka 1706.07074 conjecture a continuum relative of the upper limit. Space-time meshing, cs/0206002."
+ours = "We found no earlier example of the largest clock difference being exactly one over the speed. It may be folklore."
+search = "light"
+searched = "29 December 2026. About 45 arXiv queries, some INSPIRE citation lists and three web searches. Not Zenodo or GitHub."
+paper = "maybe"
+paper_note = "It would strengthen a note built on N266."
+notes = "explorations/exact-agreement/best-tilt/REPORT.md"
+
+[[find]]
 id = "N269"
 title = "How often a frequency shift can keep enough signal"
 size = "useful"

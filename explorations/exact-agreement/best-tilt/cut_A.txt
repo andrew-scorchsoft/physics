@@ -1,0 +1,27 @@
+A. nearest-neighbour chain, v = 2. Uniform ramp T_{j+1}-T_j = delta*L.
+   predicted rate = arccosh(1/x) - sqrt(1-x^2), x = v*delta  (decay of the signal along the tilt line)
+   L= 8 v*tilt=0.5  tail at 64,128,192,256 sites: 4.9e-14 3.8e-14 2.8e-14 1.8e-14   rate 0.498  predicted 0.451
+   L= 8 v*tilt=0.7  tail at 64,128,192,256 sites: 1.3e-07 4.3e-13 3.1e-14 2.4e-14   rate 0.205  predicted 0.181
+   L= 8 v*tilt=0.8  tail at 64,128,192,256 sites: 4.6e-05 4.5e-08 6.5e-11 1.1e-13   rate 0.106  predicted 0.093
+   L= 8 v*tilt=0.9  tail at 64,128,192,256 sites: 3.6e-03 2.0e-04 1.5e-05 1.4e-06   rate 0.039  predicted 0.031
+   L= 8 v*tilt=1.0  tail at 64,128,192,256 sites: 6.9e-02 3.9e-02 2.8e-02 2.2e-02   rate nan  predicted 0.000
+   L= 8 v*tilt=1.1  tail at 64,128,192,256 sites: 3.3e-01 3.3e-01 3.3e-01 3.3e-01   rate nan  predicted 0.000
+   L= 8 v*tilt=1.3  tail at 64,128,192,256 sites: 7.7e-01 7.7e-01 7.7e-01 7.7e-01   rate nan  predicted 0.000
+   L=16 v*tilt=0.5  tail at 64,128,192,256 sites: 4.1e-14 3.8e-14 3.1e-14 2.6e-14   rate 0.473  predicted 0.451
+   L=16 v*tilt=0.7  tail at 64,128,192,256 sites: 2.2e-07 7.4e-13 3.1e-14 2.4e-14   rate 0.204  predicted 0.181
+   L=16 v*tilt=0.8  tail at 64,128,192,256 sites: 7.7e-05 7.6e-08 1.1e-10 1.9e-13   rate 0.105  predicted 0.093
+   L=16 v*tilt=0.9  tail at 64,128,192,256 sites: 5.9e-03 3.3e-04 2.5e-05 2.3e-06   rate 0.039  predicted 0.031
+   L=16 v*tilt=1.0  tail at 64,128,192,256 sites: 1.1e-01 6.0e-02 4.3e-02 3.4e-02   rate nan  predicted 0.000
+   L=16 v*tilt=1.1  tail at 64,128,192,256 sites: 4.7e-01 4.6e-01 4.6e-01 4.6e-01   rate nan  predicted 0.000
+   L=16 v*tilt=1.3  tail at 64,128,192,256 sites: 8.6e-01 8.6e-01 8.6e-01 8.6e-01   rate nan  predicted 0.000
+   L=32 v*tilt=0.5  tail at 64,128,192,256 sites: 4.3e-14 3.0e-14 2.3e-14 1.5e-14   rate 0.427  predicted 0.451
+   L=32 v*tilt=0.7  tail at 64,128,192,256 sites: 3.8e-07 1.3e-12 2.4e-14 1.8e-14   rate 0.196  predicted 0.181
+   L=32 v*tilt=0.8  tail at 64,128,192,256 sites: 1.3e-04 1.3e-07 1.9e-10 3.3e-13   rate 0.104  predicted 0.093
+   L=32 v*tilt=0.9  tail at 64,128,192,256 sites: 9.8e-03 5.5e-04 4.3e-05 3.9e-06   rate 0.039  predicted 0.031
+   L=32 v*tilt=1.0  tail at 64,128,192,256 sites: 1.7e-01 9.5e-02 6.8e-02 5.3e-02   rate nan  predicted 0.000
+   L=32 v*tilt=1.1  tail at 64,128,192,256 sites: 6.2e-01 6.1e-01 6.0e-01 6.0e-01   rate nan  predicted 0.000
+   L=32 v*tilt=1.3  tail at 64,128,192,256 sites: 8.5e-01 8.4e-01 8.4e-01 8.4e-01   rate nan  predicted 0.000
+
+real	0m16.113s
+user	0m16.025s
+sys	0m0.076s

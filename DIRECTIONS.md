@@ -200,9 +200,14 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D234 · How much shared phase reference does a collective clock test consume?](#d234) | Idea | With local energy conservation and a finite shared reference as the only coherent link, what is the minimum excitation cutoff for an unconditional two-site extreme-mode comparison at error δ, returning the reference within trace distance η and preserving specified sealed timing records? |
 | Not yet | [D235 · Can a changing socket schedule generate the required packing?](#d235) | Done | On a random four-regular graph, can a local reversible switch with changing roles and fresh labelled pilot failures create fractional packing of at least N/(5r) at r=ceil((ln N)²) with probability at least one half in C log N epochs for some fixed C? |
 | Not yet | [D236 · Does the cost of a visible interval survive a change of interaction?](#d236) | Done | Can a non-parity coupling or physically restricted set of verifier inputs beat the square-root logarithmic penalty at one query while exposing a fixed interval throughout a window? |
+| Not yet | [D237 · Does a record of energy that nobody can erase force gravity?](#d237) | Done | Suppose energy in any region can always be read from outside, no operation inside can erase or fake that record, all forms of energy can be converted into each other, and observers who slice history differently must agree. Is the low-energy response of geometry then Einstein's, up to G and the cosmological constant? |
 | Not yet | [D238 · How much does one fixed reverse comparison cost?](#d238) | Done | For the F16 binomial orbit what is the least all-input one-letter error allowing one fixed preparation and one fixed right operation to sustain constant mean reverse probability? |
 | Not yet | [D239 · Can a local controller build the long branches it can exploit?](#d239) | Idea | Can bounded local memory selecting the next roles from earlier pilot records achieve the uniform-start F13 threshold in C log N epochs? |
 | Not yet | [D240 · Can the transport hardware enforce an asymmetric choice of controls?](#d240) | Next | Can one coupled local dynamics carry the record payload and modular probe and supply a reproducible reverse comparison while physically excluding the reusable mirror and phase controls at the same deadline? |
+| Not yet | [D241 · Does entanglement through gravity prove as much if matter and field aren't separate systems?](#d241) | Done | With gravity's constraints imposed, so that a mass can't be separated from its field, does it still follow that a classical mediator can't entangle two masses? Is the correction small compared with the entangling phase, or as large as the phase? |
+| Not yet | [D242 · Does exact agreement on a network always stop signals?](#d242) | Done | If the points of a finite-range network can be advanced in any order with exactly the same result, up to relabelling, must every signal stop within a few cells? Does that still hold for pure gravity, where no site owns its own clock? |
+| Not yet | [D243 · Does empty space shine in a published classical gravity with a preferred frame?](#d243) | Done | In the preferred-frame theory of equation (C1) of 2605.05375, how fast does empty flat space make light and electron pairs, for every allowed coupling? Does any choice stay dark, and is its average law still acceptable? |
+| Not yet | [D244 · Does the best way of slicing time reveal the signal speed?](#d244) | Done | For a lattice system with a true signal speed v, look at every family of local advances that agree exactly and reproduce its dynamics. Is the largest difference allowed between neighbouring clocks about 1/v? |
 | Not yet | [D245 · Can transfer to hidden oscillations imitate the slowing of every clock?](#d245) | Done | When a calibrated clock can exchange excitation with a passive sector, how closely can several tunings reproduce a common time dilation without giving away the transfer? Can the same kind of positive response explain an exterior halo or select three dimensions? |
 | Not yet | [D246 · How much control of a second mode defeats the clock test?](#d246) | Done | With a fixed readout e and slope operator P_e plus eta times an orthogonal rank-one projector, how does the maximum length of a successful frequency scan depend on the second slope eta and the resolution? |
 | Not yet | [D247 · What can a finite pulse reveal about a hidden spatial direction?](#d247) | Done | For a source and detector of known finite aperture, which time gates and steady readings force the largest lower bound on positive planar spectral weight at fixed noise and duration? |
@@ -2867,6 +2872,22 @@ Can a non-parity coupling or physically restricted set of verifier inputs beat t
 - **Closest published work:** Time-band restrictions, geometric modular action, fermionic mode estimates and full-algebra commutator averages. See LAST-REVIEW and ALGEBRA-SEARCH. Searched: 29 December 2026. Independent searches for finite inclusions, approximate time-band commutants, multibody access and coherent queries. No general transfer located.
 - **Working notes:** [explorations/records-and-access/RESTART.md](explorations/records-and-access/RESTART.md)
 
+<a id="d237"></a>
+### D237 · Does a record of energy that nobody can erase force gravity?
+
+**Not scored yet · Done**
+
+Suppose energy in any region can always be read from outside, no operation inside can erase or fake that record, all forms of energy can be converted into each other, and observers who slice history differently must agree. Is the low-energy response of geometry then Einstein's, up to G and the cosmological constant?
+
+- **Why it matters:** The bridge from quantum records to gravity stops because geometry alone doesn't fix how it responds to energy. A record principle would supply the missing step without counting states.
+- **First step:** Search for the whole chain and each link. Separately test whether free conversion of energy forces a universal response, whether an unerasable outside record excludes scalar and vector fields, and whether agreement between slicings fixes the dynamics.
+- **What would kill it:** It's already published, the record condition is the constraint in other words, or a relativistic rival to general relativity passes every condition.
+- **How it ended:** No, as worded. Free conversion leaves room for an extra field. An exact, prompt record needs a massless graviton in a simple linear setting, but scalar-tensor gravity passes too. Agreement between slicings gives general relativity only with inputs we cannot derive from records, and that is published. A slightly wrong record can live on local parts.
+- **Grows from:** [R568](RESULTS.md#r568), [R413](RESULTS.md#r413), [R482](RESULTS.md#r482)
+- **What we saw:** F08 needs a witness outside the experimenter's control. The field outside a box already witnesses its total energy, whatever is done inside.
+- **Closest published work:** Gomes and Butterfield 2010.16199, Gomes and Shyam 1608.08236, Hinterbichler et al. 2205.12272, Marolf 1409.2509, Andrade, Marolf and Deffayet 1010.2535, Zongmin Liu zenodo.21907559. Searched: 29 December 2026. arXiv, INSPIRE, Zenodo and the web. GitHub search returned nothing usable. Several older papers read as abstracts only.
+- **Working notes:** [explorations/unerasable-energy/README.md](explorations/unerasable-energy/README.md)
+
 <a id="d238"></a>
 ### D238 · How much does one fixed reverse comparison cost?
 
@@ -2913,6 +2934,70 @@ Can one coupled local dynamics carry the record payload and modular probe and su
 - **What we saw:** F16 needs no physical inversion if two linear transport controls exist. The all-cut Walsh blind subspace fails against richer tied local phases.
 - **Closest published work:** Forward correlator protocols and toric phase designs supply ingredients, without pricing this common transport and sealed reader. Searched: 29 December 2026. SEARCH and FINAL-SEARCH in records-and-access, with F15 and F14 interface comparisons. No general physical implication found.
 - **Working notes:** [explorations/physical-observer/README.md](explorations/physical-observer/README.md)
+
+<a id="d241"></a>
+### D241 · Does entanglement through gravity prove as much if matter and field aren't separate systems?
+
+**Not scored yet · Done**
+
+With gravity's constraints imposed, so that a mass can't be separated from its field, does it still follow that a classical mediator can't entangle two masses? Is the correction small compared with the entangling phase, or as large as the phase?
+
+- **Why it matters:** Planned experiments rest on treating the two masses and the field as separate systems. Our own G23 may do the same.
+- **First step:** Two agents who can't see each other's work compare the entangling phase for two masses with the size of the correction from the constraints. A third searches. A fourth checks what G23 assumes.
+- **What would kill it:** Already done for gravity, the correction is negligible in every formulation, or its size depends only on convention.
+- **How it ended:** The experiments keep their meaning: the correction is about 1e-25 rad against a phase of 0.25. A classical field with its own state still cannot entangle two masses. One fixed entirely by the masses can. The attack on G23 found its theorems sound and its headline too strong.
+- **Grows from:** [R568](RESULTS.md#r568), [G23](PAPERS.md#g23)
+- **What we saw:** The energy record in D237 lives partly outside the mass that carries it, so the mass and its field were never two systems.
+- **Closest published work:** Spalvieri, Garmier and Giacomini 2512.19806, Di Biagio 2511.02683, Boulle and Franzmann 2512.17024, Xu 2612.42534. Searched: 29 December 2026. INSPIRE, arXiv, Zenodo, GitHub and the web. No theorem or counterexample found for gravity itself.
+- **Working notes:** [explorations/entangling-without-parts/README.md](explorations/entangling-without-parts/README.md)
+
+<a id="d242"></a>
+### D242 · Does exact agreement on a network always stop signals?
+
+**Not scored yet · Done**
+
+If the points of a finite-range network can be advanced in any order with exactly the same result, up to relabelling, must every signal stop within a few cells? Does that still hold for pure gravity, where no site owns its own clock?
+
+- **Why it matters:** Lattice and loop approaches to quantum gravity want that freedom to hold exactly. If exactness, local rules and signals can't coexist, those programmes have to choose one to give up.
+- **First step:** One agent referees the short proof from the claim alone. One searches the loop quantum gravity work on propagation. One tries to remove the clock condition or build a counterexample.
+- **What would kill it:** The general statement is already published, the proof fails, or a local network with exact agreement and travelling signals exists once the clock condition goes.
+- **How it ended:** Yes for strictly local, analytic rules that close exactly with smooth coefficients (R578). No once the rules have exponentially small tails (R579), or sudden pulses. The hoped-for light cone from agreement fails as worded.
+- **Grows from:** [R568](RESULTS.md#r568)
+- **What we saw:** A solver testing whether agreement between observers forces general relativity found that on a lattice it stops signals instead.
+- **Closest published work:** Wall 1201.2489, Smolin gr-qc/9609034, Bahr, Dittrich and He 1011.3667, Lemm and Wessel 2411.19241, Haah and others 1801.03922. Searched: 29 December 2026. INSPIRE, arXiv, Zenodo, GitHub and the web for the first claim. One short round for the sharper ones.
+- **Working notes:** [explorations/exact-agreement/README.md](explorations/exact-agreement/README.md)
+
+<a id="d243"></a>
+### D243 · Does empty space shine in a published classical gravity with a preferred frame?
+
+**Not scored yet · Done**
+
+In the preferred-frame theory of equation (C1) of 2605.05375, how fast does empty flat space make light and electron pairs, for every allowed coupling? Does any choice stay dark, and is its average law still acceptable?
+
+- **Why it matters:** Gravity 23 leaves this theory as 'yes, if'. A clear answer would either hand its authors a surviving theory or give a number that data can limit.
+- **First step:** Two agents work from the published equation, one of them blind. Compare the noise with the least that the theory's average response allows, over all energies and directions.
+- **What would kill it:** Already done, the equation doesn't fix the noise at the energies that matter, or it follows from Gravity 23 with nothing to add.
+- **How it ended:** It shines for every allowed coupling, at an infinite rate as written, and no choice of noise helps while the average pull is Einstein's. Two derivations agree, one of them blind.
+- **Grows from:** [G23](PAPERS.md#g23)
+- **What we saw:** A fresh referee of Gravity 23 found that this row of its table could be settled by a direct calculation.
+- **Closest published work:** Oppenheim 1811.03116 eqs 129-130 and Diosi 2404.07723 eq 29 on local noise heating the vacuum. Oppenheim and Sajjad 2605.05375. Gravity 23, Theorem 3. Searched: 29 December 2026. arXiv, INSPIRE with citing papers, and the web, by two agents. Zenodo search was of no use.
+- **Working notes:** [explorations/preferred-frame-glow/README.md](explorations/preferred-frame-glow/README.md)
+
+<a id="d244"></a>
+### D244 · Does the best way of slicing time reveal the signal speed?
+
+**Not scored yet · Done**
+
+For a lattice system with a true signal speed v, look at every family of local advances that agree exactly and reproduce its dynamics. Is the largest difference allowed between neighbouring clocks about 1/v?
+
+- **Why it matters:** For one chosen family the answer is no. If it holds for the best family, the light cone would follow from asking observers to agree, which is the step the records programme needs.
+- **First step:** Take free fermions on a chain, where v is known exactly. Search over switching rules for the largest clock difference that keeps the tails exponential, and compare it with 1/v.
+- **What would kill it:** A system where every family needs a much smaller clock difference than 1/v, or a published theorem on switched evolutions that already settles it.
+- **How it ended:** Yes in one dimension (R582): over all families, the largest allowed clock difference per site is one over the signal speed of the whole system. In more dimensions only the upper bound is proved.
+- **Grows from:** [R578](RESULTS.md#r578), [R579](RESULTS.md#r579)
+- **What we saw:** A referee showed that wasteful pulses can shrink the allowed clock difference without changing the physics, so only the best family could carry meaning. The free-fermion tails stopped being exponential near clock difference times speed equal to 1.
+- **Closest published work:** Haah and others 1801.03922, Lemma 6, for the cutting tool. Lienert and Tumulka 1706.07074 for a continuum relative. Petrat and Tumulka 1308.1065. Wilming and Werner 2006.10062. Searched: 29 December 2026. About 45 arXiv queries, some INSPIRE citation lists and three web searches. Not Zenodo or GitHub.
+- **Working notes:** [explorations/exact-agreement/README.md](explorations/exact-agreement/README.md)
 
 <a id="d245"></a>
 ### D245 · Can transfer to hidden oscillations imitate the slowing of every clock?
