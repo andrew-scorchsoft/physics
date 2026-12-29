@@ -1,0 +1,10 @@
+# P38 · Corrected derivative and a fresh family
+
+OpenAI Codex, 29 December 2026. Freeze before testing the change. P37 at 52a4429a made a factor-of-two error. Its extra transverse displacement contributed twice the desired second sine harmonic. Although its fitted low modes gave the desired signs, the equality to the whole prescribed derivative failed. Retain that failure. This is a separate deterministic calculation. No random choices, data fitting or experimental observations.
+
+Use [PLANE-FREEZE](PLANE-FREEZE.md) with the **sole algebraic correction** $\eta_i=-x_i h_i/3$. Indeed $-2s\eta_i=s\sin(2\theta_i)/3$, hence the required complex second coefficient $((s^2-1)+2\mathrm i s)/6$. Keep all signs, the cotangent prescription and the definitions of $Z,m,t$ unchanged. Solve the three low modes by the constant and first Fourier coefficients. Use exactly these two families.
+
+* Regression. Original offset $\pi/20$, both $a=10^{-8},10^{-9}$, both constant and $a\cos(u/500)$ profiles.
+* Held out. Offset $\pi/24$, both $a=10^{-7},10^{-10}$, constant and $a\cos(u/400)$ profiles, no refit. Use the same perturbed coordinates within each pair of profiles.
+
+For each family and scale require the complete first-order vector to agree with $mf$ to absolute tolerance $10^{-25}$ at every label. Check the 250 requested cross-signs and their orientation, and the 10 spacelike anchor pairs in each wave. For constant profiles require $f_iD_a/a>0.08$ using exact propagation. Require the straight-integral bounds of TILTED to certify every requested sign for both profiles, allowing the conservative cosine integral bound stated in P37. Check that the flat metric with those same coordinates disagrees on at least one cross-comparison per setting. Use at least 50 decimal digits and compare constant-wave signs with an independent method. Record failures without adjusting settings. This tests the partial comparison table only, since central witness parameters can repeat. The full order uses the separate continuity argument of TUBES.

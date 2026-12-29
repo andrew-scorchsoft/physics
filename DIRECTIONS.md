@@ -25,8 +25,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D193 · Can a pair of mobile clocks implement an annular measurement?](#d193)
 - [D203 · How much calibration buys curvature alone?](#d203)
 - [D204 · Can a scheduled pulse certify the losses of ordinary events?](#d204)
-- [D213 · Can an ordinary plane gravitational wave force a small impossible flat order?](#d213)
 - [D218 · How can a reset be certified without assuming the neighbourhood it is meant to reveal?](#d218)
+- [D222 · How many events does the 50-event Weyl test actually need?](#d222)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -173,12 +173,13 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D210 · What can imperfect histories rule out about dimension and conformal geometry?](#d210) | Done | Can a finite observable exclude a class of geometries despite shared losses, and does the same evidence predict the response to stress? |
 | Not yet | [D211 · Do enduring, independently testable records select their own neighbours?](#d211) | Done | Can the same quantum process support many persistent records in inequivalent subsystem descriptions with different influence relations? What extra interventions fix the ambiguity? |
 | Not yet | [D212 · Which physical resources must independent learners keep replacing?](#d212) | Done | Can different update laws sustain reliable adaptation to fresh challenges with independent checks, under the same limits on preparation, faults, messages and reset? |
-| Not yet | [D213 · Can an ordinary plane gravitational wave force a small impossible flat order?](#d213) | Next | In a causally convex patch of a linearly polarised quadratic vacuum wave before its first focus, does a strict finite order occur that cannot fit in flat four-space? Give a lower bound on its sampling probability or prove that all such orders fit. |
+| Not yet | [D213 · Can an ordinary plane gravitational wave force a small impossible flat order?](#d213) | Done | In a causally convex patch of a linearly polarised quadratic vacuum wave before its first focus, does a strict finite order occur that cannot fit in flat four-space? Give a lower bound on its sampling probability or prove that all such orders fit. |
 | Not yet | [D214 · Can one marked event replace four supplied clocks in a curvature experiment?](#d214) | Idea | At one forced interior event in a conformal diamond, with no clock tags or coordinates, which passive exposure and directed replay budget suffice for scalar curvature at that same event? |
 | Not yet | [D215 · Can bounds on curvature control the number of subsets picked out at fixed radius?](#d215) | Done | Do upper bounds on curvature and its first derivatives bound the VC dimension of unit metric balls, and what does the answer imply for time slices of chronological pasts? |
 | Not yet | [D216 · Does using only linear storage double the best read budget?](#d216) | Done | With no protected bits and k fair answers, can any joint code at positive storage rate approach the leading support cost of repetition under independent erasures or flips? |
 | Not yet | [D217 · What is the read cost at a specified storage rate?](#d217) | Idea | For independent binary flips and m at most k/R at fixed 0<R<capacity, what is the infimum of L/(k ln k) under 90% simultaneous success? Can overlapping supports beat separate short codes? |
 | Not yet | [D218 · How can a reset be certified without assuming the neighbourhood it is meant to reveal?](#d218) | Next | In a recorder with bounded interaction strength, unknown sparse pair phases and a trusted independent reference, what spectator coverage and precision suffice to certify that a real reset is close enough to an operation on just one cell to infer an influence gap? |
+| Not yet | [D222 · How many events does the 50-event Weyl test actually need?](#d222) | Next | For the symmetric plane wave in a fixed bounded pre-focus window, what retained count gives 95% power to the five-anchor certificate scan as amplitude tends to zero, uniformly over independent measurable retention above a fixed floor? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -2457,17 +2458,18 @@ Can different update laws sustain reliable adaptation to fresh challenges with i
 <a id="d213"></a>
 ### D213 · Can an ordinary plane gravitational wave force a small impossible flat order?
 
-**Not scored yet · Next**
+**Not scored yet · Done**
 
 In a causally convex patch of a linearly polarised quadratic vacuum wave before its first focus, does a strict finite order occur that cannot fit in flat four-space? Give a lower bound on its sampling probability or prove that all such orders fit.
 
 - **Why it matters:** A low-complexity physical source would make a test for curvature under unknown losses more useful than an engineered interpolation.
 - **First step:** Fix H proportional to x²−y² on a short slab. Use the transverse oscillator action before conjugacy. Bound the flat realisation independently of the chosen source layout.
 - **What would kill it:** High transverse powers or fitting a different metric to every comparison no longer test this source. A fitted flat realisation kills that pattern.
+- **How it ended:** R513–517. A fixed 50-event order occurs in a symmetric plane wave and near every nonzero Weyl point. It excludes a single flat chart with inherited comparisons. The first coordinate prescription failed an identity. The corrected one passed a separate test.
 - **Grows from:** [D210](DIRECTIONS.md#d210)
 - **What we saw:** The strict order construction needs higher harmonics and a very small event budget per unit density. A plane wave lacks those harmonics.
 - **Closest published work:** Nenashev and Baranovskii need exact nulls. Ibrahim and Bombelli use a geodesic-deviation estimate. Neither yields this strict finite witness. Searched: 29 December 2026. See FINAL-SEARCH.md and SEARCH.md in histories-select-geometry. Targeted searches also included plane waves, causal sets, forbidden orders and finite Weyl estimates.
-- **Working notes:** [explorations/histories-select-geometry/VACUUM.md](explorations/histories-select-geometry/VACUUM.md)
+- **Working notes:** [explorations/histories-select-geometry/PLANE.md](explorations/histories-select-geometry/PLANE.md)
 
 <a id="d214"></a>
 ### D214 · Can one marked event replace four supplied clocks in a curvature experiment?
@@ -2545,6 +2547,21 @@ In a recorder with bounded interaction strength, unknown sparse pair phases and 
 - **What we saw:** A conjugated reset looks perfect on every basis input, yet the supplemental echo loses its whole phase contrast. A large coherent disturbance can also consist of many individually weak pair phases.
 - **Closest published work:** Sarovar et al. 1908.09855 detect classes of crosstalk and Lin et al. 1910.07511 use an uncorrelated input to address preparation and measurement ambiguity. The promise and target here are different. Searched: 29 December 2026. Focused screen for reset and spectator crosstalk, independent preparation calibration, hidden qubit tomography and phase-gauge identification. See PRIOR-FINAL.md and RESTART.md. Needs a fresh search before investing.
 - **Working notes:** [explorations/records-select-locality/RESET.md](explorations/records-select-locality/RESET.md)
+
+<a id="d222"></a>
+### D222 · How many events does the 50-event Weyl test actually need?
+
+**Not scored yet · Next**
+
+For the symmetric plane wave in a fixed bounded pre-focus window, what retained count gives 95% power to the five-anchor certificate scan as amplitude tends to zero, uniformly over independent measurable retention above a fixed floor?
+
+- **Why it matters:** A detector proposal needs a rate for finding any copy in a complete sample. The cost of occupying a prescribed set of tubes can greatly overstate that rate.
+- **First step:** Fix the window, count model and error budget, then compare the tube upper bound with a coupling to flat order. Count overlaps of candidate certificates before using a rare-event approximation.
+- **What would kill it:** Targeting only the winning labels, treating overlapping subsets as independent or deleting unrecorded paths changes the problem.
+- **Grows from:** [D213](DIRECTIONS.md#d213), [R514](RESULTS.md#r514)
+- **What we saw:** Varying one parameter at each event already improved the sufficient intensity from fourth to third inverse power of the wave amplitude.
+- **Closest published work:** Meyer counts flat profiles. Nenashev and Baranovskii use exact nulls. The D213 power guarantee needs only one product of arcs. Searched: 29 December 2026. PLANE-PRIOR and WEYL-PRIOR cover partial-order support, local Weyl tests and plane waves. No rate for this fixed certificate found.
+- **Working notes:** [explorations/histories-select-geometry/PLANE.md](explorations/histories-select-geometry/PLANE.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?
