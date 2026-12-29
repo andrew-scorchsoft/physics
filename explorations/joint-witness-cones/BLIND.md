@@ -81,7 +81,7 @@ Fix any transcript laws $P_i$ and the specified isolated paths. Let
 $$
  F(x)=\tfrac12\|\sqrt{x}\sqrt{x}^{\,T}-\operatorname{diag}(x)\|_1 ,
 $$
-where the vector square root is entrywise. With unrestricted return, the largest possible reference-assisted trace distance to input dephasing, over compatible implementations and inputs, is
+where the vector square root is entrywise. By the least disturbing channel construction (see [the source check](final_search.md)), with unrestricted return the largest possible reference-assisted trace distance to input dephasing, over compatible implementations and inputs, is
 $$
  D_* = \max_{p\ \mathrm{probability}} \sum_h F\big((p_i P_i(h))_i\big).
 $$

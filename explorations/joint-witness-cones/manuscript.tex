@@ -33,7 +33,7 @@ An integral packing is feasible. Every cover counts each weight at least once.
 \]
 For $h=\min(\lfloor\sqrt r\rfloor,\lfloor\ln N\rfloor)$, conditional on any one of these events the fraction of sites with $\card{B_h(v)}\le h^3$ converges in probability to $(D+1)c/3$.}
 
-At degree four the demand $N/(5r)$ costs one third of $N\log_2 N$ bits to leading order. The guarantee is across devices. A particular device with private faults can write independent records on a highly connected network.
+At degree four the packing demand $N/(5r)$ costs one third of $N\log_2 N$ bits to leading order. The guarantee is across devices. A particular device with private faults can write independent records on a highly connected network.
 
 \clearpage
 \section{Localising a distance domination bound}
@@ -120,7 +120,7 @@ This proves the matching bound even for packing. Lemma 2 gives the lower limit o
 
 \clearpage
 \section{A typical short ball becomes an interval}
-Write $b=(D+1)/3$, $\alpha=bc$, and $\mathcal S=\{x:\card{B_h(x)}\le h^3\}$. The matching example only proves a count. The next statement concerns the whole conditional ensemble.
+Write $b=(D+1)/3$, $\alpha=bc$, and $\mathcal S=\{x:\card{B_h(x)}\le h^3\}$. Benjamini and Hutchcroft [8] obtain local line limits for graphs of linear diameter at scales that need not be prescribed. Here the packing event gives a common scale and volume density.
 
 \lead{Theorem 4.} Condition on $P_r\ge cN/r$ or $\nu_r\ge cN/r$. For all but $o_{\Prob}(N)$ sites $x$ in $\mathcal S$, the volume ratio $\card{B_h(x)}/h$ approaches $2b$. With graph distances restricted to the ball and divided by $h$, these rooted balls approach $[-1,1]$ rooted at zero in pointed Gromov--Hausdorff distance. Both statements count exceptions at each fixed positive tolerance. The remaining $N-S$ sites have volume ratio above $h^2$.
 
@@ -140,7 +140,7 @@ Drop sites with $\card{B_{2h}(x)}>h^3$, losing weighted mass $O_D(N/h^2)$. For t
 \]
 The same intersection estimate gives $\sum_v w_v\sum_{x\in J_v}\card{A_v\cap B_h(x)}=o_{\Prob}(Nh)$. Hence for each fixed $\eta>0$ all but $o_{\Prob}(N)$ weighted incidences have at most $\eta h$ sites of the ball outside $T_v$. Their good sites exhaust $\mathcal S$ up to $o_{\Prob}(N)$ because a site carries at most unit weight.
 
-For such $x$ in star $j$, stars within $h-2$ indices are included and none beyond $h+2$ meets the ball. This gives $2bh+O_D(1)$ sites in $T_v$. Along a shortest path to $x$, every site in the ball reaches $T_v$ within $\eta h$ steps. The geodesic segment from $j-h+1$ to $j+h-1$ lies inside the ball, at Hausdorff distance at most $\eta h+3$ from it, with midpoint within one of $x$. Scale by $h$ and let $\eta$ decrease to zero.\done
+For such $x$ in star $j$, stars within $h-2$ indices are included and none beyond $h+2$ meets the ball. This gives $2bh+O_D(1)$ sites in $T_v$. Along a shortest path to $x$, every site in the ball reaches $T_v$ within $\eta h$ steps. The geodesic segment from $j-h+1$ to $j+h-1$ lies inside the ball, at Hausdorff distance at most $\eta h+4$ from it, with midpoint within one of $x$. Scale by $h$ and let $\eta$ decrease to zero.\done
 
 \clearpage
 \section{The guarantee for quantum records}
@@ -167,9 +167,9 @@ Even if intermediate interactions invalidate the classical source model, suppose
 \[
  p^{C_r}\le B_*\le p^{P_r}.
 \]
-For the lower bound put independent coins of silence probability $p$ on a minimum cover and silence all other sites. For the upper bound keep only disjoint reports. Discarding reports can only increase affinity by Cauchy--Schwarz. Theorem 1 therefore applies unchanged to $\log B_*/\log p$. For the worst output distance the probability rate follows at fixed $d,p$ if the coherent construction is allowed. Constant multipliers shift the threshold by $O_{d,p}(1)$, absorbed by using nearby fixed values of $c$. The interval conclusion requires the stronger packing premise.
+For the lower bound put independent coins of silence probability $p$ on a minimum cover and silence all other sites. For the upper bound keep only disjoint reports. Discarding reports can only increase affinity by Cauchy--Schwarz. Theorem 1 therefore applies unchanged to $\log B_*/\log p$. For the worst output distance the probability rate follows at fixed $d\ge2$ and $p$ if the coherent construction is allowed. Constant multipliers shift the threshold by $O_{d,p}(1)$, absorbed by using nearby fixed values of $c$. The interval conclusion requires the stronger packing premise.
 
-\lead{Formation and feedback.} If a closed reversible apparatus starts with a uniform graph, $b$ pure bits and otherwise independent uniform bits, its maximum density relative to uniform is $2^b$. A unital update preserves this upper bound. Thus attaining the graph event with fixed positive probability costs at least its negative log probability up to an additive constant. Two disjoint raw copies of a fresh $k$-bit payload cost another $k$ bits [4]. Detector preparations, clocks and communications are additional. A rank bound does not construct local dynamics.
+\lead{Formation and feedback.} If a closed reversible apparatus starts with a uniform graph, $b$ pure bits and otherwise independent uniform bits, its maximum density relative to uniform is $2^b$. A unital update preserves this upper bound. Thus attaining the graph event with fixed positive probability costs at least its negative log probability up to an additive constant. Two disjoint raw copies of a fresh independent uniform $k$-bit payload cost another $k$ bits [4]. Detector preparations, clocks and communications are additional. A rank bound does not construct local dynamics.
 
 Suppose each epoch activates a uniform-preserving proposal with fixed probability function $a(G)>0$ and otherwise holds. The proposal kernel given activation and current graph may vary by epoch. Starting uniform, at every predetermined epoch an event of uniform measure $q$ has probability at most $q\max a/\min a$. Indeed the measure proportional to $1/a$ is invariant by direct substitution [7], and each evolution preserves domination by that measure. If activation uses only $O(N)$ fair bits and deterministic logic, this bias cannot cancel the $N\log_2 N$ cost in Theorem 1.
 
@@ -177,11 +177,12 @@ Suppose each epoch activates a uniform-preserving proposal with fixed probabilit
 
 \ssec{Sources and scope}
 {\small
-[1] P. Dankelmann and D. Erwin, \href{https://doi.org/10.1002/jgt.22503}{J. Graph Theory 94 (2020), 5--19}, esp. Corollary 16.\\
+[1] P. Dankelmann and D. J. Erwin, \href{https://doi.org/10.1002/jgt.22503}{J. Graph Theory 94 (2020), 5--19}, esp. Corollary 16.\\
 {[2]} M. Abdi and E. Ghorbani, \arx{2008.03144}, Theorem 3.2, on quartic chains.\\
 {[3]} P. van der Hoorn, G. Lippner and E. Mossel, \arx{1904.02212}, Theorem 1.1, on the different upper tail for triangle counts.\\
 {[4]} \repo{79cfe7cd5e6ae8a74c13a66af1e925eedc21009f/explorations/records-complexity-spacetime-synthesis/EMERGENCE.md}{Programme D223}, equations (1)--(4), on small balls and joint formation.\\
 {[5]} \repo{2c7692a62bb5ec74d947f4a95274257dd16dbf64/explorations/causal-classicality/RECORDS.md}{Foundations 12, retained records}, equations (4)--(5), on the output cut.\\
 {[6]} M.-O. Renou et al., \arx{1901.08287}, esp. Theorem 5 and Appendix F.\\
-{[7]} J. S. Rosenthal et al., \arx{1910.13316}, Proposition 5, on jump-chain weighting.\par}
+{[7]} J. S. Rosenthal et al., \arx{1910.13316}, Proposition 5, on jump-chain weighting.\\
+{[8]} I. Benjamini and T. Hutchcroft, \arx{1905.00316}, Theorem 1.1 and Figure 1.\par}
 \end{document}
