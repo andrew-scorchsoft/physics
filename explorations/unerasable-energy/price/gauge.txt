@@ -1,0 +1,4 @@
+hop 0.05: charge record error 0.0e+00 | energy record best error 0.6633 (Fisher/2 0.6633) | neutral local op: norm rate 5.710, <rate> 0.0189, limit 1.3045 | commutes with flux: True
+hop 0.20: charge record error 0.0e+00 | energy record best error 0.5355 (Fisher/2 0.5355) | neutral local op: norm rate 5.710, <rate> 0.0865, limit 1.0693 | commutes with flux: True
+hop 0.50: charge record error 0.0e+00 | energy record best error 1.0413 (Fisher/2 1.0413) | neutral local op: norm rate 5.710, <rate> 1.1389, limit 2.0153 | commutes with flux: True
+hop 1.00: charge record error 0.0e+00 | energy record best error 0.9142 (Fisher/2 0.9142) | neutral local op: norm rate 5.710, <rate> 0.1876, limit 1.7306 | commutes with flux: True

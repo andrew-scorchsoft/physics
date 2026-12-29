@@ -3752,4 +3752,20 @@ first = "Search for the whole chain and each link. Separately test whether free 
 kill = "It's already published, the record condition is the constraint in other words, or a relativistic rival to general relativity passes every condition."
 from = ["R568", "R413", "R482"]
 spark = "F08 needs a witness outside the experimenter's control. The field outside a box already witnesses its total energy, whatever is done inside."
+closest = "Marvian on time-translation asymmetry, Zongmin Liu zenodo.21907559 on finite codes, Marolf 1409.2509 and Zych and Brukner on energy and equivalence. The full search is under way."
+searched = "29 December 2026. Partial searches by the link agents. A full search is under way."
 notes = "explorations/unerasable-energy/QUESTION.md"
+
+[[direction]]
+id = "D241"
+title = "Does entanglement through gravity prove as much if matter and field aren't separate systems?"
+status = "active"
+question = "With gravity's constraints imposed, so that a mass can't be separated from its field, does it still follow that a classical mediator can't entangle two masses? Is the correction small compared with the entangling phase, or as large as the phase?"
+why = "Planned experiments rest on treating the two masses and the field as separate systems. Our own G23 may do the same."
+first = "Two agents who can't see each other's work compare the entangling phase for two masses with the size of the correction from the constraints. A third searches. A fourth checks what G23 assumes."
+kill = "Already done for gravity, the correction is negligible in every formulation, or its size depends only on convention."
+from = ["R568", "G23"]
+spark = "The energy record in D237 lives partly outside the mass that carries it, so the mass and its field were never two systems."
+closest = "Spalvieri, Garmier and Giacomini 2512.19806 on lattice electromagnetism. Boulle and Franzmann 2512.17024. Opening pages only so far."
+searched = "29 December 2026. A quick look by one agent. A full search is under way."
+notes = "explorations/entangling-without-parts/QUESTION.md"

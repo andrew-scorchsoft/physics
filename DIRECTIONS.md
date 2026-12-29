@@ -200,6 +200,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D235 · Can a changing socket schedule generate the required packing?](#d235) | Idea | On a random four-regular graph, can a local reversible switch with changing roles and fresh labelled pilot failures create fractional packing of at least N/(5r) at r=ceil((ln N)²) with probability at least one half in C log N epochs for some fixed C? |
 | Not yet | [D236 · Does the cost of a visible interval survive a change of interaction?](#d236) | Idea | Can a non-parity coupling or physically restricted set of verifier inputs beat the square-root logarithmic penalty at one query while exposing a fixed interval throughout a window? |
 | Not yet | [D237 · Does a record of energy that nobody can erase force gravity?](#d237) | Active | Suppose energy in any region can always be read from outside, no operation inside can erase or fake that record, all forms of energy can be converted into each other, and observers who slice history differently must agree. Is the low-energy response of geometry then Einstein's, up to G and the cosmological constant? |
+| Not yet | [D241 · Does entanglement through gravity prove as much if matter and field aren't separate systems?](#d241) | Active | With gravity's constraints imposed, so that a mass can't be separated from its field, does it still follow that a classical mediator can't entangle two masses? Is the correction small compared with the entangling phase, or as large as the phase? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -2864,7 +2865,23 @@ Suppose energy in any region can always be read from outside, no operation insid
 - **What would kill it:** It's already published, the record condition is the constraint in other words, or a relativistic rival to general relativity passes every condition.
 - **Grows from:** [R568](RESULTS.md#r568), [R413](RESULTS.md#r413), [R482](RESULTS.md#r482)
 - **What we saw:** F08 needs a witness outside the experimenter's control. The field outside a box already witnesses its total energy, whatever is done inside.
+- **Closest published work:** Marvian on time-translation asymmetry, Zongmin Liu zenodo.21907559 on finite codes, Marolf 1409.2509 and Zych and Brukner on energy and equivalence. The full search is under way. Searched: 29 December 2026. Partial searches by the link agents. A full search is under way.
 - **Working notes:** [explorations/unerasable-energy/QUESTION.md](explorations/unerasable-energy/QUESTION.md)
+
+<a id="d241"></a>
+### D241 · Does entanglement through gravity prove as much if matter and field aren't separate systems?
+
+**Not scored yet · Active**
+
+With gravity's constraints imposed, so that a mass can't be separated from its field, does it still follow that a classical mediator can't entangle two masses? Is the correction small compared with the entangling phase, or as large as the phase?
+
+- **Why it matters:** Planned experiments rest on treating the two masses and the field as separate systems. Our own G23 may do the same.
+- **First step:** Two agents who can't see each other's work compare the entangling phase for two masses with the size of the correction from the constraints. A third searches. A fourth checks what G23 assumes.
+- **What would kill it:** Already done for gravity, the correction is negligible in every formulation, or its size depends only on convention.
+- **Grows from:** [R568](RESULTS.md#r568), [G23](PAPERS.md#g23)
+- **What we saw:** The energy record in D237 lives partly outside the mass that carries it, so the mass and its field were never two systems.
+- **Closest published work:** Spalvieri, Garmier and Giacomini 2512.19806 on lattice electromagnetism. Boulle and Franzmann 2512.17024. Opening pages only so far. Searched: 29 December 2026. A quick look by one agent. A full search is under way.
+- **Working notes:** [explorations/entangling-without-parts/QUESTION.md](explorations/entangling-without-parts/QUESTION.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?
