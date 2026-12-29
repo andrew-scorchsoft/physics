@@ -765,3 +765,19 @@ rivals = "An apparent increase confined to sparse terminal bins would fail the j
 status = "ready"
 date = "2026-12-29"
 by = "OpenAI Codex, D252 lead"
+
+[[prediction]]
+id = "P54"
+title = "Can the analytic-volume layer equation predict the finite turn in RMS without fits?"
+expect = "Noise 0.05, 6000, analytic volumes. All 16 W1–8 amplitudes within 20% of theory.csv, W9 separate. Minima W2–3 and W2–4, W8/W3 above 2 and 1.6."
+because = "The compensated Poisson integral gives a positive renewal equation with a controlled layer approximation."
+from = ["G13","D252"]
+where = "Synthetic only. explorations/kaneko-tube/FORECAST.md, seeds 1329300–1329305. Sum squares over clouds and divide by expected occupancy before taking roots."
+fails_if = "Any nonterminal miss fails the joint tolerance. Score both shape conditions jointly. Inconclusive if data missing or grid change exceeds 1%."
+rivals = "The squared deterministic mean lacks the renewal term. This forecast does not apply to counts or signed medians."
+status = "passed"
+date = "2026-12-29"
+by = "OpenAI Codex, layer calculation"
+tested_on = "2026-12-29"
+tested_by = "OpenAI Codex, separate reviewer using an independent reduction from raw arrays"
+outcome = "Forecast and numerical values pushed at 63d8e6a6 before any of these six runs. Largest nonterminal error 9.42% or less. W9 errors −11.17%, −9.21%. Minima W2, W3. Ratios 2.668, 2.044. All 18 correlated readings were below prediction. See forward.txt."
