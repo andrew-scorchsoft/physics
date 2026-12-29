@@ -112,4 +112,4 @@ $$
  \ge 9SF/(16\cdot1536),
 $$
 
-where $AE\ge384\varepsilon'$ ensures the resolved regime. The argument works for a single accessible probe and requires no preparation of its reflection. It leaves open the optimal matrix size when $\delta F$ is large. These bounds concern the specified finite test, with no prediction for observed data.
+where $AE\ge384\varepsilon'$ ensures the resolved regime. The argument works for a single accessible probe and requires no preparation of its reflection. A [separate argument](LEFT.md) removes the cap and covers large $\delta F$ when $\delta\le\varepsilon/160$. These bounds concern the specified finite test, with no prediction for observed data.
