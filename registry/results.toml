@@ -5304,3 +5304,64 @@ checked = "read"
 claim = "For two fast controls, fixed w<a and positive slope gap κ=η−a, the sharp fifth-root cost involves B ε/κ with a whole-spectrum ceiling and B ε/κ² when only the second mean is bounded. The lengths saturate at order one."
 why = "Three separated settings constrain the residual. The whole-spectrum ceiling controls the norm of its action on the hidden vector. Mean control alone needs a form estimate. Explicit chains match both, with a separate check of the gap powers."
 weak = "Constants are uniform in κ for fixed a,w and bounded slopes, with B sufficiently large. They need not be uniform as w approaches a."
+
+[[result]]
+id = "R612"
+paper = "G43"
+status = "proved"
+checked = "read"
+claim = "For a velocity pluck of the sharp acoustic sphere, the worst energy fraction in coupled discrete modes above fixed W greater than the acoustic frequency and below all escape thresholds is asymptotic to an explicit constant times log⁻³(1/δ) at static error δ and fixed positive gap with a squared-coupling cap. The order is δ at contact, and log⁻² at a gap with stability alone."
+why = "The moving surface gives the leading resolvent weight. The scaled spectral measure includes the accumulated levels at threshold with no limiting atom. A single heavy field attains the mixture constant. Separate reviewers checked the threshold, the light species and the matching cases."
+weak = "Lossless linear radial truncation, a sharp edge, calibrated log lapse and preparation at zero displacement. This counts invariant spectral energy, without a prediction for its spatial extent."
+
+[[result]]
+id = "R613"
+paper = "G43"
+status = "proved"
+checked = "read"
+claim = "For one heavy field at fixed nonzero weight, changing the initial velocity to follow the static dressing changes the coupled high-band energy fraction from order m⁻³ to m⁻⁷, with explicit constants."
+why = "The stiffness maps that direction onto the material coordinate. In the selected band the squared-frequency measure acquires an extra inverse square."
+weak = "The second preparation includes field momentum and has a different energy normalisation. Neither preparation models the release mechanism."
+
+[[result]]
+id = "R614"
+paper = "G43"
+status = "proved"
+checked = "again"
+claim = "For a tuned ground level in the same weak sphere, the bare bound field can take a fraction tending to one of a velocity pluck as coupling vanishes, then return it."
+why = "Two readers independently obtained the nonzero trace overlap and split pair. The relative phase changes by π on a time scale inverse in the coupling."
+weak = "Requires an exact bare crossing, no damping and arbitrarily long coherence. This transfers the initial mechanical energy only."
+
+[[result]]
+id = "R615"
+exploration = "explorations/bound-energy/WINDOW.md"
+status = "proved"
+checked = "again"
+claim = "In the acoustic model, the bound field projector gives a finite-time speed limit including resonances. An exterior clock layer with probability of gap below h comparable to h^η gives sharp high-band order δ^min(1,3/(2+η)) with a coupling cap."
+why = "The Coulomb energy inequality bounds point evaluation on the entire negative spectral subspace. The radial equation controls the trace cancellation. Combine the high-band inequality with the exterior comparison and one-species witnesses."
+weak = "The two bounds concern different observables. Absolute calibration, a specified fixed layer, nonnegative weights and a known material mode are essential."
+
+[[result]]
+id = "R616"
+exploration = "explorations/bound-energy/TESTS.md"
+status = "numerical"
+checked = "again"
+claim = "P53 passed its three one-node forecasts. The excited-to-ground ratios were 0.125, 0.125 and 0.0078125 to the displayed precision. All finite-core shift coefficients fell within 0.005% of 0.8."
+why = "Exterior special functions and independently integrated radial equations agree after refinement. The second protocol was posted before its holdouts."
+weak = "Synthetic leading coefficients after eight cycles. The earlier ground-only protocol was frozen locally before computation. A stronger physical interpretation of its threshold control fails."
+
+[[result]]
+id = "R617"
+exploration = "explorations/bound-energy/BUDGET.md"
+status = "numerical"
+checked = "again"
+claim = "With the stated spherical geometry and baryonic mass ceilings raised by 0.2 dex, matching the four reduced weak-lensing targets requires a total initial depletion allowance of at least 29.8% to 67.0% even at perfect retention."
+why = "At every radius use the full allowed mass inside 50 kpc and preserve the speed ceiling through both positive-weight averages. Use all four published all-type stacks and their means minus twice the statistical errors."
+weak = "A scale comparison, without a joint confidence claim or an independent bound on missing baryons. The ceiling assumes no incoming energy, weak stresses and the indicated mapping from mass to lensing."
+
+[[result]]
+id = "R618"
+exploration = "explorations/bound-energy/TESTS.md"
+status = "false"
+claim = "Zero asymptotic momentum alone forces zero physical current at the mass threshold in the attractive exterior."
+why = "The threshold outgoing Hankel solution has constant nonzero radial current. A fixed far-field amplitude is an additional condition. The threshold solution is not square integrable."

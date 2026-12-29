@@ -61,6 +61,7 @@ flowchart TD
     G40["G40<br/>Finite boundary balls"]
     G41["G41<br/>Exterior forces from extended sources"]
     G42["G42<br/>Clock shifts and slow radiation"]
+    G43["G43<br/>Bound modes of a plucked sphere"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -154,6 +155,7 @@ flowchart TD
   F15 --> F16
   F17 --> F19
   G41 --> G42
+  G42 --> G43
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed
@@ -477,6 +479,9 @@ Red outline: failed. Dashed outline: superseded.
 | [R599](RESULTS.md#r599) For the bounded densities and internal sources of G42, a nonnegative probe gives uniform linear control precisely when its mean nearby source mass F(r) has positive liminf of F(r)/r³ at zero. With capped couplings the sharp error powers for adjacent boxes and tangent balls with volume probes are 2/3 and 1/2. | None | [D249](DIRECTIONS.md#d249) |
 | [R601](RESULTS.md#r601) For the finite disk pulse and steady gate with errors and delay at most 0.01, either reading alone permits weight below one. The same positive planar spectrum needs about 1.030825 for both, attained by one mass. | None | [D251](DIRECTIONS.md#d251) |
 | [R605](RESULTS.md#r605) For two fast controls, fixed w<a and positive slope gap κ=η−a, the sharp fifth-root cost involves B ε/κ with a whole-spectrum ceiling and B ε/κ² when only the second mean is bounded. The lengths saturate at order one. | None | [D250](DIRECTIONS.md#d250) |
+| [R613](RESULTS.md#r613) For one heavy field at fixed nonzero weight, changing the initial velocity to follow the static dressing changes the coupled high-band energy fraction from order m⁻³ to m⁻⁷, with explicit constants. | None | [D255](DIRECTIONS.md#d255) |
+| [R614](RESULTS.md#r614) For a tuned ground level in the same weak sphere, the bare bound field can take a fraction tending to one of a velocity pluck as coupling vanishes, then return it. | None | [D255](DIRECTIONS.md#d255) |
+| [R615](RESULTS.md#r615) In the acoustic model, the bound field projector gives a finite-time speed limit including resonances. An exterior clock layer with probability of gap below h comparable to h^η gives sharp high-band order δ^min(1,3/(2+η)) with a coupling cap. | None | [D255](DIRECTIONS.md#d255) |
 
 ## The thread running through it
 

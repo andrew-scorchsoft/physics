@@ -206,9 +206,10 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D246 · How much control of a second mode defeats the clock test?](#d246) | Done | With a fixed readout e and slope operator P_e plus eta times an orthogonal rank-one projector, how does the maximum length of a successful frequency scan depend on the second slope eta and the resolution? |
 | Not yet | [D247 · What can a finite pulse reveal about a hidden spatial direction?](#d247) | Done | For a source and detector of known finite aperture, which time gates and steady readings force the largest lower bound on positive planar spectral weight at fixed noise and duration? |
 | Not yet | [D248 · Can resolved velocity data certify a smooth outer force measurement?](#d248) | Parked | With a known telescope beam, bounded departures from circular motion and a resolved tracer map, what upper and lower bounds on the signed radial force average remain valid? |
-| Not yet | [D249 · Can an isolated source populate slow bound modes at the allowed rate?](#d249) | Idea | For a finite elastic body with a universal scalar coupling, how much energy can remain gravitationally bound after an internal excitation with measured frequency content and total mechanical energy? |
+| Not yet | [D249 · Can an isolated source populate slow bound modes at the allowed rate?](#d249) | Done | For a finite elastic body with a universal scalar coupling, how much energy can remain gravitationally bound after an internal excitation with measured frequency content and total mechanical energy? |
 | Not yet | [D250 · What is the scan length near both spectral thresholds with bounded energy?](#d250) | Idea | How does the passing length depend jointly on energy, resolution, retained weight and slope when both thresholds of F19 are approached? |
 | Not yet | [D251 · Can one short unsigned aperture test exclude the planar rival?](#d251) | Idea | Can two gates within twenty travel units using the same nonnegative spatial mask force weight above one in the D247 normalisation at 0.01 errors and delay? |
+| Not yet | [D255 · Can a finite release excite a resolved, extended bound line before it dephases?](#d255) | Idea | For a stratified radial body with a measured interface thickness, internal actuator stress, damping and drift, bound the scalar energy beyond a specified radius one coherence time after a finite release with no incoming population. |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -2975,17 +2976,18 @@ With a known telescope beam, bounded departures from circular motion and a resol
 <a id="d249"></a>
 ### D249 · Can an isolated source populate slow bound modes at the allowed rate?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 For a finite elastic body with a universal scalar coupling, how much energy can remain gravitationally bound after an internal excitation with measured frequency content and total mechanical energy?
 
 - **Why it matters:** The prescribed stresses of G42 bound energy in transit. A bound on a lasting component would directly test source production of missing mass.
 - **First step:** Include the actuator in a spherical linear elastic model. Project the conserved trace onto the bound and continuum scalar eigenmodes of a weak static potential, then enforce energy loss and recoil.
 - **What would kill it:** A work or spectral bound puts the bound fraction far below the required mass for the allowed source histories, or an explicit isolated matter solution achieves it.
+- **How it ended:** G43, R612–618 and P53. A sharp coupled discrete high-band limit, a preparation-dependent power, a resonant exception and an independent energy comparison.
 - **Grows from:** [G42](PAPERS.md#g42), [R598](RESULTS.md#r598), [R599](RESULTS.md#r599)
 - **What we saw:** The conserved trial stresses can oscillate at a tunable mass with no material equation. Translation also leaves the holding forces external.
 - **Closest published work:** Van Tilburg on stellar basins, Hees et al. on a sourced field plus an ambient population, and the stress example in G42. Searched: 29 December 2026. Stellar capture, moving scalar sources, slow radiation, scalar clocks, conserved improvements and formation of bound fields. See JOINT-SEARCH and GAP-SEARCH.
-- **Working notes:** [explorations/common-modes/FIELD.md](explorations/common-modes/FIELD.md)
+- **Working notes:** [explorations/bound-energy](explorations/bound-energy)
 
 <a id="d250"></a>
 ### D250 · What is the scan length near both spectral thresholds with bounded energy?
@@ -3016,6 +3018,21 @@ Can two gates within twenty travel units using the same nonnegative spatial mask
 - **What we saw:** Increasing the gate delay from 0.01 to 0.05 already erases the unit-budget exclusion.
 - **Closest published work:** Positive quadrature and noisy spectral reconstruction in PLANE-SEARCH. Those tools leave the particular mask and time constraints open. Searched: 29 December 2026. Smeared positive spectra, finite-time passive response, retarded fields, signed dual filters and robust discrimination.
 - **Working notes:** [explorations/common-modes/APERTURE.md](explorations/common-modes/APERTURE.md)
+
+<a id="d255"></a>
+### D255 · Can a finite release excite a resolved, extended bound line before it dephases?
+
+**Not scored yet · Idea**
+
+For a stratified radial body with a measured interface thickness, internal actuator stress, damping and drift, bound the scalar energy beyond a specified radius one coherence time after a finite release with no incoming population.
+
+- **Why it matters:** The closed pluck admits reversible exchange but the high-band yield is very sensitive to initial momentum. The useful signal has to survive preparation and spread well beyond the source.
+- **First step:** Include the material contact Hessian and actuator in the same energy form. Estimate the splitting, measured linewidth, interface form factor and tidal truncation. Compare with a direct coupled evolution.
+- **What would kill it:** The maximum splitting allowed by static calibration is below damping or drift across every resolved line, or an explicit paid release retains a specified exterior fraction through that time.
+- **Grows from:** [G43](PAPERS.md#g43), [R613](RESULTS.md#r613), [R614](RESULTS.md#r614), [R615](RESULTS.md#r615)
+- **What we saw:** Two initial velocities only order m⁻³ᐟ² apart give different high-mass powers. A perfectly tuned low crossing can exchange almost all of the vibration in the absence of damping.
+- **Closest published work:** Pulsating stars, resonant antennas, stellar basins and gravitational atoms in the G43 comparison treat parts of the problem. Searched: 29 December 2026. Finite source preparation, stratified pressure modes, bound populations, dissipation, avoided crossings and orbital losses. See SEARCH.md and SOURCE.md.
+- **Working notes:** [explorations/bound-energy/README.md](explorations/bound-energy/README.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

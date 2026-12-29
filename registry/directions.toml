@@ -3855,7 +3855,7 @@ verdict = "The test needs calibrated centre offsets, mass tails and surface brig
 [[direction]]
 id = "D249"
 title = "Can an isolated source populate slow bound modes at the allowed rate?"
-status = "active"
+status = "done"
 question = "For a finite elastic body with a universal scalar coupling, how much energy can remain gravitationally bound after an internal excitation with measured frequency content and total mechanical energy?"
 why = "The prescribed stresses of G42 bound energy in transit. A bound on a lasting component would directly test source production of missing mass."
 first = "Include the actuator in a spherical linear elastic model. Project the conserved trace onto the bound and continuum scalar eigenmodes of a weak static potential, then enforce energy loss and recoil."
@@ -3864,7 +3864,9 @@ from = ["G42","R598","R599"]
 spark = "The conserved trial stresses can oscillate at a tunable mass with no material equation. Translation also leaves the holding forces external."
 closest = "Van Tilburg on stellar basins, Hees et al. on a sourced field plus an ambient population, and the stress example in G42."
 searched = "29 December 2026. Stellar capture, moving scalar sources, slow radiation, scalar clocks, conserved improvements and formation of bound fields. See JOINT-SEARCH and GAP-SEARCH."
-notes = "explorations/common-modes/FIELD.md"
+notes = "explorations/bound-energy"
+outcome = "G43, R612–618 and P53. A sharp coupled discrete high-band limit, a preparation-dependent power, a resonant exception and an independent energy comparison."
+verdict = "No sufficient source in the tested budgets. An ideal lossless resonance can exchange the vibration energy. Real preparation, extent and damping remain open in D255."
 
 [[direction]]
 id = "D250"
@@ -3893,3 +3895,17 @@ spark = "Increasing the gate delay from 0.01 to 0.05 already erases the unit-bud
 closest = "Positive quadrature and noisy spectral reconstruction in PLANE-SEARCH. Those tools leave the particular mask and time constraints open."
 searched = "29 December 2026. Smeared positive spectra, finite-time passive response, retarded fields, signed dual filters and robust discrimination."
 notes = "explorations/common-modes/APERTURE.md"
+
+[[direction]]
+id = "D255"
+title = "Can a finite release excite a resolved, extended bound line before it dephases?"
+status = "idea"
+question = "For a stratified radial body with a measured interface thickness, internal actuator stress, damping and drift, bound the scalar energy beyond a specified radius one coherence time after a finite release with no incoming population."
+why = "The closed pluck admits reversible exchange but the high-band yield is very sensitive to initial momentum. The useful signal has to survive preparation and spread well beyond the source."
+first = "Include the material contact Hessian and actuator in the same energy form. Estimate the splitting, measured linewidth, interface form factor and tidal truncation. Compare with a direct coupled evolution."
+kill = "The maximum splitting allowed by static calibration is below damping or drift across every resolved line, or an explicit paid release retains a specified exterior fraction through that time."
+from = ["G43","R613","R614","R615"]
+spark = "Two initial velocities only order m⁻³ᐟ² apart give different high-mass powers. A perfectly tuned low crossing can exchange almost all of the vibration in the absence of damping."
+closest = "Pulsating stars, resonant antennas, stellar basins and gravitational atoms in the G43 comparison treat parts of the problem."
+searched = "29 December 2026. Finite source preparation, stratified pressure modes, bound populations, dissipation, avoided crossings and orbital losses. See SEARCH.md and SOURCE.md."
+notes = "explorations/bound-energy/README.md"

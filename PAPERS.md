@@ -1051,7 +1051,23 @@ Can a bound on a static clock shift limit the energy the same source puts into s
 - **Builds on:** [G41](PAPERS.md#g41)
 - **Results:** [R597](RESULTS.md#r597), [R598](RESULTS.md#r598), [R599](RESULTS.md#r599)
 - **What it leaves open:** Can an isolated material system achieve these rates, pay for its radiation and retain a gravitationally bound population (D249)?
-- **Questions it raised:** [D249](DIRECTIONS.md#d249)
 - **AI used:** OpenAI Codex
   - OpenAI Codex: common-field model, source calculations, literature comparisons, independent derivations and criticisms, computation, manuscript and internal review. Andrew Ward supplied the common-interaction question.
 - **Checks so far:** Rechecked the stress example, energy normalisation and translation term. Independent derivation of the aperture criterion and rates. Final reader checked the proofs. No specialist validation or measured halo.
+
+<a id="g43"></a>
+## G43 · Which part of a pluck stays bound?
+
+🟢 Current · 2026-12-29 · [PDF](explorations/bound-energy/persistent.pdf) · [Source and files](explorations/bound-energy)
+
+How much vibration energy can stay in discrete modes of a body and its fields when the same interaction shifts a remote clock?
+
+**Verdict:** Above a fixed frequency higher than the material line, the worst discrete fraction falls as the inverse cube of a logarithm at positive separation under a coupling cap. Exact resonance outside that band allows reversible exchange but supplies no extra energy.
+
+- **Builds on:** [G42](PAPERS.md#g42)
+- **Results:** [R612](RESULTS.md#r612), [R613](RESULTS.md#r613), [R614](RESULTS.md#r614)
+- **What it leaves open:** Does a finite release with a resolved interface keep appreciable energy outside a chosen radius after damping and frequency drift (D255)?
+- **Questions it raised:** [D255](DIRECTIONS.md#d255)
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: prior-art searches, elastic model, spectral proofs, two solvers, hostile checks, astronomical budgets and manuscript. Andrew Ward posed the production question and specified a closed budget and retention test.
+- **Checks so far:** Independent high-band and resonance derivations, separate checks of the mixture limit, preparation law and complete manuscript, two line solvers and finite-box diagnostics. No external specialist review.
