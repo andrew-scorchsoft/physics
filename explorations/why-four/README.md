@@ -27,6 +27,6 @@ Getting dark energy out of this [has already failed](../quiet-principle/README.m
 - **W3 fired.** Equally fair definitions of the wobble pick 2, 3, 5 or no dimension at all.
 - **W4 didn't fire,** but the wobble's scaling is KNOWN, turned upside down. Sorkin ([0710.1675](https://arxiv.org/abs/0710.1675)) and Barrow ([gr-qc/0612128](https://arxiv.org/abs/gr-qc/0612128)) both have it.
 
-**Worth keeping.** Matter with no trace obeys the fixed-volume rule at first order in every dimension, not only four. It's proved in [the link report](link/REPORT.md) and nobody has refereed it. It means Gravity 37 gives the edge's fixed total curvature too much credit, which is a wording fix for its next version.
+**Worth keeping.** Matter with no trace obeys the fixed-volume rule at first order in every dimension, not only four. It's proved in [the link report](link/REPORT.md) and again by [a referee](referee/REPORT.md), by another route. Gravity 37 gave the edge's fixed total curvature too much credit, and version 5 corrects that.
 
 **What it leaves open:** nothing worth starting. Reports: [the wobble](wobble/REPORT.md), [the link](link/REPORT.md), [dead ends](DEAD-ENDS.md).

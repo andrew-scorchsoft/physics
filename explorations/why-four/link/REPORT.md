@@ -14,6 +14,8 @@
 
 Nothing here meets the bar.
 
+> **Refereed, 29 December 2026.** The rule for traceless matter stands in every D ≥ 3, by a second route that also covers matter with a trace. That Gauss–Bonnet isn't needed is proved for matter only.
+
 ## 1. What makes D = 4 special in fact 1
 
 Write D = n + 2, so the edge is an n-sphere. "G37" is [the manuscript](../../../papers/gravity/gravity-37/manuscript.tex).
@@ -48,7 +50,7 @@ This also explains the failure above four. Tensor waves there [are ordinary mini
 
 Tracelessness is needed only so that the energy integral is the same on the cone as on the slice.
 
-**What it shows about Gauss–Bonnet.** For n ≠ 2 the total curvature isn't fixed. It changes by −n(n−1)(n−2)uⁿ⁻³ρ, and the volume term cancels it. So Gauss–Bonnet makes G37's proof short, but isn't a separate reason for D = 4.
+**What it shows about Gauss–Bonnet.** *(Corrected 29 December 2026 after [the referee's report](../referee/REPORT.md): this said "n ≠ 2" and had a minus sign.)* For n ≥ 3 the total curvature isn't fixed. It changes by +n(n−1)(n−2)uⁿ⁻³ρ, and the volume term cancels it. So Gauss–Bonnet makes G37's proof short, but isn't a separate reason for D = 4.
 
 **Who had it before.** [gaps.md](../../most-entangled/checks/gaps.md) says the traceless statement holds in every dimension, by another route. Erices ([Zenodo 25606173](https://zenodo.org/records/25606173), eq. 4) has the geometry for tiny balls in any D, and it agrees.
 
