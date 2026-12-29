@@ -3153,3 +3153,17 @@ spark = "One swap event was proved exactly dark and causal, but it picks out a p
 closest = "Oppenheim and Reznik (0902.2361) have noise that acts only on pairs, with no exact darkness for fields. Buchholz and Roberts (1304.2794) have the fact about past cones that the swap uses."
 searched = "28 December 2026: explorations/dark-means-quantum/test/REPORT.md covers pair-only noise. The swap over all events wasn't searched on its own, so search again before starting."
 notes = "explorations/dark-means-quantum/counterexample/REPORT.md"
+
+[[direction]]
+id = "D211"
+title = "Which physical resources must independent learners keep replacing?"
+status = "active"
+question = "Can different update laws sustain reliable adaptation to fresh challenges with independent checks, under the same limits on preparation, faults, messages and reset?"
+why = "The D123 cooling argument leaves ordinary data and distributed computers unresolved. A counterexample could stop us inferring spatial structure from successful learners."
+first = "Search across noisy computing, information theory and artificial life. Freeze the task and look for a cheap reactive device or concealed shared store."
+kill = "A paid broadcaster, reversible simulation or correlated fault evades the bound at the same cost, or an earlier result settles it."
+from = ["D123"]
+spark = "A protected logical register and many separately challenged learners need not pay the same price."
+closest = "The heat calculation in explorations/scaling-limits concerns protected qubits. Check prior work on ordinary bits and independent audits."
+searched = "29 December 2026. Initial repository check. External screen pending."
+notes = "explorations/requirements-for-complexity/README.md"
