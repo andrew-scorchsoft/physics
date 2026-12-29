@@ -60,7 +60,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | 21 | [D16 · What does a strongly driven charged star turn into when smooth solutions run out?](#d16) | Idea | As the edge field is slowly turned up past the last smooth solution, does a hidden black hole form, or does curvature keep growing in plain view? |
 | 21 | [D17 · Can matter on a discrete spacetime cope when the field that gives it mass changes?](#d17) | Done | If spacetime is a random web of points, is there a rule for how a field moves on it, using only the order of cause and effect, that stays stable when the particle's mass changes from place to place or over time? |
 | 21 | [D21 · How badly must non-quantum gravity break relativity to drag space around a planet?](#d21) | Done | A classical gravity that treats all observers alike and leaves pairs of matter states some coherence can't produce frame dragging. If it has a slightly preferred state of rest instead, how large must that preference be to give the frame dragging we see, and how much of it leaks into ordinary matter? |
-| 21 | [D29 · Can a hidden state of rest hide by jittering at the network's own spacing?](#d29) | Idea | Networks with finite links pick out a hidden state of rest. That should give different particles slightly different top speeds, far more than experiments allow. If the hidden frame changes at random from one link to the next, does the mismatch shrink, or does it stay? |
+| 21 | [D29 · Can a hidden state of rest hide by jittering at the network's own spacing?](#d29) | Active | Networks with finite links pick out a hidden state of rest. That should give different particles slightly different top speeds, far more than experiments allow. If the hidden frame changes at random from one link to the next, does the mismatch shrink, or does it stay? |
 | 20 | [D08 · Get direction from entanglement alone](#d08) | Idea | Can a quantum state supply the directional information that G01 needs, without assuming any geometry? |
 | 20 | [D09 · A laboratory test for the entangled fluid](#d09) | Idea | Could a cold-atom or optical experiment run the v12 energy test? |
 | 20 | [D14 · Can heavy electron-like particles hide a singularity when the edge field fades fast?](#d14) | Idea | In a box-like universe with a strong electric field at its edge, do particles with spin one half need a minimum total weight, as well as enough charge, when the edge field fades quickly with distance? This is the case where the published match with 'gravity is the weakest force' was found. |
@@ -227,8 +227,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D261 · Does lacking a common clock lock observers' records?](#d261) | Next | Two laboratories record the same event in time slots, each with its own unknown clock origin. Does their real recording medium produce near-uniform independent shifts of the labels, and what is the smallest shared time or phase reference that lets messages expose a hidden influence at gap G while each record keeps error at most δ? |
 | Not yet | [D262 · What does a perfect message-only test cost two readable records?](#d262) | Idea | With two holders who can read their own labels and messages only, what is the smallest worst-case address error for a perfect test between two flat packets that differ by a balanced sign on M slots? |
 | Not yet | [D263 · Which routes from matter's own dynamics to gravity survive a first hard test?](#d263) | Done | Of the published and home-made ideas in which matter, its quantum state or the vacuum makes the field that sets the rate of time, which can give attraction, light bending and Einstein's frame dragging at once without putting them in by hand? |
-| Not yet | [D264 · How hot can matter get before relativity must fail on a lattice?](#d264) | Idea | For a lattice with a given number of states per site and a given strength of interaction, what is the highest temperature at which matter can still behave as a relativistic fluid? |
+| Not yet | [D264 · How hot can matter get before relativity must fail on a lattice?](#d264) | Active | For a lattice with a given number of states per site and a given strength of interaction, what is the highest temperature at which matter can still behave as a relativistic fluid? |
 | Not yet | [D265 · Can satellite maps of Earth's gravity limit dark energy that hides everywhere else?](#d265) | Idea | In dark-energy theories whose extra force is screened in the Solar System, how tightly do Earth's gravity harmonics, measured at several heights, limit the couplings that leave a body's uneven shape unscreened? |
+| Not yet | [D268 · Does gravity force everything to share one top speed?](#d268) | Active | Couple two kinds of matter with slightly different top speeds to a field that enforces gravity's shared rule for energy and momentum, exactly or nearly. At long distances, must their speeds become equal, and how fast? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -708,7 +709,7 @@ A classical gravity that treats all observers alike and leaves pairs of matter s
 <a id="d29"></a>
 ### D29 · Can a hidden state of rest hide by jittering at the network's own spacing?
 
-**21 out of 35 · Idea**
+**21 out of 35 · Active**
 
 Networks with finite links pick out a hidden state of rest. That should give different particles slightly different top speeds, far more than experiments allow. If the hidden frame changes at random from one link to the next, does the mismatch shrink, or does it stay?
 
@@ -3309,7 +3310,7 @@ Of the published and home-made ideas in which matter, its quantum state or the v
 <a id="d264"></a>
 ### D264 · How hot can matter get before relativity must fail on a lattice?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 For a lattice with a given number of states per site and a given strength of interaction, what is the highest temperature at which matter can still behave as a relativistic fluid?
 
@@ -3335,6 +3336,21 @@ In dark-energy theories whose extra force is screened in the Solar System, how t
 - **What we saw:** We tried to use frame dragging to limit these theories, found it 35 times too weak, and noticed a 2026 paper saying their quadrupoles aren't screened.
 - **Closest published work:** 2607.09098 finds the unscreened quadrupole. We found no use of satellite gravity harmonics. Searched: 29 December 2026. X-SEARCH.md, a search on frame dragging in these theories. The harmonics question itself hasn't had a full search.
 - **Working notes:** [explorations/one-stuff/X-SEARCH.md](explorations/one-stuff/X-SEARCH.md)
+
+<a id="d268"></a>
+### D268 · Does gravity force everything to share one top speed?
+
+**Not scored yet · Active**
+
+Couple two kinds of matter with slightly different top speeds to a field that enforces gravity's shared rule for energy and momentum, exactly or nearly. At long distances, must their speeds become equal, and how fast?
+
+- **Why it matters:** Theories that build space from finite pieces break relativity at the smallest scale, and quantum effects usually carry that break up to everyday energies. If gravity's own consistency removes it, such theories get their missing protection. If not, they need fine tuning.
+- **First step:** Search for both halves: whether massless gravitons can couple to matter with two speeds, and whether a phase with massless gravitons survives small breaks. Then find the simplest model in which the mismatch can be followed to long distances.
+- **What would kill it:** Both halves are already answered in print, or a simple consistent model has two matter speeds and only the two graviton modes.
+- **Grows from:** [D263](DIRECTIONS.md#d263), [D29](DIRECTIONS.md#d29), [R98](RESULTS.md#r98), [R655](RESULTS.md#r655)
+- **What we saw:** Andrew Ward, 29 December 2026 (paraphrase). Asked whether anything else in the repo lined up with the open question from D263. The blurry-network and finite-states results turned out to be two halves of it.
+- **Closest published work:** Collins and others, gr-qc/0403053, show how loops carry a preferred frame to low energies. Without gravity's rule, blurry-network's prior-work page found no theorem or model for matter with finite states. Searched: 29 December 2026. Repository search only at the time of the claim. The round begins with two literature searches.
+- **Working notes:** [explorations/one-speed/START.md](explorations/one-speed/START.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

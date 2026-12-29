@@ -546,7 +546,7 @@ outcome = "Dropped on 27 December 2026 by a separate scorer. It mostly repairs o
 [[direction]]
 id = "D29"
 title = "Can a hidden state of rest hide by jittering at the network's own spacing?"
-status = "idea"
+status = "active"
 importance = 3
 tractable = 2
 checkable = 3
@@ -4163,7 +4163,7 @@ verdict = "No breakthrough. The two theorems are small and sound. What's left is
 [[direction]]
 id = "D264"
 title = "How hot can matter get before relativity must fail on a lattice?"
-status = "idea"
+status = "active"
 question = "For a lattice with a given number of states per site and a given strength of interaction, what is the highest temperature at which matter can still behave as a relativistic fluid?"
 why = "Exact relativity is impossible with finitely many states per site, but the failure is unseen at low energy. A proved ceiling would tell people simulating field theories on qubits how many states they need, and give proposals for a finite-state universe something to be tested against."
 first = "A relativistic fluid at rest has momentum fluctuations of temperature squared times entropy density. Bound both sides for a finite-range lattice model, starting with free fermions in one dimension."
@@ -4187,3 +4187,17 @@ spark = "We tried to use frame dragging to limit these theories, found it 35 tim
 closest = "2607.09098 finds the unscreened quadrupole. We found no use of satellite gravity harmonics."
 searched = "29 December 2026. X-SEARCH.md, a search on frame dragging in these theories. The harmonics question itself hasn't had a full search."
 notes = "explorations/one-stuff/X-SEARCH.md"
+
+[[direction]]
+id = "D268"
+title = "Does gravity force everything to share one top speed?"
+status = "active"
+question = "Couple two kinds of matter with slightly different top speeds to a field that enforces gravity's shared rule for energy and momentum, exactly or nearly. At long distances, must their speeds become equal, and how fast?"
+why = "Theories that build space from finite pieces break relativity at the smallest scale, and quantum effects usually carry that break up to everyday energies. If gravity's own consistency removes it, such theories get their missing protection. If not, they need fine tuning."
+first = "Search for both halves: whether massless gravitons can couple to matter with two speeds, and whether a phase with massless gravitons survives small breaks. Then find the simplest model in which the mismatch can be followed to long distances."
+kill = "Both halves are already answered in print, or a simple consistent model has two matter speeds and only the two graviton modes."
+from = ["D263","D29","R98","R655"]
+spark = "Andrew Ward, 29 December 2026 (paraphrase). Asked whether anything else in the repo lined up with the open question from D263. The blurry-network and finite-states results turned out to be two halves of it."
+closest = "Collins and others, gr-qc/0403053, show how loops carry a preferred frame to low energies. Without gravity's rule, blurry-network's prior-work page found no theorem or model for matter with finite states."
+searched = "29 December 2026. Repository search only at the time of the claim. The round begins with two literature searches."
+notes = "explorations/one-speed/START.md"

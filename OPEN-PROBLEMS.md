@@ -251,6 +251,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D262 · What does a perfect message-only test cost two readable records?](DIRECTIONS.md#d262) 🌱 Ours | Not linked to one yet |
 | [D264 · How hot can matter get before relativity must fail on a lattice?](DIRECTIONS.md#d264) 🌱 Ours | Not linked to one yet |
 | [D265 · Can satellite maps of Earth's gravity limit dark energy that hides everywhere else?](DIRECTIONS.md#d265) 🌱 Ours | Not linked to one yet |
+| [D268 · Does gravity force everything to share one top speed?](DIRECTIONS.md#d268) 🌱 Ours | Not linked to one yet |
 
 ## By area
 
