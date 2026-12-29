@@ -1,0 +1,23 @@
+Error of the average, and scatter from web to web, both divided by the rms size of the true wave
+de Sitter, one mass 20, H tau about 2
+   N/web  step by step                      frozen, counts only               frozen, chain clock               frozen, chain clock + volume      
+     695  error  5.34(+-3.16) scatter 346.07    error  2.45(+-0.01) scatter  1.08    error  0.82(+-0.01) scatter  1.36    error  0.89(+-0.01) scatter  1.08    
+    6948  error  0.00(+-0.03) scatter  1.97    error  2.45(+-0.01) scatter  0.30    error  0.16(+-0.02) scatter  1.05    error  0.37(+-0.01) scatter  0.81    
+   69476  error  0.00(+-0.02) scatter  0.45    error  2.45(+-0.00) scatter  0.09    error  0.25(+-0.03) scatter  0.58    error  0.09(+-0.02) scatter  0.44    
+de Sitter, 14.14 to 20 at t=1
+   N/web  step by step                      frozen, counts only               frozen, chain clock               frozen, chain clock + volume      
+     695  error  0.00(+-0.50) scatter 54.51    error  1.53(+-0.04) scatter  4.83    error  0.84(+-0.03) scatter  3.25    error  0.88(+-0.03) scatter  3.20    
+    6948  error  0.00(+-0.02) scatter  1.33    error  1.59(+-0.02) scatter  1.17    error  0.28(+-0.03) scatter  1.68    error  0.32(+-0.03) scatter  1.53    
+   69476  error  0.00(+-0.02) scatter  0.35    error  1.61(+-0.02) scatter  0.35    error  0.00(+-0.04) scatter  0.90    error  0.08(+-0.04) scatter  0.79    
+de Sitter, 2 to 20 at t=1
+   N/web  step by step                      frozen, counts only               frozen, chain clock               frozen, chain clock + volume      
+     695  error  0.43(+-0.14) scatter 15.55    error  0.52(+-0.10) scatter 10.70    error  0.86(+-0.07) scatter  7.57    error  1.22(+-0.08) scatter  8.22    
+    6948  error  0.00(+-0.02) scatter  0.97    error  0.45(+-0.05) scatter  2.60    error  0.31(+-0.06) scatter  3.21    error  0.39(+-0.06) scatter  3.19    
+   69476  error  0.00(+-0.01) scatter  0.28    error  0.52(+-0.04) scatter  0.87    error  0.23(+-0.07) scatter  1.47    error  0.26(+-0.06) scatter  1.41    
+radiation t=0.1 to 2.1, one mass 20
+   N/web  step by step                      frozen, counts only               frozen, chain clock               frozen, chain clock + volume      
+     857  error  0.00(+-2.52) scatter 276.32    error  1.16(+-0.01) scatter  0.65    error  0.88(+-0.01) scatter  0.83    error  0.87(+-0.01) scatter  0.95    
+    8568  error  0.00(+-0.03) scatter  1.66    error  1.16(+-0.00) scatter  0.18    error  0.45(+-0.01) scatter  0.63    error  0.37(+-0.01) scatter  0.71    
+   85678  error  0.00(+-0.02) scatter  0.40    error  1.16(+-0.00) scatter  0.06    error  0.24(+-0.01) scatter  0.32    error  0.14(+-0.02) scatter  0.36    
+radiation, 14.14 to 20 at t=1
+   N/web  step by step                      frozen, counts only               frozen, chain clock               frozen, chain clock + volume      
