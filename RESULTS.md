@@ -670,6 +670,14 @@ None of this says whether a result matters, or whether specialists already know 
 | [R651](#r651) | With public labels and a transcript that hides the address, the message-only gap is at most D_rec + 4(δ₀+δ₁) for flat packets, but no bound linear in δ holds for uneven ones. A packet with half its weight on one slot and N light slots gives a ratio near 0.4√N. | ✅ Proved | ✍️ Worked out again | [notes](explorations/shared-past/STABILITY.md) |
 | [R652](#r652) | Two independent original records, audited in the worst case over latch settings, limit every message-only test to 4δ(1−δ) at any number of slots. | ❌ False |  | [notes](explorations/shared-past/MESSAGES.md) |
 | [R653](#r653) | Observers who can read independent, lasting and checkable records of an event must fail to find, or must agree about, every influence that existed by the same deadline. | ❌ False |  | [notes](explorations/shared-past/README.md) |
+| [R666](#r666) | For M ≥ 200 slots, any test by local operations and messages that tells a flat packet from its balanced-sign version with total error at most 1/800 leaves the worse of two record holders with an address error of at least 1.7×10⁻⁴ M^(−2/3), however many rounds are used. Separable measurements reach 2.24/M. | ✅ Proved | ✍️ Worked out again | [notes](explorations/shared-past/round2/LOWER.md) |
+| [R667](#r667) | A flat packet covers M slots, and each of two record keepers knows its own clock offset to within w slots. If 4w divides M and M ≥ 8w, messages find any known balanced sign with certainty, and each row misreads at most 2(2−√2)(2w+2)/M of the slots on average. For independent flat windows a certain test also costs at least about 0.12w/M. | ✅ Proved | ✍️ Worked out again | [notes](explorations/shared-past/round2/DATED.md) |
+| [R668](#r668) | Outside a Schwarzschild hole in the Unruh state, the zero-frequency noise of a scalar field, of the electric field along the sphere, and of the trace-free tide along the sphere equals the noise in uniform acceleration at the same proper acceleration, at every radius. For test fields on static vacuum or charged holes, the scale is set by the horizon's own share of the pull. | ✅ Proved | 👥 Found twice | [notes](explorations/shared-past/round2/WHY-HORIZON.md) |
+| [R669](#r669) | Two records are held in a conserved quantity, and a keeper's share of the shared phase reference has R charge values in each member of a mixture. Then any charge-conserving message test followed by a charge-conserving audit obeys √(1−G) ≥ √(1−δ) − √((R−1)δ), so a certain test costs that record an error of at least 1/R. | ✅ Proved | ✍️ Worked out again | [notes](explorations/shared-past/round2/REFERENCE.md) |
+| [R670](#r670) | A message protocol tells the two packets apart with certainty at a worse-holder error of about 0.71/√M, or 0.2055 at 12 slots. If one holder finishes while the other has taken only steps that are diagonal in the label, no protocol beats 1/(2+12.7√M). | ✅ Proved | ✍️ Worked out again | [notes](explorations/shared-past/round2/PROTOCOLS.md) |
+| [R671](#r671) | If two rows are shifted by partly known secret offsets, the gap found by messages stays below D_rec + 1 − (√(1−η−2δ) − √(NCδ))₊², where N counts translates that cover the packet, C bounds how uneven the shift law is and η is the chance of a bad shift. It holds for a pure sign under any shift law, and for any influence if the common shift is uniform and independent of the signal. | ✅ Proved | ✍️ Worked out again | [notes](explorations/shared-past/round2/PARTIAL-SHIFTS.md) |
+| [R672](#r672) | A single mass held split along the sphere outside a Schwarzschild hole loses coherence at the same rate as in uniform acceleration at the same proper acceleration. | ❌ False |  | [notes](explorations/shared-past/round2/WHY-HORIZON.md) |
+| [R673](#r673) | If an influence counts only when many observers can each check it, the relation of influence must be a partial order. | ❌ False |  | [notes](explorations/shared-past/round2/SCOUT-ORDER.md) |
 
 ## Details
 
@@ -7215,7 +7223,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Compare each branch with its correctly labelled part. Independent shifts make wrong readings on the two rows line up only by chance, so two applications of Cauchy–Schwarz remove the number of addresses. A hostile referee found no error and separate PPT bounds agree at four and six addresses.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The keepers cannot read their own shifted records. Labels, shifts, seal time and the absence of shared entanglement are supplied. The two-address case is a corollary of known trade-offs. It gives no causal order.
-- **Used in:** [D261](DIRECTIONS.md#d261), [D262](DIRECTIONS.md#d262)
+- **Used in:** [D261](DIRECTIONS.md#d261), [D262](DIRECTIONS.md#d262), [D266](DIRECTIONS.md#d266)
 - **Source:** [notes](explorations/shared-past/THEOREM.md)
 
 <a id="r646"></a>
@@ -7294,3 +7302,81 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Every incomplete group sees nothing and agrees, while the signal and all rows together carry the full influence. Messages find it at a record cost that vanishes as the number of alternatives grows.
 - **Source:** [notes](explorations/shared-past/README.md)
+
+<a id="r666"></a>
+### R666 · ✅ Proved
+
+**For M ≥ 200 slots, any test by local operations and messages that tells a flat packet from its balanced-sign version with total error at most 1/800 leaves the worse of two record holders with an address error of at least 1.7×10⁻⁴ M^(−2/3), however many rounds are used. Separable measurements reach 2.24/M.**
+
+- **Why:** Stop the protocol when the spread of the equal-label mass crosses a fixed level. At that point both records must be spread out, and the unequal labels pay for it.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The ratio of the two costs grows, but both go to zero and the largest proved difference is about 5×10⁻¹¹. Larger gaps are published for other tasks. The true exponent is between 1/2 and 2/3. No specialist has checked it, and one related paper (Abel 2026) could not be read.
+- **Source:** [notes](explorations/shared-past/round2/LOWER.md)
+
+<a id="r667"></a>
+### R667 · ✅ Proved
+
+**A flat packet covers M slots, and each of two record keepers knows its own clock offset to within w slots. If 4w divides M and M ≥ 8w, messages find any known balanced sign with certainty, and each row misreads at most 2(2−√2)(2w+2)/M of the slots on average. For independent flat windows a certain test also costs at least about 0.12w/M.**
+
+- **Why:** The signal's holder announces a balanced block of well-separated slots. Each keeper can then measure its own offset without learning the slot. A cutting and colouring argument shows that 2w+2 blocks are enough. P61 tested it.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The signal's holder must help and know its slot exactly. One row is a rebuilt copy, the error is an average, and the audit covers only rows that name the same slot. It gives no order of events and no metric.
+- **Used in:** [D266](DIRECTIONS.md#d266)
+- **Source:** [notes](explorations/shared-past/round2/DATED.md)
+
+<a id="r668"></a>
+### R668 · ✅ Proved
+
+**Outside a Schwarzschild hole in the Unruh state, the zero-frequency noise of a scalar field, of the electric field along the sphere, and of the trace-free tide along the sphere equals the noise in uniform acceleration at the same proper acceleration, at every radius. For test fields on static vacuum or charged holes, the scale is set by the horizon's own share of the pull.**
+
+- **Why:** The static equations for these components map to the same hyperbolic space in both cases, and an identity for sums of Legendre functions gives the value. A blind calculation found the equality, and a referee confirmed the absolute size at real frequencies.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** The scalar case is known (Higuchi, Matsas and Sudarsky), and the electric sum is implicit in Teukolsky's 1973 thesis. It fails for radial components, a single split mass, spin, charge as stated, and other dimensions. Gal'tsov (1982) and Hartle (1973) could not be read.
+- **Used in:** [D267](DIRECTIONS.md#d267)
+- **Source:** [notes](explorations/shared-past/round2/WHY-HORIZON.md)
+
+<a id="r669"></a>
+### R669 · ✅ Proved
+
+**Two records are held in a conserved quantity, and a keeper's share of the shared phase reference has R charge values in each member of a mixture. Then any charge-conserving message test followed by a charge-conserving audit obeys √(1−G) ≥ √(1−δ) − √((R−1)δ), so a certain test costs that record an error of at least 1/R.**
+
+- **Why:** The reference limits how much of the test can be coherent between record values. Redone by a referee, with 48 small cases solved numerically.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** False if a matching phase standard arrives before the audit. The hiding itself is known (Verstraete and Cirac 2003). A short lemma from known parts.
+- **Source:** [notes](explorations/shared-past/round2/REFERENCE.md)
+
+<a id="r670"></a>
+### R670 · ✅ Proved
+
+**A message protocol tells the two packets apart with certainty at a worse-holder error of about 0.71/√M, or 0.2055 at 12 slots. If one holder finishes while the other has taken only steps that are diagonal in the label, no protocol beats 1/(2+12.7√M).**
+
+- **Why:** Random blocks, two kinds of residual test and a public coin that swaps the holders' roles. Simulated up to 8 slots.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** From 12 slots up the figure rests on the formula. Protocols in which both holders take phase-sensitive steps in turn are not covered by the second bound.
+- **Source:** [notes](explorations/shared-past/round2/PROTOCOLS.md)
+
+<a id="r671"></a>
+### R671 · ✅ Proved
+
+**If two rows are shifted by partly known secret offsets, the gap found by messages stays below D_rec + 1 − (√(1−η−2δ) − √(NCδ))₊², where N counts translates that cover the packet, C bounds how uneven the shift law is and η is the chance of a bad shift. It holds for a pure sign under any shift law, and for any influence if the common shift is uniform and independent of the signal.**
+
+- **Why:** Wrong readings on both rows are paired with correct readings at another offset. Redone by a referee.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Uniform shifts on each row alone are not enough: a four-slot example has G = 1 at no record error. The constants are not sharp.
+- **Source:** [notes](explorations/shared-past/round2/PARTIAL-SHIFTS.md)
+
+<a id="r672"></a>
+### R672 · ❌ False
+
+**A single mass held split along the sphere outside a Schwarzschild hole loses coherence at the same rate as in uniform acceleration at the same proper acceleration.**
+
+- **Why:** The mass also feels the radial tide. Far from the hole its rate is between 1.3 and 10 times the uniform value, depending on how it is moved and held.
+- **Source:** [notes](explorations/shared-past/round2/WHY-HORIZON.md)
+
+<a id="r673"></a>
+### R673 · ❌ False
+
+**If an influence counts only when many observers can each check it, the relation of influence must be a partial order.**
+
+- **Why:** A loop of three parties survives with any number of checkable copies.
+- **Source:** [notes](explorations/shared-past/round2/SCOUT-ORDER.md)
