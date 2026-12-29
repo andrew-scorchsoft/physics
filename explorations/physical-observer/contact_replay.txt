@@ -1,0 +1,26 @@
+Exact finite checks, no fitted parameters
+M=2  all 2 balanced lists, moments, pulse and effect OK
+M=4  all 6 balanced lists, moments, pulse and effect OK
+M=6  all 20 balanced lists, moments, pulse and effect OK
+M=8  all 70 balanced lists, moments, pulse and effect OK
+M=10  all 252 balanced lists, moments, pulse and effect OK
+M=64  fresh K=0  downstream miss=1  direct OR hit=0
+M=64  fresh K=1  downstream miss=127/4096  direct OR hit=63/64
+M=64  fresh K=2  downstream miss=4159/262144  direct OR hit=4095/4096
+M=64  copied pair downstream miss=127/4096
+M=128  fresh K=0  downstream miss=1  direct OR hit=0
+M=128  fresh K=1  downstream miss=191/8192  direct OR hit=63/64
+M=128  fresh K=2  downstream miss=4223/524288  direct OR hit=4095/4096
+M=128  copied pair downstream miss=191/8192
+M=2  Walsh miss tied=1 independent=1/2 named correct=1/4 unsigned moment difference=2
+M=4  Walsh miss tied=1 independent=1/4 named correct=9/16 unsigned moment difference=4/3
+M=8  Walsh miss tied=1 independent=1/8 named correct=49/64 unsigned moment difference=8/7
+M=128  Walsh miss tied=1 independent=1/128 named correct=16129/16384 unsigned moment difference=128/127
+M=128  quadratic Q=65536  8256 distinct unordered pairs including repeats, flat Walsh blind miss=255/16384
+h=1  lambda=i^0  uncorrected phase=i^3  8 joint amplitudes OK, variance/J_tot^2=1
+h=2  lambda=i^3  uncorrected phase=i^1  32 joint amplitudes OK, variance/J_tot^2=1/2
+h=3  lambda=i^3  uncorrected phase=i^0  128 joint amplitudes OK, variance/J_tot^2=1/3
+h=4  lambda=i^2  uncorrected phase=i^2  512 joint amplitudes OK, variance/J_tot^2=1/4
+h=5  lambda=i^2  uncorrected phase=i^1  2048 joint amplitudes OK, variance/J_tot^2=1/5
+h=6  lambda=i^1  uncorrected phase=i^3  8192 joint amplitudes OK, variance/J_tot^2=1/6
+PASS. Finite operator and probability identities only.

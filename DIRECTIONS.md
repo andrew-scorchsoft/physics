@@ -29,6 +29,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D221 · What is the exact one-qubit limit for five possible phase comparisons?](#d221)
 - [D222 · How many events does the 50-event Weyl test actually need?](#d222)
 - [D224 · Can realistic calibration certify how fast records hide a fringe?](#d224)
+- [D240 · Can the transport hardware enforce an asymmetric choice of controls?](#d240)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -197,13 +198,25 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D232 · Can the identity of a failed witness steer local rewiring at scale?](#d232) | Done | Can a fixed reversible parallel controller use which independently challenged readers disagree to change the leading graph probability cost, under the same detector law, clean budget and traffic as a split-frame control? |
 | Not yet | [D233 · How much does a finite energy width reduce the cost of a boost?](#d233) | Idea | At fixed initial signal scale, how does the minimum accessible matrix size depend on probe energy spread and the relative tolerances of the phase and near-inclusion tests? |
 | Not yet | [D234 · How much shared phase reference does a collective clock test consume?](#d234) | Idea | With local energy conservation and a finite shared reference as the only coherent link, what is the minimum excitation cutoff for an unconditional two-site extreme-mode comparison at error δ, returning the reference within trace distance η and preserving specified sealed timing records? |
-| Not yet | [D235 · Can a changing socket schedule generate the required packing?](#d235) | Idea | On a random four-regular graph, can a local reversible switch with changing roles and fresh labelled pilot failures create fractional packing of at least N/(5r) at r=ceil((ln N)²) with probability at least one half in C log N epochs for some fixed C? |
-| Not yet | [D236 · Does the cost of a visible interval survive a change of interaction?](#d236) | Idea | Can a non-parity coupling or physically restricted set of verifier inputs beat the square-root logarithmic penalty at one query while exposing a fixed interval throughout a window? |
+| Not yet | [D235 · Can a changing socket schedule generate the required packing?](#d235) | Done | On a random four-regular graph, can a local reversible switch with changing roles and fresh labelled pilot failures create fractional packing of at least N/(5r) at r=ceil((ln N)²) with probability at least one half in C log N epochs for some fixed C? |
+| Not yet | [D236 · Does the cost of a visible interval survive a change of interaction?](#d236) | Done | Can a non-parity coupling or physically restricted set of verifier inputs beat the square-root logarithmic penalty at one query while exposing a fixed interval throughout a window? |
 | Not yet | [D237 · Does a record of energy that nobody can erase force gravity?](#d237) | Done | Suppose energy in any region can always be read from outside, no operation inside can erase or fake that record, all forms of energy can be converted into each other, and observers who slice history differently must agree. Is the low-energy response of geometry then Einstein's, up to G and the cosmological constant? |
+| Not yet | [D238 · How much does one fixed reverse comparison cost?](#d238) | Done | For the F16 binomial orbit what is the least all-input one-letter error allowing one fixed preparation and one fixed right operation to sustain constant mean reverse probability? |
+| Not yet | [D239 · Can a local controller build the long branches it can exploit?](#d239) | Idea | Can bounded local memory selecting the next roles from earlier pilot records achieve the uniform-start F13 threshold in C log N epochs? |
+| Not yet | [D240 · Can the transport hardware enforce an asymmetric choice of controls?](#d240) | Next | Can one coupled local dynamics carry the record payload and modular probe and supply a reproducible reverse comparison while physically excluding the reusable mirror and phase controls at the same deadline? |
 | Not yet | [D241 · Does entanglement through gravity prove as much if matter and field aren't separate systems?](#d241) | Done | With gravity's constraints imposed, so that a mass can't be separated from its field, does it still follow that a classical mediator can't entangle two masses? Is the correction small compared with the entangling phase, or as large as the phase? |
 | Not yet | [D242 · Does exact agreement on a network always stop signals?](#d242) | Done | If the points of a finite-range network can be advanced in any order with exactly the same result, up to relabelling, must every signal stop within a few cells? Does that still hold for pure gravity, where no site owns its own clock? |
 | Not yet | [D243 · Does empty space shine in a published classical gravity with a preferred frame?](#d243) | Done | In the preferred-frame theory of equation (C1) of 2605.05375, how fast does empty flat space make light and electron pairs, for every allowed coupling? Does any choice stay dark, and is its average law still acceptable? |
 | Not yet | [D244 · Does the best way of slicing time reveal the signal speed?](#d244) | Done | For a lattice system with a true signal speed v, look at every family of local advances that agree exactly and reproduce its dynamics. Is the largest difference allowed between neighbouring clocks about 1/v? |
+| Not yet | [D245 · Can transfer to hidden oscillations imitate the slowing of every clock?](#d245) | Done | When a calibrated clock can exchange excitation with a passive sector, how closely can several tunings reproduce a common time dilation without giving away the transfer? Can the same kind of positive response explain an exterior halo or select three dimensions? |
+| Not yet | [D246 · How much control of a second mode defeats the clock test?](#d246) | Done | With a fixed readout e and slope operator P_e plus eta times an orthogonal rank-one projector, how does the maximum length of a successful frequency scan depend on the second slope eta and the resolution? |
+| Not yet | [D247 · What can a finite pulse reveal about a hidden spatial direction?](#d247) | Done | For a source and detector of known finite aperture, which time gates and steady readings force the largest lower bound on positive planar spectral weight at fixed noise and duration? |
+| Not yet | [D248 · Can resolved velocity data certify a smooth outer force measurement?](#d248) | Parked | With a known telescope beam, bounded departures from circular motion and a resolved tracer map, what upper and lower bounds on the signed radial force average remain valid? |
+| Not yet | [D249 · Can an isolated source populate slow bound modes at the allowed rate?](#d249) | Idea | For a finite elastic body with a universal scalar coupling, how much energy can remain gravitationally bound after an internal excitation with measured frequency content and total mechanical energy? |
+| Not yet | [D250 · What is the scan length near both spectral thresholds with bounded energy?](#d250) | Idea | How does the passing length depend jointly on energy, resolution, retained weight and slope when both thresholds of F19 are approached? |
+| Not yet | [D251 · Can one short unsigned aperture test exclude the planar rival?](#d251) | Idea | Can two gates within twenty travel units using the same nonnegative spatial mask force weight above one in the D247 normalisation at 0.01 errors and delay? |
+| Not yet | [D253 · How much does a nearly perfect fixed comparison cost?](#d253) | Idea | For the refined F16 binomial orbit, what is the minimum all-input error when a single fixed preparation and right operation must give probability at least 1−M^(-γ) at every cut for fixed γ>0? |
+| Not yet | [D254 · When does leakage from a recorder restore a dark packet?](#d254) | Idea | What is the sharp guaranteed downstream hit at a fixed contact deadline when the same coupling must leave usable records and a bounded part of their controller transcript reaches the decoder? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -2829,32 +2842,34 @@ With local energy conservation and a finite shared reference as the only coheren
 <a id="d235"></a>
 ### D235 · Can a changing socket schedule generate the required packing?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 On a random four-regular graph, can a local reversible switch with changing roles and fresh labelled pilot failures create fractional packing of at least N/(5r) at r=ceil((ln N)²) with probability at least one half in C log N epochs for some fixed C?
 
 - **Why it matters:** The addresses contain enough information in order of magnitude. No result converts that information into favourable rewiring without programming a preferred geometry.
 - **First step:** Randomise socket roles independently at each epoch. Analyse drift of neighbourhood intersections under the exact switch, the reverse-mask count and a possible invariant law. Hold out long floods and compare matched shuffled addresses.
 - **What would kill it:** The transition admits a stationary density of subleading log range relative to uniform, or every fixed C has a subleading effective inverse count. Reject a rule which encodes a target layout.
+- **How it ended:** R570–571. The specified changing-socket law fails for every fixed logarithmic coefficient. A prepared family can cross the threshold using real addresses.
 - **Grows from:** [D232](DIRECTIONS.md#d232), [R559](RESULTS.md#r559), [R560](RESULTS.md#r560), [R561](RESULTS.md#r561)
 - **What we saw:** Fixed sockets confine the graph to exponentially small orbits. Changing them defeats that proof but the sparse-mask bound still imposes a minimum coefficient.
 - **Closest published work:** F13, adaptive network rewiring and regular-graph switches in GRAPH-SEARCH. The passive inverse problem need not yield an active controller. Searched: 29 December 2026. Graph, sensor and adversarial searches including feedback, graph switching and packing. No sufficient law located.
-- **Working notes:** [explorations/joint-network-limit/RESTART.md](explorations/joint-network-limit/RESTART.md)
+- **Working notes:** [explorations/records-and-access/RESTART.md](explorations/records-and-access/RESTART.md)
 
 <a id="d236"></a>
 ### D236 · Does the cost of a visible interval survive a change of interaction?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Can a non-parity coupling or physically restricted set of verifier inputs beat the square-root logarithmic penalty at one query while exposing a fixed interval throughout a window?
 
 - **Why it matters:** The matched rates use a shared parity sector and comparisons on every input column. An effective observer may access only a small subset of the columns used to prove necessity.
 - **First step:** Keep positive translation, sharp phase calibration, detector bank and uniform reverse signal. Allow mode-dependent right controls. Bound the Schmidt rank or construct a counterexample and charge every preparation and reusable filter.
 - **What would kill it:** A calibrated adversarial input restores the parity lower bound for all allowed couplings, or the apparent improvement relies on changing the observer, weakening separation or silently excluding a reusable filter.
+- **How it ended:** F16, R572–576. A non-parity interaction attains the no-log rates. A fixed comparison pays extra for the binomial orbit. Calibrated mirror or local record access can already expose the failure.
 - **Grows from:** [D231](DIRECTIONS.md#d231), [R564](RESULTS.md#r564), [R565](RESULTS.md#r565), [R566](RESULTS.md#r566)
 - **What we saw:** F15 obtains logarithmic effective rank by following the same packet for a continuum of cuts. The conversion to a cost for forward inclusion depends on the common sign action.
 - **Closest published work:** Time-band restrictions, geometric modular action, fermionic mode estimates and full-algebra commutator averages. See LAST-REVIEW and ALGEBRA-SEARCH. Searched: 29 December 2026. Independent searches for finite inclusions, approximate time-band commutants, multibody access and coherent queries. No general transfer located.
-- **Working notes:** [explorations/joint-network-limit/RESTART.md](explorations/joint-network-limit/RESTART.md)
+- **Working notes:** [explorations/records-and-access/RESTART.md](explorations/records-and-access/RESTART.md)
 
 <a id="d237"></a>
 ### D237 · Does a record of energy that nobody can erase force gravity?
@@ -2871,6 +2886,53 @@ Suppose energy in any region can always be read from outside, no operation insid
 - **What we saw:** F08 needs a witness outside the experimenter's control. The field outside a box already witnesses its total energy, whatever is done inside.
 - **Closest published work:** Gomes and Butterfield 2010.16199, Gomes and Shyam 1608.08236, Hinterbichler et al. 2205.12272, Marolf 1409.2509, Andrade, Marolf and Deffayet 1010.2535, Zongmin Liu zenodo.21907559. Searched: 29 December 2026. arXiv, INSPIRE, Zenodo and the web. GitHub search returned nothing usable. Several older papers read as abstracts only.
 - **Working notes:** [explorations/unerasable-energy/README.md](explorations/unerasable-energy/README.md)
+
+<a id="d238"></a>
+### D238 · How much does one fixed reverse comparison cost?
+
+**Not scored yet · Done**
+
+For the F16 binomial orbit what is the least all-input one-letter error allowing one fixed preparation and one fixed right operation to sustain constant mean reverse probability?
+
+- **Why it matters:** It decides whether an apparent interval can be tested without manufacturing a different witness for each cut.
+- **First step:** Try controlled rotations with a smoothly decreasing dependence on total occupation. Test the same initial state and right unitary for all cuts.
+- **What would kill it:** A construction exceeds the forward budget on a high-occupation input, or a stronger paired-field inequality closes the gap.
+- **How it ended:** F20 and R606–607. The matching full-window powers on log M are 1/12 for refined copies and 1/3 for equal copies. The same construction covers shrinking uniform windows and has a matching right action cost.
+- **Grows from:** [R573](RESULTS.md#r573), [R574](RESULTS.md#r574)
+- **What we saw:** The exponent on log M is between 1/12 and 1/2. Varying the right program eliminates this cost.
+- **Closest published work:** Tal on block sensitivity and fermionic gradient bounds do not give the same conditional path estimate. Searched: 29 December 2026. See SEARCH, GRAPH-SEARCH and FINAL-SEARCH in records-and-access. No solution found under these hypotheses.
+- **Working notes:** [explorations/physical-observer/README.md](explorations/physical-observer/README.md)
+
+<a id="d239"></a>
+### D239 · Can a local controller build the long branches it can exploit?
+
+**Not scored yet · Idea**
+
+Can bounded local memory selecting the next roles from earlier pilot records achieve the uniform-start F13 threshold in C log N epochs?
+
+- **Why it matters:** The fixed schedule leaves a fast core. Real addresses can move packing when the geometry is already prepared.
+- **First step:** Allow a fixed finite record alphabet per vertex with extensive changes to roles. Test survival of the reverse-mask cancellation and hold out independent transport.
+- **What would kill it:** The schedule uses subleading information or the joint graph and record transition preserves a sufficiently small incoming moment.
+- **Grows from:** [R570](RESULTS.md#r570), [R571](RESULTS.md#r571)
+- **What we saw:** Sparse adaptive schedule deviations fail for every fixed C. The remaining possibility is substantial local feedback.
+- **Closest published work:** The switch literature in GRAPH-SEARCH treats other update laws or supplies a topology score. Searched: 29 December 2026. See SEARCH, GRAPH-SEARCH and FINAL-SEARCH in records-and-access. No solution found under these hypotheses.
+- **Working notes:** [explorations/records-and-access/RESTART.md](explorations/records-and-access/RESTART.md)
+
+<a id="d240"></a>
+### D240 · Can the transport hardware enforce an asymmetric choice of controls?
+
+**Not scored yet · Next**
+
+Can one coupled local dynamics carry the record payload and modular probe and supply a reproducible reverse comparison while physically excluding the reusable mirror and phase controls at the same deadline?
+
+- **Why it matters:** Transporting two reference operations already gives an inclusion countertest. Local record taps and short phase programs can expose a supposedly hidden excitation even when the verifier cannot reverse the interaction.
+- **First step:** Begin with a supplied spin walk. Specify the actual preparation, sealed outputs and conserved charges, then derive the reachable controls before testing the two transport residuals. Include an unknown phase on the joint input.
+- **What would kill it:** Both single-operation calibrations and the joint comparison can be implemented at the verification budget, or the only visible history lies in a spectator degree of freedom.
+- **How it ended:** R608–611. A sharp contact law and a shared autonomous processor exclude this explanation for calibrated direct writes and the specified source. A single forward translation per shot also suffices with the two reusable transports.
+- **Grows from:** [R572](RESULTS.md#r572), [R575](RESULTS.md#r575), [R576](RESULTS.md#r576)
+- **What we saw:** F16 needs no physical inversion if two linear transport controls exist. The all-cut Walsh blind subspace fails against richer tied local phases.
+- **Closest published work:** Forward correlator protocols and toric phase designs supply ingredients, without pricing this common transport and sealed reader. Searched: 29 December 2026. SEARCH and FINAL-SEARCH in records-and-access, with F15 and F14 interface comparisons. No general physical implication found.
+- **Working notes:** [explorations/physical-observer/README.md](explorations/physical-observer/README.md)
 
 <a id="d241"></a>
 ### D241 · Does entanglement through gravity prove as much if matter and field aren't separate systems?
@@ -2935,6 +2997,145 @@ For a lattice system with a true signal speed v, look at every family of local a
 - **What we saw:** A referee showed that wasteful pulses can shrink the allowed clock difference without changing the physics, so only the best family could carry meaning. The free-fermion tails stopped being exponential near clock difference times speed equal to 1.
 - **Closest published work:** Haah and others 1801.03922, Lemma 6, for the cutting tool. Lienert and Tumulka 1706.07074 for a continuum relative. Petrat and Tumulka 1308.1065. Wilming and Werner 2006.10062. Searched: 29 December 2026. About 45 arXiv queries, some INSPIRE citation lists and three web searches. Not Zenodo or GitHub.
 - **Working notes:** [explorations/exact-agreement/README.md](explorations/exact-agreement/README.md)
+
+<a id="d245"></a>
+### D245 · Can transfer to hidden oscillations imitate the slowing of every clock?
+
+**Not scored yet · Done**
+
+When a calibrated clock can exchange excitation with a passive sector, how closely can several tunings reproduce a common time dilation without giving away the transfer? Can the same kind of positive response explain an exterior halo or select three dimensions?
+
+- **Why it matters:** This could separate an extra physical channel from a change of time standard, and restrict a class of baryonic explanations of flat galaxy speeds.
+- **First step:** Compare peak positions and absolutely calibrated weights, then challenge the inference with a different bath or coupling. Check extended sources and dimension separately.
+- **What would kill it:** A time redefinition with no independent readout has no signal. Drop any universal bound refuted by a positive passive example or already obtained by spectral interpolation.
+- **How it ended:** F17 gives sharp calibrated clock tests. G41 bounds extended static sources and the cost of extra mass. F18 prices a planar explanation of a bulk response.
+- **Grows from:** [R553](RESULTS.md#r553), [R50](RESULTS.md#r50)
+- **What we saw:** Andrew Ward, 29 December 2026. Could a plucked mode share its oscillation with gravity and so change a clock or build a halo?
+- **Closest published work:** The finite gravitating clock study supplies its interaction. The one-force tests assume a force law. Neither derives the interaction from a loss of clock strength. Searched: 29 December 2026. Separate initial and final searches on spectral interpolation, static forces and dimension. See the search notes linked in the exploration.
+- **Working notes:** [explorations/clock-mode-transfer/README.md](explorations/clock-mode-transfer/README.md)
+
+<a id="d246"></a>
+### D246 · How much control of a second mode defeats the clock test?
+
+**Not scored yet · Done**
+
+With a fixed readout e and slope operator P_e plus eta times an orthogonal rank-one projector, how does the maximum length of a successful frequency scan depend on the second slope eta and the resolution?
+
+- **Why it matters:** In a laboratory the knob may tune more than one bare mode. A bound that survives measured cross-sensitivity could distinguish a genuine additional interaction from that fault.
+- **First step:** Bound the difference of the two projected resolvents and seek exact affine eigenbranches in a positive three-mode pencil. Keep the first moment and both slopes calibrated.
+- **What would kill it:** A two-mode example tracks any desired slope with arbitrarily small leakage, or an existing matrix spectral estimate gives the sharp law.
+- **How it ended:** F19 gives sharp scan lengths with a second control and a mean-energy bound for several fast modes.
+- **Grows from:** [D245](DIRECTIONS.md#d245), [R586](RESULTS.md#r586)
+- **What we saw:** One fixed mode permits cubic contact with a redshifted line. A coupling tuned from scratch each time escapes the obstruction.
+- **Closest published work:** Rank-one and finite-rank spectral averaging in FINAL-CLOCK.md. Searched: 29 December 2026. Finite-rank spectral averaging, matrix Clark measures, eigenvalue speed and concentration near moving spectral targets. No sharp cross-sensitivity law located.
+- **Working notes:** [explorations/common-modes/README.md](explorations/common-modes/README.md)
+
+<a id="d247"></a>
+### D247 · What can a finite pulse reveal about a hidden spatial direction?
+
+**Not scored yet · Done**
+
+For a source and detector of known finite aperture, which time gates and steady readings force the largest lower bound on positive planar spectral weight at fixed noise and duration?
+
+- **Why it matters:** The continuum frequency constraint costs spectral weight, while point samples can miss resonances. A real probe has finite time and size.
+- **First step:** Choose radial source and receiver profiles, compact time gates and an error box. Form the moment cone of the smeared retarded kernels and compare optimal dual filters with the ideal band bound.
+- **What would kill it:** Published bounds on smeared spectra already give the same optimal gates, or no finite protocol separates a calibrated budget.
+- **How it ended:** The joint finite-disk test costs about 1.030825 at 0.01 error and delay. One mass attains the minimum.
+- **Grows from:** [D245](DIRECTIONS.md#d245), [R591](RESULTS.md#r591)
+- **What we saw:** A continuum on a plane can reproduce every linear bulk pulse at infinite spectral cost. Neither the sharp front nor a continuous frequency band is a finite record.
+- **Closest published work:** PLANE-SEARCH.md and work on bounding smeared spectral functions. Searched: 29 December 2026. Finite-aperture Huygens tests, finite-time matching, positive spectral reconstruction and noisy moment optimisation. No solution for the joint aperture design found.
+- **Working notes:** [explorations/common-modes/APERTURE.md](explorations/common-modes/APERTURE.md)
+
+<a id="d248"></a>
+### D248 · Can resolved velocity data certify a smooth outer force measurement?
+
+**Not scored yet · Parked**
+
+With a known telescope beam, bounded departures from circular motion and a resolved tracer map, what upper and lower bounds on the signed radial force average remain valid?
+
+- **Why it matters:** The exterior test survives a limited amount of unmodelled mass. A galaxy survey measures emission and projected velocities, so relating them to this statistic is the remaining hurdle.
+- **First step:** Use an axisymmetric thin tracer with inclination bounds. Forward model line profiles and optimise the two smoothed force windows over admissible brightness and streaming errors before choosing a galaxy.
+- **What would kill it:** Admissible velocity and brightness rearrangements make every certificate vacuous or a published inversion already supplies this bound.
+- **How it ended:** Derived an interval from raw line moments, including beam mixing and nuisance bounds. Separate analytic fixtures demonstrate sign recovery and loss. A separate tester confirmed all four synthetic cases in P50 after the protocol was pushed.
+- **Grows from:** [D245](DIRECTIONS.md#d245), [R590](RESULTS.md#r590)
+- **What we saw:** Squaring a beam-averaged speed misses its within-beam variance. A tiny ring defeats abrupt radial bins.
+- **Closest published work:** The galactic-inference dead ends, THINGS mass models and HALO-SEARCH.md. Searched: 29 December 2026. Resolved rotation curves, beam smearing, tilted rings, non-circular flows, Yukawa slopes, annular filters and tails. No bound on this signed force statistic located.
+- **Working notes:** [explorations/common-modes/BEAM.md](explorations/common-modes/BEAM.md)
+
+<a id="d249"></a>
+### D249 · Can an isolated source populate slow bound modes at the allowed rate?
+
+**Not scored yet · Idea**
+
+For a finite elastic body with a universal scalar coupling, how much energy can remain gravitationally bound after an internal excitation with measured frequency content and total mechanical energy?
+
+- **Why it matters:** The prescribed stresses of G42 bound energy in transit. A bound on a lasting component would directly test source production of missing mass.
+- **First step:** Include the actuator in a spherical linear elastic model. Project the conserved trace onto the bound and continuum scalar eigenmodes of a weak static potential, then enforce energy loss and recoil.
+- **What would kill it:** A work or spectral bound puts the bound fraction far below the required mass for the allowed source histories, or an explicit isolated matter solution achieves it.
+- **Grows from:** [G42](PAPERS.md#g42), [R598](RESULTS.md#r598), [R599](RESULTS.md#r599)
+- **What we saw:** The conserved trial stresses can oscillate at a tunable mass with no material equation. Translation also leaves the holding forces external.
+- **Closest published work:** Van Tilburg on stellar basins, Hees et al. on a sourced field plus an ambient population, and the stress example in G42. Searched: 29 December 2026. Stellar capture, moving scalar sources, slow radiation, scalar clocks, conserved improvements and formation of bound fields. See JOINT-SEARCH and GAP-SEARCH.
+- **Working notes:** [explorations/common-modes/FIELD.md](explorations/common-modes/FIELD.md)
+
+<a id="d250"></a>
+### D250 · What is the scan length near both spectral thresholds with bounded energy?
+
+**Not scored yet · Idea**
+
+How does the passing length depend jointly on energy, resolution, retained weight and slope when both thresholds of F19 are approached?
+
+- **Why it matters:** An experiment needs to tell if slightly better slope and weight calibration can substitute for a bound on the entire spectrum.
+- **First step:** Optimise the five-mode witness with variable slope gap and vanishing weight slack. Compare it with the three-setting and separated-vector bounds.
+- **What would kill it:** Every mixed regime is realised by one of the existing devices up to uniform constants, or an earlier spectral averaging theorem supplies the combined estimate.
+- **Grows from:** [F19](PAPERS.md#f19), [R596](RESULTS.md#r596), [R605](RESULTS.md#r605)
+- **What we saw:** Mean and maximum energy have different slope costs at fixed weight. Both must meet a cube-root law at the weight threshold.
+- **Closest published work:** The indefinite-pencil and finite-rank literature in CEILING-SEARCH deals with local contact or fixed spectral sets. Searched: 29 December 2026. Scans near singularity, bounded pencils, moment ceilings, spectral projections and near-unity targets. See CLOCK-SEARCH and CEILING-SEARCH.
+- **Working notes:** [explorations/common-modes/THREE-POINT.md](explorations/common-modes/THREE-POINT.md)
+
+<a id="d251"></a>
+### D251 · Can one short unsigned aperture test exclude the planar rival?
+
+**Not scored yet · Idea**
+
+Can two gates within twenty travel units using the same nonnegative spatial mask force weight above one in the D247 normalisation at 0.01 errors and delay?
+
+- **Why it matters:** The current design uses signed subtraction and a long settling period. A short positive measurement could be built with simpler hardware.
+- **First step:** Use a radial compact mask and optimise two gate times with a joint gain bound. Certify a global dual maximum including ringing beyond the sampled range.
+- **What would kill it:** Construct a rival at cost at most one for every design in the stated class, or recover a published finite-time certificate.
+- **Grows from:** [D247](DIRECTIONS.md#d247), [R601](RESULTS.md#r601)
+- **What we saw:** Increasing the gate delay from 0.01 to 0.05 already erases the unit-budget exclusion.
+- **Closest published work:** Positive quadrature and noisy spectral reconstruction in PLANE-SEARCH. Those tools leave the particular mask and time constraints open. Searched: 29 December 2026. Smeared positive spectra, finite-time passive response, retarded fields, signed dual filters and robust discrimination.
+- **Working notes:** [explorations/common-modes/APERTURE.md](explorations/common-modes/APERTURE.md)
+
+<a id="d253"></a>
+### D253 · How much does a nearly perfect fixed comparison cost?
+
+**Not scored yet · Idea**
+
+For the refined F16 binomial orbit, what is the minimum all-input error when a single fixed preparation and right operation must give probability at least 1−M^(-γ) at every cut for fixed γ>0?
+
+- **Why it matters:** A fixed positive probability and a near-perfect comparison could require different interaction costs, even though both directions already have large operator distance.
+- **First step:** Optimise the width and spectral taper of a localised packet frame as the required missed weight shrinks. Compare it with the common parity construction on the entire interval.
+- **What would kill it:** A fixed-probability construction has a uniform error constant at vanishing defect, or an existing time-band theorem already gives the sharp high-confidence order.
+- **Grows from:** [D238](DIRECTIONS.md#d238), [R606](RESULTS.md#r606)
+- **What we saw:** The localisation constants in the matched fixed-p proof deteriorate when more and more packet mass must be captured. The suffix controls operator distance only.
+- **Closest published work:** F15 Theorem 6 treats common parity. R574 and F20 use a single fixed pair without that assumption. Searched: 29 December 2026. Physical-observer PRIOR and UPPER, including the paired-field, block sensitivity, localisation and time-band checks. No general high-confidence law located.
+- **Working notes:** [explorations/physical-observer/LOWER.md](explorations/physical-observer/LOWER.md)
+
+<a id="d254"></a>
+### D254 · When does leakage from a recorder restore a dark packet?
+
+**Not scored yet · Idea**
+
+What is the sharp guaranteed downstream hit at a fixed contact deadline when the same coupling must leave usable records and a bounded part of their controller transcript reaches the decoder?
+
+- **Why it matters:** A hidden phase programme can defeat all calibrated dark effects, while a fully disclosed programme can let a collective detector undo the operation.
+- **First step:** Use an even flat bank, direct occupation contacts and a binary noisy side channel of measured trace-distance leakage. Calibrate named, quiet and packet inputs with the same spectator and require two separately readable acquisitions.
+- **What would kill it:** A general instrument trade-off already fixes the full value, or the best countertest needs neither the records nor the hidden phases and reaches the same deadline.
+- **Grows from:** [D240](DIRECTIONS.md#d240), [R608](RESULTS.md#r608), [R609](RESULTS.md#r609)
+- **What we saw:** A private mask gives an exactly invertible hit curve, but the very clock that delivers the answer could disclose the mask. A marginal return test does not detect this.
+- **Closest published work:** Bagan et al. 1708.03968 Theorem 2 covers path and phase discrimination. It does not include the apparatus contact budget or partial leakage to this adversarial effect. Searched: 29 December 2026. Physical-observer PRIOR, CONTACT and PHYSICAL-REVIEW include coherent recovery, reference return, multipath marking and quantum speed limits. No solution for this joint score located.
+- **Working notes:** [explorations/physical-observer/CONTACT.md](explorations/physical-observer/CONTACT.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

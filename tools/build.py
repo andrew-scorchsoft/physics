@@ -140,8 +140,11 @@ def page_map():
     short["F08"] = "Record survival"
     short["F09"] = "Incomplete causal orders"
     short["F10"] = "Shared storage and decoding"
+    short.update({"F17": "A tunable clock and hidden modes", "F18": "Planar spectral weight", "G41": "Exterior forces from extended sources"})
     short["F14"] = "The finite cost of modular dilation"
     short["F15"] = "Access to a finite interval"
+    short["F16"] = "What a fixed verifier can see"
+    short["F20"] = "Optimal error for a fixed verifier"
     short["F11"] = "Local conformal flatness from 50 events"
     short["F12"] = "One bit after many path records"
     short["F13"] = "Ball packing and independent evidence"
@@ -150,6 +153,7 @@ def page_map():
                   "G28": "Measuring trapping", "G29": "Fixed-energy absorption",
                   "G30": "Retimed pulses", "G31": "Second expansion", "G32": "Charge that keeps space smooth",
                   "G33": "No quiet state on an endless web", "G34": "Short pulses", "G36": "Unstable flag spaces", "G37": "Most entangled ball", "G35": "The cost of reading a fast pair", "G38": "Boost and accuracy"})
+    short.update({"G42": "Clock shifts and slow radiation", "F19": "A second tuned mode"})
     short.update({"G39": "Two interval lengths", "G40": "Finite boundary balls"})
     o = [NOTE.format("papers, results, claims and directions") .replace(".toml", "") + "# How it all fits together\n", "It began with one question in 2024 and split into two lines of work: the dark universe, and what gravity's mathematics can prove.\n", "## Papers\n",
          "Solid arrows mean *led to*. Dotted arrows mean *corrected by*.\n", "```mermaid", "flowchart TD"]

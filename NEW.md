@@ -207,8 +207,16 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N250](#n250) | How accurate an archive can be at the maximum late-choice fringe | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N251](#n251) | When independence changes the decay rate of recoverable interference | ✅ Proved | 🔎 Full search | In [F12](PAPERS.md#f12) |
 | [N253](#n253) | Bits and qubits become equivalent for a single late phase question on a large block | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N263](#n263) | Variable and fixed witnesses in a finite modular experiment | ✅ Proved | 🔎 Full search | In [F16](PAPERS.md#f16) |
+| [N264](#n264) | A fast core survives rewiring by real error reports | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N265](#n265) | What local record calibration guarantees for a coherent packet | ✅ Proved | 🔎 Full search | Too small for a paper |
 | [N266](#n266) | Exact freedom to slice time, strictly local analytic rules and travelling signals can't all hold on a lattice, but tiny tails are enough | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N267](#n267) | A preferred frame in the noise doesn't keep empty space dark in a published classical gravity | ✅ Proved | 🔍 Light search | Maybe a paper |
+| [N269](#n269) | How often a frequency shift can keep enough signal | ✅ Proved | 🔎 Full search | In [F17](PAPERS.md#f17) |
+| [N270](#n270) | A sharp exterior slope test for thick sources and a tolerance for stray mass | ✅ Proved | 🔎 Full search | In [G41](PAPERS.md#g41) |
+| [N272](#n272) | How many settings can imitate a slower clock with several tuned modes? | ✅ Proved | 🔎 Full search | In [F19](PAPERS.md#f19) |
+| [N273](#n273) | When does a static clock comparison limit the production of slow scalar waves? | ✅ Proved | 🔎 Full search | In [G42](PAPERS.md#g42) |
+| [N275](#n275) | The all-input cost of one fixed two-field verifier | ✅ Proved | 🔎 Full search | In [F20](PAPERS.md#f20) |
 
 ## Small, but we found nobody who'd done it
 
@@ -285,6 +293,9 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N257](#n257) | A hidden memory rate and a five-dimensional coherent return | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N252](#n252) | A qubit on an odd ring has less room than its spectral bound allows | ✅ Proved | 🔎 Full search | Too small for a paper |
 | [N268](#n268) | On a chain, how far observers' clocks can differ and still agree is set exactly by the signal speed | ✅ Proved | 🔍 Light search | Maybe a paper |
+| [N271](#n271) | A noisy static and pulsed test for a planar field | ✅ Proved | 🔎 Full search | In [F18](PAPERS.md#f18) |
+| [N274](#n274) | A finite disk pulse and steady mask with a sharp common cost | ✅ Proved | 🔎 Full search | Too small for a paper |
+| [N276](#n276) | When a bounded ordinary write defeats a calibrated dark detector | ✅ Proved | 🔎 Full search | Too small for a paper |
 
 ## Papers worth writing next
 
@@ -3749,6 +3760,45 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R527](RESULTS.md#r527), [R528](RESULTS.md#r528)
 - **Working notes:** [explorations/causal-classicality/ASYMPTOTIC.md](explorations/causal-classicality/ASYMPTOTIC.md)
 
+<a id="n263"></a>
+### N263 · Variable and fixed witnesses in a finite modular experiment
+
+✅ Proved · 🔎 Full search · In [F16](PAPERS.md#f16)
+
+- **Who could use it:** A simulator designer can distinguish what an operator distance promises from what one fixed experiment delivers.
+- **Closest earlier work:** F15 common parity, programmable channels, amplitude amplification, fermionic gradients, Tal on block sensitivity and forward-only correlator protocols.
+- **What we add:** We found no earlier example of the paired-field estimate on a fixed vector or the matching free-column costs with a uniform interval and cut-dependent witnesses.
+- **What we searched:** 29 December 2026. SEARCH, GRAPH-SEARCH and FINAL-SEARCH compare primary sources and their hypotheses, related fields, recent preprints and indexed GitHub and Zenodo records. No priority claim.
+- **Paper:** Proposition 1 and Theorems 2–3 distinguish three experiments.
+- **The full record:** [R572](RESULTS.md#r572), [R573](RESULTS.md#r573), [R574](RESULTS.md#r574)
+- **Working notes:** [explorations/records-and-access/COUPLING.md](explorations/records-and-access/COUPLING.md)
+
+<a id="n264"></a>
+### N264 · A fast core survives rewiring by real error reports
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** A researcher can reject this proposed generator of slow reach even after the short information bound expires.
+- **Closest earlier work:** Regular graph flips, biased proposal chains, Rényi event comparisons, adaptive information bounds and the F13 upper tail.
+- **What we add:** We found no earlier example of the pilot-dependent reverse column bound through quadratic logarithmic time with the contrasting prepared-arm family.
+- **What we searched:** 29 December 2026. SEARCH, GRAPH-SEARCH and FINAL-SEARCH compare primary sources and their hypotheses, related fields, recent preprints and indexed GitHub and Zenodo records. No priority claim.
+- **Paper:** The graph note stands separately. Test extensive local memory before extending it.
+- **The full record:** [R570](RESULTS.md#r570), [R571](RESULTS.md#r571)
+- **Working notes:** [explorations/records-and-access/SWITCH.md](explorations/records-and-access/SWITCH.md)
+
+<a id="n265"></a>
+### N265 · What local record calibration guarantees for a coherent packet
+
+✅ Proved · 🔎 Full search · Too small for a paper
+
+- **Who could use it:** An experimentalist can bound a coherent miss from named errors and measured input cones, or choose a phase insertion when those cones are too large.
+- **Closest earlier work:** Pointer overlap, dark states, fractional colour verification and projective toric designs.
+- **What we add:** We found no earlier example of this sharp input exclusion bound with shared ancillary systems or the repeated-line Walsh blind bank.
+- **What we searched:** 29 December 2026. SEARCH, GRAPH-SEARCH and FINAL-SEARCH compare primary sources and their hypotheses, related fields, recent preprints and indexed GitHub and Zenodo records. No priority claim.
+- **Paper:** A companion operational test to F16.
+- **The full record:** [R575](RESULTS.md#r575), [R576](RESULTS.md#r576)
+- **Working notes:** [explorations/records-and-access/ACCESS.md](explorations/records-and-access/ACCESS.md)
+
 <a id="n266"></a>
 ### N266 · Exact freedom to slice time, strictly local analytic rules and travelling signals can't all hold on a lattice, but tiny tails are enough
 
@@ -3790,6 +3840,112 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** It would strengthen a note built on N266.
 - **The full record:** [R582](RESULTS.md#r582)
 - **Working notes:** [explorations/exact-agreement/best-tilt/REPORT.md](explorations/exact-agreement/best-tilt/REPORT.md)
+
+<a id="n269"></a>
+### N269 · How often a frequency shift can keep enough signal
+
+✅ Proved · 🔎 Full search · In [F17](PAPERS.md#f17)
+
+- **Who could use it:** Spectroscopists and designers of quantum simulators who can tune one bare transition and measure the normalised spectral return of that same mode.
+- **Closest earlier work:** Bolotnikov and Sakhnovich give the two boundary interpolation forms. De Snoo, Winkler and Wojtylak describe cubic contact for a generalised Nevanlinna function. Fixed-band spectral averaging is standard.
+- **What we add:** We found no earlier example of this scan law. The optimised length has exponent 1/3 through the threshold and 1 above it, even for unresolved mixtures. We also give the exact weakest line, uniform grid orders and a finite mode cost.
+- **What we searched:** 29 December 2026. Initial and final work on rank-one perturbations, passivity, moment and interpolation theory, zeros, spectral averaging, finite baths, arXiv, web, indexed Zenodo and GitHub. See CLOCK-SEARCH, FINAL-CLOCK and DISTRIBUTION-SEARCH. Coverage is incomplete.
+- **Paper:** A mathematical working paper. The mapping to any particular physical clock needs independent justification.
+- **The full record:** [R583](RESULTS.md#r583), [R584](RESULTS.md#r584), [R585](RESULTS.md#r585), [R586](RESULTS.md#r586), [R587](RESULTS.md#r587)
+- **Working notes:** [explorations/clock-mode-transfer/FRACTION.md](explorations/clock-mode-transfer/FRACTION.md)
+
+<a id="n270"></a>
+### N270 · A sharp exterior slope test for thick sources and a tolerance for stray mass
+
+✅ Proved · 🔎 Full search · In [G41](PAPERS.md#g41)
+
+- **Who could use it:** Researchers testing positive spectral changes of the static force or modelling forces outside a disc of known thickness.
+- **Closest earlier work:** Dhiman and Sharma use a point Yukawa source. Banks and McCullough discuss spectral mixtures. Fayet treats spherical form factors. Compensated filters and decreasing rearrangements are established tools.
+- **What we add:** We found no earlier example of the sharp uniform clearance of three half-heights for this slope bound or the sharp cost of arbitrary extra mass for these smooth force averages at fixed integrated coupling.
+- **What we searched:** 29 December 2026. Point and extended sources, rings, monotonicity, disc thickness, spiral rotation curves, weak derivatives and aperture tails. Includes arXiv and indexed GitHub and Zenodo. See HALO-SEARCH and APERTURE.
+- **Paper:** A conditional result. The observational question still needs beam and tracer modelling.
+- **The full record:** [R589](RESULTS.md#r589), [R590](RESULTS.md#r590)
+- **Working notes:** [explorations/clock-mode-transfer/HALO.md](explorations/clock-mode-transfer/HALO.md)
+
+<a id="n271"></a>
+### N271 · A noisy static and pulsed test for a planar field
+
+✅ Proved · 🔎 Full search · In [F18](PAPERS.md#f18)
+
+- **Who could use it:** Researchers comparing a reduced field with a higher-dimensional scalar channel using a calibrated total coupling.
+- **Closest earlier work:** The defect continuum is known. The logarithmic bandwidth and zero terms are classical Bode–Fano matching costs. Positive-real interpolation is established.
+- **What we add:** We found no earlier example of this specific dimension test, including the finite static error bars, realisation of the residual, coupling normalisation and sharp endpoint distinction. General matching theory receives the mathematical credit.
+- **What we searched:** 29 December 2026. Reduced electrodynamics, defect fields, passive matching and boundary interpolation, with reference checks, arXiv and web-indexed Zenodo and GitHub. See PLANE-SEARCH.
+- **Weak point:** A specialisation of known matching theory. Requires a continuous band, identical source and readout, prescribed dispersion and calibrated total coupling.
+- **Paper:** An application of known theory. It does not count hidden dimensions.
+- **The full record:** [R591](RESULTS.md#r591)
+- **Working notes:** [explorations/clock-mode-transfer/PLANE.md](explorations/clock-mode-transfer/PLANE.md)
+
+<a id="n272"></a>
+### N272 · How many settings can imitate a slower clock with several tuned modes?
+
+✅ Proved · 🔎 Full search · In [F19](PAPERS.md#f19)
+
+- **Who could use it:** Researchers comparing a measured spectral scan with a fixed coupled device, including unresolved lines and continuous baths.
+- **Closest earlier work:** Indefinite-pencil theory gives local contact of order 2d+1. Finite-rank spectral averaging and singular pencil theory cover related fixed-set and exact questions.
+- **What we add:** We found no earlier example of these uniform passing lengths with fixed probe and first moment, the matching energy cost for d fast slopes or the two distinct slope-gap laws under mean and global ceilings.
+- **What we searched:** 29 December 2026. Spectral averaging, structured pencils, indefinite spaces, moment bounds, critical eigencurves and singularity distance. Initial and final web, arXiv and indexed GitHub and Zenodo searches. See CLOCK-SEARCH and CEILING-SEARCH.
+- **Paper:** Conditional laboratory test. The known local chain length is credited separately.
+- **The full record:** [R594](RESULTS.md#r594), [R595](RESULTS.md#r595), [R596](RESULTS.md#r596), [R605](RESULTS.md#r605)
+- **Working notes:** [explorations/common-modes/CEILING-SEARCH.md](explorations/common-modes/CEILING-SEARCH.md)
+
+<a id="n273"></a>
+### N273 · When does a static clock comparison limit the production of slow scalar waves?
+
+✅ Proved · 🔎 Full search · In [G42](PAPERS.md#g42)
+
+- **Who could use it:** Researchers comparing fifth-force and clock constraints with source production of massive fields. The probe size, standoff and source history determine what can be inferred.
+- **Closest earlier work:** Static Yukawa form factors and contact powers, classical radiation, compact switching, conserved stress improvements, source and ambient clock signals and positive two-budget optimisation have established precedents.
+- **What we add:** We found no earlier example of the common surface inequality, the fixed-history failure at positive separation and the sharp general aperture criterion with matching prescribed stresses in this model.
+- **What we searched:** 29 December 2026. Scalar clocks, available energy, stellar capture, moving sources, Fourier tails, extended-body forces, inverse problems and arbitrary apertures. Web and arXiv, including indexed GitHub and Zenodo. See JOINT-SEARCH and GAP-SEARCH.
+- **Paper:** The central result concerns leading-order free energy. A material realisation and a retained population remain open.
+- **The full record:** [R597](RESULTS.md#r597), [R598](RESULTS.md#r598), [R599](RESULTS.md#r599)
+- **Working notes:** [explorations/common-modes/GAP-SEARCH.md](explorations/common-modes/GAP-SEARCH.md)
+
+<a id="n274"></a>
+### N274 · A finite disk pulse and steady mask with a sharp common cost
+
+✅ Proved · 🔎 Full search · Too small for a paper
+
+- **Who could use it:** Designers of finite probes for distinguishing a bulk scalar response from a lower-dimensional positive spectrum with calibrated weight.
+- **Closest earlier work:** Positive quadrature, moment duality, bounds on smeared spectra and F18 already give the general framework.
+- **What we add:** We found no earlier example of this pair of finite gates, its common optimal atom and the analytic all-mass certificate with timing uncertainty.
+- **What we searched:** 29 December 2026. Positive cubature, retarded fields, passive response, finite masks and noisy dual spectral filters, including arXiv and indexed GitHub and Zenodo. See PLANE-SEARCH.
+- **Weak point:** A long gate and signed spatial mask are involved. The ceiling on total weight needs separate calibration.
+- **Paper:** Keep the design with F18 until a shorter and easier mask is available.
+- **The full record:** [R601](RESULTS.md#r601)
+- **Working notes:** [explorations/common-modes/APERTURE.md](explorations/common-modes/APERTURE.md)
+
+<a id="n275"></a>
+### N275 · The all-input cost of one fixed two-field verifier
+
+✅ Proved · 🔎 Full search · In [F20](PAPERS.md#f20)
+
+- **Who could use it:** Researchers comparing restricted algebra tests and finite controllers can separate a single reusable witness from a separately optimised witness at each time.
+- **Closest earlier work:** F16 gives the path lower bound, Tal studies scalar block sensitivity, and commutant averaging is known. F15 gives the restricted parity comparison.
+- **What we add:** We found no earlier example of this matching occupation construction, the two allocation laws or the matching single-group interaction action in the stated class.
+- **What we searched:** 29 December 2026. Time bands, approximate inclusions, CAR influences, localised frames, block sensitivity and charged controllers, including arXiv and indexed GitHub and Zenodo. See PRIOR and UPPER.
+- **Paper:** Keep the probability fixed and distinguish right control action from the total apparatus.
+- **The full record:** [R606](RESULTS.md#r606), [R607](RESULTS.md#r607)
+- **Working notes:** [explorations/physical-observer/UPPER.md](explorations/physical-observer/UPPER.md)
+
+<a id="n276"></a>
+### N276 · When a bounded ordinary write defeats a calibrated dark detector
+
+✅ Proved · 🔎 Full search · Too small for a paper
+
+- **Who could use it:** Detector designers pricing isolation, calibrated collective effects and independent occupation records.
+- **Closest earlier work:** Channel speed limits and the phase versus path discrimination bound are known. F16 analyses fixed masks and retained reports.
+- **What we add:** We found no earlier example of the exact bounded-contact game with this calibrated effect and its all-cut comparison with fresh writes.
+- **What we searched:** 29 December 2026. Autonomous detectors, balanced signs, coherence distillation, multipath discrimination, Hamiltonian speed and constrained recovery. See CONTACT and PRIOR.
+- **Paper:** Keep the physical benchmark with F20 until the leakage and interface assumptions are better justified.
+- **The full record:** [R608](RESULTS.md#r608), [R609](RESULTS.md#r609)
+- **Working notes:** [explorations/physical-observer/CONTACT.md](explorations/physical-observer/CONTACT.md)
 
 ## What we left out, and why
 
@@ -3869,3 +4025,8 @@ Every result that still stands is either above or here.
 | [R563](RESULTS.md#r563) | Application of established local analyticity and interpolation to this test. The saturating example concerns only a necessary condition. |
 | [R567](RESULTS.md#r567) | Binary testing and a single-copy local twirl give protocol controls. The general D234 question remains open. |
 | [R568](RESULTS.md#r568) | A simple controlled-delay counterexample to a proposed inference, with no gravitational dynamics. |
+| [R577](RESULTS.md#r577) | Prospective synthetic check of the accompanying analytical bounds and controls. |
+| [R588](RESULTS.md#r588) | A test of the formulas with synthetic spectra. The exact comparison and its verification are included with F17. |
+| [R600](RESULTS.md#r600) | A conditional corollary combining the independent-boson line formula with the comparison in G42. Separate priority is uncertain. |
+| [R602](RESULTS.md#r602) | The propagation of deterministic errors is a method for testing G41. The prospective test has no outcome yet. |
+| [R610](RESULTS.md#r610) | Conditional application of the established weighted computation path and an explicitly supplied receiver. This tests a proposed mechanism without claiming a new clock construction. |

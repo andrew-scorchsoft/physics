@@ -5037,6 +5037,77 @@ why = "The replication used path-basis diagonalisation and FFTs. P40 failed sepa
 weak = "Synthetic tests of quantum channels only."
 
 [[result]]
+id = "R570"
+exploration = "explorations/records-and-access/SWITCH.md"
+status = "proved"
+checked = "read"
+claim = "The F15 changing-socket rule misses the F13 packing target through every fixed C log₂ N and even through floor((ln N)²/16) epochs with high probability. A fast induced core of more than N−ceil(N^0.99) sites survives at each step."
+why = "Summing inverse masks cancels forest terms. Short physical cycles control high moments of incoming probability. Iteration preserves small probabilities of bad cuts. The independent review also finds a real move with no reverse path."
+weak = "Uniform initial four-regular graph, prearranged roles, fresh fair pilots, real or split law. The core can vary. Sparse adaptive changes are covered separately."
+
+[[result]]
+id = "R571"
+exploration = "explorations/records-and-access/ALTERNATIVES.md"
+status = "proved"
+checked = "read"
+claim = "On a prepared family with t arms of each kind, real labelled switches increase expected fractional packing by t/1024. One epoch passes the threshold with probability tending to one while four controls fail."
+why = "A matched cover and disjoint tip balls give the exact packing in every orientation. The independent check covers the graph completion and the shared shuffle."
+weak = "The prepared geometry and matching schedule supply the long arms at the start."
+
+[[result]]
+id = "R572"
+paper = "F16"
+status = "proved"
+checked = "read"
+claim = "In a finite modular experiment, two calibrated transports turn a reference-state reverse witness into a lower bound on the forward error of a specific reusable left operation."
+why = "The reverse and forward order vectors both reduce up to calibration error to one measured joint comparison with a single forward call per trial."
+weak = "The corresponding linear gates, reusable control and order-sensitive phase calibration must actually be available. The antiunitary is never a gate."
+
+[[result]]
+id = "R573"
+paper = "F16"
+status = "proved"
+checked = "read"
+claim = "For translations acting freely on the whole right-vacuum column, the optimal all-input forward errors for uniform reverse distance are Θ(√(L/M)) for L³≤M/2 ordinary operations and Θ(min(L/√M,1)) for coherent queries on the specified sizes."
+why = "Subset averaging and an amplified address block give lower bounds. Separated programs with smooth coefficients control rank-one packet phases and match both orders."
+weak = "F15 words, one outer translation, calibrated lines and cut-dependent norm witnesses. F15 Theorem 6 still holds for common parity."
+
+[[result]]
+id = "R574"
+paper = "F16"
+status = "proved"
+checked = "read"
+claim = "For the binomial family a fixed input and fixed right operation with constant positive mean reverse minus probability require one-letter forward error at least of order (log M)^(1/12)/√M."
+why = "Transfer the whole orbit to one unitary and compare paths of anticommuting fields using the second moment of packet directions. An independent proof check covered conditional sampling."
+weak = "Requires a full free column, all-input norm estimates and uniform cuts. F16 gives a lower bound. F20 later matches it for refined copies."
+
+[[result]]
+id = "R575"
+exploration = "explorations/records-and-access/ACCESS.md"
+status = "proved"
+checked = "read"
+claim = "A local array with dark spectator blank and named miss rates eᵢ misses a coherent one-particle signal with probability at most the fractional chromatic number of the input conflict graph times the weighted mean miss. Equal blocks attain the capped bound."
+why = "Within a colour, replacing joint miss by a smaller list of required misses kills off-diagonal contributions, up to explicit false counts. A retained pointer certifies an order discrepancy."
+weak = "Same apparatus and spectator, causal exclusions on the full implementation. The channel need not be an available unitary letter."
+
+[[result]]
+id = "R576"
+exploration = "explorations/records-and-access/MASKS.md"
+status = "proved"
+checked = "read"
+claim = "With tied A and C phase leads, individual Walsh orthogonality permits one detector to miss the entire repeated-line orbit despite vanishing named error. Pair-orthogonal phases bound mean miss by twice the calibrated error."
+why = "Large energy and XOR classes support a blind projection. A known phase design instead leaves classes of size at most two."
+weak = "The bank cannot be given the secret setting. The blind example requires collective circuitry."
+
+[[result]]
+id = "R577"
+exploration = "explorations/records-and-access/TESTS.md"
+status = "numerical"
+claim = "P48 passed. At block size 64 the coherent packet goes from zero hits to over 99.65% at the withheld cut. The real inverse column on the ten-site fixture is 127/128."
+why = "Matrix instruments, independently checked scalar sums, graph routing, exhaustive seeds and intersection counts agree on the frozen settings."
+weak = "Synthetic controls only."
+
+[[result]]
 id = "R578"
 exploration = "explorations/exact-agreement/README.md"
 status = "proved"
@@ -5079,3 +5150,253 @@ checked = "again"
 claim = "Take an open chain with bounded finite-range forces and signal speed v. Local time advances that agree exactly, with exponentially small tails uniform in length, exist whenever neighbouring clocks differ by less than 1/v per site. No family allows more than 1/v."
 why = "Each clock moves once in a tent argument, which gives the upper limit. Cutting the chain into blocks and evolving only what lies to the right of each cut reaches it, because a cut never sends anything away faster than the whole system does. A referee proved both halves from the claim alone."
 weak = "One dimension. The tails grow without limit as 1/v is approached. Sites, distances and equal-time evolution are inputs, so it recovers a light cone and doesn't create one. The upper half is close to the definition of v."
+
+[[result]]
+id = "R583"
+paper = "F17"
+status = "proved"
+checked = "blind"
+claim = "For a positive rank-one tuning family and distinct proportional targets the maximum weakest line weight is 1/(1+d+τ), with d=1/a−1 and τ the explicit rank-two penalty of Section 2."
+why = "A single positive energy form bounds all lines. Its Schur complement gives a rank-two problem and the optimal Gram matrix builds an attaining device. Two derivations agreed."
+weak = "The calibrated bare mode alone changes. The optimum may require a zero energy eigenvalue at the first setting."
+
+[[result]]
+id = "R584"
+paper = "F17"
+status = "proved"
+checked = "read"
+claim = "Two matrix inequalities exactly test arbitrary distinct target lines and weight floors under common lower and upper bounds on the full coupled spectrum."
+why = "The two endpoint Schur complements force a compatible Gram quotient even at singularity. A separate reader checked the kernel conditions."
+weak = "Uses classical boundary interpolation forms. These are exact atoms and interior frequencies."
+
+[[result]]
+id = "R585"
+paper = "F17"
+status = "proved"
+checked = "read"
+claim = "For a fixed nontrivial positive scan and fixed slowing factor, the optimal minimum unresolved band weight on n equally spaced settings scales as 1/n plus relative band half-width. On the whole interval it scales as the relative half-width."
+why = "Separated spectral projections yield a common energy matrix. A discrete Hilbert transform controls its perturbation. The finite line design and a padded grid of hidden modes give the lower orders. Readers checked the gap argument and thinning."
+weak = "The constants depend on the scan and shift. The statement is not uniform at zero shift."
+
+[[result]]
+id = "R586"
+paper = "F17"
+status = "proved"
+checked = "blind"
+claim = "For fixed 0<a<1 and 0<w<1 the greatest length of the scan retaining weight w within ε of ax is of order ε^(1/3) if w≤a and ε if w>a."
+why = "Packing successful settings bounds their spread. Two hidden modes realise cubic contact, with a small slope correction at equality. A separate derivation via a function with one negative square found the same threshold."
+weak = "Supremum over devices for each resolution, with one fixed interaction during each scan. No bounds here on experimental weight-estimation errors."
+
+[[result]]
+id = "R587"
+paper = "F17"
+status = "proved"
+checked = "read"
+claim = "Even arbitrarily faint positive weight in every moving band of half-width ε requires order at least 1/ε distinct coupled hidden frequencies in a finite bath. That order suffices for order ε weight, even with a fixed upper energy bound above the scan."
+why = "An interior complex response excludes approximation on too much of the band away from poles. The padded grid places a visible root in each gap. Separate readers checked the harmonic and pole estimates."
+weak = "Counts coupled frequencies. It does not count particles or imply a universal energy cost."
+
+[[result]]
+id = "R588"
+exploration = "explorations/clock-mode-transfer/TESTS.md"
+status = "numerical"
+claim = "P49 passed at all sixteen settings. At factor 4/5 on 1, 2 and 4 the weakest exact line retains 0.711449 to six places. No allowed bath can keep 0.72 in all three bands of half-width 0.0001."
+why = "Full diagonalisation agrees with exact cofactor residues. Two rational energy witnesses independently exclude 72 percent."
+weak = "A synthetic benchmark at a deliberately large shift."
+
+[[result]]
+id = "R589"
+paper = "G41"
+status = "proved"
+checked = "read"
+claim = "For positive static Yukawa mixtures and a nonnegative source in a cylinder of radius A and half-height H, the azimuthal mean inward pull g obeys d log(R²g)/d log R ≤3H²/(R²+H²) at R>A and R−A≥3H. The ceiling and uniform factor three are sharp."
+why = "Two angular identities and a single sign change give the inequality for every ring and range. An axial pair attains it. Small raised rings rule out smaller uniform factors. Independent readers checked the corrected coefficients."
+weak = "Needs an exterior and the whole exchange potential to have the specified sign. Circular speeds need additional symmetry and dynamical assumptions."
+
+[[result]]
+id = "R590"
+paper = "G41"
+status = "proved"
+checked = "read"
+claim = "Smooth separated radial averages of the corrected outer force admit a sharp one-sided allowance GM W_L max(k′/R) for arbitrary extra mass at most M under the stated spectral calibration. Abrupt bins can diverge."
+why = "Weak differentiation moves the derivative onto the measurement weights. Equal-area rearrangement gives the bound and short ranges approach it. A separate reader checked the singular ring and sharpness."
+weak = "This measures forces. Beam-averaged velocities and uncalibrated spectra do not give that statistic directly."
+
+[[result]]
+id = "R591"
+paper = "F18"
+status = "proved"
+checked = "read"
+claim = "In the doubled scalar normalisation, matching finitely many exact static wave numbers and an almost-everywhere band with reflection tolerance ρ costs total planar weight Σq plus bandwidth times log(1/ρ)/π. A finite semidefinite optimisation handles static error bars."
+why = "Factor the band attenuation and apply positive-real interpolation to the residual. A real skew-symmetric construction handles singular data. Independent checks included endpoint limits and earlier matching formulas."
+weak = "A specialisation of known matching theory. Requires a continuous band, identical source and readout, prescribed dispersion and calibrated total coupling."
+
+[[result]]
+id = "R592"
+exploration = "explorations/clock-mode-transfer/PLANE.md"
+status = "false"
+claim = "An inverse-square field and a sharp pulse together force three spatial dimensions from observations restricted to one plane."
+why = "The known planar scalar continuum with constant mass density in spectral space reproduces the entire restricted linear response. Its total weight is infinite."
+
+[[result]]
+id = "R593"
+exploration = "explorations/clock-mode-transfer/SCAN.md"
+status = "false"
+claim = "A shifted frequency alone forces an appreciable loss of line strength in every stable oscillator model."
+why = "At one setting place the remaining weight high enough to preserve the bare mean. With completely retuned couplings this works throughout a scan. A change of time standard has no such weight cost."
+
+[[result]]
+id = "R594"
+paper = "F19"
+status = "proved"
+checked = "read"
+claim = "For the calibrated rank-two control with slopes 1 and η, a visible exact target ax on a set of positive length requires η=a. A three-mode positive semidefinite device attains the optimal exact passing length at any fixed weight 0<w<a."
+why = "The shifted pencil pairs distinct settings in a null subspace. The remaining affine vector and the compressed determinant give the interval. The complex determinant and the extremiser were checked separately."
+weak = "A single fixed device, fixed probe, exact atom and first moment are required. Dark eigenvectors do not count."
+
+[[result]]
+id = "R595"
+paper = "F19"
+status = "proved"
+checked = "again"
+claim = "At fixed a and bounded nonnegative η, optimal passing length at small resolution ε scales as ε for w>a and ε^(1/3) for w=a. For fixed w<a the order is ε^(1/3) below the target slope and one at or above it, with no uniform energy cap."
+why = "Separated readouts and residual orthogonality bound the full passing set. Explicit devices attain the orders. Independent derivations and a separate near-unity analysis check the transitions."
+weak = "The order-one construction at fixed η>a needs increasing energy as resolution improves. The result tests a laboratory family in supplied time units."
+
+[[result]]
+id = "R596"
+paper = "F19"
+status = "proved"
+checked = "read"
+claim = "For d controlled slopes strictly above a, all others separated below, fixed 0<w<a and mean energy bound B on the other fast modes, the optimal passing length has order min(1,(B^(d−1) ε)^(1/(2d+1))) with sufficiently many untuned modes and sufficiently large B."
+why = "Approximate closure of d lists under multiplication by the setting bounds a polynomial by interpolation. A positive chain of 2d+1 modes attains the order under a global ceiling. The fifth root has a separate three-setting proof."
+weak = "Fixed slope gaps and probe calibration. The known local chain length by itself gives no uniform estimate over mixtures."
+
+[[result]]
+id = "R597"
+paper = "G42"
+status = "proved"
+checked = "read"
+claim = "For a uniform ball with a common linear conformal scalar vertex, the slow free energy in rest-mass units satisfies E_u/M ≤ B² S_0 for the stated internal variation or translation budget. S_0 is the static surface log-rate residual against infinity."
+why = "Solve the retarded oscillator equations and compare the self-pair distribution with the surface distance distribution. The geometry factor is sharp. The translation check includes the proper-time derivative."
+weak = "Requires an initially static field, no incoming waves and subtraction of the ordinary lapse. Translation uses an imposed drive. Free energy need not remain bound."
+
+[[result]]
+id = "R598"
+paper = "G42"
+status = "proved"
+checked = "again"
+claim = "At any fixed positive probe gap, no positive power of the static residual controls slow radiation uniformly in mass even for one fixed nonzero smooth compact disturbance. With bounded total squared coupling and internal variation, the worst energy fraction at error δ has order 1/log²(1/δ)."
+why = "An exponential on-shell bound would force analytic time dependence and a zero compact pulse. A mass split and matching conserved stresses give the optimal worst-case rate. Independent work checked both arguments."
+weak = "The lower examples for the sharp rate vary with resolution. They are prescribed stresses on flat space. Physical bandwidth or a mass cut can change the conclusion."
+
+[[result]]
+id = "R599"
+paper = "G42"
+status = "proved"
+checked = "blind"
+claim = "For the bounded densities and internal sources of G42, a nonnegative probe gives uniform linear control precisely when its mean nearby source mass F(r) has positive liminf of F(r)/r³ at zero. With capped couplings the sharp error powers for adjacent boxes and tangent balls with volume probes are 2/3 and 1/2."
+why = "Compare the Yukawa kernel to the inverse squared mass at large mass. A positive two-budget optimisation and conserved stresses match the upper bound. An independent agent derived the aperture criterion and rates before reading the manuscript."
+weak = "A known nonnegative aperture and source variation are essential. The powers describe a family of histories, without an isolated material equation."
+
+[[result]]
+id = "R600"
+exploration = "explorations/common-modes/FIELD.md"
+status = "proved"
+checked = "read"
+claim = "For the specified diagonal zero-temperature clock and a shared trace coupling, the log loss −log Z bounds exterior acceleration by a calculable linear factor. A cap on total squared coupling gives optimal slow-energy order (−log Z)^(2/3) over the stated internal drives."
+why = "Complete the square, compare the line and force kernels species by species and apply Hölder to the inverse-cubic line cost. G42 supplies matching stresses."
+weak = "Requires the transition trace, no other coherent contribution and an absolute line probability. This need not be a scan weight."
+
+[[result]]
+id = "R601"
+exploration = "explorations/common-modes/APERTURE.md"
+status = "proved"
+checked = "read"
+claim = "For the finite disk pulse and steady gate with errors and delay at most 0.01, either reading alone permits weight below one. The same positive planar spectrum needs about 1.030825 for both, attained by one mass."
+why = "A supporting filter attains its global maximum at the common atom. Analytic endpoint and tail bounds rule out hidden peaks. Direct spectral and radial calculations agree."
+weak = "A long gate and signed spatial mask are involved. The ceiling on total weight needs separate calibration."
+
+[[result]]
+id = "R602"
+exploration = "explorations/common-modes/BEAM.md"
+status = "proved"
+checked = "read"
+claim = "The two-channel full-annulus model gives a deterministic interval on the G41 signed force statistic from flux-weighted second moments and the specified nuisance bounds."
+why = "Invert the mixing matrix with propagated errors, remove the variance interval, bound projected centres in RMS and apply geometry and brightness extrema. Analytic records exhibit sign recovery and loss."
+weak = "This is a conditional observation map. A general telescope beam needs separate reduction and an independent bound on unobserved matter."
+
+[[result]]
+id = "R603"
+exploration = "explorations/common-modes/FIELD.md"
+status = "false"
+claim = "A complete isolated clock record uniquely fixes how much energy the same modes receive from arbitrary ordinary sources."
+why = "With a separately conserved external species its charge may double without changing any isolated clock experiment. Its pair force and emitted energy then quadruple for fixed motion."
+
+[[result]]
+id = "R604"
+exploration = "explorations/common-modes/HORIZON.md"
+status = "false"
+claim = "Remote redshift forces a material clock to stop locally at a regular Schwarzschild horizon, and a number-conserving exchange produces Hawking radiation from its vacuum."
+why = "Ingoing coordinates give finite elapsed time, velocity components and curvature at crossing. A passive exchange preserves the joint vacuum."
+
+[[result]]
+id = "R605"
+exploration = "explorations/common-modes/THREE-POINT.md"
+status = "proved"
+checked = "read"
+claim = "For two fast controls, fixed w<a and positive slope gap κ=η−a, the sharp fifth-root cost involves B ε/κ with a whole-spectrum ceiling and B ε/κ² when only the second mean is bounded. The lengths saturate at order one."
+why = "Three separated settings constrain the residual. The whole-spectrum ceiling controls the norm of its action on the hidden vector. Mean control alone needs a form estimate. Explicit chains match both, with a separate check of the gap powers."
+weak = "Constants are uniform in κ for fixed a,w and bounded slopes, with B sufficiently large. They need not be uniform as w approaches a."
+
+[[result]]
+id = "R606"
+paper = "F20"
+status = "proved"
+checked = "read"
+claim = "For a fixed positive success target below one, a single input and right operation on the F16 binomial orbit cost Θ(β(1+l√r)^(1/6)) in all-input one-letter error over a uniform interval of length l. Full-window log powers are 1/12 with refined copies and 1/3 with equal copies."
+why = "Trim the field-path comparison to the populated energy lines. A localised list of packet directions and a joint occupation flag with a linear taper attain the bound even at high occupation."
+weak = "β is peak group amplitude. Requires the free vacuum column, specified multiplicities and a fixed probability target. A separate suffix preserves window distance."
+
+[[result]]
+id = "R607"
+paper = "F20"
+status = "proved"
+checked = "read"
+claim = "At the optimal error scale θ, a fixed comparison of constant probability requires and admits total charged right-group action of order 1/θ."
+why = "The free column and conjugation transfer the left tests to right groups. Commutant averaging and integration allow shared auxiliary control. A prefix of field flips attains the order."
+weak = "Prices integrated interaction norms for individual group terms. It does not charge the full translation or imply local spin access to odd fields."
+
+[[result]]
+id = "R608"
+exploration = "explorations/physical-observer/CONTACT.md"
+status = "proved"
+checked = "read"
+claim = "For an even flat bank with named miss e≥1/M, the least worst miss after private occupation-preserving contact is e+(1−e) max(0,(M cos²α−1)/(M−1)), α=min(2Jt/ℏ,π/2)."
+why = "The relative speed from the blank limits packet survival. A collective dark effect gives the converse. A balanced private phase list attains it. Repeated lines admit a single all-cut bracket."
+weak = "Each site can use strength J. Requires an isolated controller and a common binary decoder with the same spectator. The adversarial effect is abstract."
+
+[[result]]
+id = "R609"
+exploration = "explorations/physical-observer/CONTACT.md"
+status = "proved"
+checked = "read"
+claim = "K separately charged direct dark writes of miss ε at every slot cost exactly Kℏ arccos(√ε)/(2 min(J,JΣ/M)) in contact time. The retained marks alone guarantee a downstream hit of at least (1−e)(1−ε^K) in the specified rotation model."
+why = "Sum the separate conditional ray angles. Equal simultaneous rotations attain them. Two different occupied sites differ at two pointers in each row."
+weak = "No relay or unpriced multi-pointer operation. A copied write need not improve the score. Delivery and preparation are separate."
+
+[[result]]
+id = "R610"
+exploration = "explorations/physical-observer/MACHINE.md"
+status = "proved"
+checked = "read"
+claim = "In the specified autonomous one-head machine, minimum ordinary error and maximum delivered packet gap at a designated mailbox are 1−d and d, where d is the binomial delivery tail."
+why = "Tracing the orthogonal head gives one common erased sector. A path-preserving write and OR on the same ports attain both bounds. A common lapse changes both deadlines together."
+weak = "Requires valid delivery, the stated input and output interactions, and one fixed inspection. The graph, time and phase controls are supplied. This is an exclusion on that apparatus."
+
+[[result]]
+id = "R611"
+exploration = "explorations/physical-observer/TESTS.md"
+status = "false"
+claim = "P51 predicted that the later 128-hop port would deliver below 63/64 at five sixths of peak time."
+why = "The delivery probability is between 0.9946473704 and 0.9946473707 by an integer enclosure. The 32-hop port is below threshold. All 480 ideal packet cuts passed their separate forecast."

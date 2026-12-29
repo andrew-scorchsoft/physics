@@ -1,0 +1,41 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,xcolor,fancyhdr,microtype,titlesec}
+\usepackage[margin=26mm,headheight=15pt,headsep=8mm,footskip=13mm]{geometry}
+\definecolor{ink}{HTML}{17354A}
+\definecolor{teal}{HTML}{006960}
+\definecolor{mist}{HTML}{EAF4F2}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal]{hyperref}
+\hypersetup{pdftitle={\running},pdfauthor={Andrew Lee Ward and OpenAI Codex}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}\running}
+\fancyhead[R]{\footnotesize\sffamily\bfseries\color{teal}WORKING PAPER}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}Andrew Ward \& OpenAI Codex\enspace $\cdot$\enspace 29 December 2026}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus .5pt minus .5pt}
+\setlength{\emergencystretch}{1.7em}
+\titleformat{\section}{\color{ink}\sffamily\bfseries\Large}{\textcolor{teal}{\thesection}}{.65em}{}
+\titleformat{\subsection}{\color{teal}\sffamily\bfseries\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{10pt}{4pt}
+\titlespacing*{\subsection}{0pt}{7pt}{1pt}
+\newcommand{\arx}[1]{\href{https://arxiv.org/pdf/#1}{arXiv:#1}}
+\newcommand{\take}[1]{\par\smallskip\noindent\begingroup\setlength{\fboxsep}{9pt}\colorbox{mist}{\parbox{\dimexpr\linewidth-18pt\relax}{\sffamily\color{ink}#1}}\par\endgroup\smallskip}
+\newcommand{\R}{\mathbb R}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\Rea}{\operatorname{Re}}
+\newcommand{\Ima}{\operatorname{Im}}
+\newcommand{\Id}{\mathrm{Id}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\PlaneRef}[2]{\par\noindent\hangindent=2em\hangafter=1\makebox[2em][l]{\color{teal}\textbf{[#1]}}#2}
+\raggedbottom
+
+\newcommand{\lead}[1]{\par\noindent\textcolor{teal}{\sffamily\bfseries #1}\enspace}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\newcommand{\heading}[2]{{\fontsize{23}{27}\selectfont\sffamily\bfseries\color{ink}#1\par}
+\vspace{4pt}{\large\sffamily\color{teal}#2\par}\vspace{4pt}
+{\sffamily Andrew Lee Ward and OpenAI Codex\hfill 29 December 2026\par}
+\smallskip{\color{teal}\hrule height .8pt}\medskip}
+\newcommand{\TV}{\operatorname{TV}}
+\newcommand{\abs}[1]{\left|#1\right|}
+\newcommand{\norm}[1]{\left\Vert#1\right\Vert}

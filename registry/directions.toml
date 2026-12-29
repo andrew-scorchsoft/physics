@@ -3675,7 +3675,9 @@ notes = "explorations/finite-gravitating-clocks/REVIEW.md"
 [[direction]]
 id = "D235"
 title = "Can a changing socket schedule generate the required packing?"
-status = "idea"
+status = "done"
+outcome = "R570–571. The specified changing-socket law fails for every fixed logarithmic coefficient. A prepared family can cross the threshold using real addresses."
+verdict = "Negative for the F15 controller from uniform, open with substantial adaptive schedule feedback."
 question = "On a random four-regular graph, can a local reversible switch with changing roles and fresh labelled pilot failures create fractional packing of at least N/(5r) at r=ceil((ln N)²) with probability at least one half in C log N epochs for some fixed C?"
 why = "The addresses contain enough information in order of magnitude. No result converts that information into favourable rewiring without programming a preferred geometry."
 first = "Randomise socket roles independently at each epoch. Analyse drift of neighbourhood intersections under the exact switch, the reverse-mask count and a possible invariant law. Hold out long floods and compare matched shuffled addresses."
@@ -3684,12 +3686,14 @@ from = ["D232","R559","R560","R561"]
 spark = "Fixed sockets confine the graph to exponentially small orbits. Changing them defeats that proof but the sparse-mask bound still imposes a minimum coefficient."
 closest = "F13, adaptive network rewiring and regular-graph switches in GRAPH-SEARCH. The passive inverse problem need not yield an active controller."
 searched = "29 December 2026. Graph, sensor and adversarial searches including feedback, graph switching and packing. No sufficient law located."
-notes = "explorations/joint-network-limit/RESTART.md"
+notes = "explorations/records-and-access/RESTART.md"
 
 [[direction]]
 id = "D236"
 title = "Does the cost of a visible interval survive a change of interaction?"
-status = "idea"
+status = "done"
+outcome = "F16, R572–576. A non-parity interaction attains the no-log rates. A fixed comparison pays extra for the binomial orbit. Calibrated mirror or local record access can already expose the failure."
+verdict = "Solved for window distance in the free-column family. F20 later settles the fixed-comparison optimum for both F15 allocations. A general autonomous physical restriction remains open."
 question = "Can a non-parity coupling or physically restricted set of verifier inputs beat the square-root logarithmic penalty at one query while exposing a fixed interval throughout a window?"
 why = "The matched rates use a shared parity sector and comparisons on every input column. An effective observer may access only a small subset of the columns used to prove necessity."
 first = "Keep positive translation, sharp phase calibration, detector bank and uniform reverse signal. Allow mode-dependent right controls. Bound the Schmidt rank or construct a counterexample and charge every preparation and reusable filter."
@@ -3698,7 +3702,7 @@ from = ["D231","R564","R565","R566"]
 spark = "F15 obtains logarithmic effective rank by following the same packet for a continuum of cuts. The conversion to a cost for forward inclusion depends on the common sign action."
 closest = "Time-band restrictions, geometric modular action, fermionic mode estimates and full-algebra commutator averages. See LAST-REVIEW and ALGEBRA-SEARCH."
 searched = "29 December 2026. Independent searches for finite inclusions, approximate time-band commutants, multibody access and coherent queries. No general transfer located."
-notes = "explorations/joint-network-limit/RESTART.md"
+notes = "explorations/records-and-access/RESTART.md"
 
 [[direction]]
 id = "D224"
@@ -3757,6 +3761,52 @@ searched = "29 December 2026. arXiv, INSPIRE, Zenodo and the web. GitHub search 
 notes = "explorations/unerasable-energy/README.md"
 outcome = "No, as worded. Free conversion leaves room for an extra field. An exact, prompt record needs a massless graviton in a simple linear setting, but scalar-tensor gravity passes too. Agreement between slicings gives general relativity only with inputs we cannot derive from records, and that is published. A slightly wrong record can live on local parts."
 verdict = "Failed as a route to Einstein's equations. It produced D241 and D242."
+
+[[direction]]
+id = "D238"
+title = "How much does one fixed reverse comparison cost?"
+status = "done"
+outcome = "F20 and R606–607. The matching full-window powers on log M are 1/12 for refined copies and 1/3 for equal copies. The same construction covers shrinking uniform windows and has a matching right action cost."
+verdict = "Solved for fixed success in the stated free-column model. A target tending to one and general nonuniform cut laws require further estimates."
+question = "For the F16 binomial orbit what is the least all-input one-letter error allowing one fixed preparation and one fixed right operation to sustain constant mean reverse probability?"
+why = "It decides whether an apparent interval can be tested without manufacturing a different witness for each cut."
+first = "Try controlled rotations with a smoothly decreasing dependence on total occupation. Test the same initial state and right unitary for all cuts."
+kill = "A construction exceeds the forward budget on a high-occupation input, or a stronger paired-field inequality closes the gap."
+from = ["R573", "R574"]
+spark = "The exponent on log M is between 1/12 and 1/2. Varying the right program eliminates this cost."
+closest = "Tal on block sensitivity and fermionic gradient bounds do not give the same conditional path estimate."
+searched = "29 December 2026. See SEARCH, GRAPH-SEARCH and FINAL-SEARCH in records-and-access. No solution found under these hypotheses."
+notes = "explorations/physical-observer/README.md"
+
+[[direction]]
+id = "D239"
+title = "Can a local controller build the long branches it can exploit?"
+status = "idea"
+question = "Can bounded local memory selecting the next roles from earlier pilot records achieve the uniform-start F13 threshold in C log N epochs?"
+why = "The fixed schedule leaves a fast core. Real addresses can move packing when the geometry is already prepared."
+first = "Allow a fixed finite record alphabet per vertex with extensive changes to roles. Test survival of the reverse-mask cancellation and hold out independent transport."
+kill = "The schedule uses subleading information or the joint graph and record transition preserves a sufficiently small incoming moment."
+from = ["R570", "R571"]
+spark = "Sparse adaptive schedule deviations fail for every fixed C. The remaining possibility is substantial local feedback."
+closest = "The switch literature in GRAPH-SEARCH treats other update laws or supplies a topology score."
+searched = "29 December 2026. See SEARCH, GRAPH-SEARCH and FINAL-SEARCH in records-and-access. No solution found under these hypotheses."
+notes = "explorations/records-and-access/RESTART.md"
+
+[[direction]]
+id = "D240"
+title = "Can the transport hardware enforce an asymmetric choice of controls?"
+status = "next"
+outcome = "R608–611. A sharp contact law and a shared autonomous processor exclude this explanation for calibrated direct writes and the specified source. A single forward translation per shot also suffices with the two reusable transports."
+verdict = "No separation on these devices. Still open for autonomous media without the prescribed readout path or a supplied compiler. Test partial leakage in D254."
+question = "Can one coupled local dynamics carry the record payload and modular probe and supply a reproducible reverse comparison while physically excluding the reusable mirror and phase controls at the same deadline?"
+why = "Transporting two reference operations already gives an inclusion countertest. Local record taps and short phase programs can expose a supposedly hidden excitation even when the verifier cannot reverse the interaction."
+first = "Begin with a supplied spin walk. Specify the actual preparation, sealed outputs and conserved charges, then derive the reachable controls before testing the two transport residuals. Include an unknown phase on the joint input."
+kill = "Both single-operation calibrations and the joint comparison can be implemented at the verification budget, or the only visible history lies in a spectator degree of freedom."
+from = ["R572","R575","R576"]
+spark = "F16 needs no physical inversion if two linear transport controls exist. The all-cut Walsh blind subspace fails against richer tied local phases."
+closest = "Forward correlator protocols and toric phase designs supply ingredients, without pricing this common transport and sealed reader."
+searched = "29 December 2026. SEARCH and FINAL-SEARCH in records-and-access, with F15 and F14 interface comparisons. No general physical implication found."
+notes = "explorations/physical-observer/README.md"
 
 [[direction]]
 id = "D241"
@@ -3821,3 +3871,137 @@ searched = "29 December 2026. About 45 arXiv queries, some INSPIRE citation list
 notes = "explorations/exact-agreement/README.md"
 outcome = "Yes in one dimension (R582): over all families, the largest allowed clock difference per site is one over the signal speed of the whole system. In more dimensions only the upper bound is proved."
 verdict = "Agreement gives back the signal cone, but sites, distance and locality go in by hand. Parked. Come back if someone finds a family in two dimensions with clocks varying in every direction."
+
+[[direction]]
+id = "D245"
+title = "Can transfer to hidden oscillations imitate the slowing of every clock?"
+status = "done"
+question = "When a calibrated clock can exchange excitation with a passive sector, how closely can several tunings reproduce a common time dilation without giving away the transfer? Can the same kind of positive response explain an exterior halo or select three dimensions?"
+why = "This could separate an extra physical channel from a change of time standard, and restrict a class of baryonic explanations of flat galaxy speeds."
+first = "Compare peak positions and absolutely calibrated weights, then challenge the inference with a different bath or coupling. Check extended sources and dimension separately."
+kill = "A time redefinition with no independent readout has no signal. Drop any universal bound refuted by a positive passive example or already obtained by spectral interpolation."
+from = ["R553","R50"]
+spark = "Andrew Ward, 29 December 2026. Could a plucked mode share its oscillation with gravity and so change a clock or build a halo?"
+closest = "The finite gravitating clock study supplies its interaction. The one-force tests assume a force law. Neither derives the interaction from a loss of clock strength."
+searched = "29 December 2026. Separate initial and final searches on spectral interpolation, static forces and dimension. See the search notes linked in the exploration."
+notes = "explorations/clock-mode-transfer/README.md"
+outcome = "F17 gives sharp calibrated clock tests. G41 bounds extended static sources and the cost of extra mass. F18 prices a planar explanation of a bulk response."
+verdict = "The specified hidden modes cannot hide a common shift throughout a fine scan with substantial weight. Neither this nor the two spatial tests establishes a common gravitational mechanism."
+
+[[direction]]
+id = "D246"
+title = "How much control of a second mode defeats the clock test?"
+status = "done"
+question = "With a fixed readout e and slope operator P_e plus eta times an orthogonal rank-one projector, how does the maximum length of a successful frequency scan depend on the second slope eta and the resolution?"
+why = "In a laboratory the knob may tune more than one bare mode. A bound that survives measured cross-sensitivity could distinguish a genuine additional interaction from that fault."
+first = "Bound the difference of the two projected resolvents and seek exact affine eigenbranches in a positive three-mode pencil. Keep the first moment and both slopes calibrated."
+kill = "A two-mode example tracks any desired slope with arbitrarily small leakage, or an existing matrix spectral estimate gives the sharp law."
+from = ["D245","R586"]
+spark = "One fixed mode permits cubic contact with a redshifted line. A coupling tuned from scratch each time escapes the obstruction."
+closest = "Rank-one and finite-rank spectral averaging in FINAL-CLOCK.md."
+searched = "29 December 2026. Finite-rank spectral averaging, matrix Clark measures, eigenvalue speed and concentration near moving spectral targets. No sharp cross-sensitivity law located."
+notes = "explorations/common-modes/README.md"
+outcome = "F19 gives sharp scan lengths with a second control and a mean-energy bound for several fast modes."
+verdict = "An independently calibrated second slope can allow exact tracking. A mean energy cap restores a fifth-root limit above the slope threshold at fixed lower weight."
+
+[[direction]]
+id = "D247"
+title = "What can a finite pulse reveal about a hidden spatial direction?"
+status = "done"
+question = "For a source and detector of known finite aperture, which time gates and steady readings force the largest lower bound on positive planar spectral weight at fixed noise and duration?"
+why = "The continuum frequency constraint costs spectral weight, while point samples can miss resonances. A real probe has finite time and size."
+first = "Choose radial source and receiver profiles, compact time gates and an error box. Form the moment cone of the smeared retarded kernels and compare optimal dual filters with the ideal band bound."
+kill = "Published bounds on smeared spectra already give the same optimal gates, or no finite protocol separates a calibrated budget."
+from = ["D245","R591"]
+spark = "A continuum on a plane can reproduce every linear bulk pulse at infinite spectral cost. Neither the sharp front nor a continuous frequency band is a finite record."
+closest = "PLANE-SEARCH.md and work on bounding smeared spectral functions."
+searched = "29 December 2026. Finite-aperture Huygens tests, finite-time matching, positive spectral reconstruction and noisy moment optimisation. No solution for the joint aperture design found."
+notes = "explorations/common-modes/APERTURE.md"
+outcome = "The joint finite-disk test costs about 1.030825 at 0.01 error and delay. One mass attains the minimum."
+verdict = "A known unit spectral budget would separate these readings. Looser timing or uncalibrated weight defeats the exclusion. Dimension is still ambiguous."
+
+[[direction]]
+id = "D248"
+title = "Can resolved velocity data certify a smooth outer force measurement?"
+status = "parked"
+question = "With a known telescope beam, bounded departures from circular motion and a resolved tracer map, what upper and lower bounds on the signed radial force average remain valid?"
+why = "The exterior test survives a limited amount of unmodelled mass. A galaxy survey measures emission and projected velocities, so relating them to this statistic is the remaining hurdle."
+first = "Use an axisymmetric thin tracer with inclination bounds. Forward model line profiles and optimise the two smoothed force windows over admissible brightness and streaming errors before choosing a galaxy."
+kill = "Admissible velocity and brightness rearrangements make every certificate vacuous or a published inversion already supplies this bound."
+from = ["D245","R590"]
+spark = "Squaring a beam-averaged speed misses its within-beam variance. A tiny ring defeats abrupt radial bins."
+closest = "The galactic-inference dead ends, THINGS mass models and HALO-SEARCH.md."
+searched = "29 December 2026. Resolved rotation curves, beam smearing, tilted rings, non-circular flows, Yukawa slopes, annular filters and tails. No bound on this signed force statistic located."
+notes = "explorations/common-modes/BEAM.md"
+outcome = "Derived an interval from raw line moments, including beam mixing and nuisance bounds. Separate analytic fixtures demonstrate sign recovery and loss. A separate tester confirmed all four synthetic cases in P50 after the protocol was pushed."
+verdict = "The test needs calibrated centre offsets, mass tails and surface brightness. The synthetic hold-out cleared the forecast. Resume with independent observational calibrations before target access."
+
+[[direction]]
+id = "D249"
+title = "Can an isolated source populate slow bound modes at the allowed rate?"
+status = "idea"
+question = "For a finite elastic body with a universal scalar coupling, how much energy can remain gravitationally bound after an internal excitation with measured frequency content and total mechanical energy?"
+why = "The prescribed stresses of G42 bound energy in transit. A bound on a lasting component would directly test source production of missing mass."
+first = "Include the actuator in a spherical linear elastic model. Project the conserved trace onto the bound and continuum scalar eigenmodes of a weak static potential, then enforce energy loss and recoil."
+kill = "A work or spectral bound puts the bound fraction far below the required mass for the allowed source histories, or an explicit isolated matter solution achieves it."
+from = ["G42","R598","R599"]
+spark = "The conserved trial stresses can oscillate at a tunable mass with no material equation. Translation also leaves the holding forces external."
+closest = "Van Tilburg on stellar basins, Hees et al. on a sourced field plus an ambient population, and the stress example in G42."
+searched = "29 December 2026. Stellar capture, moving scalar sources, slow radiation, scalar clocks, conserved improvements and formation of bound fields. See JOINT-SEARCH and GAP-SEARCH."
+notes = "explorations/common-modes/FIELD.md"
+
+[[direction]]
+id = "D250"
+title = "What is the scan length near both spectral thresholds with bounded energy?"
+status = "idea"
+question = "How does the passing length depend jointly on energy, resolution, retained weight and slope when both thresholds of F19 are approached?"
+why = "An experiment needs to tell if slightly better slope and weight calibration can substitute for a bound on the entire spectrum."
+first = "Optimise the five-mode witness with variable slope gap and vanishing weight slack. Compare it with the three-setting and separated-vector bounds."
+kill = "Every mixed regime is realised by one of the existing devices up to uniform constants, or an earlier spectral averaging theorem supplies the combined estimate."
+from = ["F19","R596","R605"]
+spark = "Mean and maximum energy have different slope costs at fixed weight. Both must meet a cube-root law at the weight threshold."
+closest = "The indefinite-pencil and finite-rank literature in CEILING-SEARCH deals with local contact or fixed spectral sets."
+searched = "29 December 2026. Scans near singularity, bounded pencils, moment ceilings, spectral projections and near-unity targets. See CLOCK-SEARCH and CEILING-SEARCH."
+notes = "explorations/common-modes/THREE-POINT.md"
+
+[[direction]]
+id = "D251"
+title = "Can one short unsigned aperture test exclude the planar rival?"
+status = "idea"
+question = "Can two gates within twenty travel units using the same nonnegative spatial mask force weight above one in the D247 normalisation at 0.01 errors and delay?"
+why = "The current design uses signed subtraction and a long settling period. A short positive measurement could be built with simpler hardware."
+first = "Use a radial compact mask and optimise two gate times with a joint gain bound. Certify a global dual maximum including ringing beyond the sampled range."
+kill = "Construct a rival at cost at most one for every design in the stated class, or recover a published finite-time certificate."
+from = ["D247","R601"]
+spark = "Increasing the gate delay from 0.01 to 0.05 already erases the unit-budget exclusion."
+closest = "Positive quadrature and noisy spectral reconstruction in PLANE-SEARCH. Those tools leave the particular mask and time constraints open."
+searched = "29 December 2026. Smeared positive spectra, finite-time passive response, retarded fields, signed dual filters and robust discrimination."
+notes = "explorations/common-modes/APERTURE.md"
+
+[[direction]]
+id = "D253"
+title = "How much does a nearly perfect fixed comparison cost?"
+status = "idea"
+question = "For the refined F16 binomial orbit, what is the minimum all-input error when a single fixed preparation and right operation must give probability at least 1−M^(-γ) at every cut for fixed γ>0?"
+why = "A fixed positive probability and a near-perfect comparison could require different interaction costs, even though both directions already have large operator distance."
+first = "Optimise the width and spectral taper of a localised packet frame as the required missed weight shrinks. Compare it with the common parity construction on the entire interval."
+kill = "A fixed-probability construction has a uniform error constant at vanishing defect, or an existing time-band theorem already gives the sharp high-confidence order."
+from = ["D238","R606"]
+spark = "The localisation constants in the matched fixed-p proof deteriorate when more and more packet mass must be captured. The suffix controls operator distance only."
+closest = "F15 Theorem 6 treats common parity. R574 and F20 use a single fixed pair without that assumption."
+searched = "29 December 2026. Physical-observer PRIOR and UPPER, including the paired-field, block sensitivity, localisation and time-band checks. No general high-confidence law located."
+notes = "explorations/physical-observer/LOWER.md"
+
+[[direction]]
+id = "D254"
+title = "When does leakage from a recorder restore a dark packet?"
+status = "idea"
+question = "What is the sharp guaranteed downstream hit at a fixed contact deadline when the same coupling must leave usable records and a bounded part of their controller transcript reaches the decoder?"
+why = "A hidden phase programme can defeat all calibrated dark effects, while a fully disclosed programme can let a collective detector undo the operation."
+first = "Use an even flat bank, direct occupation contacts and a binary noisy side channel of measured trace-distance leakage. Calibrate named, quiet and packet inputs with the same spectator and require two separately readable acquisitions."
+kill = "A general instrument trade-off already fixes the full value, or the best countertest needs neither the records nor the hidden phases and reaches the same deadline."
+from = ["D240","R608","R609"]
+spark = "A private mask gives an exactly invertible hit curve, but the very clock that delivers the answer could disclose the mask. A marginal return test does not detect this."
+closest = "Bagan et al. 1708.03968 Theorem 2 covers path and phase discrimination. It does not include the apparatus contact budget or partial leakage to this adversarial effect."
+searched = "29 December 2026. Physical-observer PRIOR, CONTACT and PHYSICAL-REVIEW include coherent recovery, reference return, multipath marking and quantum speed limits. No solution for this joint score located."
+notes = "explorations/physical-observer/CONTACT.md"

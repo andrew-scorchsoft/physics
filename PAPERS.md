@@ -960,3 +960,114 @@ A detector keeps several reports and sends one bit before anyone chooses a pair 
 - **AI used:** OpenAI Codex
   - OpenAI Codex: literature searches, proofs, constructions, adversarial reviews, simulations, writing, figure and final reading. Andrew Ward set the question and directed the programme.
 - **Checks so far:** Separate reviews of the graph bounds, uniform recovery and dephased comparison. Fresh reader checked the seven-page manuscript, five-path design and sources. One related deposit was accessible only as a description. No external specialist review.
+
+<a id="f16"></a>
+## F16 · What a fixed verifier can see
+
+🟢 Current · 2026-12-29 · [PDF](explorations/records-and-access/fixed-verifier.pdf) · [Source and files](explorations/records-and-access)
+
+Can a finite modular experiment hide forward errors while the same verifier consistently sees a reverse signal?
+
+**Verdict:** A programmable interaction removes the shared parity penalty for operator distance. A fixed input and operation cost a growing factor for the binomial packet. Two calibrated transports can expose a forward error without reversing time.
+
+- **Builds on:** [F15](PAPERS.md#f15)
+- **Results:** [R572](RESULTS.md#r572), [R573](RESULTS.md#r573), [R574](RESULTS.md#r574)
+- **What it leaves open:** F20 later matches the fixed-verifier exponent for refined copies. Can a propagating device provide these calibrations while restricting the reusable operations?
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: under Andrew Ward’s direction the agents supplied the derivations, literature comparison, counterexamples, experiments, manuscript and internal checks.
+- **Checks so far:** Separate AI readers checked the programmable coupling, fixed-input estimate, physical interfaces and revised manuscript. No human specialist review.
+
+<a id="f17"></a>
+## F17 · How often can a coupled oscillator imitate a slower clock?
+
+🟢 Current · 2026-12-29 · [PDF](explorations/clock-mode-transfer/clock.pdf) · [Source and files](explorations/clock-mode-transfer)
+
+Can one fixed set of hidden modes move a clock line by a common fraction and keep its signal as we tune the clock?
+
+**Verdict:** The best weakest line has an exact ceiling. With unresolved lines, the length of the passing set scales as the cube root of the tolerance up to a weight threshold, then linearly above it. This tests one calibrated interaction, with no inference that gravity uses it.
+
+- **Results:** [R583](RESULTS.md#r583), [R584](RESULTS.md#r584), [R585](RESULTS.md#r585), [R586](RESULTS.md#r586), [R587](RESULTS.md#r587)
+- **What it leaves open:** How much of the test survives a measured slope on a second mode (D246)?
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: independent prior searches, derivations, counterexamples, primary and exact numerical checks, writing and internal reviews. Andrew Ward supplied the plucked-string question.
+- **Checks so far:** Separate derivations of the exact optimum and threshold law, independent reads of all proofs and final manuscript, and two methods for P49 including exact characteristic polynomials. No specialist validation.
+
+<a id="g41"></a>
+## G41 · Can a spectrum of attractive forces imitate a galactic halo?
+
+🟢 Current · 2026-12-29 · [PDF](explorations/clock-mode-transfer/halo.pdf) · [Source and files](explorations/clock-mode-transfer)
+
+Can any positive mixture of attractive Yukawa forces keep circular speeds flat outside an extended source?
+
+**Verdict:** No for this class past a sharp clearance of three source half-heights. Smooth force averages give a sharp allowance for stray matter given a separate spectral calibration. No measured galaxy has been tested here.
+
+- **Results:** [R589](RESULTS.md#r589), [R590](RESULTS.md#r590)
+- **What it leaves open:** Can finite telescope data certify the smooth force statistic in the presence of streaming motions (D248)?
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: spectral and galactic literature, ring and aperture proofs, counterexamples, writing, figure and internal reviews. Andrew Ward proposed the source-linked halo hypothesis.
+- **Checks so far:** Independent checks of the corrected angular identity, limiting rings, weak derivative, tail sharpness and final text. No external specialist review.
+
+<a id="f18"></a>
+## F18 · Can a plane imitate an extra spatial dimension?
+
+🟢 Current · 2026-12-29 · [PDF](explorations/clock-mode-transfer/plane.pdf) · [Source and files](explorations/clock-mode-transfer)
+
+How much planar spectral weight reproduces both a steady force and the frequency response of an extra dimension?
+
+**Verdict:** A known continuum matches every linear on-plane waveform. With finite total weight, a matching bound and a matrix test price exact and noisy static readings combined with a frequency band. The field and geometry assumptions are explicit.
+
+- **Results:** [R591](RESULTS.md#r591)
+- **What it leaves open:** How much positive weight suffices when an aperture and finite pulses replace ideal frequency data (D247)?
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: literature, spectral matching, constructive proof, limitations, manuscript and independent internal checks. Andrew Ward suggested reversing the inference from force law to dimension.
+- **Checks so far:** Independent checks of the kernel normalisation, Herglotz converse, residual construction, singular cases, endpoints, Fano comparison and full manuscript. No specialist validation.
+
+<a id="f19"></a>
+## F19 · When a second mode follows the tuning knob
+
+🟢 Current · 2026-12-29 · [PDF](explorations/common-modes/tuning.pdf) · [Source and files](explorations/common-modes)
+
+How often can an unresolved spectrum imitate a slower clock when a second mode also responds to the control?
+
+**Verdict:** Exact tracking with substantial weight can occur at the matching slope. A bounded mean energy restores a fifth-root limit above that slope for fixed lower weight. The general law covers several fast modes.
+
+- **Builds on:** [F17](PAPERS.md#f17)
+- **Results:** [R594](RESULTS.md#r594), [R595](RESULTS.md#r595), [R596](RESULTS.md#r596)
+- **What it leaves open:** What happens when the weight and slope approach their thresholds together with a measured energy ceiling (D250)?
+- **Questions it raised:** [D250](DIRECTIONS.md#d250)
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: literature searches, independent spectral derivations, examples, protocol, computations, paper and internal proof reviews. Andrew Ward asked for the calibrated test.
+- **Checks so far:** Independent derivations of the scan and fifth-root laws. Separate final read of the determinant, interpolation and construction. High-precision replays and separate threshold calculation. No specialist review.
+
+<a id="g42"></a>
+## G42 · How close must the reference clock be?
+
+🟢 Current · 2026-12-29 · [PDF](explorations/common-modes/surface.pdf) · [Source and files](explorations/common-modes)
+
+Can a bound on a static clock shift limit the energy the same source puts into slow scalar waves?
+
+**Verdict:** For a uniform ball a surface clock gives linear control under a source budget. At fixed positive separation even a fixed smooth motion defeats any power uniform in mass. A coupling cap gives sharp worst-case rates across internal disturbances.
+
+- **Builds on:** [G41](PAPERS.md#g41)
+- **Results:** [R597](RESULTS.md#r597), [R598](RESULTS.md#r598), [R599](RESULTS.md#r599)
+- **What it leaves open:** Can an isolated material system achieve these rates, pay for its radiation and retain a gravitationally bound population (D249)?
+- **Questions it raised:** [D249](DIRECTIONS.md#d249)
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: common-field model, source calculations, literature comparisons, independent derivations and criticisms, computation, manuscript and internal review. Andrew Ward supplied the common-interaction question.
+- **Checks so far:** Rechecked the stress example, energy normalisation and translation term. Independent derivation of the aperture criterion and rates. Final reader checked the proofs. No specialist validation or measured halo.
+
+<a id="f20"></a>
+## F20 · The optimal error for a fixed verifier
+
+🟢 Current · 2026-12-29 · [PDF](explorations/physical-observer/fixed-observer.pdf) · [Source and files](explorations/physical-observer)
+
+How well can a translation pass every single-operation test when one prepared state and one right operation must expose the reverse error at a time chosen later?
+
+**Verdict:** A tapered test of two nearby occupations attains the fixed-probability bound. For the full binomial window the power of log M is 1/12 with refined copies and 1/3 with equal copies. The specified right control action has a matching order.
+
+- **Builds on:** [F15](PAPERS.md#f15), [F16](PAPERS.md#f16)
+- **Results:** [R606](RESULTS.md#r606), [R607](RESULTS.md#r607)
+- **What it leaves open:** What if the success probability must approach one (D253)? Can finite-range spin controls reach this cost, and can a common physical apparatus keep every alternative comparison inaccessible (D240, D254)?
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: search, paired occupation construction, trimmed lower bound, control analysis, numerical tests, writing and independent internal proof reviews. Andrew Ward set the physical question and requested the fixed and late-choice comparisons.
+- **Checks so far:** Separate AI readers checked the derivations and final manuscript. Independent packet and clock replays retain the failed P51 delivery forecast. No external specialist review.

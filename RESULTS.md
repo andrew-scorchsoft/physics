@@ -586,11 +586,48 @@ None of this says whether a result matters, or whether specialists already know 
 | [R527](#r527) | Twelve pooled five-path markers with twelve qubits or 4¹² labels permit visibility (45+√5)/50 on every single-coordinate neighbour question, above the one-use four-label optimum. | ✅ Proved | 👀 Read only | [notes](explorations/causal-classicality/BLOCK.md) |
 | [R528](#r528) | On n cyclic d-path sites, d at least three, the limiting optimal minimum visibility for one late coordinate edge equals the uniform cyclic cosine rate–distortion reward at rate lim log(Mq²)/n. The optimum mean has the same limit for any finite rate. | ✅ Proved | ✍️ Worked out again | [notes](explorations/causal-classicality/COMPOSITE.md) |
 | [R529](#r529) | P39 passed two implementations on all 67 specified devices and 600 edges. P41 beat the fixed rotating benchmark at all 64 endpoints. | 🔢 Numerical |  | [notes](explorations/causal-classicality/TESTS.md) |
+| [R570](#r570) | The F15 changing-socket rule misses the F13 packing target through every fixed C log₂ N and even through floor((ln N)²/16) epochs with high probability. A fast induced core of more than N−ceil(N^0.99) sites survives at each step. | ✅ Proved | 👀 Read only | [notes](explorations/records-and-access/SWITCH.md) |
+| [R571](#r571) | On a prepared family with t arms of each kind, real labelled switches increase expected fractional packing by t/1024. One epoch passes the threshold with probability tending to one while four controls fail. | ✅ Proved | 👀 Read only | [notes](explorations/records-and-access/ALTERNATIVES.md) |
+| [R572](#r572) | In a finite modular experiment, two calibrated transports turn a reference-state reverse witness into a lower bound on the forward error of a specific reusable left operation. | ✅ Proved | 👀 Read only | [F16](PAPERS.md#f16) |
+| [R573](#r573) | For translations acting freely on the whole right-vacuum column, the optimal all-input forward errors for uniform reverse distance are Θ(√(L/M)) for L³≤M/2 ordinary operations and Θ(min(L/√M,1)) for coherent queries on the specified sizes. | ✅ Proved | 👀 Read only | [F16](PAPERS.md#f16) |
+| [R574](#r574) | For the binomial family a fixed input and fixed right operation with constant positive mean reverse minus probability require one-letter forward error at least of order (log M)^(1/12)/√M. | ✅ Proved | 👀 Read only | [F16](PAPERS.md#f16) |
+| [R575](#r575) | A local array with dark spectator blank and named miss rates eᵢ misses a coherent one-particle signal with probability at most the fractional chromatic number of the input conflict graph times the weighted mean miss. Equal blocks attain the capped bound. | ✅ Proved | 👀 Read only | [notes](explorations/records-and-access/ACCESS.md) |
+| [R576](#r576) | With tied A and C phase leads, individual Walsh orthogonality permits one detector to miss the entire repeated-line orbit despite vanishing named error. Pair-orthogonal phases bound mean miss by twice the calibrated error. | ✅ Proved | 👀 Read only | [notes](explorations/records-and-access/MASKS.md) |
+| [R577](#r577) | P48 passed. At block size 64 the coherent packet goes from zero hits to over 99.65% at the withheld cut. The real inverse column on the ten-site fixture is 127/128. | 🔢 Numerical |  | [notes](explorations/records-and-access/TESTS.md) |
 | [R578](#r578) | On a lattice, let real-analytic constraints each involve a fixed finite set of records and close exactly with smooth coefficients. Then no analytic relation between the records in a region, along a whole history, depends on data beyond the reach of one constraint. No clocks are needed. | ✅ Proved | ✍️ Worked out again | [notes](explorations/exact-agreement/README.md) |
 | [R579](#r579) | Any spin system with bounded finite-range terms has one exactly commuting, analytic time advance per site that reproduces its ordinary dynamics. If overlapping terms' clocks differ by at most δ, the part reaching n steps falls at least as fast as (δ/δ*)ⁿ, with δ* = 1/(2eκJ). | ✅ Proved | ✍️ Worked out again | [notes](explorations/exact-agreement/clock-free/REPORT.md) |
 | [R580](#r580) | In the preferred-frame classical gravity of equation (C1) of 2605.05375, flat empty space makes photon pairs at an infinite rate for every allowed coupling. Below pair energy Λ, any positive noise with Einstein's average response gives at least κΛ⁶/(1440π⁴), with κ = 8πG. | ✅ Proved | 👥 Found twice | [notes](explorations/preferred-frame-glow/README.md) |
 | [R581](#r581) | An outside record of energy that nobody can erase, together with free conversion between kinds of energy and agreement between observers, forces Einstein's gravity. | ❌ False |  | [notes](explorations/unerasable-energy/README.md) |
 | [R582](#r582) | Take an open chain with bounded finite-range forces and signal speed v. Local time advances that agree exactly, with exponentially small tails uniform in length, exist whenever neighbouring clocks differ by less than 1/v per site. No family allows more than 1/v. | ✅ Proved | ✍️ Worked out again | [notes](explorations/exact-agreement/best-tilt/REPORT.md) |
+| [R583](#r583) | For a positive rank-one tuning family and distinct proportional targets the maximum weakest line weight is 1/(1+d+τ), with d=1/a−1 and τ the explicit rank-two penalty of Section 2. | ✅ Proved | 👥 Found twice | [F17](PAPERS.md#f17) |
+| [R584](#r584) | Two matrix inequalities exactly test arbitrary distinct target lines and weight floors under common lower and upper bounds on the full coupled spectrum. | ✅ Proved | 👀 Read only | [F17](PAPERS.md#f17) |
+| [R585](#r585) | For a fixed nontrivial positive scan and fixed slowing factor, the optimal minimum unresolved band weight on n equally spaced settings scales as 1/n plus relative band half-width. On the whole interval it scales as the relative half-width. | ✅ Proved | 👀 Read only | [F17](PAPERS.md#f17) |
+| [R586](#r586) | For fixed 0<a<1 and 0<w<1 the greatest length of the scan retaining weight w within ε of ax is of order ε^(1/3) if w≤a and ε if w>a. | ✅ Proved | 👥 Found twice | [F17](PAPERS.md#f17) |
+| [R587](#r587) | Even arbitrarily faint positive weight in every moving band of half-width ε requires order at least 1/ε distinct coupled hidden frequencies in a finite bath. That order suffices for order ε weight, even with a fixed upper energy bound above the scan. | ✅ Proved | 👀 Read only | [F17](PAPERS.md#f17) |
+| [R588](#r588) | P49 passed at all sixteen settings. At factor 4/5 on 1, 2 and 4 the weakest exact line retains 0.711449 to six places. No allowed bath can keep 0.72 in all three bands of half-width 0.0001. | 🔢 Numerical |  | [notes](explorations/clock-mode-transfer/TESTS.md) |
+| [R589](#r589) | For positive static Yukawa mixtures and a nonnegative source in a cylinder of radius A and half-height H, the azimuthal mean inward pull g obeys d log(R²g)/d log R ≤3H²/(R²+H²) at R>A and R−A≥3H. The ceiling and uniform factor three are sharp. | ✅ Proved | 👀 Read only | [G41](PAPERS.md#g41) |
+| [R590](#r590) | Smooth separated radial averages of the corrected outer force admit a sharp one-sided allowance GM W_L max(k′/R) for arbitrary extra mass at most M under the stated spectral calibration. Abrupt bins can diverge. | ✅ Proved | 👀 Read only | [G41](PAPERS.md#g41) |
+| [R591](#r591) | In the doubled scalar normalisation, matching finitely many exact static wave numbers and an almost-everywhere band with reflection tolerance ρ costs total planar weight Σq plus bandwidth times log(1/ρ)/π. A finite semidefinite optimisation handles static error bars. | ✅ Proved | 👀 Read only | [F18](PAPERS.md#f18) |
+| [R592](#r592) | An inverse-square field and a sharp pulse together force three spatial dimensions from observations restricted to one plane. | ❌ False |  | [notes](explorations/clock-mode-transfer/PLANE.md) |
+| [R593](#r593) | A shifted frequency alone forces an appreciable loss of line strength in every stable oscillator model. | ❌ False |  | [notes](explorations/clock-mode-transfer/SCAN.md) |
+| [R594](#r594) | For the calibrated rank-two control with slopes 1 and η, a visible exact target ax on a set of positive length requires η=a. A three-mode positive semidefinite device attains the optimal exact passing length at any fixed weight 0<w<a. | ✅ Proved | 👀 Read only | [F19](PAPERS.md#f19) |
+| [R595](#r595) | At fixed a and bounded nonnegative η, optimal passing length at small resolution ε scales as ε for w>a and ε^(1/3) for w=a. For fixed w<a the order is ε^(1/3) below the target slope and one at or above it, with no uniform energy cap. | ✅ Proved | ✍️ Worked out again | [F19](PAPERS.md#f19) |
+| [R596](#r596) | For d controlled slopes strictly above a, all others separated below, fixed 0<w<a and mean energy bound B on the other fast modes, the optimal passing length has order min(1,(B^(d−1) ε)^(1/(2d+1))) with sufficiently many untuned modes and sufficiently large B. | ✅ Proved | 👀 Read only | [F19](PAPERS.md#f19) |
+| [R597](#r597) | For a uniform ball with a common linear conformal scalar vertex, the slow free energy in rest-mass units satisfies E_u/M ≤ B² S_0 for the stated internal variation or translation budget. S_0 is the static surface log-rate residual against infinity. | ✅ Proved | 👀 Read only | [G42](PAPERS.md#g42) |
+| [R598](#r598) | At any fixed positive probe gap, no positive power of the static residual controls slow radiation uniformly in mass even for one fixed nonzero smooth compact disturbance. With bounded total squared coupling and internal variation, the worst energy fraction at error δ has order 1/log²(1/δ). | ✅ Proved | ✍️ Worked out again | [G42](PAPERS.md#g42) |
+| [R599](#r599) | For the bounded densities and internal sources of G42, a nonnegative probe gives uniform linear control precisely when its mean nearby source mass F(r) has positive liminf of F(r)/r³ at zero. With capped couplings the sharp error powers for adjacent boxes and tangent balls with volume probes are 2/3 and 1/2. | ✅ Proved | 👥 Found twice | [G42](PAPERS.md#g42) |
+| [R600](#r600) | For the specified diagonal zero-temperature clock and a shared trace coupling, the log loss −log Z bounds exterior acceleration by a calculable linear factor. A cap on total squared coupling gives optimal slow-energy order (−log Z)^(2/3) over the stated internal drives. | ✅ Proved | 👀 Read only | [notes](explorations/common-modes/FIELD.md) |
+| [R601](#r601) | For the finite disk pulse and steady gate with errors and delay at most 0.01, either reading alone permits weight below one. The same positive planar spectrum needs about 1.030825 for both, attained by one mass. | ✅ Proved | 👀 Read only | [notes](explorations/common-modes/APERTURE.md) |
+| [R602](#r602) | The two-channel full-annulus model gives a deterministic interval on the G41 signed force statistic from flux-weighted second moments and the specified nuisance bounds. | ✅ Proved | 👀 Read only | [notes](explorations/common-modes/BEAM.md) |
+| [R603](#r603) | A complete isolated clock record uniquely fixes how much energy the same modes receive from arbitrary ordinary sources. | ❌ False |  | [notes](explorations/common-modes/FIELD.md) |
+| [R604](#r604) | Remote redshift forces a material clock to stop locally at a regular Schwarzschild horizon, and a number-conserving exchange produces Hawking radiation from its vacuum. | ❌ False |  | [notes](explorations/common-modes/HORIZON.md) |
+| [R605](#r605) | For two fast controls, fixed w<a and positive slope gap κ=η−a, the sharp fifth-root cost involves B ε/κ with a whole-spectrum ceiling and B ε/κ² when only the second mean is bounded. The lengths saturate at order one. | ✅ Proved | 👀 Read only | [notes](explorations/common-modes/THREE-POINT.md) |
+| [R606](#r606) | For a fixed positive success target below one, a single input and right operation on the F16 binomial orbit cost Θ(β(1+l√r)^(1/6)) in all-input one-letter error over a uniform interval of length l. Full-window log powers are 1/12 with refined copies and 1/3 with equal copies. | ✅ Proved | 👀 Read only | [F20](PAPERS.md#f20) |
+| [R607](#r607) | At the optimal error scale θ, a fixed comparison of constant probability requires and admits total charged right-group action of order 1/θ. | ✅ Proved | 👀 Read only | [F20](PAPERS.md#f20) |
+| [R608](#r608) | For an even flat bank with named miss e≥1/M, the least worst miss after private occupation-preserving contact is e+(1−e) max(0,(M cos²α−1)/(M−1)), α=min(2Jt/ℏ,π/2). | ✅ Proved | 👀 Read only | [notes](explorations/physical-observer/CONTACT.md) |
+| [R609](#r609) | K separately charged direct dark writes of miss ε at every slot cost exactly Kℏ arccos(√ε)/(2 min(J,JΣ/M)) in contact time. The retained marks alone guarantee a downstream hit of at least (1−e)(1−ε^K) in the specified rotation model. | ✅ Proved | 👀 Read only | [notes](explorations/physical-observer/CONTACT.md) |
+| [R610](#r610) | In the specified autonomous one-head machine, minimum ordinary error and maximum delivered packet gap at a designated mailbox are 1−d and d, where d is the binomial delivery tail. | ✅ Proved | 👀 Read only | [notes](explorations/physical-observer/MACHINE.md) |
+| [R611](#r611) | P51 predicted that the later 128-hop port would deliver below 63/64 at five sixths of peak time. | ❌ False |  | [notes](explorations/physical-observer/TESTS.md) |
 
 ## Details
 
@@ -1077,6 +1114,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Pull leaves a scatter of 0.135 powers of ten, against 0.177 for density. A second agent agreed without seeing our method or answer.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
 - **Weak point:** Mostly known already (astro-ph/0403610, 1610.08981). Pull is itself a measure of mass per unit area.
+- **Used in:** [D245](DIRECTIONS.md#d245)
 - **Source:** [notes](explorations/one-force)
 
 <a id="r51"></a>
@@ -6081,7 +6119,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Extreme-mode return is necessary and exact on symmetric populations within the phase arc. Reflection and positive adjacent coherences attain the prescribed bound. A separate calculation recovered the adjustable programme. Review challenged asymmetric inputs, battery phases and mixed marks.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Separate tests on identical preparations, charged external control assumptions, short phase arcs, fixed midpoint and no leaked sector label. General Q0755 remains open.
-- **Used in:** [D234](DIRECTIONS.md#d234)
+- **Used in:** [D234](DIRECTIONS.md#d234), [D245](DIRECTIONS.md#d245)
 - **Source:** [notes](explorations/finite-gravitating-clocks/FRONTIER.md)
 
 <a id="r554"></a>
@@ -6368,6 +6406,92 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Synthetic tests of quantum channels only.
 - **Source:** [notes](explorations/causal-classicality/TESTS.md)
 
+<a id="r570"></a>
+### R570 · ✅ Proved
+
+**The F15 changing-socket rule misses the F13 packing target through every fixed C log₂ N and even through floor((ln N)²/16) epochs with high probability. A fast induced core of more than N−ceil(N^0.99) sites survives at each step.**
+
+- **Why:** Summing inverse masks cancels forest terms. Short physical cycles control high moments of incoming probability. Iteration preserves small probabilities of bad cuts. The independent review also finds a real move with no reverse path.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Uniform initial four-regular graph, prearranged roles, fresh fair pilots, real or split law. The core can vary. Sparse adaptive changes are covered separately.
+- **Used in:** [D239](DIRECTIONS.md#d239)
+- **Source:** [notes](explorations/records-and-access/SWITCH.md)
+
+<a id="r571"></a>
+### R571 · ✅ Proved
+
+**On a prepared family with t arms of each kind, real labelled switches increase expected fractional packing by t/1024. One epoch passes the threshold with probability tending to one while four controls fail.**
+
+- **Why:** A matched cover and disjoint tip balls give the exact packing in every orientation. The independent check covers the graph completion and the shared shuffle.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The prepared geometry and matching schedule supply the long arms at the start.
+- **Used in:** [D239](DIRECTIONS.md#d239)
+- **Source:** [notes](explorations/records-and-access/ALTERNATIVES.md)
+
+<a id="r572"></a>
+### R572 · ✅ Proved
+
+**In a finite modular experiment, two calibrated transports turn a reference-state reverse witness into a lower bound on the forward error of a specific reusable left operation.**
+
+- **Why:** The reverse and forward order vectors both reduce up to calibration error to one measured joint comparison with a single forward call per trial.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The corresponding linear gates, reusable control and order-sensitive phase calibration must actually be available. The antiunitary is never a gate.
+- **Used in:** [D240](DIRECTIONS.md#d240)
+- **Source:** [F16](PAPERS.md#f16)
+
+<a id="r573"></a>
+### R573 · ✅ Proved
+
+**For translations acting freely on the whole right-vacuum column, the optimal all-input forward errors for uniform reverse distance are Θ(√(L/M)) for L³≤M/2 ordinary operations and Θ(min(L/√M,1)) for coherent queries on the specified sizes.**
+
+- **Why:** Subset averaging and an amplified address block give lower bounds. Separated programs with smooth coefficients control rank-one packet phases and match both orders.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** F15 words, one outer translation, calibrated lines and cut-dependent norm witnesses. F15 Theorem 6 still holds for common parity.
+- **Used in:** [D238](DIRECTIONS.md#d238)
+- **Source:** [F16](PAPERS.md#f16)
+
+<a id="r574"></a>
+### R574 · ✅ Proved
+
+**For the binomial family a fixed input and fixed right operation with constant positive mean reverse minus probability require one-letter forward error at least of order (log M)^(1/12)/√M.**
+
+- **Why:** Transfer the whole orbit to one unitary and compare paths of anticommuting fields using the second moment of packet directions. An independent proof check covered conditional sampling.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Requires a full free column, all-input norm estimates and uniform cuts. F16 gives a lower bound. F20 later matches it for refined copies.
+- **Used in:** [D238](DIRECTIONS.md#d238)
+- **Source:** [F16](PAPERS.md#f16)
+
+<a id="r575"></a>
+### R575 · ✅ Proved
+
+**A local array with dark spectator blank and named miss rates eᵢ misses a coherent one-particle signal with probability at most the fractional chromatic number of the input conflict graph times the weighted mean miss. Equal blocks attain the capped bound.**
+
+- **Why:** Within a colour, replacing joint miss by a smaller list of required misses kills off-diagonal contributions, up to explicit false counts. A retained pointer certifies an order discrepancy.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Same apparatus and spectator, causal exclusions on the full implementation. The channel need not be an available unitary letter.
+- **Used in:** [D240](DIRECTIONS.md#d240)
+- **Source:** [notes](explorations/records-and-access/ACCESS.md)
+
+<a id="r576"></a>
+### R576 · ✅ Proved
+
+**With tied A and C phase leads, individual Walsh orthogonality permits one detector to miss the entire repeated-line orbit despite vanishing named error. Pair-orthogonal phases bound mean miss by twice the calibrated error.**
+
+- **Why:** Large energy and XOR classes support a blind projection. A known phase design instead leaves classes of size at most two.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The bank cannot be given the secret setting. The blind example requires collective circuitry.
+- **Used in:** [D240](DIRECTIONS.md#d240)
+- **Source:** [notes](explorations/records-and-access/MASKS.md)
+
+<a id="r577"></a>
+### R577 · 🔢 Numerical
+
+**P48 passed. At block size 64 the coherent packet goes from zero hits to over 99.65% at the withheld cut. The real inverse column on the ten-site fixture is 127/128.**
+
+- **Why:** Matrix instruments, independently checked scalar sums, graph routing, exhaustive seeds and intersection counts agree on the frozen settings.
+- **Weak point:** Synthetic controls only.
+- **Source:** [notes](explorations/records-and-access/TESTS.md)
+
 <a id="r578"></a>
 ### R578 · ✅ Proved
 
@@ -6418,3 +6542,293 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** One dimension. The tails grow without limit as 1/v is approached. Sites, distances and equal-time evolution are inputs, so it recovers a light cone and doesn't create one. The upper half is close to the definition of v.
 - **Source:** [notes](explorations/exact-agreement/best-tilt/REPORT.md)
+
+<a id="r583"></a>
+### R583 · ✅ Proved
+
+**For a positive rank-one tuning family and distinct proportional targets the maximum weakest line weight is 1/(1+d+τ), with d=1/a−1 and τ the explicit rank-two penalty of Section 2.**
+
+- **Why:** A single positive energy form bounds all lines. Its Schur complement gives a rank-two problem and the optimal Gram matrix builds an attaining device. Two derivations agreed.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** The calibrated bare mode alone changes. The optimum may require a zero energy eigenvalue at the first setting.
+- **Source:** [F17](PAPERS.md#f17)
+
+<a id="r584"></a>
+### R584 · ✅ Proved
+
+**Two matrix inequalities exactly test arbitrary distinct target lines and weight floors under common lower and upper bounds on the full coupled spectrum.**
+
+- **Why:** The two endpoint Schur complements force a compatible Gram quotient even at singularity. A separate reader checked the kernel conditions.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Uses classical boundary interpolation forms. These are exact atoms and interior frequencies.
+- **Source:** [F17](PAPERS.md#f17)
+
+<a id="r585"></a>
+### R585 · ✅ Proved
+
+**For a fixed nontrivial positive scan and fixed slowing factor, the optimal minimum unresolved band weight on n equally spaced settings scales as 1/n plus relative band half-width. On the whole interval it scales as the relative half-width.**
+
+- **Why:** Separated spectral projections yield a common energy matrix. A discrete Hilbert transform controls its perturbation. The finite line design and a padded grid of hidden modes give the lower orders. Readers checked the gap argument and thinning.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The constants depend on the scan and shift. The statement is not uniform at zero shift.
+- **Source:** [F17](PAPERS.md#f17)
+
+<a id="r586"></a>
+### R586 · ✅ Proved
+
+**For fixed 0<a<1 and 0<w<1 the greatest length of the scan retaining weight w within ε of ax is of order ε^(1/3) if w≤a and ε if w>a.**
+
+- **Why:** Packing successful settings bounds their spread. Two hidden modes realise cubic contact, with a small slope correction at equality. A separate derivation via a function with one negative square found the same threshold.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Supremum over devices for each resolution, with one fixed interaction during each scan. No bounds here on experimental weight-estimation errors.
+- **Used in:** [D246](DIRECTIONS.md#d246)
+- **Source:** [F17](PAPERS.md#f17)
+
+<a id="r587"></a>
+### R587 · ✅ Proved
+
+**Even arbitrarily faint positive weight in every moving band of half-width ε requires order at least 1/ε distinct coupled hidden frequencies in a finite bath. That order suffices for order ε weight, even with a fixed upper energy bound above the scan.**
+
+- **Why:** An interior complex response excludes approximation on too much of the band away from poles. The padded grid places a visible root in each gap. Separate readers checked the harmonic and pole estimates.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Counts coupled frequencies. It does not count particles or imply a universal energy cost.
+- **Source:** [F17](PAPERS.md#f17)
+
+<a id="r588"></a>
+### R588 · 🔢 Numerical
+
+**P49 passed at all sixteen settings. At factor 4/5 on 1, 2 and 4 the weakest exact line retains 0.711449 to six places. No allowed bath can keep 0.72 in all three bands of half-width 0.0001.**
+
+- **Why:** Full diagonalisation agrees with exact cofactor residues. Two rational energy witnesses independently exclude 72 percent.
+- **Weak point:** A synthetic benchmark at a deliberately large shift.
+- **Source:** [notes](explorations/clock-mode-transfer/TESTS.md)
+
+<a id="r589"></a>
+### R589 · ✅ Proved
+
+**For positive static Yukawa mixtures and a nonnegative source in a cylinder of radius A and half-height H, the azimuthal mean inward pull g obeys d log(R²g)/d log R ≤3H²/(R²+H²) at R>A and R−A≥3H. The ceiling and uniform factor three are sharp.**
+
+- **Why:** Two angular identities and a single sign change give the inequality for every ring and range. An axial pair attains it. Small raised rings rule out smaller uniform factors. Independent readers checked the corrected coefficients.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Needs an exterior and the whole exchange potential to have the specified sign. Circular speeds need additional symmetry and dynamical assumptions.
+- **Source:** [G41](PAPERS.md#g41)
+
+<a id="r590"></a>
+### R590 · ✅ Proved
+
+**Smooth separated radial averages of the corrected outer force admit a sharp one-sided allowance GM W_L max(k′/R) for arbitrary extra mass at most M under the stated spectral calibration. Abrupt bins can diverge.**
+
+- **Why:** Weak differentiation moves the derivative onto the measurement weights. Equal-area rearrangement gives the bound and short ranges approach it. A separate reader checked the singular ring and sharpness.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** This measures forces. Beam-averaged velocities and uncalibrated spectra do not give that statistic directly.
+- **Used in:** [D248](DIRECTIONS.md#d248)
+- **Source:** [G41](PAPERS.md#g41)
+
+<a id="r591"></a>
+### R591 · ✅ Proved
+
+**In the doubled scalar normalisation, matching finitely many exact static wave numbers and an almost-everywhere band with reflection tolerance ρ costs total planar weight Σq plus bandwidth times log(1/ρ)/π. A finite semidefinite optimisation handles static error bars.**
+
+- **Why:** Factor the band attenuation and apply positive-real interpolation to the residual. A real skew-symmetric construction handles singular data. Independent checks included endpoint limits and earlier matching formulas.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A specialisation of known matching theory. Requires a continuous band, identical source and readout, prescribed dispersion and calibrated total coupling.
+- **Used in:** [D247](DIRECTIONS.md#d247)
+- **Source:** [F18](PAPERS.md#f18)
+
+<a id="r592"></a>
+### R592 · ❌ False
+
+**An inverse-square field and a sharp pulse together force three spatial dimensions from observations restricted to one plane.**
+
+- **Why:** The known planar scalar continuum with constant mass density in spectral space reproduces the entire restricted linear response. Its total weight is infinite.
+- **Source:** [notes](explorations/clock-mode-transfer/PLANE.md)
+
+<a id="r593"></a>
+### R593 · ❌ False
+
+**A shifted frequency alone forces an appreciable loss of line strength in every stable oscillator model.**
+
+- **Why:** At one setting place the remaining weight high enough to preserve the bare mean. With completely retuned couplings this works throughout a scan. A change of time standard has no such weight cost.
+- **Source:** [notes](explorations/clock-mode-transfer/SCAN.md)
+
+<a id="r594"></a>
+### R594 · ✅ Proved
+
+**For the calibrated rank-two control with slopes 1 and η, a visible exact target ax on a set of positive length requires η=a. A three-mode positive semidefinite device attains the optimal exact passing length at any fixed weight 0<w<a.**
+
+- **Why:** The shifted pencil pairs distinct settings in a null subspace. The remaining affine vector and the compressed determinant give the interval. The complex determinant and the extremiser were checked separately.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A single fixed device, fixed probe, exact atom and first moment are required. Dark eigenvectors do not count.
+- **Source:** [F19](PAPERS.md#f19)
+
+<a id="r595"></a>
+### R595 · ✅ Proved
+
+**At fixed a and bounded nonnegative η, optimal passing length at small resolution ε scales as ε for w>a and ε^(1/3) for w=a. For fixed w<a the order is ε^(1/3) below the target slope and one at or above it, with no uniform energy cap.**
+
+- **Why:** Separated readouts and residual orthogonality bound the full passing set. Explicit devices attain the orders. Independent derivations and a separate near-unity analysis check the transitions.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The order-one construction at fixed η>a needs increasing energy as resolution improves. The result tests a laboratory family in supplied time units.
+- **Source:** [F19](PAPERS.md#f19)
+
+<a id="r596"></a>
+### R596 · ✅ Proved
+
+**For d controlled slopes strictly above a, all others separated below, fixed 0<w<a and mean energy bound B on the other fast modes, the optimal passing length has order min(1,(B^(d−1) ε)^(1/(2d+1))) with sufficiently many untuned modes and sufficiently large B.**
+
+- **Why:** Approximate closure of d lists under multiplication by the setting bounds a polynomial by interpolation. A positive chain of 2d+1 modes attains the order under a global ceiling. The fifth root has a separate three-setting proof.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Fixed slope gaps and probe calibration. The known local chain length by itself gives no uniform estimate over mixtures.
+- **Used in:** [D250](DIRECTIONS.md#d250)
+- **Source:** [F19](PAPERS.md#f19)
+
+<a id="r597"></a>
+### R597 · ✅ Proved
+
+**For a uniform ball with a common linear conformal scalar vertex, the slow free energy in rest-mass units satisfies E_u/M ≤ B² S_0 for the stated internal variation or translation budget. S_0 is the static surface log-rate residual against infinity.**
+
+- **Why:** Solve the retarded oscillator equations and compare the self-pair distribution with the surface distance distribution. The geometry factor is sharp. The translation check includes the proper-time derivative.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Requires an initially static field, no incoming waves and subtraction of the ordinary lapse. Translation uses an imposed drive. Free energy need not remain bound.
+- **Source:** [G42](PAPERS.md#g42)
+
+<a id="r598"></a>
+### R598 · ✅ Proved
+
+**At any fixed positive probe gap, no positive power of the static residual controls slow radiation uniformly in mass even for one fixed nonzero smooth compact disturbance. With bounded total squared coupling and internal variation, the worst energy fraction at error δ has order 1/log²(1/δ).**
+
+- **Why:** An exponential on-shell bound would force analytic time dependence and a zero compact pulse. A mass split and matching conserved stresses give the optimal worst-case rate. Independent work checked both arguments.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The lower examples for the sharp rate vary with resolution. They are prescribed stresses on flat space. Physical bandwidth or a mass cut can change the conclusion.
+- **Used in:** [D249](DIRECTIONS.md#d249)
+- **Source:** [G42](PAPERS.md#g42)
+
+<a id="r599"></a>
+### R599 · ✅ Proved
+
+**For the bounded densities and internal sources of G42, a nonnegative probe gives uniform linear control precisely when its mean nearby source mass F(r) has positive liminf of F(r)/r³ at zero. With capped couplings the sharp error powers for adjacent boxes and tangent balls with volume probes are 2/3 and 1/2.**
+
+- **Why:** Compare the Yukawa kernel to the inverse squared mass at large mass. A positive two-budget optimisation and conserved stresses match the upper bound. An independent agent derived the aperture criterion and rates before reading the manuscript.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** A known nonnegative aperture and source variation are essential. The powers describe a family of histories, without an isolated material equation.
+- **Used in:** [D249](DIRECTIONS.md#d249)
+- **Source:** [G42](PAPERS.md#g42)
+
+<a id="r600"></a>
+### R600 · ✅ Proved
+
+**For the specified diagonal zero-temperature clock and a shared trace coupling, the log loss −log Z bounds exterior acceleration by a calculable linear factor. A cap on total squared coupling gives optimal slow-energy order (−log Z)^(2/3) over the stated internal drives.**
+
+- **Why:** Complete the square, compare the line and force kernels species by species and apply Hölder to the inverse-cubic line cost. G42 supplies matching stresses.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Requires the transition trace, no other coherent contribution and an absolute line probability. This need not be a scan weight.
+- **Source:** [notes](explorations/common-modes/FIELD.md)
+
+<a id="r601"></a>
+### R601 · ✅ Proved
+
+**For the finite disk pulse and steady gate with errors and delay at most 0.01, either reading alone permits weight below one. The same positive planar spectrum needs about 1.030825 for both, attained by one mass.**
+
+- **Why:** A supporting filter attains its global maximum at the common atom. Analytic endpoint and tail bounds rule out hidden peaks. Direct spectral and radial calculations agree.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A long gate and signed spatial mask are involved. The ceiling on total weight needs separate calibration.
+- **Used in:** [D251](DIRECTIONS.md#d251)
+- **Source:** [notes](explorations/common-modes/APERTURE.md)
+
+<a id="r602"></a>
+### R602 · ✅ Proved
+
+**The two-channel full-annulus model gives a deterministic interval on the G41 signed force statistic from flux-weighted second moments and the specified nuisance bounds.**
+
+- **Why:** Invert the mixing matrix with propagated errors, remove the variance interval, bound projected centres in RMS and apply geometry and brightness extrema. Analytic records exhibit sign recovery and loss.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** This is a conditional observation map. A general telescope beam needs separate reduction and an independent bound on unobserved matter.
+- **Source:** [notes](explorations/common-modes/BEAM.md)
+
+<a id="r603"></a>
+### R603 · ❌ False
+
+**A complete isolated clock record uniquely fixes how much energy the same modes receive from arbitrary ordinary sources.**
+
+- **Why:** With a separately conserved external species its charge may double without changing any isolated clock experiment. Its pair force and emitted energy then quadruple for fixed motion.
+- **Source:** [notes](explorations/common-modes/FIELD.md)
+
+<a id="r604"></a>
+### R604 · ❌ False
+
+**Remote redshift forces a material clock to stop locally at a regular Schwarzschild horizon, and a number-conserving exchange produces Hawking radiation from its vacuum.**
+
+- **Why:** Ingoing coordinates give finite elapsed time, velocity components and curvature at crossing. A passive exchange preserves the joint vacuum.
+- **Source:** [notes](explorations/common-modes/HORIZON.md)
+
+<a id="r605"></a>
+### R605 · ✅ Proved
+
+**For two fast controls, fixed w<a and positive slope gap κ=η−a, the sharp fifth-root cost involves B ε/κ with a whole-spectrum ceiling and B ε/κ² when only the second mean is bounded. The lengths saturate at order one.**
+
+- **Why:** Three separated settings constrain the residual. The whole-spectrum ceiling controls the norm of its action on the hidden vector. Mean control alone needs a form estimate. Explicit chains match both, with a separate check of the gap powers.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Constants are uniform in κ for fixed a,w and bounded slopes, with B sufficiently large. They need not be uniform as w approaches a.
+- **Used in:** [D250](DIRECTIONS.md#d250)
+- **Source:** [notes](explorations/common-modes/THREE-POINT.md)
+
+<a id="r606"></a>
+### R606 · ✅ Proved
+
+**For a fixed positive success target below one, a single input and right operation on the F16 binomial orbit cost Θ(β(1+l√r)^(1/6)) in all-input one-letter error over a uniform interval of length l. Full-window log powers are 1/12 with refined copies and 1/3 with equal copies.**
+
+- **Why:** Trim the field-path comparison to the populated energy lines. A localised list of packet directions and a joint occupation flag with a linear taper attain the bound even at high occupation.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** β is peak group amplitude. Requires the free vacuum column, specified multiplicities and a fixed probability target. A separate suffix preserves window distance.
+- **Used in:** [D253](DIRECTIONS.md#d253)
+- **Source:** [F20](PAPERS.md#f20)
+
+<a id="r607"></a>
+### R607 · ✅ Proved
+
+**At the optimal error scale θ, a fixed comparison of constant probability requires and admits total charged right-group action of order 1/θ.**
+
+- **Why:** The free column and conjugation transfer the left tests to right groups. Commutant averaging and integration allow shared auxiliary control. A prefix of field flips attains the order.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Prices integrated interaction norms for individual group terms. It does not charge the full translation or imply local spin access to odd fields.
+- **Source:** [F20](PAPERS.md#f20)
+
+<a id="r608"></a>
+### R608 · ✅ Proved
+
+**For an even flat bank with named miss e≥1/M, the least worst miss after private occupation-preserving contact is e+(1−e) max(0,(M cos²α−1)/(M−1)), α=min(2Jt/ℏ,π/2).**
+
+- **Why:** The relative speed from the blank limits packet survival. A collective dark effect gives the converse. A balanced private phase list attains it. Repeated lines admit a single all-cut bracket.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Each site can use strength J. Requires an isolated controller and a common binary decoder with the same spectator. The adversarial effect is abstract.
+- **Used in:** [D254](DIRECTIONS.md#d254)
+- **Source:** [notes](explorations/physical-observer/CONTACT.md)
+
+<a id="r609"></a>
+### R609 · ✅ Proved
+
+**K separately charged direct dark writes of miss ε at every slot cost exactly Kℏ arccos(√ε)/(2 min(J,JΣ/M)) in contact time. The retained marks alone guarantee a downstream hit of at least (1−e)(1−ε^K) in the specified rotation model.**
+
+- **Why:** Sum the separate conditional ray angles. Equal simultaneous rotations attain them. Two different occupied sites differ at two pointers in each row.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** No relay or unpriced multi-pointer operation. A copied write need not improve the score. Delivery and preparation are separate.
+- **Used in:** [D254](DIRECTIONS.md#d254)
+- **Source:** [notes](explorations/physical-observer/CONTACT.md)
+
+<a id="r610"></a>
+### R610 · ✅ Proved
+
+**In the specified autonomous one-head machine, minimum ordinary error and maximum delivered packet gap at a designated mailbox are 1−d and d, where d is the binomial delivery tail.**
+
+- **Why:** Tracing the orthogonal head gives one common erased sector. A path-preserving write and OR on the same ports attain both bounds. A common lapse changes both deadlines together.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Requires valid delivery, the stated input and output interactions, and one fixed inspection. The graph, time and phase controls are supplied. This is an exclusion on that apparatus.
+- **Source:** [notes](explorations/physical-observer/MACHINE.md)
+
+<a id="r611"></a>
+### R611 · ❌ False
+
+**P51 predicted that the later 128-hop port would deliver below 63/64 at five sixths of peak time.**
+
+- **Why:** The delivery probability is between 0.9946473704 and 0.9946473707 by an integer enclosure. The 32-hop port is below threshold. All 480 ideal packet cuts passed their separate forecast.
+- **Source:** [notes](explorations/physical-observer/TESTS.md)

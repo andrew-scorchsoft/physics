@@ -47,11 +47,15 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P44](#p44) | A small change of state destroys an accurate finite modular clock | ✅ Came true | R285 |
 | [P45](#p45) | Two independent marks and two copies of one mark give different clock fringes | ✅ Came true | R553 |
 | [P46](#p46) | Where a failed reader sits and which way an interval moves | ✅ Came true | R543, R550 |
+| [P48](#p48) | Can a well calibrated array miss a whole coherent packet? | ✅ Came true | R564, R561 |
+| [P49](#p49) | How much of a tuned oscillator survives a common fractional shift? | ✅ Came true | R553 |
+| [P50](#p50) | Can a two-channel beam preserve an exterior force exclusion? | ✅ Came true | R589, R590 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P37](#p37) | One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave | ❌ Wrong | R513 |
 | [P40](#p40) | Can an arbitrary qubit readout beat the five-path rotating analyser? | ❌ Wrong | R508, P39 |
 | [P47](#p47) | A hidden sheet and a coherent choice of detector | ❌ Wrong | R561, R564 |
+| [P51](#p51) | Will a fixed neighbourhood of packet pairs survive a late choice of cut? | ❌ Wrong | R572, R574, R575 |
 | [P16](#p16) | DESI should show that old Sloan redshifts hide part of gravity's pull on light in galaxy clusters | 🌫️ No result | A03, P05 |
 | [P34](#p34) | After-the-fact arithmetic check of the shared-cell inequality | 🕰️ Already seen | R497 |
 
@@ -81,6 +85,9 @@ These need two or more of our results together, so neither gives them alone.
 - [P47](#p47): A hidden sheet and a coherent choice of detector
 - [P39](#p39): A permanent path guess and a later phase test can share a finite detector message
 - [P40](#p40): Can an arbitrary qubit readout beat the five-path rotating analyser?
+- [P48](#p48): Can a well calibrated array miss a whole coherent packet?
+- [P50](#p50): Can a two-channel beam preserve an exterior force exclusion?
+- [P51](#p51): Will a fixed neighbourhood of packet pairs survive a late choice of cut?
 
 ## What the labels mean
 
@@ -675,3 +682,55 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** No prescribed endpoint beats the benchmark by at least 1e-5 on its weakest edge. Report scoring and feasibility errors over 1e-9.
 - **Who else would predict it:** A strategy that improves the mean only can equalise the edges with a free random rotation. That resource is excluded here.
 - **What happened (2026-12-29):** Frozen at 2398c380. All 64 endpoints exceeded the threshold on every edge. A rational certificate gives a fixed minimum above 0.8676175501519871. See MIN-TESTS.md.
+
+<a id="p48"></a>
+### P48 · Can a well calibrated array miss a whole coherent packet?
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** At block size 64 the first cut is completely dark but the withheld 7/5 cut gives over 98% hits. Largest local miss at most 1/64. Both delivery routes and masked signs follow FREEZE.
+- **Why:** Coherently losing one direction in a block costs only its diagonal mass on each named input.
+- **Follows from:** [R564](RESULTS.md#r564), [R561](RESULTS.md#r561)
+- **Where to look:** explorations/records-and-access/FREEZE.md. Synthetic readout, routing and inverse column tests.
+- **We'd be wrong if:** Any specified identity fails at 1e-10, including the delivery rounds, or either packet threshold fails.
+- **Who else would predict it:** No natural medium is inferred. Reader phases are supplied.
+- **What happened (2026-12-29):** Frozen at a9f1033c. All 45 detector and 16 graph rows passed, together with all small masks and both exact column calculations. See R577.
+
+<a id="p49"></a>
+### P49 · How much of a tuned oscillator survives a common fractional shift?
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** For the specified three settings and factor 4/5 the design retains between 71.0% and 71.3% at its weakest target. Even an unresolved band of half-width 0.0001 cannot reach 72% everywhere in this class. Two further devices should meet the formula.
+- **Why:** D245 changes the interaction of the clock problem. One positive energy form must accommodate every setting, including the clock before mixing.
+- **Follows from:** [R553](RESULTS.md#r553)
+- **Where to look:** explorations/clock-mode-transfer/FREEZE.md. Synthetic spectra and interval exclusion.
+- **We'd be wrong if:** Any missed threshold, eigenvalue or spectral weight outside the specified tolerances, or failure of the interval certificate.
+- **Who else would predict it:** This is a check on a passive device design. A direct change of frequency can retain all the weight.
+- **What happened (2026-12-29):** Pushed at 558ef804. Minimum weights 0.711449, 0.577598 and 0.810425. The proposed 72% band retention would force negative energy by an exact rational certificate. See TESTS.md. No external measurements.
+
+<a id="p50"></a>
+### P50 · Can a two-channel beam preserve an exterior force exclusion?
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** Synthetic lower bounds above 30000 for flat and held-out gently declining speeds. No exclusion of the point source or of the flat case with widened errors.
+- **Why:** R589 and R590 have an observable sign only after flux, beam, inclination, support, distance and tail errors are propagated.
+- **Follows from:** [R589](RESULTS.md#r589), [R590](RESULTS.md#r590)
+- **Where to look:** explorations/common-modes/FREEZE.md. Synthetic protocol with explicit observational cuts.
+- **We'd be wrong if:** Any lower bound misses its threshold, either control excludes, or an interval misses the truth.
+- **Who else would predict it:** A separately populated component could give the same positive sign. Failure to exclude does not confirm a static model.
+- **What happened (2026-12-29):** Pushed at 20eaecef. Flat and synthetic hold-out lower limits 80017.80 and 54546.11. Both controls inconclusive. All intervals covered truth. See explorations/common-modes/TESTS.md. No observed galaxy tested.
+
+<a id="p51"></a>
+### P51 · Will a fixed neighbourhood of packet pairs survive a late choice of cut?
+
+**❌ Wrong** · written down 2026-12-29
+
+- **What we'd expect:** Range two exceeds 0.80 at every frozen cut, range zero dips below 0.65 in each series. At five sixths of the transfer time the two 128-hop port locations straddle 63/64.
+- **Why:** The binomial packet stays concentrated in a nearby band of the orthogonalised frame. The paid delivery stage spreads over a binomial clock distribution.
+- **Follows from:** [R572](RESULTS.md#r572), [R574](RESULTS.md#r574), [R575](RESULTS.md#r575)
+- **Where to look:** explorations/physical-observer/FREEZE.md. Ideal synthetic sector and clock controls.
+- **We'd be wrong if:** Any frozen threshold fails, or an amplitude, marker, allocation or delivery check misses its stated tolerance.
+- **Who else would predict it:** Known perfect transfer explains the clock. An unlocked cut-dependent programme would test a different question.
+- **What happened (2026-12-29):** Pushed at f5c42eeb before testing. Both long-chain ports exceeded 63/64. The late port gave 0.994647370578, contrary to the forecast. The packet and formula checks passed. See explorations/physical-observer/TESTS.md.
