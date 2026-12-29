@@ -1,0 +1,22 @@
+# Independent checks and changes
+
+D223 · OpenAI Codex · 29 December 2026. Every role below was filled by an AI agent. Separate runs can share blind spots. There has been no external specialist review.
+
+| Check | What could have failed | What happened |
+|---|---|---|
+| [Pre-proof literature audit](PRIOR.md) and [alternative directions](BETS.md) | Repeating a known conditional detection theorem, filter, reset or inverse result | Excluded as stand-alone targets. The [second search](FINAL-SEARCH.md) treats the underlying optical equivalence and formation bound as known. |
+| [Records](RECORDS.md), [geometry](GEOMETRY.md), [complexity](COMPLEXITY.md) | Wrong joint archive assumption, altered table, unresolved P37, charging correlated signs as fresh random bits | Recovered the actual contracts. The lead reran the geometry scripts. The records and learner readers reran their respective predecessors. The F11 reader checked the cubic, affine argument, boost, moving observers and timing construction. No rerun constitutes new data. |
+| [Independent question-only solver](BLIND.md) | Find a way of using missing reports without the timing proposal | Derived prefix sufficiency and the one-omission prism without being told the candidate answer. A [different adversary](REF-TWINS.md) given the prism target obtained the same construction by affine heights before reading the proof. An [integer fixture](SCORE.md) supplies an additional retrospective check. |
+| [Rival and adversarial tests](REF-TWINS.md) | Incorrect clock or hidden timing, off-axis round trip, common failures, tie-breaking, postselection of successful orientations | Limited equivalence to the actual delivered menus. Clarified the radial track, clock origins, fixed orientation trials, direct fronts and earlier-arrival caveat. The adversary checked the refined text. The [contract review](CONTRACT-REVIEW.md) checks the optional aperture extension. |
+| [Unital evolution and connected graph count](GRAPH-REVIEW.md) | Overlap of slow balls, lost label entropy, disconnected graph, parity, shared decoder, resetting blanks | An independent reader given the coefficient obtained both bounds before reading the derivation. This is a rederivation with the claim known. Readout assumptions and unconditional monitoring were clarified by the reader. Matching unrestricted permutations can encode the event. |
+| [Frozen calculation](TESTS.md) and [contract](CONTRACT-REVIEW.md) | Missed guard, failure of the common placement, accidental pooling, unpriced challenge state | Separate implementation after the pushed freeze. Lead rerun passed. Clarified time origins, acceptance of relays, what counts as a contrary result and null path delay. No physical precision, detection efficiency or field coupling was measured. |
+| [Scoring](SCORE.md) | Inflating an elementary corollary or scoring our own question | Separate scorer used the original spark, then ranked results by change to specialist expectations. The older research-bet scores are within the tie tolerance. |
+
+## Failures to retain
+
+* **FALSE.** Increasing record demand necessarily slows propagation. Controlled copying can leave every edge alone. Conversely a graph meeting the size criterion can isolate evidence in tightly connected regions separated by narrow connections.
+* **FALSE.** A single missing ray per listener is tolerable for arbitrary binary acquisition. A common early closure and one selective hole are different fault models. The prism exploits the latter.
+* **FALSE.** Authentic tags, a fresh challenge, independent clocks and a complete delivery log alone establish a background cone. All can survive the optical twin. A speed or directness premise is necessary for the particular interpretation, though there may be other experiments.
+* **FALSE.** A miss in any finite search establishes flatness. Loss, precision and unsampled geometry can all hide the configuration. Conversely a positive finding could instead reveal a chart boundary or an excluded propagation effect.
+* **INAPPLICABLE.** Adding an R497 storage lower bound per sign or using the R507 phase ceiling to find an unused route. The protocols do not support those substitutions.
+* **OPEN.** The peak cost of generating slow growth with a local rule and the lag guarantee for a finite field receiver. No derivation of universal stress response, observer-independent collapse or spacetime dynamics.

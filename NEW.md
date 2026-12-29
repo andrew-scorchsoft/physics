@@ -197,6 +197,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N242](#n242) | When linear storage doubles the leading cost of reliable decoding | ✅ Proved | 🔎 Full search | In [F10](PAPERS.md#f10) |
 | [N247](#n247) | How many interference questions can one detector message keep open? | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N249](#n249) | A strict 50-event order distinguishes local conformal flatness in four dimensions | ✅ Proved | 🔎 Full search | In [F11](PAPERS.md#f11) |
+| [N254](#n254) | What one slow propagation scale costs on a connected random wiring | ✅ Proved | 🔎 Full search | Worth a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -269,6 +270,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N240](#n240) | A definite random web would give away where an atom is | 🔗 Conditional | 🔍 Light search | Too small for a paper |
 | [N244](#n244) | Influence can be stable even when one site lacks a phase reference | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N248](#n248) | When sparse comparisons certify a reset on coherent inputs | ✅ Proved | 🔎 Full search | Too small for a paper |
+| [N255](#n255) | When a missing flash matters in a finite test of flat geometry | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Papers worth writing next
 
@@ -298,6 +300,7 @@ The strongest case comes first. None of these is ready yet.
 | **How fast can charge cross one occupied spin chain?** | [N230](#n230) | A uniform finite-time current bound, a matching order of excess for a prescribed domain wall and two-sided subleading interference bounds make a single transport question. | Check the full priority record with a transport specialist, especially homogeneous counting statistics. Keep the logarithmic mean and the fixed-gap bounds distinct. Obtain a fresh manuscript review. |
 | **Which finite comparisons can occur in an arbitrarily weak vacuum wave?** | [N241](#n241) | A smooth four-dimensional vacuum can have all two-layer orders arbitrarily close to a point with the flat metric jet. An analytic metric has a sharp local polynomial bound. | A specialist check of local vacuum interpolation, the infinite construction and the analytic comparison. Keep the statistical example explicitly separate. |
 | **Small curvature does not bound the VC dimension of fixed-radius balls** | [N246](#n246) | A direct response to the open question at the end of Do et al. §3.5, with a three-dimensional version and one compact four-dimensional metric. | Check for a subsequent solution including the companion paper. Independently review the curvature norms and vanishing margins before formal publication. |
+| **The probability of small balls at one growing radius in connected regular graphs** | [N254](#n254) | Matching leading growth cost with partial coverage and connected lower examples, plus an application to separate records. | Check for a general counting theorem with these hypotheses, review the connected constructions and distinguish the standard purity bound. Commission a fresh read of the complete manuscript before any publication decision. |
 
 ## Details
 
@@ -3561,6 +3564,32 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R513](RESULTS.md#r513), [R514](RESULTS.md#r514), [R515](RESULTS.md#r515)
 - **Working notes:** [explorations/histories-select-geometry/PLANE.md](explorations/histories-select-geometry/PLANE.md)
 
+<a id="n254"></a>
+### N254 · What one slow propagation scale costs on a connected random wiring
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Random graph and graphity researchers can bound the price of producing slow growth and separate archives from a specified high-entropy starting state.
+- **Closest earlier work:** Dvořák and Norine bound labelled classes under uniform growth restrictions. Konopka compares graph entropies. Gour et al. give the rank cost of state formation.
+- **What we add:** We found no earlier example of the matching partial-population rate at one growing radius, including the factor 1−γ for mesoscopic ball sizes and connected realisations. The separate-reader bound applies that count.
+- **What we searched:** 29 December 2026. EMERGENCE and FINAL-SEARCH cover graphity, labelled counting, fragmentation, local deviations, purity and recent work. Indexed repositories are incomplete.
+- **Paper:** Focus on the counting theorem. The saturating operation encodes the event. A theory of spacetime generation would need a different result.
+- **The full record:** [R530](RESULTS.md#r530), [R531](RESULTS.md#r531)
+- **Working notes:** [explorations/records-complexity-spacetime-synthesis/EMERGENCE.md](explorations/records-complexity-spacetime-synthesis/EMERGENCE.md)
+
+<a id="n255"></a>
+### N255 · When a missing flash matters in a finite test of flat geometry
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Researchers using a finite order test can audit directional holes or record late arrivals and bound the allowable spread in delays.
+- **Closest earlier work:** F11 already proves the six-anchor geometry. Kurylev, Lassas and Uhlmann use earliest light sets. Nenashev and Baranovskii test exact null relations.
+- **What we add:** We found no earlier example of the stationary one-hole prism counterexample or the sharp delay-spread examples for these 56 prefixes. The conversion of a genuine front ranking into cuts follows directly from F11.
+- **What we searched:** 29 December 2026. PRIOR and FINAL-SEARCH cover causal discovery, silence, optical metrics, rankings and detection failures, with incomplete repository and citation coverage.
+- **Paper:** A methods extension to F11 if a concrete receiver can establish the timing premise. No combined unification paper.
+- **The full record:** [R532](RESULTS.md#r532), [R533](RESULTS.md#r533)
+- **Working notes:** [explorations/records-complexity-spacetime-synthesis/FRONTS.md](explorations/records-complexity-spacetime-synthesis/FRONTS.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -3623,3 +3652,5 @@ Every result that still stands is either above or here.
 | [R501](RESULTS.md#r501) | The gate dilation and loss of access to discarded information are standard. The example identifies how little the learner test can certify. |
 | [R511](RESULTS.md#r511) | A useful application of R486 and the standard spectral arc rule for discriminating unitary operations. The three-phase counterexample is already in D211. |
 | [R517](RESULTS.md#r517) | Deterministic controls for the analytic construction. The separate failed prescription is retained at R516 and P37. |
+| [R534](RESULTS.md#r534) | Known optical-metric degeneracy plus conditional coupling. A control against overinterpreting the arrival result. |
+| [R535](RESULTS.md#r535) | Frozen synthetic verification of the arrival construction. No independent observation. |

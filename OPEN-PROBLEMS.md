@@ -234,6 +234,8 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D220 · Can one reader keep the path while another recovers a later choice of fringe?](DIRECTIONS.md#d220) 🌱 Ours | Not linked to one yet |
 | [D221 · What is the exact one-qubit limit for five possible phase comparisons?](DIRECTIONS.md#d221) 🌱 Ours | Not linked to one yet |
 | [D222 · How many events does the 50-event Weyl test actually need?](DIRECTIONS.md#d222) 🌱 Ours | Not linked to one yet |
+| [D227 · Can a reversible local update approach the cost of slow reach?](DIRECTIONS.md#d227) 🌱 Ours | Not linked to one yet |
+| [D228 · Can a physical receiver bound the delay of a first front?](DIRECTIONS.md#d228) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

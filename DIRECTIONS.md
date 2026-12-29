@@ -27,6 +27,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D204 · Can a scheduled pulse certify the losses of ordinary events?](#d204)
 - [D220 · Can one reader keep the path while another recovers a later choice of fringe?](#d220)
 - [D222 · How many events does the 50-event Weyl test actually need?](#d222)
+- [D227 · Can a reversible local update approach the cost of slow reach?](#d227)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -36,6 +37,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | 28 | [D03 · Use one star to test the speed of sound in dense matter](#d03) | Done | What mass and radius would prove that sound beats the 1/3 limit inside a neutron star? |
 | 27 | [D01 · Prove how compact a star can be when sound is slower](#d01) | Done | If sound inside a star never passes a given speed, how compact can the star be and stay stable? |
 | 26 | [D12 · Prove the exact limit for every sound speed cap at once](#d12) | Done | For any cap on the speed of sound, is the stiffest matter always what makes the most compact stable star, in full relativity? |
+| 25 | [D223 · When can fallible devices exclude a flat causal order?](#d223) | Done | Can an embedded observer certify the signs of a flat-forbidden pattern despite incomplete delivery, and which physical access distinguishes a lost report from an unavailable path? |
 | 25 | [D24 · Does a redshift fault hide part of gravity's pull on light in galaxy clusters?](#d24) | Parked | Light from the middle of a galaxy cluster should arrive slightly redder than light from its edge. How much do the published Sloan measurements of this move once each galaxy's redshift is corrected for the error we found in galaxies full of old stars? |
 | 25 | [D25 · Which claims about galaxy flows change if 34,000 Sloan distances are reversed?](#d25) | Parked | About 34,000 Sloan distances in the public copy of the Cosmicflows-4 list look reversed: nearer galaxies are listed as farther. Which published results on large-scale galaxy motion change when they're flipped, and by how much? |
 | 24 | [D04 · The least squeezable star](#d04) | Parked | What's the smallest tidal deformability a stable star can have? |
@@ -183,6 +185,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D220 · Can one reader keep the path while another recovers a later choice of fringe?](#d220) | Next | Split an orthogonal path marker once between a reader with an irreversible log and a second reader with a bounded return link and coherent paths. What late-choice ring visibility is possible at a fixed worst-case error for the first reader on path inputs? |
 | Not yet | [D221 · What is the exact one-qubit limit for five possible phase comparisons?](#d221) | Idea | Five orthogonal path tags are compressed to one qubit before the reader chooses an edge of a five-cycle. What is the optimal worst-edge visibility? |
 | Not yet | [D222 · How many events does the 50-event Weyl test actually need?](#d222) | Next | For the symmetric plane wave in a fixed bounded pre-focus window, what retained count gives 95% power to the five-anchor certificate scan as amplitude tends to zero, uniformly over independent measurable retention above a fixed floor? |
+| Not yet | [D227 · Can a reversible local update approach the cost of slow reach?](#d227) | Next | On a uniform connected labelled four-regular graph, can a uniform, relabelling-covariant, bounded-radius reversible rule generate a graph with all radius r balls at most r³ for r=ceil((ln n)²), while retaining two separate n-bit copies, at leading clean cost n log₂ n and in polylogarithmic time? |
+| Not yet | [D228 · Can a physical receiver bound the delay of a first front?](#d228) | Idea | With finite bandwidth, energy and integration time, can independent calibration of a specified dispersive field and latch give a delay bound small enough for the six-flash gap under the flat null? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -272,6 +276,7 @@ Each question gets 1 to 5. Importance counts twice, so the maximum is 35.
 | [D03](#d03) | 5 | 3 | 4 | 5 | 2 | 4 | **28** |
 | [D01](#d01) | 4 | 3 | 5 | 4 | 3 | 4 | **27** |
 | [D12](#d12) | 3 | 4 | 5 | 3 | 3 | 5 | **26** |
+| [D223](#d223) | 3 | 4 | 5 | 2 | 3 | 5 | **25** |
 | [D24](#d24) | 3 | 3 | 4 | 5 | 3 | 4 | **25** |
 | [D25](#d25) | 3 | 3 | 4 | 5 | 3 | 4 | **25** |
 | [D04](#d04) | 4 | 2 | 4 | 4 | 3 | 3 | **24** |
@@ -342,6 +347,22 @@ For any cap on the speed of sound, is the stiffest matter always what makes the 
 - **What would kill it:** A gap in the reduction, a linear star that breaks the sign condition, or an earlier proof.
 - **Grows from:** [G08](PAPERS.md#g08), [D11](DIRECTIONS.md#d11)
 - **Working notes:** [explorations/all-caps](explorations/all-caps)
+
+<a id="d223"></a>
+### D223 · When can fallible devices exclude a flat causal order?
+
+**25 out of 35 · Done**
+
+Can an embedded observer certify the signs of a flat-forbidden pattern despite incomplete delivery, and which physical access distinguishes a lost report from an unavailable path?
+
+- **Why it matters:** A spacetime test based on records needs a way to rule out silent timelike routes. This affects proposals to infer geometry from communications.
+- **First step:** Check the actual comparisons and their observation law. Test a restricted flat rival and a positive experiment at matched budgets, including failed attempts.
+- **What would kill it:** A published result covers the operational comparison, or the experiment supplies its answer through clocks, routing or a trusted order oracle.
+- **How it ended:** R530–536. Slow reach costs clean states in a specified ensemble. Six flashes can exclude a flat front law. One angular hole per receiver defeats binary masks, and a single smooth medium defeats background inference even with arrival times.
+- **Grows from:** [D211](DIRECTIONS.md#d211), [D212](DIRECTIONS.md#d212), [D213](DIRECTIONS.md#d213), [D219](DIRECTIONS.md#d219)
+- **What we saw:** Foundations 11 tests an inherited order. The other experiments only promise outcomes of allowed interventions. Andrew asked whether persistent verification closes the gap.
+- **Closest published work:** Foundations 11 §8 and the D210 interface. Earliest-light inverse problems and silence on given networks use different physical inputs. Searched: 29 December 2026. See PRIOR, FINAL-SEARCH and EMERGENCE in the synthesis directory.
+- **Working notes:** [explorations/records-complexity-spacetime-synthesis/README.md](explorations/records-complexity-spacetime-synthesis/README.md)
 
 <a id="d24"></a>
 ### D24 · Does a redshift fault hide part of gravity's pull on light in galaxy clusters?
@@ -2612,6 +2633,36 @@ For the symmetric plane wave in a fixed bounded pre-focus window, what retained 
 - **What we saw:** Varying one parameter at each event already improved the sufficient intensity from fourth to third inverse power of the wave amplitude.
 - **Closest published work:** Meyer counts flat profiles. Nenashev and Baranovskii use exact nulls. The D213 power guarantee needs only one product of arcs. Searched: 29 December 2026. PLANE-PRIOR and WEYL-PRIOR cover partial-order support, local Weyl tests and plane waves. No rate for this fixed certificate found.
 - **Working notes:** [explorations/histories-select-geometry/PLANE.md](explorations/histories-select-geometry/PLANE.md)
+
+<a id="d227"></a>
+### D227 · Can a reversible local update approach the cost of slow reach?
+
+**Not scored yet · Next**
+
+On a uniform connected labelled four-regular graph, can a uniform, relabelling-covariant, bounded-radius reversible rule generate a graph with all radius r balls at most r³ for r=ceil((ln n)²), while retaining two separate n-bit copies, at leading clean cost n log₂ n and in polylogarithmic time?
+
+- **Why it matters:** The best unconstrained permutation explicitly selects the desired event. A local cost gap would limit proposed dynamical explanations of locality.
+- **First step:** Specify the local degree-preserving switches, charge selector and workspace bits and prove a finite-depth obstruction or construction. Use independent floods on the final wiring. Compare the same update with verification disabled.
+- **What would kill it:** An existing reversible construction already meets these resources, or the only evidence is conditioned on rare verification success, a preloaded target layout or suppressed forwarding.
+- **Grows from:** [R530](RESULTS.md#r530), [R531](RESULTS.md#r531)
+- **What we saw:** Connected chains attain the counting exponent, but a table implementing the attaining permutation can be exponentially large. The equal-log control leaves the graph distribution unchanged.
+- **Closest published work:** Konopka 0805.2283 studies graph entropy. Arrighi and Martiel 1607.06700 consider localisability. Neither provides this simultaneous cost and depth. Searched: 29 December 2026. EMERGENCE and FINAL-SEARCH. Checked graphity, local graph dynamics, rewiring and graph counting. No resolution located.
+- **Working notes:** [explorations/records-complexity-spacetime-synthesis/RESTART.md](explorations/records-complexity-spacetime-synthesis/RESTART.md)
+
+<a id="d228"></a>
+### D228 · Can a physical receiver bound the delay of a first front?
+
+**Not scored yet · Idea**
+
+With finite bandwidth, energy and integration time, can independent calibration of a specified dispersive field and latch give a delay bound small enough for the six-flash gap under the flat null?
+
+- **Why it matters:** The front test otherwise diagnoses the shared propagation law. A calibrated lag bound could exclude an identified class of material rivals.
+- **First step:** Fix a passive transfer family with a measured error band and an independent clock, then optimise worst admissible front-to-detection lag, keeping missed and late pulses. Challenge the result with a weak fast precursor.
+- **What would kill it:** Admissible media with indistinguishable calibration and arbitrarily weak early responses can still invert the rankings. A vacuum front stipulated to be detected at once would assume the answer.
+- **Grows from:** [R532](RESULTS.md#r532), [R533](RESULTS.md#r533), [R534](RESULTS.md#r534)
+- **What we saw:** The static optical twin matches every scheduled stationary probe. The projection bound uses speed and turning controls over the entire received flight.
+- **Closest published work:** Gordon optical geometry and Fathi and Thompson 1602.08341 distinguish matching optical metrics from arbitrary beam data. Earliest-light reconstruction starts from a stronger observation law. Searched: 29 December 2026. PRIOR and FINAL-SEARCH cover propagation, delay, timing, inverse geometry and optical analogues. No complete calibrated protocol located.
+- **Working notes:** [explorations/records-complexity-spacetime-synthesis/RESTART.md](explorations/records-complexity-spacetime-synthesis/RESTART.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?
