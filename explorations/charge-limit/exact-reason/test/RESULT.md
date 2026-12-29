@@ -78,3 +78,22 @@ It climbs towards 1.003092 as the grid is refined and is 0.000013 short at the f
 - Same equations and mostly the same code as the original, so a mistake in the equations themselves would not show up here.
 
 Scripts are in code/ and logs in logs/.
+
+---
+
+# Score against the prediction
+
+Added 29 December 2026, after the result above was saved and pushed (commit b8556d21). Nothing above this line has been changed.
+
+| | predicted | measured | verdict |
+|---|---|---|---|
+| peak q_c/q_W at Delta = 16 | 1.0032, give or take 0.0003 | 1.00309, error 0.000015 | **hit**, 0.0001 low, well inside the error |
+| refuted if | below 1.0029 or above 1.0035 | 1.00309 | not refuted |
+| strength at the peak | about 7.16, give or take 0.04 | 7.117, error 0.0005 | **just missed**, 0.003 outside the range |
+| peak at Delta = 10 | 1.0038 | 1.003806 | agrees |
+| peak at Delta = 12 | 1.0038 | 1.00368 | 0.0001 low (no error was given) |
+| peak turns over near Delta = 11, at about 1.0039 | | 1.0038 at 10, 1.0037 at 12, 1.0031 at 16 | the turnover is there. Its exact place was not mapped |
+
+- **The rival values listed in the prediction all fail at Delta = 16:** 1.0013 (old product rule), 1.0043 (straight-line trend), 1.0026 (heavy limit of zero) and 1.0040 (heavy limit of 0.11). Each is at least 0.0004 from the measured peak, about 30 times the numerical error.
+- **What this does not show.** The prediction's own error is 0.0003, partly from terms read off the data, so this does not measure the heavy limit of 0.0513 closely. It supports a value near it over 0 or 0.11, given the same kind of fit.
+- The tester used a different route from the one suggested: up from the onset at each Delta, not up in Delta at 1.01 q_W. The code was the same family, and the second code named in the prediction was not run.
