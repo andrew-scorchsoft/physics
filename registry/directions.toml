@@ -3155,7 +3155,7 @@ searched = "28 December 2026: explorations/dark-means-quantum/test/REPORT.md cov
 notes = "explorations/dark-means-quantum/counterexample/REPORT.md"
 
 [[direction]]
-id = "D211"
+id = "D212"
 title = "Which physical resources must independent learners keep replacing?"
 status = "active"
 question = "Can different update laws sustain reliable adaptation to fresh challenges with independent checks, under the same limits on preparation, faults, messages and reset?"
