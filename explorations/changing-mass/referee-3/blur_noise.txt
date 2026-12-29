@@ -1,0 +1,15 @@
+switch at T/2  rho=   1 T=  12 rms=4.737e-04 parts(smooth,mixed,graininess)=3.21e-04,3.00e-04,1.77e-04 signal=2.742e-03 insertion ratio=0.173 with source/receiver scatter=0.290
+switch at T/2  rho=   1 T=  16 rms=4.253e-04 parts(smooth,mixed,graininess)=2.76e-04,2.65e-04,1.85e-04 signal=8.698e-04 insertion ratio=0.489 with source/receiver scatter=0.544
+switch at T/2  rho=   1 T=  20 rms=3.869e-04 parts(smooth,mixed,graininess)=2.32e-04,2.44e-04,1.91e-04 signal=1.701e-03 insertion ratio=0.227 with source/receiver scatter=0.439
+switch at T/2  rho=   1 T=  28 rms=3.361e-04 parts(smooth,mixed,graininess)=1.73e-04,2.11e-04,1.96e-04 signal=1.076e-03 insertion ratio=0.312 with source/receiver scatter=0.791
+switch at T/2  rho=   1 T=  36 rms=3.023e-04 parts(smooth,mixed,graininess)=1.35e-04,1.84e-04,1.99e-04 signal=1.252e-03 insertion ratio=0.241 with source/receiver scatter=0.683
+switch at T/2  rho=   1 T=  50 rms=2.716e-04 parts(smooth,mixed,graininess)=9.71e-05,1.54e-04,2.01e-04 signal=9.167e-04 insertion ratio=0.296 with source/receiver scatter=0.333
+switch at T/2  rho=   1 T=  70 rms=2.519e-04 parts(smooth,mixed,graininess)=6.99e-05,1.32e-04,2.03e-04 signal=2.889e-04 insertion ratio=0.872 with source/receiver scatter=0.872
+switch at T/2  rho=   1 T= 100 rms=2.371e-04 parts(smooth,mixed,graininess)=4.92e-05,1.11e-04,2.04e-04 signal=1.776e-04 insertion ratio=1.335 with source/receiver scatter=1.335
+switch at T/2  rho=   4 T=  12 rms=2.194e-04 parts(smooth,mixed,graininess)=1.72e-04,1.22e-04,5.98e-05 signal=2.742e-03 insertion ratio=0.080 with source/receiver scatter=0.200
+switch at T/2  rho=   4 T=  16 rms=1.843e-04 parts(smooth,mixed,graininess)=1.38e-04,1.05e-04,6.08e-05 signal=8.698e-04 insertion ratio=0.212 with source/receiver scatter=0.290
+switch at T/2  rho=   4 T=  20 rms=1.596e-04 parts(smooth,mixed,graininess)=1.13e-04,9.44e-05,6.14e-05 signal=1.701e-03 insertion ratio=0.094 with source/receiver scatter=0.157
+switch at T/2  rho=   4 T=  28 rms=1.320e-04 parts(smooth,mixed,graininess)=8.42e-05,8.06e-05,6.20e-05 signal=1.076e-03 insertion ratio=0.123 with source/receiver scatter=0.253
+switch at T/2  rho=   4 T=  36 rms=1.151e-04 parts(smooth,mixed,graininess)=6.62e-05,7.07e-05,6.22e-05 signal=1.252e-03 insertion ratio=0.092 with source/receiver scatter=0.213
+switch at T/2  rho=   4 T=  50 rms=9.877e-05 parts(smooth,mixed,graininess)=4.79e-05,5.97e-05,6.24e-05 signal=9.167e-04 insertion ratio=0.108 with source/receiver scatter=0.147
+switch at T/2  rho=   4 T=  70 rms=8.743e-05 parts(smooth,mixed,graininess)=3.44e-05,5.06e-05,6.25e-05 signal=2.889e-04 insertion ratio=0.303 with source/receiver scatter=0.303
