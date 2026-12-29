@@ -4121,3 +4121,30 @@ status = "numerical"
 claim = "The P30 order decoder detected 1,018 of 1,024 targeted blocks with a step gate. All 336 prescribed and 36 withheld integrated ray values matched exactly."
 why = "An independent tester integrated the expanded wave with rational arithmetic, checked by quadrature and tested randomly relabelled orders. All six misses lacked a required event."
 weak = "Targeted occupancy and integral checks. The full random spacetime was not simulated. No physical data."
+
+[[result]]
+id = "R497"
+exploration = "explorations/histories-select-geometry/LOCAL.md"
+status = "proved"
+checked = "read"
+claim = "In a smooth four-dimensional vacuum every neighbourhood of one point where every metric derivative agrees with flat space can realise all 2^n past profiles on n spacelike sources for every n. For any fixed analytic strongly causal spacetime in that dimension the local maximal count grows as n^4."
+why = "Accumulate complete subset tables in shrinking null bands. Use definability of the analytic inverse exponential and the known four-parameter trace bound for the contrast. Tetrahedral sources give the matching power. A separate reader checked both limits."
+weak = "Zero uniform margin. The analytic constant depends on the metric and neighbourhood. This compares existence, not typicality."
+
+[[result]]
+id = "R498"
+exploration = "explorations/histories-select-geometry/BALLS.md"
+status = "proved"
+checked = "read"
+claim = "Upper bounds on curvature and any fixed finite list of its derivative norms do not bound the VC dimension of fixed-radius balls in dimension four. One smooth metric on a compact torus arbitrarily close to flat works simultaneously at every radius up to a prescribed cutoff. One complete example on Euclidean space works at every positive radius."
+why = "Two solvers independently used Lenz circles. The blind solver’s angular extension separates countably many pairs for all radii. Increasing lengths makes any detour at the old distance impossible. Shifting each centre makes both inequalities strict. Two further readers checked the construction."
+weak = "The distance gaps may be arbitrarily small. No uniform claim about classification under fixed noise, positive margins or a particular data distribution."
+
+[[result]]
+id = "R499"
+exploration = "explorations/histories-select-geometry/BALL-BLIND.md"
+status = "proved"
+checked = "read"
+claim = "In three dimensions even arbitrarily small bounds on curvature and its first covariant derivative permit unbounded unit-ball VC dimension across metrics on a fixed torus, and infinite dimension on one complete noncompact example."
+why = "An independent solver built close-to-equidistant chords with fourth-order excess. A small discount in disjoint tubes beats that excess while paths short enough to matter cannot reach the wrong tube. A separate reader checked the estimates."
+weak = "In the compact three-dimensional construction the metric can depend on the requested size. Only derivatives through the first curvature derivative are controlled."
