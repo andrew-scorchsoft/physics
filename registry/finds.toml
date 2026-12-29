@@ -3476,6 +3476,60 @@ why = "A direct consequence of known results on quantum combs, phrased for recor
 result = "R454"
 why = "A short step from Debarba, Huber and Friis. Useful as bookkeeping only."
 
+[[find]]
+id = "N235"
+title = "Two incomplete records can recover spacetime volume without event coordinates"
+size = "useful"
+results = ["R455","R456","R457","R458"]
+use = "Causal-set reconstruction and survey researchers can ask when overlap corrects unknown spatial selection, how much shared failure can pass for a metric change and which interval counts a finite observer can trust."
+closest = "Braun extends dense chronological maps. Conditional capture–recapture, the coefficient of source dependence, partial graph overlaps, balancing weights and Madsen’s homogeneous counting bounds have direct precedents."
+ours = "We found no earlier example in the checked material of the matched-order criterion together with a root-density estimator using only comparison rows, or one fitted positive measure controlling every matched-tip interval under these retention assumptions."
+search = "full"
+searched = "28 December 2026. Five source notes including PRIOR-FINAL in explorations/shared-geometry. Separate searches and a final comparison, including recent preprints and citations. Several texts and deposits inaccessible."
+paper = "F09"
+paper_note = "F09 contains the identification argument and the next simultaneous construction. The packing-only and matched-tip estimates remain in the supporting notes. No specialist review."
+notes = "explorations/shared-geometry/README.md"
+
+[[skip]]
+result = "R459"
+why = "A control from established higher-curvature gravity and small-diamond geometry. No new dynamical principle."
+
+[[skip]]
+result = "R460"
+why = "Finite controls for N235 and the F08 circuit. They test implementation and scope."
+
+[[find]]
+id = "N236"
+title = "Two incomplete orders can meet a curvature theorem’s count tests even at unseen tips"
+size = "useful"
+results = ["R464","R465"]
+use = "Causal-set researchers can supply a single induced order of distinct events to a count-based reconstruction in the stated geometry."
+closest = "Madsen supplies the deterministic curvature theorem and homogeneous counts. Local capture–recapture and Chapman corrections have established precedents."
+ours = "We found no earlier example of the uniform construction across the null rim from the two censored orders, or the resulting subset with the required count bounds."
+search = "full"
+searched = "28 December 2026. SEARCH-ORDER, SEARCH-CURVATURE and PRIOR-FINAL under shared-geometry/calibration, including citation searches, preprints, GitHub and Zenodo. Some recent texts inaccessible."
+paper = "F09"
+paper_note = "The passive measure and its reduction to unit counts are the central methods result. No independent specialist review."
+notes = "explorations/shared-geometry/calibration/WINDOWS.md"
+
+[[find]]
+id = "N237"
+title = "How many repeat readings calibrate one volume, all volumes or the worst shared loss?"
+size = "useful"
+results = ["R466","R467"]
+use = "A detector group can distinguish measuring an integral from certifying its largest local failure or recovering every interval at counting precision."
+closest = "Lee, Doucet and Łatuszyński already use reciprocal acceptance. Nacu and Peres supply exponential tails. Geometric resampling, median elimination and the cost scale for many noisy decisions are known."
+ours = "We found no earlier example combining the matching replay budgets with a smooth clock-preserving family having identical passive histories and no map of missed ports."
+search = "full"
+searched = "28 December 2026. See SEARCH-GATE, REVIEW-GATE and PRIOR-FINAL under shared-geometry/calibration. Recent deposit coverage is incomplete."
+paper = "F09"
+paper_note = "The active half of the same observation problem. Sharpness concerns volume accuracy. GATE and BLIND-REPLAY contain supplementary proofs."
+notes = "explorations/shared-geometry/calibration/REPLAY.md"
+
+[[skip]]
+result = "R468"
+why = "Frozen simulation of the selection correction with known synthetic profiles. No field equation is being tested."
+
 [[skip]]
 result = "R462"
 why = "The input nearly contains the answer. Useful as a warning about what 'the same average' means."
@@ -3552,7 +3606,7 @@ result = "R484"
 why = "A limit on our own rule in N238. The paper states it next to the rule."
 
 [[find]]
-id = "N243"
+id = "N245"
 title = "One working recorder can have many quantum neighbourhoods"
 size = "useful"
 results = ["R485", "R486", "R487"]
@@ -3569,7 +3623,7 @@ notes = "explorations/records-select-locality/ECHO.md"
 id = "N244"
 title = "Influence can be stable even when one site lacks a phase reference"
 size = "small"
-results = ["R502"]
+results = ["R505"]
 use = "People measuring quantum influence by the largest commutator can put an absolute error bar on a comparison between subsystem choices, even with arbitrarily many weak couplings."
 closest = "Ormrod et al. 2605.07090 §9 propose a commutator measure. Rouzé and Stilck França 2107.03333 control Lipschitz growth with fixed factors. Ozawa 1211.2712 and Gerhold and Shalit 2406.05864 compress shifts."
 ours = "We found no earlier example of this linear comparison with one uncontrolled phase reference. A propagated second commutator bounds the error of the symmetric average. The other two compression errors enter as a product, so the estimate needs no count of sites."
