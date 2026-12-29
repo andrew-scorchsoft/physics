@@ -303,6 +303,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N281](#n281) | Three clocks distinguish a reversed pulse from its curvature tail | 🔗 Conditional | 🔎 Full search | In [G45](PAPERS.md#g45) |
 | [N282](#n282) | How much contamination lets local wave power imitate inverse-radius clock differences? | ✅ Proved | 🔎 Full search | Too small for a paper |
 | [N283](#n283) | How could a settling medium still drag a small gyroscope Einstein's way? | 🔢 Numerical | 🔍 Light search | Too small for a paper |
+| [N284](#n284) | How much can two observers learn about a hidden influence if their records are locked? | ✅ Proved | 🔎 Full search | Too small for a paper |
+| [N285](#n285) | Can phone calls alone expose a hidden influence and leave the records readable? | ✅ Proved | 🔎 Full search | Too small for a paper |
 
 ## Papers worth writing next
 
@@ -4049,6 +4051,34 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R644](RESULTS.md#r644)
 - **Working notes:** [explorations/same-mass-clocks/BREAK.md](explorations/same-mass-clocks/BREAK.md)
 
+<a id="n284"></a>
+### N284 · How much can two observers learn about a hidden influence if their records are locked?
+
+✅ Proved · 🔎 Full search · Too small for a paper
+
+- **Who could use it:** People who study what separated parties can find by local operations and messages without spoiling records, or who design audits for quantum memories.
+- **Closest earlier work:** Vaseghi, Zenodo 24217280, Theorem 1, and Mordarski and Akhalwaya, 2612.39952, Theorem 4, cover two alternatives. Lim, Hhan and Kwon, 2308.16032, Theorem 1, bounds guessing times state fidelity.
+- **What we add:** A bound that holds for any number of alternatives and any influence on the signal, asking only that two address labels survive. We found no earlier example.
+- **What we searched:** 29 December 2026. FINAL-SEARCH.md lists arXiv, Zenodo, GitHub and web searches on non-destructive local discrimination, data hiding, coherence distillation, erasers and quantum Darwinism. Zenodo 25174983 could not be opened.
+- **Weak point:** The keepers cannot read their own shifted records. Labels, shifts, seal time and the absence of shared entanglement are supplied. The two-address case is a corollary of known trade-offs. It gives no causal order.
+- **Paper:** A short lemma with standard tools. Worth folding into a paper if D261 shows that a real medium locks its records.
+- **The full record:** [R645](RESULTS.md#r645)
+- **Working notes:** [explorations/shared-past/THEOREM.md](explorations/shared-past/THEOREM.md)
+
+<a id="n285"></a>
+### N285 · Can phone calls alone expose a hidden influence and leave the records readable?
+
+✅ Proved · 🔎 Full search · Too small for a paper
+
+- **Who could use it:** Specialists in what local operations and messages can do compared with joint quantum operations.
+- **Closest earlier work:** Lim, Hhan and Kwon, 2308.16032, and Das and others, 2610.10143, on local tests that must return the state. Neither asks only for the labels.
+- **What we add:** Explicit protocols with a gap of Mδ at small error and a perfect gap at error of order one over the square root of M. We found no earlier example.
+- **What we searched:** 29 December 2026. PRIOR.md and FINAL-SEARCH.md, same subject. The protocols were found after the first search, and the final search covered the same question.
+- **Weak point:** Labels are chosen without knowing the public coins, and influence runs are not shifted. In the second protocol the non-testing records are copies. The proofs have had no separate referee.
+- **Paper:** The best possible rate is unknown. D262 asks for it.
+- **The full record:** [R646](RESULTS.md#r646)
+- **Working notes:** [explorations/shared-past/MESSAGES.md](explorations/shared-past/MESSAGES.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -4147,3 +4177,8 @@ Every result that still stands is either above or here.
 | [R641](RESULTS.md#r641) | Textbook ingredients put together. No priority claimed. |
 | [R642](RESULTS.md#r642) | A numerical check of the known charge rule for broken scale symmetry. |
 | [R643](RESULTS.md#r643) | The sum rule is Reisenegger's from 1994 and the link to inertia is in Chan and others 2014. |
+| [R647](RESULTS.md#r647) | Two-path product trade-off with published relatives. Kept as a control. |
+| [R648](RESULTS.md#r648) | Complementarity with R413 and a standard speed bound, applied to F20's contact. |
+| [R649](RESULTS.md#r649) | The functional is Regula and others'. The evaluations are elementary. |
+| [R650](RESULTS.md#r650) | Elementary bounds and a hidden recorder. Useful as a limit on what we may claim. |
+| [R651](RESULTS.md#r651) | A limit on the lemma with no separate referee. Its main use is as a warning. |

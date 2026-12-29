@@ -661,6 +661,15 @@ None of this says whether a result matters, or whether specialists already know 
 | [R642](#r642) | In a flat-space model where scale symmetry supplies the field, four self-bound clouds of equal total energy, with internal frequencies differing by 12%, had the same static charge to one part in 10¹². A control with its own mass scale was 22% lower. | 🔢 Numerical | ⚪ No separate check | [notes](explorations/same-mass-clocks/POLE.md) |
 | [R643](#r643) | For a slow, non-rotating spherical body the static tidal response is its moment of inertia times the average of one over its squared quadrupole frequencies. So some mode that carries the tide has squared frequency at most 3GI/(k₂R⁵). Doubling every inner frequency at fixed mass and density cuts the tidal change in nearby clock rates to a quarter. | ✅ Proved | 👥 Found twice | [notes](explorations/same-mass-clocks/TIDE.md) |
 | [R644](#r644) | A stable, local, isotropic medium with a 1/r field can drag a small gyroscope Einstein's way near a large body. The large body flips the medium inside itself in the true ground state, and the small one can't. | 🔢 Numerical | ⚪ No separate check | [notes](explorations/same-mass-clocks/BREAK.md) |
+| [R645](#r645) | Let a sender act on a signal whose address two separate rows record, and shift each row by its own secret uniform amount on every run. Any comparison by local operations and messages finds a gap of at most D_rec + 4δ(1−δ), where D_rec is the difference left once the address is recorded and δ is each row's audit error. It holds for any number of addresses and is matched for a balanced sign on an even flat packet. | ✅ Proved | 👀 Read only | [notes](explorations/shared-past/THEOREM.md) |
+| [R646](#r646) | With readable labels and two original records, messages alone reach gap G = Mδ for δ ≤ 4/(M(M+2)), where δ is the worst error over independent latch settings. They reach G = 1 at an error of order M^(-1/2), about 0.77/√M for two holders. | ✅ Proved | ⚪ No separate check | [notes](explorations/shared-past/MESSAGES.md) |
+| [R647](#r647) | At two addresses, n original records and messages only, the largest gap at audit error δ is the concave envelope of (2√(δ(1−δ)))ⁿ. That is 4δ(1−δ) for two records and 2.598δ up to δ = 1/4 for three. | ✅ Proved | ✍️ Worked out again | [notes](explorations/shared-past/TRADEOFF-BLIND.md) |
+| [R648](#r648) | F20's write contact makes the influence a joint property. A group holding the signal but missing a set of rows sees a gap equal to the product of the missing rows' overlaps. One contact with a probe reads the whole gap at action ½ arcsin G, which is the least possible for a probe that starts independent, and it attains R413's address cost. | ✅ Proved | ✍️ Worked out again | [notes](explorations/shared-past/DEVICE.md) |
+| [R649](#r649) | With leaked phase keys, the best miss in F20's hidden packet game is a one-shot coherence quantity of Regula and others for each value of the leak. For independent signs copied with flip rate p it is e+(1−e)(cos²α+(1−2p)²sin²α). Trace distance to an independent leak only bounds the effect: equal distances give gains of 0.0001 and 0.49. | ✅ Proved | ⚪ No separate check | [notes](explorations/shared-past/LEAKAGE.md) |
+| [R650](#r650) | Pooling two receivers can raise the visible influence by at most the distance of their joint state from a product, summed over the two settings. Hiding one full bit from every n−1 of n holders needs at least one bit of correlation. Two machines with the same routing can show opposite one-way signalling for sign settings, depending on where one unheld record sits. | ✅ Proved | ✍️ Worked out again | [notes](explorations/shared-past/ORDER.md) |
+| [R651](#r651) | With public labels and a transcript that hides the address, the message-only gap is at most D_rec + 4δ for flat packets, but no bound linear in δ holds for uneven ones. A packet with half its weight on one slot and N light slots gives a ratio near 0.4√N. | ✅ Proved | ⚪ No separate check | [notes](explorations/shared-past/STABILITY.md) |
+| [R652](#r652) | Two independent original records, audited in the worst case over latch settings, limit every message-only test to 4δ(1−δ) at any number of slots. | ❌ False |  | [notes](explorations/shared-past/MESSAGES.md) |
+| [R653](#r653) | Observers who can read independent, lasting and checkable records of an event must fail to find, or must agree about, every influence that existed by the same deadline. | ❌ False |  | [notes](explorations/shared-past/README.md) |
 
 ## Details
 
@@ -7197,3 +7206,91 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
 - **Weak point:** One 48³ lattice model with a chosen potential. Like pairs still show the wrong sign, so three bodies can't all look like Einstein's. No orbit has been fitted.
 - **Source:** [notes](explorations/same-mass-clocks/BREAK.md)
+
+<a id="r645"></a>
+### R645 · ✅ Proved
+
+**Let a sender act on a signal whose address two separate rows record, and shift each row by its own secret uniform amount on every run. Any comparison by local operations and messages finds a gap of at most D_rec + 4δ(1−δ), where D_rec is the difference left once the address is recorded and δ is each row's audit error. It holds for any number of addresses and is matched for a balanced sign on an even flat packet.**
+
+- **Why:** Compare each branch with its correctly labelled part. Independent shifts make wrong readings on the two rows line up only by chance, so two applications of Cauchy–Schwarz remove the number of addresses. A hostile referee found no error and separate PPT bounds agree at four and six addresses.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The keepers cannot read their own shifted records. Labels, shifts, seal time and the absence of shared entanglement are supplied. The two-address case is a corollary of known trade-offs. It gives no causal order.
+- **Used in:** [D261](DIRECTIONS.md#d261), [D262](DIRECTIONS.md#d262)
+- **Source:** [notes](explorations/shared-past/THEOREM.md)
+
+<a id="r646"></a>
+### R646 · ✅ Proved
+
+**With readable labels and two original records, messages alone reach gap G = Mδ for δ ≤ 4/(M(M+2)), where δ is the worst error over independent latch settings. They reach G = 1 at an error of order M^(-1/2), about 0.77/√M for two holders.**
+
+- **Why:** Compare random pairs or blocks first, tilt the odds without damage, and erase only after both holders agree. Exact simulation of every branch to eight slots. The separate P58 tester rebuilt the first protocol.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** Labels are chosen without knowing the public coins, and influence runs are not shifted. In the second protocol the non-testing records are copies. The proofs have had no separate referee.
+- **Used in:** [D261](DIRECTIONS.md#d261), [D262](DIRECTIONS.md#d262)
+- **Source:** [notes](explorations/shared-past/MESSAGES.md)
+
+<a id="r647"></a>
+### R647 · ✅ Proved
+
+**At two addresses, n original records and messages only, the largest gap at audit error δ is the concave envelope of (2√(δ(1−δ)))ⁿ. That is 4δ(1−δ) for two records and 2.598δ up to δ = 1/4 for three.**
+
+- **Why:** Each record contributes one conjugate-reading factor and independent labels make the branch weights factorise. The P57 tester proved it separately by a label average.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The two-path product has published relatives in Vaseghi and in Mordarski and Akhalwaya. It covers shared randomness but not entanglement.
+- **Source:** [notes](explorations/shared-past/TRADEOFF-BLIND.md)
+
+<a id="r648"></a>
+### R648 · ✅ Proved
+
+**F20's write contact makes the influence a joint property. A group holding the signal but missing a set of rows sees a gap equal to the product of the missing rows' overlaps. One contact with a probe reads the whole gap at action ½ arcsin G, which is the least possible for a probe that starts independent, and it attains R413's address cost.**
+
+- **Why:** The rows factorise given the slot. A speed bound on the probe gives the floor. Exact simulation of the Hamiltonian and a separate build by the P57 tester.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The probe couples to a many-body projector and its price is an operator norm. The address cost is not new: it relabels R413.
+- **Source:** [notes](explorations/shared-past/DEVICE.md)
+
+<a id="r649"></a>
+### R649 · ✅ Proved
+
+**With leaked phase keys, the best miss in F20's hidden packet game is a one-shot coherence quantity of Regula and others for each value of the leak. For independent signs copied with flip rate p it is e+(1−e)(cos²α+(1−2p)²sin²α). Trace distance to an independent leak only bounds the effect: equal distances give gains of 0.0001 and 0.49.**
+
+- **Why:** Write the calibrated miss as a capped-diagonal optimisation and evaluate it for noisy, parity and flagged leaks. Two shares that are each independent of the key change the value only when joined.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** The functional is known. Quantum leaks, unequal contact limits and clock leaks have no closed form here.
+- **Source:** [notes](explorations/shared-past/LEAKAGE.md)
+
+<a id="r650"></a>
+### R650 · ✅ Proved
+
+**Pooling two receivers can raise the visible influence by at most the distance of their joint state from a product, summed over the two settings. Hiding one full bit from every n−1 of n holders needs at least one bit of correlation. Two machines with the same routing can show opposite one-way signalling for sign settings, depending on where one unheld record sits.**
+
+- **Why:** Triangle inequality, an entropy identity and parity shares that attain it. Finite Hamiltonian models with two or four slots, recomputed by a referee.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The pooling bounds are elementary. Both machines carry influence both ways, so this is a difference in detection and not in causal order. The definite order of events is an input.
+- **Source:** [notes](explorations/shared-past/ORDER.md)
+
+<a id="r651"></a>
+### R651 · ✅ Proved
+
+**With public labels and a transcript that hides the address, the message-only gap is at most D_rec + 4δ for flat packets, but no bound linear in δ holds for uneven ones. A packet with half its weight on one slot and N light slots gives a ratio near 0.4√N.**
+
+- **Why:** Bound the common wrong readings of the two rows by amplitude ratios. An explicit message protocol gives the counterexample.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** Hiding the address must include all shared secret randomness. No separate referee.
+- **Source:** [notes](explorations/shared-past/STABILITY.md)
+
+<a id="r652"></a>
+### R652 · ❌ False
+
+**Two independent original records, audited in the worst case over latch settings, limit every message-only test to 4δ(1−δ) at any number of slots.**
+
+- **Why:** This was part 6 of P57. An explicit protocol reaches 0.200 at four slots and δ = 0.05, against 0.19, when influence runs are not shifted.
+- **Source:** [notes](explorations/shared-past/MESSAGES.md)
+
+<a id="r653"></a>
+### R653 · ❌ False
+
+**Observers who can read independent, lasting and checkable records of an event must fail to find, or must agree about, every influence that existed by the same deadline.**
+
+- **Why:** Every incomplete group sees nothing and agrees, while the signal and all rows together carry the full influence. Messages find it at a record cost that vanishes as the number of alternatives grows.
+- **Source:** [notes](explorations/shared-past/README.md)

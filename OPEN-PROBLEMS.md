@@ -241,15 +241,15 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D225 · Does one-bit recovery survive a deadline for processing the evidence?](DIRECTIONS.md#d225) 🌱 Ours | Not linked to one yet |
 | [D226 · Can four return labels attain an exact intermediate archive trade-off?](DIRECTIONS.md#d226) 🌱 Ours | Not linked to one yet |
 | [D239 · Can a local controller build the long branches it can exploit?](DIRECTIONS.md#d239) 🌱 Ours | Not linked to one yet |
-| [D240 · Can the transport hardware enforce an asymmetric choice of controls?](DIRECTIONS.md#d240) 🌱 Ours | Not linked to one yet |
 | [D250 · What is the scan length near both spectral thresholds with bounded energy?](DIRECTIONS.md#d250) 🌱 Ours | Not linked to one yet |
 | [D251 · Can one short unsigned aperture test exclude the planar rival?](DIRECTIONS.md#d251) 🌱 Ours | Not linked to one yet |
 | [D253 · How much does a nearly perfect fixed comparison cost?](DIRECTIONS.md#d253) 🌱 Ours | Not linked to one yet |
-| [D254 · When does leakage from a recorder restore a dark packet?](DIRECTIONS.md#d254) 🌱 Ours | Not linked to one yet |
 | [D255 · Can a finite release excite a resolved, extended bound line before it dephases?](DIRECTIONS.md#d255) 🌱 Ours | Not linked to one yet |
 | [D256 · How late must Kaneko’s signed tube recover at a fixed noise level?](DIRECTIONS.md#d256) 🌱 Ours | Not linked to one yet |
 | [D258 · Can a clock network distinguish a spherical pulse from motion of its supports?](DIRECTIONS.md#d258) 🌱 Ours | Not linked to one yet |
 | [D260 · Do lattice models with emergent gravitons drag frames Einstein's way?](DIRECTIONS.md#d260) 🌱 Ours | Not linked to one yet |
+| [D261 · Does lacking a common clock lock observers' records?](DIRECTIONS.md#d261) 🌱 Ours | Not linked to one yet |
+| [D262 · What does a perfect message-only test cost two readable records?](DIRECTIONS.md#d262) 🌱 Ours | Not linked to one yet |
 
 ## By area
 
