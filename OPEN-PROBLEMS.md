@@ -250,6 +250,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D260 · Do lattice models with emergent gravitons drag frames Einstein's way?](DIRECTIONS.md#d260) 🌱 Ours | Not linked to one yet |
 | [D261 · Does lacking a common clock lock observers' records?](DIRECTIONS.md#d261) 🌱 Ours | Not linked to one yet |
 | [D262 · What does a perfect message-only test cost two readable records?](DIRECTIONS.md#d262) 🌱 Ours | Not linked to one yet |
+| [D263 · Which routes from matter's own dynamics to gravity survive a first hard test?](DIRECTIONS.md#d263) 🌱 Ours | Not linked to one yet |
 
 ## By area
 
