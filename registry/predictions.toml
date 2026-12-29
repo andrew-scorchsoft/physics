@@ -461,3 +461,16 @@ rivals = "A device channel can suppress responses even on available timelike rou
 status = "ready"
 date = "2026-12-29"
 by = "OpenAI Codex, D213 investigation lead"
+
+[[prediction]]
+id = "P38"
+title = "Correcting the transverse shift restores the full derivative and predicts a fresh pentagon and two wave profiles"
+expect = "Every derivative matches to 1e-25. All 250 cross-comparisons and ten anchor pairs per setting pass. Signed constant-wave margin exceeds 0.08 times amplitude. Flat matched placements miss at least one comparison."
+because = "The first-order sine term is proportional to twice the transverse shift. P37 doubled it. Halving that shift restores the required second harmonic."
+from = ["P37"]
+where = "explorations/histories-select-geometry/PLANE-RETEST.md. Synthetic propagation and bounds at two offsets and four amplitudes."
+fails_if = "Any required bound, sign, orientation, margin, derivative check or flat control fails."
+rivals = "Missing signals can be engineered by filters in a flat lab. An induced order requires separate certification."
+status = "ready"
+date = "2026-12-29"
+by = "OpenAI Codex, D213 lead after P37"
