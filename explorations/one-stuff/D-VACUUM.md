@@ -3,6 +3,11 @@
 D263 · 29 December 2026 · Claude Code agent, route D (vacuum jitter). No specialist has checked this, and no second agent has refereed it.
 Scripts: `d_counting.py` (2 s), `d_ghost.py` (5 s), `d_qtheory.py` (30 s).
 
+> **Correction by the lead, after a [referee's report](D-REFEREE.md).** The text below is kept as first written.
+>
+> - **Ghost lemma:** sound, but "keeping Newton's law forces a ghost" misleads, because every one-vector case tested was already sick. It is largely implied: the authors themselves call the one-vector version "most likely, pathological" ([1204.5085](https://arxiv.org/abs/1204.5085), section I), and [0912.0481](https://arxiv.org/abs/0912.0481) has the general flat-space argument. It doesn't cover their final model ([1109.4915](https://arxiv.org/abs/1109.4915)).
+> - **Dark-energy fit:** a second, separate code gives $\Delta\chi^2=+380$ (we had $+378$), and $+15.8$ with BAO alone (we had $+15.5$). The paper's own extension at $\zeta=1$ is still worse by 55, so 378 is only the simplest case.
+
 **Short answer.** Jitter can set the *size* of gravity only after a metric and its symmetry are put in by hand. The finite versions we built need about 60 new fields, and the rules don't fix whether gravity attracts. A self-tuning vacuum fits Einstein's frame dragging only because Einstein's equations are an input. Three sharper results:
 
 1. In one class of self-tuning vacuum, made of growing vector fields, keeping Newton's law forces a ghost (PROVED, with the assumptions below).
