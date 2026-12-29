@@ -56,6 +56,8 @@ An absolute form needs no Newton's constant: **tensor waves couple at least as s
 
 So $\mu=G_{gw}/G_N=1+\gamma_0$, though light bending is Einstein's. The bound uses the **local** $\mu$, and holds as an equality. For $c_T\ne c$, the formula of Jiménez, Piazza and Velten (arXiv:1507.05047, eq. 4) becomes $P=\mu/c_T^3$.
 
+> **Correction by the lead, after a [full search](X-SEARCH.md).** The use below has little value. The double pulsar already limits $G_{gw}/G_N$ to about $10^{-4}$, some 35 times tighter ([2211.10736](https://arxiv.org/abs/2211.10736)). LARES 2 adds only a check that doesn't assume scalar waves are negligible. The formula itself is implied by published equations. A [2026 paper](https://arxiv.org/abs/2607.09098) also finds that a body's uneven shape isn't screened in these theories, so Earth's gravity harmonics may be the better test. **Parked.**
+
 **A use.** Anson and Babichev absorb the constant into the star's angular momentum and conclude that solar-system dragging adds no constraint. But Earth's angular momentum is known independently. LARES 2 then gives
 
 $$\gamma_0=0.001\pm0.0022,\qquad -0.0035<\gamma_0<0.0055\ (2\sigma).$$
