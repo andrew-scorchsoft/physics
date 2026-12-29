@@ -1,3 +1,0 @@
-{'method': 'plain', 'alpha': '0.006,0.009', 'step': 0.02, 'distances': 'bracket', 'walkers': 1000, 'draws': 1000000}
-LCDM DESI: best chi2 10.32 at Omega_m 0.298
-LCDM DESI+angle: best chi2 10.38 at Omega_m 0.296

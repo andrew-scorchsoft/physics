@@ -100,19 +100,23 @@ I simulated Model 1 (equations 2.1 to 2.4 of 2307.13743) and compared it with th
 
 | Data | Best log evidence against standard cosmology | Odds |
 |---|---|---|
-| DESI only | about -7 to -9 | roughly 1,000 to 10,000 to 1 against |
-| DESI plus the angle | about -9 to -12 | roughly 10,000 to 100,000 to 1 against |
+| DESI only | -7.2 to -10.2 | roughly 1,000 to 30,000 to 1 against |
+| DESI plus the angle | -9.2 to -12.7 | roughly 10,000 to 300,000 to 1 against |
 
-These are for the best fluctuation strengths tried (0.006 to 0.009). At 0.004 it's worse: -11 and -17. Histories that make the expansion rate imaginary are dropped or counted as failures, and the ranges cover both.
+These are for the best fluctuation strengths tried (0.006 to 0.009). At 0.004 it's worse: about -11 and -17. Histories that make the expansion rate imaginary are dropped or counted as failures, and the ranges cover both.
 
-- **Two methods.** Tempered sampling over the random numbers gave -8 to -9 for DESI alone. A million plain draws gave -9. With the angle, plain draws gave about -15, but only one or two histories carried the weight, so I trust the first method there.
+- **Two methods.** The table is from tempered sampling over the random numbers. For DESI alone, a million plain draws gave -8.4 to -9.1 for surviving histories, or -9.1 to -10.6 if crashes count as failures. That's up to 1.9 lower than tempering at the same settings, and only 2 to 7 histories carried the weight. With the angle, plain draws gave about -15 to -17, with one to three histories carrying the weight. So the second method supports the sign and rough size for DESI alone, and **doesn't confirm the number with the angle**.
 - **Step size.** Halving the time step moved the answers by about 1.
-- **Sanity check.** Standard cosmology gave a matter fraction of 0.300 and chi-squared 11.2 (9.6 with the finer step).
+- **Sanity check.** My first way of reading distances off the time grid gave chi-squared 11.2 for standard cosmology, or 9.6 with a finer step. That drift was an interpolation error. A cleaner version (`--distances bracket`) gives 10.32 at both steps, with a matter fraction of 0.298. Direct integration gives 10.28. It moves the evidence by less than about 1.
 - **What this doesn't say.** Good histories exist, with chi-squared below 4. They're just very rare. It tests Model 1, not causal sets or Sorkin's estimate. I used no supernovae.
 
 It confirms with cleaner statistics what the model's authors and Barrow had already found. It's a short, useful negative note, not gold.
 
-The scripts were temporary (`ep.py`, `smc.py`, `marolf.py`) and aren't in the repo. The equations, data and settings above are enough to rebuild them. NUMERICAL, one agent, not refereed.
+**Rerun it.** [everpresent.py](everpresent.py) has the commands at the top, with [its output](everpresent.out) and [the data's source](data/SOURCE.md). [marolf_check.py](marolf_check.py) covers Route A, with [its output](marolf_check.out). These are tidied copies of the original scripts. With the original settings they give the same numbers as the first run.
+
+**Corrected after the first version.** I'd quoted -7 to -9 and -9 to -12. Those ranges were too narrow: one of my own first runs gave -9.6, and the cleaner distances reach -10.2 and -12.7. I'd also quoted the plain-draw result as -9 without saying it left out crashed histories.
+
+NUMERICAL, one agent, not refereed.
 
 ## 4. Ranking
 
