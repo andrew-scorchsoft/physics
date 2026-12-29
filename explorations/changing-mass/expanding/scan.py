@@ -13,7 +13,7 @@ cases=[("de Sitter, one mass 20, H tau about 2",1,0,1.86,20,20,99),("de Sitter, 
        ("de Sitter, 2 to 20 at t=1",1,0,1.86,2,20,1.),
        ("radiation t=0.1 to 2.1, one mass 20",2,.1,1.96,20,20,99),("radiation, 14.14 to 20 at t=1",2,.1,1.96,14.1421,20,1.),("radiation, 2 to 20 at t=1",2,.1,1.96,2,20,1.)]
 print("Error of the average, and scatter from web to web, both divided by the rms size of the true wave")
-for nm,geo,t1,t20,m1,m2,ts in cases:
+for nm,geo,t1,t20,m1,m2,ts in cases[int(sys.argv[2]) if len(sys.argv)>2 else 0:]:
     print(nm); print("   N/web  "+"".join("%-34s"%n for n in names))
     for rho,webs in((400,1500),(4000,400),(40000,60)):
         R=[run(geo,t1,t20+i*.04,m1,m2,ts,rho,webs,i+1) for i in range(8)]

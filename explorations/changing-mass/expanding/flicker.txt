@@ -1,0 +1,6 @@
+m=3 tau=4 density 20: web rms 0.19216   flicker rms 0.1946 +- 0.0035 (grid 100)
+m=3 tau=4 density 20: web rms 0.19216   flicker rms 0.1954 +- 0.0029 (grid 200)
+m=3 tau=4 density 100: web rms 0.06408   flicker rms 0.0610 +- 0.0007 (grid 100)
+m=3 tau=4 density 100: web rms 0.06408   flicker rms 0.0620 +- 0.0007 (grid 200)
+m=3 tau=8 density 20: web rms 0.32879   flicker rms 0.3037 +- 0.0054 (grid 100)
+m=3 tau=8 density 20: web rms 0.32879   flicker rms 0.3335 +- 0.0052 (grid 200)
