@@ -1,0 +1,60 @@
+\newpage
+\section{A mean energy restores an obstruction}
+
+The growing energy in Section 6 suggests a further calibration. Measure the mean excitation energy of $f$ at the left endpoint. For fixed $\eta>a$ and $0<w<a$ this suffices, even without an upper bound on the rest of the spectrum.
+
+\lead{Theorem 3}Let $A$ now be any fixed bounded nonnegative control with orthonormal eigenvectors $f_1=e,\ldots,f_d$ of slopes $\alpha_1=1,\alpha_2,\ldots,\alpha_d>a$ (each above $a$). On their orthogonal complement assume $A\le(a-\gamma)I$ for fixed $\gamma>0$. Require
+$\|H_1^{1/2} f_j\|^2\le B$ for $j>1$, $B\ge1$. Keep the original calibration on $e$. At fixed $0<w<a$, for $0<\epsilon\le1$,
+\[
+ L\lesssim\min\{1,(B^{d-1}\epsilon)^{1/(2d+1)}\}.
+\]
+With at least $d+1$ untuned orthogonal modes the order is attained for sufficiently large $B$, even under $0<H_x\le BI$ throughout. Constants may depend on the scan, slopes, gap and threshold. For the original two controls with a free bath the optimal length is of order $\min(1,(B\epsilon)^{1/5})$.
+
+\lead{Proof}Assume $L\ge100(d+1)\epsilon$, otherwise the upper estimate holds already. Pack the $n$ success points as in Section 4. Let $t_{ji}=\langle f_j,v_i\rangle$ so $t_{1i}=1$. For lists with $\|c\|_n^2=n^{-1}\sum |c_i|^2$ put
+\[
+ Vc=n^{-1}\sum c_i v_i,\quad Zc=n^{-1}\sum c_i z_i,\quad
+ (Tc)_j=n^{-1}\sum c_i t_{ji}.
+\]
+Let $Qc$ be the component of $Vc$ orthogonal to all $f_j$. The matrix $R_{il}=\langle v_i,(aI-A)v_l\rangle$ has norm $O(1)$ by the separated kernel calculation off the diagonal and bounded diagonal. The energy matrix equals
+\[
+ [v_i,v_l]=\langle v_i,Av_l\rangle+x_l R_{il}+\langle v_i,z_l\rangle.
+\]
+The last two matrices have norm $O(1)$. Averaging costs $O(1/n)=O(e_*)$ times $\|c\|_n^2$. Thus
+\[
+ \gamma\|Qc\|^2\le\sum_j(\alpha_j-a)|(Tc)_j|^2+O(e_*)\|c\|_n^2,\quad
+ [Vc,Vc]\lesssim\|Tc\|^2+e_*\|c\|_n^2 .
+\]
+Interpret brackets by the energy form on its domain. For each $j$,
+\[
+ (\alpha_j-a)n^{-1}\sum_i c_i x_i t_{ji}
+ =\alpha_j(Tc)_j-[f_j,Vc]+\langle f_j,Zc\rangle .
+\]
+By Cauchy the left functional is bounded by $C b_j\|(Tc,\sqrt{e_*}c)\|$ for $b_1=1$, $b_{j>1}=\sqrt B$, since $\epsilon\lesssim\sqrt{e_*}$. Extend by orthogonal projection from the image in the direct sum. Reading off its coefficients gives
+\[
+ xt_j=\sum_l D_{jl}t_l+r_j,\quad |D_{jl}|\lesssim b_j,\qquad
+ \|r_j\|_n\lesssim b_j\sqrt{e_*}.
+\]
+Here $x$ multiplies lists entrywise. This argument requires no conditioning assumption on the $t_j$.
+
+\newpage
+\section{From controlled directions to an attainable power}
+
+Starting from $t_1=1$ and multiplying repeatedly shows that $x^k$, $1\le k\le d$, lies within $O(B^{(k-1)/2}\sqrt{e_*})$ of the span of the $d$ lists. The first row has bounded coefficients. Each further step costs at most $C\sqrt B$ on the coefficients, and multiplies previous errors by at most $M$. The $d+1$ approximants to $1,x,\ldots,x^d$ are dependent. Hence a polynomial of coefficient norm one and degree at most $d$ has list norm at most $CB^{(d-1)/2}\sqrt{e_*}$.
+
+Conversely split the ordered points into $2d+1$ blocks of size $\lfloor n/(2d+1)\rfloor$, dropping the remainder. Pick a point of least polynomial modulus in each odd block. These values cost at most $C_d$ times the list norm. Their spacings are at least $c_d L$. Lagrange interpolation bounds the coefficient norm by $C_{d,M} L^{-d}$ times the list norm. Combining yields $L^{2d+1}\lesssim B^{d-1}\epsilon$.
+
+\lead{A matching device}Take untuned orthonormal vectors $n_1,\ldots,n_d,s$. On their joint span with the $f_j$, put $G=|A-aI|^{1/2}$, $J=\operatorname{sign}(A-aI)$,
+$p_i=(f_i+n_i)/\sqrt2$, $q_i=(f_i-n_i)/\sqrt2$, $p_{d+1}=s$. Thus $J$ interchanges $p_i,q_i$ and negates $s$. At scale $R_0\ge1$ set $b_1=2$, $b_{i>1}=R_0$, $c_1=\kappa$, $c_{i>1}=\kappa\sqrt{R_0}$. For small fixed $\kappa>0$ use
+\[
+ K=\sum_{i=1}^d[b_i q_i q_i^*+c_i(q_i p_{i+1}^*+p_{i+1}q_i^*)],
+ \qquad H_1=aI+GKG .
+\]
+The probe diagonal is $a+(1-a)b_1/2=1$. Completing squares gives $K\ge-\kappa^2 I$, hence $H_x\ge(a/2)I$ for small $\kappa$, and $\|H_x\|\le C R_0$. Take $R_0=B/C$ for large enough $B$. Unused directions can start at $aI$, increasing $C$ as needed.
+
+At $z=x-1>0$ the shifted pencil is $G(K+zJ)G$. Backward elimination gives
+\[
+ h_{d+1}=-z,\qquad h_i=-\frac{z^2}{b_i-c_i^2/h_{i+1}}<0,\qquad
+ |h_1|\le\frac{z^{2d+1}}{\kappa^{2d}R_0^{d-1}} .
+\]
+Indeed $|h_i|\le z^2|h_{i+1}|/c_i^2$. Put $y_{p_1}=1$, $y_{q_i}=h_i y_{p_i}/z$, $y_{p_{i+1}}=-c_i y_{q_i}/h_{i+1}$. These solve $(K+zJ)y=h_1p_1$. The last two components at each step are bounded by $z|y_{p_i}|/b_i$ and $z|y_{p_i}|/c_i$, respectively. Thus $y=p_1+O(z)$ uniformly. Normalising $G^{-1}y$ gives squared probe overlap $a$ at zero and residual at most $C'z^{2d+1}/B^{d-1}$. For $z\le c\min(1,(B^{d-1}\epsilon)^{1/(2d+1)})$ with small $c$, the overlap modulus is at least $(\sqrt a+\sqrt w)/2$ and the norm outside the band at most $(\sqrt a-\sqrt w)/2$ by the spectral theorem. This proves the lower bound. \hfill$\square$
+
