@@ -2,7 +2,7 @@
 
 29 December 2026 · OpenAI Codex · [D230](START.md)
 
-**FALSE claim.** Exact controlled dilation tests on a fixed code containing both species determine whether the species travel equally far per tick on the same calibrated network.
+**FALSE claim.** Exact controlled dilation tests at the sampled modular times on a fixed code containing both species determine whether the species travel equally far per tick on the same calibrated network.
 
 The counterexample below matters for attempts to read a causal geometry from modular dynamics. If the ports cannot vary the input along one spatial direction, they can miss a difference that a local receiver sees perfectly.
 
@@ -49,7 +49,7 @@ Fix \(C\subset E\) by \(0\le k\le K\), with both species. For every real \(a\) a
      = U(2^j a)\big|_C .
 \]
 
-Indeed \(2^jk\le 2^mK<N\), so the boosted mode has no wrap and the \(Y\) generator is zero. Linearity proves the identity for coherent inputs, also with an ancillary system. This convention uses negative modular time for expansion. At \(k=K,j=m,a=1\) the phase angle is \(\pi(1-1/N)\). A control initially in \(|+\rangle\) returns \(|-\rangle\) with probability \(\cos^2(\pi/(2N))\) in the \(X\)-basis measurement of the control. The endpoint signal is large. At \(j=0\) the largest angle per tick is only \(2\pi K/N\), so a fixed initial angle requires a translation time growing as \(2^m\).
+Indeed \(2^jk\le 2^mK<N\), so the boosted mode has no wrap and the \(Y\) generator is zero. Linearity proves the identity for coherent inputs, also with an ancillary system. The vector first experiences positive modular time. Conjugation of the operator by the inverse uses negative modular time for expansion. At \(k=K,j=m,a=1\) the phase angle is \(\pi(1-1/N)\). Comparing the conjugated translation with the identity, a control initially in \(|+\rangle\) returns \(|-\rangle\) with probability \(\cos^2(\pi/(2N))\) in the \(X\)-basis measurement of the control. The endpoint signal is large. At \(j=0\) the largest angle per tick is only \(2\pi K/N\), so a fixed initial angle requires a translation time growing as \(2^m\).
 
 ## What can and cannot be distinguished
 
@@ -57,7 +57,7 @@ Indeed \(2^jk\le 2^mK<N\), so the boosted mode has no wrap and the \(Y\) generat
 
 Allow ancillary systems, coherent controls and adaptive instruments whose continuing branches keep the queried register in \(E\). At each query the joint state on every branch remains identical by induction. An arbitrary final measurement therefore gives transcript total variation distance zero. This includes complete matrix access on the open ports. The reference itself can be characterised independently since it is the same in both worlds. Feeding unrestricted copies of it through the translations, injecting a \(Y\)-localised state or coupling out of \(E\) between queries enlarges the experiment.
 
-One extra input suffices. Prepare \(B\) at the site \((0,0)\) and resolve the receiving site after one tick. The outcomes are \((1,0)\) and \((1,1)\), at total variation distance one. For \(1\le t\le\min((N-1)/2,(L-1)/2)\) the travelled graph distances from the source after \(t\) ticks are \(t\) in I and \(2t\) in II, while species \(A\) travels distance \(t\) in both. Thus even the **tight** upper speed along these trajectories differs. Both worlds admit the loose bound of two graph steps per tick. This example does not exclude a common upper bound or construct a Lorentzian cone.
+One extra input suffices. Prepare \(B\) at the site \((0,0)\) and resolve the receiving site after one tick. The outcomes are \((1,0)\) and \((1,1)\), at total variation distance one. For integer \(1\le t\le\min((N-1)/2,(L-1)/2)\) the travelled graph distances from the source after \(t\) ticks are \(t\) in I and \(2t\) in II, while species \(A\) travels distance \(t\) in both. Thus even the **tight** upper speed along these trajectories differs. Both worlds admit the loose bound of two graph steps per tick. This example does not exclude a common upper bound or construct a Lorentzian cone.
 
 ## Costs and limits
 
