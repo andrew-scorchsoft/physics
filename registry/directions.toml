@@ -3388,16 +3388,18 @@ notes = "explorations/records-select-locality/README.md"
 [[direction]]
 id = "D218"
 title = "How can a reset be certified without assuming the neighbourhood it is meant to reveal?"
-status = "next"
+status = "done"
+outcome = "R509–511. On exact basis outputs a rank test characterises linear error sensitivity. Four coherent and classical preparations on a tree suffice. Approximate populations can cost a square root of the word count. Pair phases alone allow a much cheaper certificate."
+verdict = "PARTIAL. Proved in the stated models with independently calibrated spectator contacts. The gauge problem remains with wholly untrusted controls."
 question = "In a recorder with bounded interaction strength, unknown sparse pair phases and a trusted independent reference, what spectator coverage and precision suffice to certify that a real reset is close enough to an operation on just one cell to infer an influence gap?"
 why = "An apparent link can be a disturbance from the switch used to probe it. This determines whether the two-call experiment is usable on physical devices."
 first = "Give the verifier independent reference contacts on a chosen subset for each setting. Withhold coherent multi-bit challenges. Bound the remaining half diamond error or construct a pair of indistinguishable recorder and reset combinations that spoils the inferred gap."
 kill = "If the same conjugation carries the reference contacts too, every reported test can agree. Requiring a trusted copy of the whole processor would assume the desired answer."
 from = ["R485","R486","R505"]
 spark = "A conjugated reset looks perfect on every basis input, yet the supplemental echo loses its whole phase contrast. A large coherent disturbance can also consist of many individually weak pair phases."
-closest = "Sarovar et al. 1908.09855 detect classes of crosstalk and Lin et al. 1910.07511 use an uncorrelated input to address preparation and measurement ambiguity. The promise and target here are different."
-searched = "29 December 2026. Focused screen for reset and spectator crosstalk, independent preparation calibration, hidden qubit tomography and phase-gauge identification. See PRIOR-FINAL.md and RESTART.md. Needs a fresh search before investing."
-notes = "explorations/records-select-locality/RESET.md"
+closest = "Gladden, Hexagon 2612.10565v1, already handles the four-word full-comparison partial trace. Mayer and Knill 1805.04491 use graph paths for unitary process fidelity. Whiteley gives the tree packing method."
+searched = "29 December 2026. See PRIOR-RESET and PRIOR-CERTIFICATE in explorations/record-access-and-interference."
+notes = "explorations/record-access-and-interference/RESET-BLIND.md"
 
 [[direction]]
 id = "D212"
@@ -3444,6 +3446,50 @@ spark = "Both proof methods charge a shared cell at most once. Neither extracts 
 closest = "Lu, He and Tang 2612.37062 Theorem 10, Grover and Sahai Theorem 5 and the zero-rate exponents reviewed by Merhav 1406.7092."
 searched = "29 December 2026. FINAL-SEARCH.md, local decoding and error exponents, no fixed-rate constant found."
 notes = "explorations/requirements-for-complexity/RATE-NEXT.md"
+
+[[direction]]
+id = "D219"
+title = "When can bringing records back into reach restore an interference test?"
+status = "done"
+outcome = "R507–508 and R512. With an M-valued message and q-dimensional return, one earlier operation supports perfect late phase comparisons exactly up to connected components of size Mq². The sharp cycle bound distinguishes a qubit from two bits."
+verdict = "PROVED within the channel model. Mere causal contact is insufficient. The calculation changes no earlier marginal and does not select an outcome."
+question = "What can an observer test about an earlier superposition when some records cannot reach the observer before a deadline and the phase question may be chosen after a communication bottleneck?"
+why = "A reading that appears to settle the past may make a correlation accessible without changing past statistics. Experiments distinguishing these possibilities need to specify what the return path carries."
+first = "Match the ordinary record statistics and causal contacts. Compare what can be recovered before and after a late choice, and which calibration failures could mimic decoherence."
+kill = "A trace norm with unrestricted joint access or the existing single-parity example already implies the answer, or the proposed difference relies on discarding outcomes."
+from = ["R485","R486","D194","D218"]
+spark = "Andrew asked whether a temporarily inaccessible quantum history becomes definite at the moment it can be observed. A reset can appear to reunite histories while silently rotating the reference."
+closest = "Ormrod et al. 2605.07090 §9 ask about approximate causal decoherence. Miatto et al. 1502.07030 address visibility with partial access. Test finite communication and the observer's choice of later question."
+searched = "29 December 2026. See PRIOR-ACCESS and PRIOR-CYCLE in explorations/record-access-and-interference."
+notes = "explorations/record-access-and-interference/README.md"
+
+[[direction]]
+id = "D220"
+title = "Can one reader keep the path while another recovers a later choice of fringe?"
+status = "next"
+question = "Split an orthogonal path marker once between a reader with an irreversible log and a second reader with a bounded return link and coherent paths. What late-choice ring visibility is possible at a fixed worst-case error for the first reader on path inputs?"
+why = "A quantitative answer would say how much of the earlier evidence must cease to be independently verifiable before the interference can be recovered. That links the two observer experiments."
+first = "Use eight paths and two or four classical return labels. Fix one joint instrument before either question. Require the first reader to decode each path with error at most e and the second to handle each neighbour pair. Derive a converse and a matching construction or an explicit compatibility gap."
+kill = "The usual pairwise complementarity bound and R508 already have a common attaining instrument, or a reported gain sorts the runs by the later question. Keep every failed transfer and every log."
+from = ["R507","R508","R444"]
+spark = "The same one-bit wire can deliver a path report or a complementary phase report. A second perfect sealed copy eliminates the latter. What happens in between when the question is not known in advance?"
+closest = "Bagan et al. 1509.04592 relate path discrimination to coherence. Miatto et al. 1502.07030 optimise the accessible fringe for a specified pair. R508 bounds a whole ring of later choices without requiring a separate path report."
+searched = "29 December 2026. Screened multipath discrimination, single-pair erasure and simultaneous channel constraints in PRIOR-ACCESS and PRIOR-CYCLE, and checked Bagan et al. Search the combined constraint again before starting."
+notes = "explorations/record-access-and-interference/RESTART.md"
+
+[[direction]]
+id = "D221"
+title = "What is the exact one-qubit limit for five possible phase comparisons?"
+status = "idea"
+question = "Five orthogonal path tags are compressed to one qubit before the reader chooses an edge of a five-cycle. What is the optimal worst-edge visibility?"
+why = "This is the smallest ring where the qubit provably falls short of four classical labels. The size of the gap matters for a practical discrimination experiment."
+first = "Keep the partial trace in the channel optimisation. Either prove a symmetry reduction without sending an extra classical label, or bound all possible net unitary twists for the mean and exhibit a constant-edge channel."
+kill = "A candidate uses an uncounted common random seed, supplies advance notice of the edge, or optimises a mean without controlling the weakest edge."
+from = ["R508"]
+spark = "The copies of one spectral list cannot adopt the two different offsets needed by the balanced integer bound. The relaxed optimum may itself be unreachable."
+closest = "The twisted spectrum and eigenvalue filling methods in PRIOR-CYCLE are known. R508 and REVIEW-RING give an explicit strict gap from the four-label result without a matching channel."
+searched = "29 December 2026. Focused search for cyclic erasers, weighted shifts and bounded-outcome coherence in PRIOR-CYCLE. The odd-dimensional optimisation needs its own fresh search."
+notes = "explorations/record-access-and-interference/RING-EXTENSION.md"
 
 [[direction]]
 id = "D222"

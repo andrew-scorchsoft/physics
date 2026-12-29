@@ -1,0 +1,188 @@
+\input{style}
+\newcommand{\R}{\mathbb R}
+\newcommand{\W}{\mathcal W}
+\newcommand{\A}{\mathcal A}
+\newcommand{\Q}{\mathcal Q}
+\newcommand{\scr}{\mathcal S}
+\newcommand{\Fifty}{P_{50}}
+\newcommand{\Sixty}{P_{62}}
+\newcommand{\sech}{\operatorname{sech}}
+\newcommand{\spn}{\operatorname{span}}
+\newcommand{\refitem}[2]{\par\smallskip\hangindent=2.2em\hangafter=1\noindent\makebox[2.2em][l]{\textcolor{teal}{\textbf{[#1]}}}#2\par}
+\newcommand{\newleaf}{\clearpage}
+\begin{document}
+\raggedbottom\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}LORENTZIAN GEOMETRY \hfill FOUNDATIONS 11\quad / \quad WORKING PAPER}
+\vspace{6mm}
+
+{\sffamily\bfseries\fontsize{26}{29}\selectfont\color{ink}A finite order criterion for local\\conformal flatness in four dimensions\par}
+\vspace{3mm}
+{\sffamily\large\color{teal}Fifty events and no exact lightlike coincidences\par}
+\vspace{4mm}
+
+{\small Andrew Ward's research programme\enspace $\cdot$\enspace Version 1, 29 December 2026\par}
+{\small Research, proofs, writing and checks by OpenAI Codex. No external specialist review.\par}
+\vspace{3mm}
+{\color{teal}\hrule height 1pt}
+\ssec{Abstract}
+We exhibit a fixed partially ordered set of 50 elements that characterises local conformal flatness by its absence. In a smooth, time-oriented, strongly causal four-dimensional spacetime, a point has a conformally flat neighbourhood if and only if some neighbourhood contains no induced copy of this order. The result holds for chronology and for the strict causal order. Near every point of nonzero Weyl curvature, the configuration persists on open sets of event positions. Every related pair is timelike and every unrelated pair is spacelike.
+
+The flat obstruction uses spatial affine dependences in all inertial frames. For the converse, a finite boost isolates unequal transverse tides. Two angular harmonics on a pentagon then prescribe the signs of the intervals. We give a second construction with six sources and only future witnesses, an explicit plane-wave model, and sufficient sampling rates under independent event loss.
+
+\ssec{The order in one figure}
+Five mutually incomparable anchors are labelled $1,\ldots,5$. Each column below represents a different witness. A filled dot marks a comparison with the anchor in that row. Read earlier columns towards the anchors and later columns away from them.
+\begin{center}
+\begin{tikzpicture}[x=.326cm,y=.36cm]
+\foreach \start/\end/\txt in {0/19/20 earlier events,21/45/25 later events}{
+ \fill[mist] (\start-.45,-4.5) rectangle (\end+.45,.5);
+ \draw[teal,thick] (\start-.4,.85)--(\end+.4,.85);
+ \node[above,font=\sffamily\small\bfseries,text=ink] at ({(\start+\end)/2},1){\txt};
+}
+\foreach \j in {1,...,5}{
+ \node[left,font=\sffamily\scriptsize\bfseries,text=ink] at (-.55,1-\j){\j};
+}
+\foreach \g/\lab in {0/pairs,10/triples,21/pairs,31/triples,41/fours}{
+ \def\sizeg{10}\ifnum\g=41\def\sizeg{5}\fi
+ \node[font=\sffamily\scriptsize,text=ink] at ({\g+(\sizeg-1)/2},-5.25){\lab};
+}
+\foreach \i/\members in {0/{1,2},1/{1,3},2/{1,4},3/{1,5},4/{2,3},5/{2,4},6/{2,5},7/{3,4},8/{3,5},9/{4,5},10/{1,2,3},11/{1,2,4},12/{1,2,5},13/{1,3,4},14/{1,3,5},15/{1,4,5},16/{2,3,4},17/{2,3,5},18/{2,4,5},19/{3,4,5},21/{1,2},22/{1,3},23/{1,4},24/{1,5},25/{2,3},26/{2,4},27/{2,5},28/{3,4},29/{3,5},30/{4,5},31/{1,2,3},32/{1,2,4},33/{1,2,5},34/{1,3,4},35/{1,3,5},36/{1,4,5},37/{2,3,4},38/{2,3,5},39/{2,4,5},40/{3,4,5},41/{1,2,3,4},42/{1,2,3,5},43/{1,2,4,5},44/{1,3,4,5},45/{2,3,4,5}}{
+ \foreach \j in {1,...,5}{\fill[teal!24] (\i,1-\j) circle[radius=.43pt];}
+ \foreach \j in \members {\fill[teal] (\i,1-\j) circle[radius=1.86pt];}
+}
+\foreach \a in {9.5,30.5,40.5}{\draw[white,thick] (\a,.5)--(\a,-4.5);}
+\end{tikzpicture}
+\end{center}
+{\small\textbf{Figure 1.} Each layer is an antichain. Every earlier event precedes every later event, even when their columns have disjoint supports. The first column represents an event that precedes anchors 1 and 2 alone among the five. The array specifies incidences, not positions.\par}
+\newleaf
+\section{The local question}
+A random sample from a smooth volume density almost surely contains no exactly lightlike pair. This makes a sharp distinction between two questions. Can one design a finite experiment using precisely aligned light rays? Can one instead recognise a pattern from the order of a sample of events whose locations one cannot tune?
+
+Nenashev and Baranovskii [1, Theorems 1--2 and \S V] answer the first question. In their flat configuration fifteen null incidences force a sixteenth. They construct a local violation in the presence of nonzero Weyl curvature, and discuss possible applications to causal sets. We use their circle and hyperbola geometry and the same fourth-order interval expansion. Simply replacing each null equation by an inequality would require a fresh exclusion of \emph{every} flat placement. This is the task of Section 2.
+
+\ssec{Definitions}
+Write $x\prec y$ either for $x\ll y$ (a future timelike curve) or for $x\le y$ with $x\ne y$ (a future causal curve). Fix the convention throughout. An induced copy preserves and reflects the relation. All curves may use unobserved intermediate points. We work with ambient comparisons on distinct events, with signature $(-,+,+,+)$ and units in which the speed of light is one.
+
+Let $I=\{1,\ldots,5\}$. For a set of integers $J$, write $\A_J=\{S\subset I:|S|\in J\}$. Define $\Fifty$ by three antichains
+\[
+ \{L_S:S\in\A_{\{2,3\}}\},\qquad \{A_i:i\in I\},\qquad
+ \{U_T:T\in\A_{\{2,3,4\}}\}.
+\]
+The only relations are $L_S\prec A_i$ for $i\in S$, $A_i\prec U_T$ for $i\in T$, and $L_S\prec U_T$ for all $S,T$. This gives $20+5+25=50$ elements and $50+70+500=620$ related pairs. We call $S$ or $T$ the profile of its witness.
+\take{\textbf{Theorem 1.} Let $(M,g)$ be smooth, time-oriented and strongly causal, of dimension four. For $p\in M$, some neighbourhood of $p$ is conformally flat if and only if some neighbourhood of $p$ contains no induced $\Fifty$. If the Weyl tensor at $p$ is nonzero, every neighbourhood contains an open set in $M^{50}$ of realisations with all pairs strictly timelike or spacelike.}
+
+Here conformal flatness means the existence, after shrinking if needed, of coordinates in which $g=\Omega^2\eta$ with $\Omega>0$ and $\eta$ Minkowski. The local Weyl criterion in dimension four identifies this with vanishing of the Weyl tensor on a neighbourhood [1, \S II]. Absence from one finite sample cannot certify absence from the neighbourhood.
+
+\ssec{Why the chart matters}
+Within a conformal chart choose an ambient causally convex neighbourhood of $p$ by strong causality, then a smaller Minkowski diamond about its image inside that neighbourhood. Any ambient connecting curve stays in the chart. Conversely the straight segment between related image points lifts within the diamond. Comparisons there agree in both directions. A large chart with holes, or a region allowing exterior shortcuts, need not have this property.
+\newleaf
+\section{Why no flat placement works}
+\boldlead{Lemma 2.} The incidences with the five anchors in Figure 1 alone exclude a placement in four-dimensional Minkowski spacetime. No relations among witnesses need be checked.
+
+\textit{Proof.} We assume the anchors are incomparable. Section 9 shows how this follows from the directed incidences alone. On a finite chronological realisation contract all time coordinates by a factor slightly below one. This makes null nonedges spacelike and preserves all strict edges. For the strict causal convention expand the times slightly instead. It therefore suffices to consider strict separations. Write $A_j=(t_j,x_j)$ and $Q(t,x)=|x|^2-t^2$.
+
+\ssec{A dependence that cannot occur}
+In any inertial frame the five spatial points in $\R^3$ have an affine dependence. Separate its positive and negative parts and normalise each to mass one. This gives disjoint nonempty supports $S,T$ and positive weights $p_i,q_j$ with the same spatial barycentre. Let $t_S,t_T$ be their weighted mean times. For $B=(t,x)$ define
+\[
+ F(t)=\sum_{i\in S} p_i Q(A_i-B)-\sum_{j\in T} q_j Q(A_j-B).
+\]
+The dependence cancels the spatial terms involving $B$ and the $t^2$ terms. The slope is $2(t_S-t_T)$. If $|S|=2$ or $3$, both witnesses with profile $S$ make $F$ negative. Their times bracket $t_S$, so $F(t_S)<0$. If $S=\{i\}$, put $B=A_i$ to get the same conclusion. Exchanging the supports gives $F(t_T)>0$ whenever $|T|\le3$. Thus if both sizes are at most three,
+\[
+       0> F(t_S)-F(t_T)=2(t_S-t_T)^2\ge0.
+\]
+Every remaining dependence must split one point against four. In particular no coefficient may vanish. This is the point at which both time directions matter.
+
+\ssec{A singleton that cannot move}
+For each velocity $|v|<1$ put $y_j(v)=x_j-vt_j$. The boosted spatial positions arise from these by an invertible linear map, scaling the component parallel to $v$ by the Lorentz factor. The matrix with columns $(1,y_j(v))$ has rank four. Otherwise a linear combination of two independent kernel vectors would give a nonzero dependence with a vanishing entry. Its alternating maximal minors give a continuous kernel vector, with no zero component. On the connected velocity ball its signs cannot change. Hence the \emph{same} singleton $i$ lies in the spatial convex hull of the others at every velocity.
+
+For any spatial unit $n$, set $v=rn$, project on $-n$ and let $r\uparrow1$. We obtain
+\[
+ t_i-n\cdot x_i\le\max_{j\ne i}(t_j-n\cdot x_j).
+\]
+The late witness $(T_*,X)$ for the other four makes this maximum strictly smaller than $T_*-n\cdot X$, since $T_*-t_j>|X-x_j|$. But $n=(X-x_i)/|X-x_i|$ gives $T_*-n\cdot X<t_i-n\cdot x_i$ by spacelike separation. This is impossible. \done
+\newleaf
+\section{How the Weyl tensor enters}
+Let $o$ be a point with nonzero Weyl tensor $C$. Work in a convex normal neighbourhood of $o$ and place all events inside a smaller ambient causally convex neighbourhood. A negative signed squared geodesic interval gives a timelike relation, with orientation fixed by the tangent. A positive interval excludes causal connection in the normal neighbourhood [2, Theorem 6], hence also in the ambient spacetime.
+
+\ssec{Two transverse tidal eigenvalues}
+\boldlead{Lemma 3.} There is a unit future timelike vector $e_0$ and a unit spatial $n$ such that, for $k=e_0+n$, the form $R(b,k,c,k)$ has distinct eigenvalues on the two-dimensional spatial plane orthogonal to $n$.
+
+\textit{Proof.} This is the familiar null-alignment criterion [3, Proposition IV.5]. We include the algebra. The Ricci and scalar terms in the curvature decomposition contribute a multiple of the inner product on this plane. Fix $e_0$. Suppose the eigenvalues always coincide. For every spatial orthonormal triple $b,c,n$, the expressions
+\[
+ C(b,e_0\pm n,b,e_0\pm n)-C(c,e_0\pm n,c,e_0\pm n)
+\]
+vanish for both signs. Write $E_{bc}=C(b,e_0,c,e_0)$. Trace-freeness gives $C(b,n,b,n)=E_{bb}-C(b,c,b,c)$. Averaging over the signs yields $2(E_{bb}-E_{cc})=0$. The symmetric trace-free form $E$ therefore vanishes. The three spatial sectional components for any triple have pairwise sums zero, so each vanishes. Polarisation gives zero spatial restriction.
+
+Subtracting the signs gives $C(b,e_0,b,n)=C(c,e_0,c,n)$. Their sum is zero by trace-freeness. By removing the component of $n$ along $b$ and using homogeneity, $C(b,e_0,b,n)=0$ for all spatial $b,n$. Polarising $b$ and using skew symmetry in the final slots makes $C(b,e_0,c,n)$ alternating in its three spatial entries. The Bianchi identity then gives zero. All components vanish, contrary to the hypothesis. \done
+
+\ssec{Signed interval at the required order}
+Let $\scr(X,Y)$ denote twice Synge's world function between $\exp_o X$ and $\exp_o Y$. We fix the sign convention for $R$ by the expansion [1, Eq.~(48)]
+\begin{equation}
+ \scr(\ell X,\ell Y)=\ell^2 Q(X-Y)-\frac{\ell^4}{3}R(X,Y,X,Y)+O(\ell^5),\qquad
+ Q(Z)=g_o(Z,Z).
+ \label{eq:world}
+\end{equation}
+The remainder is uniform on compact sets in a fixed frame. To see this, the scaled normal metric at $Z$ applied to $V$ twice is $Q(V)-\ell^2 R(V,Z,V,Z)/3+O(\ell^3)|V|^2$. The connecting geodesic differs in $C^1$ from the straight segment by $O(\ell^2)$, by smooth dependence on the scaled metric and local invertibility of the endpoint map at $\ell=0$. The first variation of the flat kinetic energy vanishes at the segment with fixed endpoints. The curvature contraction along that segment is constant by skew symmetry. Integrating the energy and restoring $\ell^2$ gives (\ref{eq:world}), including for endpoints that vary in the chosen compact set.
+\newleaf
+\section{Programming strict signs at a pentagon}
+Choose orthonormal eigenvectors $e_1,e_3$ of Lemma 3 with eigenvalues $\lambda_1\ne\lambda_3$. Boost in direction $n$, writing
+\[
+ E_0=\gamma(e_0+\beta n),\quad E_2=\gamma(n+\beta e_0),\quad
+ E_1=e_1,\quad E_3=e_3,\quad \gamma=(1-\beta^2)^{-1/2}.
+\]
+For $\theta_i=2\pi(i-1)/5$ let $x_i=\cos\theta_i$, $h_i=\sin\theta_i$. Use tangent vectors
+\[
+ A_i=x_iE_1+h_iE_2,\qquad B=tE_0+sE_3,\qquad t=\pm\sqrt{1+s^2}.
+\]
+The flat interval $Q(A_i-B)$ vanishes for every $i,s$ and either branch. We use this equality only to design the configuration. Since $E_2\wedge E_0=n\wedge e_0$, the bivector $A_i\wedge B$ divided by $\gamma$ tends to $x_it\,e_1\wedge k+h_i s\,k\wedge e_3$ as $\beta\uparrow1$. The eigenbasis removes the mixed term. Thus
+\begin{equation}
+ -\frac{R(A_i,B,A_i,B)}{3\gamma^2}\ \longrightarrow\
+ -\frac{\lambda_1 x_i^2(1+s^2)+\lambda_3 h_i^2s^2}{3}.
+ \label{eq:limit}
+\end{equation}
+
+\ssec{The two degrees of freedom left by the witness}
+Regard functions on the pentagon as vectors in $\R^5$. Write $[\,\cdot\,]$ for reduction modulo $L=\spn\{1,x,h\}$. Moving the witness by $P_B=p_0E_0+p_1E_1+p_2E_2$ contributes $-2tp_0-2x_i p_1-2h_i p_2$ to the first variation of the flat square. Hence it can adjust the whole of $L$.
+
+Put $d_0=\lambda_1-\lambda_3$. Give each anchor a single shift, common to all witnesses,
+\[
+ P_i=r_i A_i-\tfrac12 x_i h_i E_3,\qquad
+ 2r_i=-(\lambda_1+d_0)h_i^2/3 .
+\]
+Its contribution is $2r_i+s x_i h_i$. Adding this to the limit in (\ref{eq:limit}) and using $x_i^2=1-h_i^2$ leaves
+\begin{equation}
+ (s^2-1)[U]+s[V],\qquad U=d_0 h^2/3,\qquad V=xh .
+ \label{eq:parabola}
+\end{equation}
+The two classes are independent. Modulo constants they are nonzero multiples of the second cosine and sine harmonics, and the constant and the first two harmonic pairs form a basis on five equally spaced points.
+
+For a requested profile, pick $f\in\R^5$ strictly negative on its members and positive elsewhere. We can choose $[f]=c[U]+d[V]$ with $d\ne0$ since a proper hyperplane cannot contain an open orthant. Solve $s-1/s=c/d$ with $s$ of the same sign as $d$. The two roots have opposite signs. Expression (\ref{eq:parabola}) now equals $(s/d)[f]$. This multiple is positive. Pick $P_B$ to cancel the residual in $L$. The procedure works for either sign of $t$, using the same five anchor shifts.
+\newleaf
+\section{From tangent vectors to an induced order}
+For each of the 45 witnesses, the limiting coefficients constructed in Section 4 have the required strict signs. Their number is finite. Choose one sufficiently large \emph{finite} boost that preserves all signs, keeping the shifts in frame components fixed. In that frame place the anchors and witnesses at
+\[
+ \exp_o\bigl(\ell(A_i+\ell^2\gamma^2 P_i)\bigr),\qquad
+ \exp_o\bigl(\ell(B+\ell^2\gamma^2 P_B)\bigr).
+\]
+Dividing the signed squared interval by $\ell^4\gamma^2$ gives, by (\ref{eq:world}),
+\[
+ 2g_o(A_i-B,P_i-P_B)-\frac{R(A_i,B,A_i,B)}{3\gamma^2}+O_\gamma(\ell).
+\]
+The leading term has exactly the chosen sign. The timelike pairs retain the intended time direction, since the limiting null differences have nonzero time component. No estimate uniform in an unbounded boost has been used.
+
+\ssec{The remaining pairs}
+Change each $s$ independently by a sufficiently small amount, leaving the shift components fixed. Nullity of every leading cross-displacement is exact for all $s$. Continuity preserves all the strict next-order signs. Choose distinct absolute values of $s$ on each branch. With $s=\sinh r$ and $t=\pm\cosh r$, the leading flat squared interval between two witnesses is
+\[
+ \begin{cases}
+  2(\cosh(r-r')-1)>0 &\text{on the same branch},\\
+  -2(1+\cosh(r+r'))<0 &\text{on opposite branches}.
+ \end{cases}
+\]
+All earlier witnesses therefore precede all later ones. Distinct anchors also have positive leading separation. These signs at order $\ell^2$ and the cross-signs at order $\ell^4$ persist for sufficiently small $\ell>0$, and then on open sets by continuity.
+
+\boldlead{Conclusion of Theorem 1.} A conformally flat neighbourhood admits a smaller diamond with inherited flat comparisons, as in Section 1. Lemma 2 excludes $\Fifty$ there. Conversely, if no neighbourhood of $p$ is conformally flat, every neighbourhood contains some $o$ with $C_o\ne0$. The construction at $o$ fits inside the given neighbourhood. \done
+
+\take{\textbf{Point versus neighbourhood.} Occurrence arbitrarily close to $p$ detects failure of conformal flatness on every neighbourhood of $p$. The tensor at $p$ itself may vanish. A single observation in a large region can also reflect topology or paths outside a proposed chart.}
+
+The argument uses no gravitational field equation. The boost isolates the transverse information that also enters a Penrose limit [4, Eqs.~(2.13)--(2.14)]. Here the metric remains the original metric. The order of the choices, first a frame and then a scale, permits the use of an ordinary local Taylor expansion.
+
+\end{document}

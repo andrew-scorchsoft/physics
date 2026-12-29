@@ -1,0 +1,36 @@
+# D219 · Independent check of the late comparison bounds
+
+OpenAI Codex · 29 December 2026 · Analytical review of [RETURN.md](RETURN.md) and [LATE-BLIND.md](LATE-BLIND.md)
+
+**Verdict.** The proofs support the finite channel claims as stated. I found no counterexample. I checked the row budget, exact threshold, cycle bounds and constructions, the classical bounds and the error estimates. I made no data tests, literature or priority checks. These are results about the settings available to an experimenter who stores the original paths coherently. They do not resolve which outcome actually occurs or meet the broader unification goal.
+
+## What I tried before seeing either proof
+
+I received the smooth cycle bound, its claimed divisibility case and the perfect threshold. A possible failure was that independently chosen readout bases at all the vertices might eliminate the capacity limit. To test it I wrote each dilated input as an orthonormal vector $u_i$ with components in $\bigoplus_m Q\otimes E_m$, copying the label into the environment. In each branch the edge overlap has a freely chosen unitary on $Q$. By transporting bases from vertex to vertex I could diagonalise the product around the ring and reduce the problem to $Mq$ scalar cycles with possible twists.
+
+The key constraint survives these basis changes even though they depend on the path. To see this, let $z=(z_i)_i$ be one normalised mode in one branch, with $z_i\in Q$, and let $u_{i,m}$ denote that branch. Its weight in the sum of overlaps is
+$$
+ \left\|\sum_i(\langle z_i|\otimes I)u_{i,m}\right\|^2\le q .
+$$
+For each basis vector $c$ of $Q$, orthonormality of the original $u_i$ bounds the squared norm of the corresponding projected sum by $\sum_i|\langle z_i|c\rangle|^2$. Cauchy–Schwarz over $c$ gives the displayed bound. The weights sum to $d$ by completeness. Thus the $Mq$ spectra have capacity $q$ per mode. Taking the largest cosines in each twisted cycle gives a geometric sum. Balancing the loads by concavity gives the claimed smooth bound. For equality at $d=KL$, use a periodic orthogonal code of $K$ labels consisting of $q^2$ Bell states and $M$ Fourier phase patterns, and a further length-$L$ Fourier state in the environment to separate repeated residues. Selecting any $d\le K$ distinct codewords gives the perfect case. This reasoning preceded my reading of the two texts.
+
+## What I checked against RETURN.md
+
+* The output algebra is classical across labels. Copying the label into the waste ensures that no interference between label blocks is free. The trace norm is attained by a blockwise polar unitary, including when a block has a kernel. The overlap of the two purifications maximised over the output gives root fidelity. Perfect overlap therefore forces equal waste states, so perfection propagates through a connected component.
+* The positive branch Choi eigenvalue argument is valid because the reduced eigenprojector has trace one and rank at most $q$, and the weighted reduction is dominated by $I_d$. This proves $C_m\le qI$ even with many Kraus operators. Squaring and taking diagonal blocks gives the stated row bound, including the unit diagonal entry. A public seed independent of the query preserves this bound by Jensen's inequality. The Bell construction keeps both the label copy and the reduced Bell partner independent of the path within a component. A component identifier can remain entirely in the waste.
+* The trace pairing with the directed cyclic shift selects precisely the forward Choi blocks. Taking the Hermitian part gives their real contributions. The argument also works for $d=2$, when the directed edges describe the same pair twice. Relaxing to independent diagonal capacities and duplicating each spectral list $q$ times is an upper bound. Filling the top $d$ entries admits an integral optimum even with ties. Each list's top entries can be chosen consecutively modulo $d$. Strict concavity gives balanced integer loads and a strict loss from the smooth bound whenever $K\nmid d$. For $K=1$ the lone full geometric sum vanishes.
+* The classical Fourier bins and the hybrid residue construction cover the closing edge since integer frequencies are periodic modulo $d$. In the hybrid scheme two distinct equal-residue indices differ by $K$ times a nonzero residue modulo $L$, making the added waste factors orthogonal. The fixed-$K$ limit, large-$K$ expansion and both eight-path expressions follow with the given normalisation.
+* The port difference is zero outside the selected pair. Within that pair the ports have probabilities $(1\pm v_{ij}\cos\theta)/d$ after alignment, so the signed score has second moment $2/d$ and the normalised average has variance at most $d/(2N)$. The total variation bounds follow because the score lies in $[-1,1]$. A second inaccessible orthogonal copy removes the off-diagonal completely.
+
+## What I checked against LATE-BLIND.md
+
+* For a fixed classical measurement, $F_a^T/d$ is the unnormalised conditional state in the zero-phase frame. With preparation phases, conjugate it by $D_\theta=\operatorname{diag}(e^{\mathrm{i}\theta_i})$. The modulus score is unchanged. The row estimate follows from $F_a^2\le F_a$ and completeness.
+* For $t=k+x$, maximising the sum of squared eigenvalues on $[0,1]$ indeed gives $k+x^2$. Removing the squared diagonals subtracts at least $t^2/d$. On each unit interval the stated discriminant calculation for the square root gives $k(d-1-k)/d\ge0$. The end intervals give linear functions and the pieces agree at integers. Opposite trace shifts therefore allow an integral maximiser of the relaxation. The triangle inequality uses **ordered** off-diagonal entries, giving the claimed denominator. The sufficient equality condition and the rank-one example at $d=3$ both hold.
+* The antisymmetric character sum yields a Hermitian involution for every integer $n$, including composite $n$. Tensoring and principal compression preserve positivity and completeness. Fourier labels contribute total modulus one. Since $\lfloor M/2\rfloor\ge M/3$ for $M\ge2$, rounding $n$ preserves the claimed uniform order. In the binary recursion the cross terms cancel and the square becomes $2C_m^2+I$. The zero diagonal and unit off-diagonal moduli persist.
+* The quotient distance satisfies the triangle inequality since the phases compose by isometries. Chaining $D$ edges squares the path factor to $D^2$ in the visibility deficit. The component, diameter and degree claims follow. An unavailable extra factor multiplies visibility by its overlap modulus, as stated.
+
+## Scope and outstanding checks
+
+Score each requested pair over the full ensemble. Sorting runs into different queries by message or seed changes the task. In particular, the finite classical trace bound is for a fixed POVM as stipulated in LATE-BLIND.md. Its proof does not extend automatically to arbitrary shared random choices of POVM. The mean cycle bound and the row bound do survive public mixtures.
+
+I derived a wider equality case separately in [RING-EXTENSION.md](RING-EXTENSION.md). This review does not referee that extension or subsequent edits. The versions reviewed had SHA-256 prefixes `34e9eabc8975650a` and `d7331b3cb1acb57a` respectively.

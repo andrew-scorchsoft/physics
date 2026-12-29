@@ -37,6 +37,8 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P30](#p30) | Turning the six emitters changes three two-hit receivers to six hits, and three four-hit receivers to none | ✅ Came true | R491, R492 |
 | [P32](#p32) | Two banks relearn triangular rules after a sensor change | ✅ Came true | R501 |
 | [P33](#p33) | Weak phase links give different contrasts with blank and freely prepared memories | ✅ Came true | R485, R486 |
+| [P35](#p35) | An eight-path eraser with a late choice distinguishes one returning bit from one returning qubit | ✅ Came true | R485, R507, R508 |
+| [P36](#p36) | Two resets that agree on classical-input spectator fringes can have different coherent errors | ✅ Came true | R486, R509 |
 | [P38](#p38) | Correcting the transverse shift restores the full derivative and predicts a fresh pentagon and two wave profiles | ✅ Came true | P37 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
@@ -64,6 +66,8 @@ These need two or more of our results together, so neither gives them alone.
 - [P30](#p30): Turning the six emitters changes three two-hit receivers to six hits, and three four-hit receivers to none
 - [P28](#p28): Resetting one archive bit between two copies reveals a hidden pair phase
 - [P33](#p33): Weak phase links give different contrasts with blank and freely prepared memories
+- [P35](#p35): An eight-path eraser with a late choice distinguishes one returning bit from one returning qubit
+- [P36](#p36): Two resets that agree on classical-input spectator fringes can have different coherent errors
 
 ## What the labels mean
 
@@ -489,6 +493,32 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** An excess above variance by more than 1e-13 requires investigation.
 - **Who else would predict it:** An algebra audit of a deterministic inequality, with no empirical claim. Exclude from prospective evidence.
 - **What happened (2026-12-29):** No violation in the enumeration. 338 nonconstant cases reached equality within tolerance. The checker ran it without preregistration. See PREFIX-CHECK.md.
+
+<a id="p35"></a>
+### P35 · An eight-path eraser with a late choice distinguishes one returning bit from one returning qubit
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** For comparisons around the ring, one classical bit reaches visibility 1/(4 sin(π/8)), one qubit reaches sin(π/4)/(2 sin(π/8)), and a full return gives one. The signed amplitude is one quarter of each value. A hidden full copy eliminates the response.
+- **Why:** D219. The same channel has to support every neighbouring phase question. Its Choi trace and spectrum limit those contrasts simultaneously.
+- **Follows from:** [R485](RESULTS.md#r485), [R507](RESULTS.md#r507), [R508](RESULTS.md#r508)
+- **Where to look:** explorations/record-access-and-interference/FREEZE.md. Fourier bins, hybrid Bell returns, hidden copies and seeded isometries.
+- **We'd be wrong if:** Any equality or positive bound excess exceeds 1e-9 on the prescribed channel, fringe and control cases in FREEZE.md, including the closing edges.
+- **Who else would predict it:** Ordinary unitary theory gives these predictions. The calculations test channel and control accounting. They cannot establish a unique outcome.
+- **What happened (2026-12-29):** Frozen at 77932fc3. The independent script passed all 188 cyclic edges in the three constructed families and nine seeded channel controls. Eight paths gave 0.65328148 and 0.92387953 for the bit and qubit. See TESTS.md.
+
+<a id="p36"></a>
+### P36 · Two resets that agree on classical-input spectator fringes can have different coherent errors
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** At edge angle θ a discarded-qubit rotation and an extra waste flag both return cos θ on classical reset inputs. The plus probe sees exp(iθ) and cos θ. Endpoint distances are sin(Dθ/2) and its square.
+- **Why:** D218. A first-order rotation can hide from the two classical qubit preparations. Coherent tests expose its generator.
+- **Follows from:** [R486](RESULTS.md#r486), [R509](RESULTS.md#r509)
+- **Where to look:** explorations/record-access-and-interference/FREEZE.md. Three chain lengths, three angles, control resets and two rank checks.
+- **We'd be wrong if:** Any prescribed complex fringe or endpoint error exceeds 1e-9, or either anchored rank differs using the 1e-8 singular-value cutoff in FREEZE.md.
+- **Who else would predict it:** Standard quantum channels predict the difference. These tests concern a promised model, with no experimental calibration.
+- **What happened (2026-12-29):** Frozen at 77932fc3. All 45 endpoint distances passed. The anchored ranks were 28 with four probes and 14 with two. See TESTS.md.
 
 <a id="p37"></a>
 ### P37 · One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave
