@@ -191,6 +191,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N237](#n237) | How many repeat readings calibrate one volume, all volumes or the worst shared loss? | ✅ Proved | 🔎 Full search | In [F09](PAPERS.md#f09) |
 | [N238](#n238) | Letting a wave's mass change on a random spacetime | 🔢 Numerical | 🔎 Full search | In [G13](PAPERS.md#g13) |
 | [N239](#n239) | When exactly right means hopelessly noisy | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N241](#n241) | Weak vacuum waves in four dimensions can realise every two-layer order | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N246](#n246) | Even a nearly flat metric can give unit balls infinite VC dimension | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N245](#n245) | One working recorder can have many quantum neighbourhoods | ✅ Proved | 🔎 Full search | Too small for a paper |
 
 ## Small, but we found nobody who'd done it
@@ -290,6 +292,8 @@ The strongest case comes first. None of these is ready yet.
 | **Can predecessor counts select a vacuum on an expanding causal set?** | [N225](#n225), [N226](#n226) | Two prescriptions remove the supplied continuum vacuum in G33. The finite one gives a sharp threshold and the other works on the whole patch. | Consolidate the proofs and check the nearest archive preprints in full. Preserve the conditioning on the geometry, the distinct limits, the mixed-state qualification and all boundary counterexamples. Obtain a fresh review of any rewritten proof. |
 | **How quickly one contact can test a many-spin phase** | [N221](#n221) | The same integrated contact current gives two different thresholds for different physical implementations. The coefficient is sharp even against interacting controls. | Specialist comparison with the many-body transport literature, independent check of the charged interface and an explicit separation of data acquisition from delivery. Avoid claiming optimality of the finite profile. |
 | **How fast can charge cross one occupied spin chain?** | [N230](#n230) | A uniform finite-time current bound, a matching order of excess for a prescribed domain wall and two-sided subleading interference bounds make a single transport question. | Check the full priority record with a transport specialist, especially homogeneous counting statistics. Keep the logarithmic mean and the fixed-gap bounds distinct. Obtain a fresh manuscript review. |
+| **Which finite comparisons can occur in an arbitrarily weak vacuum wave?** | [N241](#n241) | A smooth four-dimensional vacuum can have all two-layer orders arbitrarily close to a point with the flat metric jet. An analytic metric has a sharp local polynomial bound. | A specialist check of local vacuum interpolation, the infinite construction and the analytic comparison. Keep the statistical example explicitly separate. |
+| **Small curvature does not bound the VC dimension of fixed-radius balls** | [N246](#n246) | A direct response to the open question at the end of Do et al. §3.5, with a three-dimensional version and one compact four-dimensional metric. | Check for a subsequent solution including the companion paper. Independently review the curvature norms and vanishing margins before formal publication. |
 
 ## Details
 
@@ -3447,6 +3451,33 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R478](RESULTS.md#r478)
 - **Working notes:** [explorations/changing-mass/breaker/REPORT.md](explorations/changing-mass/breaker/REPORT.md)
 
+<a id="n241"></a>
+### N241 · Weak vacuum waves in four dimensions can realise every two-layer order
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** People inferring dimension from finite causal orders can test whether their argument relies on flatness. A pattern impossible in one flat chart can occur even without a Ricci source.
+- **Closest earlier work:** Nenashev and Baranovskii (2302.12209) give the exact null scaffold. Meyer bounds flat profiles. Schrijver represents two layers in growing dimension. Wave action and first variations are known.
+- **What we add:** We found no earlier example prescribing arbitrary strict signs by a local four-dimensional vacuum profile, with a competitor bound, a single smooth example containing all finite sizes and an explicit shared-loss test.
+- **What we searched:** 29 December 2026. SEARCH, CONTINUUM and FINAL-SEARCH under histories-select-geometry. Includes sphere orders, finite supports, null scattering, inverse geometry, wave causality and recent preprints. Index and access gaps remain.
+- **Paper:** A local representation theorem with a sharp analytic contrast. The worked density is impractical. No specialist review.
+- **The full record:** [R491](RESULTS.md#r491), [R492](RESULTS.md#r492), [R506](RESULTS.md#r506)
+- **Working notes:** [explorations/histories-select-geometry/VACUUM.md](explorations/histories-select-geometry/VACUUM.md)
+
+<a id="n246"></a>
+### N246 · Even a nearly flat metric can give unit balls infinite VC dimension
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Geometric learning and causal-set researchers deciding whether curvature bounds justify a bound on exact classifications.
+- **Closest earlier work:** Do, Bhusal, Merkurjev, Miller and Wojtowytsch 2611.13337v2, Theorem 17 and the open question on p.12. Lenz supplied the orthogonal circles. Binary patterns are known in doubling spaces.
+- **What we add:** We found no earlier example with infinite VC dimension at all sufficiently small fixed radii in one compact smooth metric arbitrarily close to flat, with any finite number of curvature bounds. There is also a three-dimensional construction for curvature and its first derivative.
+- **What we searched:** 29 December 2026. BALL-SEARCH and VC-SEARCH in histories-select-geometry. Primary preprint v2, references, adjacent fields, recent preprints, GitHub and Zenodo. Companion abstract only.
+- **Paper:** The fixed-radius upper-bound question has a direct counterexample. Preserve its margin and dimension qualifications.
+- **Who might want to know:** The authors of 2611.13337v2 ask this question directly. No contact made. Verify the later literature and obtain specialist scrutiny before considering outreach.
+- **The full record:** [R503](RESULTS.md#r503), [R504](RESULTS.md#r504)
+- **Working notes:** [explorations/histories-select-geometry/BALLS.md](explorations/histories-select-geometry/BALLS.md)
+
 <a id="n245"></a>
 ### N245 · One working recorder can have many quantum neighbourhoods
 
@@ -3529,4 +3560,7 @@ Every result that still stands is either above or here.
 | [R483](RESULTS.md#r483) | A flaw in one of our own rules, with a fix. It matters only to people who use that rule. |
 | [R484](RESULTS.md#r484) | A limit on our own rule in N238. The paper states it next to the rule. |
 | [R488](RESULTS.md#r488) | The comparison combines known permutation routing, expander decoding and a communication cut. It rules out a proposed inference under an explicit resource model. We claim no improvement in any of those methods. |
+| [R493](RESULTS.md#r493) | Direct compactness and testing consequences of published chronological extension. Unknown separation constants. |
+| [R494](RESULTS.md#r494) | A useful model-specific benchmark using ordinary local derivative estimation and two-point testing. The price of supplying the clock geometry remains open. |
+| [R496](RESULTS.md#r496) | Synthetic verification of the vacuum construction. No additional discovery claim. |
 | [R50](RESULTS.md#r50) | Mostly known: McGaugh (astro-ph/0403610) and Lelli and others (1610.08981) already showed that pull sorts the data best. |

@@ -225,11 +225,12 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D199 · Do records still add up safely when events share the same fragment?](DIRECTIONS.md#d199) 🌱 Ours | Not linked to one yet |
 | [D203 · How much calibration buys curvature alone?](DIRECTIONS.md#d203) 🌱 Ours | Not linked to one yet |
 | [D204 · Can a scheduled pulse certify the losses of ordinary events?](DIRECTIONS.md#d204) 🌱 Ours | Not linked to one yet |
-| [D205 · Can rough shared losses hide nonzero Weyl curvature from a finite order?](DIRECTIONS.md#d205) 🌱 Ours | Not linked to one yet |
 | [D202 · Is there a dark law that isn't the shadow of a quantum field?](DIRECTIONS.md#d202) 🌱 Ours | Not linked to one yet |
 | [D207 · Can a growing causal set let one mass be in two places?](DIRECTIONS.md#d207) 🌱 Ours | Not linked to one yet |
 | [D208 · Can a wave cross a wall that stands still on a random web?](DIRECTIONS.md#d208) 🌱 Ours | Not linked to one yet |
 | [D209 · Is the longest chain a good enough clock for matter in an expanding universe?](DIRECTIONS.md#d209) 🌱 Ours | Not linked to one yet |
+| [D213 · Can an ordinary plane gravitational wave force a small impossible flat order?](DIRECTIONS.md#d213) 🌱 Ours | Not linked to one yet |
+| [D214 · Can one marked event replace four supplied clocks in a curvature experiment?](DIRECTIONS.md#d214) 🌱 Ours | Not linked to one yet |
 | [D218 · How can a reset be certified without assuming the neighbourhood it is meant to reveal?](DIRECTIONS.md#d218) 🌱 Ours | Not linked to one yet |
 
 ## By area

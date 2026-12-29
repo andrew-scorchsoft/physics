@@ -25,6 +25,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D193 · Can a pair of mobile clocks implement an annular measurement?](#d193)
 - [D203 · How much calibration buys curvature alone?](#d203)
 - [D204 · Can a scheduled pulse certify the losses of ordinary events?](#d204)
+- [D213 · Can an ordinary plane gravitational wave force a small impossible flat order?](#d213)
 - [D218 · How can a reset be certified without assuming the neighbourhood it is meant to reveal?](#d218)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
@@ -164,12 +165,16 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D202 · Is there a dark law that isn't the shadow of a quantum field?](#d202) | Idea | Swap two packets of matter into a memory inside the past light cone, test them, kick if both are there, and swap back. Summed over all places and velocities, does the total effect stay finite when somebody makes and moves matter in the middle? |
 | Not yet | [D203 · How much calibration buys curvature alone?](#d203) | Next | What is the minimax replay cost for scalar curvature to stated accuracy at the same designated interior targets, under quantitative smoothness and unknown shared losses? |
 | Not yet | [D204 · Can a scheduled pulse certify the losses of ordinary events?](#d204) | Next | How accurately do repeat trials at previously successful addresses measure ordinary joint detection when a common transport gate has memory? |
-| Not yet | [D205 · Can rough shared losses hide nonzero Weyl curvature from a finite order?](#d205) | Idea | Can a finite induced order separate a conformally flat patch from a specified alternative with nonzero Weyl curvature at controlled error, uniformly over measurable detection above a floor? |
+| Not yet | [D205 · Can rough shared losses hide nonzero Weyl curvature from a finite order?](#d205) | Done | Can a finite induced order separate a conformally flat patch from a specified alternative with nonzero Weyl curvature at controlled error, uniformly over measurable detection above a floor? |
 | Not yet | [D206 · Does the volume fit survive focused null cones?](#d206) | Parked | Can order-only positive weights reach the R464 guarantee in a general four-dimensional sampling diamond with caustics and no outside anchors? |
 | Not yet | [D207 · Can a growing causal set let one mass be in two places?](#d207) | Idea | Which quantum rule for growing a causal set, with matter in it, lets a mass stay in two places at once and still gives Einstein's field? If a rule only ever adds points, and treats different webs as orthogonal states, can it do so at all? |
 | Not yet | [D208 · Can a wave cross a wall that stands still on a random web?](#d208) | Idea | Is there one rule, using only causal order and the mass at each point, that carries a wave past a boundary standing still in space, with the right average and noise that stays below the signal, in two and then four dimensions? The same question stands for a mass that goes up and down in time for ever. |
 | Not yet | [D209 · Is the longest chain a good enough clock for matter in an expanding universe?](#d209) | Idea | On a four-dimensional random web in an expanding universe, does a massive wave keep the right phase and size if the rule reads time from the longest chain of points and not from their number? |
+| Not yet | [D210 · What can imperfect histories rule out about dimension and conformal geometry?](#d210) | Done | Can a finite observable exclude a class of geometries despite shared losses, and does the same evidence predict the response to stress? |
 | Not yet | [D211 · Do enduring, independently testable records select their own neighbours?](#d211) | Done | Can the same quantum process support many persistent records in inequivalent subsystem descriptions with different influence relations? What extra interventions fix the ambiguity? |
+| Not yet | [D213 · Can an ordinary plane gravitational wave force a small impossible flat order?](#d213) | Next | In a causally convex patch of a linearly polarised quadratic vacuum wave before its first focus, does a strict finite order occur that cannot fit in flat four-space? Give a lower bound on its sampling probability or prove that all such orders fit. |
+| Not yet | [D214 · Can one marked event replace four supplied clocks in a curvature experiment?](#d214) | Idea | At one forced interior event in a conformal diamond, with no clock tags or coordinates, which passive exposure and directed replay budget suffice for scalar curvature at that same event? |
+| Not yet | [D215 · Can bounds on curvature control the number of subsets picked out at fixed radius?](#d215) | Done | Do upper bounds on curvature and its first derivatives bound the VC dimension of unit metric balls, and what does the answer imply for time slices of chronological pasts? |
 | Not yet | [D218 · How can a reset be certified without assuming the neighbourhood it is meant to reveal?](#d218) | Next | In a recorder with bounded interaction strength, unknown sparse pair phases and a trusted independent reference, what spectator coverage and precision suffice to certify that a real reset is close enough to an operation on just one cell to infer an influence gap? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
@@ -2300,7 +2305,7 @@ Swap two packets of matter into a memory inside the past light cone, test them, 
 What is the minimax replay cost for scalar curvature to stated accuracy at the same designated interior targets, under quantitative smoothness and unknown shared losses?
 
 - **Why it matters:** A curvature measurement may need far fewer repeat observations than an accurate volume map of every region.
-- **First step:** Compare uniform thinning with a local experiment on conformal perturbations in four dimensions. Fix the target points, derivative bounds and tolerance before varying the budget.
+- **First step:** Compare uniform thinning with a local experiment on conformal perturbations in four dimensions. Fix the target points, derivative bounds and tolerance before varying the budget. R494 gives a four-clock benchmark. D214 asks what happens without clock tags.
 - **What would kill it:** Moving the targets to whatever survives thinning, or inferring a curvature gap from a volume gap alone.
 - **Grows from:** [F09](PAPERS.md#f09), [R465](RESULTS.md#r465), [R466](RESULTS.md#r466)
 - **What we saw:** The linear lower bound in R466 recovers many volume bits. Its bumps can have vanishing curvature.
@@ -2315,7 +2320,7 @@ What is the minimax replay cost for scalar curvature to stated accuracy at the s
 How accurately do repeat trials at previously successful addresses measure ordinary joint detection when a common transport gate has memory?
 
 - **Why it matters:** A repeatable local recording probability is the critical extra input in the calibration argument.
-- **First step:** Interleave upstream pulses under varying load with a withheld independent trial log. Include long outages and downstream injections. Compare the error with the smaller P27 contrast.
+- **First step:** Interleave upstream pulses under varying load with a withheld independent trial log. Include long outages and downstream injections. Compare the error with the smaller P27 contrast. See the P27 bias test in explorations/histories-select-geometry/CALIBRATION.md. The bench trial remains open.
 - **What would kill it:** A control bypassing the gate passes undetected, or differential bias could account for the contrast.
 - **Grows from:** [F09](PAPERS.md#f09), [R467](RESULTS.md#r467), [P27](PREDICTIONS.md#p27)
 - **What we saw:** Perfectly regular passive histories can remain indistinguishable during declared calibration if the gate treats tests differently.
@@ -2325,13 +2330,14 @@ How accurately do repeat trials at previously successful addresses measure ordin
 <a id="d205"></a>
 ### D205 · Can rough shared losses hide nonzero Weyl curvature from a finite order?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Can a finite induced order separate a conformally flat patch from a specified alternative with nonzero Weyl curvature at controlled error, uniformly over measurable detection above a floor?
 
 - **Why it matters:** This could distinguish a genuine geometric effect without trusting a calibration pulse or inferring local scale.
 - **First step:** Seek a stable curved order witness impossible by ball inclusion in three-space. Compare with reconstruction on the conformally rescaled metric for smooth gates.
 - **What would kill it:** A flat realisation defeats a proposed witness. Empty sampled intervals do not certify exact null relations.
+- **How it ended:** D210, R491–493. A strict 62-event order excludes a single causally convex conformal Minkowski chart. It has an explicit power bound for constructed vacuum waves under independent thinning above a floor. D213 asks for an ordinary plane wave.
 - **Grows from:** [R458](RESULTS.md#r458), [R465](RESULTS.md#r465), [F09](PAPERS.md#f09)
 - **What we saw:** The common gate rescales volume within one conformal class, while vanishing of the Weyl tensor is conformally invariant.
 - **Closest published work:** Nenashev and Baranovskii 2302.12209 require exact lightlike incidence, absent almost surely in this sample. Searched: 28 December 2026. See FOLLOWUP under shared-geometry/calibration.
@@ -2397,6 +2403,22 @@ On a four-dimensional random web in an expanding universe, does a massive wave k
 - **Closest published work:** X, Dowker and Surya (1701.07212) use the longest chain as a clock for a massless wave in flat 2+1 dimensions. Rideout and Wallden warn that it reads low at finite size. Xu (2607.26672, section 17.4) has a cut-up clock with no waves. Searched: 29 December 2026: explorations/changing-mass/search/PRIOR-WORK-CURVED.md. No use in a massive kernel in curved space found.
 - **Working notes:** [explorations/changing-mass/expanding/REPORT.md](explorations/changing-mass/expanding/REPORT.md)
 
+<a id="d210"></a>
+### D210 · What can imperfect histories rule out about dimension and conformal geometry?
+
+**Not scored yet · Done**
+
+Can a finite observable exclude a class of geometries despite shared losses, and does the same evidence predict the response to stress?
+
+- **Why it matters:** A causal-set experiment needs a test of geometric consistency before it interprets clocks or fits curvature.
+- **First step:** Test the Weyl question D205, with fixed-target replay and pulse controls (D203–204). Keep record generation separate.
+- **What would kill it:** A flat realisation, hidden timing or unjustified sampling destroys a proposed certificate. Test on a second family of signals.
+- **How it ended:** R491–496 and R506. A 62-event order excludes flat four-space. Smooth vacuum waves can realise any two-layer order. Trusted negative comparisons remain essential. D213 and D214 continue the physics.
+- **Grows from:** [D132](DIRECTIONS.md#d132), [D139](DIRECTIONS.md#d139), [D161](DIRECTIONS.md#d161), [D186](DIRECTIONS.md#d186)
+- **What we saw:** A detector can change volume while leaving all retained comparisons intact.
+- **Closest published work:** Nenashev and Baranovskii use exact null incidences. Braun extends dense chronological matches. Searched: 29 December 2026. See the search record in histories-select-geometry.
+- **Working notes:** [explorations/histories-select-geometry/README.md](explorations/histories-select-geometry/README.md)
+
 <a id="d211"></a>
 ### D211 · Do enduring, independently testable records select their own neighbours?
 
@@ -2412,6 +2434,52 @@ Can the same quantum process support many persistent records in inequivalent sub
 - **What we saw:** The archive in D197 forwards ancestry on a given network. The earlier persistence bound already has named cells.
 - **Closest published work:** Cotler, Penington and Ranard 1702.06142 §7.5 ask why observers should privilege spatial subsystems. Riedel 1608.05377 assumes the sites. Searched: 29 December 2026. START, PRIOR, NETWORK-PRIOR, PRIOR-FINAL and DENSE-PRIOR in explorations/records-select-locality.
 - **Working notes:** [explorations/records-select-locality/README.md](explorations/records-select-locality/README.md)
+
+<a id="d213"></a>
+### D213 · Can an ordinary plane gravitational wave force a small impossible flat order?
+
+**Not scored yet · Next**
+
+In a causally convex patch of a linearly polarised quadratic vacuum wave before its first focus, does a strict finite order occur that cannot fit in flat four-space? Give a lower bound on its sampling probability or prove that all such orders fit.
+
+- **Why it matters:** A low-complexity physical source would make a test for curvature under unknown losses more useful than an engineered interpolation.
+- **First step:** Fix H proportional to x²−y² on a short slab. Use the transverse oscillator action before conjugacy. Bound the flat realisation independently of the chosen source layout.
+- **What would kill it:** High transverse powers or fitting a different metric to every comparison no longer test this source. A fitted flat realisation kills that pattern.
+- **Grows from:** [D210](DIRECTIONS.md#d210)
+- **What we saw:** The strict order construction needs higher harmonics and a very small event budget per unit density. A plane wave lacks those harmonics.
+- **Closest published work:** Nenashev and Baranovskii need exact nulls. Ibrahim and Bombelli use a geodesic-deviation estimate. Neither yields this strict finite witness. Searched: 29 December 2026. See FINAL-SEARCH.md and SEARCH.md in histories-select-geometry. Targeted searches also included plane waves, causal sets, forbidden orders and finite Weyl estimates.
+- **Working notes:** [explorations/histories-select-geometry/VACUUM.md](explorations/histories-select-geometry/VACUUM.md)
+
+<a id="d214"></a>
+### D214 · Can one marked event replace four supplied clocks in a curvature experiment?
+
+**Not scored yet · Idea**
+
+At one forced interior event in a conformal diamond, with no clock tags or coordinates, which passive exposure and directed replay budget suffice for scalar curvature at that same event?
+
+- **Why it matters:** This would tell a causal-set simulator whether locating small test regions eats the statistical saving from directing trials.
+- **First step:** Treat the target as a supplied comparison row. Try to locate a local frame by retarded ranks and bound selection bias before fitting second derivatives. Keep every other comparison induced through losses.
+- **What would kill it:** Estimating at an arbitrary nearby surviving point or importing synchronised clock emissions would change the experiment.
+- **Grows from:** [D210](DIRECTIONS.md#d210)
+- **What we saw:** The clock-assisted upper bound uses high-precision box boundaries. The passive and trial lower bounds give the observer even more information.
+- **Closest published work:** Madsen 2610.36695 assumes calibrated volume control and estimates at eligible bases. The four-clock calculation under CALIBRATION uses a stricter localisation input. Searched: 29 December 2026. See CONTINUUM and CALIBRATION in histories-select-geometry. Additional search for fixed event curvature, gate calibration, adaptive sampling and emission coordinates.
+- **Working notes:** [explorations/histories-select-geometry/CALIBRATION.md](explorations/histories-select-geometry/CALIBRATION.md)
+
+<a id="d215"></a>
+### D215 · Can bounds on curvature control the number of subsets picked out at fixed radius?
+
+**Not scored yet · Done**
+
+Do upper bounds on curvature and its first derivatives bound the VC dimension of unit metric balls, and what does the answer imply for time slices of chronological pasts?
+
+- **Why it matters:** The question at the end of §3.5 of Do et al. arXiv:2611.13337v2 connects the vacuum order construction to a precise geometric learning problem.
+- **First step:** Compare equal-time source and receiver configurations and control every alternative shortest path. Require fixed radius and common curvature bounds.
+- **What would kill it:** Changing radii, allowing unbounded curvature, or counting ties differently for different subsets. Check existing work on metric balls before claiming an advance.
+- **How it ended:** R503 and R504. No for positive upper norm bounds in dimension three or more. A single compact example in dimension four covers every sufficiently small fixed radius.
+- **Grows from:** [D210](DIRECTIONS.md#d210)
+- **What we saw:** Patterns in a fixed smooth spacetime may be more complex than a tangent-space calculation suggests.
+- **Closest published work:** Do et al., Theorem 17, obtain unbounded examples by metric changes. See p.12 for the remaining curvature question. Searched: 29 December 2026. See VC-SEARCH and BALL-SEARCH in histories-select-geometry.
+- **Working notes:** [explorations/histories-select-geometry/BALLS.md](explorations/histories-select-geometry/BALLS.md)
 
 <a id="d218"></a>
 ### D218 · How can a reset be certified without assuming the neighbourhood it is meant to reveal?
