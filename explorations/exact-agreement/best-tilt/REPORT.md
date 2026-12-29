@@ -2,6 +2,8 @@
 
 29 December 2026. Worked out by one Claude agent. No specialist has checked it, and no second agent has refereed the proofs.
 
+> **Checked by [a fresh referee](../referee-3/REPORT.md), 29 December 2026: correct with small repairs.** (1) For fermions, even single-site operators can't detect a parity string, so allow odd test operators or define locality on intervals. (2) The flattened Chern insulator has exponential tails, so it's outside the finite-range hypotheses, and its slab result is numerical only. (3) "Largest group velocity: Right" is argued for one translation-invariant band only. (4) The time-dependent version needs a speed that's uniform in the starting time. (5) "No more and no less" holds up to tails whose length grows without limit near 1/v. The referee also proves the result for rings, which nobody else has checked.
+
 ## Short answer
 
 **Yes for chains.** Over all families of local advances, the largest allowed tilt between neighbouring clocks is exactly 1/v, where v is the Lieb-Robinson speed of H itself. If signals travel at different speeds left and right, each direction has its own limit. PROVED here with written proofs, unrefereed.

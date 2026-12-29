@@ -5070,3 +5070,12 @@ status = "false"
 claim = "An outside record of energy that nobody can erase, together with free conversion between kinds of energy and agreement between observers, forces Einstein's gravity."
 why = "Scalar-tensor gravity and other rivals pass. An extra field can absorb the difference between kinds of energy. A scalar alone gives a record that is right eventually. Agreement gives general relativity only with extra inputs, and that is published."
 weak = "In a simple linear setting, an exact and prompt record does need a massless graviton. That proof has had no fresh referee."
+
+[[result]]
+id = "R582"
+exploration = "explorations/exact-agreement/best-tilt/REPORT.md"
+status = "proved"
+checked = "again"
+claim = "Take an open chain with bounded finite-range forces and signal speed v. Local time advances that agree exactly, with exponentially small tails uniform in length, exist whenever neighbouring clocks differ by less than 1/v per site. No family allows more than 1/v."
+why = "Each clock moves once in a tent argument, which gives the upper limit. Cutting the chain into blocks and evolving only what lies to the right of each cut reaches it, because a cut never sends anything away faster than the whole system does. A referee proved both halves from the claim alone."
+weak = "One dimension. The tails grow without limit as 1/v is approached. Sites, distances and equal-time evolution are inputs, so it recovers a light cone and doesn't create one. The upper half is close to the definition of v."

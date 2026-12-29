@@ -4044,3 +4044,17 @@ tell = "It bears on Oppenheim and Sajjad's Appendix C, which they call brief and
 paper = "maybe"
 paper_note = "It could go into the next version of Gravity 23, which needs nine repairs anyway."
 notes = "explorations/preferred-frame-glow/README.md"
+
+[[find]]
+id = "N268"
+title = "On a chain, how far observers' clocks can differ and still agree is set exactly by the signal speed"
+size = "small"
+results = ["R582"]
+use = "People simulating chains with regions at different times, and people building lattice models where each site has its own time. In the records programme, it lets reachability on a chain be read from local rules."
+closest = "Haah and others 1801.03922, Lemma 6, for the cutting tool. Lienert and Tumulka 1706.07074 conjecture a continuum relative of the upper limit. Space-time meshing, cs/0206002."
+ours = "We found no earlier example of the largest clock difference being exactly one over the speed. It may be folklore."
+search = "light"
+searched = "29 December 2026. About 45 arXiv queries, some INSPIRE citation lists and three web searches. Not Zenodo or GitHub."
+paper = "maybe"
+paper_note = "It would strengthen a note built on N266."
+notes = "explorations/exact-agreement/best-tilt/REPORT.md"

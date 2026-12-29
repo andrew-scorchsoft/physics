@@ -1,6 +1,6 @@
 # Does exact agreement on a network always stop signals?
 
-**[D242](../../DIRECTIONS.md#d242) · 29 December 2026 · Done. Yes for strictly local, smoothly varying rules. No once the rules have tiny tails. AI work by Claude Code. Two AI referees, no specialist.**
+**[D242](../../DIRECTIONS.md#d242) · 29 December 2026 · Done. Yes for strictly local, smoothly varying rules. No once the rules have tiny tails. AI work by Claude Code. Three AI referees, no specialist.**
 
 **What it feeds:** whether gravity can be built from a lattice or network that keeps Einstein's freedom to move any point forward in time first. The [question and its kill tests](QUESTION.md) came first.
 
@@ -18,6 +18,10 @@ So a lattice theory of this kind must give up one of four things: strict localit
 
 **What it says about gravity.** Don't look for a lattice version of Einstein's equations with strictly local, analytic, exactly closing constraints *and* gravitational waves that cross many cells. It says nothing against continuum gravity, lattices that change as they evolve (as in loop quantum gravity), finite moves, or rules that nearly agree.
 
+## The follow-up: the best way of slicing
+
+[D244](../../DIRECTIONS.md#d244) asked whether the *best* way of slicing time shows the true signal speed, since a chosen one needn't. **On a chain, yes.** Neighbouring clocks can differ by anything up to 1/v per site, and by no more ([proof](best-tilt/REPORT.md), PROVED by two agents, with small repairs from [referee 3](referee-3/REPORT.md)). So asking observers to agree by local rules gives back the light cone. Sites, distances and locality were put in by hand, so this doesn't create causal order from nothing, and it says nothing about gravity. Recovering which sites are neighbours the same way looks mostly trivial or already done.
+
 ## What failed
 
 - **"A light cone appears as the condition for observers to agree." FALSE as we hoped it.** The limit on clock differences belongs to the chosen way of slicing time. Pulses that undo themselves can force a limit as tight as you like while no signal travels ([referee 2](referee-2/REPORT.md)).
@@ -33,11 +37,11 @@ We found no earlier proof of the clock-free no-go, and nobody who pairs it with 
 
 ## Does it meet the bar?
 
-No. It's a useful step in a narrow field, for people building canonical gravity on lattices.
+No. Together it's a useful step in a narrow field, for people building canonical gravity on lattices.
 
 ## What it leaves open
 
-- Over *all* ways of slicing, is the largest allowed clock difference set by the true signal speed? If so, a light cone would follow from agreement after all. [D244](../../DIRECTIONS.md#d244)
+- In two or more dimensions, can the largest clock difference reach 1/v when clocks vary in every direction? The upper limit holds there, but we have no construction. A flattened Chern insulator is the test case.
 - Can the tails construction be done for gravity's own constraints, where the rules' coefficients depend on the geometry?
 
-[Referee 1](referee/REPORT.md) · [Referee 2](referee-2/REPORT.md) · [Search](search/SEARCH.md)
+[Referee 1](referee/REPORT.md) · [Referee 2](referee-2/REPORT.md) · [Referee 3](referee-3/REPORT.md) · [Search](search/SEARCH.md)

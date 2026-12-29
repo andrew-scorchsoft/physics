@@ -242,7 +242,6 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D224 · Can realistic calibration certify how fast records hide a fringe?](DIRECTIONS.md#d224) 🌱 Ours | Not linked to one yet |
 | [D225 · Does one-bit recovery survive a deadline for processing the evidence?](DIRECTIONS.md#d225) 🌱 Ours | Not linked to one yet |
 | [D226 · Can four return labels attain an exact intermediate archive trade-off?](DIRECTIONS.md#d226) 🌱 Ours | Not linked to one yet |
-| [D244 · Does the best way of slicing time reveal the signal speed?](DIRECTIONS.md#d244) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

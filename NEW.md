@@ -284,6 +284,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N255](#n255) | When a missing flash matters in a finite test of flat geometry | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N257](#n257) | A hidden memory rate and a five-dimensional coherent return | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N252](#n252) | A qubit on an odd ring has less room than its spectral bound allows | ✅ Proved | 🔎 Full search | Too small for a paper |
+| [N268](#n268) | On a chain, how far observers' clocks can differ and still agree is set exactly by the signal speed | ✅ Proved | 🔍 Light search | Maybe a paper |
 
 ## Papers worth writing next
 
@@ -3775,6 +3776,20 @@ The strongest case comes first. None of these is ready yet.
 - **Who might want to know:** It bears on Oppenheim and Sajjad's Appendix C, which they call brief and leave for future work. Andrew hasn't written to them. Not yet worth an email: it needs a fresh referee and a check of the sky limit first.
 - **The full record:** [R580](RESULTS.md#r580)
 - **Working notes:** [explorations/preferred-frame-glow/README.md](explorations/preferred-frame-glow/README.md)
+
+<a id="n268"></a>
+### N268 · On a chain, how far observers' clocks can differ and still agree is set exactly by the signal speed
+
+✅ Proved · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** People simulating chains with regions at different times, and people building lattice models where each site has its own time. In the records programme, it lets reachability on a chain be read from local rules.
+- **Closest earlier work:** Haah and others 1801.03922, Lemma 6, for the cutting tool. Lienert and Tumulka 1706.07074 conjecture a continuum relative of the upper limit. Space-time meshing, cs/0206002.
+- **What we add:** We found no earlier example of the largest clock difference being exactly one over the speed. It may be folklore.
+- **What we searched:** 29 December 2026. About 45 arXiv queries, some INSPIRE citation lists and three web searches. Not Zenodo or GitHub.
+- **Weak point:** One dimension. The tails grow without limit as 1/v is approached. Sites, distances and equal-time evolution are inputs, so it recovers a light cone and doesn't create one. The upper half is close to the definition of v.
+- **Paper:** It would strengthen a note built on N266.
+- **The full record:** [R582](RESULTS.md#r582)
+- **Working notes:** [explorations/exact-agreement/best-tilt/REPORT.md](explorations/exact-agreement/best-tilt/REPORT.md)
 
 ## What we left out, and why
 

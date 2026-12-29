@@ -590,6 +590,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R579](#r579) | Any spin system with bounded finite-range terms has one exactly commuting, analytic time advance per site that reproduces its ordinary dynamics. If overlapping terms' clocks differ by at most δ, the part reaching n steps falls at least as fast as (δ/δ*)ⁿ, with δ* = 1/(2eκJ). | ✅ Proved | ✍️ Worked out again | [notes](explorations/exact-agreement/clock-free/REPORT.md) |
 | [R580](#r580) | In the preferred-frame classical gravity of equation (C1) of 2605.05375, flat empty space makes photon pairs at an infinite rate for every allowed coupling. Below pair energy Λ, any positive noise with Einstein's average response gives at least κΛ⁶/(1440π⁴), with κ = 8πG. | ✅ Proved | 👥 Found twice | [notes](explorations/preferred-frame-glow/README.md) |
 | [R581](#r581) | An outside record of energy that nobody can erase, together with free conversion between kinds of energy and agreement between observers, forces Einstein's gravity. | ❌ False |  | [notes](explorations/unerasable-energy/README.md) |
+| [R582](#r582) | Take an open chain with bounded finite-range forces and signal speed v. Local time advances that agree exactly, with exponentially small tails uniform in length, exist whenever neighbouring clocks differ by less than 1/v per site. No family allows more than 1/v. | ✅ Proved | ✍️ Worked out again | [notes](explorations/exact-agreement/best-tilt/REPORT.md) |
 
 ## Details
 
@@ -6407,3 +6408,13 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Scalar-tensor gravity and other rivals pass. An extra field can absorb the difference between kinds of energy. A scalar alone gives a record that is right eventually. Agreement gives general relativity only with extra inputs, and that is published.
 - **Weak point:** In a simple linear setting, an exact and prompt record does need a massless graviton. That proof has had no fresh referee.
 - **Source:** [notes](explorations/unerasable-energy/README.md)
+
+<a id="r582"></a>
+### R582 · ✅ Proved
+
+**Take an open chain with bounded finite-range forces and signal speed v. Local time advances that agree exactly, with exponentially small tails uniform in length, exist whenever neighbouring clocks differ by less than 1/v per site. No family allows more than 1/v.**
+
+- **Why:** Each clock moves once in a tent argument, which gives the upper limit. Cutting the chain into blocks and evolving only what lies to the right of each cut reaches it, because a cut never sends anything away faster than the whole system does. A referee proved both halves from the claim alone.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** One dimension. The tails grow without limit as 1/v is approached. Sites, distances and equal-time evolution are inputs, so it recovers a light cone and doesn't create one. The upper half is close to the definition of v.
+- **Source:** [notes](explorations/exact-agreement/best-tilt/REPORT.md)

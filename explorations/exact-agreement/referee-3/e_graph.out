@@ -1,0 +1,13 @@
+chain                              front speed in d_G for N=100,200,400: [1.32, 1.2, 1.12]
+chain+NNN                          front speed in d_G for N=100,200,400: [0.68, 0.6, 0.56]
+chain+30 random edges              front speed in d_G for N=100,200,400: [0.52, 0.48, 0.45]
+swap pairs (0 2 1 3 4 6 5 7..)     front speed in d_G for N=100,200,400: [1.36, 1.22, 1.13]
+random permutation chain           front speed in d_G for N=100,200,400: [3.96, 3.98, 3.98]
+complete                           front speed in d_G for N=100,200,400: [0.04, 0.02, 0.01]
+same, fixed time t=5: largest d_G/t with amplitude above 1e-3 (must stay bounded as N grows)
+chain                              [2.0, 2.0, 2.0]
+chain+NNN                          [1.0, 1.0, 1.0]
+chain+30 random edges              [2.0, 2.0, 2.0]
+swap pairs (0 2 1 3 4 6 5 7..)     [2.2, 2.2, 2.2]
+random permutation chain           [19.6, 38.8, 79.6]
+complete                           [0.2, 0.2, 0.2]
