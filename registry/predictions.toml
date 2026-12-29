@@ -432,3 +432,27 @@ by = "D211 lead before supplemental outputs"
 tested_on = "2026-12-29"
 tested_by = "D211 separate unitary-dilation tester"
 outcome = "Frozen as P29 at 3696ea64 before the supplement, renamed P33 after a branch collision. All 26 distances passed with largest absolute error below 3.34e-16. Integer enumeration independently reproduced P28 endpoint coverage."
+
+[[prediction]]
+id = "P35"
+title = "An eight-path eraser with a late choice distinguishes one returning bit from one returning qubit"
+expect = "For comparisons around the ring, one classical bit reaches visibility 1/(4 sin(π/8)), one qubit reaches sin(π/4)/(2 sin(π/8)), and a full return gives one. The signed amplitude is one quarter of each value. A hidden full copy eliminates the response."
+because = "D219. The same channel has to support every neighbouring phase question. Its Choi trace and spectrum limit those contrasts simultaneously."
+from = ["R485"]
+where = "explorations/record-access-and-interference/FREEZE.md. Fourier bins, hybrid Bell returns, hidden copies and seeded isometries."
+rivals = "Ordinary unitary theory gives these predictions. The calculations test channel and control accounting. They cannot establish a unique outcome."
+status = "waiting"
+date = "2026-12-29"
+by = "OpenAI Codex, D219 lead before independent numerical runs"
+
+[[prediction]]
+id = "P36"
+title = "Two resets that agree on classical-input spectator fringes can have different coherent errors"
+expect = "At edge angle θ a discarded-qubit rotation and an extra waste flag both return cos θ on classical reset inputs. The plus probe sees exp(iθ) and cos θ. Endpoint distances are sin(Dθ/2) and its square."
+because = "D218. A first-order rotation can hide from the two classical qubit preparations. Coherent tests expose its generator."
+from = ["R486"]
+where = "explorations/record-access-and-interference/FREEZE.md. Three chain lengths, three angles, control resets and two rank checks."
+rivals = "Standard quantum channels predict the difference. These tests concern a promised model, with no experimental calibration."
+status = "waiting"
+date = "2026-12-29"
+by = "OpenAI Codex, D218 and D219 lead before independent numerical runs"
