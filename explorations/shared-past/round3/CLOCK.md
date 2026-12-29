@@ -6,6 +6,17 @@
 
 **Kill condition 1 is met.** Round two's condition "S knows its slot exactly" can be dropped. The price is that the test is almost certain and not certain, unless the pattern is slow: if its runs are at least as long as the clock errors, it stays exactly certain.
 
+
+> **Corrections, 29 December 2026.** [A separate referee](REVIEW8.md) redid all five proofs and their constants, and simulated Statements 2 and 4 with correlated offsets. The proofs hold. These sentences don't:
+> * **FALSE:** "Finding it needs the records to agree." Finding the influence needs **no clock at all**, if the records may be destroyed (KNOWN). Finding it *and keeping both records readable* needs the two records to agree about time to within a small fraction of the packet's length.
+> * **FALSE:** "run length marks the line" for certainty. Slow patterns are always certain in this protocol. Some fast ones are too.
+> * **FALSE:** "the tails can be hit harder." Slots near the peak are hit hardest.
+> * **The comparison with DATED was too kind.** The general bound beats the lock only for f below about 0.029, or clocks good to about 1.5% of the packet each. One perfect clock buys certainty, works up to 12.5%, and has a guaranteed record error about five times smaller.
+> * In Statement 2 the partition must be drawn afresh, independently of the offsets. A sign built against one fixed partition gives G = 0. Drawn afresh, the sign needn't even be known.
+> * The floor is about 0.12 w₁/M for independent windows of w₁ slots each, so about 0.06f here.
+> * If one keeper's offset is uniform round the circle, fresh on every run and independent of the other two, the full lock stands, even with a perfect S.
+> * Statement 1 is a direct corollary of KNOWN tests (Li, Han and Zhu, 1909.08979, sections III.B and IV.B).
+
 ## Setting and definitions
 
 Slots form a circle of $M$. For slot $i$, S reads $i+s$, Alice $l=i+g$, Bob $i+h$. The offsets are drawn afresh on every run from any joint law and stay constant during one run. The signal state is $\sum_ic_iz_i^x|i+s\rangle|i+g\rangle|i+h\rangle$, with $c_i=1/\sqrt M$ if flat. The pattern $z$ is known and balanced, $\sum|c_i|^2z_i=0$.

@@ -47,7 +47,7 @@ Andrew asked this while the first two agents were at work ("Isn't the clock itse
 | Line | State, 29 December 2026 |
 |---|---|
 | Search | [Detection with an unknown pattern is KNOWN](SEARCH-CLOCK.md): Deutsch and Jozsa. Only the price in record error looks open |
-| The signal's clock | **Kill condition 1 is met** ([note](CLOCK.md)). S can read its slot as a wave. Its clock error is then an overall phase and drops out. What sets the price is how well the two *records agree with each other*, not whether anyone knows the true time. The test becomes almost certain and not certain. A referee is checking it |
+| The signal's clock | **Kill condition 1 is met** ([note](CLOCK.md)). S can read its slot as a wave. Its clock error is then an overall phase and drops out. What sets the price is how well the two *records agree with each other*, not whether anyone knows the true time. The test becomes almost certain and not certain. [The referee](REVIEW8.md) confirms every proof and corrects the wording: finding an influence needs no clock at all, but finding it *and keeping the records* needs them to agree |
 | The clock as an observer | An agent is building the model with every clock inside it |
 
 ## The classical clock (Andrew, 29 December 2026)
