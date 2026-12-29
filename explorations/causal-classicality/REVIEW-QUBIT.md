@@ -23,6 +23,8 @@ Independent scalar phases on these same axes cannot improve the answer. Choose r
 
 In the twisted shift basis the qubit reductions within one list coincide, and those from the two lists sum to identity by sitewise orthogonality. This remains possible at every tie by taking the list basis. Thus all use the same squared Schmidt values p and 1−p. Among N leading modes some weight is at least 2−t/N. The overlap bound for its Kraus contraction gives 1+2√(p(1−p))≥2−t/N, hence p≤P_N(t)≤P₂(t).
 
+**Superseded check.** The later support audit in [REVIEW-BLOCK](REVIEW-BLOCK.md) found a gap in the following cap argument. The proof in [QUBIT](QUBIT.md) now uses that subspace correction. Original reading retained below.
+
 Projecting onto the span of their N waste amplitudes captures at most 2N in squared norm since each orthogonal contraction has rank at most two and operator norm at most one. If it captures s from the next mode then s≤t. The residual has squared Frobenius budget 1+t−s. Since p≤3/4 and t≤1/4, the unconstrained optimum of the two-singular-value overlap would put the first singular value at least one. The constrained optimum is therefore at 1 and √(t−s). This proves the claimed upper bound on c, including zero residual. Its derivative in s is nonpositive and its value at s=0 increases with p over the required interval. Substituting P₂(t) and weakening √(t−t²/4) to √t gives the stated function g(t). Its second derivative is 3/(8t^(3/2))+3/(4√t)>0. At t=4/25, g=11/250 and g′=−31/40. The tangent intercept is 21/125 and its zero is 168/775, below 1/4.
 
 ## Odd dimensions

@@ -1,0 +1,201 @@
+\input{style.tex}
+\newcommand{\ag}{\alpha_G}
+\newcommand{\ad}{\alpha_d}
+\newcommand{\ind}{\mathrm{ind}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Item}[1]{\par\smallskip\textbf{\color{ink}#1}\enspace}
+\begin{document}
+\raggedbottom
+{\color{teal}\sffamily\bfseries QUANTUM MEASUREMENT \hfill WORKING PAPER 12\par}
+\vspace{5mm}
+{\sffamily\bfseries\color{ink}\fontsize{24}{27}\selectfont One bit after many path records\par}
+\vspace{1mm}
+{\sffamily\large How witness correlations change the decay of recoverable interference\par}
+\vspace{3mm}
+{\small Andrew Lee Ward's research programme \quad / \quad 29 December 2026\par}
+{\small Question and direction by Andrew Ward. OpenAI Codex carried out the mathematics, literature searches, simulations, writing and internal checks. No external specialist has reviewed this work.\par}
+\vspace{2mm}
+\section{A question chosen after transmission}
+A detector marks $d$ paths and makes $n$ separately readable records. It sends one bit to a laboratory that still holds the paths coherently. Only then does the laboratory learn which two paths it must compare. How much interference can the detector preserve on the \emph{least favourable} requested pair?
+
+The possible pairs form a graph $G$. Each record must identify a definitely prepared path with error at most $0<e<1/2$, even conditional on earlier records. We compare devices with this guarantee to the subclass whose reports are independent given the path. Both classes permit different response laws at different steps.
+
+\take{\textbf{Result.} For a fixed graph, the two optimal visibilities have different exponential decay rates exactly when some path has two possible partners. On a cycle a single bit recovers asymptotically the entire independent optimum available with unlimited communication. The relative error decreases exponentially, uniformly in the number of paths.}
+
+\begin{center}
+\begin{tikzpicture}[line width=1.15pt,scale=.88,every node/.style={font=\sffamily\small}]
+\foreach \x in {0,6.6}{\fill[mist,rounded corners=4pt] (\x,0) rectangle ++(6.25,2.8);}
+\draw[teal] (1,1.55)--(2.35,1.55) (3.9,1.55)--(5.25,1.55);
+\draw[teal] (7.6,1.55)--(9.2,1.55)--(10.8,1.55);
+\foreach \x/\n in {1/1,2.35/2,3.9/3,5.25/4,7.6/1,10.8/3}{
+\node[fill=teal,text=white,circle,minimum size=6mm] at (\x,1.55) {\n};}
+\node[fill=rust,text=white,circle,minimum size=6mm] at (9.2,1.55) {2};
+\node[ink] at (3.125,2.4) {One partner per path};
+\node[ink] at (9.725,2.4) {Path 2 has two partners};
+\node[ink] at (3.125,.55) {Equal rates};
+\node[ink] at (9.725,.55) {Faster loss under independence};
+\end{tikzpicture}
+\end{center}
+{\small\textbf{Figure 1.} An edge represents an allowed later question. It carries no assumption about spacetime proximity. With two partners, a single independent report cannot devote its entire error budget to confusion with each partner. A detector with memory can select a partner internally and keep it for all $n$ rounds. The external question stays independent of this choice.\par}
+\medskip
+The conclusions concern records that survive outside the recipient's control. Making many copies of one noisy answer satisfies a weaker marginal test and may leave the available fringe unchanged. All calculations assume the Born rule. They do not select one outcome.
+
+\newpage
+\section{Model and sharp exponential rates}
+
+The path register $S$ and marker $E$ start in
+\[
+ d^{-1/2}\sum_{i=0}^{d-1} e^{\mathrm i\theta_i}|i\rangle_S|i\rangle_E .
+\]
+The phases can be varied privately. A fixed instrument on $E$ produces a sealed transcript $H_n=(Y_1,\ldots,Y_n)$ and a return register. Let $\Phi$ be its channel to the return alone. There is no access to $S$ at the detector, no shared entanglement, feedback or side channel. A classical return is diagonal in its message basis. All internal randomness is included in the physical channel.
+
+For each edge $ij$ of a finite simple graph with maximum degree $\Delta\ge1$, define
+\[
+ v_{ij}=\|\Phi(|i\rangle\langle j|)\|_1 .
+\]
+A relative unitary on the return, controlled by the two paths, followed by a balanced interferometer gives a signed mean with amplitude $2v_{ij}/d$ by polar decomposition. For one bit only a phase per value is needed. All other paths score zero. The setting is independent of the realised message. No runs are removed. The recipient can choose a different readout for each question.
+
+\Item{Calibration.} On marker input $i$ let $P_i$ be the joint law of the finite reports. Each is readable by itself using a fixed function $g_k$. For every $k,i$ and prefix $h$ with $P_i(h)>0$ require
+\begin{equation}
+ P_i\{g_k(Y_k)\ne i\mid H_{k-1}=h\}\le e.
+\end{equation}
+Missing answers count as errors. In upper bounds one may replace them by a fixed guess. The reports must coexist at the cut where the return is assessed. Independent reports obey $P_i=\prod_k P_{i,k}$ conditional on the path alone. A shared random variable can invalidate that premise.
+
+Let $V_n$ be the supremum of $\min_{ij\in E(G)}v_{ij}$ under (1), and $V_n^{\ind}$ the independent version. For a stochastic matrix $p(y|i)$ of path guesses write
+\[
+ b_{ij}(p)=\sum_y\sqrt{p(y|i)p(y|j)},\qquad
+ \ag=\max_{p(i|i)\ge1-e}\min_{ij\in E(G)}b_{ij}(p),\qquad
+ \beta=2\sqrt{e(1-e)}.
+\]
+The finite optimisation for $\ag$ uses a common lower bound on all edge sums. Each summand can be replaced by a variable $z\ge0$ satisfying $z^2\le p(y|i)p(y|j)$. A strictly positive feasible matrix exists and compactness gives a maximiser.
+
+\Item{Theorem 1.} For any return budget admitting a bit, including unrestricted returns,
+\begin{equation}
+ \frac{\beta^n}{\Delta}\le V_n\le\beta^n,\qquad
+ \frac{\ag^n}{\Delta}\le V_n^{\ind}\le\ag^n.
+\end{equation}
+The $n$th-root limits at fixed $G$ are $\beta$ and $\ag$. Equality of the limits holds precisely for $\Delta=1$. For variable graphs the log bounds per report differ from their respective log bases by at most $(\log\Delta)/n$.
+
+\newpage
+\section{Proof of Theorem 1}
+
+\Item{The converse.} Dilate the instrument, writing the image of $|i\rangle$ as $\sum_h |h\rangle|u_{ih}\rangle$ with an inaccessible copy of the transcript and $\|u_{ih}\|^2=P_i(h)$. For any alignment on the return, Cauchy--Schwarz bounds the overlap by the sum of products of the norms. Thus
+\[
+ v_{ij}\le B_{ij,n},\qquad B_{ij,k}=\sum_{h:\,|h|=k}\sqrt{P_i(h)P_j(h)} .
+\]
+For a common prefix, group the next report by whether it guesses $i$. Coarse-graining increases affinity by Cauchy--Schwarz. The two probabilities of that guess are $a\ge1-e$ and $c\le e$. The binary affinity $\sqrt{ac}+\sqrt{(1-a)(1-c)}$ decreases in $a$ and increases in $c$ here. Hence each prefix contributes at most its current overlap times $\beta$. Starting at one proves the first upper bound.
+
+Under independence, group each report into its guesses with response matrix $p_k$. The geometric mean bound and joint concavity give on every edge
+\[
+ v_{ij}^{1/n}\le\bigg(\prod_k b_{ij}(p_k)\bigg)^{1/n}
+ \le\frac1n\sum_k b_{ij}(p_k)\le b_{ij}\bigg(\frac1n\sum_k p_k\bigg).
+\]
+The average law meets the calibration constraint. Minimising over edges gives the second upper bound. To attain $\beta$ on edge $ij$, grouping in both orientations forces $p(j|i)=e$ and $p(i|i)=1-e$. Two neighbours demand that same error mass twice. Compactness then makes $\ag<\beta$ for $\Delta\ge2$. A matching can use a binary symmetric channel on each edge and report isolated vertices perfectly.
+
+\Item{One bit for all questions.} At each prefix apply diagonal measurement operators with entries $\sqrt{P_i(y|h)}$ to the working marker, completing impossible rows arbitrarily. Keep the answers. The cumulative diagonal is $D_h=\operatorname{diag}_i\sqrt{P_i(h)}$. For each full history choose a real symmetric contraction $L_h$ with nonnegative off-diagonals. Send the sign of the two-effect measurement $(I\pm L_h)/2$ on the marker. The two off-diagonal entries after summing all hidden histories have opposite signs, so
+\begin{equation}
+ v_{ij}=\sum_h\sqrt{P_i(h)P_j(h)}(L_h)_{ij}.
+\end{equation}
+For dependent records, give every incident edge probability $1/\Delta$ on input $i$ and assign any remainder to a singleton. Record the edge with the first guess. On an edge, each guess names the true endpoint with probability $1-e$ and the other with $e$, using fresh coins. On a singleton always answer correctly. Every prefix passes (1). Choose $L_h$ to swap the selected endpoints and vanish elsewhere, or take zero on singletons. A requested edge has only its own branch in common, giving $\beta^n/\Delta$.
+
+For independent records repeat a maximiser for $\ag$. Use the adjacency matrix divided by $\Delta$ as $L_h$, a contraction by the row sum bound. Equation (3) gives the second lower bound. With an unrestricted link a Fourier measurement of the marker after $D_h$ returns the frequency, aligning every pair to its full affinity. \done
+
+\newpage
+\section{One bit attains the leading factor on cycles}
+
+\Item{Theorem 2.} On cycles with $d\ge3$ let $\ad=\alpha_{C_d}$. At each fixed $e\in(0,1/2)$ there are positive $C_e,c_e$, independent of $d$, such that a single bit suffices for
+\begin{equation}
+ \ad^n(1-C_e\exp(-c_e n))\le V_n^{\ind}\le\ad^n.
+\end{equation}
+The bit can convey a phase correction without revealing which pair the detector used. The proof chooses that internal pair using a law that describes contributions to coherence.
+
+\Item{The optimal reports.} Average an optimiser over simultaneous rotations and reflections of paths and guesses. Concavity preserves optimality. It now has $p(y|i)=x_{y-i}^2$ with $x$ nonnegative, symmetric and of unit norm. Then $\ad=\sum_r x_r x_{r+1}$, maximised over all such vectors with $x_0^2\ge1-e$, even without symmetry since any vector gives a cyclic law. Indices wrap around.
+
+All entries are positive. A vector supported only at zero gives zero. Otherwise adding a small amplitude at a zero next to a positive entry while rescaling the noncentral part gives linear gain at quadratic cost. If the central constraint were slack, stationarity would give a positive adjacency eigenvector, necessarily constant, violating calibration. Thus $x_0^2=1-e$. Fixing $x_0$, stationarity gives $x_{r-1}+x_{r+1}=2\lambda x_r$ away from zero. If $\lambda\le1$, concavity between equal endpoints $x_0=x_d$ contradicts central dominance. Strict convexity and symmetry therefore make $x_1=x_{d-1}$ the largest noncentral entries. Equivalently $x_r$ is proportional to $s^r+s^{d-r}$ for $\lambda=(s+s^{-1})/2$, $0<s<1$.
+
+\Item{The selection rule.} For each edge $a=\{i,j\}$ put $Q_a(y)=x_{y-i}x_{y-j}/\ad$. This probability law has two equal maxima at its endpoints. Other probabilities are at most $x_1^2/\ad$. Testing a vector with mass $1-e$ at zero and $e/2$ on each neighbour gives $\ad\ge\sqrt{2e(1-e)}$. The noncentral edges contribute at most $e$ by the arithmetic-geometric mean inequality. Thus $2x_0x_1\ge\sqrt{2e(1-e)}-e$. Since $2x_1^2\le e$ and $\ad\le1$, each peak exceeds every other entry by at least
+\[
+ \delta=\tfrac12(\sqrt{2e(1-e)}-e)(1-\sqrt{e/[2(1-e)]})>0.
+\]
+From a block of $m=\lceil64/\delta^2\rceil$ reports take the two most frequent symbols, with fixed tie and invalid-edge rules. Under $Q_a^{\otimes m}$ the expected squared Euclidean error of the frequency vector is $(1-\sum_y Q_a(y)^2)/m$. An error of choice requires norm at least $\delta/2$, hence has probability at most $1/16$.
+
+Take a plurality across $b=\lfloor n/m\rfloor$ disjoint blocks with a default if $b=0$. A wrong answer requires at least half the blocks wrong, of probability at most $2^b(1/16)^{b/2}=2^{-b}$. Use the swap in (3) for the selected edge. On external request $a$, (3) equals $\ad^n$ times the probability of selecting $a$ under $Q_a^{\otimes n}$. This proves (4) with $C_e=2$, $c_e=(\log 2)/m$. All mismatches still count. \done
+
+\newpage
+\section{What an observer could establish}
+
+\Item{An operational classical comparison.} Let $\mathcal N$ map an arbitrary path input through marking and the fixed detector to the retained paths and return. Let $\mathcal D$ dephase the input in the marking basis. For any input including an untouched reference, the trace distance of the two outputs of $\mathcal N$ and $\mathcal N\mathcal D$ is bounded by
+\begin{equation}
+ D_n=\min\{1,(d-1)\beta^n/2,\ \beta^{n/2}+\beta^n\}.
+\end{equation}
+Indeed purify the input as $\sum_i |i\rangle|a_i\rangle$. Each off-diagonal contribution has trace norm at most $\beta^n\|a_i\|\|a_j\|$. Sum and use $(\sum_i\|a_i\|)^2\le d$.
+
+For a dimension-free estimate, consider a virtual plurality vote among the protected reports. On input $i$ write $Z_k=1$ for a wrong guess and $-1$ otherwise. An error requires $\sum_k Z_k\ge0$. With $w=\frac12\log[(1-e)/e]$, (1) gives $\E[\exp(wZ_k)\mid H_{k-1}]\le\beta$. Iteration and Markov's inequality bound the vote error by $\beta^n$ on every input path.
+
+Dephase the hidden transcript before discarding it. In each block split the unnormalised vector into the term on the voted path and its orthogonal remainder. The squared norms of the remainders sum to $\eta\le\beta^n$. Dephasing the retained path implements the rival. The correct diagonal term stays fixed. The cross terms cost at most $\sqrt{(1-\eta)\eta}$ in trace distance by Cauchy--Schwarz and the remainders at most $\eta$. Discard the other systems. This proves (5).
+
+For any subsequent effect $F$, its pullback $A=\mathcal N^\dagger F$ satisfies $\|A-\mathcal D A\|_\infty\le D_n$ by varying the input state. Replacing each measurement by its diagonal gives a common classical simulation. Two pullbacks $A,B$ obey
+\[
+ \|[A,B]\|_\infty\le2D_n
+\]
+by expanding $[A-\mathcal D A,B-I/2]+[\mathcal D A-I/2,B-\mathcal D B]$. The centred effects have norm at most $1/2$. The basis, input port and marker are supplied. Another observer who can reverse the sealed writes has a different channel.
+
+\Item{A falsifiable calibration.} Compare three record factories. Repeat one noisy answer, reuse an internally selected neighbour with fresh guesses, or make independent cyclic reports. The first can pass every marginal check yet fail (1) after a wrong answer. An observed contrast above the independent bound, with certified apparatus and uncertainty, would challenge the joint independence or channel assumptions. A smaller signal could simply indicate poor alignment. No phase test by itself certifies the hidden error law.
+
+Uniformity in (4) does not remove physical costs. The experiment uses $n$ blank records, time for counting, coherent storage and a stable phase standard. Each raw amplitude is $2v/d$. A signed port score has second moment $2/d$, so $N$ independent trials give normalised variance at most $d/(2N)$. No thermodynamic cost or universal time scale follows.
+
+\newpage
+\section{A five-path test with four readers}
+
+Use the same marked state on every run. After the detector has committed the protected records and isolated its one-bit return, choose privately between a path calibration and a phase trial. Measuring $S$ in the path basis gives joint probabilities $P_i(h)/5$ for path $i$ and transcript $h$. On a phase trial choose the edge independently, apply a private random sign to one endpoint and multiply the signed port result by that sign. This cancels a constant detector bias. The phase standard and aligned measurements must be fixed using separate calibration. Include every miss.
+
+\Item{A finite separation.} Take $e=1/4$. The path-conditional product model has a particularly simple upper bound. Write the symmetric amplitude vector from Section 4 as $(x_0,a,b,b,a)$. Then
+\[
+ \alpha_5=2x_0a+2ab+b^2
+ \le \tfrac25 x_0^2+3(a^2+b^2)
+ =\tfrac25+\tfrac{11}{10}e.
+\]
+Indeed $2x_0a\le(2/5)x_0^2+(5/2)a^2$ and $2ab\le a^2/2+2b^2$. Thus even unlimited communication leaves at least one edge with visibility at most $(27/40)^4$. By contrast the shared-edge protocol of Section 3 gives $\beta^4/2=9/32$ on \emph{every} edge with one bit. The error indicators in that protocol are independent given the path. The identities of the wrong answers are correlated.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}
+\toprule
+\textbf{Protocol or bound} & \textbf{Weakest visibility} & \textbf{Raw amplitude} \\
+\midrule
+Product reports, any return & $\le(27/40)^4$ & $\le(2/5)(27/40)^4$\\
+Product control, one bit & $9/128$ & $9/320$\\
+Shared edge, fresh guesses, one bit & $9/32$ & $9/80$\\
+Copies of one guess, one bit & $\sqrt3/4$ & $\sqrt3/10$\\
+\bottomrule
+\end{tabularx}\end{center}
+The last three devices all report the true path with probability $3/4$ and each neighbour with probability $1/8$. For the product control use independent draws and $L_h=A_{C_5}/2$. Adjacent single-report affinity is $2\sqrt{3/32}$, giving the stated value by (3). For copies retain the initial edge internally and repeat the first answer. That control violates (1).
+
+On calibration runs the first two guesses are both wrong in opposite directions with probability $1/32$ for the product control and zero for the other two. Exactly one is wrong with probability $3/8$ for the product and shared-edge devices and zero for copies. These easy tests distinguish the specified controls. Passing them cannot certify arbitrary hidden devices.
+
+\Item{Scope.} This is a design calculation. A violation of the product ceiling requires lower confidence limits on all five signed amplitudes and upper limits on all calibration errors, allowing for systematic uncertainty. For example, if every marginal error has an upper confidence bound of $0.27$, the product ceiling becomes $0.697^4<9/32$. Testing that null only needs marginal calibration because the null itself supplies independence. The test distinguishes physical models of reporting. It cannot separate interpretations with identical outcome probabilities.
+
+\newpage
+\section{Scope, precedents and open questions}
+
+\Item{What was already available.} The pairwise information--disturbance relation is established. Patekar and Hofmann [1] connect recoverable pair coherence to classical affinity. Kiukas, McNulty and Pellonpää [2] bound coherence under joint measurability. Miatto and colleagues [3] optimise coherence recovery with partial environmental access. Riedel, Zurek and Zwolak [4] connect redundant records and consistent histories. Strasberg [5] explicitly factorises affinities of independent records and treats probability sum rules. Exponential suppression itself is established.
+
+Nageswaran and Narayan [6] obtain the binary exponent $-\log\beta$ for a repeated privacy problem and use matched pairs. Their decision error can be controlled by one hard pair. Here we maximise the smallest surviving coherence over a graph. The recurrence in Section 4 belongs to Fourier uncertainty theory [7]. The infinite-line value $\sqrt{e(2-e)}$ is already encoded in the number--angle relation of Busch, Kiukas and Werner [8].
+
+\Item{The narrower contribution.} In our search we found no earlier example combining the graph criterion of Theorem 1 with the uniform one-bit construction of Theorem 2. A related deposit [9] describes correlated records and repeated monitors. We could check only its public description. Priority remains uncertain. The output bound (5) uses a standard information--disturbance argument. It does not solve the state-independent approximate causal decoherence problem raised in [10, Section 9].
+
+\ssec{Sources and scope checked}
+{\small
+[1] K. Patekar and H. F. Hofmann, \arx{1905.09978}, Section V, Eqs. (16)--(18).\par
+[2] J. Kiukas, D. McNulty and J.-P. Pellonpää, \arx{2011.07239}, Proposition 1.\par
+[3] F. M. Miatto, K. Piché, T. Brougham and R. W. Boyd, \arx{1502.07030}, Eqs. (3)--(6).\par
+[4] C. J. Riedel, W. H. Zurek and M. Zwolak, \arx{1312.0331}, Sections IV--VI.\par
+[5] P. Strasberg, \arx{2610.09845}, Eqs. (33)--(35) and (39).\par
+[6] A. Nageswaran and P. Narayan, \arx{1802.07851}, Section IV and Eq. (68).\par
+[7] R. F. Werner, \arx{1601.03843}, Eq. (27) and Section 5.\par
+[8] P. Busch, J. Kiukas and R. F. Werner, \arx{1604.00566}, Eq. (14) and Section VI.B.\par
+[9] P. Bavaro, \href{https://zenodo.org/records/22647510}{Zenodo record 22647510}, public description only.\par
+[10] N. Ormrod, T. van der Lugt, Y. Y\={i}ng and J. K. Korbicz, \arx{2605.07090}.\par}
+\medskip
+\Item{What remains open.} Which experimentally checkable memory conditions force an intermediate rate between the two in (2)? Can a detector attain the optimal dependent prefactor? How much of (4) survives a finite time to read protected reports before transmission? These are questions about observable statistics within unitary quantum mechanics. The model leaves the existence of a unique outcome unexplained.
+\end{document}

@@ -101,14 +101,14 @@ transcripts before taking the signed visibility. In the copy control only
 the first answer is drawn, then every reader receives that answer. Both
 cycle sizes gave the same values, with all 364 path and reader checks passing.
 
-| Error | Independent, 1 reader | 2 readers | 4 readers | Copies, any tested count |
+| Error | Shared edge, 1 reader | 2 readers | 4 readers | Copies, any tested count |
 |---:|---:|---:|---:|---:|
 | 0.10 | 0.300000 | 0.180000 | 0.064800 | 0.300000 |
 | 0.25 | 0.433013 | 0.375000 | 0.281250 | 0.433013 |
 
 The same individual error rate can accompany very different edge signals.
 The construction isolates the effect of sharing one noisy answer versus
-drawing independent answers.
+drawing fresh errors given the same hidden edge. An earlier heading called the latter independent. The full reports are dependent given the path alone.
 
 ## Largest absolute errors
 
@@ -128,7 +128,7 @@ individual diagnostic.
 | Signed means, coherent, fully dephased and 20% dephased | 3.54e-16, 0 and 2.78e-16 |
 | Five-path isometry and edge norms | 5.55e-16 and 2.22e-16 |
 | Memory completeness and reader errors | 1.33e-15 and 2.78e-17 |
-| Memory visibility, independent and copied | 5.55e-17 each |
+| Memory visibility, shared edge and copied | 5.55e-17 each |
 
 The tests leave open which readouts optimise performance outside these
 specified devices, and how imperfect alignment affects the observable signal.
