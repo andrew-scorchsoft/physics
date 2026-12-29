@@ -1,0 +1,6 @@
+2D V_flat = 1/2 tau^2 ; order-1 and order-3 terms: 0 0
+  V/V_flat-1 = tau^2 * -A*H**2/24 ; equals Gibbons-Solodukhin (73): True
+  tau_V/tau = 1 + c H^2 tau^2, c = -A/48 {'de Sitter': -1/48, 'a~t^1/2': 1/48, 'a~t^2/3': 1/96, 'a~t': 0}
+4D V_flat = pi/24 tau^4 ; order-1 and order-3 terms: 0 0
+  V/V_flat-1 = tau^2 * -H**2*(4*A + 1)/30 ; equals Gibbons-Solodukhin (73): True
+  tau_V/tau = 1 + c H^2 tau^2, c = -(4*A + 1)/120 {'de Sitter': -1/24, 'a~t^1/2': 1/40, 'a~t^2/3': 1/120, 'a~t': -1/120}

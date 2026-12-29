@@ -1,0 +1,250 @@
+
+blur rho=1 T=4 switch=2 webs=1000 points~623 signal amp=6.985e-03 true=1.500e-03 averaged frozen rule at density 1 (modes)=3.633e-03
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen         3.683e-03      0.250 ±  0.009      0.240      0.400   0.37
+  sender        -3.936e-03      0.218 ±  0.005      0.207      0.808   0.31
+  new only       5.888e-03      0.320 ±  0.009      0.307      0.705   0.34
+  old only      -2.911e-03      0.210 ±  0.006      0.195      0.665   0.35
+  mean label     2.241e-03      0.248 ±  0.008      0.211      0.269   0.37
+  average mass   2.692e-03      0.243 ±  0.008      0.213      0.297   0.37
+  step          -2.741e-02      1.362 ±  0.041      1.257      4.357   0.36
+
+blur rho=1 T=6 switch=3 webs=1000 points~1494 signal amp=5.105e-03 true=-8.359e-04 averaged frozen rule at density 1 (modes)=-2.362e-03
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen        -2.385e-03      0.230 ±  0.006      0.222      0.381   0.34
+  sender        -3.184e-03      0.310 ±  0.011      0.292      0.555   0.39
+  new only      -3.272e-03      0.225 ±  0.006      0.219      0.527   0.32
+  old only       3.818e-03      0.229 ±  0.006      0.218      0.940   0.30
+  mean label     5.957e-04      0.139 ±  0.004      0.127      0.313   0.32
+  average mass   2.523e-04      0.128 ±  0.004      0.118      0.248   0.34
+  step           2.277e-02      2.224 ±  0.069      2.037      5.130   0.40
+
+blur rho=1 T=8 switch=4 webs=400 points~3042 signal amp=3.602e-03 true=-3.415e-03 averaged frozen rule at density 1 (modes)=-1.219e-03
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen        -1.201e-03      0.225 ±  0.011      0.210      0.655   0.37
+  sender        -3.755e-03      0.455 ±  0.022      0.425      0.464   0.39
+  new only       1.767e-03      0.187 ±  0.008      0.179      1.451   0.34
+  old only      -1.653e-03      0.161 ±  0.007      0.152      0.515   0.34
+  mean label    -1.691e-03      0.179 ±  0.010      0.162      0.511   0.36
+  average mass  -1.550e-03      0.164 ±  0.007      0.151      0.543   0.34
+  step          -5.720e-04      5.237 ±  0.259      4.272      5.289   0.40
+  old+ins       -4.246e-03      0.445 ±  0.019      0.445      0.501   0.36
+  new+ins        4.236e-03      0.527 ±  0.020      0.543      2.189   0.31
+  gen           -1.201e-03      0.225 ±  0.010      0.210      0.655   0.37
+
+point rho=1 T=12 switch=6 webs=400 points~2712 signal amp=1.816e-03 true=nan averaged frozen rule at density 1 (modes)=nan
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen        -1.206e-02      2.203 ±  0.072      2.302        nan   0.25
+  sender        -1.544e-02      2.034 ±  0.072      2.020        nan   0.26
+  new only       8.550e-04      0.064 ±  0.002      0.065        nan   0.27
+  old only       1.483e-03      0.017 ±  0.001      0.016        nan   0.30
+  mean label    -1.533e-03      0.025 ±  0.001      0.026        nan   0.32
+  average mass  -1.653e-03      0.007 ±  0.000      0.006        nan   0.43
+  step           7.267e-02     89.910 ±  2.918     89.158        nan   0.30
+
+blur rho=1 T=12 switch=6 webs=400 points~9468 signal amp=2.742e-03 true=-2.719e-03 averaged frozen rule at density 1 (modes)=-4.739e-04
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen        -5.153e-04      0.259 ±  0.013      0.223      0.845   0.38
+  sender        -3.363e-03      0.516 ±  0.019      0.504      0.567   0.31
+  new only       3.810e-04      0.089 ±  0.004      0.079      1.134   0.36
+  old only       1.306e-03      0.158 ±  0.007      0.154      1.476   0.33
+  mean label    -1.041e-03      0.140 ±  0.006      0.126      0.628   0.34
+  average mass  -1.248e-03      0.157 ±  0.006      0.146      0.559   0.34
+  step           7.860e-02     20.909 ±  0.860     19.237     36.272   0.33
+  old+ins       -1.304e-03      0.393 ±  0.017      0.362      0.649   0.33
+  new+ins       -3.317e-03      0.629 ±  0.027      0.593      0.665   0.35
+  gen           -5.153e-04      0.259 ±  0.012      0.223      0.845   0.38
+
+blur rho=1 T=16 switch=8 webs=200 points~22783 signal amp=8.698e-04 true=-5.814e-04 averaged frozen rule at density 1 (modes)=1.506e-03
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen         1.473e-03      0.655 ±  0.038      0.544      2.451   0.33
+  sender        -9.712e-04      0.812 ±  0.042      0.698      0.926   0.31
+  new only      -2.497e-04      0.182 ±  0.012      0.171      0.422   0.36
+  old only      -4.702e-04      0.185 ±  0.011      0.162      0.225   0.39
+  mean label     3.371e-04      0.206 ±  0.013      0.198      1.076   0.38
+  average mass   1.358e-04      0.147 ±  0.008      0.139      0.837   0.33
+  step          -9.466e-01    411.103 ± 23.226    396.656   1162.375   0.30
+  old+ins       -8.794e-04      0.859 ±  0.051      0.736      0.923   0.34
+  new+ins       -6.788e-03      3.084 ±  0.187      2.764      7.771   0.36
+  gen            1.473e-03      0.655 ±  0.037      0.544      2.451   0.33
+
+blur rho=1 T=18 switch=6 webs=100 points~33174 signal amp=5.578e-04 true=3.858e-04 averaged frozen rule at density 1 (modes)=4.585e-04
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen         3.966e-04      0.541 ±  0.038      0.591      0.539   0.28
+  sender        -1.218e-03      1.385 ±  0.105      1.212      3.188   0.32
+  new only       3.955e-04      0.271 ±  0.028      0.202      0.270   0.35
+  old only       7.041e-04      0.371 ±  0.033      0.338      0.679   0.37
+  mean label     7.229e-04      0.390 ±  0.033      0.325      0.718   0.37
+  average mass  -5.357e-04      0.305 ±  0.027      0.271      1.680   0.34
+
+point rho=1 T=20 switch=10 webs=200 points~20956 signal amp=8.442e-04 true=nan averaged frozen rule at density 1 (modes)=nan
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen        -1.345e-02      5.585 ±  0.272      5.680        nan   0.29
+  sender        -1.486e-02      4.168 ±  0.207      3.880        nan   0.27
+  new only      -5.805e-04      0.035 ±  0.002      0.034        nan   0.28
+  old only      -2.672e-04      0.025 ±  0.001      0.024        nan   0.27
+  mean label     7.660e-04      0.007 ±  0.000      0.007        nan   0.35
+  average mass   7.744e-04      0.009 ±  0.000      0.008        nan   0.33
+  step          -1.456e+00   2760.998 ±157.458   2714.654        nan   0.33
+
+blur rho=1 T=20 switch=10 webs=200 points~46790 signal amp=1.701e-03 true=5.999e-04 averaged frozen rule at density 1 (modes)=2.349e-03
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen         2.265e-03      0.475 ±  0.024      0.492      1.088   0.28
+  sender         6.356e-04      0.296 ±  0.015      0.277      0.296   0.29
+  new only      -4.786e-04      0.098 ±  0.004      0.093      0.642   0.27
+  old only      -1.747e-04      0.045 ±  0.003      0.048      0.458   0.30
+  mean label     5.464e-04      0.105 ±  0.005      0.115      0.109   0.25
+  average mass   6.169e-04      0.115 ±  0.005      0.123      0.115   0.24
+  step          -9.455e-01    662.563 ± 36.420    545.289    863.825   0.33
+
+blur rho=1 T=20 switch=15 webs=200 points~46892 signal amp=7.406e-04 true=-4.936e-04 averaged frozen rule at density 1 (modes)=2.227e-04
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen         2.112e-04      0.796 ±  0.061      0.622      1.239   0.40
+  sender        -1.561e-03      0.683 ±  0.036      0.722      1.594   0.28
+  new only      -5.045e-04      0.237 ±  0.017      0.232      0.237   0.38
+  old only      -1.922e-04      0.118 ±  0.006      0.112      0.424   0.30
+  mean label    -3.407e-04      0.158 ±  0.008      0.161      0.259   0.31
+  average mass   6.579e-04      0.270 ±  0.015      0.290      1.578   0.32
+
+blur rho=1 T=24 switch=6 webs=60 points~85988 signal amp=1.891e-04 true=1.554e-04 averaged frozen rule at density 1 (modes)=-1.674e-04
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen        -1.561e-04      0.886 ±  0.115      0.747      1.867   0.39
+  sender        -2.001e-03      3.887 ±  0.447      3.994     12.033   0.35
+  new only      -4.807e-04      0.739 ±  0.053      0.771      3.442   0.22
+  old only       4.310e-04      0.614 ±  0.046      0.605      1.579   0.23
+  mean label    -4.764e-04      0.698 ±  0.055      0.704      3.411   0.24
+  average mass   1.186e-04      0.292 ±  0.025      0.272      0.349   0.25
+
+point rho=1 T=28 switch=14 webs=100 points~80473 signal amp=5.096e-04 true=nan averaged frozen rule at density 1 (modes)=nan
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen        -1.304e-02      7.875 ±  0.498      8.273        nan   0.21
+  sender        -1.407e-02      7.693 ±  0.467      8.463        nan   0.22
+  new only      -4.594e-04      0.014 ±  0.001      0.015        nan   0.26
+  old only      -3.707e-04      0.012 ±  0.001      0.012        nan   0.25
+  mean label    -4.701e-04      0.003 ±  0.000      0.003        nan   0.31
+  average mass  -4.083e-04      0.016 ±  0.001      0.016        nan   0.25
+
+blur rho=1 T=28 switch=14 webs=100 points~145683 signal amp=1.076e-03 true=8.807e-04 averaged frozen rule at density 1 (modes)=1.962e-03
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen         1.912e-03      0.749 ±  0.066      0.793      1.214   0.35
+  sender         3.577e-04      0.412 ±  0.031      0.415      0.636   0.35
+  new only      -3.207e-04      0.106 ±  0.010      0.094      1.122   0.36
+  old only      -3.286e-04      0.107 ±  0.008      0.104      1.129   0.31
+  mean label    -3.454e-04      0.113 ±  0.011      0.103      1.145   0.35
+  average mass  -3.388e-04      0.112 ±  0.009      0.115      1.139   0.31
+
+blur rho=1 T=30 switch=6 webs=40 points~184718 signal amp=2.179e-04 true=-1.997e-04 averaged frozen rule at density 1 (modes)=2.284e-04
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen         2.352e-04      0.570 ±  0.060      0.531      2.073   0.24
+  sender        -1.966e-03      3.315 ±  0.370      3.552      8.742   0.28
+  new only       2.497e-04      0.430 ±  0.051      0.425      2.105   0.33
+  old only       2.803e-04      0.424 ±  0.049      0.433      2.242   0.31
+  mean label     2.057e-04      0.386 ±  0.045      0.335      1.899   0.33
+  average mass   3.570e-04      0.523 ±  0.057      0.570      2.606   0.29
+
+blur rho=1 T=30 switch=22.5 webs=30 points~185026 signal amp=2.417e-04 true=-1.212e-04 averaged frozen rule at density 1 (modes)=1.690e-03
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen         1.489e-03      2.239 ±  0.281      1.765      7.016   0.19
+  sender        -4.268e-04      0.734 ±  0.062      0.772      1.456   0.12
+  new only       2.185e-04      0.289 ±  0.031      0.309      1.434   0.11
+  old only       2.456e-04      0.297 ±  0.030      0.292      1.545   0.12
+  mean label     2.946e-04      0.353 ±  0.037      0.336      1.755   0.17
+  average mass   3.120e-04      0.376 ±  0.040      0.374      1.830   0.16
+
+blur rho=1 T=36 switch=18 webs=17 points~352261 signal amp=1.252e-03 true=8.383e-04 averaged frozen rule at density 1 (modes)=1.711e-03
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen         2.045e-03      0.700 ±  0.148      0.553      1.179   0.32
+  sender        -3.222e-05      0.292 ±  0.043      0.311      0.751   0.26
+  new only       7.838e-05      0.035 ±  0.005      0.028      0.608   0.24
+  old only       1.563e-04      0.051 ±  0.013      0.029      0.547   0.53
+  mean label     2.656e-04      0.079 ±  0.014      0.079      0.464   0.36
+  average mass   2.096e-04      0.066 ±  0.010      0.055      0.506   0.23
+
+blur rho=4 T=6 switch=3 webs=200 points~7405 signal amp=5.105e-03 true=-8.359e-04 averaged frozen rule at density 1 (modes)=-2.362e-03
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen        -1.712e-03      0.097 ±  0.005      0.094      0.197   0.27
+  sender        -4.617e-04      0.085 ±  0.004      0.095      0.112   0.24
+  new only      -3.286e-03      0.109 ±  0.005      0.119      0.492   0.24
+  old only       3.782e-03      0.113 ±  0.005      0.116      0.912   0.25
+  mean label     5.922e-04      0.069 ±  0.003      0.070      0.288   0.30
+  average mass   2.196e-04      0.062 ±  0.003      0.062      0.216   0.29
+  step           2.299e-02      1.047 ±  0.054      1.073      4.784   0.29
+
+blur rho=4 T=8 switch=4 webs=200 points~14689 signal amp=3.602e-03 true=-3.415e-03 averaged frozen rule at density 1 (modes)=-1.219e-03
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen        -2.745e-03      0.157 ±  0.008      0.163      0.244   0.27
+  sender        -3.093e-03      0.182 ±  0.008      0.189      0.202   0.25
+  new only       1.852e-03      0.102 ±  0.005      0.111      1.466   0.26
+  old only      -1.718e-03      0.088 ±  0.004      0.095      0.479   0.26
+  mean label    -1.710e-03      0.085 ±  0.004      0.078      0.481   0.33
+  average mass  -1.545e-03      0.076 ±  0.004      0.077      0.525   0.30
+  step          -4.706e-02      3.226 ±  0.185      3.148     12.537   0.33
+  old+ins       -4.953e-03      0.260 ±  0.011      0.293      0.499   0.24
+  new+ins       -1.614e-04      0.132 ±  0.008      0.112      0.913   0.32
+  gen           -2.745e-03      0.157 ±  0.008      0.163      0.244   0.27
+
+blur rho=4 T=12 switch=6 webs=100 points~43657 signal amp=2.742e-03 true=-2.719e-03 averaged frozen rule at density 1 (modes)=-4.739e-04
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen        -2.102e-03      0.179 ±  0.013      0.177      0.287   0.27
+  sender        -2.677e-03      0.185 ±  0.011      0.198      0.185   0.22
+  new only       3.983e-04      0.042 ±  0.004      0.039      1.138   0.34
+  old only       1.347e-03      0.072 ±  0.005      0.084      1.485   0.27
+  mean label    -1.083e-03      0.063 ±  0.004      0.066      0.600   0.26
+  average mass  -1.289e-03      0.070 ±  0.004      0.082      0.526   0.26
+  step          -1.009e-02      6.917 ±  0.539      6.721      7.388   0.32
+
+blur rho=4 T=16 switch=8 webs=60 points~102294 signal amp=8.698e-04 true=-5.814e-04 averaged frozen rule at density 1 (modes)=1.506e-03
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen         3.276e-05      0.335 ±  0.022      0.405      0.781   0.18
+  sender        -9.121e-04      0.355 ±  0.030      0.298      0.518   0.23
+  new only      -2.703e-04      0.079 ±  0.007      0.080      0.366   0.25
+  old only      -4.915e-04      0.086 ±  0.007      0.083      0.134   0.25
+  mean label     3.585e-04      0.083 ±  0.007      0.091      1.084   0.26
+  average mass   1.519e-04      0.065 ±  0.006      0.058      0.846   0.27
+
+blur rho=4 T=20 switch=15 webs=25 points~205643 signal amp=7.406e-04 true=-4.936e-04 averaged frozen rule at density 1 (modes)=2.227e-04
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen        -5.325e-04      0.381 ±  0.054      0.411      0.377   0.30
+  sender        -7.289e-04      0.170 ±  0.024      0.165      0.359   0.21
+  new only      -5.091e-04      0.094 ±  0.011      0.094      0.094   0.19
+  old only      -1.794e-04      0.052 ±  0.008      0.047      0.427   0.37
+  mean label    -3.278e-04      0.071 ±  0.014      0.041      0.235   0.38
+  average mass   6.511e-04      0.113 ±  0.014      0.085      1.550   0.20
+
+blur rho=16 T=4 switch=2 webs=60 points~15361 signal amp=6.985e-03 true=1.500e-03 averaged frozen rule at density 1 (modes)=3.633e-03
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen         1.870e-03      0.061 ±  0.005      0.065      0.081   0.22
+  sender        -6.929e-04      0.048 ±  0.004      0.046      0.317   0.32
+  new only       6.233e-03      0.089 ±  0.009      0.093      0.683   0.35
+  old only      -2.869e-03      0.055 ±  0.006      0.054      0.628   0.33
+  mean label     2.383e-03      0.050 ±  0.005      0.053      0.136   0.31
+  average mass   2.893e-03      0.054 ±  0.005      0.047      0.207   0.32
+  step          -4.236e-03      0.225 ±  0.020      0.214      0.851   0.27
+
+blur rho=16 T=6 switch=3 webs=40 points~34119 signal amp=5.105e-03 true=-8.359e-04 averaged frozen rule at density 1 (modes)=-2.362e-03
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen        -1.102e-03      0.060 ±  0.007      0.043      0.079   0.33
+  sender        -9.649e-05      0.048 ±  0.006      0.038      0.152   0.26
+  new only      -3.385e-03      0.053 ±  0.007      0.056      0.502   0.34
+  old only       3.903e-03      0.057 ±  0.006      0.056      0.930   0.28
+  mean label     6.206e-04      0.038 ±  0.003      0.047      0.288   0.22
+  average mass   2.430e-04      0.031 ±  0.003      0.030      0.213   0.25
+  step           4.881e-03      0.359 ±  0.033      0.352      1.175   0.21
+
+blur rho=16 T=8 switch=4 webs=60 points~66011 signal amp=3.602e-03 true=-3.415e-03 averaged frozen rule at density 1 (modes)=-1.219e-03
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen        -3.041e-03      0.078 ±  0.007      0.072      0.130   0.24
+  sender        -3.118e-03      0.075 ±  0.008      0.058      0.111   0.33
+  new only       1.807e-03      0.052 ±  0.005      0.047      1.451   0.27
+  old only      -1.675e-03      0.045 ±  0.004      0.041      0.485   0.28
+  mean label    -1.649e-03      0.044 ±  0.004      0.040      0.492   0.29
+  average mass  -1.501e-03      0.039 ±  0.004      0.036      0.533   0.30
+
+blur rho=16 T=12 switch=6 webs=8 points~189629 signal amp=2.742e-03 true=-2.719e-03 averaged frozen rule at density 1 (modes)=-4.739e-04
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen        -2.441e-03      0.089 ±  0.019      0.064      0.131   0.47
+  sender        -2.570e-03      0.117 ±  0.027      0.057      0.122   0.53
+  new only       3.812e-04      0.016 ±  0.004      0.006      1.131   0.61
+  old only       1.329e-03      0.048 ±  0.012      0.048      1.477   0.57
+  mean label    -1.069e-03      0.035 ±  0.010      0.023      0.603   0.66
+  average mass  -1.267e-03      0.043 ±  0.012      0.033      0.531   0.62

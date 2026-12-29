@@ -1,0 +1,6 @@
+mu0=1.0 lambda=0.1: kappa=0.0250  max remainder 0.24375  bound 0.25  sharper bound (1-c/D)/4=0.24375  cut integral error 2.2e-57
+mu0=1.0 lambda=1.0: kappa=0.2481  max remainder 0.18937  bound 0.25  sharper bound (1-c/D)/4=0.18937  cut integral error 2.6e-58
+mu0=1.0 lambda=10.0: kappa=1.8399  max remainder 0.01788  bound 0.25  sharper bound (1-c/D)/4=0.01788  cut integral error 3.4e-56
+mu0=0.01 lambda=1.0: kappa=0.6931  max remainder 0.00020  bound 0.25  sharper bound (1-c/D)/4=0.00020  cut integral error 3.6e-61
+mu0=5.0 lambda=0.5: kappa=0.0559  max remainder 0.24375  bound 0.25  sharper bound (1-c/D)/4=0.24375  cut integral error 5.2e-50
+mu0=0.2 lambda=6.0: kappa=1.6207  max remainder 0.00219  bound 0.25  sharper bound (1-c/D)/4=0.00219  cut integral error 6.6e-57

@@ -1,0 +1,16 @@
+lemma 5: n 3 largest |Q| 0.4583 bound 3.79
+lemma 5: n 10 largest |Q| 0.2791 bound 4.93
+lemma 5: n 30 largest |Q| 0.1572 bound 6.78
+lemma 5: n 100 largest |Q| 0.1163 bound 10.4
+lemma 5: n 300 largest |Q| 0.0504 bound 16.26
+K_s tau 4.0 mean -0.191 +- 0.00052 true -0.19155 | mean square 0.047365 +- 0.000139 formula 0.047518
+K_s tau 8.0 mean 0.06542 +- 0.00057 true 0.06491 | mean square 0.017455 +- 7.5e-05 formula 0.017507
+K_s tau 12.0 mean 0.03827 +- 0.00094 true 0.03731 | mean square 0.010262 +- 8.6e-05 formula 0.010318
+floor: D 0.5 tau 6.0 exact rule rms 0.207 +- 0.001 floor 0.124 mean 0.078 true 0.075
+floor: D 0.5 tau 10.0 exact rule rms 0.226 +- 0.002 floor 0.16 mean -0.121 true -0.123
+floor: D 0.5 tau 20.0 exact rule rms 0.293 +- 0.007 floor 0.159 mean 0.086 true 0.084
+floor: D 0.5 tau 30.0 exact rule rms 0.401 +- 0.026 floor 0.18 mean -0.047 true -0.043
+floor: D 1.0 tau 6.0 exact rule rms 0.508 +- 0.004 floor 0.303 mean 0.082 true 0.075
+floor: D 1.0 tau 10.0 exact rule rms 0.881 +- 0.014 floor 0.446 mean -0.12 true -0.123
+floor: D 1.0 tau 20.0 exact rule rms 4.36 +- 0.26 floor 1.264 mean 0.303 true 0.084
+floor: D 1.0 tau 30.0 exact rule rms 23.96 +- 2.753 floor 3.927 mean 2.076 true -0.043

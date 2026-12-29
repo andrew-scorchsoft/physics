@@ -1,0 +1,6 @@
+rho=200 filter=0: P(leaves vacuum)=1.226e-02+-1.9e-04  bound=1.250e-02  ratio=0.981
+rho=200 filter=0.5: P(leaves vacuum)=6.418e-03+-9.7e-05  bound=6.250e-03  ratio=1.027
+rho=200 filter=2: P(leaves vacuum)=7.788e-04+-1.2e-05  bound=7.353e-04  ratio=1.059
+rho=1000 filter=0: P(leaves vacuum)=2.440e-03+-3.9e-05  bound=2.500e-03  ratio=0.976
+rho=1000 filter=0.5: P(leaves vacuum)=1.250e-03+-2.0e-05  bound=1.250e-03  ratio=1.000
+rho=1000 filter=2: P(leaves vacuum)=1.551e-04+-2.4e-06  bound=1.471e-04  ratio=1.055

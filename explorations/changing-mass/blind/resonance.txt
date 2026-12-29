@@ -1,0 +1,5 @@
+osc L=3 tau=  10 G=-0.2293 
+osc L=3 tau=  20 G=+0.2090 
+osc L=3 tau=  40 G=-39.4731 
+osc L=3 tau=  60 G=-2019.8225 
+osc L=3 tau=  80 G=+6943.3933 

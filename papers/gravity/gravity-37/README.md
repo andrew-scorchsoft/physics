@@ -1,6 +1,6 @@
 # Is the vacuum the most entangled state of a ball once gravitons count?
 
-**Gravity 37 · Version 4, 28 December 2026 · AI-assisted research, not reviewed by a specialist**
+**Gravity 37 · Version 5, 29 December 2026 · AI-assisted research, not reviewed by a specialist**
 
 [Read the paper](most-entangled-ball-with-gravitons.pdf) · [LaTeX](manuscript.tex) · [Notes, referees' reports and code](../../../explorations/most-entangled/README.md)
 
@@ -22,6 +22,7 @@ In 2015 Ted Jacobson showed that Einstein's equation follows from an idea about 
 - Van den Berg, Vi and Erices each held the spacetime volume fixed this month, at first order, and got Einstein's equation. None of them looked at gravitons or a maximum.
 - **Much of the argument for the maximum was already in print.** Bueno, Min, Speranza and Visser said in 2016 what a proof would need. Toupin wrote the change in entropy as a negative part plus a geometric part, and named the geometric part but didn't calculate it. For gravitons that's the part that decides the answer, and it's the part we work out.
 - Jensen, Sorce and Speranza said in 2023 that empty space needn't be the maximum, and left gravitons to future work. Their formula already covers photons in a flat ball.
+- Bianchi argued in 2012 that a flat horizon's area and its entanglement change together, gravitons included.
 - For the whole visible patch of de Sitter space, a maximum was already known (Chandrasekaran, Longo, Penington and Witten), and Klinger, Kudler-Flam and Satishchandran include gravitons. Ours is about smaller balls.
 - The formula for the change in entropy is standard. Kudler-Flam and others made it precise in 2023.
 - Dain and Friedrich, and Jezierski, showed long ago that two functions are enough to describe the waves in the proof.
@@ -38,13 +39,13 @@ For the result at fixed spacetime volume, the maximum for gravitons in a ball, a
 - Exact solutions of Einstein's equation also agree: to 2 parts in a billion for flat plane waves, and 2 parts in 10 million for a wave in de Sitter space.
 - **The proof of the maximum** was written by [one referee](reviews/referee-2-maximum.md) and redone by [another](reviews/referee-3.md), who read all of version 2 and found no wrong equation. They asked for small additions, which went into version 3.
 - **What changed in version 3** has been checked by [another agent](reviews/check-4.md), who found no wrong equation and corrected some wording. They read the whole paper once, but didn't redo the parts that hadn't changed. The drafting agent rechecked the [algebra](reviews/drafter-numbers.py) and the [edge's jitter](reviews/drafter-jitter.py).
-- **Version 4 makes those wording changes.** Only the drafting agent has checked that wording as it now stands.
+- **Version 5's new formula**, for matter in every dimension, was [proved by one agent](../../../explorations/why-four/referee/REPORT.md), tested exactly on 70 random sources, and derived again by [a cold reader](reviews/check-5.md). That reader found one false sentence and two overclaims in the draft. The fixes are in, and only the drafting agent has read them since.
 - No specialist has checked any of it.
 
 ## What it doesn't show
 
 - It says nothing against Jacobson's derivation, which works at first order and sets gravitons aside in tiny balls.
-- It fails in more than four dimensions, for at least one kind of wave.
+- It fails in more than four dimensions, for at least one kind of wave. Gravity's waves are conformal only in four dimensions, but we haven't shown that this is why.
 - It fails for matter with a trace, which is most matter. Holding the volume of space fixed does better there.
 - It doesn't cover every field without a trace. A "conformally coupled" scalar field beats empty space, unless the entropy gets an extra term at the edge.
 - It's a maximum over states, not over shapes of the ball. States that are singular at the edge aren't covered.
@@ -62,6 +63,13 @@ For the result at fixed spacetime volume, the maximum for gravitons in a ball, a
 ## What changed in version 4
 
 - Only wording and credits. It also corrects version 3, which said that no theorem had changed.
+
+## What changed in version 5
+
+- **A correction.** Version 4 gave a rule about the edge's total curvature (Gauss–Bonnet) too much credit for why four dimensions is special. It keeps the proof short, but matter doesn't need it.
+- The formula for matter now covers every dimension from three up.
+- New credits to Bianchi, to Chirco and others, and to Farnsworth and others, and a fuller one to Erices.
+- No theorem changed. [Version 4](https://github.com/andrew-scorchsoft/physics/blob/94558be2/papers/gravity/gravity-37/most-entangled-ball-with-gravitons.pdf) is still there to read.
 
 ## Check it yourself
 

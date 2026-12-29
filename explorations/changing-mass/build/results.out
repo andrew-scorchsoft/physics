@@ -1,0 +1,269 @@
+# rules C, R, M, X, U as in sim.cpp. Runs in runs.sh
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=10 C n=400 G=0.05839 mean=0.06494 +- 0.00994 rmsK=0.2092 rms_err=0.199 +- 0.013 med_err=0.0966
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=10 R n=400 G=0.05839 mean=0.06234 +- 0.00238 rmsK=0.07839 rms_err=0.04769 +- 0.0016 med_err=0.03216
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=10 X n=400 G=0.05839 mean=0.05339 +- 0.00630 rmsK=0.1369 rms_err=0.1262 +- 0.0075 med_err=0.06925 inserted=2.7
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=20 C n=400 G=-0.00436 mean=0.01908 +- 0.01742 rmsK=0.3489 rms_err=0.3492 +- 0.019 med_err=0.1706
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=20 R n=400 G=-0.00436 mean=-0.00516 +- 0.00089 rmsK=0.01862 rms_err=0.01791 +- 0.00054 med_err=0.01329
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=20 X n=400 G=-0.00436 mean=-0.00603 +- 0.00205 rmsK=0.04144 rms_err=0.04103 +- 0.0023 med_err=0.02188 inserted=5.2
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=40 C n=200 G=0.00193 mean=-0.41677 +- 0.21975 rmsK=3.136 rms_err=3.136 +- 0.62 med_err=1.037
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=40 R n=200 G=0.00193 mean=0.00219 +- 0.00022 rmsK=0.003767 rms_err=0.003075 +- 0.00014 med_err=0.001851
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=40 X n=200 G=0.00193 mean=0.00265 +- 0.00071 rmsK=0.01035 rms_err=0.01003 +- 0.00092 med_err=0.005183 inserted=9.7
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=60 C n=100 G=0.00404 mean=-0.57595 +- 2.99799 rmsK=29.99 rms_err=29.99 +- 4.4 med_err=8.42
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=60 R n=100 G=0.00404 mean=0.00414 +- 0.00017 rmsK=0.004492 rms_err=0.001749 +- 0.00013 med_err=0.001113
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=60 X n=100 G=0.00404 mean=0.00331 +- 0.00050 rmsK=0.006021 rms_err=0.00508 +- 0.0008 med_err=0.002105 inserted=14.2
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=80 C n=100 G=-0.00190 mean=26.37770 +- 31.36873 rmsK=314.8 rms_err=314.8 +- 81 med_err=67.57
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=80 R n=100 G=-0.00190 mean=-0.00159 +- 0.00016 rmsK=0.002281 rms_err=0.001662 +- 0.00015 med_err=0.001016
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=80 X n=100 G=-0.00190 mean=-0.00251 +- 0.00034 rmsK=0.004222 rms_err=0.003448 +- 0.00049 med_err=0.001488 inserted=19.0
+step a=0.5 b=2 c=0.3 d=0.4 rho=1 tau=10 C n=400 G=-0.00680 mean=0.02388 +- 0.06648 rmsK=1.33 rms_err=1.33 +- 0.14 med_err=0.4238
+step a=0.5 b=2 c=0.3 d=0.4 rho=1 tau=10 R n=400 G=-0.00680 mean=-0.01425 +- 0.00399 rmsK=0.08099 rms_err=0.08007 +- 0.0022 med_err=0.06433
+step a=0.5 b=2 c=0.3 d=0.4 rho=1 tau=10 X n=400 G=-0.00680 mean=0.02018 +- 0.03996 rmsK=0.7995 rms_err=0.7997 +- 0.071 med_err=0.2594 inserted=2.3
+step a=0.5 b=2 c=0.3 d=0.4 rho=1 tau=20 C n=400 G=-0.00420 mean=1.68757 +- 1.11553 rmsK=22.37 rms_err=22.37 +- 4.4 med_err=4.889
+step a=0.5 b=2 c=0.3 d=0.4 rho=1 tau=20 R n=400 G=-0.00420 mean=-0.01055 +- 0.00244 rmsK=0.04989 rms_err=0.04917 +- 0.0013 med_err=0.0414
+step a=0.5 b=2 c=0.3 d=0.4 rho=1 tau=20 X n=400 G=-0.00420 mean=-0.00846 +- 0.05564 rmsK=1.113 rms_err=1.113 +- 0.15 med_err=0.1748 inserted=3.8
+step a=0.5 b=2 c=0.3 d=0.4 rho=1 tau=40 C n=200 G=-0.01161 mean=-175.80398 +- 288.25683 rmsK=4080 rms_err=4080 +- 9.9e+02 med_err=444.2
+step a=0.5 b=2 c=0.3 d=0.4 rho=1 tau=40 R n=200 G=-0.01161 mean=-0.01848 +- 0.00197 rmsK=0.03345 rms_err=0.02872 +- 0.0012 med_err=0.02259
+step a=0.5 b=2 c=0.3 d=0.4 rho=1 tau=40 X n=200 G=-0.01161 mean=-0.30891 +- 0.21419 rmsK=3.045 rms_err=3.044 +- 1.4 med_err=0.1425 inserted=7.5
+step a=0.5 b=2 c=0.3 d=0.4 rho=1 tau=60 C n=100 G=-0.01644 mean=-17067.19479 +- 118915.36423 rmsK=1.189e+06 rms_err=1.189e+06 +- 4.6e+05 med_err=1.137e+05
+step a=0.5 b=2 c=0.3 d=0.4 rho=1 tau=60 R n=100 G=-0.01644 mean=-0.01992 +- 0.00210 rmsK=0.02895 rms_err=0.02128 +- 0.0016 med_err=0.01329
+step a=0.5 b=2 c=0.3 d=0.4 rho=1 tau=60 X n=100 G=-0.01644 mean=-0.22456 +- 0.11906 rmsK=1.212 rms_err=1.209 +- 0.37 med_err=0.1207 inserted=10.5
+flip a=0.25 b=1 c=0.5 d=0 rho=1 tau=10 C n=400 G=0.05537 mean=0.04422 +- 0.01041 rmsK=0.2129 rms_err=0.2086 +- 0.011 med_err=0.1195
+flip a=0.25 b=1 c=0.5 d=0 rho=1 tau=10 R n=400 G=0.05537 mean=0.09108 +- 0.00264 rmsK=0.1052 rms_err=0.06367 +- 0.0024 med_err=0.04248
+flip a=0.25 b=1 c=0.5 d=0 rho=1 tau=10 X n=400 G=0.05537 mean=0.05127 +- 0.00919 rmsK=0.1909 rms_err=0.1839 +- 0.008 med_err=0.1119 inserted=2.9
+flip a=0.25 b=1 c=0.5 d=0 rho=1 tau=20 C n=400 G=0.05082 mean=0.04863 +- 0.02318 rmsK=0.4661 rms_err=0.4636 +- 0.027 med_err=0.2502
+flip a=0.25 b=1 c=0.5 d=0 rho=1 tau=20 R n=400 G=0.05082 mean=0.04337 +- 0.00313 rmsK=0.0762 rms_err=0.06309 +- 0.002 med_err=0.04533
+flip a=0.25 b=1 c=0.5 d=0 rho=1 tau=20 X n=400 G=0.05082 mean=0.03730 +- 0.00737 rmsK=0.1521 rms_err=0.1481 +- 0.0056 med_err=0.09164 inserted=5.4
+flip a=0.25 b=1 c=0.5 d=0 rho=1 tau=40 C n=200 G=-0.05331 mean=-0.07943 +- 0.09996 rmsK=1.416 rms_err=1.414 +- 0.11 med_err=0.6799
+flip a=0.25 b=1 c=0.5 d=0 rho=1 tau=40 R n=200 G=-0.05331 mean=-0.04914 +- 0.00441 rmsK=0.07935 rms_err=0.06245 +- 0.003 med_err=0.0448
+flip a=0.25 b=1 c=0.5 d=0 rho=1 tau=40 X n=200 G=-0.05331 mean=-0.05668 +- 0.00973 rmsK=0.1488 rms_err=0.1377 +- 0.0077 med_err=0.08756 inserted=9.7
+flip a=0.25 b=1 c=0.5 d=0 rho=1 tau=60 C n=100 G=0.02524 mean=-0.04663 +- 0.51709 rmsK=5.171 rms_err=5.171 +- 0.69 med_err=2.348
+flip a=0.25 b=1 c=0.5 d=0 rho=1 tau=60 R n=100 G=0.02524 mean=0.03047 +- 0.00205 rmsK=0.03672 rms_err=0.02116 +- 0.0015 med_err=0.01493
+flip a=0.25 b=1 c=0.5 d=0 rho=1 tau=60 X n=100 G=0.02524 mean=0.03219 +- 0.00814 rmsK=0.08751 rms_err=0.08167 +- 0.015 med_err=0.04942 inserted=14.4
+flip a=1 b=0.25 c=0.5 d=0 rho=1 tau=10 C n=400 G=0.05534 mean=0.06479 +- 0.01010 rmsK=0.2121 rms_err=0.2022 +- 0.0086 med_err=0.1239
+flip a=1 b=0.25 c=0.5 d=0 rho=1 tau=10 R n=400 G=0.05534 mean=0.09047 +- 0.00268 rmsK=0.1051 rms_err=0.064 +- 0.0021 med_err=0.0465
+flip a=1 b=0.25 c=0.5 d=0 rho=1 tau=10 X n=400 G=0.05534 mean=0.05628 +- 0.00953 rmsK=0.1988 rms_err=0.1907 +- 0.0097 med_err=0.1101 inserted=2.9
+flip a=1 b=0.25 c=0.5 d=0 rho=1 tau=20 C n=400 G=0.05092 mean=0.06609 +- 0.02108 rmsK=0.4267 rms_err=0.4218 +- 0.022 med_err=0.2125
+flip a=1 b=0.25 c=0.5 d=0 rho=1 tau=20 R n=400 G=0.05092 mean=0.04805 +- 0.00319 rmsK=0.07982 rms_err=0.0638 +- 0.002 med_err=0.04667
+flip a=1 b=0.25 c=0.5 d=0 rho=1 tau=20 X n=400 G=0.05092 mean=0.04682 +- 0.00788 rmsK=0.1644 rms_err=0.1576 +- 0.0063 med_err=0.09979 inserted=5.2
+flip a=1 b=0.25 c=0.5 d=0 rho=1 tau=40 C n=200 G=-0.05336 mean=-0.09943 +- 0.09962 rmsK=1.412 rms_err=1.41 +- 0.13 med_err=0.7218
+flip a=1 b=0.25 c=0.5 d=0 rho=1 tau=40 R n=200 G=-0.05336 mean=-0.03994 +- 0.00437 rmsK=0.07359 rms_err=0.06325 +- 0.0027 med_err=0.05062
+flip a=1 b=0.25 c=0.5 d=0 rho=1 tau=40 X n=200 G=-0.05336 mean=-0.05036 +- 0.00987 rmsK=0.1484 rms_err=0.1397 +- 0.0084 med_err=0.08971 inserted=9.8
+flip a=1 b=0.25 c=0.5 d=0 rho=1 tau=60 C n=100 G=0.02519 mean=-0.07067 +- 0.39045 rmsK=3.905 rms_err=3.906 +- 0.41 med_err=1.703
+flip a=1 b=0.25 c=0.5 d=0 rho=1 tau=60 R n=100 G=0.02519 mean=0.02687 +- 0.00268 rmsK=0.03792 rms_err=0.02681 +- 0.0023 med_err=0.01715
+flip a=1 b=0.25 c=0.5 d=0 rho=1 tau=60 X n=100 G=0.02519 mean=0.02767 +- 0.00799 rmsK=0.08459 rms_err=0.07998 +- 0.0062 med_err=0.05521 inserted=14.3
+cosx a=1 b=0.8 c=1 d=0 rho=1 tau=6 C n=1000 G=0.06210 mean=0.04041 +- 0.01298 rmsK=0.4125 rms_err=0.4111 +- 0.021 med_err=0.1405
+cosx a=1 b=0.8 c=1 d=0 rho=1 tau=6 R n=1000 G=0.06210 mean=0.07412 +- 0.00227 rmsK=0.1032 rms_err=0.07276 +- 0.0015 med_err=0.0556
+cosx a=1 b=0.8 c=1 d=0 rho=1 tau=6 X n=1000 G=0.06210 mean=0.05974 +- 0.01353 rmsK=0.4321 rms_err=0.428 +- 0.024 med_err=0.1984 inserted=9.0
+cosx a=1 b=0.8 c=1 d=0 rho=1 tau=10 C n=1000 G=0.05701 mean=0.04860 +- 0.01855 rmsK=0.5886 rms_err=0.5867 +- 0.046 med_err=0.1825
+cosx a=1 b=0.8 c=1 d=0 rho=1 tau=10 R n=1000 G=0.05701 mean=0.04816 +- 0.00113 rmsK=0.05999 rms_err=0.03685 +- 0.0012 med_err=0.01928
+cosx a=1 b=0.8 c=1 d=0 rho=1 tau=10 X n=1000 G=0.05701 mean=0.05397 +- 0.01256 rmsK=0.4009 rms_err=0.3973 +- 0.014 med_err=0.2079 inserted=24.9
+cosx a=1 b=0.8 c=1 d=0 rho=1 tau=15 C n=300 G=0.02439 mean=-0.06267 +- 0.04845 rmsK=0.8415 rms_err=0.8437 +- 0.058 med_err=0.3993
+cosx a=1 b=0.8 c=1 d=0 rho=1 tau=15 R n=300 G=0.02439 mean=0.04116 +- 0.00391 rmsK=0.07926 rms_err=0.06978 +- 0.0023 med_err=0.05459
+cosx a=1 b=0.8 c=1 d=0 rho=1 tau=15 X n=300 G=0.02439 mean=0.01292 +- 0.03210 rmsK=0.5561 rms_err=0.556 +- 0.042 med_err=0.2826 inserted=55.7
+cosx a=1 b=0.8 c=1 d=0 rho=1 tau=20 C n=300 G=-0.00257 mean=-0.01354 +- 0.16867 rmsK=2.921 rms_err=2.921 +- 0.26 med_err=0.9358
+cosx a=1 b=0.8 c=1 d=0 rho=1 tau=20 R n=300 G=-0.00257 mean=-0.00329 +- 0.00557 rmsK=0.09655 rms_err=0.0965 +- 0.0025 med_err=0.08501
+cosx a=1 b=0.8 c=1 d=0 rho=1 tau=20 X n=300 G=-0.00257 mean=0.01736 +- 0.04487 rmsK=0.7773 rms_err=0.7774 +- 0.051 med_err=0.3791 inserted=100.5
+cosx a=1 b=0.8 c=1 d=0 rho=1 tau=25 C n=100 G=0.06076 mean=0.74281 +- 0.61807 rmsK=6.225 rms_err=6.218 +- 0.91 med_err=1.861
+cosx a=1 b=0.8 c=1 d=0 rho=1 tau=25 R n=100 G=0.06076 mean=0.03208 +- 0.00558 rmsK=0.06436 rms_err=0.06274 +- 0.0045 med_err=0.03912
+cosx a=1 b=0.8 c=1 d=0 rho=1 tau=25 X n=100 G=0.06076 mean=-0.00967 +- 0.10723 rmsK=1.072 rms_err=1.075 +- 0.16 med_err=0.4673 inserted=158.2
+cosx a=1 b=0.8 c=1 d=0 rho=1 tau=30 C n=100 G=0.08253 mean=-0.17955 +- 0.93054 rmsK=9.307 rms_err=9.309 +- 1.2 med_err=4.003
+cosx a=1 b=0.8 c=1 d=0 rho=1 tau=30 R n=100 G=0.08253 mean=0.07458 +- 0.00531 rmsK=0.09155 rms_err=0.05368 +- 0.005 med_err=0.02905
+cosx a=1 b=0.8 c=1 d=0 rho=1 tau=30 X n=100 G=0.08253 mean=-0.06148 +- 0.16167 rmsK=1.618 rms_err=1.623 +- 0.21 med_err=0.7937 inserted=224.3
+cosx a=1 b=0.8 c=1 d=0 rho=1 tau=35 C n=100 G=0.00828 mean=-2.31272 +- 2.25260 rmsK=22.64 rms_err=22.65 +- 5.6 med_err=5.735
+cosx a=1 b=0.8 c=1 d=0 rho=1 tau=35 R n=100 G=0.00828 mean=0.02811 +- 0.00589 rmsK=0.06526 rms_err=0.06214 +- 0.0039 med_err=0.04674
+cosx a=1 b=0.8 c=1 d=0 rho=1 tau=35 X n=100 G=0.00828 mean=-0.13029 +- 0.18483 rmsK=1.853 rms_err=1.853 +- 0.17 med_err=0.9243 inserted=302.6
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=6 C n=1000 G=-0.05548 mean=-0.04773 +- 0.00824 rmsK=0.2649 rms_err=0.2607 +- 0.0086 med_err=0.1209
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=6 R n=1000 G=-0.05548 mean=0.00435 +- 0.00237 rmsK=0.07495 rms_err=0.0958 +- 0.0022 med_err=0.07224
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=6 X n=1000 G=-0.05548 mean=-0.02691 +- 0.01999 rmsK=0.6326 rms_err=0.6327 +- 0.034 med_err=0.2881 inserted=9.0
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=10 C n=1000 G=-0.13265 mean=-0.11664 +- 0.02190 rmsK=0.7021 rms_err=0.6926 +- 0.086 med_err=0.2625
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=10 R n=1000 G=-0.13265 mean=-0.09276 +- 0.00321 rmsK=0.1376 rms_err=0.1092 +- 0.0034 med_err=0.05425
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=10 X n=1000 G=-0.13265 mean=-0.17112 +- 0.03815 rmsK=1.218 rms_err=1.207 +- 0.068 med_err=0.5144 inserted=24.9
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=15 C n=300 G=-0.02552 mean=0.00299 +- 0.05165 rmsK=0.8946 rms_err=0.895 +- 0.058 med_err=0.4574
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=15 R n=300 G=-0.02552 mean=-0.03587 +- 0.00421 rmsK=0.0813 rms_err=0.07369 +- 0.0024 med_err=0.06118
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=15 X n=300 G=-0.02552 mean=0.08839 +- 0.14701 rmsK=2.548 rms_err=2.549 +- 0.3 med_err=0.8744 inserted=55.7
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=20 C n=300 G=0.06304 mean=0.04760 +- 0.10596 rmsK=1.836 rms_err=1.835 +- 0.17 med_err=0.77
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=20 R n=300 G=0.06304 mean=0.03837 +- 0.00437 rmsK=0.08483 rms_err=0.07957 +- 0.0033 med_err=0.05067
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=20 X n=300 G=0.06304 mean=-0.15154 +- 0.32423 rmsK=5.618 rms_err=5.62 +- 0.61 med_err=2.017 inserted=100.5
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=25 C n=100 G=0.01553 mean=0.19251 +- 0.35433 rmsK=3.549 rms_err=3.548 +- 0.5 med_err=1.71
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=25 R n=100 G=0.01553 mean=0.02919 +- 0.00760 rmsK=0.08143 rms_err=0.07724 +- 0.0053 med_err=0.05914
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=25 X n=100 G=0.01553 mean=0.37275 +- 0.85733 rmsK=8.581 rms_err=8.581 +- 1.2 med_err=3.605 inserted=158.2
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=30 C n=100 G=-0.05737 mean=-1.50396 +- 1.07244 rmsK=10.83 rms_err=10.82 +- 1.7 med_err=3.394
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=30 R n=100 G=-0.05737 mean=-0.02219 +- 0.00624 rmsK=0.06625 rms_err=0.07166 +- 0.0041 med_err=0.05868
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=30 X n=100 G=-0.05737 mean=-3.59427 +- 3.48362 rmsK=35.02 rms_err=35.02 +- 6.9 med_err=8.176 inserted=224.3
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=35 C n=100 G=-0.03397 mean=1.49516 +- 1.73877 rmsK=17.45 rms_err=17.45 +- 4.9 med_err=5.71
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=35 R n=100 G=-0.03397 mean=-0.00876 +- 0.00790 rmsK=0.07953 rms_err=0.08297 +- 0.0061 med_err=0.05326
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=35 X n=100 G=-0.03397 mean=-10.22955 +- 5.53873 rmsK=56.32 rms_err=56.32 +- 10 med_err=15.63 inserted=302.6
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=10 C n=300 G=-0.13265 mean=-0.10964 +- 0.03080 rmsK=0.5447 rms_err=0.534 +- 0.034 med_err=0.2364
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=10 R n=300 G=-0.13265 mean=-0.09910 +- 0.00600 rmsK=0.1436 rms_err=0.1092 +- 0.0068 med_err=0.05596
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=20 C n=300 G=0.06304 mean=0.04171 +- 0.11763 rmsK=2.038 rms_err=2.038 +- 0.17 med_err=0.8444
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=20 R n=300 G=0.06304 mean=0.03767 +- 0.00410 rmsK=0.08037 rms_err=0.07539 +- 0.0032 med_err=0.04935
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=40 C n=300 G=0.02959 mean=1.47777 +- 1.95487 rmsK=33.89 rms_err=33.89 +- 3 med_err=11.52
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=40 R n=300 G=0.02959 mean=0.00792 +- 0.00341 rmsK=0.05959 rms_err=0.06291 +- 0.0024 med_err=0.04215
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=60 C n=60 G=0.00976 mean=-56.77778 +- 82.06019 rmsK=638.2 rms_err=638.2 +- 1.4e+02 med_err=186.4
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=60 R n=60 G=0.00976 mean=0.02180 +- 0.01080 rmsK=0.08647 rms_err=0.08454 +- 0.012 med_err=0.04619
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=80 C n=60 G=-0.00037 mean=-331.22479 +- 752.94984 rmsK=5842 rms_err=5842 +- 5.6e+02 med_err=3638
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=80 R n=60 G=-0.00037 mean=0.00399 +- 0.00858 rmsK=0.0666 rms_err=0.06662 +- 0.0074 med_err=0.04423
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=100 C n=60 G=-0.00307 mean=-23951.94781 +- 12867.40680 rmsK=1.025e+05 rms_err=1.025e+05 +- 1.1e+04 med_err=4.268e+04
+cosx a=1 b=0.8 c=2 d=0 rho=1 tau=100 R n=60 G=-0.00307 mean=-0.00564 +- 0.00777 rmsK=0.06043 rms_err=0.06022 +- 0.0053 med_err=0.04243
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=6 R n=2000 G=-0.15401 mean=-0.15842 +- 0.00194 rmsK=0.1806 rms_err=0.08674 +- 0.0012 med_err=0.06361
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=6 R(order) n=2000 G=-0.15401 mean=-0.15640 +- 0.00209 rmsK=0.1823 rms_err=0.09364 +- 0.0014 med_err=0.06578
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=6 M n=2000 G=-0.15401 mean=-0.15192 +- 0.00205 rmsK=0.1775 rms_err=0.09173 +- 0.0014 med_err=0.06452
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=10 R n=2000 G=0.05839 mean=0.05947 +- 0.00106 rmsK=0.07604 rms_err=0.0474 +- 0.00067 med_err=0.03475
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=10 R(order) n=2000 G=0.05839 mean=0.05869 +- 0.00104 rmsK=0.07499 rms_err=0.04668 +- 0.00067 med_err=0.03281
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=10 M n=2000 G=0.05839 mean=0.05686 +- 0.00105 rmsK=0.07361 rms_err=0.04677 +- 0.00066 med_err=0.0329
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=20 R n=300 G=-0.00436 mean=-0.00500 +- 0.00099 rmsK=0.01778 rms_err=0.01708 +- 0.00062 med_err=0.0123
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=20 R(order) n=300 G=-0.00436 mean=-0.00723 +- 0.00107 rmsK=0.01982 rms_err=0.01867 +- 0.00071 med_err=0.01348
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=20 M n=300 G=-0.00436 mean=-0.00660 +- 0.00106 rmsK=0.01949 rms_err=0.01848 +- 0.00068 med_err=0.01358
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=30 R(order) n=60 G=-0.01008 mean=-0.00849 +- 0.00082 rmsK=0.0106 rms_err=0.006531 +- 0.00083 med_err=0.003721
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=30 M n=60 G=-0.01008 mean=-0.00869 +- 0.00082 rmsK=0.01074 rms_err=0.006466 +- 0.00082 med_err=0.003794
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=40 R(order) n=30 G=0.00193 mean=0.00276 +- 0.00068 rmsK=0.004617 rms_err=0.003793 +- 0.00042 med_err=0.002683
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=40 M n=30 G=0.00193 mean=0.00289 +- 0.00068 rmsK=0.004706 rms_err=0.003837 +- 0.00045 med_err=0.002728
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=10 C n=1000 G=0.05839 mean=0.05637 +- 0.00635 rmsK=0.2086 rms_err=0.2008 +- 0.0078 med_err=0.1001
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=10 R n=1000 G=0.05839 mean=0.05803 +- 0.00151 rmsK=0.07517 rms_err=0.04777 +- 0.00097 med_err=0.03374
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=10 M n=1000 G=0.05839 mean=0.05584 +- 0.00150 rmsK=0.07328 rms_err=0.04752 +- 0.00096 med_err=0.03353
+step a=0.25 b=1 c=0.3 d=0 rho=1 tau=10 X n=1000 G=0.05839 mean=0.06161 +- 0.00538 rmsK=0.181 rms_err=0.1702 +- 0.023 med_err=0.06755 inserted=2.8
+slope a=0.6 b=0.6 c=0.5 d=0 rho=1 tau=10 C n=1000 G=0.06005 mean=0.06256 +- 0.00654 rmsK=0.2161 rms_err=0.2069 +- 0.0071 med_err=0.1124
+slope a=0.6 b=0.6 c=0.5 d=0 rho=1 tau=10 R n=1000 G=0.06005 mean=0.06411 +- 0.00187 rmsK=0.08715 rms_err=0.05918 +- 0.0011 med_err=0.04697
+slope a=0.6 b=0.6 c=0.5 d=0 rho=1 tau=10 M n=1000 G=0.06005 mean=0.06132 +- 0.00189 rmsK=0.08554 rms_err=0.05964 +- 0.0011 med_err=0.04783
+costx a=1 b=0.5 c=0.5 d=0 rho=1 tau=10 C n=1000 G=-0.11584 mean=-0.10366 +- 0.01466 rmsK=0.4751 rms_err=0.4638 +- 0.02 med_err=0.2394
+costx a=1 b=0.5 c=0.5 d=0 rho=1 tau=10 R n=1000 G=-0.11584 mean=-0.11696 +- 0.00204 rmsK=0.1336 rms_err=0.06453 +- 0.0022 med_err=0.04291
+step a=0.25 b=1 c=0.3 d=0 rho=4 tau=10 C n=1000 G=0.05839 mean=0.05738 +- 0.00195 rmsK=0.08413 rms_err=0.06154 +- 0.0015 med_err=0.03874
+step a=0.25 b=1 c=0.3 d=0 rho=4 tau=10 R n=1000 G=0.05839 mean=0.05931 +- 0.00059 rmsK=0.06221 rms_err=0.0188 +- 0.00042 med_err=0.01277
+step a=0.25 b=1 c=0.3 d=0 rho=4 tau=10 M n=1000 G=0.05839 mean=0.05805 +- 0.00060 rmsK=0.06104 rms_err=0.01887 +- 0.00042 med_err=0.01288
+step a=0.25 b=1 c=0.3 d=0 rho=4 tau=10 X n=1000 G=0.05839 mean=0.05908 +- 0.00095 rmsK=0.06625 rms_err=0.02998 +- 0.00069 med_err=0.021 inserted=4.8
+slope a=0.6 b=0.6 c=0.5 d=0 rho=4 tau=10 C n=1000 G=0.06005 mean=0.06222 +- 0.00230 rmsK=0.09576 rms_err=0.07282 +- 0.0018 med_err=0.04733
+slope a=0.6 b=0.6 c=0.5 d=0 rho=4 tau=10 R n=1000 G=0.06005 mean=0.06148 +- 0.00089 rmsK=0.06763 rms_err=0.02822 +- 0.0006 med_err=0.02087
+slope a=0.6 b=0.6 c=0.5 d=0 rho=4 tau=10 M n=1000 G=0.06005 mean=0.06004 +- 0.00090 rmsK=0.0664 rms_err=0.02835 +- 0.00061 med_err=0.02089
+costx a=1 b=0.5 c=0.5 d=0 rho=4 tau=10 C n=1000 G=-0.11584 mean=-0.11722 +- 0.00341 rmsK=0.1593 rms_err=0.1078 +- 0.0029 med_err=0.06831
+costx a=1 b=0.5 c=0.5 d=0 rho=4 tau=10 R n=1000 G=-0.11584 mean=-0.11524 +- 0.00081 rmsK=0.118 rms_err=0.02554 +- 0.00081 med_err=0.01752
+step a=0.25 b=1 c=0.3 d=0 rho=16 tau=10 C n=1000 G=0.05839 mean=0.05880 +- 0.00085 rmsK=0.06466 rms_err=0.0269 +- 0.00067 med_err=0.01731
+step a=0.25 b=1 c=0.3 d=0 rho=16 tau=10 R n=1000 G=0.05839 mean=0.05868 +- 0.00028 rmsK=0.05936 rms_err=0.008959 +- 0.00019 med_err=0.006018
+step a=0.25 b=1 c=0.3 d=0 rho=16 tau=10 M n=1000 G=0.05839 mean=0.05798 +- 0.00028 rmsK=0.05868 rms_err=0.009005 +- 0.00019 med_err=0.006011
+step a=0.25 b=1 c=0.3 d=0 rho=16 tau=10 X n=1000 G=0.05839 mean=0.05847 +- 0.00042 rmsK=0.05996 rms_err=0.0133 +- 0.00029 med_err=0.009042 inserted=8.8
+slope a=0.6 b=0.6 c=0.5 d=0 rho=16 tau=10 C n=1000 G=0.06005 mean=0.06127 +- 0.00105 rmsK=0.06975 rms_err=0.03336 +- 0.00076 med_err=0.02175
+slope a=0.6 b=0.6 c=0.5 d=0 rho=16 tau=10 R n=1000 G=0.06005 mean=0.06131 +- 0.00044 rmsK=0.06289 rms_err=0.01405 +- 0.00032 med_err=0.009319
+slope a=0.6 b=0.6 c=0.5 d=0 rho=16 tau=10 M n=1000 G=0.06005 mean=0.06061 +- 0.00044 rmsK=0.06222 rms_err=0.01405 +- 0.00033 med_err=0.009263
+costx a=1 b=0.5 c=0.5 d=0 rho=16 tau=10 C n=1000 G=-0.11584 mean=-0.11473 +- 0.00138 rmsK=0.1227 rms_err=0.04358 +- 0.00099 med_err=0.02919
+costx a=1 b=0.5 c=0.5 d=0 rho=16 tau=10 R n=1000 G=-0.11584 mean=-0.11506 +- 0.00037 rmsK=0.1157 rms_err=0.01169 +- 0.00032 med_err=0.007454
+slope a=0.6 b=0.6 c=0.2 d=0 rho=1 tau=10 C n=200 G=0.09838 mean=0.10270 +- 0.01515 rmsK=0.2376 rms_err=0.2143 +- 0.016 med_err=0.1243
+slope a=0.6 b=0.6 c=0.2 d=0 rho=1 tau=10 R n=200 G=0.09838 mean=0.10485 +- 0.00410 rmsK=0.1198 rms_err=0.05838 +- 0.0026 med_err=0.04854
+slope a=0.6 b=0.6 c=0.2 d=0 rho=1 tau=10 M n=200 G=0.09838 mean=0.10359 +- 0.00415 rmsK=0.119 rms_err=0.05889 +- 0.0027 med_err=0.04874
+slope a=0.6 b=0.6 c=0.2 d=0 rho=1 tau=20 C n=200 G=-0.07114 mean=-0.04253 +- 0.02168 rmsK=0.3095 rms_err=0.3079 +- 0.028 med_err=0.1556
+slope a=0.6 b=0.6 c=0.2 d=0 rho=1 tau=20 R n=200 G=-0.07114 mean=-0.07372 +- 0.00167 rmsK=0.07739 rms_err=0.0237 +- 0.0021 med_err=0.01702
+slope a=0.6 b=0.6 c=0.2 d=0 rho=1 tau=20 M n=200 G=-0.07114 mean=-0.07438 +- 0.00162 rmsK=0.07782 rms_err=0.02311 +- 0.0021 med_err=0.01699
+slope a=0.6 b=0.6 c=0.2 d=0 rho=1 tau=40 C n=200 G=-0.01257 mean=-0.06720 +- 0.13024 rmsK=1.843 rms_err=1.843 +- 0.18 med_err=0.7457
+slope a=0.6 b=0.6 c=0.2 d=0 rho=1 tau=40 R n=200 G=-0.01257 mean=-0.01247 +- 0.00153 rmsK=0.025 rms_err=0.02166 +- 0.001 med_err=0.01635
+slope a=0.6 b=0.6 c=0.2 d=0 rho=1 tau=40 M n=200 G=-0.01257 mean=-0.01357 +- 0.00152 rmsK=0.02543 rms_err=0.02154 +- 0.001 med_err=0.01642
+slope a=0.6 b=0.6 c=0.2 d=0 rho=1 tau=60 C n=60 G=-0.00766 mean=1.27474 +- 1.01746 rmsK=7.984 rms_err=7.985 +- 1 med_err=3.844
+slope a=0.6 b=0.6 c=0.2 d=0 rho=1 tau=60 R n=60 G=-0.00766 mean=-0.00515 +- 0.00168 rmsK=0.01401 rms_err=0.01327 +- 0.0009 med_err=0.01171
+slope a=0.6 b=0.6 c=0.2 d=0 rho=1 tau=60 M n=60 G=-0.00766 mean=-0.00585 +- 0.00167 rmsK=0.01419 rms_err=0.01305 +- 0.0009 med_err=0.012
+slope a=0.6 b=0.6 c=0.2 d=0 rho=1 tau=80 C n=60 G=-0.00885 mean=2.20272 +- 9.87229 rmsK=76.5 rms_err=76.5 +- 11 med_err=40.75
+slope a=0.6 b=0.6 c=0.2 d=0 rho=1 tau=80 R n=60 G=-0.00885 mean=-0.00823 +- 0.00097 rmsK=0.01113 rms_err=0.007524 +- 0.00061 med_err=0.005959
+slope a=0.6 b=0.6 c=0.2 d=0 rho=1 tau=80 M n=60 G=-0.00885 mean=-0.00864 +- 0.00095 rmsK=0.01134 rms_err=0.007348 +- 0.00059 med_err=0.006
+slope a=0.6 b=0.6 c=0.2 d=0 rho=1 tau=10 X n=100 G=0.09838 mean=0.10118 +- 0.00956 rmsK=0.1392 rms_err=0.0956 +- 0.0063 med_err=0.07816 inserted=25.0
+slope a=0.6 b=0.6 c=0.2 d=0 rho=1 tau=20 X n=100 G=-0.07114 mean=-0.07120 +- 0.00430 rmsK=0.0832 rms_err=0.04304 +- 0.003 med_err=0.0312 inserted=99.3
+slope a=0.6 b=0.6 c=0.2 d=0 rho=1 tau=30 X n=100 G=0.02834 mean=0.01822 +- 0.00497 rmsK=0.05297 rms_err=0.05076 +- 0.0034 med_err=0.03503 inserted=221.0
+bcos a=1 b=0.5 c=0.3 d=0 rho=1 tau=10 C n=200 G=-0.00015 mean=-0.15761 +- 0.07448 rmsK=1.065 rms_err=1.065 +- 0.096 med_err=0.4224
+bcos a=1 b=0.5 c=0.3 d=0 rho=1 tau=10 R n=200 G=-0.00015 mean=0.00124 +- 0.00646 rmsK=0.09136 rms_err=0.09136 +- 0.0029 med_err=0.08049
+bcos a=1 b=0.5 c=0.3 d=0 rho=1 tau=20 C n=200 G=-0.02893 mean=0.54040 +- 0.27867 rmsK=3.978 rms_err=3.982 +- 0.4 med_err=1.549
+bcos a=1 b=0.5 c=0.3 d=0 rho=1 tau=20 R n=200 G=-0.02893 mean=-0.02966 +- 0.00305 rmsK=0.0523 rms_err=0.04308 +- 0.0018 med_err=0.03561
+bcos a=1 b=0.5 c=0.3 d=0 rho=1 tau=40 C n=100 G=-0.01625 mean=-4.58052 +- 16.05038 rmsK=160.6 rms_err=160.6 +- 34 med_err=25.64
+bcos a=1 b=0.5 c=0.3 d=0 rho=1 tau=40 R n=100 G=-0.01625 mean=-0.01609 +- 0.00102 rmsK=0.01907 rms_err=0.01023 +- 0.001 med_err=0.005347
+bcos a=1 b=0.5 c=0.3 d=0 rho=1 tau=20 X n=100 G=-0.02893 mean=-0.02786 +- 0.00851 rmsK=0.08959 rms_err=0.08516 +- 0.0061 med_err=0.05285 inserted=99.5
+bcos a=1 b=0.5 c=0.3 d=0.6 rho=1 tau=10 C n=200 G=-0.03409 mean=-0.16442 +- 0.06728 rmsK=0.9656 rms_err=0.9604 +- 0.093 med_err=0.326
+bcos a=1 b=0.5 c=0.3 d=0.6 rho=1 tau=10 R n=200 G=-0.03409 mean=-0.03378 +- 0.00605 rmsK=0.092 rms_err=0.08557 +- 0.0027 med_err=0.0793
+bcos a=1 b=0.5 c=0.3 d=0.6 rho=1 tau=20 C n=200 G=-0.02048 mean=-0.05013 +- 0.13913 rmsK=1.968 rms_err=1.968 +- 0.27 med_err=0.8604
+bcos a=1 b=0.5 c=0.3 d=0.6 rho=1 tau=20 R n=200 G=-0.02048 mean=-0.02224 +- 0.00331 rmsK=0.05182 rms_err=0.04684 +- 0.0018 med_err=0.04383
+bcos a=1 b=0.5 c=0.3 d=0.6 rho=1 tau=40 C n=100 G=0.03342 mean=-3.59906 +- 2.79019 rmsK=28.13 rms_err=28.14 +- 5.4 med_err=8.15
+bcos a=1 b=0.5 c=0.3 d=0.6 rho=1 tau=40 R n=100 G=0.03342 mean=0.03663 +- 0.00319 rmsK=0.04855 rms_err=0.03202 +- 0.002 med_err=0.02371
+bcos a=1 b=0.5 c=0.3 d=0.6 rho=1 tau=20 X n=100 G=-0.02048 mean=-0.01709 +- 0.01128 rmsK=0.1141 rms_err=0.1128 +- 0.0086 med_err=0.08539 inserted=99.5
+bcos a=1 b=0.5 c=0.3 d=0.9 rho=1 tau=10 C n=200 G=-0.11669 mean=-0.17700 +- 0.04083 rmsK=0.6039 rms_err=0.5805 +- 0.048 med_err=0.2704
+bcos a=1 b=0.5 c=0.3 d=0.9 rho=1 tau=10 R n=200 G=-0.11669 mean=-0.11616 +- 0.00309 rmsK=0.1241 rms_err=0.0437 +- 0.0034 med_err=0.02622
+bcos a=1 b=0.5 c=0.3 d=0.9 rho=1 tau=20 C n=200 G=0.08510 mean=0.27211 +- 0.15237 rmsK=2.172 rms_err=2.163 +- 0.17 med_err=1.027
+bcos a=1 b=0.5 c=0.3 d=0.9 rho=1 tau=20 R n=200 G=0.08510 mean=0.08750 +- 0.00316 rmsK=0.09828 rms_err=0.0448 +- 0.0029 med_err=0.02727
+bcos a=1 b=0.5 c=0.3 d=0.9 rho=1 tau=40 C n=100 G=0.00137 mean=-2.69913 +- 2.93572 rmsK=29.48 rms_err=29.48 +- 6.9 med_err=12.31
+bcos a=1 b=0.5 c=0.3 d=0.9 rho=1 tau=40 R n=100 G=0.00137 mean=0.00759 +- 0.00543 rmsK=0.05486 rms_err=0.05468 +- 0.0025 med_err=0.04883
+bcos a=1 b=0.5 c=0.3 d=0.9 rho=1 tau=20 X n=100 G=0.08510 mean=0.08823 +- 0.02392 rmsK=0.255 rms_err=0.2392 +- 0.024 med_err=0.1184 inserted=99.5
+bcos a=1 b=0.5 c=0.3 d=0.97 rho=1 tau=10 C n=200 G=-0.12172 mean=-0.19194 +- 0.04522 rmsK=0.6677 rms_err=0.6433 +- 0.063 med_err=0.3099
+bcos a=1 b=0.5 c=0.3 d=0.97 rho=1 tau=10 R n=200 G=-0.12172 mean=-0.11284 +- 0.00507 rmsK=0.1337 rms_err=0.07218 +- 0.0054 med_err=0.04221
+bcos a=1 b=0.5 c=0.3 d=0.97 rho=1 tau=20 C n=200 G=0.08835 mean=0.13556 +- 0.12359 rmsK=1.753 rms_err=1.749 +- 0.13 med_err=0.8639
+bcos a=1 b=0.5 c=0.3 d=0.97 rho=1 tau=20 R n=200 G=0.08835 mean=0.09174 +- 0.00393 rmsK=0.1073 rms_err=0.05571 +- 0.0032 med_err=0.03555
+bcos a=1 b=0.5 c=0.3 d=0.97 rho=1 tau=40 C n=100 G=0.01975 mean=-0.97890 +- 2.37270 rmsK=23.75 rms_err=23.75 +- 3.3 med_err=11.03
+bcos a=1 b=0.5 c=0.3 d=0.97 rho=1 tau=40 R n=100 G=0.01975 mean=0.02648 +- 0.00580 rmsK=0.06376 rms_err=0.05839 +- 0.0036 med_err=0.04251
+bcos a=1 b=0.5 c=0.3 d=0.97 rho=1 tau=20 X n=100 G=0.08835 mean=0.08430 +- 0.05953 rmsK=0.6012 rms_err=0.5953 +- 0.065 med_err=0.3343 inserted=99.5
+step a=0.25 b=2 c=0.3 d=0 rho=1 tau=5 C n=1000 G=-0.09897 mean=-0.08690 +- 0.01166 rmsK=0.3789 rms_err=0.369 +- 0.022 med_err=0.1019
+step a=0.25 b=2 c=0.3 d=0 rho=1 tau=5 R n=1000 G=-0.09897 mean=-0.09800 +- 0.00465 rmsK=0.1768 rms_err=0.1472 +- 0.0026 med_err=0.1241
+step a=0.25 b=2 c=0.3 d=0 rho=1 tau=5 M n=1000 G=-0.09897 mean=-0.09408 +- 0.00458 rmsK=0.1728 rms_err=0.145 +- 0.0025 med_err=0.1242
+step a=0.25 b=2 c=0.3 d=0 rho=1 tau=5 X n=1000 G=-0.09897 mean=-0.12776 +- 0.04087 rmsK=1.299 rms_err=1.293 +- 0.17 med_err=0.4163 inserted=1.6
+step a=0.25 b=2 c=0.3 d=0 rho=1 tau=10 C n=1000 G=0.01863 mean=0.00980 +- 0.03406 rmsK=1.077 rms_err=1.077 +- 0.086 med_err=0.2305
+step a=0.25 b=2 c=0.3 d=0 rho=1 tau=10 R n=1000 G=0.01863 mean=0.01187 +- 0.00130 rmsK=0.04265 rms_err=0.04152 +- 0.0012 med_err=0.02615
+step a=0.25 b=2 c=0.3 d=0 rho=1 tau=10 M n=1000 G=0.01863 mean=0.01328 +- 0.00124 rmsK=0.04154 rms_err=0.03973 +- 0.0011 med_err=0.02588
+step a=0.25 b=2 c=0.3 d=0 rho=1 tau=10 X n=1000 G=0.01863 mean=-0.07278 +- 0.04248 rmsK=1.345 rms_err=1.346 +- 0.1 med_err=0.2645 inserted=2.7
+step a=0.25 b=2 c=0.3 d=0 rho=1 tau=20 C n=1000 G=0.00503 mean=0.08145 +- 0.53570 rmsK=16.94 rms_err=16.94 +- 1.5 med_err=3.061
+step a=0.25 b=2 c=0.3 d=0 rho=1 tau=20 R n=1000 G=0.00503 mean=0.00678 +- 0.00040 rmsK=0.01429 rms_err=0.01271 +- 0.00038 med_err=0.007963
+step a=0.25 b=2 c=0.3 d=0 rho=1 tau=20 M n=1000 G=0.00503 mean=0.00675 +- 0.00038 rmsK=0.01374 rms_err=0.01209 +- 0.00035 med_err=0.007717
+step a=0.25 b=2 c=0.3 d=0 rho=1 tau=20 X n=1000 G=0.00503 mean=-0.07739 +- 0.07818 rmsK=2.473 rms_err=2.474 +- 0.31 med_err=0.1459 inserted=5.0
+step a=0.25 b=2 c=0.3 d=0 rho=1 tau=30 C n=200 G=-0.00387 mean=-28.41771 +- 28.52181 rmsK=404.4 rms_err=404.4 +- 59 med_err=53.61
+step a=0.25 b=2 c=0.3 d=0 rho=1 tau=30 R n=200 G=-0.00387 mean=-0.00164 +- 0.00045 rmsK=0.006535 rms_err=0.006706 +- 0.00038 med_err=0.004513
+step a=0.25 b=2 c=0.3 d=0 rho=1 tau=30 M n=200 G=-0.00387 mean=-0.00204 +- 0.00043 rmsK=0.006476 rms_err=0.006417 +- 0.00033 med_err=0.004137
+step a=0.25 b=2 c=0.3 d=0 rho=1 tau=30 X n=200 G=-0.00387 mean=0.11325 +- 0.12344 rmsK=1.749 rms_err=1.75 +- 0.33 med_err=0.1028 inserted=7.1
+step a=0.25 b=2 c=0.3 d=0 rho=1 tau=40 C n=200 G=-0.00311 mean=-799.10316 +- 600.42566 rmsK=8529 rms_err=8529 +- 1.2e+03 med_err=1486
+step a=0.25 b=2 c=0.3 d=0 rho=1 tau=40 R n=200 G=-0.00311 mean=-0.00384 +- 0.00031 rmsK=0.005855 rms_err=0.004481 +- 0.00029 med_err=0.002574
+step a=0.25 b=2 c=0.3 d=0 rho=1 tau=40 M n=200 G=-0.00311 mean=-0.00376 +- 0.00029 rmsK=0.005562 rms_err=0.004153 +- 0.00025 med_err=0.002465
+step a=0.25 b=2 c=0.3 d=0 rho=1 tau=40 X n=200 G=-0.00311 mean=0.09163 +- 0.28439 rmsK=4.023 rms_err=4.023 +- 1.3 med_err=0.07688 inserted=9.7
+step a=0.25 b=4 c=0.3 d=0 rho=1 tau=5 C n=1000 G=-0.00267 mean=0.15609 +- 0.08847 rmsK=2.802 rms_err=2.802 +- 0.13 med_err=1.374
+step a=0.25 b=4 c=0.3 d=0 rho=1 tau=5 R n=1000 G=-0.00267 mean=0.00202 +- 0.00580 rmsK=0.1835 rms_err=0.1836 +- 0.0051 med_err=0.1033
+step a=0.25 b=4 c=0.3 d=0 rho=1 tau=5 M n=1000 G=-0.00267 mean=0.00122 +- 0.00565 rmsK=0.1787 rms_err=0.1788 +- 0.0048 med_err=0.1044
+step a=0.25 b=4 c=0.3 d=0 rho=1 tau=5 X n=1000 G=-0.00267 mean=2.10531 +- 1.83636 rmsK=58.11 rms_err=58.11 +- 16 med_err=2.378 inserted=1.6
+step a=0.25 b=4 c=0.3 d=0 rho=1 tau=10 C n=1000 G=0.00353 mean=17.11845 +- 13.24101 rmsK=419.1 rms_err=419.1 +- 1.4e+02 med_err=23.32
+step a=0.25 b=4 c=0.3 d=0 rho=1 tau=10 R n=1000 G=0.00353 mean=-0.00239 +- 0.00192 rmsK=0.0609 rms_err=0.06114 +- 0.0024 med_err=0.03512
+step a=0.25 b=4 c=0.3 d=0 rho=1 tau=10 M n=1000 G=0.00353 mean=-0.00213 +- 0.00176 rmsK=0.05555 rms_err=0.0558 +- 0.0019 med_err=0.034
+step a=0.25 b=4 c=0.3 d=0 rho=1 tau=10 X n=1000 G=0.00353 mean=11.03563 +- 17.79914 rmsK=563 rms_err=563 +- 95 med_err=7.328 inserted=2.7
+step a=0.25 b=4 c=0.3 d=0 rho=1 tau=20 C n=1000 G=0.00048 mean=-19845.70759 +- 17584.56978 rmsK=5.564e+05 rms_err=5.564e+05 +- 8.8e+04 med_err=2.634e+04
+step a=0.25 b=4 c=0.3 d=0 rho=1 tau=20 R n=1000 G=0.00048 mean=-0.00288 +- 0.00060 rmsK=0.01925 rms_err=0.01933 +- 0.00052 med_err=0.01239
+step a=0.25 b=4 c=0.3 d=0 rho=1 tau=20 M n=1000 G=0.00048 mean=-0.00230 +- 0.00058 rmsK=0.01862 rms_err=0.01869 +- 0.00047 med_err=0.01212
+step a=0.25 b=4 c=0.3 d=0 rho=1 tau=20 X n=1000 G=0.00048 mean=-3426.67216 +- 4097.09902 rmsK=1.296e+05 rms_err=1.296e+05 +- 3.3e+04 med_err=29.49 inserted=5.0
+step a=0.25 b=4 c=0.3 d=0 rho=1 tau=30 C n=200 G=-0.00040 mean=958444750.54369 +- 680704284.71374 rmsK=9.674e+09 rms_err=9.674e+09 +- 3.4e+09 med_err=4.972e+07
+step a=0.25 b=4 c=0.3 d=0 rho=1 tau=30 R n=200 G=-0.00040 mean=-0.00073 +- 0.00076 rmsK=0.01073 rms_err=0.01071 +- 0.00099 med_err=0.006037
+step a=0.25 b=4 c=0.3 d=0 rho=1 tau=30 M n=200 G=-0.00040 mean=-0.00033 +- 0.00068 rmsK=0.00965 rms_err=0.009644 +- 0.00063 med_err=0.005795
+step a=0.25 b=4 c=0.3 d=0 rho=1 tau=30 X n=200 G=-0.00040 mean=-11191.16095 +- 50173.95938 rmsK=7.097e+05 rms_err=7.097e+05 +- 2.6e+05 med_err=411.4 inserted=7.1
+step a=0.25 b=4 c=0.3 d=0 rho=1 tau=40 C n=200 G=0.00002 mean=-169443701621.27017 +- 377335625643.97015 rmsK=5.339e+12 rms_err=5.339e+12 +- 2.5e+12 med_err=1.517e+11
+step a=0.25 b=4 c=0.3 d=0 rho=1 tau=40 R n=200 G=0.00002 mean=0.00214 +- 0.00044 rmsK=0.006516 rms_err=0.006509 +- 0.00052 med_err=0.00377
+step a=0.25 b=4 c=0.3 d=0 rho=1 tau=40 M n=200 G=0.00002 mean=0.00182 +- 0.00040 rmsK=0.005933 rms_err=0.005927 +- 0.00035 med_err=0.003644
+step a=0.25 b=4 c=0.3 d=0 rho=1 tau=40 X n=200 G=0.00002 mean=-1414868.02530 +- 2730372.06928 rmsK=3.864e+07 rms_err=3.864e+07 +- 1.5e+07 med_err=1167 inserted=9.7
+iid a=1 b=0.5 c=0 d=0 rho=1 tau=6 C n=4000 G=0.07532 mean=0.06689 +- 0.00584 rmsK=0.3753 rms_err=0.3693 +- 0.0066 med_err=0.184
+iid a=1 b=0.5 c=0 d=0 rho=1 tau=6 X n=4000 G=0.07532 mean=0.08166 +- 0.01074 rmsK=0.6845 rms_err=0.6796 +- 0.013 med_err=0.3824 inserted=4.5
+iid a=1 b=0.5 c=0 d=0 rho=1 tau=6 R n=4000 G=0.07532 mean=0.06617 +- 0.00236 rmsK=0.1632 rms_err=0.1495 +- 0.0019 med_err=0.09403
+iid a=1 b=0.5 c=0 d=0 rho=1 tau=6 U n=4000 G=0.07532 mean=0.06073 +- 0.01278 rmsK=0.8104 rms_err=0.8083 +- 0.02 med_err=0.4211
+iid a=1 b=0.5 c=0 d=0 rho=1 tau=10 C n=4000 G=-0.12297 mean=-0.14676 +- 0.00951 rmsK=0.6192 rms_err=0.602 +- 0.014 med_err=0.2821
+iid a=1 b=0.5 c=0 d=0 rho=1 tau=10 X n=4000 G=-0.12297 mean=-0.10001 +- 0.02258 rmsK=1.431 rms_err=1.428 +- 0.041 med_err=0.6412 inserted=12.5
+iid a=1 b=0.5 c=0 d=0 rho=1 tau=10 R n=4000 G=-0.12297 mean=-0.11136 +- 0.00173 rmsK=0.1563 rms_err=0.1103 +- 0.0016 med_err=0.06801
+iid a=1 b=0.5 c=0 d=0 rho=1 tau=10 U n=4000 G=-0.12297 mean=-0.11809 +- 0.02703 rmsK=1.714 rms_err=1.71 +- 0.041 med_err=0.7375
+iid a=1 b=0.5 c=0 d=0 rho=1 tau=20 C n=400 G=0.08351 mean=0.00456 +- 0.10041 rmsK=2.008 rms_err=2.01 +- 0.11 med_err=0.9474
+iid a=1 b=0.5 c=0 d=0 rho=1 tau=20 X n=400 G=0.08351 mean=-0.16969 +- 0.48701 rmsK=9.742 rms_err=9.743 +- 0.66 med_err=3.978 inserted=49.8
+iid a=1 b=0.5 c=0 d=0 rho=1 tau=20 R n=400 G=0.08351 mean=0.08435 +- 0.00540 rmsK=0.137 rms_err=0.108 +- 0.0042 med_err=0.07582
+iid a=1 b=0.5 c=0 d=0 rho=1 tau=20 U n=400 G=0.08351 mean=-0.06896 +- 0.70967 rmsK=14.19 rms_err=14.19 +- 1.2 med_err=4.032
+iid a=1 b=0.5 c=0 d=0 rho=1 tau=30 C n=60 G=-0.04319 mean=2.12002 +- 1.91129 rmsK=14.96 rms_err=14.96 +- 4.3 med_err=4.104
+iid a=1 b=0.5 c=0 d=0 rho=1 tau=30 X n=60 G=-0.04319 mean=10.26160 +- 6.84602 rmsK=54.01 rms_err=54.02 +- 11 med_err=20.63 inserted=112.8
+iid a=1 b=0.5 c=0 d=0 rho=1 tau=30 R n=60 G=-0.04319 mean=-0.04205 +- 0.01387 rmsK=0.1154 rms_err=0.1074 +- 0.0079 med_err=0.06962
+iid a=1 b=0.5 c=0 d=0 rho=1 tau=30 U n=60 G=-0.04319 mean=-22.68001 +- 16.40256 rmsK=129.1 rms_err=129.1 +- 31 med_err=33.15
+iid a=1 b=1 c=0 d=0 rho=1 tau=6 C n=4000 G=0.07532 mean=0.04063 +- 0.01106 rmsK=0.7005 rms_err=0.7002 +- 0.016 med_err=0.4247
+iid a=1 b=1 c=0 d=0 rho=1 tau=6 X n=4000 G=0.07532 mean=0.18192 +- 0.06038 rmsK=3.823 rms_err=3.821 +- 0.13 med_err=1.575 inserted=4.5
+iid a=1 b=1 c=0 d=0 rho=1 tau=6 R n=4000 G=0.07532 mean=0.02681 +- 0.00453 rmsK=0.2878 rms_err=0.2907 +- 0.0045 med_err=0.1502
+iid a=1 b=1 c=0 d=0 rho=1 tau=6 U n=4000 G=0.07532 mean=0.01760 +- 0.09111 rmsK=5.762 rms_err=5.763 +- 0.72 med_err=1.575
+iid a=1 b=1 c=0 d=0 rho=1 tau=10 C n=4000 G=-0.12297 mean=-0.16325 +- 0.02502 rmsK=1.591 rms_err=1.583 +- 0.044 med_err=0.623
+iid a=1 b=1 c=0 d=0 rho=1 tau=10 X n=4000 G=-0.12297 mean=0.04847 +- 0.40323 rmsK=25.5 rms_err=25.5 +- 1.6 med_err=7.103 inserted=12.5
+iid a=1 b=1 c=0 d=0 rho=1 tau=10 R n=4000 G=-0.12297 mean=-0.06870 +- 0.00433 rmsK=0.2824 rms_err=0.2793 +- 0.005 med_err=0.1529
+iid a=1 b=1 c=0 d=0 rho=1 tau=10 U n=4000 G=-0.12297 mean=-0.55138 +- 0.66428 rmsK=42.02 rms_err=42.02 +- 5.3 med_err=7.377
+iid a=1 b=1 c=0 d=0 rho=1 tau=20 C n=400 G=0.08351 mean=0.43250 +- 0.68896 rmsK=13.79 rms_err=13.78 +- 1.2 med_err=4.416
+iid a=1 b=1 c=0 d=0 rho=1 tau=20 X n=400 G=0.08351 mean=-84.35592 +- 153.72008 rmsK=3076 rms_err=3076 +- 4.6e+02 med_err=492.3 inserted=49.8
+iid a=1 b=1 c=0 d=0 rho=1 tau=20 R n=400 G=0.08351 mean=0.04623 +- 0.01968 rmsK=0.3964 rms_err=0.3954 +- 0.028 med_err=0.2097
+iid a=1 b=1 c=0 d=0 rho=1 tau=20 U n=400 G=0.08351 mean=784.75970 +- 955.47681 rmsK=1.913e+04 rms_err=1.913e+04 +- 8.3e+03 med_err=402.6
+iid a=1 b=1 c=0 d=0 rho=1 tau=30 C n=60 G=-0.04319 mean=14.20000 +- 21.68126 rmsK=168.5 rms_err=168.5 +- 33 med_err=35.46
+iid a=1 b=1 c=0 d=0 rho=1 tau=30 X n=60 G=-0.04319 mean=50360.99247 +- 41360.62711 rmsK=3.243e+05 rms_err=3.243e+05 +- 8.1e+04 med_err=5.516e+04 inserted=112.8
+iid a=1 b=1 c=0 d=0 rho=1 tau=30 R n=60 G=-0.04319 mean=-0.08239 +- 0.05563 rmsK=0.4387 rms_err=0.4327 +- 0.04 med_err=0.2473
+iid a=1 b=1 c=0 d=0 rho=1 tau=30 U n=60 G=-0.04319 mean=-49034.82405 +- 71302.15816 rmsK=5.545e+05 rms_err=5.545e+05 +- 1.6e+05 med_err=2.744e+04
+step a=0.5 b=2 c=0.7 d=0 rho=1 tau=4 X n=1000000 G=-0.24530 mean=-0.24533 +- 0.00060 rmsK=0.6524 rms_err=0.6046 +- 0.0025 med_err=0.2964 inserted=0.9
+step a=0.5 b=2 c=0.7 d=0 rho=1 tau=6 X n=1000000 G=0.00284 mean=0.00276 +- 0.00085 rmsK=0.8454 rms_err=0.8454 +- 0.012 med_err=0.3379 inserted=1.6
+cosx a=1 b=0.6 c=1.5 d=0 rho=1 tau=6 X n=300000 G=0.02258 mean=0.02235 +- 0.00062 rmsK=0.3388 rms_err=0.338 +- 0.0009 med_err=0.1741 inserted=9.0
+flip a=0.3 b=1.5 c=0.4 d=0 rho=1 tau=6 X n=1000000 G=0.02667 mean=0.02743 +- 0.00054 rmsK=0.5393 rms_err=0.5386 +- 0.00068 med_err=0.3429 inserted=1.6
+flip a=0.3 b=1.5 c=0.4 d=0 rho=1 tau=6 U n=1000000 G=0.02667 mean=0.02720 +- 0.00072 rmsK=0.7248 rms_err=0.7243 +- 0.00091 med_err=0.4507

@@ -169,7 +169,6 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D09 · A laboratory test for the entangled fluid](DIRECTIONS.md#d09) 🌱 Ours | Not linked to one yet |
 | [D14 · Can heavy electron-like particles hide a singularity when the edge field fades fast?](DIRECTIONS.md#d14) 🌱 Ours | [Q0885 · Can spinning charged particles stop naked singularities from forming?](explorations/open-problems/areas/black-holes.md#q0885), [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) |
 | [D16 · What does a strongly driven charged star turn into when smooth solutions run out?](DIRECTIONS.md#d16) 🌱 Ours | [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) |
-| [D17 · Can matter on a discrete spacetime cope when the field that gives it mass changes?](DIRECTIONS.md#d17) 🌱 Ours | Not linked to one yet |
 | [D19 · Can less familiar symmetry groups give an even smaller string theory?](DIRECTIONS.md#d19) 🌱 Ours | [Q0215 · What is the smallest possible string theory with eight supersymmetries?](explorations/open-problems/areas/strings.md#q0215) |
 | [D20 · Which published models of particle families break the quaternion counting rule?](DIRECTIONS.md#d20) 🌱 Ours | Not linked to one yet |
 | [D22 · Does the limit on how compact a star can be survive if its matter changes slowly?](DIRECTIONS.md#d22) 🌱 Ours | Not linked to one yet |
@@ -197,7 +196,6 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D127 · What fraction of the pairs must Bob join at a given count noise?](DIRECTIONS.md#d127) 🌱 Ours | Not linked to one yet |
 | [D128 · Can circuits with ancillas but no feedback perform the collective Bell measurement in low depth?](DIRECTIONS.md#d128) 🌱 Ours | Not linked to one yet |
 | [D113 · Is there a sharp limit on the charge that any edge field can demand?](DIRECTIONS.md#d113) 🌱 Ours | [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) |
-| [D124 · Does a charged star in an uneven, accelerating trap give the exact gap?](DIRECTIONS.md#d124) 🌱 Ours | [Q0976 · Why does hiding singularities need gravity to be the weakest force?](explorations/open-problems/areas/black-holes.md#q0976) |
 | [D137 · Can a non-Gaussian measurement beat homodyne with two angular modes?](DIRECTIONS.md#d137) 🌱 Ours | Not linked to one yet |
 | [D145 · Can a rapidly relaxing receiver still hide a change of area?](DIRECTIONS.md#d145) 🌱 Ours | Not linked to one yet |
 | [D146 · Can stable scalar matter hide a large pressure change without spherical symmetry?](DIRECTIONS.md#d146) 🌱 Ours | Not linked to one yet |
@@ -226,6 +224,9 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D198 · What does a readable record cost when time is continuous?](DIRECTIONS.md#d198) 🌱 Ours | Not linked to one yet |
 | [D199 · Do records still add up safely when events share the same fragment?](DIRECTIONS.md#d199) 🌱 Ours | Not linked to one yet |
 | [D202 · Is there a dark law that isn't the shadow of a quantum field?](DIRECTIONS.md#d202) 🌱 Ours | Not linked to one yet |
+| [D207 · Can a growing causal set let one mass be in two places?](DIRECTIONS.md#d207) 🌱 Ours | Not linked to one yet |
+| [D208 · Can a wave cross a wall that stands still on a random web?](DIRECTIONS.md#d208) 🌱 Ours | Not linked to one yet |
+| [D209 · Is the longest chain a good enough clock for matter in an expanding universe?](DIRECTIONS.md#d209) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

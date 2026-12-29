@@ -1,6 +1,6 @@
 # Why noise blows up on a random spacetime, and how to stop it
 
-Andrew Lee Ward · 27 December 2026 · AI-assisted working paper for external review
+Andrew Lee Ward · Version 11, 29 December 2026 · AI-assisted working paper for external review
 
 [Gravity 13 (PDF)](why-noise-blows-up.pdf)
 
@@ -35,11 +35,23 @@ A fourfold reduction of $\epsilon$ halves the rate to leading order. At sufficie
 
 Appendix J uses the linked D49 and D51 estimates. The mean-square argument does not require a Gaussian limit. Typical growth needs the separate argument that transfers a large central response to the prescribed endpoints. The result also gives a joint limit for any deterministic $T\ge L\log^2 L$, with $L=1/\sqrt{\epsilon}$. It gives no simultaneous bound at all such times on one cloud.
 
+## When the mass changes
+
+Most masses come from a Higgs field, which can change. Section 9 gives a rule that uses only the order of the points and the mass at each one.
+
+- **In two dimensions** its average is exactly right for any bounded mass. If the mass switches a few times, or drifts one way, the noise can't grow exponentially. It fails at a wall standing still in space, and for a mass that goes up and down for ever.
+- **In four dimensions** it's only roughly right. It helps when the mass is well below the grain scale and the source and detector are spread out, and it fades with time.
+- **You can't have everything.** In two dimensions, a rule that's exactly right for *every* mass, including flicker finer than the points, must be hopelessly noisy for some of them. That isn't a no-go for grainy spacetime. The section lists the ways out.
+- **Two warnings about our own rules.** They go wrong in an expanding universe, because counting points is a poor clock there. And in four dimensions the average drifts slowly even in flat spacetime, which one extra number mostly cures.
+
+The method, called parametrix, is known in probability. We found no earlier example on a causal set. [Records and searches](../../../explorations/changing-mass/README.md).
+
 ## Versions
 
-All are from 27 December 2026. No theorem's statement has been withdrawn.
+No theorem's statement has been withdrawn. Versions 1 to 10 are from 27 December 2026.
 
-- **Version 10, this one.** Says that a largest boost isn't a cure by itself, with a one-line example. Credits Bombelli, Henson and Sorkin. No theorem changed. Three agents checking [another idea](../../../explorations/one-cause/README.md) found both gaps.
+- **Version 11, 29 December 2026, this one.** Adds Section 9, on masses that change, with two warnings about our own kernels. [A cold reader](reviews/referee-11.md) found no wrong formula in the draft, but 20 places where the wording, a condition or a credit needed fixing. The fixes are in, and only the drafting agent has read them since.
+- **[Version 10](https://github.com/andrew-scorchsoft/physics/blob/596ec8e0/papers/gravity/gravity-13/why-noise-blows-up.pdf).** Says that a largest boost isn't a cure by itself, with a one-line example. Credits Bombelli, Henson and Sorkin. No theorem changed. Three agents checking [another idea](../../../explorations/one-cause/README.md) found both gaps.
 - **[Version 9](https://github.com/andrew-scorchsoft/physics/blob/5c6dd06/papers/gravity/gravity-13/why-noise-blows-up.pdf).** Five fresh referees read the whole of version 8 and [found no error in a theorem](reviews/referee-10.md). It corrects claims that went too far, above all that noise breaks up every bound state. It adds [a simulation of the point response](../../../explorations/named-problems/final-checks/typical-values/point-response/README.md) and our weakest comparison with Kaneko's runs, and keeps [the notes that Theorem 15 needs](supplement/README.md) with the paper.
 - **[Version 8](https://github.com/andrew-scorchsoft/physics/blob/445a945/papers/gravity/gravity-13/why-noise-blows-up.pdf).** [Appendix J](weak.tex) gives the sharp leading weak-noise rate for both count rules. [Proof and certificates](../../../explorations/named-problems/final-checks/typical-values/weak/README.md) · [Review](reviews/referee-9.md).
 - **[Version 7](https://github.com/andrew-scorchsoft/physics/blob/0bda971092217a16ab93fcbd55636435d38bf6a7/papers/gravity/gravity-13/why-noise-blows-up.pdf).** [Appendix I](signed.tex) keeps cancellations in the mean and accounts for shared points between intervals. [Certificates and limits](../../../explorations/named-problems/final-checks/typical-values/d48.md) · [Review](reviews/referee-8.md).
@@ -78,7 +90,7 @@ python3 figure.py figure.pdf         # the figure
 
 | Folder or file | What it holds |
 | --- | --- |
-| `noise.tex`, `typical.tex`, `rate.tex`, `limit.tex`, `signed.tex`, `weak.tex`, `*.pdf`, `build.sh` | The paper |
+| `noise.tex`, `changing.tex`, `typical.tex`, `rate.tex`, `limit.tex`, `signed.tex`, `weak.tex`, `*.pdf`, `build.sh` | The paper |
 | [supplement](supplement) | Five working notes that the proof of Theorem 15 needs |
 | [reviews](reviews) | What the AI referees and the source check found in this paper, and what we changed |
 | [final-checks](../../../explorations/named-problems/final-checks) | The checks made before writing: searches, referees and second calculations |
@@ -92,4 +104,5 @@ python3 figure.py figure.pdf         # the figure
 5. **Theorem 13.** Test the exposure order in H.6, including which events remain measurable, and the uniformity of both endpoint transfers in H.7.
 6. **Theorem 14.** Check the skipped marks in I.1, the shared volume in I.3 and the Poisson comparison converting the integral to a pointwise estimate in I.4.
 7. **Theorem 15.** Test the weighted all-order comparison in J.3, the choice of pairs before thinning in J.5 and the cost of jumps that skip both inner points.
-8. **Our literature search.** We couldn't search MathSciNet, and the literature on random wave equations is large.
+8. **Theorem 16.** Find a bounded mass for which the average is wrong, or a switch in time for which the noise beats the bound in (b).
+9. **Our literature search.** We couldn't search MathSciNet, and the literature on random wave equations is large.

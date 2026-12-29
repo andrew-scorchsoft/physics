@@ -186,6 +186,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N232](#n232) | A sharp geometrical decision costs more than a smooth distance reading | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N233](#n233) | What it costs to see interference while a record stays readable | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N234](#n234) | Records kept one event at a time: errors grow only as the square root of the number of events | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N238](#n238) | Letting a wave's mass change on a random spacetime | 🔢 Numerical | 🔎 Full search | In [G13](PAPERS.md#g13) |
+| [N239](#n239) | When exactly right means hopelessly noisy | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -255,6 +257,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N208](#n208) | The boundary cost of using one length on a flat patch | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N212](#n212) | How many local mass readings compensate for missing light deflections? | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 | [N217](#n217) | Isotropic pressure does not force an energy-only particle population | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N240](#n240) | A definite random web would give away where an atom is | 🔗 Conditional | 🔍 Light search | Too small for a paper |
 
 ## Papers worth writing next
 
@@ -3360,6 +3363,46 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R448](RESULTS.md#r448), [R450](RESULTS.md#r450)
 - **Working notes:** [explorations/persistent-histories/THEOREM.md](explorations/persistent-histories/THEOREM.md)
 
+<a id="n238"></a>
+### N238 · Letting a wave's mass change on a random spacetime
+
+🔢 Numerical · 🔎 Full search · In [G13](PAPERS.md#g13)
+
+- **Who could use it:** People who simulate massive or interacting fields on causal sets can put the local mass in the kernel and insert only the changes, when the mass switches a few times or drifts one way.
+- **Closest earlier work:** Bally and Kohatsu-Higa (1510.06909) have the same identity for diffusions. Henry-Labordère, Tan and Touzi (1504.06107), and Oates, Girolami and Chopin (1410.2392), have the other parts.
+- **What we add:** We found no earlier example of a rule for a changing mass that uses only causal order and local masses and is proved quiet, or of a four-dimensional simulation of one.
+- **What we searched:** 28 December 2026 to 29 December 2026. Three searches in explorations/changing-mass/search: arXiv, INSPIRE, Zenodo, GitHub listings and the web. No MathSciNet. One Zenodo record (Bai, 22810458) is locked until March 2027, and Liu and Brown 1993 couldn't be opened.
+- **Paper:** Section 9 of version 11.
+- **The full record:** [R469](RESULTS.md#r469), [R470](RESULTS.md#r470), [R472](RESULTS.md#r472), [R473](RESULTS.md#r473)
+- **Working notes:** [explorations/changing-mass/README.md](explorations/changing-mass/README.md)
+
+<a id="n239"></a>
+### N239 · When exactly right means hopelessly noisy
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** People designing wave rules for causal sets can stop asking for an exact average on every background, and say how much error they accept.
+- **Closest earlier work:** The statistics is textbook (Last and Penrose, 0909.3205). Bhatt (zenodo.23029357, section 10) bounds the noise of one family of average-preserving rules. Chen and Dalang (1401.6506) have the massless rate.
+- **What we add:** We found no earlier use on causal sets showing that an exact average on every nearly flat web forces the step-by-step rule.
+- **What we searched:** 28 December 2026 to 29 December 2026. Three searches in explorations/changing-mass/search: arXiv, INSPIRE, Zenodo, GitHub listings and the web. No MathSciNet. One Zenodo record (Bai, 22810458) is locked until March 2027, and Liu and Brown 1993 couldn't be opened.
+- **Paper:** R471 is in Section 9 of Gravity 13. The other two are short, and mostly textbook.
+- **The full record:** [R471](RESULTS.md#r471), [R475](RESULTS.md#r475), [R476](RESULTS.md#r476)
+- **Working notes:** [explorations/changing-mass/expanding/THEOREM.md](explorations/changing-mass/expanding/THEOREM.md)
+
+<a id="n240"></a>
+### N240 · A definite random web would give away where an atom is
+
+🔗 Conditional · 🔍 Light search · Too small for a paper
+
+- **Who could use it:** Anyone proposing a rule for growing a causal set with matter gets a test: webs with different pasts must be able to interfere.
+- **Closest earlier work:** Oppenheim, Sparaciari, Soda and Weller-Davies (2203.01982) have the trade-off between a record and lost coherence for any classical gravity.
+- **What we add:** We found no earlier example with the noise set by a web's density, or a number from the order alone.
+- **What we searched:** 29 December 2026, a quick search by two agents: arXiv, INSPIRE, Zenodo and the web.
+- **Weak point:** The principle is known (Oppenheim and others, 2203.01982). We found nobody who holds the view it rules out. It assumes that a single atom sources Einstein's field. The breaker's own additions are unchecked, and the experiment's figures weren't read at source.
+- **Paper:** It needs a full search and a referee for the breaker's additions.
+- **The full record:** [R478](RESULTS.md#r478)
+- **Working notes:** [explorations/changing-mass/breaker/REPORT.md](explorations/changing-mass/breaker/REPORT.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -3405,4 +3448,10 @@ Every result that still stands is either above or here.
 | [R454](RESULTS.md#r454) | A short step from Debarba, Huber and Friis. Useful as bookkeeping only. |
 | [R462](RESULTS.md#r462) | The input nearly contains the answer. Useful as a warning about what 'the same average' means. |
 | [R463](RESULTS.md#r463) | Mostly the spectrum condition and zero-temperature fluctuation-dissipation, which are known, and the proof has no referee. Look again if D202 removes the single-point assumption. |
+| [R474](RESULTS.md#r474) | The clock bias is known, with the same numbers. It mainly corrects our own Gravity 13. |
+| [R477](RESULTS.md#r477) | The first half is the known uncertainty bound, and the second is one line of algebra on a published rule. |
+| [R480](RESULTS.md#r480) | A check of a limit we argued for. Nobody has searched for it separately. |
+| [R482](RESULTS.md#r482) | A wider version of a step in Gravity 37, and Erices has the tiny-ball case. We haven't searched for the rest. |
+| [R483](RESULTS.md#r483) | A flaw in one of our own rules, with a fix. It matters only to people who use that rule. |
+| [R484](RESULTS.md#r484) | A limit on our own rule in N238. The paper states it next to the rule. |
 | [R50](RESULTS.md#r50) | Mostly known: McGaugh (astro-ph/0403610) and Lelli and others (1610.08981) already showed that pull sorts the data best. |

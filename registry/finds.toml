@@ -3483,3 +3483,70 @@ why = "The input nearly contains the answer. Useful as a warning about what 'the
 [[skip]]
 result = "R463"
 why = "Mostly the spectrum condition and zero-temperature fluctuation-dissipation, which are known, and the proof has no referee. Look again if D202 removes the single-point assumption."
+
+
+[[find]]
+id = "N238"
+title = "Letting a wave's mass change on a random spacetime"
+size = "useful"
+results = ["R469", "R470", "R472", "R473"]
+use = "People who simulate massive or interacting fields on causal sets can put the local mass in the kernel and insert only the changes, when the mass switches a few times or drifts one way."
+closest = "Bally and Kohatsu-Higa (1510.06909) have the same identity for diffusions. Henry-Labordère, Tan and Touzi (1504.06107), and Oates, Girolami and Chopin (1410.2392), have the other parts."
+ours = "We found no earlier example of a rule for a changing mass that uses only causal order and local masses and is proved quiet, or of a four-dimensional simulation of one."
+search = "full"
+searched = "28 December 2026 to 29 December 2026. Three searches in explorations/changing-mass/search: arXiv, INSPIRE, Zenodo, GitHub listings and the web. No MathSciNet. One Zenodo record (Bai, 22810458) is locked until March 2027, and Liu and Brown 1993 couldn't be opened."
+paper = "G13"
+paper_note = "Section 9 of version 11."
+notes = "explorations/changing-mass/README.md"
+
+[[find]]
+id = "N239"
+title = "When exactly right means hopelessly noisy"
+size = "useful"
+results = ["R471", "R475", "R476"]
+use = "People designing wave rules for causal sets can stop asking for an exact average on every background, and say how much error they accept."
+closest = "The statistics is textbook (Last and Penrose, 0909.3205). Bhatt (zenodo.23029357, section 10) bounds the noise of one family of average-preserving rules. Chen and Dalang (1401.6506) have the massless rate."
+ours = "We found no earlier use on causal sets showing that an exact average on every nearly flat web forces the step-by-step rule."
+search = "full"
+searched = "28 December 2026 to 29 December 2026. Three searches in explorations/changing-mass/search: arXiv, INSPIRE, Zenodo, GitHub listings and the web. No MathSciNet. One Zenodo record (Bai, 22810458) is locked until March 2027, and Liu and Brown 1993 couldn't be opened."
+paper = "maybe"
+paper_note = "R471 is in Section 9 of Gravity 13. The other two are short, and mostly textbook."
+notes = "explorations/changing-mass/expanding/THEOREM.md"
+
+[[find]]
+id = "N240"
+title = "A definite random web would give away where an atom is"
+size = "small"
+results = ["R478"]
+use = "Anyone proposing a rule for growing a causal set with matter gets a test: webs with different pasts must be able to interfere."
+closest = "Oppenheim, Sparaciari, Soda and Weller-Davies (2203.01982) have the trade-off between a record and lost coherence for any classical gravity."
+ours = "We found no earlier example with the noise set by a web's density, or a number from the order alone."
+search = "light"
+searched = "29 December 2026, a quick search by two agents: arXiv, INSPIRE, Zenodo and the web."
+paper = "no"
+paper_note = "It needs a full search and a referee for the breaker's additions."
+notes = "explorations/changing-mass/breaker/REPORT.md"
+
+[[skip]]
+result = "R474"
+why = "The clock bias is known, with the same numbers. It mainly corrects our own Gravity 13."
+
+[[skip]]
+result = "R477"
+why = "The first half is the known uncertainty bound, and the second is one line of algebra on a published rule."
+
+[[skip]]
+result = "R480"
+why = "A check of a limit we argued for. Nobody has searched for it separately."
+
+[[skip]]
+result = "R482"
+why = "A wider version of a step in Gravity 37, and Erices has the tiny-ball case. We haven't searched for the rest."
+
+[[skip]]
+result = "R483"
+why = "A flaw in one of our own rules, with a fix. It matters only to people who use that rule."
+
+[[skip]]
+result = "R484"
+why = "A limit on our own rule in N238. The paper states it next to the rule."
