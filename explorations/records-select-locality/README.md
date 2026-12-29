@@ -20,6 +20,8 @@ In the [two-copy model](ECHO.md) a phase depending on the first archive word can
 
 Now compare two possible **devices in fixed ports**. Prepare fresh coherent sources, write, reset one first-archive bit, write again and measure the returned sources. Keeping an outside copy of the varied word can destroy the signal. For any pair touched by a trusted reset, disagreement $\Delta$ in full replacement influence implies a two-call test with total variation at least $\Delta/2$. For an unrestricted graph on $n$ blocks the exact worst-case requirement is $n-1$ resettable addresses. With two missing, an edge between them can stay invisible. This is an address count. Searching a general phase table can still cost exponentially many settings.
 
+[Protection, scrambling and coherent order](CONTROLS.md) test the same ambiguity with conserved excitations, a decoherence-free encoding, a located erasure and a quantum switch.
+
 [The one-reset optimum](RESET.md) goes further. With two known alternatives, no number of writes increases the advantage beyond what two writes and a superposition of at most three words achieve. The optimum equals the half diamond distance of the reset, after changing coordinates between the alternatives, to the closest channel acting on the addressed bit alone.
 
 **The most serious objection is circular calibration.** An operation that returns zero on every bit test can rotate other qubits conditionally. It can cancel the entire signal. A trusted reset needs an independent guarantee about those other qubits even in superposition. This is a stronger resource than reliable classical memory.
