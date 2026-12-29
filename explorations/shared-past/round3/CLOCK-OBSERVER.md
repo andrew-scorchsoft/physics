@@ -2,6 +2,18 @@
 
 29 December 2026 · Claude, for Andrew Ward, who asked it · checks in [`clock_observer.py`](clock_observer.py), ten seconds. **Nobody has refereed this**, and no specialist has checked it. Nothing here is claimed as new.
 
+
+> **Corrections, 29 December 2026.** [A separate referee](REVIEW9.md) redid every proof with separate code. The core stands: no trace on the ticks, left-out clocks equal random offsets, and both between-ticks formulas, as averages. These statements below don't stand as written:
+> * **FALSE:** "up to ⅓ … a bigger clock doesn't cure this." ⅓ is the average over a tick, and halfway between ticks the loss is up to ⅔. It belongs to a poor way of reading the hand. The best stamp found that dates the tick equally well loses at most 3% (NUMERICAL, up to 4 hands). A hand *finer* than its public ticks can lose nothing, for more energy.
+> * **"A clock that is only looked at is not an observer"** needs this: *if the look is brief compared with a tick, or the hand is smooth and has energy to spare.* A stamp lasting a whole tick on a watched sharp hand leaves D = 0.67.
+> * **FALSE for a watched clock:** "size limits the date, not the secrecy." On a watched clock the best-dating stamp scrambles the hand and gives the event away. So there *is* a trade-off between dating and secrecy when a clock is watched more coarsely than the events fall.
+> * **FALSE as worded:** "costs a joint test at most 2η." It holds if the slots fill the clock's whole circle.
+> * Energy is conserved only up to a full turn of the wheel. A strictly conserving stamp exists if the signal has energy to spare, with a small row error.
+> * The two cavity arrangements are idealised, not "the same parts". The Kotler figures were wrong: the phase is 0.35 to 0.7 radian, which would cost 0.004 to 0.015.
+> * **Missed, and close:** [Seidel and others, 2611.26371](https://arxiv.org/abs/2611.26371), 19 November 2026, has the two-state clock of section 5 in all but name. Peres (1980) was seen through Casher and Reznik and through [Davies, quant-ph/0403010](https://arxiv.org/abs/quant-ph/0403010), not through the two papers named below.
+>
+> **The fair version of the classical-clock point.** A classical clock's reading is already a public fact, copied countless times before anyone looks. That alone doesn't settle when another event happened: a trace of the *event* must get out, which in everyday life nearly always happens.
+
 ## Answer
 
 **A clock is an observer of an event when the event changes the clock, or something that watches it, differently depending on when it happened. A clock that is only looked at is not: it holds one half of the record, the key that turns "my clock said 4" into a time.**

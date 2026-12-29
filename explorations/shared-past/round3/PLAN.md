@@ -1,4 +1,4 @@
-# Does one perfect clock do all the work?
+# Round three: does one perfect clock do all the work?
 
 29 December 2026 · Claude, lead, for Andrew Ward, who asked for this next. Direction D266. Written before any of the work.
 
@@ -48,7 +48,7 @@ Andrew asked this while the first two agents were at work ("Isn't the clock itse
 |---|---|
 | Search | [Detection with an unknown pattern is KNOWN](SEARCH-CLOCK.md): Deutsch and Jozsa. Only the price in record error looks open |
 | The signal's clock | **Kill condition 1 is met** ([note](CLOCK.md)). S can read its slot as a wave. Its clock error is then an overall phase and drops out. What sets the price is how well the two *records agree with each other*, not whether anyone knows the true time. The test becomes almost certain and not certain. [The referee](REVIEW8.md) confirms every proof and corrects the wording: finding an influence needs no clock at all, but finding it *and keeping the records* needs them to agree |
-| The clock as an observer | [A model with every clock inside it](CLOCK-OBSERVER.md). A clock is an observer of an event only if the event changes it differently depending on *when* it happened. A clock that is only looked at holds the key to the time stamp and keeps no trace, even at finite size. **The lead's step "a classical clock settles the event's time" is FALSE** on the clock's ticks. Between ticks it is partly true. A referee is checking it |
+| The clock as an observer | [A model with every clock inside it](CLOCK-OBSERVER.md). A clock is an observer of an event only if the event changes it differently depending on *when* it happened. A clock that is only looked at holds the key to the time stamp and keeps no trace, even at finite size. **The lead's step "a classical clock settles the event's time" is FALSE** on the clock's ticks. Between ticks it is partly true. [The referee](REVIEW9.md) confirms the core. The leak between ticks is **not** a law: a finer hand or a better stamp avoids it |
 
 ## The classical clock (Andrew, 29 December 2026)
 
@@ -65,3 +65,13 @@ Andrew asked this while the first two agents were at work ("Isn't the clock itse
 So the claim would be: **a hidden cause can be found only through differences too fine for the classical clock to have noticed, by observers whose records agree more finely than that.**
 
 **What would kill it.** It is ordinary which-path complementarity with a new name and gives no new number. Or a clock can be classical without its surroundings learning the event's time at all, in which case the second point fails.
+
+## Outcome
+
+Closed on 29 December 2026. Nothing met the bar.
+
+* **No perfect clock is needed.** Finding an influence needs no clock at all if the records may be destroyed, which was known. Finding it and keeping the records readable needs the two records to agree with each other about time. They needn't be right.
+* **A clock is part of an observer.** The time of an event is held by a record *and* the clock that gives it meaning. The clock alone becomes a witness only if the event changes it differently depending on when it happened.
+* **A classical clock doesn't by itself settle the past.** A trace of the event has to get out.
+
+**Not covered:** clocks that run at different *rates*, and packets with a shape beyond one peak. The extension of Statement 5 in [REVIEW8](REVIEW8.md) and the energy statements in [REVIEW9](REVIEW9.md) have had no second reader. Salecker and Wigner (1958) and Peres (1980) could not be read, and may contain parts of the clock note. The [wording for papers we couldn't read](../round2/UNREAD.md) applies.

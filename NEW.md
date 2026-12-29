@@ -309,6 +309,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N285](#n285) | Can phone calls alone expose a hidden influence and leave the records readable? | ✅ Proved | 🔎 Full search | Too small for a paper |
 | [N290](#n290) | How badly must phone calls alone disturb two records? | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N293](#n293) | What does a small shared phase reference cost a readable record? | ✅ Proved | 🔎 Full search | Too small for a paper |
+| [N294](#n294) | Can records that agree with each other, but not with the true time, still expose a hidden influence? | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Papers worth writing next
 
@@ -4106,7 +4107,7 @@ The strongest case comes first. None of these is ready yet.
 - **Closest earlier work:** Verstraete and Cirac, quant-ph/0302039, have the hiding. Bartlett, Rudolph and Spekkens, quant-ph/0610030, say that better alignment lifts it. Gottesman, Kitaev and Preskill have codes that read a shift without the label.
 - **What we add:** The price in record error of a certain test, from both sides, when each keeper knows its clock offset to a given window. We found no earlier example.
 - **What we searched:** 29 December 2026. SEARCH-CLOCKS.md and SEARCH-FINAL.md on partly shared frames, time bins, synchronisable codes and which-time records.
-- **Paper:** It is the direct answer to the shared-past question. D266, on the signal's own clock, should be tried first.
+- **Paper:** It is the direct answer to the shared-past question. D266 has since removed the need for a perfect clock, so N294 belongs in the same paper.
 - **The full record:** [R667](RESULTS.md#r667), [R671](RESULTS.md#r671)
 - **Working notes:** [explorations/shared-past/round2/DATED.md](explorations/shared-past/round2/DATED.md)
 
@@ -4137,6 +4138,19 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** A short lemma. It could be a section in a paper on N291.
 - **The full record:** [R669](RESULTS.md#r669)
 - **Working notes:** [explorations/shared-past/round2/REFERENCE.md](explorations/shared-past/round2/REFERENCE.md)
+
+<a id="n294"></a>
+### N294 · Can records that agree with each other, but not with the true time, still expose a hidden influence?
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** People who study partly shared reference frames. It separates the clock errors that cost something from those that don't.
+- **Closest earlier work:** Li, Han and Zhu, 1909.08979, have tests that shifts can't affect, but they destroy the labels. Deutsch and Jozsa have detection at an unknown place. Kuhlmann, Oertel and Wengiel, 2611.14140, treat splitting random sign vectors into balanced sets.
+- **What we add:** The price in record error when no party's clock is right, and a split between slow patterns, which stay certain, and most others, which don't in this kind of protocol. We found no earlier example.
+- **What we searched:** 29 December 2026. SEARCH-CLOCK.md, before the final proofs, covering unknown phase patterns, GHZ tests, shared frames, time bins and balanced partitions. Deutsch and Jozsa (1992) seen only through later papers.
+- **Paper:** Belongs with N291 in one paper on dated records.
+- **The full record:** [R674](RESULTS.md#r674), [R675](RESULTS.md#r675)
+- **Working notes:** [explorations/shared-past/round3/CLOCK.md](explorations/shared-past/round3/CLOCK.md)
 
 ## What we left out, and why
 
@@ -4241,3 +4255,5 @@ Every result that still stands is either above or here.
 | [R649](RESULTS.md#r649) | The functional is Regula and others'. The evaluations are elementary. |
 | [R650](RESULTS.md#r650) | Elementary bounds and a hidden recorder. Useful as a limit on what we may claim. |
 | [R651](RESULTS.md#r651) | A limit on the lemma with no separate referee. Its main use is as a warning. |
+| [R676](RESULTS.md#r676) | Mostly known from Casher and Reznik. Useful for saying when a clock counts as an observer. |
+| [R677](RESULTS.md#r677) | Known complementarity with a number that belongs to one way of reading a clock. A paper from November 2026 has a close version. |

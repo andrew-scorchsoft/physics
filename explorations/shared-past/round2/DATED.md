@@ -44,6 +44,6 @@ The one-keeper test costs $2(2-\sqrt2)/|B|$ or less. Averaged over slots, this i
 
 ## What this leaves open
 
-1. **The signal's own clock.** If the holder of S is unsure of its time too, is there still a protocol, or does that uncertainty lock the test? (D266)
+1. **The signal's own clock.** [Answered in round three](../round3/CLOCK.md) (D266). S's clock isn't needed. If one keeper knows its own offset exactly, the statement above holds unchanged. If nobody does, messages find the influence almost certainly, and only the keepers' disagreement costs.
 2. The true constant between 0.12 and 2.34. Searches suggest that about half the blocks would do.
 3. A version whose worst slot, not only the average, costs of order $f$.
