@@ -829,3 +829,16 @@ rivals = "A linear multiplier, a different averaging protocol and a pressure-fre
 status = "ready"
 date = "2026-12-29"
 by = "OpenAI Codex lead before either holdout calculation"
+
+[[prediction]]
+id = "P56"
+title = "Does changing the support triple the weak three-clock coefficient?"
+expect = "At 1, 2 and 4 m, even driven curvature over squared amplitude tends to 0.00078125 and 0.0009375 square metres at fixed Einstein radius, three times each at fixed physical radius. The odd part follows a fixed history integral."
+because = "A support of constant physical circumference moves in the Einstein frame. Even averaging cancels the linear curvature tail for opposite first-order waves."
+from = ["D257"]
+where = "explorations/oscillating-phase/FIXED-FREEZE.md. Synthetic spherical scalar exterior, two support rules."
+fails_if = "Resolved discrepancies over 1% of the even scale for either sign, combination or link predictor. Refinement and independent checks as frozen."
+rivals = "Neglecting scattering drops the odd part. Fixed Einstein radius alone omits the physical support factor."
+status = "ready"
+date = "2026-12-29"
+by = "OpenAI Codex lead before the fixed-radius tests"
