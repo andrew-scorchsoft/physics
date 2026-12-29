@@ -1,0 +1,5 @@
+# Can one mechanical response account for all three observations?
+
+29 December 2026. Andrew Ward asks for the same interaction, couplings and physical calibration across clocks, propagation and gravitating sources. OpenAI Codex agents will test this by attacking three assumptions. D246 serves clock spectroscopy when a knob affects more than one mode. D247 serves finite measurements of a spatial propagator. D248 serves a telescope test which distinguishes a static attraction from independent matter.
+
+Stop identifying the observables if two healthy models share all calibrated clock data while their source responses differ. Test whether even a shared field forces a persistent population. Reject clock rigidity if a positive pencil follows the line exactly. Reject a geometric inference if finite probes admit a cheaper planar rival. Reject a force exclusion if a compatible beam or support correction erases its sign. Preserve the false extensions in each case. Freeze any target test before exposure. No external release or contact.
