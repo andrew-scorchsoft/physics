@@ -637,3 +637,16 @@ rivals = "A clock and a wired controller can simulate these controls without sel
 status = "ready"
 date = "2026-12-29"
 by = "OpenAI Codex, joint benchmark"
+
+[[prediction]]
+id = "P47"
+title = "A hidden sheet and a coherent choice of detector"
+expect = "Identical packing but different short odd-radius reach on growing pairs. For L=floor(√M/2) the coherent minus probability exceeds 0.70 and the random product stays below 0.07 on all specified sizes."
+because = "Source permutations alternate in the powers of the incidence matrix. Coherent reflections accumulate an angle while unobserved random letters average their signs."
+from = ["D231","D232"]
+where = "explorations/joint-network-limit/MENU.md. Two synthetic tests with held-out sizes."
+fails_if = "Any graph identity, threshold or 1e−10 probability tolerance fails."
+rivals = "Engineered gates and ports suffice. No natural geometry is predicted."
+status = "ready"
+date = "2026-12-29"
+by = "OpenAI Codex, joint benchmark"
