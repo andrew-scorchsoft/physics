@@ -784,3 +784,48 @@ by = "OpenAI Codex lead before the additional holdouts"
 tested_by = "Separate OpenAI Codex exterior matching and numerical ODE implementations"
 tested_on = "2026-12-29"
 outcome = "Posted at aa6da19c before the three new cases. Largest relative errors 1.37e−7 and 4.25e−5 respectively. See TESTS.md for the distinct local-only initial freeze and threshold qualification."
+
+[[prediction]]
+id = "P52"
+title = "Does element RMS turn before the last window for a prescribed layer?"
+expect = "At 0.03 and 4200, six-layer counts, at least 14 of 18 runs fall over windows 1–3 and rise faster than 0.05 over 5–7. Signed trio and aperture forecasts scored separately."
+because = "Earlier finite runs and the narrowing aperture suggest separate scales for the field and the fluctuations of a signed sample median."
+from = ["R140","R141"]
+where = "Synthetic only. explorations/kaneko-tube/FREEZE.md fixes the design, all seeds, controls and scoring."
+fails_if = "Fewer than 14 paired reversals on complete valid runs. Missing runs make the test inconclusive."
+rivals = "An apparent increase confined to sparse terminal bins would fail the joint test."
+status = "passed"
+date = "2026-12-29"
+by = "OpenAI Codex, D252 lead"
+tested_on = "2026-12-29"
+tested_by = "OpenAI Codex, separate numerical reader with a second implementation from the raw seed files"
+outcome = "Frozen f9b7c504. All 18 RMS reversals passed. Secondary signed trios 4/6, p=0.344 against even odds. Mean slope gap 0.168 and paired aperture log change −0.528. See G44 and explorations/kaneko-tube/PRIMARY-REVIEW.md."
+
+[[prediction]]
+id = "P54"
+title = "Can the analytic-volume layer equation predict the finite turn in RMS without fits?"
+expect = "Noise 0.05, 6000, analytic volumes. All 16 W1–8 amplitudes within 20% of theory.csv, W9 separate. Minima W2–3 and W2–4, W8/W3 above 2 and 1.6."
+because = "The compensated Poisson integral gives a positive renewal equation with a controlled layer approximation."
+from = ["R155","R626"]
+where = "Synthetic only. explorations/kaneko-tube/FORECAST.md, seeds 1329300–1329305. Sum squares over clouds and divide by expected occupancy before taking roots."
+fails_if = "Any nonterminal miss fails the joint tolerance. Score both shape conditions jointly. Inconclusive if data missing or grid change exceeds 1%."
+rivals = "The squared deterministic mean lacks the renewal term. This forecast does not apply to counts or signed medians."
+status = "passed"
+date = "2026-12-29"
+by = "OpenAI Codex, layer calculation"
+tested_on = "2026-12-29"
+tested_by = "OpenAI Codex, separate reviewer using an independent reduction from raw arrays"
+outcome = "Forecast and numerical values pushed at 63d8e6a6 before any of these six runs. Largest nonterminal error 9.42% or less. W9 errors −11.17%, −9.21%. Minima W2, W3. Ratios 2.668, 2.044. All 18 correlated readings were below prediction. See forward.txt."
+
+[[prediction]]
+id = "P55"
+title = "Does the variation on an outgoing light link predict a three-clock count difference?"
+expect = "After subtracting quiet curvature and restoring the change of mean squared mass, half the link variance predicts the result within 0.5% for both exterior bursts. Two elastic overtones give negative quadratic log count changes."
+because = "The radial Einstein constraints cancel the explicit scalar square in the lapse at second order. The next scalar coefficient is conserved and the clocks sample a common outgoing cone."
+from = ["D257"]
+where = "explorations/oscillating-phase/FREEZE.md. Synthetic characteristic data, acoustic sources and two clock species."
+fails_if = "Any resolved miss of the two paired predictions, mass losses or control thresholds in the freeze. Failed convergence is unresolved."
+rivals = "A linear multiplier, a different averaging protocol and a pressure-free source differ from the forecast."
+status = "ready"
+date = "2026-12-29"
+by = "OpenAI Codex lead before either holdout calculation"

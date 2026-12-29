@@ -218,6 +218,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N273](#n273) | When does a static clock comparison limit the production of slow scalar waves? | ✅ Proved | 🔎 Full search | In [G42](PAPERS.md#g42) |
 | [N275](#n275) | The all-input cost of one fixed two-field verifier | ✅ Proved | 🔎 Full search | In [F20](PAPERS.md#f20) |
 | [N277](#n277) | How strongly can a clock constrain energy that stays in bound vibrations? | ✅ Proved | 🔎 Full search | In [G43](PAPERS.md#g43) |
+| [N278](#n278) | An early signed fall, delayed return and conditional recovery in the same clamped experiment | 🔗 Conditional | 🔎 Full search | In [G44](PAPERS.md#g44) |
+| [N279](#n279) | Two growing modes in the rounded volume control | ✅ Proved | 🔎 Full search | In [G44](PAPERS.md#g44) |
 
 ## Small, but we found nobody who'd done it
 
@@ -297,6 +299,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N271](#n271) | A noisy static and pulsed test for a planar field | ✅ Proved | 🔎 Full search | In [F18](PAPERS.md#f18) |
 | [N274](#n274) | A finite disk pulse and steady mask with a sharp common cost | ✅ Proved | 🔎 Full search | Too small for a paper |
 | [N276](#n276) | When a bounded ordinary write defeats a calibrated dark detector | ✅ Proved | 🔎 Full search | Too small for a paper |
+| [N280](#n280) | Count and analytic-volume discrepancies for a clamped causal-set field | ✅ Proved | 🔎 Full search | In [G44](PAPERS.md#g44) |
 
 ## Papers worth writing next
 
@@ -3961,6 +3964,47 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R612](RESULTS.md#r612), [R613](RESULTS.md#r613), [R615](RESULTS.md#r615)
 - **Working notes:** [explorations/bound-energy/SEARCH.md](explorations/bound-energy/SEARCH.md)
 
+<a id="n278"></a>
+### N278 · An early signed fall, delayed return and conditional recovery in the same clamped experiment
+
+🔗 Conditional · 🔎 Full search · In [G44](PAPERS.md#g44)
+
+- **Who could use it:** Researchers testing long-time stability of random retarded evolution with prescribed data and a finite batch of signed medians.
+- **Closest earlier work:** Kaneko §§6–7 asks the question. Dable-Heath et al. §III B 4 propagate boundary data. G13 treats point magnitudes and G21 treats a linear pulse detector.
+- **What we add:** We found no earlier example of the certified early median drop, simultaneous lower bound on fixed-amplitude return and transfer to the live signed terminal statistic under these hypotheses.
+- **What we searched:** 29 December 2026. See D252 PRIOR for the primary-source comparison, earlier attempts, random media and Poisson literature.
+- **Paper:** The conditional result concerns the specified count law, successive limits and fixed-depth terminal bins. The deterministic-volume transfer concerns the second moment only.
+- **Who might want to know:** Relevant to Kaneko’s public Open Problem 4. No specialist validation.
+- **The full record:** [R619](RESULTS.md#r619), [R620](RESULTS.md#r620), [R621](RESULTS.md#r621), [R625](RESULTS.md#r625)
+- **Working notes:** [explorations/kaneko-tube/TURN.md](explorations/kaneko-tube/TURN.md)
+
+<a id="n279"></a>
+### N279 · Two growing modes in the rounded volume control
+
+✅ Proved · 🔎 Full search · In [G44](PAPERS.md#g44)
+
+- **Who could use it:** People replacing Poisson counts by volumes to isolate position noise.
+- **Closest earlier work:** Kaneko §6 already warns about rounding coefficients. Cancelling the light-cone moments is established.
+- **What we add:** We found no earlier enclosure of these poles for the public lookup applied after choosing the coefficients, or its refinement law.
+- **What we searched:** 29 December 2026. D252 PRIOR, including the code, constrained stability tests and quadrature literature.
+- **Weak point:** Mathematical table with exact coefficients. No claim of a rightmost root or explanation of the observed count onset.
+- **Paper:** The gridded control and the unrounded equation have different mean symbols.
+- **The full record:** [R623](RESULTS.md#r623)
+- **Working notes:** [explorations/kaneko-tube/TABLE.md](explorations/kaneko-tube/TABLE.md)
+
+<a id="n280"></a>
+### N280 · Count and analytic-volume discrepancies for a clamped causal-set field
+
+✅ Proved · 🔎 Full search · In [G44](PAPERS.md#g44)
+
+- **Who could use it:** Analysts of paired simulations and initial-layer shot noise.
+- **Closest earlier work:** Last and Penrose provide the isometry. G13 and G21 already study coupled weights. The earlier curve.py contains the volume renewal equation.
+- **What we add:** We found no earlier clamped every-receiver strictness argument or this quantitative control of the first layer in the second-moment equation.
+- **What we searched:** 29 December 2026. See D252 PRIOR, FIXED and PAIRED for sources, previous code and the distinctions from the detector problem.
+- **Paper:** These are supporting results. They predict no ordering of marginal rates at moderate noise.
+- **The full record:** [R622](RESULTS.md#r622), [R626](RESULTS.md#r626)
+- **Working notes:** [explorations/kaneko-tube/PAIRED.md](explorations/kaneko-tube/PAIRED.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -4047,3 +4091,5 @@ Every result that still stands is either above or here.
 | [R614](RESULTS.md#r614) | An application of resonant splitting and reversible beating to this particular trace. Prior work already treats avoided crossings in related systems. |
 | [R616](RESULTS.md#r616) | A synthetic test of line projections using established Coulomb and finite-size effects. |
 | [R617](RESULTS.md#r617) | A conditional mass and energy comparison with published measurements, without a new observation. |
+| [R627](RESULTS.md#r627) | A synthetic forward check of R626. Retain in P54 and G44 with the shared bias. |
+| [R628](RESULTS.md#r628) | A prospective synthetic check of the finite response, with detector-specific results in G44 and P52. |

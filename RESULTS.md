@@ -635,6 +635,16 @@ None of this says whether a result matters, or whether specialists already know 
 | [R616](#r616) | P53 passed its three one-node forecasts. The excited-to-ground ratios were 0.125, 0.125 and 0.0078125 to the displayed precision. All finite-core shift coefficients fell within 0.005% of 0.8. | 🔢 Numerical | ✍️ Worked out again | [notes](explorations/bound-energy/TESTS.md) |
 | [R617](#r617) | With the stated spherical geometry and baryonic mass ceilings raised by 0.2 dex, matching the four reduced weak-lensing targets requires a total initial depletion allowance of at least 29.8% to 67.0% even at perfect retention. | 🔢 Numerical | ✍️ Worked out again | [notes](explorations/bound-energy/BUDGET.md) |
 | [R618](#r618) | Zero asymptotic momentum alone forces zero physical current at the mass threshold in the attractive exterior. | ❌ False |  | [notes](explorations/bound-energy/TESTS.md) |
+| [R619](#r619) | For Kaneko’s clamped Poisson layer at T ≥ 13, exact six and eight lists, the limiting third signed window is at most 52.7% and 58.4% of the first respectively as noise vanishes. This holds for count and analytic volume weights. | ✅ Proved | 👀 Read only | [G44](PAPERS.md#g44) |
+| [R620](#r620) | At fixed positive density, a count rule with nonzero link and exponentially bounded tail transfers the point log rate to live signed terminal windows of fixed depth in probability. For the exact two lists, an early fall then eventual recovery holds with high probability in successive limits. | 🔗 Conditional | 👀 Read only | [G44](PAPERS.md#g44) |
+| [R621](#r621) | At weak noise L=1/√ε a fixed amplitude cannot typically return in full signed bins between a sufficiently late fixed time and A L log L for any 0<A<1/(2c), c the G13 coefficient. | 🔗 Conditional | 👀 Read only | [G44](PAPERS.md#g44) |
+| [R622](#r622) | For both lists, the paired count minus analytic-volume field on a common cloud at every fixed later timelike receiver has mean square ε C + O(ε²) with C strictly positive. | ✅ Proved | 👀 Read only | [G44](PAPERS.md#g44) |
+| [R623](#r623) | For the exact two lists the released midpoint volume lookup has growing uniform modes with real parts within 10⁻⁹ of 0.342854607053 and 0.307839091110. Without a fixed cutoff a pair scales as the three-eighths power of the mesh. | ✅ Proved | 👀 Read only | [G44](PAPERS.md#g44) |
+| [R624](#r624) | The pooled signed values of every bin and the full signed values of each cloud in each window determine whether the signed K fit rises. | ❌ False |  | [notes](explorations/kaneko-tube/EXAMPLE.md) |
+| [R625](#r625) | For the two volume rules the ensemble RMS of a fixed finite batch’s signed terminal statistic has the corresponding point RMS rate. | 🔗 Conditional | 👀 Read only | [notes](explorations/kaneko-tube/VOLUME.md) |
+| [R626](#r626) | For deterministic volume weights in the clamped problem, omitting the layer subtraction only in the noise forcing changes RMS by at most 1.01π/√630 relative to the resulting continuous approximation. | ✅ Proved | 👀 Read only | [G44](PAPERS.md#g44) |
+| [R627](#r627) | The frozen analytic-volume forecast at 0.05 and 6000 passed the joint 20% test for sixteen nonterminal amplitudes and separately the two terminal amplitudes. All 18 lay below prediction. | 🔢 Numerical |  | [G44](PAPERS.md#g44) |
+| [R628](#r628) | All 18 new independent six-layer count runs at 0.03 and 4200 passed P52 before the final window. Four of six signed trios met both late signs. For one pooled 18-cloud signal the slope over windows 5–7 was −0.107. | 🔢 Numerical |  | [G44](PAPERS.md#g44) |
 
 ## Details
 
@@ -2130,6 +2140,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Hold the tube, bins, sprinklings and windows fixed. Also take magnitudes just after the median to separate the effect of cancellation across sprinklings. Independent median and regression calculations replicated the fits.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** A descriptive comparison on one finite data set with initial-layer fields. It cannot measure the point exponent in R140 or date the onset of growth.
+- **Used in:** [D252](DIRECTIONS.md#d252)
 - **Source:** [G13](PAPERS.md#g13)
 
 <a id="r150"></a>
@@ -2162,7 +2173,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Two sets of empty pairs transfer D51's Gaussian estimate from a random displacement to prescribed endpoints. Time discounting makes every skipped-point error smaller than the retained scale. The midpoint comparison accumulates the errors on a geometrically shrinking branch. Independent readers tested the insertion law, shifts, overlaps, anti-concentration and accumulated loss. The four-point identity passed 768 exact finite tests.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The bound is uniform in the failure probabilities at prescribed times. It does not give simultaneous success along an entire ray. It neither predicts the onset for finite detectors nor rules out a gap at fixed noise. No specialist review.
-- **Used in:** [D56](DIRECTIONS.md#d56)
+- **Used in:** [D56](DIRECTIONS.md#d56), [D252](DIRECTIONS.md#d252)
 - **Source:** [G13](PAPERS.md#g13)
 
 <a id="r157"></a>
@@ -6910,3 +6921,102 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** The threshold outgoing Hankel solution has constant nonzero radial current. A fixed far-field amplitude is an additional condition. The threshold solution is not square integrable.
 - **Source:** [notes](explorations/bound-energy/TESTS.md)
+
+<a id="r619"></a>
+### R619 · ✅ Proved
+
+**For Kaneko’s clamped Poisson layer at T ≥ 13, exact six and eight lists, the limiting third signed window is at most 52.7% and 58.4% of the first respectively as noise vanishes. This holds for count and analytic volume weights.**
+
+- **Why:** The positive Poisson variance series controls deviations from volume medians. Arb bounds on the finite-cone resolvent, polynomial integration and strict volume majorities certify both intervals. A second grid and polynomial degree were checked.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Fixed finite number of clouds. No rate of convergence usable at 0.03. Excludes the midpoint volume table.
+- **Source:** [G44](PAPERS.md#g44)
+
+<a id="r620"></a>
+### R620 · 🔗 Conditional
+
+**At fixed positive density, a count rule with nonzero link and exponentially bounded tail transfers the point log rate to live signed terminal windows of fixed depth in probability. For the exact two lists, an early fall then eventual recovery holds with high probability in successive limits.**
+
+- **Why:** Apply the original inverse to the clamped layer residual. Two successive angular exposures control shifted small values before selecting median ranks. Combine with R619.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Assumes G13 v11 F–H comparisons including uniformity for inserted boundary differences. No explicit upper time or expanding interior window theorem.
+- **Used in:** [D256](DIRECTIONS.md#d256)
+- **Source:** [G44](PAPERS.md#g44)
+
+<a id="r621"></a>
+### R621 · 🔗 Conditional
+
+**At weak noise L=1/√ε a fixed amplitude cannot typically return in full signed bins between a sufficiently late fixed time and A L log L for any 0<A<1/(2c), c the G13 coefficient.**
+
+- **Why:** Use the all-order damped point integral, localise by boost invariance, interpolate the clamped variance across densities and count anomalous elements across dyadic apertures.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Conditional on G13 J.2–3. Coupled nested diamonds. Local slopes can rise below the level. No estimate for the starting time at finite noise.
+- **Used in:** [D256](DIRECTIONS.md#d256)
+- **Source:** [G44](PAPERS.md#g44)
+
+<a id="r622"></a>
+### R622 · ✅ Proved
+
+**For both lists, the paired count minus analytic-volume field on a common cloud at every fixed later timelike receiver has mean square ε C + O(ε²) with C strictly positive.**
+
+- **Why:** Thinning and Poisson differences isolate the skipped edge. A fourth-order discrepancy across the layer excludes cancellation, including axial receivers by analyticity and a nonzero moment.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Single inserted probes. Gives no ordering of the marginal variances or formula for a signed median error.
+- **Source:** [G44](PAPERS.md#g44)
+
+<a id="r623"></a>
+### R623 · ✅ Proved
+
+**For the exact two lists the released midpoint volume lookup has growing uniform modes with real parts within 10⁻⁹ of 0.342854607053 and 0.307839091110. Without a fixed cutoff a pair scales as the three-eighths power of the mesh.**
+
+- **Why:** The grid breaks the first moment cancellation. A jump sum, interval evaluation and Rouché bounds enclose both poles. A separate delay quadrature checks them.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Mathematical table with exact coefficients. No claim of a rightmost root or explanation of the observed count onset.
+- **Source:** [G44](PAPERS.md#g44)
+
+<a id="r624"></a>
+### R624 · ❌ False
+
+**The pooled signed values of every bin and the full signed values of each cloud in each window determine whether the signed K fit rises.**
+
+- **Why:** Four reassignments among 2280 receivers reverse both fitted signs in windows 5–7 with unchanged raw RMS and all those marginals. Exact count geometry, rational sums and independent substitution agree.
+- **Used in:** [D256](DIRECTIONS.md#d256)
+- **Source:** [notes](explorations/kaneko-tube/EXAMPLE.md)
+
+<a id="r625"></a>
+### R625 · 🔗 Conditional
+
+**For the two volume rules the ensemble RMS of a fixed finite batch’s signed terminal statistic has the corresponding point RMS rate.**
+
+- **Why:** A double insertion on a fixed end event preserves the middle response and forces two-element medians. The upper bound uses the original layer residual.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Uses G13 Proposition B4. An ensemble lower bound from rare events does not identify typical volume growth.
+- **Source:** [notes](explorations/kaneko-tube/VOLUME.md)
+
+<a id="r626"></a>
+### R626 · ✅ Proved
+
+**For deterministic volume weights in the clamped problem, omitting the layer subtraction only in the noise forcing changes RMS by at most 1.01π/√630 relative to the resulting continuous approximation.**
+
+- **Why:** Bound the layer operator by its Hilbert–Schmidt norm and propagate the two inequalities through the positive second-moment series.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Excludes numerical quadrature and sampling errors. Applies to mean square, not the signed median.
+- **Source:** [G44](PAPERS.md#g44)
+
+<a id="r627"></a>
+### R627 · 🔢 Numerical
+
+**The frozen analytic-volume forecast at 0.05 and 6000 passed the joint 20% test for sixteen nonterminal amplitudes and separately the two terminal amplitudes. All 18 lay below prediction.**
+
+- **Why:** Six untouched Poisson clouds, summed squares divided by expected total count. Independent raw reduction and separate radial solver. The predictions and scores are in P54.
+- **Weak point:** Only six independent clouds and a common direction of error. The experiment measures a field statistic, not a signed median or a physical threshold.
+- **Source:** [G44](PAPERS.md#g44)
+
+<a id="r628"></a>
+### R628 · 🔢 Numerical
+
+**All 18 new independent six-layer count runs at 0.03 and 4200 passed P52 before the final window. Four of six signed trios met both late signs. For one pooled 18-cloud signal the slope over windows 5–7 was −0.107.**
+
+- **Why:** Independent scoring of the same elements, signed medians and changing aperture. Omitting the terminal window reversed the pooled late sign. Enlarging the window-7 aperture reduced the geometric K/A ratio across trios by 41%.
+- **Weak point:** Only the paired element RMS reversal was confirmatory. Trio scatter and the observation schedule prevent inferring a universal signed onset.
+- **Source:** [G44](PAPERS.md#g44)
