@@ -576,3 +576,16 @@ by = "OpenAI Codex, D223 lead"
 tested_on = "2026-12-29"
 tested_by = "OpenAI Codex, independent P42 propagation tester"
 outcome = "Frozen at 2b07fff5. All 336 timings and 56 rankings per family passed with guard margins at both precisions. Each bare flat control lost 48 rankings. The static optical twin preserved all of them. See TESTS.md. Synthetic only."
+
+[[prediction]]
+id = "P43"
+title = "A small change of state destroys an accurate finite modular clock"
+expect = "On all five fixed sizes the scaled peak lies between 0.1 and 3π/2 plus tolerance and the peak falls within each family. An exp(−16) mixture takes it above 0.7 in unscaled units. See FREEZE for all controls."
+because = "Reversing the question behind R285, a finite clock can track an exponential through a broad log spectrum. The mixture hides most of this spectrum."
+from = ["R285"]
+where = "explorations/finite-modular-dilation/FREEZE.md and MENU.md. Designed finite matrices, two held-out sizes."
+fails_if = "Any bound, control, monotonicity or independent implementation tolerance fails."
+rivals = "An externally programmed boost can keep working after changing the state. This tests the boost computed from the reference."
+status = "ready"
+date = "2026-12-29"
+by = "OpenAI Codex, D230 lead"
