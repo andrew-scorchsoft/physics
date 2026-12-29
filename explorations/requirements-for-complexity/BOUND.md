@@ -4,7 +4,7 @@ D212 · 29 December 2026 · mathematical result within a specified model. The [d
 
 ## 1. Experiment
 
-In each of $T$ epochs an independent uniform $k$-bit message $M$ arrives. Bit $i$ is due at port $i$ after a storage interval. Fresh public XOR queries can be removed locally. A wrong bit or a miss costs one. For the whole run let $F$ count errors. For integer $f$ demand $\Pr(F\le f)\ge0.9$. The epoch order is given. There is no distance or signal speed.
+In each of $T$ epochs an independent uniform $k$-bit message $M$ arrives. Bit $i$ is due at port $i$ after a storage interval. Fresh public XOR queries can be removed locally. A wrong bit or a miss costs one. For a converse replace every miss by zero, which never increases the error count. For the whole run let $F$ count errors. For integer $f$ demand $\Pr(F\le f)\ge0.9$. The epoch order is given. There is no distance or signal speed.
 
 Condition on the complete past including actual successes, and on fresh public randomness independent of the message. Before the message arrives, fix the binary cell addresses and sets $S_i$ allowed to influence each port this epoch. They may depend on that past. Let $L$ be the maximum of $\sum_i |S_i|$ over all epochs and histories. This counts a shared cell once per port it might affect, even through intermediate gates. Within its set a decoder may be arbitrary. All clean side information about this message together has at most $2^b$ values, including timing, occupied addresses, delegated memory, rule changes and flags. Call that value $Z$. Each port can use all of $Z$. Independent decoder coins can be fixed as public coins. There is no later uncharged message path or fault oracle.
 
