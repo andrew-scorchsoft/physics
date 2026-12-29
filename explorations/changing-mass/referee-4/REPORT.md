@@ -98,7 +98,7 @@ So "close to W when the cells are much smaller than 1/m" is right, but it's well
 
 *Proof.* Averaging j points over slices of width ℓ = 2δ, with δ the time to the nearer end, turns the chain product into B_j/Πℓ_i, with B_j = ∫(dk/2π)Π sin(ωd_i)/ω over the j+1 gaps d_i. Give each point the gap on the side of its nearer end. One gap is left over. By Cauchy–Schwarz on that gap and one other, B_j² ≤ ¼m^{−2j}Π min(mδ_i,1). So the j-th part of the noise is at most ¼(m²/ρ)^jΛ^j/j!, with Λ = ∫₀^τ min(mδ,1)/2δ dt = 1 + ln(mτ/2). Add up. ∎
 
-At m = ρ = 1 the webs give 0.073, 0.049 and 0.035 at times 4, 8 and 12, where W is 0.093, 0.137 and 0.286. The formula, run separately, gives 0.070(2), 0.049(2) and 0.040(2) ([times.py](times.py)). The last is 1.8 standard errors high.
+At m = ρ = 1 the webs give 0.073, 0.049 and 0.035 at times 4, 8 and 12, where W is 0.093, 0.137 and 0.286. The formula, run separately, gives 0.070(2), 0.049(2) and 0.040(2) ([times.py](times.py)). The last is 1.8 standard errors high. At time 16 and ρ = 2 they give 0.0165(4) and 0.0162(5). Runs at times 32 and 64 ran out of time.
 
 **Does it matter physically?**
 
