@@ -35,7 +35,8 @@ Average over all states equally, as at infinite temperature. Write $\langle A,B\
 
 We found no earlier example of statements 1 and 2 on 29 December 2026. Two agents searched arXiv, the web and Zenodo, but several papers were read only in part. Many experts would expect the result.
 
-- **Closest:** [Ranard, Walter and Witteveen](https://arxiv.org/abs/2012.00741), Corollary 6.1. No local momentum density on a spin chain can generate the one-site shift. It says nothing about boosts.
+- **The broad point was already known, and our own notes said so.** In fixed flat spacetime, exact symmetry rules out finitely many states in any region. That follows in substance from Wightman's inequality, as given by [Lledó and Martínez](https://arxiv.org/abs/1809.05151), theorem 4.5. See [our earlier page](../blurry-network/nogo/REPORT.md). That argument needs symmetries that move regions smoothly into one another. Ours needs only the brackets of $H$, $P$ and $K$ as sums over a lattice, where no smooth shift exists. We missed this link at first and added it later the same day.
+- **Closest for the lattice version:** [Ranard, Walter and Witteveen](https://arxiv.org/abs/2012.00741), Corollary 6.1. No local momentum density on a spin chain can generate the one-site shift. It says nothing about boosts.
 - [Thacker](https://arxiv.org/abs/hep-lat/9809141) shows that for solvable chains the boost gives an endless tower instead of closing.
 - [Marolf](https://arxiv.org/abs/1409.2509) has a broader argument, of a different kind, against local kinematics for emergent gravity.
 - **Not opened:** Thacker's 1986 paper; Verstraete and Cirac.

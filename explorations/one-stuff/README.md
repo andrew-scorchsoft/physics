@@ -59,7 +59,7 @@ Refereeing cut back almost every first draft. These are **FALSE** as first writt
 
 - How hot can matter get before relativity must fail, for a given number of states per site? (D264)
 - Can satellite maps of Earth's gravity limit dark-energy theories that hide everywhere else? (D265)
-- The big one stays open: **what would make an exact shared rule for energy and momentum arise by itself?** Finite sites can't have it exactly. So it must either be built on infinitely many states, or be approximate and somehow stay harmless.
+- The big one stays open: **what would make an exact shared rule for energy and momentum arise by itself?** Finite sites can't have it exactly. So it must either be built on infinitely many states, or be approximate and somehow stay harmless. Our [blurry network work](../blurry-network/README.md) reached the matter-only half of this question from another side: must different particles have different top speeds?
 
 ## How it was done
 

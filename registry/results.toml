@@ -5795,7 +5795,7 @@ status = "proved"
 checked = "blind"
 claim = "With finitely many states per site and short-range interactions, a regular lattice can't have energy, momentum and boosts, built as sums and first moments of local densities, that obey the Poincaré algebra exactly."
 why = "Averaged over all states, the boosted momentum overlaps energy with the wrong sign: minus two times the size of the momentum squared, where the algebra needs plus the size of the energy squared."
-weak = "Continuous time and regular lattices. Infinitely many states per site escape (Shao and Sopenko 2026). It doesn't rule out relativity that emerges at low energy. Many experts would expect it."
+weak = "Continuous time and regular lattices. Infinitely many states per site escape (Shao and Sopenko 2026). It doesn't rule out relativity that emerges at low energy. For regions of fixed flat spacetime the broad conclusion was already known in substance (Wightman's inequality, 1809.05151)."
 
 [[result]]
 id = "R656"

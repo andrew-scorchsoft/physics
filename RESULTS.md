@@ -7325,7 +7325,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Averaged over all states, the boosted momentum overlaps energy with the wrong sign: minus two times the size of the momentum squared, where the algebra needs plus the size of the energy squared.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
-- **Weak point:** Continuous time and regular lattices. Infinitely many states per site escape (Shao and Sopenko 2026). It doesn't rule out relativity that emerges at low energy. Many experts would expect it.
+- **Weak point:** Continuous time and regular lattices. Infinitely many states per site escape (Shao and Sopenko 2026). It doesn't rule out relativity that emerges at low energy. For regions of fixed flat spacetime the broad conclusion was already known in substance (Wightman's inequality, 1809.05151).
 - **Used in:** [D264](DIRECTIONS.md#d264)
 - **Source:** [notes](explorations/one-stuff/FINITE-STATES.md)
 
