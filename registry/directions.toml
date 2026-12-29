@@ -3326,7 +3326,7 @@ notes = "explorations/histories-select-geometry/README.md"
 [[direction]]
 id = "D213"
 title = "Can an ordinary plane gravitational wave force a small impossible flat order?"
-status = "next"
+status = "active"
 question = "In a causally convex patch of a linearly polarised quadratic vacuum wave before its first focus, does a strict finite order occur that cannot fit in flat four-space? Give a lower bound on its sampling probability or prove that all such orders fit."
 why = "A low-complexity physical source would make a test for curvature under unknown losses more useful than an engineered interpolation."
 first = "Fix H proportional to x²−y² on a short slab. Use the transverse oscillator action before conjugacy. Bound the flat realisation independently of the chosen source layout."
