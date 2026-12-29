@@ -1,0 +1,9 @@
+2D N=500 A=0.1 real curvature: shift 1.142+-0.026, sd 0.991; full-information shift 1.118
+2D N=500 A=0.1 coordinates only: shift 0.021+-0.026, sd 0.995; full-information shift 0.000
+2D N=4000 A=0.05 real curvature: shift 1.585+-0.026, sd 0.996; full-information shift 1.581
+2D N=4000 A=0.05 coordinates only: shift -0.017+-0.026, sd 1.012; full-information shift 0.000
+2D N=4000 A=0.1 real curvature: shift 3.129+-0.026, sd 0.997; full-information shift 3.162
+2D N=4000 A=0.1 coordinates only: shift -0.105+-0.025, sd 0.973; full-information shift 0.000
+4D N=100: related fraction 0.0986 -> 0.1006; shift/sd=0.10; divided by sqrt(N): 0.0102 (error 0.0037)
+4D N=400: related fraction 0.1001 -> 0.1021; shift/sd=0.20; divided by sqrt(N): 0.0102 (error 0.0018)
+4D N=1600: related fraction 0.0999 -> 0.1022; shift/sd=0.45; divided by sqrt(N): 0.0112 (error 0.0022)
