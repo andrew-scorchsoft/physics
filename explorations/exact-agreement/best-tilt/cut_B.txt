@@ -1,0 +1,8 @@
+B. worst of 20 random or alternating tilts within the limit, L=16
+   v*tilt=0.7: worst tail at 64,128: 2.2e-08 3.7e-14   ramp: 2.2e-07 7.4e-13
+   v*tilt=0.8: worst tail at 64,128: 7.7e-05 3.5e-09   ramp: 7.7e-05 7.6e-08
+   v*tilt=0.9: worst tail at 64,128: 5.9e-03 4.2e-07   ramp: 5.9e-03 3.3e-04
+
+real	0m54.752s
+user	0m54.453s
+sys	0m0.223s

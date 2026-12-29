@@ -1,0 +1,9 @@
+Lemma 1: worst lhs/rhs over random non-entangling maps = 0.2547 (must be <=1)
+control, SWAP: response 1.0 vacuum number 0 -> bound violated, as it should be
+oscillator example: response/kappa= 0.998  glow/kappa^2= 0.998
+Lemma 2, m=0: lhs/rhs = [np.float64(0.134), np.float64(0.178), np.float64(0.191)]
+Lemma 2, m=1: lhs/rhs = [np.float64(0.17), np.float64(0.277), np.float64(0.302)]
+
+real	0m4.232s
+user	0m1.523s
+sys	0m0.061s

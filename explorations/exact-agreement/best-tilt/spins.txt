@@ -1,0 +1,15 @@
+equal clocks: 1.8451517356996735e-14
+advance formula against derivative, block 0 : 6.240583584540349e-08
+advance formula against derivative, block 2 : 6.389471552610413e-08
+curvature 3.6e-06, against a commutator of size 1.8
+reach of the first block's advance: max commutator with a single-site X or Z, sites 2..9 (block = sites 0,1)
+   tilt 0: 2e+00 2e-13 2e-13 2e-13 2e-13 2e-13 2e-13 2e-13
+   tilt 0.05: 2e+00 4e-02 1e-04 3e-06 1e-08 4e-10 2e-12 2e-13
+   tilt 0.1: 2e+00 1e-01 2e-03 2e-04 3e-06 4e-07 8e-09 1e-09
+   tilt 0.2: 2e+00 5e-01 2e-02 9e-03 7e-04 3e-04 2e-05 1e-05
+   tilt 0.4: 2e+00 1e+00 3e-01 3e-01 9e-02 8e-02 3e-02 3e-02
+   tilt 0.8: 1e+00 2e+00 9e-01 1e+00 1e+00 1e+00 9e-01 1e+00
+
+real	0m20.799s
+user	1m20.086s
+sys	0m1.922s

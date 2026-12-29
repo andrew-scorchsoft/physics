@@ -497,7 +497,7 @@ If gravity isn't quantum it has to jostle matter at random. This asks whether a 
 
 - **What it leaves open:** Can a real medium, and not just a formula, keep space dark without braking slow stars? Is there a full theory whose pull is Einstein's and whose drag has a rest frame? Can flashes driven by energy keep slow matter cool? For pairs of particles, does a steady response force a steady glow? And how much entangling does gravity need, for a given pull, if space is to stay dark?
 - **AI used:** Claude, with parallel agents for proofs, searches and checks
-- **Checks so far:** Fresh AI agents refereed each proof, and some solved the questions without seeing our answers. One then refereed the whole paper, one read only the PDF, and one checked the corrections. They found false sentences in earlier drafts, which are fixed. Nobody has rechecked the last changes of wording, or the credits and tidier proof added after the final search.
+- **Checks so far:** Fresh AI agents refereed each proof, and some solved the questions without seeing our answers. One then refereed the whole paper, one read only the PDF, and one checked the corrections. They found false sentences in earlier drafts, which are fixed. Nobody has rechecked the last changes of wording, or the credits and tidier proof added after the final search. On 29 December 2026 a fresh referee found the theorems sound but the headline too strong, and listed nine repairs that haven't been made yet. See explorations/entangling-without-parts/g23/REPORT.md.
 
 <a id="g24"></a>
 ## G24 · What can radial clocks, light and waves say about expansion?

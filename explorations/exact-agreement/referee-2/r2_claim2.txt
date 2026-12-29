@@ -1,0 +1,17 @@
+tilt<0.5: spread of final map over random paths 0.00e+00
+tilt<0.9: spread of final map over random paths 0.00e+00
+tilt<0.999: spread of final map over random paths 0.00e+00
+tilt<1.05: spread of final map over random paths 5.89e-01
+tilt<1.3: spread of final map over random paths 1.09e+00
+tilt<1.8: spread of final map over random paths 1.35e+00
+swap gates, clock advance 12: record at 15 depends on [3]  => distance/advance = 1.0
+generic gates: furthest 12 tent bound tau/delta+2r = 14
+{K0,K1} = f0(T0) f1(T1) chi(c0) * regular: True | still has f? False
+{K0,K2} = 0 identically
+{K0,K3} = 0 identically
+{K1,K2} = f1(T1) f2(T2) chi(c1) * regular: True | still has f? False
+{K1,K3} = 0 identically
+{K2,K3} = 0 identically
+The product f_x f_{x+1} chi vanishes for all T,w once |c|<eps forces |T_x-T_{x+1}|<(pi/2+eps)/lam < pulse gap.
+max |f0 f1 chi| over 1e6 random points: 0.0 | without chi: 0.13533526454598557
+exit 0

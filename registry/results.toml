@@ -5108,6 +5108,50 @@ why = "Matrix instruments, independently checked scalar sums, graph routing, exh
 weak = "Synthetic controls only."
 
 [[result]]
+id = "R578"
+exploration = "explorations/exact-agreement/README.md"
+status = "proved"
+checked = "again"
+claim = "On a lattice, let real-analytic constraints each involve a fixed finite set of records and close exactly with smooth coefficients. Then no analytic relation between the records in a region, along a whole history, depends on data beyond the reach of one constraint. No clocks are needed."
+why = "Closure lets the constraints that touch the distant data be moved to where they act trivially. Every derivative along the history then agrees, and analyticity carries that along the whole history. A second agent proved a repaired version their own way."
+weak = "Far data can still set how long a local clock runs. It doesn't cover the continuum, changing lattices, finite moves or approximate closure. The moral is close to folklore."
+
+[[result]]
+id = "R579"
+exploration = "explorations/exact-agreement/clock-free/REPORT.md"
+status = "proved"
+checked = "again"
+claim = "Any spin system with bounded finite-range terms has one exactly commuting, analytic time advance per site that reproduces its ordinary dynamics. If overlapping terms' clocks differ by at most δ, the part reaching n steps falls at least as fast as (δ/δ*)ⁿ, with δ* = 1/(2eκJ)."
+why = "Switch each term off smoothly according to its own clock. The advances are then a change of basis of independent clock derivatives, and a Lieb-Robinson sum bounds their reach. A second agent rederived the constant and supplied the correct prefactor."
+weak = "The prefactor grows quickly when the switching is slower than the clock difference. Infinite systems are only sketched. The ingredients are known. It doesn't cover gravity's own constraints."
+
+[[result]]
+id = "R580"
+exploration = "explorations/preferred-frame-glow/README.md"
+status = "proved"
+checked = "blind"
+claim = "In the preferred-frame classical gravity of equation (C1) of 2605.05375, flat empty space makes photon pairs at an infinite rate for every allowed coupling. Below pair energy Λ, any positive noise with Einstein's average response gives at least κΛ⁶/(1440π⁴), with κ = 8πG."
+why = "The tensor part of the noise is the same for every observer and acts at every timelike momentum. Its two parts scale as the coupling and its inverse, so they can't both be small. Two agents agree, one of them given only the source paper."
+weak = "Lowest order. It takes the smallest decoherence the paper allows, which the paper doesn't state for this kernel. The authors expect couplings to change with energy. That can't help, but a change in the average response could."
+
+[[result]]
+id = "R581"
+exploration = "explorations/unerasable-energy/README.md"
+status = "false"
+claim = "An outside record of energy that nobody can erase, together with free conversion between kinds of energy and agreement between observers, forces Einstein's gravity."
+why = "Scalar-tensor gravity and other rivals pass. An extra field can absorb the difference between kinds of energy. A scalar alone gives a record that is right eventually. Agreement gives general relativity only with extra inputs, and that is published."
+weak = "In a simple linear setting, an exact and prompt record does need a massless graviton. That proof has had no fresh referee."
+
+[[result]]
+id = "R582"
+exploration = "explorations/exact-agreement/best-tilt/REPORT.md"
+status = "proved"
+checked = "again"
+claim = "Take an open chain with bounded finite-range forces and signal speed v. Local time advances that agree exactly, with exponentially small tails uniform in length, exist whenever neighbouring clocks differ by less than 1/v per site. No family allows more than 1/v."
+why = "Each clock moves once in a tent argument, which gives the upper limit. Cutting the chain into blocks and evolving only what lies to the right of each cut reaches it, because a cut never sends anything away faster than the whole system does. A referee proved both halves from the claim alone."
+weak = "One dimension. The tails grow without limit as 1/v is approached. Sites, distances and equal-time evolution are inputs, so it recovers a light cone and doesn't create one. The upper half is close to the definition of v."
+
+[[result]]
 id = "R583"
 paper = "F17"
 status = "proved"

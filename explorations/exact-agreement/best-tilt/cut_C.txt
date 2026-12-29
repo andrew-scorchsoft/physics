@@ -1,0 +1,14 @@
+C. unequal speeds: E = 2cos k - 0.6 sin 2k, speeds 3.2 one way and 1.617 the other. L=16
+   max, min group velocity 3.2 -1.617
+   |tilt|=0.20: tail at 128,256 sites, rising clock 5.4e-12 2.9e-14   falling clock 4.4e-14 3.6e-14   (1/3.2=0.3125, 1/1.617=0.618)
+   |tilt|=0.25: tail at 128,256 sites, rising clock 4.9e-06 5.4e-10   falling clock 4.4e-14 3.4e-14   (1/3.2=0.3125, 1/1.617=0.618)
+   |tilt|=0.29: tail at 128,256 sites, rising clock 5.7e-03 4.5e-04   falling clock 4.4e-14 3.2e-14   (1/3.2=0.3125, 1/1.617=0.618)
+   |tilt|=0.35: tail at 128,256 sites, rising clock 5.0e-01 4.9e-01   falling clock 4.6e-14 3.1e-14   (1/3.2=0.3125, 1/1.617=0.618)
+   |tilt|=0.45: tail at 128,256 sites, rising clock 9.6e-01 9.6e-01   falling clock 5.9e-08 1.0e-13   (1/3.2=0.3125, 1/1.617=0.618)
+   |tilt|=0.55: tail at 128,256 sites, rising clock 1.0e+00 1.0e+00   falling clock 1.1e-03 2.2e-05   (1/3.2=0.3125, 1/1.617=0.618)
+   |tilt|=0.62: tail at 128,256 sites, rising clock 1.0e+00 1.0e+00   falling clock 6.1e-02 3.6e-02   (1/3.2=0.3125, 1/1.617=0.618)
+   |tilt|=0.75: tail at 128,256 sites, rising clock 1.1e+00 1.1e+00   falling clock 6.8e-01 6.8e-01   (1/3.2=0.3125, 1/1.617=0.618)
+
+real	0m14.562s
+user	0m14.415s
+sys	0m0.055s

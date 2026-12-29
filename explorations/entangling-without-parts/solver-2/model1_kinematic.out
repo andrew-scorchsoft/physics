@@ -1,0 +1,10 @@
+kinematic dim 1024 physical dim 16 (expect 4N=16)
+gi=0 go=0 T=2  kinematic 0.2440694   reduced 0.2440694
+gi=0.3 go=0 T=2  kinematic 0.1293097   reduced 0.1293097
+gi=0 go=0.3 T=2  kinematic 0.0188978   reduced 0.0188978
+gi=0.3 go=0.3 T=2  kinematic 0.0000000   reduced 0.0000000
+gi=1 go=0.1 T=3  kinematic 0.0000000   reduced 0.0000000
+
+real	0m0.805s
+user	0m1.551s
+sys	0m0.028s

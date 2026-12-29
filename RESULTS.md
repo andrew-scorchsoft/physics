@@ -594,6 +594,11 @@ None of this says whether a result matters, or whether specialists already know 
 | [R575](#r575) | A local array with dark spectator blank and named miss rates eᵢ misses a coherent one-particle signal with probability at most the fractional chromatic number of the input conflict graph times the weighted mean miss. Equal blocks attain the capped bound. | ✅ Proved | 👀 Read only | [notes](explorations/records-and-access/ACCESS.md) |
 | [R576](#r576) | With tied A and C phase leads, individual Walsh orthogonality permits one detector to miss the entire repeated-line orbit despite vanishing named error. Pair-orthogonal phases bound mean miss by twice the calibrated error. | ✅ Proved | 👀 Read only | [notes](explorations/records-and-access/MASKS.md) |
 | [R577](#r577) | P48 passed. At block size 64 the coherent packet goes from zero hits to over 99.65% at the withheld cut. The real inverse column on the ten-site fixture is 127/128. | 🔢 Numerical |  | [notes](explorations/records-and-access/TESTS.md) |
+| [R578](#r578) | On a lattice, let real-analytic constraints each involve a fixed finite set of records and close exactly with smooth coefficients. Then no analytic relation between the records in a region, along a whole history, depends on data beyond the reach of one constraint. No clocks are needed. | ✅ Proved | ✍️ Worked out again | [notes](explorations/exact-agreement/README.md) |
+| [R579](#r579) | Any spin system with bounded finite-range terms has one exactly commuting, analytic time advance per site that reproduces its ordinary dynamics. If overlapping terms' clocks differ by at most δ, the part reaching n steps falls at least as fast as (δ/δ*)ⁿ, with δ* = 1/(2eκJ). | ✅ Proved | ✍️ Worked out again | [notes](explorations/exact-agreement/clock-free/REPORT.md) |
+| [R580](#r580) | In the preferred-frame classical gravity of equation (C1) of 2605.05375, flat empty space makes photon pairs at an infinite rate for every allowed coupling. Below pair energy Λ, any positive noise with Einstein's average response gives at least κΛ⁶/(1440π⁴), with κ = 8πG. | ✅ Proved | 👥 Found twice | [notes](explorations/preferred-frame-glow/README.md) |
+| [R581](#r581) | An outside record of energy that nobody can erase, together with free conversion between kinds of energy and agreement between observers, forces Einstein's gravity. | ❌ False |  | [notes](explorations/unerasable-energy/README.md) |
+| [R582](#r582) | Take an open chain with bounded finite-range forces and signal speed v. Local time advances that agree exactly, with exponentially small tails uniform in length, exist whenever neighbouring clocks differ by less than 1/v per site. No family allows more than 1/v. | ✅ Proved | ✍️ Worked out again | [notes](explorations/exact-agreement/best-tilt/REPORT.md) |
 | [R583](#r583) | For a positive rank-one tuning family and distinct proportional targets the maximum weakest line weight is 1/(1+d+τ), with d=1/a−1 and τ the explicit rank-two penalty of Section 2. | ✅ Proved | 👥 Found twice | [F17](PAPERS.md#f17) |
 | [R584](#r584) | Two matrix inequalities exactly test arbitrary distinct target lines and weight floors under common lower and upper bounds on the full coupled spectrum. | ✅ Proved | 👀 Read only | [F17](PAPERS.md#f17) |
 | [R585](#r585) | For a fixed nontrivial positive scan and fixed slowing factor, the optimal minimum unresolved band weight on n equally spaced settings scales as 1/n plus relative band half-width. On the whole interval it scales as the relative half-width. | ✅ Proved | 👀 Read only | [F17](PAPERS.md#f17) |
@@ -4929,7 +4934,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Average over translations and bound the best decoder of each binary effect. A square-root instrument attains the optimum. Phase averaging and weight sectors give the common-phase guarantee. Independent calculation, adversarial check and unrestricted numerical optimisation.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
 - **Weak point:** Unrestricted joint operations. Endpoint accuracy on basis trials does not certify any earlier value on the coherent input. Multiple copies of one bit still have only two logical labels.
-- **Used in:** [D194](DIRECTIONS.md#d194), [D197](DIRECTIONS.md#d197)
+- **Used in:** [D194](DIRECTIONS.md#d194), [D197](DIRECTIONS.md#d197), [D237](DIRECTIONS.md#d237)
 - **Source:** [F08](PAPERS.md#f08)
 
 <a id="r414"></a>
@@ -5551,6 +5556,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** One agent proved it, and a cold reader derived it again. A third had the case with no trace by another route. Exact fractions agree for 70 random sources in three to seven dimensions.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** First order and flat space only. Erices has it for tiny balls (Zenodo 25606173, equation 4). Nobody has searched for the full version, so we don't say it's ours.
+- **Used in:** [D237](DIRECTIONS.md#d237)
 - **Source:** [G37](PAPERS.md#g37)
 
 <a id="r483"></a>
@@ -6267,6 +6273,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** The source-controlled swaps are identical when B is unoccupied. Direct one-edge launch and upstream timing separate them.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** A response counterexample for a circuit with supplied clocks and controls. No gravitational interpretation of the delay.
+- **Used in:** [D237](DIRECTIONS.md#d237), [D241](DIRECTIONS.md#d241), [D242](DIRECTIONS.md#d242)
 - **Source:** [notes](explorations/joint-network-limit/LEDGER.md)
 
 <a id="r569"></a>
@@ -6484,6 +6491,57 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Matrix instruments, independently checked scalar sums, graph routing, exhaustive seeds and intersection counts agree on the frozen settings.
 - **Weak point:** Synthetic controls only.
 - **Source:** [notes](explorations/records-and-access/TESTS.md)
+
+<a id="r578"></a>
+### R578 · ✅ Proved
+
+**On a lattice, let real-analytic constraints each involve a fixed finite set of records and close exactly with smooth coefficients. Then no analytic relation between the records in a region, along a whole history, depends on data beyond the reach of one constraint. No clocks are needed.**
+
+- **Why:** Closure lets the constraints that touch the distant data be moved to where they act trivially. Every derivative along the history then agrees, and analyticity carries that along the whole history. A second agent proved a repaired version their own way.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Far data can still set how long a local clock runs. It doesn't cover the continuum, changing lattices, finite moves or approximate closure. The moral is close to folklore.
+- **Used in:** [D244](DIRECTIONS.md#d244)
+- **Source:** [notes](explorations/exact-agreement/README.md)
+
+<a id="r579"></a>
+### R579 · ✅ Proved
+
+**Any spin system with bounded finite-range terms has one exactly commuting, analytic time advance per site that reproduces its ordinary dynamics. If overlapping terms' clocks differ by at most δ, the part reaching n steps falls at least as fast as (δ/δ*)ⁿ, with δ* = 1/(2eκJ).**
+
+- **Why:** Switch each term off smoothly according to its own clock. The advances are then a change of basis of independent clock derivatives, and a Lieb-Robinson sum bounds their reach. A second agent rederived the constant and supplied the correct prefactor.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The prefactor grows quickly when the switching is slower than the clock difference. Infinite systems are only sketched. The ingredients are known. It doesn't cover gravity's own constraints.
+- **Used in:** [D244](DIRECTIONS.md#d244)
+- **Source:** [notes](explorations/exact-agreement/clock-free/REPORT.md)
+
+<a id="r580"></a>
+### R580 · ✅ Proved
+
+**In the preferred-frame classical gravity of equation (C1) of 2605.05375, flat empty space makes photon pairs at an infinite rate for every allowed coupling. Below pair energy Λ, any positive noise with Einstein's average response gives at least κΛ⁶/(1440π⁴), with κ = 8πG.**
+
+- **Why:** The tensor part of the noise is the same for every observer and acts at every timelike momentum. Its two parts scale as the coupling and its inverse, so they can't both be small. Two agents agree, one of them given only the source paper.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Lowest order. It takes the smallest decoherence the paper allows, which the paper doesn't state for this kernel. The authors expect couplings to change with energy. That can't help, but a change in the average response could.
+- **Source:** [notes](explorations/preferred-frame-glow/README.md)
+
+<a id="r581"></a>
+### R581 · ❌ False
+
+**An outside record of energy that nobody can erase, together with free conversion between kinds of energy and agreement between observers, forces Einstein's gravity.**
+
+- **Why:** Scalar-tensor gravity and other rivals pass. An extra field can absorb the difference between kinds of energy. A scalar alone gives a record that is right eventually. Agreement gives general relativity only with extra inputs, and that is published.
+- **Weak point:** In a simple linear setting, an exact and prompt record does need a massless graviton. That proof has had no fresh referee.
+- **Source:** [notes](explorations/unerasable-energy/README.md)
+
+<a id="r582"></a>
+### R582 · ✅ Proved
+
+**Take an open chain with bounded finite-range forces and signal speed v. Local time advances that agree exactly, with exponentially small tails uniform in length, exist whenever neighbouring clocks differ by less than 1/v per site. No family allows more than 1/v.**
+
+- **Why:** Each clock moves once in a tent argument, which gives the upper limit. Cutting the chain into blocks and evolving only what lies to the right of each cut reaches it, because a cut never sends anything away faster than the whole system does. A referee proved both halves from the claim alone.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** One dimension. The tails grow without limit as 1/v is approached. Sites, distances and equal-time evolution are inputs, so it recovers a light cone and doesn't create one. The upper half is close to the definition of v.
+- **Source:** [notes](explorations/exact-agreement/best-tilt/REPORT.md)
 
 <a id="r583"></a>
 ### R583 · ✅ Proved

@@ -1,0 +1,16 @@
+1. outside field, mR=1: solver 0.010274 0.011896 ; closed form 0.010274 0.011897
+   permanent change of the record at fixed Q: solver 0.1579 closed form 0.1579
+2. best worst-case fractional error for sources anywhere in a ball R=1, and total weight needed
+   m R = [0.3] : error 7.48e-03  weight 0.993
+   m R = [1.0] : error 8.05e-02  weight 0.919
+   m R = [1.0, 2.0] : error 3.88e-03  weight 1.54
+   m R = [1.0, 1.1] : error 1.22e-03  weight 9.97
+   m R = [1.0, 2.0, 3.0] : error 2.00e-04  weight 2.04
+   m R = [1.0, 1.5, 2.0, 2.5] : error 1.13e-06  weight 6.69
+   single mass, small mR: error/(mR)^2 = 0.08308320380715371 (1/12 = 0.08333333333333333 )
+   tower mR in [1,3], weight cap G: [(1, 0.0538), (2, 0.000213), (5, 1.78e-06), (20, 0.0), (100, 0.0)]
+3. longitudinal energy released by unit charge creation: solver 386.19, point formula 413.71, times source form factor 386.19
+4. (mR)^2/6 fractional erasure, or 'screened' if mR>1
+   photon 1e-18 eV reduced wavelength 1.97e+11 m: {'1 m': '4.3e-24', 'Earth radius': '1.7e-10', '1 au': '9.6e-02', '10 kpc': 'screened, mR=1.6e+09', '1 Mpc': 'screened, mR=1.6e+11'}
+   graviton 2.42e-23 eV reduced wavelength 8.15e+15 m: {'1 m': '2.5e-33', 'Earth radius': '1.0e-19', '1 au': '5.6e-11', '10 kpc': 'screened, mR=3.8e+04', '1 Mpc': 'screened, mR=3.8e+06'}
+   graviton mass for 1% erasure at R: m = sqrt(.06) hbar c/R: {'1 au': '3.2e-19 eV', '10 kpc': '1.6e-28 eV', '1 Mpc': '1.6e-30 eV'}

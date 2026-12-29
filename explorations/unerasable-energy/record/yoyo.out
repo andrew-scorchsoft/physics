@@ -1,0 +1,22 @@
+virial check, (1/2) I'' - (E - int(-T)) : 8.010859087193012e-09
+scalar source at fixed E: min 0.000 max 2.000 mean 1.000000
+any pure shift: int Lambda T = -0.6999998, expected -aE = -0.7000000
+conformal Lambda = eta w(t), window 2R, three start phases: [0.6667, 1.0, 1.3333] (would be equal if it read E)
+ t   wave solver   retarded integral   (4 pi r phi, would be E=1 if it recorded energy)
+ 4.00    1.1235       1.1259
+ 4.50    1.3838       1.3865
+ 5.00    1.1208       1.1233
+ 5.50    0.0082       0.0094
+ 6.00    1.1235       1.1259
+ 6.50    1.3838       1.3865
+ 7.00    1.1208       1.1233
+ 7.50    0.0082       0.0094
+ tau/R  worst relative error  bound 4(R/tau)^2
+    1        0.66667          4.00000
+    2        0.33333          1.00000
+    3        0.07407          0.44444
+    5        0.02667          0.16000
+    9        0.00823          0.04938
+   17        0.00231          0.01384
+   33        0.00061          0.00367
+   65        0.00016          0.00095

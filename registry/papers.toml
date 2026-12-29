@@ -504,7 +504,7 @@ leaves_open = "Can a real medium, and not just a formula, keep space dark withou
 builds_on = []
 ai = "Claude, with parallel agents for proofs, searches and checks"
 read = "changed"
-checks = "Fresh AI agents refereed each proof, and some solved the questions without seeing our answers. One then refereed the whole paper, one read only the PDF, and one checked the corrections. They found false sentences in earlier drafts, which are fixed. Nobody has rechecked the last changes of wording, or the credits and tidier proof added after the final search."
+checks = "Fresh AI agents refereed each proof, and some solved the questions without seeing our answers. One then refereed the whole paper, one read only the PDF, and one checked the corrections. They found false sentences in earlier drafts, which are fixed. Nobody has rechecked the last changes of wording, or the credits and tidier proof added after the final search. On 29 December 2026 a fresh referee found the theorems sound but the headline too strong, and listed nine repairs that haven't been made yet. See explorations/entangling-without-parts/g23/REPORT.md."
 
 [[paper]]
 id = "G24"

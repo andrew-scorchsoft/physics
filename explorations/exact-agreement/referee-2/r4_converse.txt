@@ -1,0 +1,7 @@
+g=0.2 slow=0: reach over whole run max 2, at end 0 after clock 4; path spread tilt .99g 0.0e+00, tilt 3.5g 1.1e+00
+g=0.2 slow=1: reach over whole run max 4, at end 4 after clock 4; path spread tilt .99g 0.0e+00, tilt 3.5g 1.3e+00
+g=0.1 slow=0: reach over whole run max 2, at end 0 after clock 4; path spread tilt .99g 0.0e+00, tilt 3.5g 1.4e+00
+g=0.1 slow=1: reach over whole run max 4, at end 4 after clock 4; path spread tilt .99g 0.0e+00, tilt 3.5g 1.2e+00
+g=0.05 slow=0: reach over whole run max 2, at end 0 after clock 4; path spread tilt .99g 0.0e+00, tilt 3.5g 9.6e-01
+g=0.05 slow=1: reach over whole run max 4, at end 4 after clock 4; path spread tilt .99g 0.0e+00, tilt 3.5g 1.3e+00
+exit 0

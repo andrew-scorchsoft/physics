@@ -1,0 +1,8 @@
+(ii) smoothly switched family, one clock per site, rising ramp; tail 32,64,96 sites ahead and behind
+   v*tilt=0.7: ahead 3.6e-05 3.9e-08 6.5e-11   behind (32 sites) 0.0e+00
+   v*tilt=0.9: ahead 6.4e-03 9.6e-04 2.1e-04   behind (32 sites) 0.0e+00
+   v*tilt=1.1: ahead 1.1e-01 1.0e-01 1.0e-01   behind (32 sites) 0.0e+00
+
+real	0m8.610s
+user	0m8.562s
+sys	0m0.044s

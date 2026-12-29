@@ -1,0 +1,24 @@
+kappa=0.05 g2=0.1 linear record: g1* g2/chi^2 = 1.0
+   full record, g1=0.5 x chi^2/g2: min PT rate -0.006655 ; negativity peak over t 0.00979
+   full record, g1=2 x chi^2/g2: min PT rate -0.001025 ; negativity peak over t 1.376e-5
+   full record, g1=10 x chi^2/g2: min PT rate -0.0001138 ; negativity peak over t 9.133e-8
+   full record, g1=100 x chi^2/g2: min PT rate -1.021e-5 ; negativity peak over t 0
+   full record, g1=1000 x chi^2/g2: min PT rate -1.011e-6 ; negativity peak over t 0
+kappa=0.05 g2=1.0 linear record: g1* g2/chi^2 = 1.0
+   full record, g1=0.5 x chi^2/g2: min PT rate -0.02938 ; negativity peak over t 0.0005917
+   full record, g1=2 x chi^2/g2: min PT rate -0.0287 ; negativity peak over t 0.0004268
+   full record, g1=10 x chi^2/g2: min PT rate -0.02536 ; negativity peak over t 0.0002186
+   full record, g1=100 x chi^2/g2: min PT rate -0.008727 ; negativity peak over t 1.143e-5
+   full record, g1=1000 x chi^2/g2: min PT rate -0.0009551 ; negativity peak over t 3.321e-8
+kappa=0.3 g2=0.1 linear record: g1* g2/chi^2 = 1.0
+   full record, g1=0.5 x chi^2/g2: min PT rate -0.06369 ; negativity peak over t 0.06907
+   full record, g1=2 x chi^2/g2: min PT rate -0.006461 ; negativity peak over t 0.0005068
+   full record, g1=10 x chi^2/g2: min PT rate -0.0002481 ; negativity peak over t 1.029e-7
+   full record, g1=100 x chi^2/g2: min PT rate -2.044e-5 ; negativity peak over t 0
+   full record, g1=1000 x chi^2/g2: min PT rate -2.009e-6 ; negativity peak over t 0
+kappa=0.3 g2=1.0 linear record: g1* g2/chi^2 = 1.0
+   full record, g1=0.5 x chi^2/g2: min PT rate -0.09221 ; negativity peak over t 0.01135
+   full record, g1=2 x chi^2/g2: min PT rate -0.08478 ; negativity peak over t 0.006644
+   full record, g1=10 x chi^2/g2: min PT rate -0.05562 ; negativity peak over t 0.001242
+   full record, g1=100 x chi^2/g2: min PT rate -0.008343 ; negativity peak over t 8.392e-6
+   full record, g1=1000 x chi^2/g2: min PT rate -0.0008365 ; negativity peak over t 0

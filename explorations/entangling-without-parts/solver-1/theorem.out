@@ -1,0 +1,12 @@
+random: cases with D<pi/4 1294 violations 0 max C/bound T1 0.104 T2 0.156 lemma ratio 0.118
+reduced Newton theory:  phi   C(exact)   sin 2D with D=phi/4   lab-lab commutator
+   0.1000  0.049979  0.049979   0
+   0.2512  0.125270  0.125270   0
+   1.0000  0.479426  0.479426   0
+   2.0000  0.841471  0.841471   0
+   3.1415  1.000000  1.000000   0
+group commutator of A flip with B-side evolution (phi=1): eigenphases [ 0.5 -0.5 -0.5  0.5]
+
+real	0m24.210s
+user	0m48.670s
+sys	0m0.052s

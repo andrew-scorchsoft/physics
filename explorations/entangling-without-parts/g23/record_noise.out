@@ -1,0 +1,4 @@
+tau=0.05  least heating*2w0/F0 = 0.9489   |F|-ImF=0.9489  |F|+ImF=1.0486
+tau=0.30  least heating*2w0/F0 = 0.6823   |F|-ImF=0.6826  |F|+ImF=1.2331
+tau=1.00  least heating*2w0/F0 = 0.2070   |F|-ImF=0.2071  |F|+ImF=1.2071
+tau=5.00  least heating*2w0/F0 = 0.0038   |F|-ImF=0.0038  |F|+ImF=0.3884
