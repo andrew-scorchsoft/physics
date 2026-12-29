@@ -5643,10 +5643,10 @@ weak = "The argument was published by Suassuna on 16 December 2026 and the equal
 id = "R638"
 exploration = "explorations/same-mass-clocks/THEOREM.md"
 status = "proved"
-checked = "author"
-claim = "In a reflection-positive medium whose coupled operators are even under the mirror, a body and its mirror image spinning the same way about a common axis have no higher free energy than when they spin opposite ways, at any interaction strength, size or separation. Einstein's gravity has the opposite order."
-why = "Reflection positivity is a Schwarz inequality between a body and its mirror image. Apply it to the same body with its two spin directions."
-weak = "Reflection positivity and mirror-even couplings are real restrictions. A curl coupling breaks the second and reverses the sign. The matter flow is held fixed."
+checked = "read"
+claim = "In a reflection-positive medium, take a body and its mirror image on a common spin axis. If the drag field is even under the mirror, spinning the same way costs no more free energy than spinning opposite ways, at any interaction strength. If it is odd, the order reverses, as in Einstein's gravity."
+why = "Reflection positivity is a Schwarz inequality between a body and its mirror image. Apply it to the same body with its two spin directions. The mirror either keeps the drag source or flips it."
+weak = "A referee checked the even case and found the odd one, which nobody has checked a third time. A Lorentz-covariant medium is odd, so this doesn't rule one out. Reflection positivity is a real restriction, above all for quantum media. Matter flow is held fixed."
 
 [[result]]
 id = "R639"
@@ -5660,10 +5660,10 @@ why = "Counterexample. A large body flips a scalar inside itself in the true gro
 id = "R640"
 exploration = "explorations/same-mass-clocks/CHARGE.md"
 status = "proved"
-checked = "author"
+checked = "read"
 claim = "For one kind of matter, a static charge that depends only on mean energy in every stationary state must be a + bH plus a term that averages to zero in each level. For isolated levels, the same condition says every internal clock of that matter shifts by the one fraction b."
 why = "Mixtures force the average to be affine in energy. The rest is a limit of commutators with the Hamiltonian. First-order perturbation theory gives the clock statement."
-weak = "Most of the physics is known, and only a short search was made for this exact form. The massless field and the coupling are inputs. No second agent has checked the infinite-dimensional step."
+weak = "Most of the physics is known, and only a short search was made for this exact form. The massless field and the coupling are inputs. One second agent has checked the proof."
 
 [[result]]
 id = "R641"

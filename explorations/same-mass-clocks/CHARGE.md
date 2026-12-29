@@ -2,7 +2,7 @@
 
 D259 · 29 December 2026 · Claude Code agent, theoretical physicist (Track A)
 
-No second agent or specialist has checked this. Scripts: `charge_pair.py`, `charge_cavity.py`, `charge_sphere.py`, `charge_rigid.py`. All tests are synthetic.
+A second agent has checked Theorem 1 ([report](REFEREE.md)). Nothing else here has been checked, and no specialist has seen it. Scripts: `charge_pair.py`, `charge_cavity.py`, `charge_sphere.py`, `charge_rigid.py`. All tests are synthetic.
 
 ## Short answer
 
@@ -38,7 +38,7 @@ Work in the rest frame, with all conserved labels fixed. Let $H$ be bounded belo
 * In finite dimensions $Q=a+bH+i[H,D]$ exactly, with $D_{mn}=X_{mn}/i(E_m-E_n)$ between levels and zero inside them.
 * In infinite dimensions the limit is needed. Take blocks with energies $n,\,n+1/n$ and $X=\sigma_x$ in each. All averages vanish, but $D$ has entries of size $n$.
 * A formal commutator is not enough. For a particle in a rigid box, $\langle i[H,D]\rangle$ with the dilation generator $D$ looks like zero, yet $2\langle T\rangle=-L\,dE/dL\ne0$. Dilation breaks the wall condition. The missing piece is the wall stress.
-* If $H$ also has a continuum, as atoms do, 1, 2 and 4 hold for the bound states. So does the limit in 3, by the mean ergodic theorem. Unbound states have no stationary density matrix, and the theorem is silent on them. A free particle of mass $m$ has trace charge $m^2/E$, not $E$.
+* If $H$ also has a continuum, as atoms do, 1, 2 and 4 hold for the bound states. The limit in 3 then holds on bound-state vectors, by the mean ergodic theorem. Unbound states have no stationary density matrix, and the theorem is silent on them. A free particle of mass $m$ has trace charge $m^2/E$, not $E$.
 * Clocks fix $b$. They cannot see $a$. Free fall can: $\dot{\mathbf v}=-(b+a/E)\nabla\sigma$ for a slow body.
 
 ## Theorem 2. One slope for all matter
