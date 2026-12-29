@@ -3757,3 +3757,45 @@ notes = "explorations/histories-select-geometry/PLANE.md"
 [[skip]]
 result = "R517"
 why = "Deterministic controls for the analytic construction. The separate failed prescription is retained at R516 and P37."
+
+[[find]]
+id = "N254"
+title = "What one slow propagation scale costs on a connected random wiring"
+size = "useful"
+results = ["R530","R531"]
+use = "Random graph and graphity researchers can bound the price of producing slow growth and separate archives from a specified high-entropy starting state."
+closest = "Dvořák and Norine bound labelled classes under uniform growth restrictions. Konopka compares graph entropies. Gour et al. give the rank cost of state formation."
+ours = "We found no earlier example of the matching partial-population rate at one growing radius, including the factor 1−γ for mesoscopic ball sizes and connected realisations. The separate-reader bound applies that count."
+search = "full"
+searched = "29 December 2026. EMERGENCE and FINAL-SEARCH cover graphity, labelled counting, fragmentation, local deviations, purity and recent work. Indexed repositories are incomplete."
+paper = "worth writing"
+paper_note = "Focus on the counting theorem. The saturating operation encodes the event. A theory of spacetime generation would need a different result."
+notes = "explorations/records-complexity-spacetime-synthesis/EMERGENCE.md"
+
+[[write]]
+title = "The probability of small balls at one growing radius in connected regular graphs"
+finds = ["N254"]
+why = "Matching leading growth cost with partial coverage and connected lower examples, plus an application to separate records."
+needs = "Check for a general counting theorem with these hypotheses, review the connected constructions and distinguish the standard purity bound. Commission a fresh read of the complete manuscript before any publication decision."
+
+[[find]]
+id = "N255"
+title = "When a missing flash matters in a finite test of flat geometry"
+size = "small"
+results = ["R532","R533"]
+use = "Researchers using a finite order test can audit directional holes or record late arrivals and bound the allowable spread in delays."
+closest = "F11 already proves the six-anchor geometry. Kurylev, Lassas and Uhlmann use earliest light sets. Nenashev and Baranovskii test exact null relations."
+ours = "We found no earlier example of the stationary one-hole prism counterexample or the sharp delay-spread examples for these 56 prefixes. The conversion of a genuine front ranking into cuts follows directly from F11."
+search = "full"
+searched = "29 December 2026. PRIOR and FINAL-SEARCH cover causal discovery, silence, optical metrics, rankings and detection failures, with incomplete repository and citation coverage."
+paper = "maybe"
+paper_note = "A methods extension to F11 if a concrete receiver can establish the timing premise. No combined unification paper."
+notes = "explorations/records-complexity-spacetime-synthesis/FRONTS.md"
+
+[[skip]]
+result = "R534"
+why = "Known optical-metric degeneracy plus conditional coupling. A control against overinterpreting the arrival result."
+
+[[skip]]
+result = "R535"
+why = "Frozen synthetic verification of the arrival construction. No independent observation."

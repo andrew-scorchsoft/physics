@@ -40,6 +40,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P35](#p35) | An eight-path eraser with a late choice distinguishes one returning bit from one returning qubit | ✅ Came true | R485, R507, R508 |
 | [P36](#p36) | Two resets that agree on classical-input spectator fringes can have different coherent errors | ✅ Came true | R486, R509 |
 | [P38](#p38) | Correcting the transverse shift restores the full derivative and predicts a fresh pentagon and two wave profiles | ✅ Came true | P37 |
+| [P42](#p42) | Six flashes give forbidden arrival rankings in a static product and a vacuum wave | ✅ Came true | R515 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P37](#p37) | One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave | ❌ Wrong | R513 |
@@ -545,3 +546,16 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** Any required bound, sign, orientation, margin, derivative check or flat control fails.
 - **Who else would predict it:** Missing signals can be engineered by filters in a flat lab. An induced order requires separate certification.
 - **What happened (2026-12-29):** The corrected equality passed, every requested sign passed in both profiles at four settings, minimum exact normalised margin 0.1309887421. Matched flat placements missed 59 per setting. See PLANE-RETEST-RESULTS.md. No laboratory data.
+
+<a id="p42"></a>
+### P42 · Six flashes give forbidden arrival rankings in a static product and a vacuum wave
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** All 336 local time offsets per model have the required signs beyond four guard widths. The rankings withstand one guard width of jitter. Both bare flat controls lose a prefix. Erasing a required arrival across 16 bursts forces abstention.
+- **Why:** The one-sided construction predicts strict order signs. The proposed audit uses all six positive arrivals on each worldline, which should give a local separation even on a clock with an unknown origin.
+- **Follows from:** [R515](RESULTS.md#r515)
+- **Where to look:** explorations/records-complexity-spacetime-synthesis/FREEZE.md. Deterministic propagation at fixed settings, with the vacuum wave held out.
+- **We'd be wrong if:** Any wrong sign, missing guard margin, unbracketed wave root, precision disagreement or failed control.
+- **Who else would predict it:** A flat refracting medium can also give the static rankings. These simulations could check the geometry and readout, without certifying the physical origin of the cone.
+- **What happened (2026-12-29):** Frozen at 2b07fff5. All 336 timings and 56 rankings per family passed with guard margins at both precisions. Each bare flat control lost 48 rankings. The static optical twin preserved all of them. See TESTS.md. Synthetic only.

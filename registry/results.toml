@@ -4580,3 +4580,63 @@ status = "numerical"
 claim = "P38 reproduced all 250 required comparisons and ten anchor pairs in both constant and oscillating waves at four settings. The smallest exact constant-wave cross-margin divided by amplitude was 0.1309887421."
 why = "A separately implemented retest used closed-form endpoints, Taylor shooting, differentiation and all-path bounds. Each flat coordinate control missed 59 comparisons. The lead reran the scripts."
 weak = "This checks the partial mask construction at finite amplitudes. The proof of the full order uses additional perturbations. No observations of a physical wave."
+
+[[result]]
+id = "R530"
+exploration = "explorations/records-complexity-spacetime-synthesis/EMERGENCE.md"
+status = "proved"
+checked = "again"
+claim = "For uniform labelled connected simple d-regular graphs, the cost in bits of having at least a fraction α of the vertices reach at most L sites in r hops is [α(d/2−1)(1−γ)+o(1)]n log₂ n. Here d≥3 and 0<α≤1 are fixed, ln L=o(r), r=o(L), and log base n of L tends to γ<1."
+why = "Peel small balls with few outgoing edges, encode their internal wirings, and match the rate with connected chains of blocks. A second reader given the coefficient independently counted partitions and switched edges, then checked the finite bound."
+weak = "One radius and one graph prior. The event permits bottlenecks and implies neither a manifold nor a dynamics that selects one."
+
+[[result]]
+id = "R531"
+exploration = "explorations/records-complexity-spacetime-synthesis/EMERGENCE.md"
+status = "proved"
+checked = "read"
+claim = "If a wiring event has uniform frequency q, the maximum joint probability of that event and j correct disjoint raw copies of a fresh uniform k-bit word under unrestricted closed permutations with b clean bits is min(1, 2^(b−(j−1)k) q). The upper bound holds for unital evolution with the same raw readers."
+why = "Condition on the input, bound the largest state weight and count the accepted subspace. Disjoint injections attain the bound. A reviewer checked the separate product-measurement extension and the cyclic budget."
+weak = "The permutation may encode the desired event at great implementation cost. Requires a uniform graph register, otherwise mixed auxiliaries and no uncharged entropy export. Read support and energy are different costs."
+
+[[result]]
+id = "R532"
+exploration = "explorations/records-complexity-spacetime-synthesis/BLIND.md"
+status = "proved"
+checked = "again"
+claim = "The six-source test survives arbitrary early closures that preserve complete arrival prefixes. Allowing one internal omission per receiver suffices to reproduce all 56 target rows in flat space with a stationary triangular prism, one deadline and one angular blind spot per receiver."
+why = "The genuine prefixes supply flat cuts. The prism exposes each requested set up to one extra ray. A separate proof uses affine heights on three vertical columns. A finite integer fixture also works. Opposite heads restore coverage in this local cap model."
+weak = "This concerns one possible omitted ray per receiver, not one error across the entire array. The equivalence for binary logs excludes first arrival times and access upstream of the obstruction."
+
+[[result]]
+id = "R533"
+exploration = "explorations/records-complexity-spacetime-synthesis/FRONTS.md"
+status = "proved"
+checked = "read"
+claim = "For six common flashes, a listener for each subset of sizes two to five receiving all members strictly before all others rules out an inherited flat four-dimensional front model. Any flat fit needs within-listener residual spread at least the minimum observed cut gap. The universal bound is sharp."
+why = "A cut in each open gap invokes the R515 affine obstruction. A forced weak inversion costs the gap. Reciprocal scalar indices attain it with stationary clocks. Separate readers checked motion, clock scale, front existence and the examples."
+weak = "Order alone needs direct geometric fronts or a certified prefix. Quantitative spread also needs calibrated units. A common medium can select a different cone."
+
+[[result]]
+id = "R534"
+exploration = "explorations/records-complexity-spacetime-synthesis/TWINS.md"
+status = "proved"
+checked = "read"
+claim = "A non-conformally-flat ultrastatic spacetime and a flat lab with one scalar refractive index have identical laws for every finite adaptive stationary-clock and ray experiment with the stated matched local instruments. A second carrier coupled to the background separates the pair."
+why = "The same spatial length supplies both travel times. The product shell has unequal spatial Ricci eigenvalues. A reviewer checked the clock restriction, coupling, shell boundary and independent radial return."
+weak = "Ideal nondispersive ray model. This does not match moving proper clocks, all fields, energy or beam expansion."
+
+[[result]]
+id = "R535"
+exploration = "explorations/records-complexity-spacetime-synthesis/TESTS.md"
+status = "numerical"
+claim = "P42 passed all 336 timing comparisons per family. Minimum arrival gaps exceeded 31 and 58 guard widths in the static product and the vacuum wave respectively. Both bare flat controls lost 48 of the 56 rankings."
+why = "Independently implemented sphere distances and exact plane-wave endpoint action at 70 and 100 digits, with a separate retrospective check of the equal flat failure sets."
+weak = "Numerical propagation of prescribed profiles. No certified rounding, instrument data or test that the operational cone is the background cone."
+
+[[result]]
+id = "R536"
+exploration = "explorations/records-complexity-spacetime-synthesis/LEDGER.md"
+status = "false"
+claim = "Demanding persistent, separately readable computational records forces short-range geometry, identifies its background cone and fixes universal gravity."
+why = "The copying update can leave a uniform wiring unchanged. Matching ray laws hide a different background. The already calibrated stress control R495 still predicts different held-out responses."

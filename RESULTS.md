@@ -534,6 +534,13 @@ None of this says whether a result matters, or whether specialists already know 
 | [R515](#r515) | The original six-source 62-event two-layer order also occurs in a constant-profile vacuum wave and near every nonzero Weyl point in the same local setting. It needs only the future side of the anchors. | ✅ Proved | 👀 Read only | [F11](PAPERS.md#f11) |
 | [R516](#r516) | The P37 displacements give the prescribed complete first derivative for every anchor and witness. | ❌ False |  | [notes](explorations/histories-select-geometry/PLANE-TESTS.md) |
 | [R517](#r517) | P38 reproduced all 250 required comparisons and ten anchor pairs in both constant and oscillating waves at four settings. The smallest exact constant-wave cross-margin divided by amplitude was 0.1309887421. | 🔢 Numerical |  | [notes](explorations/histories-select-geometry/PLANE-RETEST-RESULTS.md) |
+| [R530](#r530) | For uniform labelled connected simple d-regular graphs, the cost in bits of having at least a fraction α of the vertices reach at most L sites in r hops is [α(d/2−1)(1−γ)+o(1)]n log₂ n. Here d≥3 and 0<α≤1 are fixed, ln L=o(r), r=o(L), and log base n of L tends to γ<1. | ✅ Proved | ✍️ Worked out again | [notes](explorations/records-complexity-spacetime-synthesis/EMERGENCE.md) |
+| [R531](#r531) | If a wiring event has uniform frequency q, the maximum joint probability of that event and j correct disjoint raw copies of a fresh uniform k-bit word under unrestricted closed permutations with b clean bits is min(1, 2^(b−(j−1)k) q). The upper bound holds for unital evolution with the same raw readers. | ✅ Proved | 👀 Read only | [notes](explorations/records-complexity-spacetime-synthesis/EMERGENCE.md) |
+| [R532](#r532) | The six-source test survives arbitrary early closures that preserve complete arrival prefixes. Allowing one internal omission per receiver suffices to reproduce all 56 target rows in flat space with a stationary triangular prism, one deadline and one angular blind spot per receiver. | ✅ Proved | ✍️ Worked out again | [notes](explorations/records-complexity-spacetime-synthesis/BLIND.md) |
+| [R533](#r533) | For six common flashes, a listener for each subset of sizes two to five receiving all members strictly before all others rules out an inherited flat four-dimensional front model. Any flat fit needs within-listener residual spread at least the minimum observed cut gap. The universal bound is sharp. | ✅ Proved | 👀 Read only | [notes](explorations/records-complexity-spacetime-synthesis/FRONTS.md) |
+| [R534](#r534) | A non-conformally-flat ultrastatic spacetime and a flat lab with one scalar refractive index have identical laws for every finite adaptive stationary-clock and ray experiment with the stated matched local instruments. A second carrier coupled to the background separates the pair. | ✅ Proved | 👀 Read only | [notes](explorations/records-complexity-spacetime-synthesis/TWINS.md) |
+| [R535](#r535) | P42 passed all 336 timing comparisons per family. Minimum arrival gaps exceeded 31 and 58 guard widths in the static product and the vacuum wave respectively. Both bare flat controls lost 48 of the 56 rankings. | 🔢 Numerical |  | [notes](explorations/records-complexity-spacetime-synthesis/TESTS.md) |
+| [R536](#r536) | Demanding persistent, separately readable computational records forces short-range geometry, identifies its background cone and fixes universal gravity. | ❌ False |  | [notes](explorations/records-complexity-spacetime-synthesis/LEDGER.md) |
 
 ## Details
 
@@ -5786,3 +5793,75 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** A separately implemented retest used closed-form endpoints, Taylor shooting, differentiation and all-path bounds. Each flat coordinate control missed 59 comparisons. The lead reran the scripts.
 - **Weak point:** This checks the partial mask construction at finite amplitudes. The proof of the full order uses additional perturbations. No observations of a physical wave.
 - **Source:** [notes](explorations/histories-select-geometry/PLANE-RETEST-RESULTS.md)
+
+<a id="r530"></a>
+### R530 · ✅ Proved
+
+**For uniform labelled connected simple d-regular graphs, the cost in bits of having at least a fraction α of the vertices reach at most L sites in r hops is [α(d/2−1)(1−γ)+o(1)]n log₂ n. Here d≥3 and 0<α≤1 are fixed, ln L=o(r), r=o(L), and log base n of L tends to γ<1.**
+
+- **Why:** Peel small balls with few outgoing edges, encode their internal wirings, and match the rate with connected chains of blocks. A second reader given the coefficient independently counted partitions and switched edges, then checked the finite bound.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** One radius and one graph prior. The event permits bottlenecks and implies neither a manifold nor a dynamics that selects one.
+- **Used in:** [D227](DIRECTIONS.md#d227)
+- **Source:** [notes](explorations/records-complexity-spacetime-synthesis/EMERGENCE.md)
+
+<a id="r531"></a>
+### R531 · ✅ Proved
+
+**If a wiring event has uniform frequency q, the maximum joint probability of that event and j correct disjoint raw copies of a fresh uniform k-bit word under unrestricted closed permutations with b clean bits is min(1, 2^(b−(j−1)k) q). The upper bound holds for unital evolution with the same raw readers.**
+
+- **Why:** Condition on the input, bound the largest state weight and count the accepted subspace. Disjoint injections attain the bound. A reviewer checked the separate product-measurement extension and the cyclic budget.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The permutation may encode the desired event at great implementation cost. Requires a uniform graph register, otherwise mixed auxiliaries and no uncharged entropy export. Read support and energy are different costs.
+- **Used in:** [D227](DIRECTIONS.md#d227)
+- **Source:** [notes](explorations/records-complexity-spacetime-synthesis/EMERGENCE.md)
+
+<a id="r532"></a>
+### R532 · ✅ Proved
+
+**The six-source test survives arbitrary early closures that preserve complete arrival prefixes. Allowing one internal omission per receiver suffices to reproduce all 56 target rows in flat space with a stationary triangular prism, one deadline and one angular blind spot per receiver.**
+
+- **Why:** The genuine prefixes supply flat cuts. The prism exposes each requested set up to one extra ray. A separate proof uses affine heights on three vertical columns. A finite integer fixture also works. Opposite heads restore coverage in this local cap model.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** This concerns one possible omitted ray per receiver, not one error across the entire array. The equivalence for binary logs excludes first arrival times and access upstream of the obstruction.
+- **Used in:** [D228](DIRECTIONS.md#d228)
+- **Source:** [notes](explorations/records-complexity-spacetime-synthesis/BLIND.md)
+
+<a id="r533"></a>
+### R533 · ✅ Proved
+
+**For six common flashes, a listener for each subset of sizes two to five receiving all members strictly before all others rules out an inherited flat four-dimensional front model. Any flat fit needs within-listener residual spread at least the minimum observed cut gap. The universal bound is sharp.**
+
+- **Why:** A cut in each open gap invokes the R515 affine obstruction. A forced weak inversion costs the gap. Reciprocal scalar indices attain it with stationary clocks. Separate readers checked motion, clock scale, front existence and the examples.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Order alone needs direct geometric fronts or a certified prefix. Quantitative spread also needs calibrated units. A common medium can select a different cone.
+- **Used in:** [D228](DIRECTIONS.md#d228)
+- **Source:** [notes](explorations/records-complexity-spacetime-synthesis/FRONTS.md)
+
+<a id="r534"></a>
+### R534 · ✅ Proved
+
+**A non-conformally-flat ultrastatic spacetime and a flat lab with one scalar refractive index have identical laws for every finite adaptive stationary-clock and ray experiment with the stated matched local instruments. A second carrier coupled to the background separates the pair.**
+
+- **Why:** The same spatial length supplies both travel times. The product shell has unequal spatial Ricci eigenvalues. A reviewer checked the clock restriction, coupling, shell boundary and independent radial return.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Ideal nondispersive ray model. This does not match moving proper clocks, all fields, energy or beam expansion.
+- **Used in:** [D228](DIRECTIONS.md#d228)
+- **Source:** [notes](explorations/records-complexity-spacetime-synthesis/TWINS.md)
+
+<a id="r535"></a>
+### R535 · 🔢 Numerical
+
+**P42 passed all 336 timing comparisons per family. Minimum arrival gaps exceeded 31 and 58 guard widths in the static product and the vacuum wave respectively. Both bare flat controls lost 48 of the 56 rankings.**
+
+- **Why:** Independently implemented sphere distances and exact plane-wave endpoint action at 70 and 100 digits, with a separate retrospective check of the equal flat failure sets.
+- **Weak point:** Numerical propagation of prescribed profiles. No certified rounding, instrument data or test that the operational cone is the background cone.
+- **Source:** [notes](explorations/records-complexity-spacetime-synthesis/TESTS.md)
+
+<a id="r536"></a>
+### R536 · ❌ False
+
+**Demanding persistent, separately readable computational records forces short-range geometry, identifies its background cone and fixes universal gravity.**
+
+- **Why:** The copying update can leave a uniform wiring unchanged. Matching ray laws hide a different background. The already calibrated stress control R495 still predicts different held-out responses.
+- **Source:** [notes](explorations/records-complexity-spacetime-synthesis/LEDGER.md)

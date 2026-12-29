@@ -3508,13 +3508,50 @@ notes = "explorations/histories-select-geometry/PLANE.md"
 [[direction]]
 id = "D223"
 title = "When can fallible devices exclude a flat causal order?"
-status = "active"
+status = "done"
+# Independent score from the original question in the D223 SCORE file.
+importance = 3
+tractable = 4
+checkable = 5
+data = 2
+novel = 3
+fit = 5
+outcome = "R530–536. Slow reach costs clean states in a specified ensemble. Six flashes can exclude a flat front law. One angular hole per receiver defeats binary masks, and a single smooth medium defeats background inference even with arrival times."
+verdict = "A conditional diagnostic and a graph counting theorem. Neither forces spacetime or predicts universal gravitation."
 question = "Can an embedded observer certify the signs of a flat-forbidden pattern despite incomplete delivery, and which physical access distinguishes a lost report from an unavailable path?"
 why = "A spacetime test based on records needs a way to rule out silent timelike routes. This affects proposals to infer geometry from communications."
 first = "Check the actual comparisons and their observation law. Test a restricted flat rival and a positive experiment at matched budgets, including failed attempts."
 kill = "A published result covers the operational comparison, or the experiment supplies its answer through clocks, routing or a trusted order oracle."
 from = ["D211","D212","D213","D219"]
 spark = "Foundations 11 tests an inherited order. The other experiments only promise outcomes of allowed interventions. Andrew asked whether persistent verification closes the gap."
-closest = "See Foundations 11 and the D210 interface. Search before deriving a bridge."
-searched = "29 December 2026. Initial registry and live branch screen. Separate literature audit in progress."
+closest = "Foundations 11 §8 and the D210 interface. Earliest-light inverse problems and silence on given networks use different physical inputs."
+searched = "29 December 2026. See PRIOR, FINAL-SEARCH and EMERGENCE in the synthesis directory."
 notes = "explorations/records-complexity-spacetime-synthesis/README.md"
+
+[[direction]]
+id = "D227"
+title = "Can a reversible local update approach the cost of slow reach?"
+status = "next"
+question = "On a uniform connected labelled four-regular graph, can a uniform, relabelling-covariant, bounded-radius reversible rule generate a graph with all radius r balls at most r³ for r=ceil((ln n)²), while retaining two separate n-bit copies, at leading clean cost n log₂ n and in polylogarithmic time?"
+why = "The best unconstrained permutation explicitly selects the desired event. A local cost gap would limit proposed dynamical explanations of locality."
+first = "Specify the local degree-preserving switches, charge selector and workspace bits and prove a finite-depth obstruction or construction. Use independent floods on the final wiring. Compare the same update with verification disabled."
+kill = "An existing reversible construction already meets these resources, or the only evidence is conditioned on rare verification success, a preloaded target layout or suppressed forwarding."
+from = ["R530","R531"]
+spark = "Connected chains attain the counting exponent, but a table implementing the attaining permutation can be exponentially large. The equal-log control leaves the graph distribution unchanged."
+closest = "Konopka 0805.2283 studies graph entropy. Arrighi and Martiel 1607.06700 consider localisability. Neither provides this simultaneous cost and depth."
+searched = "29 December 2026. EMERGENCE and FINAL-SEARCH. Checked graphity, local graph dynamics, rewiring and graph counting. No resolution located."
+notes = "explorations/records-complexity-spacetime-synthesis/RESTART.md"
+
+[[direction]]
+id = "D228"
+title = "Can a physical receiver bound the delay of a first front?"
+status = "idea"
+question = "With finite bandwidth, energy and integration time, can independent calibration of a specified dispersive field and latch give a delay bound small enough for the six-flash gap under the flat null?"
+why = "The front test otherwise diagnoses the shared propagation law. A calibrated lag bound could exclude an identified class of material rivals."
+first = "Fix a passive transfer family with a measured error band and an independent clock, then optimise worst admissible front-to-detection lag, keeping missed and late pulses. Challenge the result with a weak fast precursor."
+kill = "Admissible media with indistinguishable calibration and arbitrarily weak early responses can still invert the rankings. A vacuum front stipulated to be detected at once would assume the answer."
+from = ["R532","R533","R534"]
+spark = "The static optical twin matches every scheduled stationary probe. The projection bound uses speed and turning controls over the entire received flight."
+closest = "Gordon optical geometry and Fathi and Thompson 1602.08341 distinguish matching optical metrics from arbitrary beam data. Earliest-light reconstruction starts from a stronger observation law."
+searched = "29 December 2026. PRIOR and FINAL-SEARCH cover propagation, delay, timing, inverse geometry and optical analogues. No complete calibrated protocol located."
+notes = "explorations/records-complexity-spacetime-synthesis/RESTART.md"
