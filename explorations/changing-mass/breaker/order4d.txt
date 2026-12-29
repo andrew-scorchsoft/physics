@@ -1,0 +1,11 @@
+spread: var f = 4 zeta/N, zeta=0.009990; mean f 0.09997
+b=0.05: f=0.09999 V=2.09473 (2pi/3=2.09440) c=-0.08151+-0.00214 | X_order = 2.18e-02 rho (GM)^2 R T | Rb, R=0.51 m: one interval gives 1.2e+17 sd, X=5.9e+41, spacing for X=1.27: 4.2e-25 m = 2.6e+10 l_P
+b=0.1: f=0.10010 V=2.09434 (2pi/3=2.09440) c=-0.07817+-0.00215 | X_order = 2.00e-02 rho (GM)^2 R T | Rb, R=0.49 m: one interval gives 1.1e+17 sd, X=5.2e+41, spacing for X=1.27: 4.1e-25 m = 2.5e+10 l_P
+b=0.2: f=0.09993 V=2.09444 (2pi/3=2.09440) c=-0.06893+-0.00104 | X_order = 1.56e-02 rho (GM)^2 R T | Rb, R=0.45 m: one interval gives 9.2e+16 sd, X=3.7e+41, spacing for X=1.27: 3.7e-25 m = 2.3e+10 l_P
+b=0.3: f=0.09990 V=2.09412 (2pi/3=2.09440) c=-0.05243+-0.00117 | X_order = 9.00e-03 rho (GM)^2 R T | Rb, R=0.42 m: one interval gives 6.5e+16 sd, X=2.0e+41, spacing for X=1.27: 3.2e-25 m = 2.0e+10 l_P
+b=0.5: f=0.09997 V=2.09419 (2pi/3=2.09440) c=-0.02037+-0.00086 | X_order = 1.36e-03 rho (GM)^2 R T | Rb, R=0.36 m: one interval gives 2.2e+16 sd, X=2.6e+40, spacing for X=1.27: 1.9e-25 m = 1.2e+10 l_P
+b=0.7: f=0.09995 V=2.09471 (2pi/3=2.09440) c=-0.00420+-0.00058 | X_order = 5.77e-05 rho (GM)^2 R T | Rb, R=0.32 m: one interval gives 4.0e+15 sd, X=9.6e+38, spacing for X=1.27: 8.5e-26 m = 5.2e+09 l_P
+b=0.9: f=0.10004 V=2.09397 (2pi/3=2.09440) c=+0.00059+-0.00048 | X_order = 1.14e-06 rho (GM)^2 R T | Rb, R=0.28 m: one interval gives 5.0e+14 sd, X=1.7e+37, spacing for X=1.27: 3.1e-26 m = 1.9e+09 l_P
+b=1.1: f=0.10000 V=2.09410 (2pi/3=2.09440) c=-0.00022+-0.00036 | X_order = 1.63e-07 rho (GM)^2 R T
+b=1.5: f=0.10001 V=2.09479 (2pi/3=2.09440) c=-0.00001+-0.00029 | X_order = 5.66e-10 rho (GM)^2 R T
+b=3.0: f=0.09995 V=2.09458 (2pi/3=2.09440) c=-0.00024+-0.00013 | X_order = 1.87e-07 rho (GM)^2 R T
