@@ -1,0 +1,42 @@
+g2=1,K=1,w=0.  columns: dressed, centre, extended, alt-dressing, bare matter
+t=0 quantum [ 0.       0.       0.72748  0.      -0.     ]
+t=1 quantum [ 0.00376  0.03957  0.88619  0.01523 -0.     ]
+t=2 quantum [ 0.05399  0.21287  1.29784  0.11009 -0.     ]
+t=4 quantum [ 0.39553  0.41794  1.76216  0.22375 -0.     ]
+max over t in (0.5..12): dressed and centre negativity against dephasing
+interface only  gamma=0     dressed 0.456040 (t=9) centre 0.459637 (t=9)
+interface only  gamma=0.01  dressed 0.428766 (t=9) centre 0.432665 (t=9)
+interface only  gamma=0.03  dressed 0.378693 (t=4.5) centre 0.383307 (t=9)
+interface only  gamma=0.1   dressed 0.303790 (t=4.5) centre 0.310312 (t=3.5)
+interface only  gamma=0.3   dressed 0.162825 (t=4) centre 0.174486 (t=3.5)
+interface only  gamma=1     dressed 0.017260 (t=3.5) centre 0.034208 (t=2.5)
+interface only  gamma=3     dressed 0.000610 (t=2) centre 0.002950 (t=1.5)
+interface only  gamma=10    dressed 0.000014 (t=10.5) centre 0.000399 (t=12)
+own links only  gamma=0     dressed 0.456040 (t=9) centre 0.459637 (t=9)
+own links only  gamma=0.01  dressed 0.409356 (t=9) centre 0.413513 (t=8.5)
+own links only  gamma=0.03  dressed 0.352412 (t=4.5) centre 0.358667 (t=4)
+own links only  gamma=0.1   dressed 0.231667 (t=4.5) centre 0.250633 (t=3.5)
+own links only  gamma=0.3   dressed 0.032011 (t=4) centre 0.066660 (t=3.5)
+own links only  gamma=1     dressed -0.000000 (t=0.5) centre 0.000000 (t=0.5)
+own links only  gamma=3     dressed -0.000000 (t=0.5) centre 0.000000 (t=0.5)
+own links only  gamma=10    dressed -0.000000 (t=0.5) centre 0.000000 (t=0.5)
+all links       gamma=0     dressed 0.456040 (t=9) centre 0.459637 (t=9)
+all links       gamma=0.01  dressed 0.383759 (t=9) centre 0.388530 (t=8.5)
+all links       gamma=0.03  dressed 0.318206 (t=4.5) centre 0.326577 (t=3.5)
+all links       gamma=0.1   dressed 0.151809 (t=4) centre 0.171949 (t=3.5)
+all links       gamma=0.3   dressed -0.000000 (t=0.5) centre 0.000000 (t=0.5)
+all links       gamma=1     dressed -0.000000 (t=0.5) centre 0.000000 (t=0.5)
+all links       gamma=3     dressed -0.000000 (t=0.5) centre 0.000000 (t=0.5)
+all links       gamma=10    dressed -0.000000 (t=0.5) centre 0.000000 (t=0.5)
+strict classical: full dephasing of interface flux after every step dt, T=4 (centre negativity)
+steps   1 dt 4.0000  exact joint step 1.535e-02   locally split step 1.006e-17
+steps   2 dt 2.0000  exact joint step 2.669e-03   locally split step 6.091e-18
+steps   4 dt 1.0000  exact joint step 1.198e-02   locally split step 2.231e-17
+steps   8 dt 0.5000  exact joint step 1.661e-03   locally split step 3.543e-16
+steps  16 dt 0.2500  exact joint step 2.198e-04   locally split step 1.338e-16
+steps  32 dt 0.1250  exact joint step 3.159e-05   locally split step 6.015e-17
+steps  64 dt 0.0625  exact joint step 4.395e-06   locally split step 3.253e-19
+
+real	0m3.744s
+user	0m13.108s
+sys	0m0.136s

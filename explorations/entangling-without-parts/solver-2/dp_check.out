@@ -1,0 +1,9 @@
+k=1: longitudinal L->0 d_c/sigma = 0.850872 ; finite L:  [(0.1, 0.7511842351693866), (0.3, 0.5536814166196186), (1.0, None), (3.0, None)] ; transversal L->inf 2.21093
+TN quote 0.850872 (longitudinal) and 2.21093 (transversal). f2(d)/f2(0)*sqrt2 at 0.850872 = 1.00000
+finite-difference check of f2(0.85): -0.06654058 vs -0.06654089
+  k=3     longitudinal d_c 0.34061596107342557   transversal d_c 0.8036949813283427
+  k=1     longitudinal d_c 0.8508722562631582   transversal d_c 2.210927620647473
+  k=0.3   longitudinal d_c 3.728535227083197   transversal d_c 6.168240851792161
+  k=0.1   longitudinal d_c 5.97010220225781   transversal d_c 17.812940745777183
+  k=0.03  longitudinal d_c 8.918190030990417   transversal d_c 59.1083758586061
+  k=0.01  longitudinal d_c 12.860542788212818   transversal d_c 177.25424713826044

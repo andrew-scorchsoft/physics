@@ -1,0 +1,26 @@
+pair   J/g2    cos(theta)  gamma*/g2=|cot|   numeric threshold (kernel) | Lindblad with local fields, random product states: maxneg just below / above
+(((1, 2), (2, 2)), ((5, 2), (6, 2))) -0.0009 -0.0070 0.0070 | 0.0070 | 1.9e-04 0.0e+00
+(((3, 2), (3, 3)), ((4, 2), (4, 3))) 0.0365 0.2862 0.2987 | 0.2987 | 4.0e-03 0.0e+00
+(((2, 1), (3, 2)), ((4, 2), (4, 3))) -0.0059 -0.0401 0.0401 | 0.0401 | 1.3e-03 0.0e+00
+(((0, 0), (3, 5)), ((4, 0), (7, 5))) 0.0756 0.1608 0.1630 | 0.1630 | 5.5e-03 0.0e+00
+(((2, 2), (3, 2)), ((4, 2), (5, 2))) -0.0086 -0.0665 0.0666 | 0.0666 | 1.7e-03 0.0e+00
+product-Kraus construction at threshold: residual of required moments (should be ~0)
+2.9e-16
+2.8e-16
+1.3e-15
+1.1e-16
+
+minimum total decoherence sqrt(GA GB)/J = 1/sin(theta) if the noise acts on the total field uniformly
+  cos -0.0070  factor 1.0000
+  cos 0.2862  factor 1.0437
+  cos -0.0401  factor 1.0008
+  cos 0.1608  factor 1.0132
+  cos -0.0665  factor 1.0022
+
+record kept: mean conditional negativity (one joint link A+B, J=0) and unconditional value
+  gamma t=0.01   mean conditional 0.01922   unconditional -0.0e+00
+  gamma t=0.1    mean conditional 0.13767   unconditional -0.0e+00
+  gamma t=0.5    mean conditional 0.24542   unconditional 2.2e-16
+  gamma t=1      mean conditional 0.24992   unconditional 7.1e-16
+  gamma t=3      mean conditional 0.25000   unconditional 5.3e-16
+  gamma t=10     mean conditional 0.25000   unconditional -0.0e+00
