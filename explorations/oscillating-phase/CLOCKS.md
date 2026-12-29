@@ -35,7 +35,7 @@ P_e(T)=\frac{g_c^2A^2}{4}
 \left|\sum_{\pm}\frac{e^{i(\omega\pm\Omega)T}-1}{\omega\pm\Omega}\right|^2
 +O(A^4)
 $$
-for fixed $T$ and a cosine starting at its maximum. Near resonance the expansion breaks down and, under the rotating-wave approximation, the resonant population oscillates as $\sin^2(g_c A T/2)$. This is no universal slow clock. At fixed $g_c$ tune $\omega$ from $2\Omega$ to $3\Omega$ slightly away from any multiphoton resonance. The limiting fractional response coefficients scale as $1/3$ and $1/8$ in units $g_c^2 A^2/\Omega^2$ (take the weak-drive limit before the detuning limit). No static-bath scan theorem was used.
+for fixed $T$ and a cosine starting at its maximum. Near resonance the dispersive expansion breaks down (the finite-time excitation amplitude has a removable singularity at resonance) and, under the rotating-wave approximation, the resonant population oscillates as $\sin^2(g_c A T/2)$. This is no universal slow clock. At fixed $g_c$ tune $\omega$ from $2\Omega$ to $3\Omega$ slightly away from any multiphoton resonance. The limiting fractional response coefficients scale as $1/3$ and $1/8$ in units $g_c^2 A^2/\Omega^2$ (take the weak-drive limit before the detuning limit). No static-bath scan theorem was used.
 
 A real, nondegenerate Hamiltonian traversing one scalar parameter out and back accumulates no adiabatic Berry phase on a contractible interval. A controlled second quadrature rotating the transverse field gives a relative geometric phase of magnitude the solid angle $2\pi(1-\cos\theta)$ on one adiabatic circuit of polar angle $\theta$. Reversing the loop reverses the sign, unlike a static redshift. Gap and control dependence remain.
 

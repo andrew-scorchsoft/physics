@@ -24,6 +24,8 @@ Mass in the weak benchmark is inertial mass (calibrated force and acceleration, 
 
 ## Exterior and supports
 
+Keep the angular coordinates fixed. The radial rate below would require an additional angular velocity term for a moving off-axis receiver. Here $Q$ is the total scalar coefficient and $Z=Q-m$. In [the finite-radius analysis](TAIL.md) the total is $F$, $Q=F-F_0$ is its increment and $Z$ denotes a radial derivative.
+
 Take $x^0=ct$ in metres, $-+++$ and
 $$
 S=\frac{c^3}{16\pi G_*}\int\sqrt{-g}\,[R-2(\partial\sigma)^2/\alpha]\,d^4x+

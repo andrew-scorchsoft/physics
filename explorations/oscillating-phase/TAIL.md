@@ -55,7 +55,7 @@ Finally $\sigma_r=-F/r^2+O(\varepsilon^2/r^3)$ now gives $2\beta=-F^2/(2\alpha r
 
 ## Counts at fixed finite supports
 
-Write $x$ for the fixed radius, Einstein $r$ or Jordan $\rho$. With uniform Bondi-time averages over $[u_a,u_b]$ let $d=\langle Q\rangle$, $W=\operatorname{Var}(Q)$ and $A=F-m$. Use weights $w_i$ satisfying $\sum w_i=\sum w_i/x_i=0$ and define
+Write $x$ for the fixed radius, Einstein $r$ or Jordan $\rho$. With uniform Bondi-time averages over $[u_a,u_b]$ let $d=\langle Q\rangle$, $W=\operatorname{Var}(Q)$ and $A=F-m$. Use identical calibrated frequencies, or divide each count by its own quiet proper frequency before taking ratios. Use weights $w_i$ satisfying $\sum w_i=\sum w_i/x_i=0$ and define
 $$
  D=\sum_i w_i\log N_i,\quad S_2=\sum_i w_i/x_i^2,\quad
  \Delta D=D-D_{\rm quiet}.

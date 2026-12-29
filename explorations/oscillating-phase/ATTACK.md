@@ -36,7 +36,7 @@ The second inequality follows from the monotonicity of $f/x$. Equality in the fi
 
 ## How large a correction breaks the test?
 
-**PROVED for relative errors in the local slowdown.** Let $d_i=D_i+E_i$ with $|E_i|\le\epsilon D_i$ and $0\le\epsilon<1$. This bound concerns the signal itself before any offset, not the fractional precision of the clock's entire rate. Matching the two differences requires $d_1-(1+q)d_2+qd_3=0$. But
+**PROVED for relative errors in the local slowdown.** Let $d_i=D_i+E_i$ with $|E_i|\le\epsilon D_i$ and $0\le\epsilon<1$. This bound concerns the signal itself before any offset, not the fractional precision of the clock's entire rate. For nonzero measured power ($D_2>0$), matching the two differences requires $d_1-(1+q)d_2+qd_3=0$. But
 $$
 d_1-(1+q)d_2+qd_3\ge
 [(1-\epsilon)(q^2+1/q)-(1+\epsilon)(1+q)]D_2,
@@ -53,7 +53,7 @@ This is sharp for freely chosen local errors. Take $D\propto r^{-2}$ and relativ
 $$
 r^2 d=3+\cos(\pi r/2)-2\sin(\pi r/2).
 $$
-This gives exactly $d=1,1/2,1/4$. At radius 8 it gives $1/16$, half the required value. A random common phase makes the pair stationary without spoiling the result. Scaling both amplitudes makes the slowdown arbitrarily weak. Smooth compact sources can generate these exteriors by multiplying each wave by a smooth cutoff that vanishes near zero and equals one outside a smaller sphere, then applying the wave operator with its mass term.
+This gives exactly $d=1,1/2,1/4$. At radius 8 it gives $1/16$, half the required value. A random common phase makes the pair stationary without spoiling the result. Scaling both amplitudes makes the slowdown arbitrarily weak. Smooth spatially compact sources with sustained harmonic drive can generate these exteriors by multiplying each wave by a smooth cutoff that vanishes near zero and equals one outside a smaller sphere, then applying the wave operator with its mass term.
 
 **Sharp visibility for the two differences alone.** Normalise the two propagating monopoles to $r^2d=1+V\cos(\theta r+\delta)$, $0\le V\le1$. With $z=e^{i\theta}$ and $W=8-6z+z^3$, the target becomes
 $$
