@@ -1652,7 +1652,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** The leak is a traceless tensor, and boosting it can only make its time part bigger. A referee rebuilt it, and a separate simulation agrees.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
-- **Weak point:** It holds to first order, for regions much bigger than the cut-off and much smaller than the particle's wavelength. Frames that vary at the cut-off scale aren't covered. The maths is just a boosted tensor.
+- **Weak point:** It holds to first order, for regions much bigger than the cut-off and much smaller than the particle's wavelength. Frames that vary at the cut-off scale aren't covered. The maths is just a boosted tensor. Each region runs on its own clock. If all share one clock and only the cut-off tilts, averaging lowers the split instead, though never to zero (D29, no referee).
 - **Used in:** [D29](DIRECTIONS.md#d29), [D268](DIRECTIONS.md#d268)
 - **Source:** [notes](explorations/blurry-network/leak)
 
@@ -7326,7 +7326,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Averaged over all states, the boosted momentum overlaps energy with the wrong sign: minus two times the size of the momentum squared, where the algebra needs plus the size of the energy squared.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
 - **Weak point:** Continuous time and regular lattices. Infinitely many states per site escape (Shao and Sopenko 2026). It doesn't rule out relativity that emerges at low energy. For regions of fixed flat spacetime the broad conclusion was already known in substance (Wightman's inequality, 1809.05151).
-- **Used in:** [D264](DIRECTIONS.md#d264), [D268](DIRECTIONS.md#d268)
+- **Used in:** [D264](DIRECTIONS.md#d264), [D268](DIRECTIONS.md#d268), [D269](DIRECTIONS.md#d269)
 - **Source:** [notes](explorations/one-stuff/FINITE-STATES.md)
 
 <a id="r656"></a>

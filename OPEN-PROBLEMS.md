@@ -175,7 +175,6 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D23 · How much of the entanglement can a fair Bell test turn into evidence?](DIRECTIONS.md#d23) 🌱 Ours | Not linked to one yet |
 | [D26 · Can 'nothing beats light' limit new gravity without a hand-picked setting?](DIRECTIONS.md#d26) 🌱 Ours | Not linked to one yet |
 | [D27 · With less supersymmetry, do six-particle rules still leave only string theory?](DIRECTIONS.md#d27) 🌱 Ours | [Q0148 · Can string scattering formulas be altered without breaking multi-particle consistency?](explorations/open-problems/areas/amplitudes.md#q0148) |
-| [D29 · Can a hidden state of rest hide by jittering at the network's own spacing?](DIRECTIONS.md#d29) 🌱 Ours | [Q0027 · Do lattice models of quantum spacetime recover Einstein's full symmetry?](explorations/open-problems/areas/quantum-gravity.md#q0027) |
 | [D30 · Is there a simple push-and-watch test that no clockwork machine can pass?](DIRECTIONS.md#d30) 🌱 Ours | Not linked to one yet |
 | [D31 · Does noise break up a bound state on a typical random spacetime?](DIRECTIONS.md#d31) 🌱 Ours | Not linked to one yet |
 | [D33 · Put a time budget on shear measurements](DIRECTIONS.md#d33) 🌱 Ours | Not linked to one yet |
@@ -249,9 +248,9 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D258 · Can a clock network distinguish a spherical pulse from motion of its supports?](DIRECTIONS.md#d258) 🌱 Ours | Not linked to one yet |
 | [D261 · Does lacking a common clock lock observers' records?](DIRECTIONS.md#d261) 🌱 Ours | Not linked to one yet |
 | [D262 · What does a perfect message-only test cost two readable records?](DIRECTIONS.md#d262) 🌱 Ours | Not linked to one yet |
-| [D264 · How hot can matter get before relativity must fail on a lattice?](DIRECTIONS.md#d264) 🌱 Ours | Not linked to one yet |
 | [D265 · Can satellite maps of Earth's gravity limit dark energy that hides everywhere else?](DIRECTIONS.md#d265) 🌱 Ours | Not linked to one yet |
 | [D268 · Does gravity force everything to share one top speed?](DIRECTIONS.md#d268) 🌱 Ours | Not linked to one yet |
+| [D269 · Can space made of finite bits have one top speed without tuning?](DIRECTIONS.md#d269) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

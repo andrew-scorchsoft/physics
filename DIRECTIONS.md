@@ -60,7 +60,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | 21 | [D16 · What does a strongly driven charged star turn into when smooth solutions run out?](#d16) | Idea | As the edge field is slowly turned up past the last smooth solution, does a hidden black hole form, or does curvature keep growing in plain view? |
 | 21 | [D17 · Can matter on a discrete spacetime cope when the field that gives it mass changes?](#d17) | Done | If spacetime is a random web of points, is there a rule for how a field moves on it, using only the order of cause and effect, that stays stable when the particle's mass changes from place to place or over time? |
 | 21 | [D21 · How badly must non-quantum gravity break relativity to drag space around a planet?](#d21) | Done | A classical gravity that treats all observers alike and leaves pairs of matter states some coherence can't produce frame dragging. If it has a slightly preferred state of rest instead, how large must that preference be to give the frame dragging we see, and how much of it leaks into ordinary matter? |
-| 21 | [D29 · Can a hidden state of rest hide by jittering at the network's own spacing?](#d29) | Active | Networks with finite links pick out a hidden state of rest. That should give different particles slightly different top speeds, far more than experiments allow. If the hidden frame changes at random from one link to the next, does the mismatch shrink, or does it stay? |
+| 21 | [D29 · Can a hidden state of rest hide by jittering at the network's own spacing?](#d29) | Done | Networks with finite links pick out a hidden state of rest. That should give different particles slightly different top speeds, far more than experiments allow. If the hidden frame changes at random from one link to the next, does the mismatch shrink, or does it stay? |
 | 20 | [D08 · Get direction from entanglement alone](#d08) | Idea | Can a quantum state supply the directional information that G01 needs, without assuming any geometry? |
 | 20 | [D09 · A laboratory test for the entangled fluid](#d09) | Idea | Could a cold-atom or optical experiment run the v12 energy test? |
 | 20 | [D14 · Can heavy electron-like particles hide a singularity when the edge field fades fast?](#d14) | Idea | In a box-like universe with a strong electric field at its edge, do particles with spin one half need a minimum total weight, as well as enough charge, when the edge field fades quickly with distance? This is the case where the published match with 'gravity is the weakest force' was found. |
@@ -227,9 +227,10 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D261 · Does lacking a common clock lock observers' records?](#d261) | Next | Two laboratories record the same event in time slots, each with its own unknown clock origin. Does their real recording medium produce near-uniform independent shifts of the labels, and what is the smallest shared time or phase reference that lets messages expose a hidden influence at gap G while each record keeps error at most δ? |
 | Not yet | [D262 · What does a perfect message-only test cost two readable records?](#d262) | Idea | With two holders who can read their own labels and messages only, what is the smallest worst-case address error for a perfect test between two flat packets that differ by a balanced sign on M slots? |
 | Not yet | [D263 · Which routes from matter's own dynamics to gravity survive a first hard test?](#d263) | Done | Of the published and home-made ideas in which matter, its quantum state or the vacuum makes the field that sets the rate of time, which can give attraction, light bending and Einstein's frame dragging at once without putting them in by hand? |
-| Not yet | [D264 · How hot can matter get before relativity must fail on a lattice?](#d264) | Active | For a lattice with a given number of states per site and a given strength of interaction, what is the highest temperature at which matter can still behave as a relativistic fluid? |
+| Not yet | [D264 · How hot can matter get before relativity must fail on a lattice?](#d264) | Done | For a lattice with a given number of states per site and a given strength of interaction, what is the highest temperature at which matter can still behave as a relativistic fluid? |
 | Not yet | [D265 · Can satellite maps of Earth's gravity limit dark energy that hides everywhere else?](#d265) | Idea | In dark-energy theories whose extra force is screened in the Solar System, how tightly do Earth's gravity harmonics, measured at several heights, limit the couplings that leave a body's uneven shape unscreened? |
 | Not yet | [D268 · Does gravity force everything to share one top speed?](#d268) | Active | Couple two kinds of matter with slightly different top speeds to a field that enforces gravity's shared rule for energy and momentum, exactly or nearly. At long distances, must their speeds become equal, and how fast? |
+| Not yet | [D269 · Can space made of finite bits have one top speed without tuning?](#d269) | Active | Take a lattice model with finitely many states per site, equal steps in space and imaginary time, and a positive one-step operator. Is it an ordinary quantum system with short-range forces in which every kind of particle shares one top speed at long distances, with nothing tuned? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -709,13 +710,14 @@ A classical gravity that treats all observers alike and leaves pairs of matter s
 <a id="d29"></a>
 ### D29 · Can a hidden state of rest hide by jittering at the network's own spacing?
 
-**21 out of 35 · Active**
+**21 out of 35 · Done**
 
 Networks with finite links pick out a hidden state of rest. That should give different particles slightly different top speeds, far more than experiments allow. If the hidden frame changes at random from one link to the next, does the mismatch shrink, or does it stay?
 
 - **Why it matters:** Many discrete models of spacetime hope that such effects average away. We showed that averaging over large regions makes it worse, but the most natural case, jitter at the smallest scale, isn't covered. A clear 'no' would tell model builders to stop relying on it. A 'yes' would reopen a whole class of models.
 - **First step:** Put two kinds of particle that interact on a lattice whose rest frame is random at each point, and compute the difference in their top speeds to first order. Compare with the uniform-frame value and vary only the jitter length.
 - **What would kill it:** At this scale the frame can't be told apart from an ordinary random medium with a known answer, or the result depends entirely on how the lattice is drawn.
+- **How it ended:** It stays. In a solvable one-loop model, frames that jitter at the network's own spacing cut the mismatch by less than a factor of two, where at least 10^13 is needed. The one-loop model has no referee.
 - **Grows from:** [R98](RESULTS.md#r98), [R99](RESULTS.md#r99)
 - **What we saw:** explorations/blurry-network/README.md, 'What next', item 1, and R98's weak point: the proof covers only regions much bigger than the cut-off. The README calls jitter at the network's own spacing 'the natural blurry network' and says it isn't settled.
 - **Closest published work:** arXiv gr-qc/0403053 (abstract only) finds that a hidden frame leaks at the per cent level unless the theory is finely tuned. arXiv 1106.1417 (abstract) argues that some discrete models may escape, and 1106.6346 (parts read) replies. None takes a frame that varies at random from point to point. Searched: 27 December 2026, a light search. The web and arXiv for random or fluctuating preferred frames, foam averaging and top-speed differences. No calculation of this case found.
@@ -3310,13 +3312,14 @@ Of the published and home-made ideas in which matter, its quantum state or the v
 <a id="d264"></a>
 ### D264 · How hot can matter get before relativity must fail on a lattice?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 For a lattice with a given number of states per site and a given strength of interaction, what is the highest temperature at which matter can still behave as a relativistic fluid?
 
 - **Why it matters:** Exact relativity is impossible with finitely many states per site, but the failure is unseen at low energy. A proved ceiling would tell people simulating field theories on qubits how many states they need, and give proposals for a finite-state universe something to be tested against.
 - **First step:** A relativistic fluid at rest has momentum fluctuations of temperature squared times entropy density. Bound both sides for a finite-range lattice model, starting with free fermions in one dimension.
 - **What would kill it:** The ceiling is just the temperature at which the lattice spacing is resolved, with no use for the number of states, or someone has already proved one.
+- **How it ended:** For the simplest matter the limit is just the lattice spacing. The number of states per site can lower it, by an elementary bound that is far from tight. Hot matter limits grain size nearly 10^11 times less well than cosmic rays do.
 - **Grows from:** [D260](DIRECTIONS.md#d260), [R655](RESULTS.md#r655)
 - **What we saw:** The blind proof showed that the algebra fails by at least the size of the energy itself once every state counts, though it can hold at low energy. Something must give in between.
 - **Closest published work:** Shao and Sopenko 2611.05329 need infinitely many states per site for exact symmetry. We found no temperature limit there. Searched: 29 December 2026. T-BLIND.md's search on lattice relativity. No separate search for a temperature ceiling yet, so start with one.
@@ -3351,6 +3354,21 @@ Couple two kinds of matter with slightly different top speeds to a field that en
 - **What we saw:** Andrew Ward, 29 December 2026 (paraphrase). Asked whether anything else in the repo lined up with the open question from D263. The blurry-network and finite-states results turned out to be two halves of it.
 - **Closest published work:** Collins and others, gr-qc/0403053, show how loops carry a preferred frame to low energies. Without gravity's rule, blurry-network's prior-work page found no theorem or model for matter with finite states. Searched: 29 December 2026. Repository search only at the time of the claim. The round begins with two literature searches.
 - **Working notes:** [explorations/one-speed/START.md](explorations/one-speed/START.md)
+
+<a id="d269"></a>
+### D269 · Can space made of finite bits have one top speed without tuning?
+
+**Not scored yet · Active**
+
+Take a lattice model with finitely many states per site, equal steps in space and imaginary time, and a positive one-step operator. Is it an ordinary quantum system with short-range forces in which every kind of particle shares one top speed at long distances, with nothing tuned?
+
+- **Why it matters:** A widely used argument says a smallest length with a preferred frame clashes with experiment unless the theory is tuned or supersymmetric. A plain counterexample would tell people building discrete spacetime which models escape it, and a failure would close the gap.
+- **First step:** Search replies to Polchinski 1106.6346. Then test in small coupled models how fast the terms of the Hamiltonian fall with distance, and whether the speeds agree.
+- **What would kill it:** The Hamiltonian isn't short-range once species interact, equal steps count as tuning in any fair sense, or it's already in print.
+- **Grows from:** [D29](DIRECTIONS.md#d29), [D268](DIRECTIONS.md#d268), [R655](RESULTS.md#r655)
+- **What we saw:** Polchinski says an equal-step lattice can't be unitary, yet Luscher built a positive one-step operator for Wilson's lattice in 1977.
+- **Closest published work:** Gambini, Rastgoo and Pullin 1106.1417 use equal-step lattices. Polchinski 1106.6346 replies that they don't describe a unitary Lorentzian theory. Searched: 29 December 2026. J-JITTER.md's search, which wasn't aimed at this. A dedicated search starts with the round.
+- **Working notes:** [explorations/one-speed/EQUAL-STEPS.md](explorations/one-speed/EQUAL-STEPS.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

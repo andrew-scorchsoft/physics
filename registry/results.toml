@@ -838,7 +838,7 @@ status = "proved"
 checked = "again"
 claim = "At one loop, averaging a preferred-frame cut-off over regions with different frames multiplies the split in particles' top speeds by 1 + (4/3) times the average of sinh squared of the frames' rapidity. That's never below 1, so averaging can't hide the frame."
 why = "The leak is a traceless tensor, and boosting it can only make its time part bigger. A referee rebuilt it, and a separate simulation agrees."
-weak = "It holds to first order, for regions much bigger than the cut-off and much smaller than the particle's wavelength. Frames that vary at the cut-off scale aren't covered. The maths is just a boosted tensor."
+weak = "It holds to first order, for regions much bigger than the cut-off and much smaller than the particle's wavelength. Frames that vary at the cut-off scale aren't covered. The maths is just a boosted tensor. Each region runs on its own clock. If all share one clock and only the cut-off tilts, averaging lowers the split instead, though never to zero (D29, no referee)."
 
 [[result]]
 id = "R99"

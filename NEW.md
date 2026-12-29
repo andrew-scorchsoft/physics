@@ -928,7 +928,7 @@ The strongest case comes first. None of these is ready yet.
 - **Closest earlier work:** Collins et al. (arXiv:gr-qc/0403053) worked out the leak from a hidden frame. Corichi and Sudarsky (arXiv:gr-qc/0503078) suggested that superposing moving states could avoid the limits.
 - **What we add:** The exact factor by which averaging multiplies the leak, which is never below one. It holds at the simplest loop level, for regions much bigger than the cut-off and much smaller than the particle's wavelength. The most natural case, frames that vary at the network's own spacing, isn't covered.
 - **What we searched:** 26 December 2026: web and arXiv searches by the author, an agent searching for earlier work, and the referee. Our notes say the factor is simple and may be known.
-- **Weak point:** It holds to first order, for regions much bigger than the cut-off and much smaller than the particle's wavelength. Frames that vary at the cut-off scale aren't covered. The maths is just a boosted tensor.
+- **Weak point:** It holds to first order, for regions much bigger than the cut-off and much smaller than the particle's wavelength. Frames that vary at the cut-off scale aren't covered. The maths is just a boosted tensor. Each region runs on its own clock. If all share one clock and only the cut-off tilts, averaging lowers the split instead, though never to zero (D29, no referee).
 - **Paper:** The maths is one boosted tensor, and the natural case is still open.
 - **The full record:** [R98](RESULTS.md#r98)
 

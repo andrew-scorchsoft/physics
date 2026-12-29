@@ -546,7 +546,7 @@ outcome = "Dropped on 27 December 2026 by a separate scorer. It mostly repairs o
 [[direction]]
 id = "D29"
 title = "Can a hidden state of rest hide by jittering at the network's own spacing?"
-status = "active"
+status = "done"
 importance = 3
 tractable = 2
 checkable = 3
@@ -566,6 +566,8 @@ was = "T04-106"   # its number on the retired list
 helps = [
   { id = "Q0027", how = "tool", why = "Lattice models of spacetime with a preferred time need to know whether it leaks into matter. This gives a test calculation, not an answer for those models." },
 ]
+outcome = "It stays. In a solvable one-loop model, frames that jitter at the network's own spacing cut the mismatch by less than a factor of two, where at least 10^13 is needed. The one-loop model has no referee."
+verdict = "Dead as a hiding place. The search turned up a different question, D269: whether equal steps in space and imaginary time protect relativity in a finite quantum system."
 
 [[direction]]
 id = "D30"
@@ -4163,7 +4165,7 @@ verdict = "No breakthrough. The two theorems are small and sound. What's left is
 [[direction]]
 id = "D264"
 title = "How hot can matter get before relativity must fail on a lattice?"
-status = "active"
+status = "done"
 question = "For a lattice with a given number of states per site and a given strength of interaction, what is the highest temperature at which matter can still behave as a relativistic fluid?"
 why = "Exact relativity is impossible with finitely many states per site, but the failure is unseen at low energy. A proved ceiling would tell people simulating field theories on qubits how many states they need, and give proposals for a finite-state universe something to be tested against."
 first = "A relativistic fluid at rest has momentum fluctuations of temperature squared times entropy density. Bound both sides for a finite-range lattice model, starting with free fermions in one dimension."
@@ -4173,6 +4175,8 @@ spark = "The blind proof showed that the algebra fails by at least the size of t
 closest = "Shao and Sopenko 2611.05329 need infinitely many states per site for exact symmetry. We found no temperature limit there."
 searched = "29 December 2026. T-BLIND.md's search on lattice relativity. No separate search for a temperature ceiling yet, so start with one."
 notes = "explorations/one-stuff/T-BLIND.md"
+outcome = "For the simplest matter the limit is just the lattice spacing. The number of states per site can lower it, by an elementary bound that is far from tight. Hot matter limits grain size nearly 10^11 times less well than cosmic rays do."
+verdict = "Known in substance. A remark for people simulating hot matter on qubits, not a paper. It says where a grainy model stops imitating relativity, not that relativity fails in nature."
 
 [[direction]]
 id = "D265"
@@ -4201,3 +4205,17 @@ spark = "Andrew Ward, 29 December 2026 (paraphrase). Asked whether anything else
 closest = "Collins and others, gr-qc/0403053, show how loops carry a preferred frame to low energies. Without gravity's rule, blurry-network's prior-work page found no theorem or model for matter with finite states."
 searched = "29 December 2026. Repository search only at the time of the claim. The round begins with two literature searches."
 notes = "explorations/one-speed/START.md"
+
+[[direction]]
+id = "D269"
+title = "Can space made of finite bits have one top speed without tuning?"
+status = "active"
+question = "Take a lattice model with finitely many states per site, equal steps in space and imaginary time, and a positive one-step operator. Is it an ordinary quantum system with short-range forces in which every kind of particle shares one top speed at long distances, with nothing tuned?"
+why = "A widely used argument says a smallest length with a preferred frame clashes with experiment unless the theory is tuned or supersymmetric. A plain counterexample would tell people building discrete spacetime which models escape it, and a failure would close the gap."
+first = "Search replies to Polchinski 1106.6346. Then test in small coupled models how fast the terms of the Hamiltonian fall with distance, and whether the speeds agree."
+kill = "The Hamiltonian isn't short-range once species interact, equal steps count as tuning in any fair sense, or it's already in print."
+from = ["D29","D268","R655"]
+spark = "Polchinski says an equal-step lattice can't be unitary, yet Luscher built a positive one-step operator for Wilson's lattice in 1977."
+closest = "Gambini, Rastgoo and Pullin 1106.1417 use equal-step lattices. Polchinski 1106.6346 replies that they don't describe a unitary Lorentzian theory."
+searched = "29 December 2026. J-JITTER.md's search, which wasn't aimed at this. A dedicated search starts with the round."
+notes = "explorations/one-speed/EQUAL-STEPS.md"

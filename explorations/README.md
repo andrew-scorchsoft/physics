@@ -4,7 +4,7 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 
 | Folder | What it's about | Status |
 | --- | --- | --- |
-| [one-speed](one-speed) | Does gravity force everything to share one top speed? | D268, with D29 and D264. [Active](one-speed/START.md) |
+| [one-speed](one-speed) | Does gravity force everything to share one top speed? | D268, D269, with D29 and D264. [Active](one-speed/EQUAL-STEPS.md) |
 | [one-stuff](one-stuff) | Can matter and the field that slows clocks come from one stuff? | D260, D263. [No mechanism found](one-stuff/README.md). Two small results: a [floor on gravitational waves](one-stuff/WAVE-DRAG.md) set by frame dragging, and [no exact relativity](one-stuff/FINITE-STATES.md) with finitely many states per site |
 | [same-mass-clocks](same-mass-clocks) | Can matter's inner motion make the field that slows clocks around it? | D259. No. At fixed energy the inner frequencies drop out, and a medium that settles around matter [drags frames backwards](same-mass-clocks/README.md) |
 | [finite-ads](finite-ads) | What finite boundary measurements can tell us about stress, geometry and extra dimensions | [Two working papers and the limits of the comparison](finite-ads/README.md) |
