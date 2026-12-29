@@ -116,4 +116,4 @@ M^2(1-F_*)=Q_g(\widehat v_M)+O(M^{-2})
 $$
 Together with the prescribed construction and $F_*\ge F$, this proves both estimates.
 
-**What remains open here.** The bound does not decide whether adjustment helps at all for sufficiently large finite ladders, or whether the gap can reach order $M^{-4}$. Budgets shrinking towards the parity floor lie outside this uniform estimate.
+[Exact eventual equality of the two optimal scores](EQUALITY.md)
