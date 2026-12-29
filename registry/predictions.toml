@@ -570,6 +570,22 @@ from = ["R507","R508"]
 where = "explorations/causal-classicality/FREEZE.md. Synthetic devices and matched controls only."
 fails_if = "Any specified equality, ordering, normalisation or positivity check fails on any path, edge, sign, twist or control at the frozen tolerance."
 rivals = "Standard finite quantum mechanics. The test checks formulas and implementations, with no prediction selecting an interpretation."
-status = "ready"
+status = "passed"
+tested_on = "2026-12-29"
+tested_by = "OpenAI Codex, separate P39 implementer using only the freeze"
+outcome = "Frozen at 9fcbddd6. All 67 cases passed, 600 edges and 1662 port scores, maximum residual 4.34e-15. See TESTS.md. No experimental data."
 date = "2026-12-29"
 by = "OpenAI Codex, D220 and D221 lead before simulation"
+
+[[prediction]]
+id = "P40"
+title = "Can an arbitrary qubit readout beat the five-path rotating analyser?"
+expect = "Try to falsify the conjecture that none of the 24 optimised channels exceeds (2+2√2 cos(π/5))/5 in mean visibility by more than 1e-7."
+because = "D221. The rotating analyser is optimal in one family. Extending this to every late readout is unproved."
+from = ["R508","P39"]
+where = "explorations/causal-classicality/CHALLENGE.md. Two waste dimensions and 800 polar iterations per start."
+fails_if = "Any valid mean exceeds the benchmark by more than 1e-7. Isometry, method, score or upper-bound failures above 1e-9 must be reported separately."
+rivals = "An unrestricted optimiser could use noncoplanar axes or different phases. This is a synthetic calculation."
+status = "ready"
+date = "2026-12-29"
+by = "OpenAI Codex, D221 lead before any optimisation runs"
