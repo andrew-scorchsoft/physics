@@ -1,0 +1,52 @@
+ITEM 1. M=6, shifts on every run, average error 0.1 per row. Frozen: 0.360 +- 0.002
+  reduction check, M=2: PPT without any reduction 0.360000, reduced 0.360000
+  z=+++---: PPT primal 0.360000, repaired dual 0.3600000; joint quantum (no PPT) 0.9021
+     LOCC swap protocol: G=0.360000, errors mean [0.1 0.1], worst 0.100000, completeness 3.3e-16
+  z=+-+-+-: PPT primal 0.360000, repaired dual 0.3600000; joint quantum (no PPT) 0.9021
+     LOCC swap protocol: G=0.360000, errors mean [0.1 0.1], worst 0.100000, completeness 3.3e-16
+
+ITEM 2. M=6, shifts on calibration runs only, worst-case error 0.1. Frozen: at least 0.55; fails below 0.5
+  remainder: largest off-diagonal 7.7e-17, smallest diagonal -0.0000, largest on equal labels 1.8e-15
+  completeness on all 216 dimensions 2.2e-15; probabilities sum to 1 on all 216 configurations within 2.2e-15
+  G=0.551283 (requested 0.551283); worst error over configurations 0.100000, on equal labels 0.028011, mean 0.068575
+  the same instrument with shifts on influence runs too: G=0.064657
+
+ITEM 3. M=6, shifts on every run, mean error 0.05 per row (named address law averaged over x). Frozen: G <= D_rec+0.19
+   k kind    D_rec    bound  D(joint)|  messages separable PPT dual | best-bound PPT-bound | full-space check: completeness, G, errors
+   0 frozen 0.5113   0.7013   0.9032 |   0.5211   0.5822   0.5855 | -0.1191 -0.1158 | 2e-15 7e-16 0.0500 0.0500 | 19+2+12+6s
+   1 frozen 0.7214   0.9114   0.9703 |   0.7433   0.7811   0.7841 | -0.1303 -0.1274 | 2e-13 8e-16 0.0500 0.0500 | 21+1+14+3s
+   2 frozen 0.3586   0.5486   0.9315 |   0.3621   0.4194   0.4445 | -0.1293 -0.1041 | 2e-15 3e-16 0.0428 0.0500 | 10+1+21+5s
+   3 frozen 0.5656   0.7556   0.9853 |   0.6426   0.6164   0.6507 | -0.1130 -0.1049 | 2e-15 3e-16 0.0500 0.0455 | 7+1+22+4s
+   4 frozen 0.1630   0.3530   0.9008 |   0.2339   0.2756   0.2767 | -0.0774 -0.0763 | 2e-15 1e-16 0.0500 0.0500 | 19+2+16+3s
+   5 frozen 0.5621   0.7521   0.8848 |   0.5651   0.6051   0.6085 | -0.1469 -0.1436 | 2e-15 6e-16 0.0500 0.0500 | 21+4+15+5s
+   6 frozen 0.6253   0.8153   0.9241 |   0.6398   0.6862   0.6955 | -0.1292 -0.1198 | 2e-15 4e-16 0.0500 0.0500 | 21+1+8+2s
+   7 frozen 0.5252   0.7152   0.9291 |   0.5272   0.6132   0.6152 | -0.1020 -0.1000 | 2e-15 9e-16 0.0500 0.0500 | 20+1+16+3s
+   8 frozen 0.3503   0.5403   0.9041 |   0.4128   0.4121   0.4407 | -0.1275 -0.0995 | 2e-15 1e-16 0.0500 0.0458 | 8+1+11+5s
+   9 frozen 0.4376   0.6276   0.9040 |   0.4733   0.5040   0.5104 | -0.1236 -0.1172 | 2e-15 3e-16 0.0500 0.0500 | 18+1+24+8s
+  10 extra  0.0000   0.1900   0.6731 |   0.0913   0.1229   0.1285 | -0.0671 -0.0615 | 5e-10 4e-17 0.0500 0.0500 | 14+1+19+4s
+  11 extra  0.0000   0.1900   0.6675 |   0.1224   0.1411   0.1488 | -0.0489 -0.0412 | 3e-15 6e-17 0.0500 0.0500 | 22+4+25+6s
+  12 extra  0.0000   0.1900   0.9546 |   0.1190   0.1491   0.1580 | -0.0409 -0.0320 | 9e-14 6e-17 0.0500 0.0500 | 22+2+26+5s
+  13 extra  0.0000   0.1900   0.5482 |   0.1050   0.0691   0.1328 | -0.0850 -0.0572 | 2e-15 2e-16 0.0377 0.0500 | 7+1+9+5s
+  14 extra  0.0000   0.1900   1.0000 |   0.1871   0.1478   0.1900 | -0.0029 +0.0000 | 2e-15 8e-17 0.0500 0.0407 | 8+1+16+2s
+  15 flat   0.0000   0.1900   1.0000 |   0.1888   0.1033   0.1900 | -0.0012 +0.0000 | 2e-15 1e-17 0.0366 0.0500 | 5+1+18+1s
+
+ITEM 4. M=4, cyclic neighbour overlap 0.2, second neighbours v2. Untouched row's best reading error (v2=0) 0.02098. Frozen: G <= 4d(1-d)
+  sign   d     v2    bound  | messages  PPT     PPT dual | dual-bound
+  ++--  0.03  0.00  0.1164 | 0.05752 0.07511 0.07511 | -0.04129
+  ++--  0.05  0.00  0.1900 | 0.13571 0.15145 0.15145 | -0.03855
+  ++--  0.10  0.00  0.3600 | 0.30827 0.32913 0.32913 | -0.03087
+  ++--  0.20  0.00  0.6400 | 0.60164 0.62315 0.62315 | -0.01685
+  +-+-  0.05  0.00  0.1900 | 0.17941 0.18330 0.18330 | -0.00670
+  +-+-  0.10  0.00  0.3600 | 0.34367 0.35787 0.35787 | -0.00213
+  ++--  0.05  0.04  0.1900 | 0.15157 0.15468 0.15468 | -0.03532
+  ++--  0.10  0.04  0.3600 | 0.31424 0.33111 0.33111 | -0.02889
+
+UNFROZEN EXTRA (not part of P58). 'Ask before erasing', every branch from its Kraus operators
+   M    y    | shifts on calibration only: G, 4d(1-d) at worst d | shifts on every run: G as written, G with best guess rule | errors: equal, worst, average | 4d(1-d) at average d
+   4 0.1111 | 0.2000 0.1900 | 0.0625 0.0625 | 0.0111 0.0500 0.0278 | 0.1080
+   4 0.5000 | 0.6667 0.5556 | 0.2083 0.2083 | 0.1667 0.1667 0.1250 | 0.4375
+   6 0.1000 | 0.1818 0.1175 | 0.0314 0.0314 | 0.0091 0.0303 0.0167 | 0.0656
+   6 0.3702 | 0.5403 0.3600 | 0.0934 0.0934 | 0.1000 0.1000 0.0617 | 0.2315
+   6 1.0000 | 1.0000 1.0000 | 0.1728 0.1728 | 0.5000 0.5000 0.1667 | 0.5556
+
+seed 20261229; wall time 183 s on 4 processes

@@ -503,6 +503,8 @@ Red outline: failed. Dashed outline: superseded.
 | [R621](RESULTS.md#r621) At weak noise L=1/√ε a fixed amplitude cannot typically return in full signed bins between a sufficiently late fixed time and A L log L for any 0<A<1/(2c), c the G13 coefficient. | None | [D256](DIRECTIONS.md#d256) |
 | [R624](RESULTS.md#r624) The pooled signed values of every bin and the full signed values of each cloud in each window determine whether the signed K fit rises. | None | [D256](DIRECTIONS.md#d256) |
 | [R630](RESULTS.md#r630) At fixed radii a, 2a and 4a, the quiet-subtracted log count combination with weights 1, −3, 2 averaged over reversed leading histories of zero gate mean is 3 Var(Q)/(16a²) through second weak order. Holding physical circumference instead of Einstein radius triples it. | None | [D258](DIRECTIONS.md#d258) |
+| [R645](RESULTS.md#r645) Let a sender act on a signal whose address two separate rows record, and shift each row by its own secret uniform amount on every run. Any comparison by local operations and messages finds a gap of at most D_rec + 4δ(1−δ), where D_rec is the difference left once the address is recorded and δ is each row's audit error. It holds for any number of addresses and is matched for a balanced sign on an even flat packet. | None | [D261](DIRECTIONS.md#d261), [D262](DIRECTIONS.md#d262) |
+| [R646](RESULTS.md#r646) With readable labels and two original records, messages alone reach gap G = Mδ for δ ≤ 4/(M(M+2)), where δ is the worst error over independent latch settings. They reach G = 1 at an error of order M^(-1/2), about 0.77/√M for two holders. | None | [D261](DIRECTIONS.md#d261), [D262](DIRECTIONS.md#d262) |
 
 ## The thread running through it
 

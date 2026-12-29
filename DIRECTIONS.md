@@ -29,7 +29,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D221 · What is the exact one-qubit limit for five possible phase comparisons?](#d221)
 - [D222 · How many events does the 50-event Weyl test actually need?](#d222)
 - [D224 · Can realistic calibration certify how fast records hide a fringe?](#d224)
-- [D240 · Can the transport hardware enforce an asymmetric choice of controls?](#d240)
+- [D261 · Does lacking a common clock lock observers' records?](#d261)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -203,7 +203,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D237 · Does a record of energy that nobody can erase force gravity?](#d237) | Done | Suppose energy in any region can always be read from outside, no operation inside can erase or fake that record, all forms of energy can be converted into each other, and observers who slice history differently must agree. Is the low-energy response of geometry then Einstein's, up to G and the cosmological constant? |
 | Not yet | [D238 · How much does one fixed reverse comparison cost?](#d238) | Done | For the F16 binomial orbit what is the least all-input one-letter error allowing one fixed preparation and one fixed right operation to sustain constant mean reverse probability? |
 | Not yet | [D239 · Can a local controller build the long branches it can exploit?](#d239) | Idea | Can bounded local memory selecting the next roles from earlier pilot records achieve the uniform-start F13 threshold in C log N epochs? |
-| Not yet | [D240 · Can the transport hardware enforce an asymmetric choice of controls?](#d240) | Next | Can one coupled local dynamics carry the record payload and modular probe and supply a reproducible reverse comparison while physically excluding the reusable mirror and phase controls at the same deadline? |
+| Not yet | [D240 · Can the transport hardware enforce an asymmetric choice of controls?](#d240) | Parked | Can one coupled local dynamics carry the record payload and modular probe and supply a reproducible reverse comparison while physically excluding the reusable mirror and phase controls at the same deadline? |
 | Not yet | [D241 · Does entanglement through gravity prove as much if matter and field aren't separate systems?](#d241) | Done | With gravity's constraints imposed, so that a mass can't be separated from its field, does it still follow that a classical mediator can't entangle two masses? Is the correction small compared with the entangling phase, or as large as the phase? |
 | Not yet | [D242 · Does exact agreement on a network always stop signals?](#d242) | Done | If the points of a finite-range network can be advanced in any order with exactly the same result, up to relabelling, must every signal stop within a few cells? Does that still hold for pure gravity, where no site owns its own clock? |
 | Not yet | [D243 · Does empty space shine in a published classical gravity with a preferred frame?](#d243) | Done | In the preferred-frame theory of equation (C1) of 2605.05375, how fast does empty flat space make light and electron pairs, for every allowed coupling? Does any choice stay dark, and is its average law still acceptable? |
@@ -217,11 +217,13 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D251 · Can one short unsigned aperture test exclude the planar rival?](#d251) | Idea | Can two gates within twenty travel units using the same nonnegative spatial mask force weight above one in the D247 normalisation at 0.01 errors and delay? |
 | Not yet | [D252 · Can an initial layer explain the apparent onset in the signed tube?](#d252) | Done | What survives from the G13 point response for Kaneko's initial data, signed medians and changing aperture? |
 | Not yet | [D253 · How much does a nearly perfect fixed comparison cost?](#d253) | Idea | For the refined F16 binomial orbit, what is the minimum all-input error when a single fixed preparation and right operation must give probability at least 1−M^(-γ) at every cut for fixed γ>0? |
-| Not yet | [D254 · When does leakage from a recorder restore a dark packet?](#d254) | Idea | What is the sharp guaranteed downstream hit at a fixed contact deadline when the same coupling must leave usable records and a bounded part of their controller transcript reaches the decoder? |
+| Not yet | [D254 · When does leakage from a recorder restore a dark packet?](#d254) | Done | What is the sharp guaranteed downstream hit at a fixed contact deadline when the same coupling must leave usable records and a bounded part of their controller transcript reaches the decoder? |
 | Not yet | [D255 · Can a finite release excite a resolved, extended bound line before it dephases?](#d255) | Idea | For a stratified radial body with a measured interface thickness, internal actuator stress, damping and drift, bound the scalar energy beyond a specified radius one coherence time after a finite release with no incoming population. |
 | Not yet | [D256 · How late must Kaneko’s signed tube recover at a fixed noise level?](#d256) | Idea | Find a matching upper time for the D252 return bound and predict the distribution of the first sustained local rise under the finite signed measurement. |
 | Not yet | [D257 · Can field oscillations made by matter explain the phase counts of distant clocks?](#d257) | Done | At fixed exterior mass, can a time-dependent field yield universal additive redshift over several radii, with the same free fall and light transfer? |
 | Not yet | [D258 · Can a clock network distinguish a spherical pulse from motion of its supports?](#d258) | Idea | Do calibrated proper accelerations and finite two-way optical links at three radii identify the second-order count residual of G45 without assuming scalar calibration or exact station keeping? |
+| Not yet | [D261 · Does lacking a common clock lock observers' records?](#d261) | Next | Two laboratories record the same event in time slots, each with its own unknown clock origin. Does their real recording medium produce near-uniform independent shifts of the labels, and what is the smallest shared time or phase reference that lets messages expose a hidden influence at gap G while each record keeps error at most δ? |
+| Not yet | [D262 · What does a perfect message-only test cost two readable records?](#d262) | Idea | With two holders who can read their own labels and messages only, what is the smallest worst-case address error for a perfect test between two flat packets that differ by a balanced sign on M slots? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -2926,14 +2928,14 @@ Can bounded local memory selecting the next roles from earlier pilot records ach
 <a id="d240"></a>
 ### D240 · Can the transport hardware enforce an asymmetric choice of controls?
 
-**Not scored yet · Next**
+**Not scored yet · Parked**
 
 Can one coupled local dynamics carry the record payload and modular probe and supply a reproducible reverse comparison while physically excluding the reusable mirror and phase controls at the same deadline?
 
 - **Why it matters:** Transporting two reference operations already gives an inclusion countertest. Local record taps and short phase programs can expose a supposedly hidden excitation even when the verifier cannot reverse the interaction.
 - **First step:** Begin with a supplied spin walk. Specify the actual preparation, sealed outputs and conserved charges, then derive the reachable controls before testing the two transport residuals. Include an unknown phase on the joint input.
 - **What would kill it:** Both single-operation calibrations and the joint comparison can be implemented at the verification budget, or the only visible history lies in a spectator degree of freedom.
-- **How it ended:** R608–611. A sharp contact law and a shared autonomous processor exclude this explanation for calibrated direct writes and the specified source. A single forward translation per shot also suffices with the two reusable transports.
+- **How it ended:** R608–611, then R645–653. With two receiving contacts, a hidden influence sits only in the signal and both rows together. One probe contact reads it at an address cost that falls as 1.17/M.
 - **Grows from:** [R572](RESULTS.md#r572), [R575](RESULTS.md#r575), [R576](RESULTS.md#r576)
 - **What we saw:** F16 needs no physical inversion if two linear transport controls exist. The all-cut Walsh blind subspace fails against richer tied local phases.
 - **Closest published work:** Forward correlator protocols and toric phase designs supply ingredients, without pricing this common transport and sealed reader. Searched: 29 December 2026. SEARCH and FINAL-SEARCH in records-and-access, with F15 and F14 interface comparisons. No general physical implication found.
@@ -3147,13 +3149,14 @@ For the refined F16 binomial orbit, what is the minimum all-input error when a s
 <a id="d254"></a>
 ### D254 · When does leakage from a recorder restore a dark packet?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 What is the sharp guaranteed downstream hit at a fixed contact deadline when the same coupling must leave usable records and a bounded part of their controller transcript reaches the decoder?
 
 - **Why it matters:** A hidden phase programme can defeat all calibrated dark effects, while a fully disclosed programme can let a collective detector undo the operation.
 - **First step:** Use an even flat bank, direct occupation contacts and a binary noisy side channel of measured trace-distance leakage. Calibrate named, quiet and packet inputs with the same spectator and require two separately readable acquisitions.
 - **What would kill it:** A general instrument trade-off already fixes the full value, or the best countertest needs neither the records nor the hidden phases and reaches the same deadline.
+- **How it ended:** R645–649. For a classical leak the value is a known one-shot coherence quantity, with closed forms for noisy, parity and flagged leaks. Two real writes share the phase key between the two rows by themselves.
 - **Grows from:** [D240](DIRECTIONS.md#d240), [R608](RESULTS.md#r608), [R609](RESULTS.md#r609)
 - **What we saw:** A private mask gives an exactly invertible hit curve, but the very clock that delivers the answer could disclose the mask. A marginal return test does not detect this.
 - **Closest published work:** Bagan et al. 1708.03968 Theorem 2 covers path and phase discrimination. It does not include the apparatus contact budget or partial leakage to this adversarial effect. Searched: 29 December 2026. Physical-observer PRIOR, CONTACT and PHYSICAL-REVIEW include coherent recovery, reference return, multipath marking and quantum speed limits. No solution for this joint score located.
@@ -3219,6 +3222,36 @@ Do calibrated proper accelerations and finite two-way optical links at three rad
 - **What we saw:** An inverse-square pattern of support displacements spoofs the three-clock difference. Holding physical circumference changes the predicted coefficient by a factor of three.
 - **Closest published work:** Coll and Pozo on emission coordinates, G45 section 4 and the D257 support counterexample. This asks about prescribed spherical exterior dynamics and finite trajectory data. Searched: 29 December 2026. D257 SEARCH and FINAL-SEARCH on positioning, station keeping, scalar radiation, accelerometry and clock transfer. No matching identifiability theorem located.
 - **Working notes:** [explorations/oscillating-phase/REFEREE.md](explorations/oscillating-phase/REFEREE.md)
+
+<a id="d261"></a>
+### D261 · Does lacking a common clock lock observers' records?
+
+**Not scored yet · Next**
+
+Two laboratories record the same event in time slots, each with its own unknown clock origin. Does their real recording medium produce near-uniform independent shifts of the labels, and what is the smallest shared time or phase reference that lets messages expose a hidden influence at gap G while each record keeps error at most δ?
+
+- **Why it matters:** Secret shifts are the only protection we found that works for any number of alternatives. An unknown clock origin has the same form, so the missing resource might be a shared clock and not a rule about access.
+- **First step:** Start with F20's walk and an unknown start time on each row. Compute the actual shift law. Then replace uniform shifts in the theorem by that law and find how the bound weakens as the two clocks become partly synchronised.
+- **What would kill it:** Drift too small to hide the slot at the deadline, or any reference good enough to verify the records already unlocks the test, so that no regime has both.
+- **Grows from:** [R645](RESULTS.md#r645), [R646](RESULTS.md#r646), [D240](DIRECTIONS.md#d240), [D234](DIRECTIONS.md#d234)
+- **What we saw:** The proof needs a label whose origin its keeper doesn't know. That is how a clock without a shared zero behaves. We had put the shifts in by hand.
+- **Closest published work:** Bartlett, Rudolph and Spekkens, quant-ph/0610030, on reference frames as resources. D234 asks what a shared phase reference costs for a clock test. Neither gives this record trade-off, as far as we found. Searched: 29 December 2026. PRIOR.md and FINAL-SEARCH.md cover the record trade-off. The link to clock origins needs its own search before any work.
+- **Working notes:** [explorations/shared-past/README.md](explorations/shared-past/README.md)
+
+<a id="d262"></a>
+### D262 · What does a perfect message-only test cost two readable records?
+
+**Not scored yet · Idea**
+
+With two holders who can read their own labels and messages only, what is the smallest worst-case address error for a perfect test between two flat packets that differ by a balanced sign on M slots?
+
+- **Why it matters:** Our protocol costs order one over the square root of M, while separable measurements reach order 1/M. If ours is the best, messages are weaker than separable measurements by an amount that grows with M.
+- **First step:** Try three or more rounds of block comparison with a residual test inside each block. In parallel, look for a bound that uses the order of messages and not only separability.
+- **What would kill it:** A message protocol at order 1/M, or a proof that the square root is best.
+- **Grows from:** [R646](RESULTS.md#r646), [R645](RESULTS.md#r645)
+- **What we saw:** Asking which block you are in costs the packet nothing, and we didn't expect that. The two damages balance at a block size near the square root of M.
+- **Closest published work:** Lim, Hhan and Kwon, 2308.16032, and Das and others, 2610.10143, treat tests that must return the whole state. Searched: 29 December 2026. FINAL-SEARCH.md on local non-destructive discrimination and nonlocal parity tests. No answer found.
+- **Working notes:** [explorations/shared-past/MESSAGES.md](explorations/shared-past/MESSAGES.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

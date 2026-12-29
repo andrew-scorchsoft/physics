@@ -5629,3 +5629,80 @@ status = "numerical"
 claim = "A 0.75 mJ acoustic pluck of the specified 10 kg sphere gives a 25 kHz fractional link amplitude of 1.97 × 10⁻⁴⁷ at 0.2 and 0.4 m for relative scalar strength 10⁻⁶. The direct exponential mean alone is −2.92 × 10⁻⁹⁴."
 why = "Retard the trace including pressure and moving boundary, then integrate the two clock rates over full periods. Independent high-precision check in DEVICE."
 weak = "Linear acoustic input and prescribed clock response. Unknown nonlinear source shifts and detector motion preclude interpreting the direct term as the total preparation effect."
+
+[[result]]
+id = "R645"
+exploration = "explorations/shared-past/THEOREM.md"
+status = "proved"
+checked = "read"
+claim = "Let a sender act on a signal whose address two separate rows record, and shift each row by its own secret uniform amount on every run. Any comparison by local operations and messages finds a gap of at most D_rec + 4δ(1−δ), where D_rec is the difference left once the address is recorded and δ is each row's audit error. It holds for any number of addresses and is matched for a balanced sign on an even flat packet."
+why = "Compare each branch with its correctly labelled part. Independent shifts make wrong readings on the two rows line up only by chance, so two applications of Cauchy–Schwarz remove the number of addresses. A hostile referee found no error and separate PPT bounds agree at four and six addresses."
+weak = "The keepers cannot read their own shifted records. Labels, shifts, seal time and the absence of shared entanglement are supplied. The two-address case is a corollary of known trade-offs. It gives no causal order."
+
+[[result]]
+id = "R646"
+exploration = "explorations/shared-past/MESSAGES.md"
+status = "proved"
+checked = "author"
+claim = "With readable labels and two original records, messages alone reach gap G = Mδ for δ ≤ 4/(M(M+2)), where δ is the worst error over independent latch settings. They reach G = 1 at an error of order M^(-1/2), about 0.77/√M for two holders."
+why = "Compare random pairs or blocks first, tilt the odds without damage, and erase only after both holders agree. Exact simulation of every branch to eight slots. The separate P58 tester rebuilt the first protocol."
+weak = "Labels are chosen without knowing the public coins, and influence runs are not shifted. In the second protocol the non-testing records are copies. The proofs have had no separate referee."
+
+[[result]]
+id = "R647"
+exploration = "explorations/shared-past/TRADEOFF-BLIND.md"
+status = "proved"
+checked = "again"
+claim = "At two addresses, n original records and messages only, the largest gap at audit error δ is the concave envelope of (2√(δ(1−δ)))ⁿ. That is 4δ(1−δ) for two records and 2.598δ up to δ = 1/4 for three."
+why = "Each record contributes one conjugate-reading factor and independent labels make the branch weights factorise. The P57 tester proved it separately by a label average."
+weak = "The two-path product has published relatives in Vaseghi and in Mordarski and Akhalwaya. It covers shared randomness but not entanglement."
+
+[[result]]
+id = "R648"
+exploration = "explorations/shared-past/DEVICE.md"
+status = "proved"
+checked = "again"
+claim = "F20's write contact makes the influence a joint property. A group holding the signal but missing a set of rows sees a gap equal to the product of the missing rows' overlaps. One contact with a probe reads the whole gap at action ½ arcsin G, which is the least possible for a probe that starts independent, and it attains R413's address cost."
+why = "The rows factorise given the slot. A speed bound on the probe gives the floor. Exact simulation of the Hamiltonian and a separate build by the P57 tester."
+weak = "The probe couples to a many-body projector and its price is an operator norm. The address cost is not new: it relabels R413."
+
+[[result]]
+id = "R649"
+exploration = "explorations/shared-past/LEAKAGE.md"
+status = "proved"
+checked = "author"
+claim = "With leaked phase keys, the best miss in F20's hidden packet game is a one-shot coherence quantity of Regula and others for each value of the leak. For independent signs copied with flip rate p it is e+(1−e)(cos²α+(1−2p)²sin²α). Trace distance to an independent leak only bounds the effect: equal distances give gains of 0.0001 and 0.49."
+why = "Write the calibrated miss as a capped-diagonal optimisation and evaluate it for noisy, parity and flagged leaks. Two shares that are each independent of the key change the value only when joined."
+weak = "The functional is known. Quantum leaks, unequal contact limits and clock leaks have no closed form here."
+
+[[result]]
+id = "R650"
+exploration = "explorations/shared-past/ORDER.md"
+status = "proved"
+checked = "again"
+claim = "Pooling two receivers can raise the visible influence by at most the distance of their joint state from a product, summed over the two settings. Hiding one full bit from every n−1 of n holders needs at least one bit of correlation. Two machines with the same routing can show opposite one-way signalling for sign settings, depending on where one unheld record sits."
+why = "Triangle inequality, an entropy identity and parity shares that attain it. Finite Hamiltonian models with two or four slots, recomputed by a referee."
+weak = "The pooling bounds are elementary. Both machines carry influence both ways, so this is a difference in detection and not in causal order. The definite order of events is an input."
+
+[[result]]
+id = "R651"
+exploration = "explorations/shared-past/STABILITY.md"
+status = "proved"
+checked = "author"
+claim = "With public labels and a transcript that hides the address, the message-only gap is at most D_rec + 4δ for flat packets, but no bound linear in δ holds for uneven ones. A packet with half its weight on one slot and N light slots gives a ratio near 0.4√N."
+why = "Bound the common wrong readings of the two rows by amplitude ratios. An explicit message protocol gives the counterexample."
+weak = "Hiding the address must include all shared secret randomness. No separate referee."
+
+[[result]]
+id = "R652"
+exploration = "explorations/shared-past/MESSAGES.md"
+status = "false"
+claim = "Two independent original records, audited in the worst case over latch settings, limit every message-only test to 4δ(1−δ) at any number of slots."
+why = "This was part 6 of P57. An explicit protocol reaches 0.200 at four slots and δ = 0.05, against 0.19, when influence runs are not shifted."
+
+[[result]]
+id = "R653"
+exploration = "explorations/shared-past/README.md"
+status = "false"
+claim = "Observers who can read independent, lasting and checkable records of an event must fail to find, or must agree about, every influence that existed by the same deadline."
+why = "Every incomplete group sees nothing and agrees, while the signal and all rows together carry the full influence. Messages find it at a record cost that vanishes as the number of alternatives grows."

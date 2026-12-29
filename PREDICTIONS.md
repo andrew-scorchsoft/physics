@@ -55,6 +55,8 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P54](#p54) | Can the analytic-volume layer equation predict the finite turn in RMS without fits? | ✅ Came true | R155, R626 |
 | [P55](#p55) | Does the variation on an outgoing light link predict a three-clock count difference? | ✅ Came true | R629, R636 |
 | [P56](#p56) | Does changing the support triple the weak three-clock coefficient? | ✅ Came true | R630 |
+| [P57](#p57) | How much does finding a hidden influence cost the records, with and without a quantum link? | ✅ Came true | R608 |
+| [P58](#p58) | Do secret shifts on every run stop message-only comparisons from finding a hidden influence, however many alternatives there are? | ✅ Came true | R645, R646 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P37](#p37) | One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave | ❌ Wrong | R513 |
@@ -96,6 +98,7 @@ These need two or more of our results together, so neither gives them alone.
 - [P52](#p52): Does element RMS turn before the last window for a prescribed layer?
 - [P54](#p54): Can the analytic-volume layer equation predict the finite turn in RMS without fits?
 - [P55](#p55): Does the variation on an outgoing light link predict a three-clock count difference?
+- [P58](#p58): Do secret shifts on every run stop message-only comparisons from finding a hidden influence, however many alternatives there are?
 
 ## What the labels mean
 
@@ -807,3 +810,29 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** Resolved discrepancies over 1% of the even scale for either sign, combination or link predictor. Refinement and independent checks as frozen.
 - **Who else would predict it:** Neglecting scattering drops the odd part. Fixed Einstein radius alone omits the physical support factor.
 - **What happened (2026-12-29):** Pushed at 04d2adea before testing. Both pulse parities, both support rules and link predictions passed after fixing an interpolation error. Failed refinement and finite-amplitude sign reversal retained in explorations/oscillating-phase/REPLAY.md. Synthetic only.
+
+<a id="p57"></a>
+### P57 · How much does finding a hidden influence cost the records, with and without a quantum link?
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** A joint quantum test reads the influence fully and spoils only 9.52% of named addresses at 12 slots. With messages only and two original latches at two slots, error 0.05 allows a gap of at most 0.19, against 0.436 for a joint test. Rebuilt records hide the difference.
+- **Why:** A joint test only has to disturb the two packet states out of M. Messages must disturb each original record separately, so the amplitudes multiply.
+- **Follows from:** [R608](RESULTS.md#r608)
+- **Where to look:** explorations/shared-past/FREEZE.md. Synthetic finite Hamiltonian model, six parts.
+- **We'd be wrong if:** Any number in parts 1 to 5 misses the stated tolerance, or an optimiser beats a stated optimum by more than 0.001. Part 6 fails if any message-only protocol beats 0.19 at four slots.
+- **Who else would predict it:** The two-path law with no dependence on the number of slots gives 0.5. The view that messages do as well as a quantum link gives 0.436.
+- **What happened (2026-12-29):** Pushed at 59098c46 before testing. By the frozen rule it passes: parts 1 to 5 and the 3% perturbation gave every number. Part 5b's clock model was written in DEVICE.md, which the freeze cites but the tester was told not to open, so the tester found it only after trying other readings. Part 6, a conjecture scored separately, is FALSE: with shifts confined to calibration runs an explicit message protocol reaches 0.200 at four slots, past the 0.192 line. See TESTS.md and MESSAGES.md. Synthetic only.
+
+<a id="p58"></a>
+### P58 · Do secret shifts on every run stop message-only comparisons from finding a hidden influence, however many alternatives there are?
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** With six slots and mean record error 0.1, separable tests reach a gap of 0.360 and no more when each row is secretly shifted on every run. If shifts are applied only on calibration runs, a separable test reaches at least 0.55. For arbitrary influences the gap stays below the recorded part plus 4δ(1−δ).
+- **Why:** Independent shifts leave each branch of a message protocol with no usable address, so wrong readings on the two rows must coincide by chance.
+- **Follows from:** [R645](RESULTS.md#r645), [R646](RESULTS.md#r646)
+- **Where to look:** explorations/shared-past/FREEZE2.md. Synthetic, four items.
+- **We'd be wrong if:** The six-slot optimum differs from 0.360 by more than 0.002, the calibration-only value falls below 0.5, or any instrument beats the general bound by 0.001.
+- **Who else would predict it:** Protection could weaken with the number of slots, as it does when shifts are confined to calibration runs. A joint quantum test reaches about 0.87.
+- **What happened (2026-12-29):** Pushed at 5487a429 before testing. All four items pass. The six-slot optimum is 0.360000 from both sides. The calibration-only instrument gives 0.551283, just above the frozen 0.55, and its formula had already fixed that value. Ten of ten uneven pairs stay at least 0.076 below the bound. Imperfect rows obey it too. The joint rival at error 0.1 is 0.902, not the 0.87 written here. See TESTS2.md. Synthetic only.
