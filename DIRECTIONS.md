@@ -29,7 +29,6 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D221 · What is the exact one-qubit limit for five possible phase comparisons?](#d221)
 - [D222 · How many events does the 50-event Weyl test actually need?](#d222)
 - [D224 · Can realistic calibration certify how fast records hide a fringe?](#d224)
-- [D261 · Does lacking a common clock lock observers' records?](#d261)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -224,8 +223,10 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D258 · Can a clock network distinguish a spherical pulse from motion of its supports?](#d258) | Idea | Do calibrated proper accelerations and finite two-way optical links at three radii identify the second-order count residual of G45 without assuming scalar calibration or exact station keeping? |
 | Not yet | [D259 · At fixed total energy, does a body's inner motion change the passage of time around it?](#d259) | Done | Can the dynamics that binds matter generate a persistent equilibrium field that sets the rate of other clocks, and does any prediction then depend on the internal frequencies once total rest energy, centre and shape are fixed? |
 | Not yet | [D260 · Do lattice models with emergent gravitons drag frames Einstein's way?](#d260) | Idea | In a local lattice model whose low-energy waves are gravitons, let the matter be the model's own excitations. Does a pair of spinning lumps show Einstein's frame dragging, a true 1/r pull and one speed of light, without any of these being put in? |
-| Not yet | [D261 · Does lacking a common clock lock observers' records?](#d261) | Next | Two laboratories record the same event in time slots, each with its own unknown clock origin. Does their real recording medium produce near-uniform independent shifts of the labels, and what is the smallest shared time or phase reference that lets messages expose a hidden influence at gap G while each record keeps error at most δ? |
-| Not yet | [D262 · What does a perfect message-only test cost two readable records?](#d262) | Idea | With two holders who can read their own labels and messages only, what is the smallest worst-case address error for a perfect test between two flat packets that differ by a balanced sign on M slots? |
+| Not yet | [D261 · Does lacking a common clock lock observers' records?](#d261) | Done | Two laboratories record the same event in time slots, each with its own unknown clock origin. Does their real recording medium produce near-uniform independent shifts of the labels, and what is the smallest shared time or phase reference that lets messages expose a hidden influence at gap G while each record keeps error at most δ? |
+| Not yet | [D262 · What does a perfect message-only test cost two readable records?](#d262) | Done | With two holders who can read their own labels and messages only, what is the smallest worst-case address error for a perfect test between two flat packets that differ by a balanced sign on M slots? |
+| Not yet | [D266 · If the signal's own clock is uncertain too, does the lock on hidden influences come back?](#d266) | Idea | Two record keepers can each date an event to within a known window, but the holder of the signal knows its own time slot only to within a window as well. Can local operations and messages still find a balanced hidden sign, and at what record error? |
+| Not yet | [D267 · Does a charged black hole look like uniform acceleration to the waves that mix light and gravity?](#d267) | Idea | Outside a charged, non-spinning hole, light and gravity mix. For the true mixed waves, is the slow noise along the sphere set by the pull of the horizon alone, as it is for each field on its own outside an uncharged hole? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -3259,13 +3260,14 @@ In a local lattice model whose low-energy waves are gravitons, let the matter be
 <a id="d261"></a>
 ### D261 · Does lacking a common clock lock observers' records?
 
-**Not scored yet · Next**
+**Not scored yet · Done**
 
 Two laboratories record the same event in time slots, each with its own unknown clock origin. Does their real recording medium produce near-uniform independent shifts of the labels, and what is the smallest shared time or phase reference that lets messages expose a hidden influence at gap G while each record keeps error at most δ?
 
 - **Why it matters:** Secret shifts are the only protection we found that works for any number of alternatives. An unknown clock origin has the same form, so the missing resource might be a shared clock and not a rule about access.
 - **First step:** Start with F20's walk and an unknown start time on each row. Compute the actual shift law. Then replace uniform shifts in the theorem by that law and find how the bound weakens as the two clocks become partly synchronised.
 - **What would kill it:** Drift too small to hide the slot at the deadline, or any reference good enough to verify the records already unlocks the test, so that no regime has both.
+- **How it ended:** Not for ordinary laboratory clocks: the offset stays the same between runs, so a few runs give it away. If both keepers can date the event to a fraction f of the packet, messages find any balanced influence with certainty at mean record error of at most about 2.34(f+1/M), R667. P61 passed. A phase reference with R levels costs at least 1/R, R669.
 - **Grows from:** [R645](RESULTS.md#r645), [R646](RESULTS.md#r646), [D240](DIRECTIONS.md#d240), [D234](DIRECTIONS.md#d234)
 - **What we saw:** The proof needs a label whose origin its keeper doesn't know. That is how a clock without a shared zero behaves. We had put the shifts in by hand.
 - **Closest published work:** Bartlett, Rudolph and Spekkens, quant-ph/0610030, on reference frames as resources. D234 asks what a shared phase reference costs for a clock test. Neither gives this record trade-off, as far as we found. Searched: 29 December 2026. PRIOR.md and FINAL-SEARCH.md cover the record trade-off. The link to clock origins needs its own search before any work.
@@ -3274,17 +3276,48 @@ Two laboratories record the same event in time slots, each with its own unknown 
 <a id="d262"></a>
 ### D262 · What does a perfect message-only test cost two readable records?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 With two holders who can read their own labels and messages only, what is the smallest worst-case address error for a perfect test between two flat packets that differ by a balanced sign on M slots?
 
 - **Why it matters:** Our protocol costs order one over the square root of M, while separable measurements reach order 1/M. If ours is the best, messages are weaker than separable measurements by an amount that grows with M.
 - **First step:** Try three or more rounds of block comparison with a residual test inside each block. In parallel, look for a bound that uses the order of messages and not only separability.
 - **What would kill it:** A message protocol at order 1/M, or a proof that the square root is best.
+- **How it ended:** For any number of rounds the error is at least of order M to the power -2/3, R666, so messages can't reach the 1/M of separable measurements. The best protocol gives 0.71/√M, R670. A hunt for anything better found nothing.
 - **Grows from:** [R646](RESULTS.md#r646), [R645](RESULTS.md#r645)
 - **What we saw:** Asking which block you are in costs the packet nothing, and we didn't expect that. The two damages balance at a block size near the square root of M.
 - **Closest published work:** Lim, Hhan and Kwon, 2308.16032, and Das and others, 2610.10143, treat tests that must return the whole state. Searched: 29 December 2026. FINAL-SEARCH.md on local non-destructive discrimination and nonlocal parity tests. No answer found.
 - **Working notes:** [explorations/shared-past/MESSAGES.md](explorations/shared-past/MESSAGES.md)
+
+<a id="d266"></a>
+### D266 · If the signal's own clock is uncertain too, does the lock on hidden influences come back?
+
+**Not scored yet · Idea**
+
+Two record keepers can each date an event to within a known window, but the holder of the signal knows its own time slot only to within a window as well. Can local operations and messages still find a balanced hidden sign, and at what record error?
+
+- **Why it matters:** Our result that dating an event exposes what influenced it needs the signal's holder to know its slot exactly. Nobody has such a clock. If the result survives, a shared datable past does limit what can stay hidden. If it fails, finding hidden causes needs one perfect clock somewhere, and that would be the real missing resource.
+- **First step:** Shift the signal's label by an unknown amount inside a window in the model of DATED.md, with the sign fixed in the event's own frame. Solve small cases for the best separable test, then look for a protocol in which the three compare offsets first.
+- **What would kill it:** The offset of the signal can be read from the keepers' rows at no cost, which makes the change trivial, or any uncertainty at all gives back the full lock by a one-line argument.
+- **Grows from:** [R667](RESULTS.md#r667), [R645](RESULTS.md#r645), [D261](DIRECTIONS.md#d261)
+- **What we saw:** The tester of P61 noticed that the announced blocks stop being balanced as soon as the signal's clock is uncertain. All the proof's certainty rests on that one clock.
+- **Closest published work:** Bartlett, Rudolph and Spekkens, quant-ph/0610030, say in section VII that partly correlated reference frames have been scarcely addressed. We found no treatment of this three-party case. Searched: 29 December 2026. SEARCH-CLOCKS.md and SEARCH-FINAL.md cover shared and partly shared frames. This exact question has had no search of its own.
+- **Working notes:** [explorations/shared-past/round2/DATED.md](explorations/shared-past/round2/DATED.md)
+
+<a id="d267"></a>
+### D267 · Does a charged black hole look like uniform acceleration to the waves that mix light and gravity?
+
+**Not scored yet · Idea**
+
+Outside a charged, non-spinning hole, light and gravity mix. For the true mixed waves, is the slow noise along the sphere set by the pull of the horizon alone, as it is for each field on its own outside an uncharged hole?
+
+- **Why it matters:** For test light the match with uniform acceleration fails outside a charged hole, because the field's own energy also pulls. The mixed waves decide whether that is real or a sign of using the wrong variables. People working on horizons and decoherence would learn whether the match belongs to vacuum or to horizons.
+- **First step:** Take the decoupled equations for perturbations of a charged hole, find their static solutions that are regular far away, and repeat the sum over modes of WHY-HORIZON.md at the horizon.
+- **What would kill it:** The static mixed modes don't map to the hyperbolic problem, or the noise depends on how the charge and mass of the test body are chosen.
+- **Grows from:** [R668](RESULTS.md#r668)
+- **What we saw:** The law we found for test fields uses only the horizon's share of the pull. The referee pointed out that real light near a charged hole isn't a test field.
+- **Closest published work:** Danielson, Satishchandran and Wald, 2205.06279, and Gralla and Wei on horizon decoherence. Teukolsky's 1973 thesis has the uncharged sums. We found no treatment of the mixed modes. Searched: 29 December 2026. SEARCH-HORIZON.md and SEARCH-HORIZON2.md, on uncharged and spinning holes. The charged case needs its own search first.
+- **Working notes:** [explorations/shared-past/round2/WHY-HORIZON.md](explorations/shared-past/round2/WHY-HORIZON.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

@@ -17,7 +17,9 @@ for f in order device leakage tradeoff_blind messages stability holdout holdout2
 
 **Do not repeat.** The joint curve (R413). D254 with zero, full or flagged leaks. Any claim that log₂M ebits are needed. The two-path version of the theorem (Vaseghi; Mordarski and Akhalwaya).
 
-**Continue with** D261 first. A useful start is F20's walk with an unknown start time for each row. Compute the shift law the medium itself produces, then the least reference that restores the message protocol. A partly known shift interpolates between the two rows of the table, and that curve is not known.
+**Round two** answered D261 and D262 as far as we took them. Its scripts are in `round2/`. Most take under a minute; `partial_shifts.py` and `holdout3.py` take about five or six.
+
+**Continue with** D266: give the signal's holder an uncertain clock in [DATED](round2/DATED.md) and look for a protocol or a lock. Read [UNREAD](round2/UNREAD.md) before any claim about earlier work.
 
 **Not opened:** Zenodo 25174983, which cites the closest paper. Read it before any claim of priority.
 
