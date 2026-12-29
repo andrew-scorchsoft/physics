@@ -6,6 +6,8 @@
 
 ## The survivor: a many-branch state can be easy to undo even when two of its branches are hard to interfere
 
+> **Corrected by a fuller reading, 29 December 2026** ([search](SEARCH-BRANCHES.md)). The principle is KNOWN, from work on telling superpositions from mixtures. The paper's Eq. (46) is right and prints the full sum over pairs, which this note left out. What is missing there is a rule tying the error to the number of branches. The step behind Eq. (53) does fail, but the cluster-state example below doesn't show it, because the paper excludes measures that count only depth. Interfering a pair needs about $\sqrt{\epsilon M/2}$ uses of $f$ in our best attempt, not $\epsilon\sqrt M$. This is a remark, not a round.
+
 **In one breath.** A widely cited test says a superposition has split into separate "worlds" if no two of them can feasibly be made to interfere. Round one showed that a joint test can see the phase between two halves of $M$ alternatives while hardly touching any single one. Turn that round: checking pairs can miss an easy test of the whole.
 
 **The question.** If every pair of $M$ branches is hard to interfere, is the whole state then hard to undo, and hard to tell from a plain mixture? If not, what is the right test, and does it still allow branches in ordinary matter?
