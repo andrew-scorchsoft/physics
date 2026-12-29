@@ -2,6 +2,13 @@
 
 D263 · 29 December 2026 · Claude Code agent, route F ("the total beat"). No specialist has checked this.
 
+> **Correction by the lead, after a [referee's report](F-REFEREE.md).** The text below is kept as first written.
+>
+> - The algebra in section 2 is right, but "time stops" is **FALSE** as a reading. For one real scalar, preserving the constraints forces $N\,p\,\partial_if=0$. So wherever time runs, the odd species is simply static or locally uniform on the slice. The theory is incomplete, not frozen.
+> - It doesn't hold for "matter" in general. It fails for two or more scalars, winding scalars and steady rotation.
+> - The jump as $\kappa\to1$ is real only if there is no extra time field. With one, as in khronometric gravity, small mismatches have small effects.
+> - Close to **KNOWN**: [Barbour, Foster and Ó Murchadha](https://arxiv.org/abs/gr-qc/0012089) (eq. 7.12) have the condition, and [Carballo-Rubio, Di Filippo and Liberati](https://arxiv.org/abs/1802.02537) (section 5.1) have the same two branches in a mirror case. **Parked.**
+
 **Question.** Electromagnetism follows from letting each place relabel charge phase on its own. A body's total phase runs at $E/\hbar$. If each place may run its own *time*, what field and what constraint are forced?
 
 **Short answer.** No gravitational dynamics is forced. Local time freedom can be had with no new physics at all. If it is made a real constraint, matter's own algebra asks for momentum, then stress, and so a spatial metric. It also allows one lapse only if all matter shares one speed. That last point is close to known. What we add is how badly a small mismatch fails, and a lattice count. Einstein's equations still need the metric's dynamics put in.
