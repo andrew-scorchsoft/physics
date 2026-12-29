@@ -2,6 +2,8 @@
 
 D216 · 29 December 2026. This is the stronger question raised by the [independent proof](BLIND.md). The obvious way to beat private banks is to use blocks of logarithmic length, each carrying many logical bits. That does save physical cells. We ask what it does to the number of noisy inputs needed at separate outputs. A positive-rate scheme below twice the private leading coefficient would kill the proposed separation. The two closest comparisons are [Lu, He and Tang](https://arxiv.org/pdf/2612.37062) on polynomial degree and [Tanabe](https://borowiecki.dev/pdf/2611.35518) on disjoint decoders. See the search record for differences.
 
+**Scope update.** This is the original small-advice proof. The [prefix argument](SHARING-CHECK.md), [independent check](PREFIX-CHECK.md) and [paper](shared-storage.pdf) now cover arbitrary b with n = k − b growing. There linear storage means O(n).
+
 ## Result
 
 **PROVED within model.** Send $k$ independent fair bits through an arbitrary binary encoder and a single fresh independent binary symmetric or erasure channel on each written cell. Output $i$ has a fixed set $S_i$ of noisy inputs that can influence it. Joint encoding, arbitrary overlap, common logic and any Boolean functions on the sets are allowed. All extra protected information together has at most $2^{o(k)}$ values, chosen before noise. No feedback within the use. Public coins are independent. Let $m$ count distinct noisy cells used and $L=\sum_i|S_i|$ count dependencies. Use fixed supports, or worst-case bounds on each of m and L for independent public designs. Keep p fixed as k grows. Put
@@ -82,4 +84,4 @@ Split off a fraction u of the bits to private banks with $d'=\lceil(\ln k)/A\rce
 
 ## Boundary and use
 
-A hardware designer could measure the union of noisy inputs and the individual support sizes and rule out an asymptotic budget. Retries that depend on data still count their whole possible input sets. A cheap central wire that can reveal an uncharged protected answer, or a shared fault pattern repeated through time, changes the problem. The price at a **specified** positive rate is open. The same is true if a fixed nonzero fraction of the message can be carried by clean advice and one asks for this particular storage trade-off.
+A hardware designer could measure the union of noisy inputs and the individual support sizes and rule out an asymptotic budget. Retries that depend on data still count their whole possible input sets. A cheap central wire that can reveal an uncharged protected answer, or a shared fault pattern repeated through time, changes the problem. The price at a **specified** positive rate is open. The subsequent prefix argument settles the leading trade-off with protected information as well.
