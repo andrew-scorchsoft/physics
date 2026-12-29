@@ -6,6 +6,8 @@ D259 · 29 December 2026 · Claude Code agent, Track D (gravitational theorist).
 
 Conventions: signature $-+++$, $c=1$ unless shown, $g_{00}=-1+2U$, $g_{ij}=(1+2\gamma U)\delta_{ij}$, $U=GM/r$. $\Phi=-U$, $\Psi=-\gamma U$. PPN symbols follow [Will, 1403.7377v1](https://arxiv.org/pdf/1403.7377v1), Box 2.
 
+> **Corrected by the lead, 29 December 2026.** Section 2's statement that no earlier version was found is wrong. The sign argument was published on 16 December 2026, and its PPN edge in 1972: see [PRIOR-SPIN](PRIOR-SPIN.md). "Any interaction strength" and the list of four escapes are FALSE without assumption A4: see [BREAK](BREAK.md). The repaired statement is in [THEOREM](THEOREM.md). The text below is kept as written.
+
 ## 1. The strongest independent completion
 
 [G45](../oscillating-phase/GEOMETRY.md) used one massless scalar $\varphi$ that scales every mass. Light ignores it. The smallest regular repair is to add a **clock direction**: a rest frame $u$, as any material medium has. **Input:** flat space, $u$, a massless $\varphi$, and the universal matter metric

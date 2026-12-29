@@ -653,6 +653,13 @@ None of this says whether a result matters, or whether specialists already know 
 | [R634](#r634) | Two independent fixed-radius evolutions passed P56 for both signs, both support rules and both pulses, including the odd history terms. The limiting even coefficients had ratio three. | 🔢 Numerical | ✍️ Worked out again | [G45](PAPERS.md#g45) |
 | [R635](#r635) | In a flat variable-mass scalar model with matched rapid motion, the averaged force on a slow free body has an extra positive gradient-energy contribution to its effective potential compared with the held clock. A common scalar mass scaling still yields no vacuum light bending. | 🔗 Conditional | 👀 Read only | [notes](explorations/oscillating-phase/GEOMETRY.md) |
 | [R636](#r636) | A 0.75 mJ acoustic pluck of the specified 10 kg sphere gives a 25 kHz fractional link amplitude of 1.97 × 10⁻⁴⁷ at 0.2 and 0.4 m for relative scalar strength 10⁻⁶. The direct exponential mean alone is −2.92 × 10⁻⁹⁴. | 🔢 Numerical | ✍️ Worked out again | [notes](explorations/oscillating-phase/SOURCE.md) |
+| [R637](#r637) | Known. If gravity were an isotropic, stable medium settling into equilibrium around matter that it doesn't contain, then 4γ+4+α₁ ≤ 0. Bodies would attract and clocks would run slow, but frame dragging would be zero or opposite to Einstein's. | ✅ Proved | 👥 Found twice | [notes](explorations/same-mass-clocks/THEOREM.md) |
+| [R638](#r638) | In a reflection-positive medium whose coupled operators are even under the mirror, a body and its mirror image spinning the same way about a common axis have no higher free energy than when they spin opposite ways, at any interaction strength, size or separation. Einstein's gravity has the opposite order. | ✅ Proved | ⚪ No separate check | [notes](explorations/same-mass-clocks/THEOREM.md) |
+| [R639](#r639) | A stable, local, isotropic medium outside matter always gives a small gyroscope near a large body zero or reversed frame dragging, whatever its internal interactions. | ❌ False | ⚪ No separate check | [notes](explorations/same-mass-clocks/BREAK.md) |
+| [R640](#r640) | For one kind of matter, a static charge that depends only on mean energy in every stationary state must be a + bH plus a term that averages to zero in each level. For isolated levels, the same condition says every internal clock of that matter shifts by the one fraction b. | ✅ Proved | ⚪ No separate check | [notes](explorations/same-mass-clocks/CHARGE.md) |
+| [R641](#r641) | In a Lorentz-invariant theory with positive norm, static exchange through a scalar operator has a true 1/r tail exactly when that operator creates a massless one-particle state from the vacuum. | ✅ Proved | ⚪ No separate check | [notes](explorations/same-mass-clocks/POLE.md) |
+| [R642](#r642) | In a flat-space model where scale symmetry supplies the field, four self-bound clouds of equal total energy, with internal frequencies differing by 12%, had the same static charge to one part in 10¹². A control with its own mass scale was 22% lower. | 🔢 Numerical | ⚪ No separate check | [notes](explorations/same-mass-clocks/POLE.md) |
+| [R643](#r643) | For a slow, non-rotating spherical body the static tidal response is its moment of inertia times the average of one over its squared quadrupole frequencies. So some mode that carries the tide has squared frequency at most 3GI/(k₂R⁵). Doubling every inner frequency at fixed mass and density cuts the tidal change in nearby clock rates to a quarter. | ✅ Proved | 👥 Found twice | [notes](explorations/same-mass-clocks/TIDE.md) |
 
 ## Details
 
@@ -7109,3 +7116,72 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Linear acoustic input and prescribed clock response. Unknown nonlinear source shifts and detector motion preclude interpreting the direct term as the total preparation effect.
 - **Source:** [notes](explorations/oscillating-phase/SOURCE.md)
+
+<a id="r637"></a>
+### R637 · ✅ Proved
+
+**Known. If gravity were an isotropic, stable medium settling into equilibrium around matter that it doesn't contain, then 4γ+4+α₁ ≤ 0. Bodies would attract and clocks would run slow, but frame dragging would be zero or opposite to Einstein's.**
+
+- **Why:** The free energy is concave in the source, so the medium answers mass and mass flow with the same sign. Einstein's field answers flow with the other sign because it enforces a constraint. Measured frame dragging is Einstein's.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** The argument was published by Suassuna on 16 December 2026 and the equality by Will and Nordtvedt in 1972. It needs one response for all bodies, isotropy, equilibrium at fixed flow and no large contact term. It doesn't apply if matter is part of the medium.
+- **Source:** [notes](explorations/same-mass-clocks/THEOREM.md)
+
+<a id="r638"></a>
+### R638 · ✅ Proved
+
+**In a reflection-positive medium whose coupled operators are even under the mirror, a body and its mirror image spinning the same way about a common axis have no higher free energy than when they spin opposite ways, at any interaction strength, size or separation. Einstein's gravity has the opposite order.**
+
+- **Why:** Reflection positivity is a Schwarz inequality between a body and its mirror image. Apply it to the same body with its two spin directions.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** Reflection positivity and mirror-even couplings are real restrictions. A curl coupling breaks the second and reverses the sign. The matter flow is held fixed.
+- **Source:** [notes](explorations/same-mass-clocks/THEOREM.md)
+
+<a id="r639"></a>
+### R639 · ❌ False
+
+**A stable, local, isotropic medium outside matter always gives a small gyroscope near a large body zero or reversed frame dragging, whatever its internal interactions.**
+
+- **Why:** Counterexample. A large body flips a scalar inside itself in the true ground state, and a small gyroscope doesn't. On a 48³ lattice the spin energy was −0.69 of the ordinary value for the unlike pair, and +0.55 and +0.88 for like pairs.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Source:** [notes](explorations/same-mass-clocks/BREAK.md)
+
+<a id="r640"></a>
+### R640 · ✅ Proved
+
+**For one kind of matter, a static charge that depends only on mean energy in every stationary state must be a + bH plus a term that averages to zero in each level. For isolated levels, the same condition says every internal clock of that matter shifts by the one fraction b.**
+
+- **Why:** Mixtures force the average to be affine in energy. The rest is a limit of commutators with the Hamiltonian. First-order perturbation theory gives the clock statement.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** Most of the physics is known, and only a short search was made for this exact form. The massless field and the coupling are inputs. No second agent has checked the infinite-dimensional step.
+- **Source:** [notes](explorations/same-mass-clocks/CHARGE.md)
+
+<a id="r641"></a>
+### R641 · ✅ Proved
+
+**In a Lorentz-invariant theory with positive norm, static exchange through a scalar operator has a true 1/r tail exactly when that operator creates a massless one-particle state from the vacuum.**
+
+- **Why:** Write the static potential as a positive sum over masses. Dominated convergence leaves only the weight at zero mass.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** Textbook ingredients, no priority claimed. It says nothing about media with a preferred frame, constraints or finite density.
+- **Source:** [notes](explorations/same-mass-clocks/POLE.md)
+
+<a id="r642"></a>
+### R642 · 🔢 Numerical
+
+**In a flat-space model where scale symmetry supplies the field, four self-bound clouds of equal total energy, with internal frequencies differing by 12%, had the same static charge to one part in 10¹². A control with its own mass scale was 22% lower.**
+
+- **Why:** The charge is the derivative of the body's energy with respect to the distant field. With no other scale that is the total energy.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** Classical clouds in a model that doesn't bend light. Their stability wasn't tested, and they differ in conserved number or coupling.
+- **Source:** [notes](explorations/same-mass-clocks/POLE.md)
+
+<a id="r643"></a>
+### R643 · ✅ Proved
+
+**For a slow, non-rotating spherical body the static tidal response is its moment of inertia times the average of one over its squared quadrupole frequencies. So some mode that carries the tide has squared frequency at most 3GI/(k₂R⁵). Doubling every inner frequency at fixed mass and density cuts the tidal change in nearby clock rates to a quarter.**
+
+- **Why:** The double commutator, or the norm of the tidal displacement, fixes the total strength. A mean of inverse squares is no larger than its largest term.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** The sum rule is Reisenegger's (1994) and the relation to inertia is in Chan and others (2014). Rotation, strong gravity and velocity-dependent forces change it.
+- **Source:** [notes](explorations/same-mass-clocks/TIDE.md)

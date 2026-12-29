@@ -848,3 +848,29 @@ by = "OpenAI Codex lead before the fixed-radius tests"
 tested_on = "2026-12-29"
 tested_by = "OpenAI Codex independent Chebyshev evolution and separate Gauss collocation"
 outcome = "Pushed at 04d2adea before testing. Both pulse parities, both support rules and link predictions passed after fixing an interpolation error. Failed refinement and finite-amplitude sign reversal retained in explorations/oscillating-phase/REPLAY.md. Synthetic only."
+
+[[prediction]]
+id = "P57"
+title = "Must a medium that slows clocks by settling around matter drag frames the wrong way?"
+expect = "Synthetic medium: frame dragging −0.26116 of Einstein's and α₁ = −8.4893 with no fit, clock noise fixed by clock shift, and the reversed spin response positive. Like pairs in new strongly interacting media keep the lower energy when parallel. Real LARES 2 data: if such a medium were all of gravity, the dragging would be zero or negative."
+because = "The free energy of a medium in equilibrium is concave in the source. That gives attraction for mass and the opposite of Einstein's sign for mass flow."
+from = ["R637","R638"]
+where = "explorations/same-mass-clocks/FREEZE.md. An independent lattice code, and the latest published frame-dragging result using LARES 2."
+fails_if = "Harmonic numbers off by over 2%, shift and noise differing by over three standard errors, a non-positive spin response, or any resolved like-pair violation. The mechanism survives the data if the measured dragging is within five sigma of zero or negative."
+rivals = "Einstein's gravity gives +1 because the field enforces a constraint. It ties no noise to the steady shift."
+status = "ready"
+date = "2026-12-29"
+by = "Claude Code, lead, before any holdout"
+
+[[prediction]]
+id = "P58"
+title = "Does a body's tide set a floor on its slowest quadrupole ring?"
+expect = "Published models put the Moon's fundamental quadrupole mode between 918 and 1070 s and Mars's between 2280 and 2730 s. Polytropes give weighted mean squares 2.1420 and 7.826."
+because = "The tidal response is the moment of inertia times the average of one over the squared mode frequency. The sum rule is Reisenegger's (1994)."
+from = ["R643"]
+where = "explorations/same-mass-clocks/FREEZE.md. Published normal-mode calculations and an independent polytrope mode code."
+fails_if = "A published fundamental period outside its range, or a converged polytrope average off by more than 1%."
+rivals = "No rival theory of gravity. This tests ordinary dynamics and whether the bound is tight enough to be useful."
+status = "ready"
+date = "2026-12-29"
+by = "Claude Code, lead, before looking up either period. An earlier agent recalled lunar values near 1 mHz."
