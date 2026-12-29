@@ -1,0 +1,23 @@
+# Fixed-radius geodesic balls and curvature
+
+**Prior-art search, 29 December 2026.** I found no earlier solution giving infinite VC dimension for radius-one balls on a single compact smooth Riemannian manifold with bounded geometry, or a general bound excluding such a metric.
+
+## The precise question
+
+[Do, Bhusal, Merkurjev, Miller & Wojtowytsch, arXiv:2611.13337v2](https://arxiv.org/abs/2611.13337v2), revised 4 December 2026, [§3.5, p. 12, final paragraph before Tool Use](https://arxiv.org/pdf/2611.13337v2#page=12) explicitly ask whether bounds on Riemann or Ricci curvature or a covariant derivative of curvature can control the VC dimension of balls at a fixed finite positive scale.
+
+* [§3.4, Theorem 15](https://arxiv.org/html/2611.13337v2) gives VC dimension d+1 on complete constant-curvature manifolds for radii below one third of injectivity radius.
+* [Theorem 17, p. 11](https://arxiv.org/pdf/2611.13337v2#page=11) gives arbitrarily large unit-ball lower bounds on varying compact surfaces and, in dimension at least three, by varying the conformal factor on a given manifold. Both open and closed balls occur. The infinite lower bound for one metric assumes noncompactness. [Appendix C.1, proof after Corollary 22, p. 40](https://arxiv.org/pdf/2611.13337v2#page=40) places separate examples around a sequence without a convergent subsequence. This leaves accumulation on a compact smooth manifold unresolved.
+
+## Closest constructions and limits
+
+* [Swanepoel, §1, pp. 1–3](https://arxiv.org/pdf/0707.0213) credits Lenz for the unit-distance construction with two orthogonal circles of radius 1/√2 in four dimensions. The equal cross-distances are classical. Independent strict signs require a further construction.
+* [Huang, Jiang, Li & Wu, Theorem 4.1, pp. 10–11](https://arxiv.org/pdf/1804.02530#page=10) encode all subsets via two cross-distance values in finite spaces of doubling dimension at most two. Theorem 4.2 concerns smoothed distances. [Naszódi & Taschuk, Example 4 and §3](https://arxiv.org/pdf/0907.5223) obtain infinite VC dimension for translates of a single convex body in three dimensions. Neither setting supplies a smooth Riemannian metric.
+* [Narayanan & Niyogi, Lemma 9](https://www.mit.edu/~har/ManifoldSample.pdf) allow varying smooth classification boundaries of controlled condition number on a sphere. [Burago & Ivanov, Theorem 1 and p. 2](https://arxiv.org/pdf/1405.6372) prescribe perturbed boundary distances for simple Finsler discs and discuss restrictions on Riemannian realisations.
+* [Tukey’s Depth for Object Data, Proposition 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC10545316/) treats metric halfspaces on spheres and tree space. [Ben-Neria, Kaplan & Zou, Remark 4.9](https://math.huji.ac.il/~omerbn/RGG1.pdf) discuss uniformly definable balls in an o-minimal structure. Neither gives a bound from smooth curvature control alone.
+
+Searches covered both preprint titles, identifier, authors and potential citations from November and December, including work since 4 December. I searched arXiv full text, journals, MathOverflow, Hexagon, alphaXiv and web-indexed GitHub and Zenodo for geodesic or metric balls, bounded geometry, injectivity radius, shattering dimension, unit distances, Fermat metrics, depth, empirical convergence, curvature derivatives and boundary distance perturbations. Citation indexing and repository coverage are incomplete. The question concerns ordinary VC dimension. A counterexample at a prescribed radius would leave separate questions about positive margins and all sufficiently small radii for a single metric.
+
+**Final scope check.** The all-radii construction here also covers every sufficiently small radius with one metric. A second pass on 29 December using that formulation, compact tori, smooth perturbations, flat jets, three-dimensional bounds and fixed scales found no earlier example. The companion paper [2612.33968](https://arxiv.org/abs/2612.33968) was visible through abstract listings. It concerns generalisation under distributional assumptions. Direct arXiv abstract, HTML and PDF access failed in this pass. This is an access gap. A theorem in that paper or a newer revision giving the same geometric counterexample would change our priority assessment. We do not infer any failure of its statistical bounds.
+
+The final [four-dimensional construction](BALLS.md) is also in the [independent solution](BALL-BLIND.md), which adds a three-dimensional slab. They arrived separately at the orthogonal-circle strategy. The all-radii angular extension in BALLS incorporates the blind solver’s observation. See the [four-dimensional check](REVIEW-BALLS.md) and [independent check including the slab](REVIEW-SLAB.md).

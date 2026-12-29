@@ -3606,6 +3606,91 @@ result = "R484"
 why = "A limit on our own rule in N238. The paper states it next to the rule."
 
 [[find]]
+id = "N241"
+title = "Weak vacuum waves in four dimensions can realise every two-layer order"
+size = "useful"
+results = ["R491","R492","R506"]
+use = "People inferring dimension from finite causal orders can test whether their argument relies on flatness. A pattern impossible in one flat chart can occur even without a Ricci source."
+closest = "Nenashev and Baranovskii (2302.12209) give the exact null scaffold. Meyer bounds flat profiles. Schrijver represents two layers in growing dimension. Wave action and first variations are known."
+ours = "We found no earlier example prescribing arbitrary strict signs by a local four-dimensional vacuum profile, with a competitor bound, a single smooth example containing all finite sizes and an explicit shared-loss test."
+search = "full"
+searched = "29 December 2026. SEARCH, CONTINUUM and FINAL-SEARCH under histories-select-geometry. Includes sphere orders, finite supports, null scattering, inverse geometry, wave causality and recent preprints. Index and access gaps remain."
+paper = "worth writing"
+paper_note = "A local representation theorem with a sharp analytic contrast. The worked density is impractical. No specialist review."
+notes = "explorations/histories-select-geometry/VACUUM.md"
+
+[[skip]]
+result = "R493"
+why = "Direct compactness and testing consequences of published chronological extension. Unknown separation constants."
+
+[[skip]]
+result = "R494"
+why = "A useful model-specific benchmark using ordinary local derivative estimation and two-point testing. The price of supplying the clock geometry remains open."
+
+[[skip]]
+result = "R496"
+why = "Synthetic verification of the vacuum construction. No additional discovery claim."
+
+[[find]]
+id = "N246"
+title = "Even a nearly flat metric can give unit balls infinite VC dimension"
+size = "useful"
+results = ["R503","R504"]
+use = "Geometric learning and causal-set researchers deciding whether curvature bounds justify a bound on exact classifications."
+closest = "Do, Bhusal, Merkurjev, Miller and Wojtowytsch 2611.13337v2, Theorem 17 and the open question on p.12. Lenz supplied the orthogonal circles. Binary patterns are known in doubling spaces."
+ours = "We found no earlier example with infinite VC dimension at all sufficiently small fixed radii in one compact smooth metric arbitrarily close to flat, with any finite number of curvature bounds. There is also a three-dimensional construction for curvature and its first derivative."
+search = "full"
+searched = "29 December 2026. BALL-SEARCH and VC-SEARCH in histories-select-geometry. Primary preprint v2, references, adjacent fields, recent preprints, GitHub and Zenodo. Companion abstract only."
+paper = "worth writing"
+paper_note = "The fixed-radius upper-bound question has a direct counterexample. Preserve its margin and dimension qualifications."
+tell = "The authors of 2611.13337v2 ask this question directly. No contact made. Verify the later literature and obtain specialist scrutiny before considering outreach."
+notes = "explorations/histories-select-geometry/BALLS.md"
+
+[[write]]
+title = "Which finite comparisons can occur in an arbitrarily weak vacuum wave?"
+finds = ["N241"]
+why = "A smooth four-dimensional vacuum can have all two-layer orders arbitrarily close to a point with the flat metric jet. An analytic metric has a sharp local polynomial bound."
+needs = "A specialist check of local vacuum interpolation, the infinite construction and the analytic comparison. Keep the statistical example explicitly separate."
+
+[[write]]
+title = "Small curvature does not bound the VC dimension of fixed-radius balls"
+finds = ["N246"]
+why = "A direct response to the open question at the end of Do et al. §3.5, with a three-dimensional version and one compact four-dimensional metric."
+needs = "Check for a subsequent solution including the companion paper. Independently review the curvature norms and vanishing margins before formal publication."
+
+[[find]]
+id = "N245"
+title = "One working recorder can have many quantum neighbourhoods"
+size = "useful"
+results = ["R485", "R486", "R487"]
+use = "Anyone inferring locality from public records can separate what the bit tests show from what depends on trusted controls. One reset on a coherent trial can uncover a link invisible to every ordinary record test."
+closest = "Cotler, Penington and Ranard 1702.06142 have two-local duals. Riedel 1608.05377 supplies spatial sites. Milz et al. 1610.02152 restrict process reconstruction to available operations. Hirche 2023 studies discrimination through a recoverable side channel."
+ours = "We found no earlier example combining one Hamiltonian, independent sources, fixed readers and matched two-body descriptions for every regular graph of a fixed degree. In a related phase model we classify all indistinguishable devices under partial reset access and attain the exact one-reset advantage with two writes."
+search = "full"
+searched = "29 December 2026. START, PRIOR, NETWORK-PRIOR and PRIOR-FINAL in explorations/records-select-locality. Primary texts, follow-ups and indexed code and deposits, with recent indexing gaps and some abstracts only."
+paper = "no"
+paper_note = "The construction is structured and the discrimination uses known methods. First try to certify the reset against coherent disturbances without presupposing the graph."
+notes = "explorations/records-select-locality/ECHO.md"
+
+[[find]]
+id = "N244"
+title = "Influence can be stable even when one site lacks a phase reference"
+size = "small"
+results = ["R505"]
+use = "People measuring quantum influence by the largest commutator can put an absolute error bar on a comparison between subsystem choices, even with arbitrarily many weak couplings."
+closest = "Ormrod et al. 2605.07090 §9 propose a commutator measure. Rouzé and Stilck França 2107.03333 control Lipschitz growth with fixed factors. Ozawa 1211.2712 and Gerhold and Shalit 2406.05864 compress shifts."
+ours = "We found no earlier example of this linear comparison with one uncontrolled phase reference. A propagated second commutator bounds the error of the symmetric average. The other two compression errors enter as a product, so the estimate needs no count of sites."
+search = "full"
+searched = "29 December 2026. PRIOR, PRIOR-FINAL and DENSE-PRIOR in explorations/records-select-locality include the follow-up on the precise bound, recent literature, indexed code and deposits. Some texts required mirrors."
+paper = "maybe"
+paper_note = "First test whether the uniform calibration hypothesis can be obtained operationally or the time dependence shown sharp. A specialist has not checked this proof."
+notes = "explorations/records-select-locality/STABILITY.md"
+
+[[skip]]
+result = "R488"
+why = "The comparison combines known permutation routing, expander decoding and a communication cut. It rules out a proposed inference under an explicit resource model. We claim no improvement in any of those methods."
+
+[[find]]
 id = "N242"
 title = "When linear storage doubles the leading cost of reliable decoding"
 size = "useful"

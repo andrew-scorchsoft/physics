@@ -32,8 +32,11 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P25](#p25) | Using order improves a count from two incomplete archives in two finite simulations | ✅ Came true | R456 |
 | [P26](#p26) | A timed interference test separates two matching passive histories | ✅ Came true | R413, R414 |
 | [P27](#p27) | At two clock durations a hidden gate mimics a smaller cavity until readers replay the matched events | ✅ Came true | R458, R459 |
+| [P28](#p28) | Resetting one archive bit between two copies reveals a hidden pair phase | ✅ Came true | R414, R485 |
 | [P29](#p29) | Shared loss changes the chance that every learner answers correctly | ✅ Came true | R501 |
+| [P30](#p30) | Turning the six emitters changes three two-hit receivers to six hits, and three four-hit receivers to none | ✅ Came true | R491, R492 |
 | [P32](#p32) | Two banks relearn triangular rules after a sensor change | ✅ Came true | R501 |
+| [P33](#p33) | Weak phase links give different contrasts with blank and freely prepared memories | ✅ Came true | R485, R486 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P16](#p16) | DESI should show that old Sloan redshifts hide part of gravity's pull on light in galaxy clusters | 🌫️ No result | A03, P05 |
@@ -56,6 +59,9 @@ These need two or more of our results together, so neither gives them alone.
 - [P24](#p24): An eight-qubit record stays about 90% readable at a hidden moment while a phase test sees the superposition of all its words
 - [P26](#p26): A timed interference test separates two matching passive histories
 - [P27](#p27): At two clock durations a hidden gate mimics a smaller cavity until readers replay the matched events
+- [P30](#p30): Turning the six emitters changes three two-hit receivers to six hits, and three four-hit receivers to none
+- [P28](#p28): Resetting one archive bit between two copies reveals a hidden pair phase
+- [P33](#p33): Weak phase links give different contrasts with blank and freely prepared memories
 
 ## What the labels mean
 
@@ -403,6 +409,45 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** Any half-gap miss or tie, trial budget overrun, or integration check error above 1e-10.
 - **Who else would predict it:** A gate that recognises calibration traffic can defeat the test. No data on physical gravity.
 - **What happened (2026-12-28):** Frozen at 46642736. Passed at both durations. All 24 seeds within budget. Largest contrast error 0.000192 rounded upwards, below the smaller half-gap 0.001276. See calibration/TEST-SHELL.md. Synthetic only.
+
+<a id="p30"></a>
+### P30 · Turning the six emitters changes three two-hit receivers to six hits, and three four-hit receivers to none
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** All 336 training integrals exactly ±1. In the fixed local vacuum wave all 18 withheld rays to opposite-pair receivers have integral −1/3, all 18 to their complements +1/3. The order test triggers on every complete block and at least 1,000 of 1,024 trials. No flat triggers.
+- **Why:** The specified six harmonics cancel in pairs on the rotated sources. Competing paths cannot reverse the signs at this amplitude. Test signals must share the metric. This is a mathematical prediction in a tuned geometry.
+- **Follows from:** [R491](RESULTS.md#r491), [R492](RESULTS.md#r492)
+- **Where to look:** explorations/histories-select-geometry/FREEZE.md. Exact integrals, synthetic Poisson box counts, order-only decoding and graph controls.
+- **We'd be wrong if:** Any wrong integral or sign, missed threshold, flat rejection, partial-block rejection or graph count mismatch in the frozen design.
+- **Who else would predict it:** A different wave with additional angular modes can fit the original comparisons and disagree after rotation. The family was specified independently of test outputs.
+- **What happened (2026-12-29):** Frozen as P28 at f0632d30 before testing. Renumbered after simultaneous claims. All 372 integrals matched exactly. Detection on 1,018 of 1,024 blocks, exactly all complete ones. Zero flat triggers. Only the thin torus returned at eight ticks. See TESTS.md.
+
+<a id="p28"></a>
+### P28 · Resetting one archive bit between two copies reveals a hidden pair phase
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** For the specified two-call circuit X+iY gives the mixed phase ratio. With no reset it gives 1, and dephasing the probed copy gives 0. The full-input witness reaches sin(min(α,π/2)). Matching repetition probabilities without and with feedback are 1/3 and 1/2, or 1/3 and 1 given two passes.
+- **Why:** D211. One shared pointer basis permits invisible phase changes. The reset interrupts the cancellation. The perfect outside witness in R414 supplies the zero-contrast control.
+- **Follows from:** [R414](RESULTS.md#r414), [R485](RESULTS.md#r485)
+- **Where to look:** explorations/records-select-locality/FREEZE.md. All three-vertex sign graphs, three held-out four-bit phase tables and an exact four-port matching experiment.
+- **We'd be wrong if:** Any absolute error above 1e-10 on any circuit check or unequal exact matching fraction.
+- **Who else would predict it:** Ordinary quantum mechanics and elementary conditional probability predict these values. The test checks algebra and physical operations in a finite model.
+- **What happened (2026-12-29):** Frozen at fd75fcf8. All 112 basis tests, 240 reset contexts and 42 receiver tests passed with largest absolute error below 9e-16. Four matching fractions exact. All 42 optimal-distance cases were endpoints, prompting the separate P33 freeze.
+
+<a id="p33"></a>
+### P33 · Weak phase links give different contrasts with blank and freely prepared memories
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** At the six signed angles the full and blank contrasts are sin(min(|θ|,π/2)) and sin(|θ|/2). The reset echo against zero phase gives the latter. Three equally weighted phase roots give perfect discrimination, pairs give √3/2. A conjugated reset removes the effect.
+- **Why:** R485–486. Supplement motivated by P28 testing only the endpoints for the full distance.
+- **Follows from:** [R485](RESULTS.md#r485), [R486](RESULTS.md#r486)
+- **Where to look:** explorations/records-select-locality/SUPPLEMENT.md. Six two-block tables and one three-block table. Deterministic.
+- **We'd be wrong if:** Any absolute error above 1e-10 in the added distance tests.
+- **Who else would predict it:** Standard unitary discrimination predicts the same answers. These are checks of the model only.
+- **What happened (2026-12-29):** Frozen as P29 at 3696ea64 before the supplement, renamed P33 after a branch collision. All 26 distances passed with largest absolute error below 3.34e-16. Integer enumeration independently reproduced P28 endpoint coverage.
 
 <a id="p29"></a>
 ### P29 · Shared loss changes the chance that every learner answers correctly

@@ -503,6 +503,21 @@ None of this says whether a result matters, or whether specialists already know 
 | [R482](#r482) | In flat spacetime of any dimension from three up, matter whose stress has no trace changes a round ball's edge area, at first order, by exactly what its energy calls for when the spacetime volume is held fixed. With a trace, the extra term has the same coefficient in every dimension. | ✅ Proved | ✍️ Worked out again | [G37](PAPERS.md#g37) |
 | [R483](#r483) | In flat four-dimensional spacetime, the average of Gravity 13's quiet massive rule contains a faint extra massless wave. For a field kicked everywhere at once, the error reaches 15% of the signal after 100 units of 1/mass at mass times spacing 0.3, and it keeps growing. Scaling one term by one number cuts that to 0.07%. | 🔢 Numerical |  | [G13](PAPERS.md#g13) |
 | [R484](#r484) | The rule of R469 isn't quiet for a mass that keeps going up and down in time. In two dimensions, with the mass squared switching between 1 and 2 every 6 units of time at one point per unit volume, its mean square reaches several thousand by time 48, where the true wave is about 0.05. | 🔢 Numerical |  | [G13](PAPERS.md#g13) |
+| [R491](#r491) | Every finite two-layer partial order occurs with strict separations in an arbitrarily weak, analytic, local four-dimensional Ricci-flat wave chosen for that order. One smooth local vacuum metric can contain them all. | ✅ Proved | 👀 Read only | [notes](explorations/histories-select-geometry/VACUUM.md) |
+| [R492](#r492) | A 62-event pattern rules out a single causally convex conformal Minkowski chart in at most four dimensions. Specified vacuum alternatives have miss probability at most 62 exp(−ρ p₀ v) for independent event retention at least p₀ and explicit minimum box volume v. | ✅ Proved | 👀 Read only | [notes](explorations/histories-select-geometry/VACUUM.md) |
+| [R493](#r493) | Any fixed smooth globally hyperbolic four-dimensional finite-volume region with nonzero Weyl somewhere can be separated by finite array frequencies from a fixed flat reference diamond, uniformly under bounded measurable reweightings with a positive floor. | 🔗 Conditional | 👀 Read only | [notes](explorations/histories-select-geometry/RECOGNITION.md) |
+| [R494](#r494) | For scalar curvature at a fixed interior event with four calibrated reference clocks, smoothness s>2 and fixed confidence, directed replay costs order e^(−2s/(s−2)) at accuracy e. Passive exposure and uniform replay each cost order e^(−(2s+4)/(s−2)). | ✅ Proved | 👀 Read only | [notes](explorations/histories-select-geometry/CALIBRATION.md) |
+| [R495](#r495) | Equal verification cost determines spatial growth, or identical vacuum and one calibrated conserved stress mode determine gravitational response. | ❌ False |  | [notes](explorations/histories-select-geometry/SELECTION.md) |
+| [R496](#r496) | The P30 order decoder detected 1,018 of 1,024 targeted blocks with a step gate. All 336 prescribed and 36 withheld integrated ray values matched exactly. | 🔢 Numerical |  | [notes](explorations/histories-select-geometry/TESTS.md) |
+| [R503](#r503) | Upper bounds on curvature and any fixed finite list of its derivative norms do not bound the VC dimension of fixed-radius balls in dimension four. One smooth metric on a compact torus arbitrarily close to flat works simultaneously at every radius up to a prescribed cutoff. One complete example on Euclidean space works at every positive radius. | ✅ Proved | 👀 Read only | [notes](explorations/histories-select-geometry/BALLS.md) |
+| [R504](#r504) | In three dimensions even arbitrarily small bounds on curvature and its first covariant derivative permit unbounded unit-ball VC dimension across metrics on a fixed torus, and infinite dimension on one complete noncompact example. | ✅ Proved | 👀 Read only | [notes](explorations/histories-select-geometry/BALL-BLIND.md) |
+| [R506](#r506) | In a smooth four-dimensional vacuum every neighbourhood of one point where every metric derivative agrees with flat space can realise all 2^n past profiles on n spacelike sources for every n. For any fixed analytic strongly causal spacetime in that dimension the local maximal count grows as n^4. | ✅ Proved | 👀 Read only | [notes](explorations/histories-select-geometry/LOCAL.md) |
+| [R485](#r485) | A reversible two-archive copier with arbitrary hidden phases on one archive can have any simple graph of full quantum influence between blocks. Without calibrated writes to that archive every allowed transcript agrees, even with coherent source controls. With trusted bit resets, the remaining ambiguity is exactly a phase on the unresettable bits times individual phases. All but one address suffice and are needed in the worst case. | ✅ Proved | ✍️ Worked out again | [notes](explorations/records-select-locality/ECHO.md) |
+| [R486](#r486) | In the same phase family, the best distinction with one trusted reset and arbitrary calls equals the half diamond distance of the transformed reset from the nearest operation confined to the addressed bit. Two calls and at most three coherent words attain it. | ✅ Proved | 👀 Read only | [notes](explorations/records-select-locality/RESET.md) |
+| [R487](#r487) | For any fixed degree r ≥ 3, one time-independent two-body Hamiltonian admits subsystem descriptions indexed by simple r-regular graphs on the sources. All give the same independently writable and readable copies, time and strength budgets. Their full one-step influence graphs recover the indexing graphs, so non-isomorphic choices remain different under every dynamical symmetry. | ✅ Proved | 👀 Read only | [notes](explorations/records-select-locality/BLIND.md) |
+| [R488](#r488) | In the packet model a constant-degree expander sustains independent bits linear in working memory with a logarithmic hold and arbitrary predetermined permutation comparisons in logarithmic time, even at sufficiently small fixed stochastic fault rate. A fixed-dimensional grid of the same equipped sites needs at least order its side length for some requests. | ✅ Proved | 👀 Read only | [notes](explorations/records-select-locality/NETWORK.md) |
+| [R489](#r489) | Independent enduring records by themselves select a unique quantum neighbourhood, polynomial spatial growth and a time orientation. | ❌ False |  | [notes](explorations/records-select-locality/TIME.md) |
+| [R505](#r505) | For two qubit descriptions sharing the same complete labelled bit readings, suppose every transverse X except at one site is within operator norm η of acting on its site alone in the other description. If one description has a static two-body Hamiltonian with sum of incident norms at most J per site, their normalised commutator influences involving the uncalibrated site differ by at most 16η exp(4J|t|), with no degree or size factor. | ✅ Proved | ✍️ Worked out again | [notes](explorations/records-select-locality/STABILITY.md) |
 | [R497](#r497) | Let k independent fair bits cross a noisy memory with b protected bits, n=k−b growing. Let m count distinct noisy cells and L add the sizes of the fixed sets of cells that can affect each answer. A fixed positive chance of getting every answer right requires L+m ≥ (2−o(1))n ln(n)/A. Here A is −ln p for independent erasures and −ln(2√(p(1−p))) for independent flips below half. | ✅ Proved | ✍️ Worked out again | [F10](PAPERS.md#f10) |
 | [R498](#r498) | With no restriction on noisy space the minimum total dependency count at 90% whole-run success is H/A times [ln H − γ ln ln H + O(1)], where H=(k−b)T grows, A is as in R497 and γ is zero for erasures and one half for flips. | ✅ Proved | 👀 Read only | [notes](explorations/requirements-for-complexity/BLIND.md) |
 | [R499](#r499) | With b=floor(βk), β fixed below one, T polynomial and f=o(kT) allowed errors, the leading minimum per-epoch dependency budget is (1−β)k ln(kT/(f+1))/A. The flip converse also holds when every single bit conditional on all others, side information, target and history stays between p and 1−p. | ✅ Proved | 👀 Read only | [notes](explorations/requirements-for-complexity/BOUND.md) |
@@ -5095,7 +5110,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Different histories differ in an entry of the same cell, so they stay orthogonal and only later changes to old entries can interfere.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** It covers questions put to the records and compares with the watched process. The schedule condition is needed: see R449. Its present wording came from the last reader and only the lead has checked it since.
-- **Used in:** [D199](DIRECTIONS.md#d199)
+- **Used in:** [D199](DIRECTIONS.md#d199), [D211](DIRECTIONS.md#d211)
 - **Source:** [notes](explorations/persistent-histories/THEOREM.md)
 
 <a id="r449"></a>
@@ -5104,6 +5119,7 @@ None of this says whether a result matters, or whether specialists already know 
 **If no written entry is ever seen to change, the unread and the watched histories agree, whatever decides when the entries are written.**
 
 - **Why:** Let a superposed qubit decide whether the entry is written now or one step later. No entry changes and the end record is always the same, but looking in between gives distance 1/2. It survived one repair, where the note that nothing was written went into a shared cell. It survived a second, where each step only noted that it was done. Each such step needs its own cell saying exactly which cells it wrote.
+- **Used in:** [D211](DIRECTIONS.md#d211)
 - **Source:** [notes](explorations/persistent-histories/THEOREM.md)
 
 <a id="r450"></a>
@@ -5114,7 +5130,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Outcomes are orthogonal, so replacing one write by an ideal one lowers the overlap of the two runs by second order in the error, and these losses add. Theorem 3 handles later disturbance. The lead had a weaker linear form. Its referee found and proved this one, and the lead checked the proof and ran separate code.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Needs a separate fragment for each event and knowledge of when it was written. The linear form follows from Strasberg's (39) once fragments are separate. The method follows adaptive channel discrimination.
-- **Used in:** [D199](DIRECTIONS.md#d199)
+- **Used in:** [D199](DIRECTIONS.md#d199), [D211](DIRECTIONS.md#d211)
 - **Source:** [notes](explorations/persistent-histories/THEOREM.md)
 
 <a id="r451"></a>
@@ -5453,6 +5469,154 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** One pair of masses and one period. At four times the density it still grows, but more slowly.
 - **Used in:** [D208](DIRECTIONS.md#d208)
 - **Source:** [G13](PAPERS.md#g13)
+
+<a id="r491"></a>
+### R491 · ✅ Proved
+
+**Every finite two-layer partial order occurs with strict separations in an arbitrarily weak, analytic, local four-dimensional Ricci-flat wave chosen for that order. One smooth local vacuum metric can contain them all.**
+
+- **Why:** Interpolate the integrated harmonic wave profile on a circle of emitters and a hyperbola of receivers. A quadratic energy bound excludes faster detours. Shrinking disjoint bands with derivative control handle all finite matrices. A fresh reader checked the assumptions and a second checked the band boundary.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Engineered local metrics, unrestricted profile complexity and no common margin. Neither a typicality statement nor a global completion.
+- **Source:** [notes](explorations/histories-select-geometry/VACUUM.md)
+
+<a id="r492"></a>
+### R492 · ✅ Proved
+
+**A 62-event pattern rules out a single causally convex conformal Minkowski chart in at most four dimensions. Specified vacuum alternatives have miss probability at most 62 exp(−ρ p₀ v) for independent event retention at least p₀ and explicit minimum box volume v.**
+
+- **Why:** An affine dependence forces conflicting signs for two receiver profiles. The vacuum construction gives open boxes. A blind solver also found an ultrastatic alternative. Separate agents checked path costs, timing, occupancy and the required negative comparisons.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Exact induced chronology. Holes, topology, selective forwarding or extra spatial dimensions can defeat the interpretation. Exposure guarantees can be enormous.
+- **Source:** [notes](explorations/histories-select-geometry/VACUUM.md)
+
+<a id="r493"></a>
+### R493 · 🔗 Conditional
+
+**Any fixed smooth globally hyperbolic four-dimensional finite-volume region with nonzero Weyl somewhere can be separated by finite array frequencies from a fixed flat reference diamond, uniformly under bounded measurable reweightings with a positive floor.**
+
+- **Why:** Use Braun’s published extension theorem on equal all-size laws. Compactness after density bounds and continuity away from null ties give a finite gap. Disjoint blocks give exponential errors.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** An existence reduction to established theorems. It does not give a computable rate without extra geometric information.
+- **Source:** [notes](explorations/histories-select-geometry/RECOGNITION.md)
+
+<a id="r494"></a>
+### R494 · ✅ Proved
+
+**For scalar curvature at a fixed interior event with four calibrated reference clocks, smoothness s>2 and fixed confidence, directed replay costs order e^(−2s/(s−2)) at accuracy e. Passive exposure and uniform replay each cost order e^(−(2s+4)/(s−2)).**
+
+- **Why:** Retarded clock boxes locate matched events. Geometric waits estimate their volume. A smooth local bump changes curvature while a common gate cancels the entire passive law. Two readers checked the local estimation and information bounds.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Conformal diamond, known units, fixed regularity bounds, exact tag comparisons and representative replays. The clocks and address accuracy can dominate the saving.
+- **Source:** [notes](explorations/histories-select-geometry/CALIBRATION.md)
+
+<a id="r495"></a>
+### R495 · ❌ False
+
+**Equal verification cost determines spatial growth, or identical vacuum and one calibrated conserved stress mode determine gravitational response.**
+
+- **Why:** Four-port graphs tie while growing linearly, quadratically or exponentially over growing windows. Two conserved metric responses agree on the calibration but differ by a quarter on a second mode. Each counterexample concerns the stated evidence and model.
+- **Source:** [notes](explorations/histories-select-geometry/SELECTION.md)
+
+<a id="r496"></a>
+### R496 · 🔢 Numerical
+
+**The P30 order decoder detected 1,018 of 1,024 targeted blocks with a step gate. All 336 prescribed and 36 withheld integrated ray values matched exactly.**
+
+- **Why:** An independent tester integrated the expanded wave with rational arithmetic, checked by quadrature and tested randomly relabelled orders. All six misses lacked a required event.
+- **Weak point:** Targeted occupancy and integral checks. The full random spacetime was not simulated. No physical data.
+- **Source:** [notes](explorations/histories-select-geometry/TESTS.md)
+
+<a id="r503"></a>
+### R503 · ✅ Proved
+
+**Upper bounds on curvature and any fixed finite list of its derivative norms do not bound the VC dimension of fixed-radius balls in dimension four. One smooth metric on a compact torus arbitrarily close to flat works simultaneously at every radius up to a prescribed cutoff. One complete example on Euclidean space works at every positive radius.**
+
+- **Why:** Two solvers independently used Lenz circles. The blind solver’s angular extension separates countably many pairs for all radii. Increasing lengths makes any detour at the old distance impossible. Shifting each centre makes both inequalities strict. Two further readers checked the construction.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The distance gaps may be arbitrarily small. No uniform claim about classification under fixed noise, positive margins or a particular data distribution.
+- **Source:** [notes](explorations/histories-select-geometry/BALLS.md)
+
+<a id="r504"></a>
+### R504 · ✅ Proved
+
+**In three dimensions even arbitrarily small bounds on curvature and its first covariant derivative permit unbounded unit-ball VC dimension across metrics on a fixed torus, and infinite dimension on one complete noncompact example.**
+
+- **Why:** An independent solver built close-to-equidistant chords with fourth-order excess. A small discount in disjoint tubes beats that excess while paths short enough to matter cannot reach the wrong tube. A separate reader checked the estimates.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** In the compact three-dimensional construction the metric can depend on the requested size. Only derivatives through the first curvature derivative are controlled.
+- **Source:** [notes](explorations/histories-select-geometry/BALL-BLIND.md)
+
+<a id="r506"></a>
+### R506 · ✅ Proved
+
+**In a smooth four-dimensional vacuum every neighbourhood of one point where every metric derivative agrees with flat space can realise all 2^n past profiles on n spacelike sources for every n. For any fixed analytic strongly causal spacetime in that dimension the local maximal count grows as n^4.**
+
+- **Why:** Accumulate complete subset tables in shrinking null bands. Use definability of the analytic inverse exponential and the known four-parameter trace bound for the contrast. Tetrahedral sources give the matching power. A separate reader checked both limits.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Zero uniform margin. The analytic constant depends on the metric and neighbourhood. This compares existence, not typicality.
+- **Source:** [notes](explorations/histories-select-geometry/LOCAL.md)
+
+<a id="r485"></a>
+### R485 · ✅ Proved
+
+**A reversible two-archive copier with arbitrary hidden phases on one archive can have any simple graph of full quantum influence between blocks. Without calibrated writes to that archive every allowed transcript agrees, even with coherent source controls. With trusted bit resets, the remaining ambiguity is exactly a phase on the unresettable bits times individual phases. All but one address suffice and are needed in the worst case.**
+
+- **Why:** Conjugations cancel through an adaptive experiment. Reset one bit between two calls and the phase around a square becomes readable. The maximum absolute square angle α gives full replacement contrast sin(min(α,π/2)) and blank-input contrast sin(α/2).
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** This compares full candidate matrix algebras or distinct channels in fixed ports. No common experiment can distinguish two descriptions of one device. A reset needs calibration on coherent spectators.
+- **Used in:** [D218](DIRECTIONS.md#d218)
+- **Source:** [notes](explorations/records-select-locality/ECHO.md)
+
+<a id="r486"></a>
+### R486 · ✅ Proved
+
+**In the same phase family, the best distinction with one trusted reset and arbitrary calls equals the half diamond distance of the transformed reset from the nearest operation confined to the addressed bit. Two calls and at most three coherent words attain it.**
+
+- **Why:** All device differences move to one reset. On its occupied branch the spectator phase reduces to unitary discrimination. The returned sources attain the extremal convex average.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Two specified alternatives, a coherent source controller and a joint decision on the sources. Finding the best words from unrestricted tables may require exponential work.
+- **Used in:** [D218](DIRECTIONS.md#d218)
+- **Source:** [notes](explorations/records-select-locality/RESET.md)
+
+<a id="r487"></a>
+### R487 · ✅ Proved
+
+**For any fixed degree r ≥ 3, one time-independent two-body Hamiltonian admits subsystem descriptions indexed by simple r-regular graphs on the sources. All give the same independently writable and readable copies, time and strength budgets. Their full one-step influence graphs recover the indexing graphs, so non-isomorphic choices remain different under every dynamical symmetry.**
+
+- **Why:** Pair the written targets along each edge with a controlled phase. In that chart the Hamiltonian subdivides each edge twice. At the copying time each target has exactly the two endpoint sources as neighbours. A separate operator argument controls disagreement given approximate transverse calibrations.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The pointer labels and source controls are fixed. Continuous retention after writing needs a hold window with the drive off. This structured example says nothing about generic spectra.
+- **Source:** [notes](explorations/records-select-locality/BLIND.md)
+
+<a id="r488"></a>
+### R488 · ✅ Proved
+
+**In the packet model a constant-degree expander sustains independent bits linear in working memory with a logarithmic hold and arbitrary predetermined permutation comparisons in logarithmic time, even at sufficiently small fixed stochastic fault rate. A fixed-dimensional grid of the same equipped sites needs at least order its side length for some requests.**
+
+- **Why:** Use permutation routing, a parallel expander decoder and a uniform fault bound. Across a grid bisection even entanglement-assisted communication has a finite bit budget.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Trusted clocks, control programme, supplied coded settings, readout and heat disposal. The request rewards connectivity. This does not select a graph dynamically.
+- **Source:** [notes](explorations/records-select-locality/NETWORK.md)
+
+<a id="r489"></a>
+### R489 · ❌ False
+
+**Independent enduring records by themselves select a unique quantum neighbourhood, polynomial spatial growth and a time orientation.**
+
+- **Why:** R485 and R487 allow inequivalent neighbourhoods. R488 supplies a fast-growing alternative. Reversing the blank preparation and tick convention preserves preparation-relative copying data. An asymmetric feedback rule can supply direction separately.
+- **Source:** [notes](explorations/records-select-locality/TIME.md)
+
+<a id="r505"></a>
+### R505 · ✅ Proved
+
+**For two qubit descriptions sharing the same complete labelled bit readings, suppose every transverse X except at one site is within operator norm η of acting on its site alone in the other description. If one description has a static two-body Hamiltonian with sum of incident norms at most J per site, their normalised commutator influences involving the uncalibrated site differ by at most 16η exp(4J|t|), with no degree or size factor.**
+
+- **Why:** Bound two successive commutators with the missing phase by propagating through overlapping interactions. A symmetric weighted shift cancels the first difference and its two leakage errors enter as a product. There is a separate bound for a known propagation region.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Units with reduced Planck constant one. Requires uniform calibration on coherent spectator states. Bit tests alone cannot supply this. The estimate is useful only when the bound is below one.
+- **Used in:** [D218](DIRECTIONS.md#d218)
+- **Source:** [notes](explorations/records-select-locality/STABILITY.md)
 
 <a id="r497"></a>
 ### R497 · ✅ Proved

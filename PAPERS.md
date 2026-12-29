@@ -862,7 +862,7 @@ Two observers keep different lists of events. Can they estimate curvature if the
 
 - **Results:** [R464](RESULTS.md#r464), [R465](RESULTS.md#r465), [R466](RESULTS.md#r466), [R467](RESULTS.md#r467)
 - **What it leaves open:** Can the passive fit survive caustics? How many probes suffice for curvature alone? How can real probes certify their own representativeness?
-- **Questions it raised:** [D203](DIRECTIONS.md#d203), [D204](DIRECTIONS.md#d204), [D205](DIRECTIONS.md#d205), [D206](DIRECTIONS.md#d206)
+- **Questions it raised:** [D203](DIRECTIONS.md#d203), [D204](DIRECTIONS.md#d204), [D206](DIRECTIONS.md#d206)
 - **AI used:** OpenAI Codex
   - OpenAI Codex: literature searches, proofs, independent constructions, adversarial checks, code, simulation, manuscript and final reading
 - **Checks so far:** Two order estimators and two replay derivations, separate checks of the geometry, statistics and calibration costs, exact polynomial tests and a frozen simulation. See explorations/shared-geometry/calibration. No human review.
