@@ -58,6 +58,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P57](#p57) | How much does finding a hidden influence cost the records, with and without a quantum link? | ✅ Came true | R608 |
 | [P58](#p58) | Do secret shifts on every run stop message-only comparisons from finding a hidden influence, however many alternatives there are? | ✅ Came true | R645, R646 |
 | [P59](#p59) | Must a medium that slows clocks by settling around matter drag frames the wrong way? | ✅ Came true | R637, R638 |
+| [P61](#p61) | Can two observers who can date an event always find a hidden influence on it? | ✅ Came true | R645, R646 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P37](#p37) | One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave | ❌ Wrong | R513 |
@@ -102,6 +103,7 @@ These need two or more of our results together, so neither gives them alone.
 - [P55](#p55): Does the variation on an outgoing light link predict a three-clock count difference?
 - [P58](#p58): Do secret shifts on every run stop message-only comparisons from finding a hidden influence, however many alternatives there are?
 - [P59](#p59): Must a medium that slows clocks by settling around matter drag frames the wrong way?
+- [P61](#p61): Can two observers who can date an event always find a hidden influence on it?
 
 ## What the labels mean
 
@@ -865,3 +867,16 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** A published fundamental period outside its range, or a converged polytrope average off by more than 1%.
 - **Who else would predict it:** No rival theory of gravity. This tests ordinary dynamics and whether the bound is tight enough to be useful.
 - **What happened (2026-12-29):** Failed on Mars. Published models gave 2742 s, 12 s too long, and 2260 and 2267 s, up to 20 s too short. The Moon passed at 952 to 980 s in three tabulated models, but it wasn't blind. The polytropes passed at 2.14198 and 7.82640. The miss refutes our range, not the sum rule. One Mars model said to match the measured tide rings faster than our floor, and we couldn't check its stiffness table.
+
+<a id="p61"></a>
+### P61 · Can two observers who can date an event always find a hidden influence on it?
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** With 48 time slots and each clock offset known to within 3 slots, messages alone find any balanced hidden sign with certainty, and each record misreads at most 19.5% of slots on average. With offsets known to 6 slots the limit is 34.2%. At a fixed window the error at least nearly halves each time the packet doubles.
+- **Why:** Dating the event lets each keeper measure its own clock offset without learning the slot, once the signal announces a group of well-separated slots.
+- **Follows from:** [R645](RESULTS.md#r645), [R646](RESULTS.md#r646)
+- **Where to look:** explorations/shared-past/round2/FREEZE3.md. Synthetic, four items.
+- **We'd be wrong if:** The gap is below 1, an error exceeds its limit, a balanced sign has no partition into 8 blocks, or doubling the packet cuts the error by less than 1.7.
+- **Who else would predict it:** Unknown offsets always protect the influence, which caps the gap at 0.63 for that error. Or dating is irrelevant, and wrong windows do no harm.
+- **What happened (2026-12-29):** Pushed at 7c194d4d before testing. All four items pass. With offsets known to 3 slots the gap is 1 and the error 0.141; with 6 slots, 0.291. Doubling the packet cuts the error by 1.97 and 1.99 for the hardest sign tried. The freeze did not name the sign for that item, and comparing different signs can give 1.33. The control shows only that wrong windows break this protocol. See TESTS3.md. Synthetic only.

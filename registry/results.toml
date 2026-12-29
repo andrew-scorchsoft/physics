@@ -5715,10 +5715,10 @@ weak = "The keepers cannot read their own shifted records. Labels, shifts, seal 
 id = "R646"
 exploration = "explorations/shared-past/MESSAGES.md"
 status = "proved"
-checked = "author"
+checked = "again"
 claim = "With readable labels and two original records, messages alone reach gap G = Mδ for δ ≤ 4/(M(M+2)), where δ is the worst error over independent latch settings. They reach G = 1 at an error of order M^(-1/2), about 0.77/√M for two holders."
-why = "Compare random pairs or blocks first, tilt the odds without damage, and erase only after both holders agree. Exact simulation of every branch to eight slots. The separate P58 tester rebuilt the first protocol."
-weak = "Labels are chosen without knowing the public coins, and influence runs are not shifted. In the second protocol the non-testing records are copies. The proofs have had no separate referee."
+why = "Compare random pairs or blocks first, tilt the odds without damage, and erase only after both holders agree. Exact simulation of every branch to eight slots. A separate referee redid both arguments and simulated them with its own code to twelve slots."
+weak = "Labels are chosen without knowing the public coins, and influence runs are not shifted. In the second protocol the non-testing records are copies. Labels chosen after the coins defeat both."
 
 [[result]]
 id = "R647"
@@ -5760,10 +5760,10 @@ weak = "The pooling bounds are elementary. Both machines carry influence both wa
 id = "R651"
 exploration = "explorations/shared-past/STABILITY.md"
 status = "proved"
-checked = "author"
-claim = "With public labels and a transcript that hides the address, the message-only gap is at most D_rec + 4δ for flat packets, but no bound linear in δ holds for uneven ones. A packet with half its weight on one slot and N light slots gives a ratio near 0.4√N."
+checked = "again"
+claim = "With public labels and a transcript that hides the address, the message-only gap is at most D_rec + 4(δ₀+δ₁) for flat packets, but no bound linear in δ holds for uneven ones. A packet with half its weight on one slot and N light slots gives a ratio near 0.4√N."
 why = "Bound the common wrong readings of the two rows by amplitude ratios. An explicit message protocol gives the counterexample."
-weak = "Hiding the address must include all shared secret randomness. No separate referee."
+weak = "Hiding the address must include all shared secret randomness. The referee corrected a constant and one measurement in the example."
 
 [[result]]
 id = "R652"
@@ -5878,3 +5878,78 @@ exploration = "explorations/one-stuff/F-BEAT.md"
 status = "false"
 claim = "If one species has a slightly different top speed, Einstein's local energy rule makes time stop wherever it flows."
 why = "The rule stops the flow instead: wherever time runs, a single real scalar with another speed is static or uniform. Similar results were already published."
+
+[[result]]
+id = "R666"
+exploration = "explorations/shared-past/round2/LOWER.md"
+status = "proved"
+checked = "again"
+claim = "For M ≥ 200 slots, any test by local operations and messages that tells a flat packet from its balanced-sign version with total error at most 1/800 leaves the worse of two record holders with an address error of at least 1.7×10⁻⁴ M^(−2/3), however many rounds are used. Separable measurements reach 2.24/M."
+why = "Stop the protocol when the spread of the equal-label mass crosses a fixed level. At that point both records must be spread out, and the unequal labels pay for it."
+weak = "The ratio of the two costs grows, but both go to zero and the largest proved difference is about 5×10⁻¹¹. Larger gaps are published for other tasks. The true exponent is between 1/2 and 2/3. No specialist has checked it, and one related paper (Abel 2026) could not be read."
+
+
+[[result]]
+id = "R667"
+exploration = "explorations/shared-past/round2/DATED.md"
+status = "proved"
+checked = "again"
+claim = "A flat packet covers M slots, and each of two record keepers knows its own clock offset to within w slots. If 4w divides M and M ≥ 8w, messages find any known balanced sign with certainty, and each row misreads at most 2(2−√2)(2w+2)/M of the slots on average. For independent flat windows a certain test also costs at least about 0.12w/M."
+why = "The signal's holder announces a balanced block of well-separated slots. Each keeper can then measure its own offset without learning the slot. A cutting and colouring argument shows that 2w+2 blocks are enough. P61 tested it."
+weak = "The signal's holder must help and know its slot exactly. One row is a rebuilt copy, the error is an average, and the audit covers only rows that name the same slot. It gives no order of events and no metric."
+
+
+[[result]]
+id = "R668"
+exploration = "explorations/shared-past/round2/WHY-HORIZON.md"
+status = "proved"
+checked = "blind"
+claim = "Outside a Schwarzschild hole in the Unruh state, the zero-frequency noise of a scalar field, of the electric field along the sphere, and of the trace-free tide along the sphere equals the noise in uniform acceleration at the same proper acceleration, at every radius. For test fields on static vacuum or charged holes, the scale is set by the horizon's own share of the pull."
+why = "The static equations for these components map to the same hyperbolic space in both cases, and an identity for sums of Legendre functions gives the value. A blind calculation found the equality, and a referee confirmed the absolute size at real frequencies."
+weak = "The scalar case is known (Higuchi, Matsas and Sudarsky), and the electric sum is implicit in Teukolsky's 1973 thesis. It fails for radial components, a single split mass, spin, charge as stated, and other dimensions. Gal'tsov (1982) and Hartle (1973) could not be read."
+
+
+[[result]]
+id = "R669"
+exploration = "explorations/shared-past/round2/REFERENCE.md"
+status = "proved"
+checked = "again"
+claim = "Two records are held in a conserved quantity, and a keeper's share of the shared phase reference has R charge values in each member of a mixture. Then any charge-conserving message test followed by a charge-conserving audit obeys √(1−G) ≥ √(1−δ) − √((R−1)δ), so a certain test costs that record an error of at least 1/R."
+why = "The reference limits how much of the test can be coherent between record values. Redone by a referee, with 48 small cases solved numerically."
+weak = "False if a matching phase standard arrives before the audit. The hiding itself is known (Verstraete and Cirac 2003). A short lemma from known parts."
+
+
+[[result]]
+id = "R670"
+exploration = "explorations/shared-past/round2/PROTOCOLS.md"
+status = "proved"
+checked = "again"
+claim = "A message protocol tells the two packets apart with certainty at a worse-holder error of about 0.71/√M, or 0.2055 at 12 slots. If one holder finishes while the other has taken only steps that are diagonal in the label, no protocol beats 1/(2+12.7√M)."
+why = "Random blocks, two kinds of residual test and a public coin that swaps the holders' roles. Simulated up to 8 slots."
+weak = "From 12 slots up the figure rests on the formula. Protocols in which both holders take phase-sensitive steps in turn are not covered by the second bound."
+
+
+[[result]]
+id = "R671"
+exploration = "explorations/shared-past/round2/PARTIAL-SHIFTS.md"
+status = "proved"
+checked = "again"
+claim = "If two rows are shifted by partly known secret offsets, the gap found by messages stays below D_rec + 1 − (√(1−η−2δ) − √(NCδ))₊², where N counts translates that cover the packet, C bounds how uneven the shift law is and η is the chance of a bad shift. It holds for a pure sign under any shift law, and for any influence if the common shift is uniform and independent of the signal."
+why = "Wrong readings on both rows are paired with correct readings at another offset. Redone by a referee."
+weak = "Uniform shifts on each row alone are not enough: a four-slot example has G = 1 at no record error. The constants are not sharp."
+
+
+[[result]]
+id = "R672"
+exploration = "explorations/shared-past/round2/WHY-HORIZON.md"
+status = "false"
+claim = "A single mass held split along the sphere outside a Schwarzschild hole loses coherence at the same rate as in uniform acceleration at the same proper acceleration."
+why = "The mass also feels the radial tide. Far from the hole its rate is between 1.3 and 10 times the uniform value, depending on how it is moved and held."
+
+
+[[result]]
+id = "R673"
+exploration = "explorations/shared-past/round2/SCOUT-ORDER.md"
+status = "false"
+claim = "If an influence counts only when many observers can each check it, the relation of influence must be a partial order."
+why = "A loop of three parties survives with any number of checkable copies."

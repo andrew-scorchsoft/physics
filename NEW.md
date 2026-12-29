@@ -221,6 +221,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N278](#n278) | An early signed fall, delayed return and conditional recovery in the same clamped experiment | 🔗 Conditional | 🔎 Full search | In [G44](PAPERS.md#g44) |
 | [N279](#n279) | Two growing modes in the rounded volume control | ✅ Proved | 🔎 Full search | In [G44](PAPERS.md#g44) |
 | [N287](#n287) | A lattice with finitely many states per site can't have exact boosts or exact momentum charges for gravity, however its matter interacts. | ✅ Proved | 🔍 Light search | Maybe a paper |
+| [N291](#n291) | Does being able to date an event also expose what influenced it? | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N292](#n292) | When can a split charge not tell a black hole from a rocket? | ✅ Proved | 🔎 Full search | Worth a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -309,6 +311,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N286](#n286) | If space is dragged by moving matter, gravitational waves must be at least as strong, each measured against Einstein's theory, in any causal theory of a broad class. | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N288](#n288) | If gravity is a medium that merely settles around mass, the speed of the waves carrying its pull sets a least amount of extra radiation, and for simple couplings a least preferred-frame effect. | ✅ Proved | 🔍 Light search | Too small for a paper |
 | [N289](#n289) | A self-adjusting-vacuum model of dark energy with no free shape is excluded by DESI and the CMB. | 🔢 Numerical | 🔍 Light search | Too small for a paper |
+| [N290](#n290) | How badly must phone calls alone disturb two records? | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N293](#n293) | What does a small shared phase reference cost a readable record? | ✅ Proved | 🔎 Full search | Too small for a paper |
 
 ## Papers worth writing next
 
@@ -340,6 +344,7 @@ The strongest case comes first. None of these is ready yet.
 | **Small curvature does not bound the VC dimension of fixed-radius balls** | [N246](#n246) | A direct response to the open question at the end of Do et al. §3.5, with a three-dimensional version and one compact four-dimensional metric. | Check for a subsequent solution including the companion paper. Independently review the curvature norms and vanishing margins before formal publication. |
 | **The probability of small balls at one growing radius in connected regular graphs** | [N254](#n254) | Matching leading growth cost with partial coverage and connected lower examples, plus an application to separate records. | Check for a general counting theorem with these hypotheses, review the connected constructions and distinguish the standard purity bound. Commission a fresh read of the complete manuscript before any publication decision. |
 | **One finite reference for two timing tests** | [N260](#n260) | An exact finite optimum and sharp crossover separate phase control from disturbance of neighbouring clocks. | Check the spectral priority with a specialist, identify a concrete restricted analyser and give finite onset examples. Keep universal gravitational claims out. |
+| **When a black hole and a uniform acceleration cost a split charge the same coherence** | [N292](#n292) | One reason covers scalar fields, light and trace-free tides at every radius, and says where the match ends. A blind calculation and a hostile referee agree with it. | Credit Teukolsky's 1973 thesis first. Say openly that Gal'tsov (1982) and Hartle (1973) could not be read. Use a turned bar and not a split mass for gravity. A fresh read of the complete manuscript. |
 
 ## Details
 
@@ -4078,7 +4083,7 @@ The strongest case comes first. None of these is ready yet.
 - **Closest earlier work:** Lim, Hhan and Kwon, 2308.16032, and Das and others, 2610.10143, on local tests that must return the state. Neither asks only for the labels.
 - **What we add:** Explicit protocols with a gap of Mδ at small error and a perfect gap at error of order one over the square root of M. We found no earlier example.
 - **What we searched:** 29 December 2026. PRIOR.md and FINAL-SEARCH.md, same subject. The protocols were found after the first search, and the final search covered the same question.
-- **Weak point:** Labels are chosen without knowing the public coins, and influence runs are not shifted. In the second protocol the non-testing records are copies. The proofs have had no separate referee.
+- **Weak point:** Labels are chosen without knowing the public coins, and influence runs are not shifted. In the second protocol the non-testing records are copies. Labels chosen after the coins defeat both.
 - **Paper:** The best possible rate is unknown. D262 asks for it.
 - **The full record:** [R646](RESULTS.md#r646)
 - **Working notes:** [explorations/shared-past/MESSAGES.md](explorations/shared-past/MESSAGES.md)
@@ -4136,6 +4141,60 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** One narrow model.
 - **The full record:** [R664](RESULTS.md#r664)
 - **Working notes:** [explorations/one-stuff/D-VACUUM.md](explorations/one-stuff/D-VACUUM.md)
+
+<a id="n290"></a>
+### N290 · How badly must phone calls alone disturb two records?
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Specialists in local operations and messages, mainly for the way the proof charges one moment of a protocol with any number of rounds.
+- **Closest earlier work:** Childs, Leung, Mančinska and Ozols, 1206.5822, and Kleinmann, Kampermann and Bruß, 1105.5132, have the stopping device. Dong, Zenodo 25434370, has far larger gaps for another task. Liu, Yu and Qiao, 2612.26590, bound error plus disturbance of the state.
+- **What we add:** A floor on the label error of a message-only test that falls no faster than M to the power -2/3, for any number of rounds, and a protocol at 0.71 over the square root of M. We found no earlier example.
+- **What we searched:** 29 December 2026. SEARCH-MESSAGES.md before the proof and SEARCH-FINAL.md after it. Abel, SSRN 7573038, read as an abstract only.
+- **Paper:** Worth more if the exponent is settled. Say that Abel's paper could not be read.
+- **The full record:** [R666](RESULTS.md#r666), [R670](RESULTS.md#r670)
+- **Working notes:** [explorations/shared-past/round2/LOWER.md](explorations/shared-past/round2/LOWER.md)
+
+<a id="n291"></a>
+### N291 · Does being able to date an event also expose what influenced it?
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** People who study shared clocks and reference frames as resources. It turns the quality of two clocks into a price in misread records.
+- **Closest earlier work:** Verstraete and Cirac, quant-ph/0302039, have the hiding. Bartlett, Rudolph and Spekkens, quant-ph/0610030, say that better alignment lifts it. Gottesman, Kitaev and Preskill have codes that read a shift without the label.
+- **What we add:** The price in record error of a certain test, from both sides, when each keeper knows its clock offset to a given window. We found no earlier example.
+- **What we searched:** 29 December 2026. SEARCH-CLOCKS.md and SEARCH-FINAL.md on partly shared frames, time bins, synchronisable codes and which-time records.
+- **Paper:** It is the direct answer to the shared-past question. D266, on the signal's own clock, should be tried first.
+- **The full record:** [R667](RESULTS.md#r667), [R671](RESULTS.md#r671)
+- **Working notes:** [explorations/shared-past/round2/DATED.md](explorations/shared-past/round2/DATED.md)
+
+<a id="n292"></a>
+### N292 · When can a split charge not tell a black hole from a rocket?
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** People working on horizons and loss of quantum coherence. It gives an exact rate at every radius and says why the match holds and when it fails.
+- **Closest earlier work:** Teukolsky's 1973 thesis has the scalar sum and the electric ingredients at every radius. Higuchi, Matsas and Sudarsky, gr-qc/9806093, have the scalar equality. Gralla and Wei treat horizon decoherence.
+- **What we add:** The closed form for light and for the trace-free tide along the sphere, their equality with uniform acceleration at every radius, and a reason that covers all three cases. We found no earlier example.
+- **What we searched:** 29 December 2026. SEARCH-HORIZON.md and SEARCH-HORIZON2.md. Gal'tsov (1982) and Hartle (1973) could not be read.
+- **Weak point:** The scalar case is known (Higuchi, Matsas and Sudarsky), and the electric sum is implicit in Teukolsky's 1973 thesis. It fails for radial components, a single split mass, spin, charge as stated, and other dimensions. Gal'tsov (1982) and Hartle (1973) could not be read.
+- **Paper:** A short paper that credits Teukolsky first, calls the electric case a new form of a known sum, and says which papers could not be read.
+- **The full record:** [R668](RESULTS.md#r668)
+- **Working notes:** [explorations/shared-past/round2/WHY-HORIZON.md](explorations/shared-past/round2/WHY-HORIZON.md)
+
+<a id="n293"></a>
+### N293 · What does a small shared phase reference cost a readable record?
+
+✅ Proved · 🔎 Full search · Too small for a paper
+
+- **Who could use it:** Specialists in measurements under conservation laws, whose usual limits don't cover a record that is itself the conserved quantity.
+- **Closest earlier work:** Mohammady, Miyadera and Loveridge, 2110.11705, whose theorem 3.1 says it gives no constraint in this case. Verstraete and Cirac have the hiding.
+- **What we add:** A certain test costs the record at least one over the number of levels in the keeper's share of the reference. We found no earlier example.
+- **What we searched:** 29 December 2026. SEARCH-REFERENCE.md. An unlabelled lemma in the information and disturbance literature could still contain it.
+- **Weak point:** False if a matching phase standard arrives before the audit. The hiding itself is known (Verstraete and Cirac 2003). A short lemma from known parts.
+- **Paper:** A short lemma. It could be a section in a paper on N291.
+- **The full record:** [R669](RESULTS.md#r669)
+- **Working notes:** [explorations/shared-past/round2/REFERENCE.md](explorations/shared-past/round2/REFERENCE.md)
 
 ## What we left out, and why
 

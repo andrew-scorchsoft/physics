@@ -10,6 +10,12 @@ PROVED means the argument is written here. NUMERICAL means a search or a solver 
 
 Throughout, a branch $m$ includes every message **and all shared randomness**, as [REVIEW](REVIEW.md) requires.
 
+> **Corrections, 29 December 2026.** [A separate referee](round2/REVIEW3.md) redid Theorems A and C and the star example, and read Theorem B. They stand with these changes:
+> * Take $\kappa$ only over slots with non-zero weight. With a reference, a flat packet gives $4(\delta_0+\delta_1)$, not $4\delta$. The same change applies to section 4.
+> * In the star example Bob must first undo the reported phases on his own row. As worded below, his measurement is not complete.
+> * In Theorem C the key must include every classical variable that correlates the shares.
+> * $\delta$ here is the mean of the two holders' errors. MESSAGES uses the worse one.
+
 ## Setting
 
 Code vectors $|i\rangle_S|i\rangle_1\cdots|i\rangle_n$, $i=1..M$. Setting $x$ leaves $\rho_x$, with address law $p^x_i$. A reference or uncorrelated extra data may be present, held by S. Purify: $\psi_x=\sum_i\sqrt{p^x_i}\,|i_L\rangle|r^x_i\rangle$. $D_{\rm rec}$ is the trace distance of the address-dephased states and $D_{\rm full}$ that of the full ones. Without a reference, $D_{\rm rec}$ is what any one keeper sees alone.

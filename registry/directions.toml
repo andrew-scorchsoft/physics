@@ -4121,7 +4121,7 @@ verdict = "Answered. No lattice model derives equal coupling or one light speed.
 [[direction]]
 id = "D261"
 title = "Does lacking a common clock lock observers' records?"
-status = "next"
+status = "done"
 question = "Two laboratories record the same event in time slots, each with its own unknown clock origin. Does their real recording medium produce near-uniform independent shifts of the labels, and what is the smallest shared time or phase reference that lets messages expose a hidden influence at gap G while each record keeps error at most δ?"
 why = "Secret shifts are the only protection we found that works for any number of alternatives. An unknown clock origin has the same form, so the missing resource might be a shared clock and not a rule about access."
 first = "Start with F20's walk and an unknown start time on each row. Compute the actual shift law. Then replace uniform shifts in the theorem by that law and find how the bound weakens as the two clocks become partly synchronised."
@@ -4131,11 +4131,13 @@ spark = "The proof needs a label whose origin its keeper doesn't know. That is h
 closest = "Bartlett, Rudolph and Spekkens, quant-ph/0610030, on reference frames as resources. D234 asks what a shared phase reference costs for a clock test. Neither gives this record trade-off, as far as we found."
 searched = "29 December 2026. PRIOR.md and FINAL-SEARCH.md cover the record trade-off. The link to clock origins needs its own search before any work."
 notes = "explorations/shared-past/README.md"
+outcome = "Not for ordinary laboratory clocks: the offset stays the same between runs, so a few runs give it away. If both keepers can date the event to a fraction f of the packet, messages find any balanced influence with certainty at mean record error of at most about 2.34(f+1/M), R667. P61 passed. A phase reference with R levels costs at least 1/R, R669."
+verdict = "The lock is a missing resource and not a law of nature. Being able to date an event also makes hidden influences on it cheap to find, if the signal's holder helps. The hiding itself was known in 2003. Not a breakthrough. D266 is next."
 
 [[direction]]
 id = "D262"
 title = "What does a perfect message-only test cost two readable records?"
-status = "idea"
+status = "done"
 question = "With two holders who can read their own labels and messages only, what is the smallest worst-case address error for a perfect test between two flat packets that differ by a balanced sign on M slots?"
 why = "Our protocol costs order one over the square root of M, while separable measurements reach order 1/M. If ours is the best, messages are weaker than separable measurements by an amount that grows with M."
 first = "Try three or more rounds of block comparison with a residual test inside each block. In parallel, look for a bound that uses the order of messages and not only separability."
@@ -4145,6 +4147,36 @@ spark = "Asking which block you are in costs the packet nothing, and we didn't e
 closest = "Lim, Hhan and Kwon, 2308.16032, and Das and others, 2610.10143, treat tests that must return the whole state."
 searched = "29 December 2026. FINAL-SEARCH.md on local non-destructive discrimination and nonlocal parity tests. No answer found."
 notes = "explorations/shared-past/MESSAGES.md"
+outcome = "For any number of rounds the error is at least of order M to the power -2/3, R666, so messages can't reach the 1/M of separable measurements. The best protocol gives 0.71/√M, R670. A hunt for anything better found nothing."
+verdict = "Between the two kill conditions. The exponent lies between 1/2 and 2/3 and we believe 1/2. Parked, because only specialists in local operations would use the answer. LOWER2.md states the inequality that is missing. A proof of it would bring us back."
+
+[[direction]]
+id = "D266"
+title = "If the signal's own clock is uncertain too, does the lock on hidden influences come back?"
+status = "idea"
+question = "Two record keepers can each date an event to within a known window, but the holder of the signal knows its own time slot only to within a window as well. Can local operations and messages still find a balanced hidden sign, and at what record error?"
+why = "Our result that dating an event exposes what influenced it needs the signal's holder to know its slot exactly. Nobody has such a clock. If the result survives, a shared datable past does limit what can stay hidden. If it fails, finding hidden causes needs one perfect clock somewhere, and that would be the real missing resource."
+first = "Shift the signal's label by an unknown amount inside a window in the model of DATED.md, with the sign fixed in the event's own frame. Solve small cases for the best separable test, then look for a protocol in which the three compare offsets first."
+kill = "The offset of the signal can be read from the keepers' rows at no cost, which makes the change trivial, or any uncertainty at all gives back the full lock by a one-line argument."
+from = ["R667","R645","D261"]
+spark = "The tester of P61 noticed that the announced blocks stop being balanced as soon as the signal's clock is uncertain. All the proof's certainty rests on that one clock."
+closest = "Bartlett, Rudolph and Spekkens, quant-ph/0610030, say in section VII that partly correlated reference frames have been scarcely addressed. We found no treatment of this three-party case."
+searched = "29 December 2026. SEARCH-CLOCKS.md and SEARCH-FINAL.md cover shared and partly shared frames. This exact question has had no search of its own."
+notes = "explorations/shared-past/round2/DATED.md"
+
+[[direction]]
+id = "D267"
+title = "Does a charged black hole look like uniform acceleration to the waves that mix light and gravity?"
+status = "idea"
+question = "Outside a charged, non-spinning hole, light and gravity mix. For the true mixed waves, is the slow noise along the sphere set by the pull of the horizon alone, as it is for each field on its own outside an uncharged hole?"
+why = "For test light the match with uniform acceleration fails outside a charged hole, because the field's own energy also pulls. The mixed waves decide whether that is real or a sign of using the wrong variables. People working on horizons and decoherence would learn whether the match belongs to vacuum or to horizons."
+first = "Take the decoupled equations for perturbations of a charged hole, find their static solutions that are regular far away, and repeat the sum over modes of WHY-HORIZON.md at the horizon."
+kill = "The static mixed modes don't map to the hyperbolic problem, or the noise depends on how the charge and mass of the test body are chosen."
+from = ["R668"]
+spark = "The law we found for test fields uses only the horizon's share of the pull. The referee pointed out that real light near a charged hole isn't a test field."
+closest = "Danielson, Satishchandran and Wald, 2205.06279, and Gralla and Wei on horizon decoherence. Teukolsky's 1973 thesis has the uncharged sums. We found no treatment of the mixed modes."
+searched = "29 December 2026. SEARCH-HORIZON.md and SEARCH-HORIZON2.md, on uncharged and spinning holes. The charged case needs its own search first."
+notes = "explorations/shared-past/round2/WHY-HORIZON.md"
 
 [[direction]]
 id = "D263"

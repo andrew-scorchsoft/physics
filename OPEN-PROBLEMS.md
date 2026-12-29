@@ -246,8 +246,8 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D255 · Can a finite release excite a resolved, extended bound line before it dephases?](DIRECTIONS.md#d255) 🌱 Ours | Not linked to one yet |
 | [D256 · How late must Kaneko’s signed tube recover at a fixed noise level?](DIRECTIONS.md#d256) 🌱 Ours | Not linked to one yet |
 | [D258 · Can a clock network distinguish a spherical pulse from motion of its supports?](DIRECTIONS.md#d258) 🌱 Ours | Not linked to one yet |
-| [D261 · Does lacking a common clock lock observers' records?](DIRECTIONS.md#d261) 🌱 Ours | Not linked to one yet |
-| [D262 · What does a perfect message-only test cost two readable records?](DIRECTIONS.md#d262) 🌱 Ours | Not linked to one yet |
+| [D266 · If the signal's own clock is uncertain too, does the lock on hidden influences come back?](DIRECTIONS.md#d266) 🌱 Ours | Not linked to one yet |
+| [D267 · Does a charged black hole look like uniform acceleration to the waves that mix light and gravity?](DIRECTIONS.md#d267) 🌱 Ours | Not linked to one yet |
 | [D265 · Can satellite maps of Earth's gravity limit dark energy that hides everywhere else?](DIRECTIONS.md#d265) 🌱 Ours | Not linked to one yet |
 | [D268 · Does gravity force everything to share one top speed?](DIRECTIONS.md#d268) 🌱 Ours | Not linked to one yet |
 | [D269 · Can space made of finite bits have one top speed without tuning?](DIRECTIONS.md#d269) 🌱 Ours | Not linked to one yet |

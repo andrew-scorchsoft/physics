@@ -4508,3 +4508,66 @@ why = "One evaluation with no referee. Useful as a warning about that model's va
 [[skip]]
 result = "R663"
 why = "Largely implied by earlier work, and it doesn't cover the authors' final model."
+
+[[find]]
+id = "N290"
+title = "How badly must phone calls alone disturb two records?"
+size = "small"
+results = ["R666","R670"]
+use = "Specialists in local operations and messages, mainly for the way the proof charges one moment of a protocol with any number of rounds."
+closest = "Childs, Leung, Mančinska and Ozols, 1206.5822, and Kleinmann, Kampermann and Bruß, 1105.5132, have the stopping device. Dong, Zenodo 25434370, has far larger gaps for another task. Liu, Yu and Qiao, 2612.26590, bound error plus disturbance of the state."
+ours = "A floor on the label error of a message-only test that falls no faster than M to the power -2/3, for any number of rounds, and a protocol at 0.71 over the square root of M. We found no earlier example."
+search = "full"
+searched = "29 December 2026. SEARCH-MESSAGES.md before the proof and SEARCH-FINAL.md after it. Abel, SSRN 7573038, read as an abstract only."
+paper = "maybe"
+paper_note = "Worth more if the exponent is settled. Say that Abel's paper could not be read."
+notes = "explorations/shared-past/round2/LOWER.md"
+
+[[find]]
+id = "N291"
+title = "Does being able to date an event also expose what influenced it?"
+size = "useful"
+results = ["R667","R671"]
+use = "People who study shared clocks and reference frames as resources. It turns the quality of two clocks into a price in misread records."
+closest = "Verstraete and Cirac, quant-ph/0302039, have the hiding. Bartlett, Rudolph and Spekkens, quant-ph/0610030, say that better alignment lifts it. Gottesman, Kitaev and Preskill have codes that read a shift without the label."
+ours = "The price in record error of a certain test, from both sides, when each keeper knows its clock offset to a given window. We found no earlier example."
+search = "full"
+searched = "29 December 2026. SEARCH-CLOCKS.md and SEARCH-FINAL.md on partly shared frames, time bins, synchronisable codes and which-time records."
+paper = "maybe"
+paper_note = "It is the direct answer to the shared-past question. D266, on the signal's own clock, should be tried first."
+notes = "explorations/shared-past/round2/DATED.md"
+
+[[find]]
+id = "N292"
+title = "When can a split charge not tell a black hole from a rocket?"
+size = "useful"
+results = ["R668"]
+use = "People working on horizons and loss of quantum coherence. It gives an exact rate at every radius and says why the match holds and when it fails."
+closest = "Teukolsky's 1973 thesis has the scalar sum and the electric ingredients at every radius. Higuchi, Matsas and Sudarsky, gr-qc/9806093, have the scalar equality. Gralla and Wei treat horizon decoherence."
+ours = "The closed form for light and for the trace-free tide along the sphere, their equality with uniform acceleration at every radius, and a reason that covers all three cases. We found no earlier example."
+search = "full"
+searched = "29 December 2026. SEARCH-HORIZON.md and SEARCH-HORIZON2.md. Gal'tsov (1982) and Hartle (1973) could not be read."
+paper = "worth writing"
+paper_note = "A short paper that credits Teukolsky first, calls the electric case a new form of a known sum, and says which papers could not be read."
+notes = "explorations/shared-past/round2/WHY-HORIZON.md"
+
+[[find]]
+id = "N293"
+title = "What does a small shared phase reference cost a readable record?"
+size = "small"
+results = ["R669"]
+use = "Specialists in measurements under conservation laws, whose usual limits don't cover a record that is itself the conserved quantity."
+closest = "Mohammady, Miyadera and Loveridge, 2110.11705, whose theorem 3.1 says it gives no constraint in this case. Verstraete and Cirac have the hiding."
+ours = "A certain test costs the record at least one over the number of levels in the keeper's share of the reference. We found no earlier example."
+search = "full"
+searched = "29 December 2026. SEARCH-REFERENCE.md. An unlabelled lemma in the information and disturbance literature could still contain it."
+paper = "no"
+paper_note = "A short lemma. It could be a section in a paper on N291."
+notes = "explorations/shared-past/round2/REFERENCE.md"
+
+
+[[write]]
+title = "When a black hole and a uniform acceleration cost a split charge the same coherence"
+finds = ["N292"]
+why = "One reason covers scalar fields, light and trace-free tides at every radius, and says where the match ends. A blind calculation and a hostile referee agree with it."
+needs = "Credit Teukolsky's 1973 thesis first. Say openly that Gal'tsov (1982) and Hartle (1973) could not be read. Use a turned bar and not a split mass for gravity. A fresh read of the complete manuscript."

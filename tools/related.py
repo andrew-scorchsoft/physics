@@ -3,7 +3,7 @@
 Prints the closest results, directions, papers, old ideas, open problems and folders, one line each, best first.
 Each word matches the start of a word, so "graviton" finds "gravitons". Put phrases in quotes.
 Rare words count for more. Run it twice with different words: the same idea often has another name here."""
-import math, pathlib, re, sys, tomllib
+import math, pathlib, re, signal, sys, tomllib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SHOW = {"result": 8, "direction": 5, "paper": 3, "old idea": 5, "open problem": 4, "folder": 4}   # lines per kind
@@ -50,4 +50,5 @@ def main(terms):
         if not any(h): print(f"\nNothing matches '{t}'. Try another name for it.")
 
 if __name__ == "__main__":
+    if hasattr(signal, "SIGPIPE"): signal.signal(signal.SIGPIPE, signal.SIG_DFL)   # so piping into head is quiet
     main(sys.argv[1:])
