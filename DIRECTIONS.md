@@ -2916,7 +2916,7 @@ With a known telescope beam, bounded departures from circular motion and a resol
 - **Why it matters:** The exterior test survives a limited amount of unmodelled mass. A galaxy survey measures emission and projected velocities, so relating them to this statistic is the remaining hurdle.
 - **First step:** Use an axisymmetric thin tracer with inclination bounds. Forward model line profiles and optimise the two smoothed force windows over admissible brightness and streaming errors before choosing a galaxy.
 - **What would kill it:** Admissible velocity and brightness rearrangements make every certificate vacuous or a published inversion already supplies this bound.
-- **How it ended:** Derived an interval from raw line moments, including beam mixing and nuisance bounds. Separate analytic fixtures demonstrate sign recovery and loss. P50 awaits a pushed protocol and independent testing.
+- **How it ended:** Derived an interval from raw line moments, including beam mixing and nuisance bounds. Separate analytic fixtures demonstrate sign recovery and loss. A separate tester confirmed all four synthetic cases in P50 after the protocol was pushed.
 - **Grows from:** [D245](DIRECTIONS.md#d245), [R590](RESULTS.md#r590)
 - **What we saw:** Squaring a beam-averaged speed misses its within-beam variance. A tiny ring defeats abrupt radial bins.
 - **Closest published work:** The galactic-inference dead ends, THINGS mass models and HALO-SEARCH.md. Searched: 29 December 2026. Resolved rotation curves, beam smearing, tilted rings, non-circular flows, Yukawa slopes, annular filters and tails. No bound on this signed force statistic located.

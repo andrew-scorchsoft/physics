@@ -3803,8 +3803,8 @@ spark = "Squaring a beam-averaged speed misses its within-beam variance. A tiny 
 closest = "The galactic-inference dead ends, THINGS mass models and HALO-SEARCH.md."
 searched = "29 December 2026. Resolved rotation curves, beam smearing, tilted rings, non-circular flows, Yukawa slopes, annular filters and tails. No bound on this signed force statistic located."
 notes = "explorations/common-modes/BEAM.md"
-outcome = "Derived an interval from raw line moments, including beam mixing and nuisance bounds. Separate analytic fixtures demonstrate sign recovery and loss. P50 awaits a pushed protocol and independent testing."
-verdict = "The test needs calibrated centre offsets, mass tails and surface brightness. No held-out or observational exclusion. Resume with the pending protocol before target access."
+outcome = "Derived an interval from raw line moments, including beam mixing and nuisance bounds. Separate analytic fixtures demonstrate sign recovery and loss. A separate tester confirmed all four synthetic cases in P50 after the protocol was pushed."
+verdict = "The test needs calibrated centre offsets, mass tails and surface brightness. The synthetic hold-out cleared the forecast. Resume with independent observational calibrations before target access."
 
 [[direction]]
 id = "D249"

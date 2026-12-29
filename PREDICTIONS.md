@@ -9,7 +9,6 @@ What we'd expect to see if our results are right. We write these down before loo
 | ID | What we'd expect to see | Status | Follows from |
 | --- | --- | --- | --- |
 | [P15](#p15) | In a large enough simulation, waves on a single causal set start growing again even at a smearing of 0.01 | 🎯 Can be tested now | T04-24 |
-| [P50](#p50) | Can a two-channel beam preserve an exterior force exclusion? | 🎯 Can be tested now | R589, R590 |
 | [P01](#p01) | If gravity entangles two small, undriven spheres beyond a negativity of 0.0813, any classical theory of gravity left needs memory (or jumps) and a break with exact relativity (or infinite noise) | ⏳ Waiting | T05-01, T05-34 |
 | [P02](#p02) | If time runs slow because it stops for about a Planck time at a time, wide atom interferometers should go blurry at a fixed rate | ⏳ Waiting | T05-101 |
 | [P03](#p03) | A neutron star lighter than the heaviest one but more tightly packed would mean that its matter goes soft in the core and then stiff again | ⏳ Waiting | R23, R24 |
@@ -49,6 +48,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P45](#p45) | Two independent marks and two copies of one mark give different clock fringes | ✅ Came true | R553 |
 | [P46](#p46) | Where a failed reader sits and which way an interval moves | ✅ Came true | R543, R550 |
 | [P49](#p49) | How much of a tuned oscillator survives a common fractional shift? | ✅ Came true | R553 |
+| [P50](#p50) | Can a two-channel beam preserve an exterior force exclusion? | ✅ Came true | R589, R590 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P37](#p37) | One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave | ❌ Wrong | R513 |
@@ -695,7 +695,7 @@ These need two or more of our results together, so neither gives them alone.
 <a id="p50"></a>
 ### P50 · Can a two-channel beam preserve an exterior force exclusion?
 
-**🎯 Can be tested now** · written down 2026-12-29
+**✅ Came true** · written down 2026-12-29
 
 - **What we'd expect:** Synthetic lower bounds above 30000 for flat and held-out gently declining speeds. No exclusion of the point source or of the flat case with widened errors.
 - **Why:** R589 and R590 have an observable sign only after flux, beam, inclination, support, distance and tail errors are propagated.
@@ -703,3 +703,4 @@ These need two or more of our results together, so neither gives them alone.
 - **Where to look:** explorations/common-modes/FREEZE.md. Synthetic protocol with explicit observational cuts.
 - **We'd be wrong if:** Any lower bound misses its threshold, either control excludes, or an interval misses the truth.
 - **Who else would predict it:** A separately populated component could give the same positive sign. Failure to exclude does not confirm a static model.
+- **What happened (2026-12-29):** Pushed at 20eaecef. Flat and synthetic hold-out lower limits 80017.80 and 54546.11. Both controls inconclusive. All intervals covered truth. See explorations/common-modes/TESTS.md. No observed galaxy tested.

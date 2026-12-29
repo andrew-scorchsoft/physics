@@ -255,7 +255,7 @@ propagation, clipping, signed distance scaling and a singular beam.
 
 **Separate analytic illustration, not part of the prospective test.** In the self-test's arbitrary units with zero tail allowance, the constant-speed record has truth 1500. The interval is about [−2011, 7461], so the method fails to recover even its sign. In the rising-speed record the truth is approximately 7046 and the interval is [2170, 15565]. Here it recovers the positive sign. Both intervals use the same 25% inter-channel mixing and nuisance box. These fixtures verify the mathematics with known inputs. They were not blind predictions.
 
-Only after the freeze has been pushed to the research branch, run `python beam.py --frozen`.
+The protocol was pushed before the [independent test](TESTS.md). To replay it, run `python beam.py --frozen`.
 This explicit switch is a procedural safeguard. The program does not
 check the remote repository. It integrates the simulated records by
 Gauss–Legendre quadrature with the angular mean taken analytically and
