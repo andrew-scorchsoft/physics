@@ -2,6 +2,12 @@
 
 D263 · 29 December 2026 · Claude Code agent, observational fingerprints. No specialist has checked this.
 
+> **Correction by the lead, after a [prior search](H2-PRIOR.md).** The text below is kept as first written.
+>
+> - "Every medium that adds one massless scalar wave" is **FALSE**. The boxed ratio fails for theories with extra derivative couplings ($\alpha_H$ or $\beta_1$ not zero), including a healthy one. It holds only for a minimal, linear scalar wave.
+> - Part of it is **KNOWN**: [Cheng, Luty, Mukohyama and Thaler](https://arxiv.org/abs/hep-th/0603010) (eq. 4.17) have $\alpha_2$ as share over $c_S^2$ for one theory, with the solar-spin limit.
+> - The suggested limit on slow, unscreened dark energy is **dead**. In $P(X)$ models, the term that slows the waves also makes the field non-linear near the Sun, so the linear formula doesn't apply there. The unscreened models we found being fitted to data have $c_S=1$, where $\alpha_2=0$.
+
 **Short answer.** Two relations survive the free parameters. The better one ties three measurable numbers together and holds for every medium that adds one massless scalar wave to Einstein's gravity. Its core is already published for Einstein-aether theory. No unexplained signal in our list fits. This doesn't meet the bar for a breakthrough.
 
 Scripts: [h_scalar_speed.py](h_scalar_speed.py), [h_bounds.py](h_bounds.py). I used published limits only and opened no dataset.
