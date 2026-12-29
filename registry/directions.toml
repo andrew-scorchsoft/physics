@@ -3326,7 +3326,7 @@ notes = "explorations/histories-select-geometry/README.md"
 [[direction]]
 id = "D213"
 title = "Can an ordinary plane gravitational wave force a small impossible flat order?"
-status = "done"
+status = "active" # Foundations 11 manuscript and independent checks
 outcome = "R513–517. A fixed 50-event order occurs in a symmetric plane wave and near every nonzero Weyl point. It excludes a single flat chart with inherited comparisons. The first coordinate prescription failed an identity. The corrected one passed a separate test."
 verdict = "Yes. A strict local theorem with geometry-dependent sampling rates. Useful sensitivity and faithful negative comparisons remain open."
 question = "In a causally convex patch of a linearly polarised quadratic vacuum wave before its first focus, does a strict finite order occur that cannot fit in flat four-space? Give a lower bound on its sampling probability or prove that all such orders fit."
