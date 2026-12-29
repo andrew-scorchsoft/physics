@@ -3787,3 +3787,61 @@ spark = "F16 needs no physical inversion if two linear transport controls exist.
 closest = "Forward correlator protocols and toric phase designs supply ingredients, without pricing this common transport and sealed reader."
 searched = "29 December 2026. SEARCH and FINAL-SEARCH in records-and-access, with F15 and F14 interface comparisons. No general physical implication found."
 notes = "explorations/records-and-access/RESTART.md"
+
+[[direction]]
+id = "D245"
+title = "Can transfer to hidden oscillations imitate the slowing of every clock?"
+status = "done"
+question = "When a calibrated clock can exchange excitation with a passive sector, how closely can several tunings reproduce a common time dilation without giving away the transfer? Can the same kind of positive response explain an exterior halo or select three dimensions?"
+why = "This could separate an extra physical channel from a change of time standard, and restrict a class of baryonic explanations of flat galaxy speeds."
+first = "Compare peak positions and absolutely calibrated weights, then challenge the inference with a different bath or coupling. Check extended sources and dimension separately."
+kill = "A time redefinition with no independent readout has no signal. Drop any universal bound refuted by a positive passive example or already obtained by spectral interpolation."
+from = ["R553","R50"]
+spark = "Andrew Ward, 29 December 2026. Could a plucked mode share its oscillation with gravity and so change a clock or build a halo?"
+closest = "The finite gravitating clock study supplies its interaction. The one-force tests assume a force law. Neither derives the interaction from a loss of clock strength."
+searched = "29 December 2026. Separate initial and final searches on spectral interpolation, static forces and dimension. See the search notes linked in the exploration."
+notes = "explorations/clock-mode-transfer/README.md"
+outcome = "F17 gives sharp calibrated clock tests. G41 bounds extended static sources and the cost of extra mass. F18 prices a planar explanation of a bulk response."
+verdict = "The specified hidden modes cannot hide a common shift throughout a fine scan with substantial weight. Neither this nor the two spatial tests establishes a common gravitational mechanism."
+
+[[direction]]
+id = "D246"
+title = "How much control of a second mode defeats the clock test?"
+status = "idea"
+question = "With a fixed readout e and slope operator P_e plus eta times an orthogonal rank-one projector, how does the maximum length of a successful frequency scan depend on the second slope eta and the resolution?"
+why = "In a laboratory the knob may tune more than one bare mode. A bound that survives measured cross-sensitivity could distinguish a genuine additional interaction from that fault."
+first = "Bound the difference of the two projected resolvents and seek exact affine eigenbranches in a positive three-mode pencil. Keep the first moment and both slopes calibrated."
+kill = "A two-mode example tracks any desired slope with arbitrarily small leakage, or an existing matrix spectral estimate gives the sharp law."
+from = ["D245","R586"]
+spark = "One fixed mode permits cubic contact with a redshifted line. A coupling tuned from scratch each time escapes the obstruction."
+closest = "Rank-one and finite-rank spectral averaging in FINAL-CLOCK.md."
+searched = "29 December 2026. Finite-rank spectral averaging, matrix Clark measures, eigenvalue speed and concentration near moving spectral targets. No sharp cross-sensitivity law located."
+notes = "explorations/clock-mode-transfer/FRACTION.md"
+
+[[direction]]
+id = "D247"
+title = "What can a finite pulse reveal about a hidden spatial direction?"
+status = "idea"
+question = "For a source and detector of known finite aperture, which time gates and steady readings force the largest lower bound on positive planar spectral weight at fixed noise and duration?"
+why = "The continuum frequency constraint costs spectral weight, while point samples can miss resonances. A real probe has finite time and size."
+first = "Choose radial source and receiver profiles, compact time gates and an error box. Form the moment cone of the smeared retarded kernels and compare optimal dual filters with the ideal band bound."
+kill = "Published bounds on smeared spectra already give the same optimal gates, or no finite protocol separates a calibrated budget."
+from = ["D245","R591"]
+spark = "A continuum on a plane can reproduce every linear bulk pulse at infinite spectral cost. Neither the sharp front nor a continuous frequency band is a finite record."
+closest = "PLANE-SEARCH.md and work on bounding smeared spectral functions."
+searched = "29 December 2026. Finite-aperture Huygens tests, finite-time matching, positive spectral reconstruction and noisy moment optimisation. No solution for the joint aperture design found."
+notes = "explorations/clock-mode-transfer/PLANE.md"
+
+[[direction]]
+id = "D248"
+title = "Can resolved velocity data certify a smooth outer force measurement?"
+status = "idea"
+question = "With a known telescope beam, bounded departures from circular motion and a resolved tracer map, what upper and lower bounds on the signed radial force average remain valid?"
+why = "The exterior test survives a limited amount of unmodelled mass. A galaxy survey measures emission and projected velocities, so relating them to this statistic is the remaining hurdle."
+first = "Use an axisymmetric thin tracer with inclination bounds. Forward model line profiles and optimise the two smoothed force windows over admissible brightness and streaming errors before choosing a galaxy."
+kill = "Admissible velocity and brightness rearrangements make every certificate vacuous or a published inversion already supplies this bound."
+from = ["D245","R590"]
+spark = "Squaring a beam-averaged speed misses its within-beam variance. A tiny ring defeats abrupt radial bins."
+closest = "The galactic-inference dead ends, THINGS mass models and HALO-SEARCH.md."
+searched = "29 December 2026. Resolved rotation curves, beam smearing, tilted rings, non-circular flows, Yukawa slopes, annular filters and tails. No bound on this signed force statistic located."
+notes = "explorations/clock-mode-transfer/APERTURE.md"

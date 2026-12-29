@@ -5106,3 +5106,97 @@ status = "numerical"
 claim = "P48 passed. At block size 64 the coherent packet goes from zero hits to over 99.65% at the withheld cut. The real inverse column on the ten-site fixture is 127/128."
 why = "Matrix instruments, independently checked scalar sums, graph routing, exhaustive seeds and intersection counts agree on the frozen settings."
 weak = "Synthetic controls only."
+
+[[result]]
+id = "R583"
+paper = "F17"
+status = "proved"
+checked = "blind"
+claim = "For a positive rank-one tuning family and distinct proportional targets the maximum weakest line weight is 1/(1+d+τ), with d=1/a−1 and τ the explicit rank-two penalty of Section 2."
+why = "A single positive energy form bounds all lines. Its Schur complement gives a rank-two problem and the optimal Gram matrix builds an attaining device. Two derivations agreed."
+weak = "The calibrated bare mode alone changes. The optimum may require a zero energy eigenvalue at the first setting."
+
+[[result]]
+id = "R584"
+paper = "F17"
+status = "proved"
+checked = "read"
+claim = "Two matrix inequalities exactly test arbitrary distinct target lines and weight floors under common lower and upper bounds on the full coupled spectrum."
+why = "The two endpoint Schur complements force a compatible Gram quotient even at singularity. A separate reader checked the kernel conditions."
+weak = "Uses classical boundary interpolation forms. These are exact atoms and interior frequencies."
+
+[[result]]
+id = "R585"
+paper = "F17"
+status = "proved"
+checked = "read"
+claim = "For a fixed nontrivial positive scan and fixed slowing factor, the optimal minimum unresolved band weight on n equally spaced settings scales as 1/n plus relative band half-width. On the whole interval it scales as the relative half-width."
+why = "Separated spectral projections yield a common energy matrix. A discrete Hilbert transform controls its perturbation. The finite line design and a padded grid of hidden modes give the lower orders. Readers checked the gap argument and thinning."
+weak = "The constants depend on the scan and shift. The statement is not uniform at zero shift."
+
+[[result]]
+id = "R586"
+paper = "F17"
+status = "proved"
+checked = "blind"
+claim = "For fixed 0<a<1 and 0<w<1 the greatest length of the scan retaining weight w within ε of ax is of order ε^(1/3) if w≤a and ε if w>a."
+why = "Packing successful settings bounds their spread. Two hidden modes realise cubic contact, with a small slope correction at equality. A separate derivation via a function with one negative square found the same threshold."
+weak = "Supremum over devices for each resolution, with one fixed interaction during each scan. No bounds here on experimental weight-estimation errors."
+
+[[result]]
+id = "R587"
+paper = "F17"
+status = "proved"
+checked = "read"
+claim = "Even arbitrarily faint positive weight in every moving band of half-width ε requires order at least 1/ε distinct coupled hidden frequencies in a finite bath. That order suffices for order ε weight, even with a fixed upper energy bound above the scan."
+why = "An interior complex response excludes approximation on too much of the band away from poles. The padded grid places a visible root in each gap. Separate readers checked the harmonic and pole estimates."
+weak = "Counts coupled frequencies. It does not count particles or imply a universal energy cost."
+
+[[result]]
+id = "R588"
+exploration = "explorations/clock-mode-transfer/TESTS.md"
+status = "numerical"
+claim = "P49 passed at all sixteen settings. At factor 4/5 on 1, 2 and 4 the weakest exact line retains 0.711449 to six places. No allowed bath can keep 0.72 in all three bands of half-width 0.0001."
+why = "Full diagonalisation agrees with exact cofactor residues. Two rational energy witnesses independently exclude 72 percent."
+weak = "A synthetic benchmark at a deliberately large shift."
+
+[[result]]
+id = "R589"
+paper = "G41"
+status = "proved"
+checked = "read"
+claim = "For positive static Yukawa mixtures and a nonnegative source in a cylinder of radius A and half-height H, the azimuthal mean inward pull g obeys d log(R²g)/d log R ≤3H²/(R²+H²) at R>A and R−A≥3H. The ceiling and uniform factor three are sharp."
+why = "Two angular identities and a single sign change give the inequality for every ring and range. An axial pair attains it. Small raised rings rule out smaller uniform factors. Independent readers checked the corrected coefficients."
+weak = "Needs an exterior and the whole exchange potential to have the specified sign. Circular speeds need additional symmetry and dynamical assumptions."
+
+[[result]]
+id = "R590"
+paper = "G41"
+status = "proved"
+checked = "read"
+claim = "Smooth separated radial averages of the corrected outer force admit a sharp one-sided allowance GM W_L max(k′/R) for arbitrary extra mass at most M under the stated spectral calibration. Abrupt bins can diverge."
+why = "Weak differentiation moves the derivative onto the measurement weights. Equal-area rearrangement gives the bound and short ranges approach it. A separate reader checked the singular ring and sharpness."
+weak = "This measures forces. Beam-averaged velocities and uncalibrated spectra do not give that statistic directly."
+
+[[result]]
+id = "R591"
+paper = "F18"
+status = "proved"
+checked = "read"
+claim = "In the doubled scalar normalisation, matching finitely many exact static wave numbers and an almost-everywhere band with reflection tolerance ρ costs total planar weight Σq plus bandwidth times log(1/ρ)/π. A finite semidefinite optimisation handles static error bars."
+why = "Factor the band attenuation and apply positive-real interpolation to the residual. A real skew-symmetric construction handles singular data. Independent checks included endpoint limits and earlier matching formulas."
+weak = "A specialisation of known matching theory. Requires a continuous band, identical source and readout, prescribed dispersion and calibrated total coupling."
+
+[[result]]
+id = "R592"
+exploration = "explorations/clock-mode-transfer/PLANE.md"
+status = "false"
+claim = "An inverse-square field and a sharp pulse together force three spatial dimensions from observations restricted to one plane."
+why = "The known planar scalar continuum with constant mass density in spectral space reproduces the entire restricted linear response. Its total weight is infinite."
+
+[[result]]
+id = "R593"
+exploration = "explorations/clock-mode-transfer/SCAN.md"
+status = "false"
+claim = "A shifted frequency alone forces an appreciable loss of line strength in every stable oscillator model."
+why = "At one setting place the remaining weight high enough to preserve the bare mean. With completely retuned couplings this works throughout a scan. A change of time standard has no such weight cost."

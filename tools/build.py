@@ -140,6 +140,7 @@ def page_map():
     short["F08"] = "Record survival"
     short["F09"] = "Incomplete causal orders"
     short["F10"] = "Shared storage and decoding"
+    short.update({"F17": "A tunable clock and hidden modes", "F18": "Planar spectral weight", "G41": "Exterior forces from extended sources"})
     short["F14"] = "The finite cost of modular dilation"
     short["F15"] = "Access to a finite interval"
     short["F16"] = "What a fixed verifier can see"

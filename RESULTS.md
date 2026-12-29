@@ -594,6 +594,17 @@ None of this says whether a result matters, or whether specialists already know 
 | [R575](#r575) | A local array with dark spectator blank and named miss rates eᵢ misses a coherent one-particle signal with probability at most the fractional chromatic number of the input conflict graph times the weighted mean miss. Equal blocks attain the capped bound. | ✅ Proved | 👀 Read only | [notes](explorations/records-and-access/ACCESS.md) |
 | [R576](#r576) | With tied A and C phase leads, individual Walsh orthogonality permits one detector to miss the entire repeated-line orbit despite vanishing named error. Pair-orthogonal phases bound mean miss by twice the calibrated error. | ✅ Proved | 👀 Read only | [notes](explorations/records-and-access/MASKS.md) |
 | [R577](#r577) | P48 passed. At block size 64 the coherent packet goes from zero hits to over 99.65% at the withheld cut. The real inverse column on the ten-site fixture is 127/128. | 🔢 Numerical |  | [notes](explorations/records-and-access/TESTS.md) |
+| [R583](#r583) | For a positive rank-one tuning family and distinct proportional targets the maximum weakest line weight is 1/(1+d+τ), with d=1/a−1 and τ the explicit rank-two penalty of Section 2. | ✅ Proved | 👥 Found twice | [F17](PAPERS.md#f17) |
+| [R584](#r584) | Two matrix inequalities exactly test arbitrary distinct target lines and weight floors under common lower and upper bounds on the full coupled spectrum. | ✅ Proved | 👀 Read only | [F17](PAPERS.md#f17) |
+| [R585](#r585) | For a fixed nontrivial positive scan and fixed slowing factor, the optimal minimum unresolved band weight on n equally spaced settings scales as 1/n plus relative band half-width. On the whole interval it scales as the relative half-width. | ✅ Proved | 👀 Read only | [F17](PAPERS.md#f17) |
+| [R586](#r586) | For fixed 0<a<1 and 0<w<1 the greatest length of the scan retaining weight w within ε of ax is of order ε^(1/3) if w≤a and ε if w>a. | ✅ Proved | 👥 Found twice | [F17](PAPERS.md#f17) |
+| [R587](#r587) | Even arbitrarily faint positive weight in every moving band of half-width ε requires order at least 1/ε distinct coupled hidden frequencies in a finite bath. That order suffices for order ε weight, even with a fixed upper energy bound above the scan. | ✅ Proved | 👀 Read only | [F17](PAPERS.md#f17) |
+| [R588](#r588) | P49 passed at all sixteen settings. At factor 4/5 on 1, 2 and 4 the weakest exact line retains 0.711449 to six places. No allowed bath can keep 0.72 in all three bands of half-width 0.0001. | 🔢 Numerical |  | [notes](explorations/clock-mode-transfer/TESTS.md) |
+| [R589](#r589) | For positive static Yukawa mixtures and a nonnegative source in a cylinder of radius A and half-height H, the azimuthal mean inward pull g obeys d log(R²g)/d log R ≤3H²/(R²+H²) at R>A and R−A≥3H. The ceiling and uniform factor three are sharp. | ✅ Proved | 👀 Read only | [G41](PAPERS.md#g41) |
+| [R590](#r590) | Smooth separated radial averages of the corrected outer force admit a sharp one-sided allowance GM W_L max(k′/R) for arbitrary extra mass at most M under the stated spectral calibration. Abrupt bins can diverge. | ✅ Proved | 👀 Read only | [G41](PAPERS.md#g41) |
+| [R591](#r591) | In the doubled scalar normalisation, matching finitely many exact static wave numbers and an almost-everywhere band with reflection tolerance ρ costs total planar weight Σq plus bandwidth times log(1/ρ)/π. A finite semidefinite optimisation handles static error bars. | ✅ Proved | 👀 Read only | [F18](PAPERS.md#f18) |
+| [R592](#r592) | An inverse-square field and a sharp pulse together force three spatial dimensions from observations restricted to one plane. | ❌ False |  | [notes](explorations/clock-mode-transfer/PLANE.md) |
+| [R593](#r593) | A shifted frequency alone forces an appreciable loss of line strength in every stable oscillator model. | ❌ False |  | [notes](explorations/clock-mode-transfer/SCAN.md) |
 
 ## Details
 
@@ -1080,6 +1091,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Pull leaves a scatter of 0.135 powers of ten, against 0.177 for density. A second agent agreed without seeing our method or answer.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
 - **Weak point:** Mostly known already (astro-ph/0403610, 1610.08981). Pull is itself a measure of mass per unit area.
+- **Used in:** [D245](DIRECTIONS.md#d245)
 - **Source:** [notes](explorations/one-force)
 
 <a id="r51"></a>
@@ -6083,7 +6095,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Extreme-mode return is necessary and exact on symmetric populations within the phase arc. Reflection and positive adjacent coherences attain the prescribed bound. A separate calculation recovered the adjustable programme. Review challenged asymmetric inputs, battery phases and mixed marks.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Separate tests on identical preparations, charged external control assumptions, short phase arcs, fixed midpoint and no leaked sector label. General Q0755 remains open.
-- **Used in:** [D234](DIRECTIONS.md#d234)
+- **Used in:** [D234](DIRECTIONS.md#d234), [D245](DIRECTIONS.md#d245)
 - **Source:** [notes](explorations/finite-gravitating-clocks/FRONTIER.md)
 
 <a id="r554"></a>
@@ -6454,3 +6466,111 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Matrix instruments, independently checked scalar sums, graph routing, exhaustive seeds and intersection counts agree on the frozen settings.
 - **Weak point:** Synthetic controls only.
 - **Source:** [notes](explorations/records-and-access/TESTS.md)
+
+<a id="r583"></a>
+### R583 · ✅ Proved
+
+**For a positive rank-one tuning family and distinct proportional targets the maximum weakest line weight is 1/(1+d+τ), with d=1/a−1 and τ the explicit rank-two penalty of Section 2.**
+
+- **Why:** A single positive energy form bounds all lines. Its Schur complement gives a rank-two problem and the optimal Gram matrix builds an attaining device. Two derivations agreed.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** The calibrated bare mode alone changes. The optimum may require a zero energy eigenvalue at the first setting.
+- **Source:** [F17](PAPERS.md#f17)
+
+<a id="r584"></a>
+### R584 · ✅ Proved
+
+**Two matrix inequalities exactly test arbitrary distinct target lines and weight floors under common lower and upper bounds on the full coupled spectrum.**
+
+- **Why:** The two endpoint Schur complements force a compatible Gram quotient even at singularity. A separate reader checked the kernel conditions.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Uses classical boundary interpolation forms. These are exact atoms and interior frequencies.
+- **Source:** [F17](PAPERS.md#f17)
+
+<a id="r585"></a>
+### R585 · ✅ Proved
+
+**For a fixed nontrivial positive scan and fixed slowing factor, the optimal minimum unresolved band weight on n equally spaced settings scales as 1/n plus relative band half-width. On the whole interval it scales as the relative half-width.**
+
+- **Why:** Separated spectral projections yield a common energy matrix. A discrete Hilbert transform controls its perturbation. The finite line design and a padded grid of hidden modes give the lower orders. Readers checked the gap argument and thinning.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The constants depend on the scan and shift. The statement is not uniform at zero shift.
+- **Source:** [F17](PAPERS.md#f17)
+
+<a id="r586"></a>
+### R586 · ✅ Proved
+
+**For fixed 0<a<1 and 0<w<1 the greatest length of the scan retaining weight w within ε of ax is of order ε^(1/3) if w≤a and ε if w>a.**
+
+- **Why:** Packing successful settings bounds their spread. Two hidden modes realise cubic contact, with a small slope correction at equality. A separate derivation via a function with one negative square found the same threshold.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Supremum over devices for each resolution, with one fixed interaction during each scan. No bounds here on experimental weight-estimation errors.
+- **Used in:** [D246](DIRECTIONS.md#d246)
+- **Source:** [F17](PAPERS.md#f17)
+
+<a id="r587"></a>
+### R587 · ✅ Proved
+
+**Even arbitrarily faint positive weight in every moving band of half-width ε requires order at least 1/ε distinct coupled hidden frequencies in a finite bath. That order suffices for order ε weight, even with a fixed upper energy bound above the scan.**
+
+- **Why:** An interior complex response excludes approximation on too much of the band away from poles. The padded grid places a visible root in each gap. Separate readers checked the harmonic and pole estimates.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Counts coupled frequencies. It does not count particles or imply a universal energy cost.
+- **Source:** [F17](PAPERS.md#f17)
+
+<a id="r588"></a>
+### R588 · 🔢 Numerical
+
+**P49 passed at all sixteen settings. At factor 4/5 on 1, 2 and 4 the weakest exact line retains 0.711449 to six places. No allowed bath can keep 0.72 in all three bands of half-width 0.0001.**
+
+- **Why:** Full diagonalisation agrees with exact cofactor residues. Two rational energy witnesses independently exclude 72 percent.
+- **Weak point:** A synthetic benchmark at a deliberately large shift.
+- **Source:** [notes](explorations/clock-mode-transfer/TESTS.md)
+
+<a id="r589"></a>
+### R589 · ✅ Proved
+
+**For positive static Yukawa mixtures and a nonnegative source in a cylinder of radius A and half-height H, the azimuthal mean inward pull g obeys d log(R²g)/d log R ≤3H²/(R²+H²) at R>A and R−A≥3H. The ceiling and uniform factor three are sharp.**
+
+- **Why:** Two angular identities and a single sign change give the inequality for every ring and range. An axial pair attains it. Small raised rings rule out smaller uniform factors. Independent readers checked the corrected coefficients.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Needs an exterior and the whole exchange potential to have the specified sign. Circular speeds need additional symmetry and dynamical assumptions.
+- **Source:** [G41](PAPERS.md#g41)
+
+<a id="r590"></a>
+### R590 · ✅ Proved
+
+**Smooth separated radial averages of the corrected outer force admit a sharp one-sided allowance GM W_L max(k′/R) for arbitrary extra mass at most M under the stated spectral calibration. Abrupt bins can diverge.**
+
+- **Why:** Weak differentiation moves the derivative onto the measurement weights. Equal-area rearrangement gives the bound and short ranges approach it. A separate reader checked the singular ring and sharpness.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** This measures forces. Beam-averaged velocities and uncalibrated spectra do not give that statistic directly.
+- **Used in:** [D248](DIRECTIONS.md#d248)
+- **Source:** [G41](PAPERS.md#g41)
+
+<a id="r591"></a>
+### R591 · ✅ Proved
+
+**In the doubled scalar normalisation, matching finitely many exact static wave numbers and an almost-everywhere band with reflection tolerance ρ costs total planar weight Σq plus bandwidth times log(1/ρ)/π. A finite semidefinite optimisation handles static error bars.**
+
+- **Why:** Factor the band attenuation and apply positive-real interpolation to the residual. A real skew-symmetric construction handles singular data. Independent checks included endpoint limits and earlier matching formulas.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A specialisation of known matching theory. Requires a continuous band, identical source and readout, prescribed dispersion and calibrated total coupling.
+- **Used in:** [D247](DIRECTIONS.md#d247)
+- **Source:** [F18](PAPERS.md#f18)
+
+<a id="r592"></a>
+### R592 · ❌ False
+
+**An inverse-square field and a sharp pulse together force three spatial dimensions from observations restricted to one plane.**
+
+- **Why:** The known planar scalar continuum with constant mass density in spectral space reproduces the entire restricted linear response. Its total weight is infinite.
+- **Source:** [notes](explorations/clock-mode-transfer/PLANE.md)
+
+<a id="r593"></a>
+### R593 · ❌ False
+
+**A shifted frequency alone forces an appreciable loss of line strength in every stable oscillator model.**
+
+- **Why:** At one setting place the remaining weight high enough to preserve the bare mean. With completely retuned couplings this works throughout a scan. A change of time standard has no such weight cost.
+- **Source:** [notes](explorations/clock-mode-transfer/SCAN.md)

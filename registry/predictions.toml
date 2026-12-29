@@ -720,3 +720,19 @@ tested_by = "OpenAI Codex, independent P48 implementation and distinct scalar an
 outcome = "Frozen at a9f1033c. All 45 detector and 16 graph rows passed, together with all small masks and both exact column calculations. See R577."
 date = "2026-12-29"
 by = "OpenAI Codex, access investigation"
+
+[[prediction]]
+id = "P49"
+title = "How much of a tuned oscillator survives a common fractional shift?"
+expect = "For the specified three settings and factor 4/5 the design retains between 71.0% and 71.3% at its weakest target. Even an unresolved band of half-width 0.0001 cannot reach 72% everywhere in this class. Two further devices should meet the formula."
+because = "D245 changes the interaction of the clock problem. One positive energy form must accommodate every setting, including the clock before mixing."
+from = ["R553"]
+where = "explorations/clock-mode-transfer/FREEZE.md. Synthetic spectra and interval exclusion."
+fails_if = "Any missed threshold, eigenvalue or spectral weight outside the specified tolerances, or failure of the interval certificate."
+rivals = "This is a check on a passive device design. A direct change of frequency can retain all the weight."
+status = "passed"
+date = "2026-12-29"
+by = "OpenAI Codex, D245 lead before numerical spectra"
+tested_by = "OpenAI Codex, separate full diagonalisation and rational quadratic form"
+tested_on = "2026-12-29"
+outcome = "Pushed at 558ef804. Minimum weights 0.711449, 0.577598 and 0.810425. The proposed 72% band retention would force negative energy by an exact rational certificate. See TESTS.md. No external measurements."

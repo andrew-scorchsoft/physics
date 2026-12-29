@@ -48,6 +48,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P45](#p45) | Two independent marks and two copies of one mark give different clock fringes | ✅ Came true | R553 |
 | [P46](#p46) | Where a failed reader sits and which way an interval moves | ✅ Came true | R543, R550 |
 | [P48](#p48) | Can a well calibrated array miss a whole coherent packet? | ✅ Came true | R564, R561 |
+| [P49](#p49) | How much of a tuned oscillator survives a common fractional shift? | ✅ Came true | R553 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P37](#p37) | One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave | ❌ Wrong | R513 |
@@ -690,3 +691,16 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** Any specified identity fails at 1e-10, including the delivery rounds, or either packet threshold fails.
 - **Who else would predict it:** No natural medium is inferred. Reader phases are supplied.
 - **What happened (2026-12-29):** Frozen at a9f1033c. All 45 detector and 16 graph rows passed, together with all small masks and both exact column calculations. See R577.
+
+<a id="p49"></a>
+### P49 · How much of a tuned oscillator survives a common fractional shift?
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** For the specified three settings and factor 4/5 the design retains between 71.0% and 71.3% at its weakest target. Even an unresolved band of half-width 0.0001 cannot reach 72% everywhere in this class. Two further devices should meet the formula.
+- **Why:** D245 changes the interaction of the clock problem. One positive energy form must accommodate every setting, including the clock before mixing.
+- **Follows from:** [R553](RESULTS.md#r553)
+- **Where to look:** explorations/clock-mode-transfer/FREEZE.md. Synthetic spectra and interval exclusion.
+- **We'd be wrong if:** Any missed threshold, eigenvalue or spectral weight outside the specified tolerances, or failure of the interval certificate.
+- **Who else would predict it:** This is a check on a passive device design. A direct change of frequency can retain all the weight.
+- **What happened (2026-12-29):** Pushed at 558ef804. Minimum weights 0.711449, 0.577598 and 0.810425. The proposed 72% band retention would force negative energy by an exact rational certificate. See TESTS.md. No external measurements.

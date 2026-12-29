@@ -1,0 +1,238 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,xcolor,fancyhdr,microtype,titlesec}
+\usepackage[margin=26mm,headheight=15pt,headsep=8mm,footskip=13mm]{geometry}
+\definecolor{ink}{HTML}{17354A}
+\definecolor{teal}{HTML}{006960}
+\definecolor{mist}{HTML}{EAF4F2}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal]{hyperref}
+\hypersetup{pdftitle={Spectral weight under a moving frequency target},pdfauthor={Andrew Lee Ward},pdfsubject={A test for clocks coupled to fixed hidden modes}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Spectral weight in a moving window}
+\fancyhead[R]{\footnotesize\sffamily\bfseries\color{teal}WORKING PAPER}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}Andrew Lee Ward\enspace $\cdot$\enspace 29 December 2026}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus .5pt minus .5pt}
+\setlength{\emergencystretch}{1.7em}
+\titleformat{\section}{\color{ink}\sffamily\bfseries\Large}{\textcolor{teal}{\thesection}}{.65em}{}
+\titleformat{\subsection}{\color{teal}\sffamily\bfseries\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{10pt}{4pt}
+\titlespacing*{\subsection}{0pt}{7pt}{1pt}
+\newcommand{\arx}[1]{\href{https://arxiv.org/pdf/#1}{arXiv:#1}}
+\newcommand{\take}[1]{\par\smallskip\noindent\begingroup\setlength{\fboxsep}{9pt}\colorbox{mist}{\parbox{\dimexpr\linewidth-18pt\relax}{\sffamily\color{ink}#1}}\par\endgroup\smallskip}
+\newcommand{\R}{\mathbb R}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\Rea}{\operatorname{Re}}
+\newcommand{\Ima}{\operatorname{Im}}
+\newcommand{\Id}{\mathrm{Id}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\PlaneRef}[2]{\par\noindent\hangindent=2em\hangafter=1\makebox[2em][l]{\color{teal}\textbf{[#1]}}#2}
+\raggedbottom
+
+\newcommand{\lead}[1]{\par\noindent\textcolor{teal}{\sffamily\bfseries #1}\enspace}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\begin{document}
+{\fontsize{24}{28}\selectfont\sffamily\bfseries\color{ink}How often can a coupled oscillator\\imitate a slower clock?\par}
+\vspace{3pt}
+{\large\sffamily\color{teal}Spectral weight under a moving frequency target\par}
+\vspace{5pt}
+{\sffamily Andrew Lee Ward\hfill 29 December 2026\par}
+\smallskip{\color{teal}\hrule height .8pt}\medskip
+\lead{Abstract}A clock coupled to unobserved modes can exhibit the expected shifted frequency at one setting while placing arbitrarily little spectral weight elsewhere. We ask whether this remains possible as a single control changes the clock frequency. For a stable rank-one family we calculate the best simultaneous line weights, without assuming a spectral gap. We then allow whole frequency windows and derive bounds uniform over baths chosen separately for each resolution. A fixed threshold produces two different powers of the window width. We give matching constructions, a mode count and a finite energy version.
+
+\section{What an experiment would measure}
+An observer excites a calibrated mode $e$, then measures its return amplitude, including phase. Let $\hbar=1$, fix $0<X<M$, choose $x\in[X,M]$, and write
+\[
+ H_x=H_X+(x-X)|e\rangle\langle e|,\qquad
+ H_X\ge0,\quad \|e\|=1,\quad e\in{\cal D}(H_X),\quad \langle e,H_X e\rangle=X.
+\]
+The self-adjoint $H_X$ may have continuous spectrum. In the splitting by $e$, the upper left entry is $x$ and the hidden block $B$ and coupling $g$ stay fixed. Energies are relative to one fixed ground. The return amplitude is the Fourier transform of the probability measure $\mu_x(I)=\langle e,{\bf1}_{I}(H_x)e\rangle$. A target at $a x$ for $0<a<1$ imitates a fixed fractional slowing. Put $P_\epsilon(x)=\mu_x([a x-\epsilon,a x+\epsilon])$.
+
+\take{Fix any threshold $0<w<1$. As resolution improves, the greatest possible length of the set where $P_\epsilon(x)\ge w$ scales as $\epsilon^{1/3}$ when $w\le a$ and as $\epsilon$ when $w>a$. The bath can be chosen for the resolution but must stay fixed during the scan.}
+
+For example, if $a=0.8$, tightening a window by a factor of a thousand changes the characteristic successful length by a factor of ten at threshold $0.7$ and a thousand at $0.9$. These are powers in asymptotic bounds with unspecified constants. They do not predict exact ratios for a particular apparatus.
+
+The measured weight refers to a normalised preparation and readout. It is neither the energy carried away nor the height of a peak. A frequency-dependent detector or control acting on hidden modes would change the experiment. A universal change of proper time rescales the calibration too. That comparison of clocks lies outside the family above.
+
+\newpage
+\section{A sharp bound at finitely many settings}
+At distinct settings $x_i$ in $[X,M]$ including its endpoints, $n\ge2$, take $y_i=a x_i$ for $0<a<1$. Write $d=1/a-1$, $D=\operatorname{diag}(y_i)$, $p=aX$, $b=aM$ and
+
+\[
+ T=2nd-d^2\sum_i y_i/X,\qquad
+ \tau=\frac{\sqrt{T^2+4d^2[(\sum_i y_i)(\sum_i1/y_i)-n^2]}-T}{2}.
+\]
+
+\lead{Exact lines.} Over all allowed baths the maximum of the least designated line weight is $1/(1+d+\tau)$. The value is attainable in dimension at most $n+1$. It is a supremum for a strictly positive device.
+
+\subsection{A common energy form}
+Allow windows $I_i=[y_i-\epsilon,y_i+\epsilon]$ with $2\epsilon$ smaller than the least separation. The following calculation works on any subset of settings, keeping the original $X$. Set $w=\min_i w_i$ and assume $w>0$.
+Let $w_i$ be the mass in band $i$, and $v_i={\bf1}_{I_i}(H_{x_i})e/w_i$, so $\langle e,v_i\rangle=1$ and $\|v_i\|^2=1/w_i$. Write $s_i$ for an independent frequency drawn from the conditional measure in band $i$, $\bar s_i$ for its mean. The form of $H_X$ on $e,v_1,\ldots,v_n$ has top entry $X$, first column below it $\ell_i=X+\bar s_i-x_i$, and lower block $C$ with
+
+\[
+ C_{ii}=X-x_i+\bar s_i/w_i,\qquad
+ C_{ij}=X+\mathbb E\frac{x_i s_j-x_j s_i}{s_i-s_j}\quad(i\ne j).
+\]
+
+Indeed between separated bands the overlap of the two spectral projections is obtained by dividing the perturbation by $s_i-s_j$. To see this without assuming a joint spectral law, for $P_i={\bf1}_{I_i}(H_{x_i})$ the overlap operator $A=P_iP_j$ between the band spaces satisfies $H_{x_i} A-A H_{x_j}=(x_i-x_j)P_i|e\rangle\langle e|P_j$ there. If band $i$ lies above $j$, integrate the right side between $e^{-tH_{x_i}}$ and $e^{tH_{x_j}}$ from zero to infinity on those spaces. The gap gives norm convergence and integrating the derivative proves the identity. The other ordering follows by adjunction. Taking the matrix element with the projected probes gives the product measure formula. The diagonal and first column follow directly by the spectral theorem. This also covers atoms of arbitrary multiplicity.
+Replace $w_i$ by $w$ on the diagonal, increasing it. Necessarily $C-\ell\ell^*/X\ge0$. At zero width the updated Schur complement is
+
+\[
+ (1/w-1-d)D+d({\bf1}y^*+y{\bf1}^*)-d^2 yy^*/X .
+\]
+
+After congruence by $D^{-1/2}$ the last two terms together have rank two, trace $T$ and nonzero eigenvalue product $d^2[n^2-(\sum y_i)(\sum1/y_i)]<0$ (restrict to the span of $\sqrt y$ and $1/\sqrt y$). Their lower eigenvalue is $-\tau$.
+
+This gives $1/w\ge 1+d+\tau$. The price $\tau$ is strictly positive for distinct targets. Positivity of the full energy at the left endpoint is essential to this proof.
+
+\newpage
+\section{Attainment and an energy ceiling}
+For sharpness take a basis $u_i$ with Gram matrix $G=\tau I+d{\bf1}{\bf1}^*$, choose $\langle u_i,g\rangle=d y_i$ and set $Bu_i=y_i u_i+g$. Its form in this basis is $K=\tau D+d({\bf1}y^*+y{\bf1}^*)$, hence it is self-adjoint. The matrix with entries $X,g^*,g,B$ in the clock and hidden splitting is nonnegative by the same Schur complement. At $x_i$ the vector $(1,-u_i)$ has eigenvalue $y_i$ and gives weight at least $1/(1+d+\tau)$. The upper bound forces equality of the minimum even with degeneracy. Replacing $\tau$ by any larger number gives strict positivity. At one setting alone, take a second eigenvalue $U>x$ and weights $(U-x)/(U-y)$ and $(x-y)/(U-y)$, giving mean $x$. The designated weight approaches one.
+
+\subsection{An independent measurement of the energy range}
+Now require \emph{every} full Hamiltonian to obey $L I\le H_x\le U I$ for $X=\min x_i\le x\le M=\max x_i$ with $0\le L<X\le M<U$. Take arbitrary distinct target frequencies $y_i\in(L,U)$ and require atom weights at least $w_i\in(0,1]$. Set $f_i=x_i-y_i$ and $m_i=1/w_i-1$. Form real symmetric matrices
+\[
+ G_{ii}=m_i,\quad K_{ii}=f_i+y_i m_i,\qquad
+ G_{ij}=\frac{f_i-f_j}{y_i-y_j},\quad K_{ij}=\frac{y_i f_i-y_j f_j}{y_i-y_j}\quad(i\ne j).
+\]
+
+\lead{Exact test.} The demands are feasible if and only if both
+\[
+ K-LG-ff^*/(X-L)\ge0,\qquad UG-K-ff^*/(U-M)\ge0 .
+\]
+At most $n$ hidden dimensions suffice. For common $m$, each matrix is a fixed matrix $A$ plus $m$ times a positive diagonal $D$ (respectively $y_i-L$ and $U-y_i$). The minimum $m$ is the maximum of zero and the two numbers $-\lambda_{\min}(D^{-1/2}AD^{-1/2})$. Thus the optimisation is explicit even with a fixed cap.
+
+\lead{Proof.} Take the spectral projections at the atoms. For actual weight $p_i\ge w_i$ write the eigenvector scaled to unit first component as $(1,-u_i)$. For the off-diagonal vector $g$ and hidden block $B$ one has $\langle u_i,g\rangle=f_i$ and $Bu_i=y_i u_i+g$. Taking inner products and using self-adjointness gives the Gram matrix $G$ and the form $K$ of $B$ with $m_i$ initially set to $1/p_i-1$. The two Schur complements are those of $H_X-LI$ and $UI-H_M$. Raising the diagonals to the allowed $m_i$ adds nonnegative diagonal matrices to both tests.
+
+Conversely add both inequalities. This gives $G\ge0$ and $f\perp\ker G$. Both forms vanish on $\ker G$ since they are nonnegative with vanishing sum there, so $K$ also kills that kernel. Choose vectors $u_i$ spanning a space with Gram matrix $G$. There is a unique $g$ in this space with the required overlaps, and a self-adjoint $B$ with form $K$. The column identities in $K$ give $Bu_i=y_i u_i+g$ even on this quotient. The two inequalities bound the entire device at the two endpoint settings and therefore throughout. Each displayed eigenvector contributes weight $w_i$ or more, allowing degeneracies. This proves sufficiency without assuming simple roots.
+
+\lead{One setting.} For $y<x$ this reduces to $w\le(U-x)/(U-y)$. The mean $x$ cannot be reached if too much weight sits at $y$ and the rest cannot exceed $U$. Placing all remaining weight at $U$ attains equality. A cap on the energy of a particular initial state alone does not imply this support condition.
+
+\newpage
+\section{Unresolved lines in a frequency scan}
+\lead{Finite resolution.} Let $w=\min_i\mu_{x_i}([y_i-\epsilon,y_i+\epsilon])$. For equally spaced $y_i$ spanning $[p,b]$ with spacing $h$, $0\le\epsilon\le h/4$, $w>0$, put $L_0=\max_i|X-d y_i|$. Then
+
+\[
+ \frac{1+\epsilon/p}{w}\ge 1+d+\tau-
+ \frac1p\left[
+ \frac{2(b+\epsilon)\epsilon}{a h}(\pi+\pi^2/3)
+ +\frac{n\epsilon(2L_0+\epsilon)}{X}\right]. \tag{1}
+\]
+
+Use only a positive right side. An entrywise alternative for arbitrary gaps is given below.
+
+\lead{Consequence.} Fix $X,M,a$ with $0<X<M$. On an equally spaced grid spanning the scan the optimal worst band weight is of order $1/n+\epsilon/(b-p)$, uniformly in $n\ge2$ as $\epsilon\downarrow0$. Across \emph{every} setting of the interval it is of order $\epsilon/(b-p)$. Constants may depend on the fixed scan. The upper bound permits a different bath for every tolerance, arbitrarily many unresolved lines, arbitrary branch changes and continuous spectra. For the continuum conclusion the infimum over settings replaces the minimum.
+For finite bands, write $s_i=y_i+\delta_i$. The off-diagonal error in $C$ for one draw has entries $(s_i\delta_j-\delta_i s_j)/(a(s_i-s_j))$. Its norm is at most $2(b+\epsilon)\epsilon/a$ times the norm of the matrix with off-diagonal entries $1/(s_i-s_j)$ and zero diagonal. On the unperturbed grid this last norm is at most $\pi/h$, since $1/k$ for nonzero integer $k$ and zero at $k=0$ are Fourier coefficients of a sawtooth of modulus at most $\pi$. Moving the grid changes each entry by at most $4\epsilon/(h^2(i-j)^2)$, hence the norm changes by at most $4\pi^2\epsilon/(3h^2)\le\pi^2/(3h)$ by row and column sums. Expectations preserve this bound. For distinct targets with minimum gap $h>2\epsilon$, one may instead use $(n-1)/(h-2\epsilon)$ for the reciprocal matrix norm. The diagonal error is at most $\epsilon/w$. The outer product error divided by $X$ is at most $n\epsilon(2L_0+\epsilon)/X$ by expansion. Congruence costs at most $1/p$. Testing the unperturbed lowest eigenvector proves (1).
+
+On equally spaced grids $\tau/n$ tends to a strictly positive finite constant, by the Riemann averages of $y$ and $1/y$ and strict Cauchy–Schwarz. The same upper and lower bounds by positive constants hold over all $n\ge2$ by including the finitely many initial grids. If $h\ge4\epsilon$ the subtractions in (1) are $O(n\epsilon)$ for the fixed scan. Otherwise retain every $\lceil4\epsilon/h\rceil$th point from the left. The retained spacing is between $4\epsilon$ and $8\epsilon$, and its right end approaches $b$, so the same Riemann limits apply. A full scan contains such grids as well. This proves the upper orders.
+
+The exact-line construction supplies the lower bound of order $1/n$. Section 6 gives a finite bath achieving a lower bound of order $\epsilon$ simultaneously over the whole interval, which completes the proof. Here and below all asymptotic comparisons use fixed frequency units.
+
+\newpage
+\section{How often can the simulation work?}
+Fix $0<a<1$, $0<X<M$ and $0<w<1$. Let $E$ consist of settings $x\in[X,M]$ with spectral mass at least $w$ in $[a x-\epsilon,a x+\epsilon]$. The mass is measurable by continuous approximation of the closed interval indicator and norm resolvent continuity under the bounded perturbation. Lengths below are Lebesgue lengths. Constants can depend on all four fixed parameters.
+
+\lead{Result.} Over the same class of stable devices, the supremum of $|E|$ is of order $\epsilon^{1/3}$ for $w\le a$ and of order $\epsilon$ for $w>a$. The lower bounds need at most two coupled hidden modes. Optimisation may depend on resolution. The change at equality is about spectral \emph{weight}.
+
+\subsection{Upper bounds}
+
+If $w>a$, take two successful targets at distance $r>2\epsilon$. The overlap identity in Section 2 bounds $\langle v_i,v_j\rangle$ from below by $r/[a(r+2\epsilon)]$. Its modulus is at most $1/w$. Thus $r\le2a\epsilon/(w-a)$ and the successful diameter is $O(\epsilon)$.
+
+Otherwise select a maximal subset of successful targets $y_i=a x_i$ separated by at least $12\epsilon$. Finitely many suffice by packing, and intervals of radius $12\epsilon$ about these $n$ targets cover $aE$. The result is immediate for $n<2$. Keep the original scan endpoints $X$ and $M$ even if they are absent from the sample. Apply the energy form argument of Section 2 at these points. Although irregularly spaced, for every choice of $s_i$ in the nominated bands the matrix with off-diagonal $1/(s_i-s_j)$ and zero diagonal has norm $O(1/\epsilon)$. Round each $y_i$ to a nearest multiple of $2\epsilon$. The rounded matrix is a compression of the integer-grid matrix of norm at most $\pi/(2\epsilon)$. In increasing order both rounded and sampled gaps exceed or equal $10\epsilon|i-j|$. Their difference is at most $4\epsilon$, so the error norm is at most $\sum_{k\ne0}1/(25\epsilon k^2)$ by row sums of absolute values. Thus the off-diagonal error in the energy matrix is $O(1)$. The diagonal error is at most $\epsilon/w$ and the first-column correction costs $O(n\epsilon)=O(1)$. This gives $\tau=O(1)$.
+
+But
+\[
+ (\sum y_i)(\sum1/y_i)-n^2
+ =\sum_{i<j}\frac{(y_i-y_j)^2}{y_i y_j}
+ \ \ge\ \frac{144\epsilon^2}{b^2}\frac{n^2(n^2-1)}{12}.
+\]
+Since $\tau(\tau+T)$ is $d^2$ times this expression and $T\le 2nd$, it follows that $n=O(\epsilon^{-2/3})$. The cover gives the desired upper bound. No smoothness of the bath spectrum was used.
+
+\take{A randomly selected setting is a test. If its distribution is uniform over the scan, the chance that the device passes is $|E|/(M-X)$. For $k$ independent draws with the same fixed device, the chance that all pass is the $k$th power of this number. The statement assumes the weights can be measured without classification errors.}
+\newpage
+\subsection{Two poles are enough}
+
+Choose an interior $x_0$ close enough to $X$ that $4d y_0/5<X$, with $y_0=a x_0$. Use hidden energies $b_1=y_0/2$ and $b_2=5y_0/2$. With $r_j=b_j-y_0$ choose squared couplings $g_j^2=d p_j r_j^2$ where $(p_1,p_2)=(1/4,3/4)$. For $f(t)=\sum g_j^2/(b_j-t)$ direct substitution gives
+\[
+ f(0)=4d y_0/5,\qquad f(y_0)=d y_0,\qquad f'(y_0)=d,\qquad f''(y_0)=0.
+\]
+Thus the full device is strictly positive by the Schur complement test. The moving eigenvalue solves $x=t+f(t)$ and has weight $1/(1+f'(t))$ by normalising its eigenvector. For $|t-y_0|\le l$ the mismatch $|t-a x|$ is $O(l^3)$, with weight tending uniformly to $a$. Since $dx/dt=1+f^\prime(t)\ge1$, the image in settings has length at least $2l$. Taking $l$ a sufficiently small constant times $\epsilon^{1/3}$ proves the lower bound for $w<a$.
+
+For $w=a$ perturb the two squared couplings so as to keep $f(y_0)$ fixed but decrease $f'(y_0)$ by $K l^2$. The map to those two values is invertible since $r_j$ are distinct and nonzero. For any fixed $K$ the changes are $O(l^2)$ and strict positivity survives. The new second derivative at the centre is $O(l^2)$ and the third derivative converges uniformly on the shrinking interval to its original value at the centre. Choose $K$ larger than half the absolute value of that derivative plus one. Taylor expansion then gives $f'(t)\le d$ throughout, retaining the $O(l^3)$ mismatch and attaining weight at least $a$. The device stays fixed as $x$ varies.
+
+For $w>a$ use the two-eigenvalue design at $x_0$, with upper eigenvalue high enough that the designated weight exceeds $w$. Move $x_0$ close enough to $X$ that $x_0-X<y_0$, so stability at $X$ holds. Keep the hidden block and coupling fixed. The designated weight stays above $w$ on a neighbourhood by continuity. The eigenvalue moves by at most $|x-x_0|$ by the variational principle, proving the lower bound on a setting interval of length proportional to $\epsilon$.
+
+At $w=1$, the calibrated mean $x$ precludes any success once $\epsilon<(1-a)X$.
+\section{How many hidden modes are necessary?}
+Here $h=\epsilon$ denotes resolution, independent of any sampling grid. We use $Z=M$ and write $A,B$ for the frequency endpoints. The letter $B$ in this section is a number.
+Put $A=aX$, $B=aZ$, $J=[A,B]$, $L=B-A$, $d=1/a-1$.  Diagonalise the coupled part of the finite hidden block and let $\mu_k$ denote squared couplings. The Schur complement imposes
+
+\[
+f(z)=\sum_{k=1}^m \frac{\mu_k}{b_k-z},
+\qquad b_k,\mu_k>0,\qquad \sum_k\mu_k/b_k\le X.
+\]
+
+Combine coincident poles and remove zero couplings. If every $x$ in $[X,Z]$ has \emph{any positive} probe weight in the closed band $[ax-h,ax+h]$, then $m=\Omega(1/h)$ as $h\downarrow0$. Conversely $O(1/h)$ modes suffice for weight at least $c h$ everywhere, even under any fixed full upper energy bound $U>Z$. Constants may depend on the scan and on $U$.
+
+\subsection{Why some of the scan must miss the linear response}
+
+Set $q=dA$, $S(w)=(w-iq)/(w+iq)$ and $F(z)=S(f(z))-S(dz)$. In the upper half-plane $|F|\le2$. At $z_*=-A+iA$, $\Re f(z_*)\ge0$, hence $\Im S(f(z_*))\le0$, while $S(dz_*)=(1+2i)/5$. Thus $|F(z_*)|\ge2/5$. For $h<A/2$ the harmonic measure density on $J+ih$ viewed from $z_*$ in $\Im z>h$ exceeds
+
+\[
+k=\frac{A}{2\pi((A+B)^2+A^2)}.
+\]
+
+\newpage
+On the subset where $|f(y+ih)-d(y+ih)|\le\eta=q5^{-2/(kL)}$, the modulus of $F$ is at most $2\eta/q$. Applying the two-constants estimate to $F/2$ shows that this subset has length at most $L/2$. Indeed, if its length is $s$, then $1/5\le (\eta/q)^{ks}$. The estimate follows by taking the Poisson majorant of the bounded subharmonic function $\max(\log|F/2|,\log(\eta/q))$ in the shifted half-plane.
+
+\subsection{Lower bound on the number of modes}
+
+Zero poles cannot work for small $h$, because then the sole line is $x$. Exclude the intervals of radius $r=L/(8m)$ around the poles. They remove at most $L/4$ from $J$. If $r<2h$, the result already follows. Else any retained $y$ has a visible eigenvalue $t$ in its band with $f(t)=y/a-t$. A coupled pole cannot be a visible eigenvalue by the hidden row of the eigenvalue equation. Since $|b_j-t|\ge|b_j-y|/2$,
+
+\[
+|f(y+ih)-d(y+ih)|\le(1+d)h+2\sqrt2 h\sum_j \frac{\mu_j}{(y-b_j)^2}.
+\]
+
+On the retained set $E$, the integral of the sum for $b_j\le2B$ is bounded by $4BX/r$, using the full integral of the inverse square outside distance $r$. Larger poles contribute at most $2LX/B$, using $|b_j-y|\ge b_j/2$. At least $L/4$ of $E$ has error above $\eta$, so
+
+\[
+\eta L/4\le(1+d)Lh+2\sqrt2 h(4BX/r+2LX/B).
+\]
+
+This implies the claimed order. It is important that all settings use the same bath. Neither the count nor the constants are uniform as $a$ approaches one.
+
+\subsection{Matching finite construction}
+
+Take fixed $\delta>0$ small enough that $[A-2\delta,B+3\delta]\subset(0,U)$. For $h<\delta$, $N=\lceil\delta/h\rceil$, put poles $A+jh$ for $-N\le j\le \lceil L/h\rceil+N$. Give each pole mass $\mu_j=c_0 h$. The two Schur complement tests $\sum\mu_j/b_j<X$ and $\sum\mu_j/(U-b_j)<U-Z$ hold for small fixed $c_0>0$ since the poles stay strictly inside the energy window and $mh$ is bounded.
+
+For $y\in J$, take the gap starting at index $j=\lfloor(y-A)/h\rfloor$. There is one root $t=b_j+\theta h$ of $f(t)=y/a-t$, with $0<\theta<1$, because $f(t)+t$ increases from minus to plus infinity there. It lies in the requested band. In $f(t)/c_0$ the two adjacent terms are $-1/\theta+1/(1-\theta)$. Pair the remaining terms at offsets $-k,1+k$ for $k\ge1$. Each pair has absolute size at most $1/k^2$. There are at least $N-1$ pairs, and unmatched terms have total magnitude at most $m/N$. Both sums are bounded independently of $h$. Since $|y/a-t|$ is bounded, $\theta$ stays uniformly away from zero and one. Therefore $f'(t)=(c_0/h)\sum_k(k-\theta)^{-2}$, with the sum over available offsets, is $O(1/h)$. The line alone carries weight $1/(1+f'(t))\ge c h$ for small $h$.
+
+\take{The relevant resource is the number of distinct coupled hidden frequencies. A finer scan does not require larger maximum energy in this construction. The number of hidden frequencies must grow even if the user accepts arbitrarily low nonzero weight at each setting.}
+\newpage
+\section{An exclusion with three settings}
+Set $x=(1,2,4)$ and $a=4/5$. A four-dimensional device from Section 3 gives a minimum target weight of $0.711449$ (rounded). Full diagonalisation also gives $0.577598$ for $x=(1,1.25,2,3,5)$ at $a=3/4$ and $0.810425$ for integers 2 through 9 at $a=9/10$. A separate implementation tested the devices after the specification was frozen in the accompanying repository (P49, commit \texttt{558ef804}). No measured clock data enter.
+Suppose each band at the three settings has weight $p_i$ at least $p=18/25$. Set $u_i=P_i e/p_i$, with $P_i$ the spectral projection on the band of half-width $h=1/10000$. Then $\langle e,u_i\rangle=1$ and $\|u_i\|^2=1/p_i$. Put $r_i=(H_{x_i}-y_i)u_i$. Its norm is at most $h/\sqrt{p_i}$ and $|\langle e,r_i\rangle|\le h$ by taking the conditional mean in this band.
+
+Consider the energy Gram matrix for $H_X$ on $(e,u_1,u_2,u_3)$, with $X=1$. The first diagonal entry is $X$. Each first-row entry after it differs from $X+y_i-x_i$ by at most $h$. Each other diagonal is at most $X-x_i+y_i/p+h/p$. Subtracting the actions of $H_{x_i}$ and $H_{x_j}$ bounds the difference between $\langle u_i,u_j\rangle$ and $1/a$ by $2h/(p|y_i-y_j|)$. Use the smaller of the two frequencies when applying $H_X$ to this pair. Its energy entry differs from $X$ by at most
+
+\[
+\frac{h}{p}\frac{y_i+y_j}{|y_i-y_j|}.
+\]
+
+At the vector $(-2,3,0,-2)$ the centre terms give an upper bound of $-2/9$ before including these allowances. The sum of their absolute contributions is $79/12000$, so the full quadratic form is at most $-7763/36000$. Positive energy excludes this. The test uses rational arithmetic. This witness uses only the two extreme settings, and allows arbitrary unresolved multiplicity and continuous spectrum.
+
+\subsection{Interpretation and prior work}
+The secular equation and residue formula for arrowhead matrices are standard [1]. Boundary interpolation [2] already supplies the two divided-difference matrices. Our calculation charges both endpoints of the full coupled spectrum and prices the weakest line. Fixed-set averaging [3] differs from letting the set move with the perturbation. Cubic contact also occurs in generalised Nevanlinna theory [4]. Here the bound is on the entire successful set, over baths of unrestricted complexity, even without analytic continuation through the bands.
+
+A search through 29 December 2026 covering interpolation, spectral averaging, passive approximation, mode discretisation and related terminology found no earlier example of the combined sharp scan laws. The supporting notes give the scope and a separate argument. Priority is uncertain. Andrew Lee Ward posed the physical question. OpenAI Codex agents performed the searches, derivations, tests, internal reviews and writing. No external specialist has checked this work.
+
+\lead{Open problem}How much of the bound survives a small independently calibrated slope on a second bare mode? This matters because the single-setting construction can be retuned at each frequency to defeat the scan if unrestricted control is allowed.
+
+{\footnotesize
+\PlaneRef{1}{N. Jakov\v{c}evi\'c Stor, I. Slapni\v{c}ar and J. Barlow, equations (5)--(7), \arx{1302.7203}.}
+\PlaneRef{2}{V. Bolotnikov and L. Sakhnovich, \href{https://www.math.wm.edu/~vladi/bs.pdf}{On an operator approach to interpolation problems for Stieltjes functions}, section 9.}
+\PlaneRef{3}{C. A. Marx, Continuity of spectral averaging, Theorem 1.1, \arx{1009.3694}.}
+\PlaneRef{4}{H. de Snoo, H. Winkler and M. Wojtylak, \href{https://pure.rug.nl/ws/portalfiles/portal/91557971/Global_and_local_behavior_of_zeros_of_nonpositive_type.pdf}{on zeros of nonpositive type}, Theorem 4.2.}
+}
+\end{document}
