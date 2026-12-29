@@ -1,0 +1,190 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,xcolor,fancyhdr,microtype,titlesec}
+\usepackage[margin=26mm,headheight=15pt,headsep=8mm,footskip=13mm]{geometry}
+\definecolor{ink}{HTML}{17354A}
+\definecolor{teal}{HTML}{006960}
+\definecolor{mist}{HTML}{EAF4F2}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal]{hyperref}
+\hypersetup{pdftitle={Can a plane imitate an extra spatial dimension?},pdfauthor={Andrew Lee Ward},pdfsubject={Static forces, causal response and spectral weight}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Planar propagation and spectral weight}
+\fancyhead[R]{\footnotesize\sffamily\bfseries\color{teal}WORKING PAPER}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}Andrew Lee Ward\enspace $\cdot$\enspace 29 December 2026}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus .5pt minus .5pt}
+\setlength{\emergencystretch}{1.7em}
+\titleformat{\section}{\color{ink}\sffamily\bfseries\Large}{\textcolor{teal}{\thesection}}{.65em}{}
+\titleformat{\subsection}{\color{teal}\sffamily\bfseries\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{10pt}{4pt}
+\titlespacing*{\subsection}{0pt}{7pt}{1pt}
+\newcommand{\arx}[1]{\href{https://arxiv.org/pdf/#1}{arXiv:#1}}
+\newcommand{\take}[1]{\par\smallskip\noindent\begingroup\setlength{\fboxsep}{9pt}\colorbox{mist}{\parbox{\dimexpr\linewidth-18pt\relax}{\sffamily\color{ink}#1}}\par\endgroup\smallskip}
+\newcommand{\R}{\mathbb R}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\Rea}{\operatorname{Re}}
+\newcommand{\Ima}{\operatorname{Im}}
+\newcommand{\Id}{\mathrm{Id}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\PlaneRef}[2]{\par\noindent\hangindent=2em\hangafter=1\makebox[2em][l]{\color{teal}\textbf{[#1]}}#2}
+\raggedbottom
+\begin{document}
+{\fontsize{24}{28}\selectfont\sffamily\bfseries\color{ink}Can a plane imitate an extra\\spatial dimension?\par}
+\vspace{3pt}
+{\large\sffamily\color{teal}A sharp spectral weight test for steady and pulsed sources\par}
+\vspace{5pt}
+{\sffamily\bfseries Andrew Lee Ward\quad\textnormal{29 December 2026}\par}
+\vspace{5pt}
+\textbf{Abstract.}
+A three-dimensional massless scalar field restricted to a plane has the same linear response as a positive continuum of massive planar modes. A steady source produces an inverse-square force and an impulse produces a sharp wavefront in both descriptions. We ask what remains possible when the planar spectrum has finite total weight. We find the minimum weight that fits finitely many static Fourier components and a band of complex frequency responses. For exact static data, each distinct wave number contributes its value to the minimum. A bandwidth term adds the cost of the pulse test. For static data with error bars, a finite semidefinite programme gives the exact answer. The calculation applies classical impedance matching and interpolation to the question of what an observer can infer about spatial dimension.
+
+\section{What can a confined observer learn?}
+If a radial field carries constant flux through Euclidean spheres in $d$ spatial dimensions, its magnitude scales as $r^{1-d}$. Inferring $d=3$ from an inverse square already assumes that local flux law, the geometry of the spheres and an exterior free of distributed sources. For example, a semiclassical model with Casimir stress can produce an inverse-square attraction in two spatial dimensions [1].
+
+Could accurate clocks resolve the ambiguity? An ordinary planar wave equation leaves a wake after a pulse passes, whereas the three-dimensional massless wave equation has a sharp front. But reduced electrodynamics already exhibits a planar description with both a Coulomb potential and sharp propagation [2]. The scalar analogue permits a particularly direct quantitative test.
+
+\take{The physical question is how much total coupling to planar modes is required to reproduce both observations. A separate upper bound on that coupling can exclude some descriptions. The answer alone cannot count unobserved directions.}
+
+\textbf{Contributions.} Andrew Ward proposed reversing the inference from the force law to dimension. OpenAI Codex agents conducted the literature searches, derivation, checks and writing. No independent human specialist has reviewed the result.
+
+\newpage
+\section{The same steady force and the same impulse}
+Set the wave speed to one. Fourier transform parallel to an infinite plane, with wave number magnitude $q$. Laplace transform time with $\Rea p>0$ and set $s=\sqrt{q^2+p^2}$ with $\Rea s>0$. When emission and readout both lie on the plane, integration over the perpendicular momentum $k$ gives
+\[
+ \int_{\R}\frac{1}{s^2+k^2}\,\frac{\mathrm dk}{2\pi}=\frac{1}{2s}.
+\]
+Double the response throughout, including the data used for comparison. The target $F_*(s)=1/s$ has static potential $1/(2\pi r)$ and retarded impulse $\delta(t-r)/(2\pi r)$ at separation $r>0$. Its static radial gradient has magnitude $1/(2\pi r^2)$.
+
+Consider a planar field with a nonnegative spectral measure $\mu$ over mass $m$ in inverse-length units. Assume a common source and readout, free relativistic dispersion in each mode and no additional contact terms. The response and its total spectral weight are
+\begin{equation}
+ F(s)=\int_{[0,\infty)}\frac{\dd\mu(m)}{s^2+m^2},\qquad W=\int\dd\mu(m).
+\end{equation}
+The familiar defect-field construction [3, Eqs.~(11)--(17)] takes $\dd\mu=2\dd m/\pi$. Direct integration gives $F=F_*$ including phase. Equivalently, the spectrum of masses replaces perpendicular momentum. The equality holds as a distribution, hence for smooth, compactly supported planar sources and detector smearings. Its weight is infinite.
+
+For finite $W$, monotone convergence gives $x^2F(x)\uparrow W$ on the positive real axis as $x\to\infty$. The target would give $x$. Analyticity then excludes agreement on any open interval of static wave numbers. Yet truncating the continuum at $\Lambda$ gives $xF(x)=(2/\pi)\arctan(\Lambda/x)$, uniformly close to one on $0<x\le Q$ as $\Lambda\to\infty$ for any finite $Q$.
+
+\subsection*{A direct test with one receiver}
+For $t>r$ put $v=\sqrt{t^2-r^2}$. The planar Klein--Gordon kernel [4, Eq.~(50), with $c=1$, $m=1/a_1$ and the kernel multiplied by $a_1^2$] gives, for finite $W$,
+\[
+ G(t,r)=\frac{1}{2\pi v}\int\cos(mv)\dd\mu(m)\quad(t>r),\qquad G(t,r)=0\quad(t<r).
+\]
+The integral tends to $W$ at the front. The envelope $W/(2\pi v)$ is locally integrable and allows integration over the measure before or after the time gate. Relative to the target impulse area, a gate ending $\Delta$ after arrival captures at most
+\begin{equation}
+ 2\pi r\int_r^{r+\Delta}|G(t,r)|\dd t
+ \le Wr\,\operatorname{arcosh}(1+\Delta/r).
+\end{equation}
+A single massless planar mode saturates this bound. The gate assumes an ideal impulse and a calibrated receiver. Finite emission and detection profiles require convolution.
+
+\newpage
+\section{The joint measurement}
+Define a dimensionless response and its complex mismatch by
+\[
+ H(s)=sF(s),\qquad R(s)=\frac{1-H(s)}{1+H(s)}.
+\]
+This is a convenient transform of the data. No physical mirror is assumed. Perfect agreement means $R=0$. For $0<\rho<1$, $|R|\le\rho$ implies $|H-1|\le2\rho/(1-\rho)$. Conversely $|H-1|\le\delta<1$ gives $|R|\le\delta/(2-\delta)$. We optimise the stated mismatch, which is sensitive to phase.
+
+\textbf{Steady measurements.} At finitely many distinct wave numbers $q_j>0$, $j=1,\ldots,n$, require $|R(q_j)|\le r_j$ with $0\le r_j<1$. These are spatial Fourier components. Isolated force readings at $n$ radii would be a different test.
+
+\textbf{Pulse measurements.} For $0<a<b$, require $|R(iu+0)|\le\rho$ almost everywhere on $[a,b]$, using boundary values from the right half-plane. At $q=0$ this measures the temporal response to a spatially uniform impulse. For fixed $q>0$ the propagating frequencies $\omega>q$ give $u=\sqrt{\omega^2-q^2}$. Width is measured in $u$. Conjugation supplies negative frequencies.
+
+\subsection*{Theorem 1. Exact static matches}
+If $r_j=0$ for every $j$, the minimum total weight is
+\begin{equation}
+ \boxed{\displaystyle W_{\min}=\sum_{j=1}^n q_j+C,\qquad C=\frac{b-a}{\pi}\log(1/\rho).}
+\end{equation}
+The two terms have units of inverse length. The optimum allows a continuous spectrum. A finite collection of free planar masses has imaginary $H$ on the imaginary axis away from its poles, so $|R|=1$ almost everywhere. It cannot pass the pulse test.
+
+\subsection*{Theorem 2. Static matches with uncertainty}
+Define the analytic band factor
+\begin{equation}
+ O(s)=\exp\left[-\frac{2\log(1/\rho)}{\pi}\int_a^b\frac{s}{s^2+u^2}\dd u\right].
+\end{equation}
+For $q>0$ one has $0<O(q)<1$. The minimum weight is $C$ plus the minimum of $w$ over real $h_j\ge0$ subject to
+\begin{equation}
+ O(q_j)|1-h_j|\le r_j(1+h_j),\quad
+ \begin{pmatrix}w&h^\top\\ h&K\end{pmatrix}\succeq0,\qquad
+ K_{jk}=\frac{h_j+h_k}{q_j+q_k}.
+\end{equation}
+The absolute value gives two linear inequalities per point. For one static reading the matrix requires $w\ge qh$ when $h>0$. Allowing $h=0$ as well gives
+\[
+ W_{\min}=C+q\max\left(0,\frac{O(q)-r_1}{O(q)+r_1}\right).
+\]
+
+\newpage
+\section{Proof of the spectral test}
+\subsection*{Which mismatches come from positive spectra?}
+Each $s/(s^2+m^2)$ is the average of $(s-im)^{-1}$ and $(s+im)^{-1}$. Thus $H$ is analytic in the right half-plane with nonnegative real part. The transform $R$ is analytic, obeys $R(\bar s)=\overline{R(s)}$, and has $|R|\le1$. For finite $W$, equation (1) gives
+\begin{equation}
+ R(x)=1-\frac{2W}{x}+o(1/x)\qquad(x\to+\infty).
+\end{equation}
+
+Conversely, suppose $R$ has these properties for a finite coefficient $W$. The constant case $R=1$ gives the zero measure. Otherwise $|R|<1$ inside and $H=(1-R)/(1+R)$ has positive real part. Apply the Herglotz representation [5, Theorem 2 and Corollary 3] to $f(z)=iH(-iz)$ in the upper half-plane. Its unique measure $\nu$ is even and its real constant vanishes because $f(-\bar z)=-\overline{f(z)}$. For some $\alpha\ge0$,
+\[
+ y\Ima f(iy)=\alpha y^2+\int_{\R}\frac{y^2}{y^2+t^2}\dd\nu(t)\ \longrightarrow\ W.
+\]
+So $\alpha=0$ and $\nu$ has mass $W$ by monotone convergence. Pairing $t$ and $-t$ in the representation gives $H(s)=\int_{\R}s/(s^2+t^2)\dd\nu(t)$. Pushing $\nu$ forward by $t\mapsto|t|$ gives (1), including any atom at zero.
+
+\subsection*{The price of the band}
+The real part of $s/(s^2+u^2)$ is half the sum of the two unnormalised Poisson kernels centred at $\pm u$. Hence $\log|O|$ is the Poisson extension of $\log\rho$ on $[a,b]\cup[-b,-a]$ and zero elsewhere. In particular $\rho\le|O|\le1$ inside and $O(x)=1-2C/x+o(1/x)$.
+
+The quotient $S=R/O$ is bounded analytic with boundary modulus at most one almost everywhere. It has modulus at most one inside by the Poisson bound on concentric discs after mapping the half-plane to the unit disc and taking the boundary limit by dominated convergence. Its coefficient in (6) is $w=W-C\ge0$. Conversely any such symmetric $S$ gives a band-compliant $R=OS$. The preceding representation realises that product by a positive measure.
+
+\subsection*{Exact points}
+If every $R(q_j)=0$, divide $S$ by $B(s)=\prod_j(s-q_j)/(s+q_j)$. The Schwarz lemma applied successively at the zeros gives $|S/B|\le1$. Since $B(x)=1-2\sum_j q_j/x+o(1/x)$, comparison at infinity yields $w\ge\sum_jq_j$. Equality holds for $S=B$. This proves Theorem 1. The logarithmic bandwidth cost and the contribution of reflection zeros are classical features of impedance matching [6, Eq.~(21)].
+
+\newpage
+\section{Proof with imperfect static data}
+Set $L=(1-S)/(1+S)$ and $h_j=L(q_j)$. The static requirements become the inequalities in (5). By the representation just proved, $L$ has a positive measure $\sigma$ of mass $w$. In the real Hilbert space $L^2(\sigma,\R^2)$ consider
+\[
+ v(m)=(1,0),\qquad x_j(m)=\frac{(q_j,m)}{q_j^2+m^2}.
+\]
+Their Gram matrix is precisely (5). The inner product with $v$ gives $h_j$. For the lower block use
+\[
+ \frac{q_jq_k+m^2}{(q_j^2+m^2)(q_k^2+m^2)}
+ =\frac{1}{q_j+q_k}\left(\frac{q_j}{q_j^2+m^2}+\frac{q_k}{q_k^2+m^2}\right).
+\]
+This proves necessity.
+
+\subsection*{Constructing a spectrum from the matrix}
+Realise any feasible matrix as the Gram matrix of real vectors $v,x_1,\ldots,x_n$. Project $v$ onto the span of the $x_j$ to obtain $v_0$, with $\|v_0\|^2\le w$. On this span prescribe
+\[
+ A x_j=v_0-q_j x_j.
+\]
+The entries of $K$ imply
+\[
+ \langle A x_j,x_k\rangle+\langle x_j,A x_k\rangle
+ =h_k+h_j-(q_j+q_k)K_{jk}=0.
+\]
+If a combination of the $x_j$ vanishes, the same combination of their proposed images belongs to the span and is orthogonal to it. It therefore vanishes. Thus $A$ is well defined and skew-symmetric, even for a singular matrix. The function
+\[
+ L(s)=v_0^\top(s\,\Id+A)^{-1}v_0
+\]
+takes the required values since $(q_j\Id+A)x_j=v_0$. Real orthogonal block diagonalisation of $A$ gives rotation blocks of rates $m$ and a possible kernel. Each contributes $s/(s^2+m^2)$ times the squared norm of the projection of $v_0$ onto that block. The kernel contributes the same expression with $m=0$.
+
+This constructs a positive finite mixture for the residual, of total weight $\|v_0\|^2$. Restoring $O$ gives a solution of weight at most $C+w$. Exact interpolation proves feasibility. Every bounded sublevel is compact because the principal minors give $0\le h_j\le w/q_j$. Thus a minimum exists and necessity forces equality at that minimum. This proves Theorem 2. See [7] for the broader Stieltjes interpolation problem.
+
+\subsection*{Why the tolerances matter}
+Before restoring the band, $L(s)=q/s$ fits $q$ exactly and has mismatch $\eta/(2q+\eta)$ at $q+\eta$ for $\eta>0$. Restoring $O$ only decreases those mismatches. For nearby points, treating two noisy static measurements as exact can therefore almost double the inferred static cost.
+
+\newpage
+\section{Endpoints and physical limits}
+The almost-everywhere optimum is attained. If finite complex boundary values meeting the bound are required at \emph{every} frequency including the two sharp endpoints, the same number is an infimum. Enlarge $[a,b]$ slightly at both ends and keep the same rational residual $S$ from the matrix construction. This decreases $O(q_j)$, preserves all static tolerances and puts the original endpoints inside the enlarged interval. The residual reflection has modulus one on the axis after removable singularities are filled in. A slightly smaller $\rho$ also permits a strict inequality. The extra cost tends to zero.
+
+At the minimum, the vector $v$ in the realisation from $\sigma$ must already be in the span of the finitely many $x_j$, or projection would improve the cost. Hence $1=\sum_j c_jq_j/(q_j^2+m^2)$ almost everywhere for $\sigma$. This rational function tends to zero at infinity, so the equation has finitely many solutions. The residual measure has finite support. Its reflection is rational and nonzero on the axis, also true for the zero measure. It cannot cancel the diverging phase of $O$ at an endpoint. Indeed integrating the two simple fractions in (4) contributes a nonzero imaginary multiple of $\log x$ in the exponent as $s=x+ia$ or $x+ib$ approaches from $x>0$. No complex boundary limit exists there.
+
+\subsection*{What a measurement could exclude}
+An independent cap on $W$ below the minimum in Theorem~2 excludes this calibrated class of planar fields. Weight measures squared coupling in fixed units. A finite energy budget or a finite number of excited particles does not by itself give such a cap. The calculation assumes a flat background and a common wave speed. It establishes no law for gravity or time dilation.
+
+\subsection*{References}
+{\small\setlength{\parskip}{3pt}
+\PlaneRef{1}{H.~H. Soleng, \emph{Inverse square law of gravitation in (2+1)-dimensional space-time as a consequence of Casimir energy}, Eq.~(17). \arx{gr-qc/9310007}.}
+\PlaneRef{2}{E.~C. Marino et al., \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC11592664/}{\emph{Pseudo-Quantum Electrodynamics: 30 Years of Reduced QED}}, \S2 (2024).}
+\PlaneRef{3}{D. Fichera, M. Mintchev and E. Vicari, \emph{Quantum Field Theories and Critical Phenomena on Defects}, \S2. \arx{hep-th/0502074}.}
+\PlaneRef{4}{M. Lazar, \emph{Second gradient electrodynamics: Green functions, wave propagation, regularization and self-force}. \arx{2005.05317}.}
+\PlaneRef{5}{M. Cassier and G.~W. Milton, \emph{Bounds on Herglotz functions and fundamental limits of broadband passive quasi-static cloaking}. \arx{1610.08592}.}
+\PlaneRef{6}{R.~M. Fano, \href{https://d2xunoxnk3vwmv.cloudfront.net/uploads/RM-Fano-MIT-Paper-1948.pdf}{\emph{Theoretical Limitations on the Broadband Matching of Arbitrary Impedances}}, MIT Technical Report 41, pp.~15--16 (1948).}
+\PlaneRef{7}{Y. Grabovsky, \href{https://sites.temple.edu/yury/files/2023/06/Stieltjes.pdf}{\emph{Reconstructing Stieltjes functions from their approximate values: a search for a needle in a haystack}}, SIAM J. Appl. Math. 82, 1135--1166 (2022).}\par
+}
+\subsection*{Open question}
+The band test assumes a continuum of frequencies. What minimum weight suffices for the same apparatus with finite aperture, finite-duration pulses and noisy time bins? Isolated frequency samples can miss narrow resonances, so the continuum bound cannot simply be substituted.
+\end{document}
