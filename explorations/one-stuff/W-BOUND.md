@@ -111,7 +111,7 @@ GW170817: $d_{GW}=43.8^{+2.9}_{-6.9}$ Mpc against 44.5 or 41.2 Mpc from its Hubb
 
 ## Leaves open
 
-- Does a screened, moving body in DHOST gravity show $\alpha_1=8\gamma_0$?
+- Does a screened, moving body in DHOST gravity show $\alpha_1=8\gamma_0$? **Partly answered.** A [blind solver](X-BLIND.md) got the same $\mu=1+\gamma_0$, and finds $\alpha_1=8\gamma_0$ only when $\alpha_H=-\beta_1$, for a uniform scalar gradient. Otherwise the field isn't of PPN form.
 - Can gapped gravitons live between $10^9$ and $10^{11}$ m after planetary tests?
 - A full proof with unequal field-stress couplings.
 
