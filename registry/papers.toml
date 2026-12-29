@@ -1147,3 +1147,20 @@ ai = "OpenAI Codex"
 ai_work = ["OpenAI Codex: research design, derivations, interval certificates, simulations, prior-art comparison, writing and internal checks. Andrew Ward specified the experiment and research questions."]
 read = "final"
 checks = "Independent reduction, interval and dense checks, separate mathematical reviews. No specialist validation. Conditional on stated point estimates."
+
+[[paper]]
+id = "G45"
+title = "Three clocks and a reversed spherical pulse"
+date = "2026-12-29"
+line = "gravity"
+status = "current"
+folder = "explorations/oscillating-phase"
+pdf = "counts.pdf"
+summary = "Can a resolved two-clock waveform predict the mean phase measured with a third clock?"
+verdict = "For matched opposite pulses in a prescribed scalar theory, the even count signal measures variance. Holding physical circumference triples its coefficient. A single pulse retains curvature history. This does not explain ordinary redshift."
+leaves_open = "Can two-way light and acceleration measurements distinguish the pulse from motion of the supports (D258)? Can a material source reverse its whole leading waveform?"
+builds_on = ["G42","G43"]
+ai = "OpenAI Codex"
+ai_work = ["OpenAI Codex: literature searches, mathematical derivations, simulations, writing and internal reviews. Andrew Ward proposed the phase and geometry questions and specified the experimental comparison."]
+read = "final"
+checks = "Independent derivation of the large-radius comparison, second fixed-radius derivation with the forecast disclosed, two independent numerical methods and manuscript review. Internal AI checks only."

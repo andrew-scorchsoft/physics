@@ -1104,3 +1104,20 @@ Can an initially falling signed median recover in Kaneko’s retarded experiment
 - **AI used:** OpenAI Codex
   - OpenAI Codex: research design, derivations, interval certificates, simulations, prior-art comparison, writing and internal checks. Andrew Ward specified the experiment and research questions.
 - **Checks so far:** Independent reduction, interval and dense checks, separate mathematical reviews. No specialist validation. Conditional on stated point estimates.
+
+<a id="g45"></a>
+## G45 · Three clocks and a reversed spherical pulse
+
+🟢 Current · 2026-12-29 · [PDF](explorations/oscillating-phase/counts.pdf) · [Source and files](explorations/oscillating-phase)
+
+Can a resolved two-clock waveform predict the mean phase measured with a third clock?
+
+**Verdict:** For matched opposite pulses in a prescribed scalar theory, the even count signal measures variance. Holding physical circumference triples its coefficient. A single pulse retains curvature history. This does not explain ordinary redshift.
+
+- **Builds on:** [G42](PAPERS.md#g42), [G43](PAPERS.md#g43)
+- **Results:** [R629](RESULTS.md#r629), [R630](RESULTS.md#r630), [R633](RESULTS.md#r633), [R634](RESULTS.md#r634)
+- **What it leaves open:** Can two-way light and acceleration measurements distinguish the pulse from motion of the supports (D258)? Can a material source reverse its whole leading waveform?
+- **Questions it raised:** [D258](DIRECTIONS.md#d258)
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: literature searches, mathematical derivations, simulations, writing and internal reviews. Andrew Ward proposed the phase and geometry questions and specified the experimental comparison.
+- **Checks so far:** Independent derivation of the large-radius comparison, second fixed-radius derivation with the forecast disclosed, two independent numerical methods and manuscript review. Internal AI checks only.

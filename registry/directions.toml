@@ -4051,3 +4051,33 @@ spark = "A finite early drop can coexist with conditional terminal growth. Reass
 closest = "Kaneko §6 and §7 problem 4, G13 J.1 for points, G21 Theorems 1–4 for linear detectors and G44 for fixed-depth terminal bins."
 searched = "29 December 2026. The D252 prior-art review found no sharp return scale for this nonlinear signal."
 notes = "explorations/kaneko-tube/README.md"
+
+[[direction]]
+id = "D257"
+title = "Can field oscillations made by matter explain the phase counts of distant clocks?"
+status = "done"
+question = "At fixed exterior mass, can a time-dependent field yield universal additive redshift over several radii, with the same free fall and light transfer?"
+why = "This would give clock networks a way to distinguish a proposed microscopic source of gravitational time dilation from changes of line strength, modulation and a supplied lapse."
+first = "Compare matched emission and reception counts for two preparations. Test the distance law with several radii and vary coherence. Derive matter and light characteristics independently."
+kill = "Reject a candidate for a wrong sign, non-additivity, wrong radial law, loss in quiet matter, species dependence, no observable, missing bending or a prescribed answer. A counterexample or prior theorem defeats a proposed exclusion."
+from = ["D249","F19","G42","G43"]
+spark = "Andrew Ward, 29 December 2026 (paraphrase). The field might change relative quantum phase without draining the clock. Does the same microphysics also give geometry?"
+closest = "G43 section 7 points to phase accumulation. G42 supplies the conformal coupling. Neither the F19 tuning boundary D250 nor the finite release optimisation D255 is claimed."
+searched = "29 December 2026. D257 predecessor audit, independent primary-source screens, scalar characteristic equations, clock networks, motion and repeated final priority search."
+notes = "explorations/oscillating-phase/README.md"
+outcome = "R631 excludes a diagonal wave-power class. G45 links three phase counts to the pulse and support motion. P55 and P56 passed synthetic tests. The independent scalar model misses light bending."
+verdict = "No explanation of ordinary redshift or independent tensor geometry. The sign of an isolated direct mean is not a theorem about the total response. See D258 for support calibration."
+
+[[direction]]
+id = "D258"
+title = "Can a clock network distinguish a spherical pulse from motion of its supports?"
+status = "idea"
+question = "Do calibrated proper accelerations and finite two-way optical links at three radii identify the second-order count residual of G45 without assuming scalar calibration or exact station keeping?"
+why = "An imperceptible radial motion can give exactly the signal assigned to a field, even in flat spacetime."
+first = "Linearise all outgoing and returning time tags and inertial readings about the same known quiet source. Separate a change of time labels from a changed physical path. Find the null space and test stability against timing error."
+kill = "Exhibit two weak exteriors and support histories with identical calibrated records through second order but unequal intrinsic pulse residuals, or prove a reconstruction bound that survives finite sampling."
+from = ["G45","R630"]
+spark = "An inverse-square pattern of support displacements spoofs the three-clock difference. Holding physical circumference changes the predicted coefficient by a factor of three."
+closest = "Coll and Pozo on emission coordinates, G45 section 4 and the D257 support counterexample. This asks about prescribed spherical exterior dynamics and finite trajectory data."
+searched = "29 December 2026. D257 SEARCH and FINAL-SEARCH on positioning, station keeping, scalar radiation, accelerometry and clock transfer. No matching identifiability theorem located."
+notes = "explorations/oscillating-phase/REFEREE.md"

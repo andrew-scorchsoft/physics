@@ -1,0 +1,139 @@
+\def\running{Three clocks and a reversed spherical pulse}
+\input{../common-modes/style}
+\hypersetup{pdfauthor={Andrew Lee Ward (research direction), OpenAI Codex (analysis and drafting)}}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}Gravity 45\enspace $\cdot$\enspace 29 December 2026\enspace $\cdot$\enspace Internal AI checks only}
+\newcommand{\av}[1]{\langle #1\rangle}
+\newcommand{\var}{\operatorname{Var}}
+\newcommand{\E}{\mathrm{E}}
+\newcommand{\J}{\mathrm{J}}
+\newcommand{\repo}[2]{\href{https://github.com/andrew-scorchsoft/physics/blob/research/oscillating-phase-transfer/explorations/oscillating-phase/#1}{#2}}
+\begin{document}
+{\fontsize{23}{26}\selectfont\sffamily\bfseries\color{ink}\running\par}
+{\large\sffamily\color{teal}Holding the physical circumference changes the mean phase signal\par}
+\smallskip
+{\small Research direction by Andrew Lee Ward. Analysis, code and text by OpenAI Codex.\par}
+{\color{teal}\hrule height .8pt}
+\smallskip
+\lead{Abstract}Consider three supported clocks in a spherical exterior of Einstein gravity with a massless scalar $\sigma$ and matter metric $e^{2\sigma}g$. We compare their cycles between the same two outgoing light fronts. A second difference in inverse radius removes the time-dependent monopole at first radial order. At finite radius the residual includes curvature scattering from the entire preceding pulse. We derive its contribution for two support rules. For opposite first-order waveforms with zero gate mean, averaging the two runs cancels this history at second weak order. The residual is proportional to the variance of a separately resolved two-clock signal. Its coefficient triples when physical circumference is held fixed instead of Einstein radius. Two independent synthetic evolutions test this limit. The result assumes a metric and does not explain ordinary redshift.
+
+\section{A comparison with one spare clock}
+Let the three prescribed radii be $R,2R,4R$ outside the material, fixed throughout the weak-field limit. Use two marked outgoing radial wavefronts to define a common gate. Count cycles $N_i$ and divide by calibrated proper frequencies $\nu_i$. Let $D$ denote the logarithm of the dimensionless product
+\[
+ \exp D=\frac{(N_1/\nu_1)(N_3/\nu_3)^2}{(N_2/\nu_2)^3}.
+\]
+Weights $w=(1,-3,2)$ annihilate a constant and $1/R_i$. Write $S_2=\sum_i w_i/R_i^2=3/(8R^2)$. For each driven history subtract the quiet $D_0$ to get $\Delta D_\pm$. Define $\mathcal E=(\Delta D_++\Delta D_-)/2$. Fit the resolved first-order waveform $q$ in metres from the first two clocks only (\S4). Averages use retarded time over the gate.
+
+\take{For matched opposite histories and $\av q=0$, the prediction is
+$\mathcal E_{\E}=S_2\var(q)/2+O(\eps^3)$ and
+$\mathcal E_{\J}=3S_2\var(q)/2+O(\eps^3)$, where $q=O(\eps)$. Here E and J label different worldlines. Changing frames along the same worldlines changes no count.}
+
+The count slope at first order in inverse radius can already be nonzero in equilibrium. For $F_0=-\alpha m_0$ the outer-to-inner fractional excess of static counts is $(1+\alpha)m_0(1/R_1-1/R_2)$ to leading order. The comparison above deliberately removes that effect. Through second weak order it also removes a second-order outgoing shift of scalar charge, even with nonzero mean.
+\newpage
+\section{Exterior fields and the past of a pulse}
+
+Take $u$ in metres, equal to $c$ times Bondi retarded time, metric signature $-+++$, and gravitational action
+\[
+ \frac{c^3}{16\pi G_*}\int\sqrt{-g}\,[\mathcal R-2(\partial\sigma)^2/\alpha]\,d^4x,\qquad \alpha>0 .
+\]
+Use outgoing cones, Einstein areal radius $r$ and
+$ds_g^2=-e^{2\beta}(f\,du^2+2du\,dr)+r^2d\Omega^2$.
+Set $\psi=r\sigma$, $Z=\psi_r$, $F=\psi(u,\infty)=F_0+Q(u)$, $\beta_\infty=0$, $rf=r-2m(u)+o(1)$. The Bondi mass length is $m=G_*M_B/c^2$. In the scalar-only exterior the radial, wave and flux equations are [1--3]
+\begin{align}
+ \beta_r&=r\sigma_r^2/(2\alpha),& (rf)_r&=e^{2\beta},\nonumber\\
+ 2Z_u-f Z_r&=f_r(Z-\psi/r),&m'&=-F'^2/\alpha .\label{eq:field}
+\end{align}
+Indeed $R_{rr}=4\beta_r/r$, $R_{\theta\theta}=1-e^{-2\beta}(rf)_r$ and $R_{uu}=-2m'/r^2+o(r^{-2})$. Equate these to $2\sigma_\mu\sigma_\nu/\alpha$ and use $\Box_g\sigma=0$. Assume regular asymptotics allowing these derivatives.
+
+\lead{Hypotheses}A common quiet exterior precedes a finite disturbance with no incident wave. On $r\ge a>0$ outside the source from the quiet cone to gate end, assume smooth solutions with $m_0,F,F'=O(\eps)$, $\sup(|\psi|+r|Z|)=O(\eps)$ in fixed units. Hold $a$, $\alpha$, radii and elapsed time fixed. Supports are timelike, radial, at fixed angles and separated from the source. In particular $m=m_0+O(\eps^2)$. Constants need not be uniform at vanishing $\alpha$ or large gate duration.
+
+\lead{Expansion}Uniformly on this exterior the required scalar is
+\begin{align}
+ \sigma&=\frac Fr+\frac{m_0F_0}{r^2}+\eta+O(\eps^3/r^2),&
+ \eta(u,r)&=\frac{m_0}{2r}\int_0^\infty\frac{Q(u-s)}{(r+s/2)^2}\,ds .\label{eq:tail}
+\end{align}
+This monopole convolution is known [4, Eq.~16]. To see why it suffices with a time-dependent mass, first use (\ref{eq:field}) to obtain $\beta=O(\eps^2/r^2)$, $f=1-2m/r+O(\eps^2/r^2)$ and $f_r=2m_0/r^2+O(\eps^2/r^2)$. Static data obey $r^2 f\sigma_r=-F_0$. Thus initially $Z=-m_0 F_0/r^2+O(\eps^3/r^3)$. Follow $dr/du=-f/2$ backwards, with $f\ge1/2$. Integrating the $O(\eps^2/r^3)$ source gives $Z=O(\eps^2/r^2)$ and $\psi=F+O(\eps^2/r)$.
+\newpage
+\section{Why the support matters}
+Let $P=F+m_0F_0/r+r\eta$. Differentiating the integral gives
+$(2\partial_u-\partial_r)P_r=-2m_0F/r^3$ and $P_{rr}=O(\eps^2/r^3)$. Hence
+\[
+ (2\partial_u-f\partial_r)(Z-P_r)
+ = f_r(Z-\psi/r)+2m_0F/r^3+(f-1)P_{rr}=O(\eps^3/r^3).
+\]
+The same characteristic estimate and radial integration prove (\ref{eq:tail}). For moving supports integrate (\ref{eq:field}) in $r$ to obtain
+$2(\psi_u-F')=fZ+\int_r^\infty f_y\psi\,dy/y$.
+For $P$ the right side is replaced by $P_r+m_0F/r^2$, so $\psi_u-P_u=O(\eps^3/r^2)$. Finally
+\[
+ 2\beta=-\frac{F^2}{2\alpha r^2}+O(\eps^3/r^3),\qquad
+ f=1-\frac{2m}{r}+\frac{F^2}{2\alpha r^2}+O(\eps^3/r^3).
+\]
+The explicit squares cancel in $e^{2\beta}f$. In the notation of [2] differentiating Eq.~(2.12) against Eqs.~(2.4),(2.11) requires $2\pi c(u)^2/r$ inside the parentheses, twice the term displayed in v2. The mass-aspect expansion [3, Eqs.~51--53] independently gives this cancellation.
+
+\lead{Proper cycles}Null labels $u$ include the propagation time. For a radial worldline the rate $L=(c/\nu)dN/du=e^{\sigma+\beta}\sqrt{f+2dr/du}$ follows by pullback of the matter metric. Alternatively use Einstein proper time with a gap multiplied by $e^\sigma$. Denote the fixed label by $x$, and put $A=F-m$. At fixed $r=x$,
+\[
+ L_\E=1+\frac A x+\frac{m_0F_0-m^2+A^2/2}{x^2}+\eta(u,x)+O(\eps^3).
+\]
+At fixed matter circumference $2\pi x$, $x=r e^\sigma$, require $1+r\sigma_r>0$. Then
+\[
+ \frac{dr}{du}=-\frac{r\sigma_u}{1+r\sigma_r}=-F'-FF'/x-x\eta_u(u,x)+O(\eps^3).
+\]
+Using $1/r=1/x+F/x^2+O(\eps^2)$ gives
+\begin{align*}
+ L_\J={}&1-F'-F'^2/2+\frac{A-(2F+m)F'}{x}\\
+ &+\frac{m_0F_0+F^2-mF-m^2+A^2/2}{x^2}+\eta(u,x)-x\eta_u(u,x)+O(\eps^3).
+\end{align*}
+In particular these observers need not be at rest in Einstein coordinates even far away. Specifying only an instantaneous clock multiplier would miss the motion term.
+\newpage
+\section{A finite-radius test and its failures}
+
+\lead{Claim}On any gate of fixed positive length, let $d=\av Q$ and $W=\var(Q)$. Use the operator $[h]=\sum_i w_i h(R_i)$, or any weights annihilating $1$ and $1/R_i$. Then
+\begin{align*}
+ \Delta D_\E&=\tfrac12 S_2 W+[\av\eta]+O(\eps^3),\\
+ \Delta D_\J&=S_2\big[\tfrac32 W+(2F_0-m_0)d+d^2\big]
+ +[\av{\eta-x\eta_u}]+O(\eps^3).
+\end{align*}
+\lead{Proof}Integrate $L$ before taking its logarithm. Terms independent of $x$ or proportional to $1/x$ drop out, including the leading change in mass. At order two the log contributes $-\av A^2/(2x^2)$ plus terms annihilated by the weights. Combine with the mean of $A^2/(2x^2)$ and use $m=m_0+O(\eps^2)$. The additional contribution from $F^2-mF$ at fixed circumference is $W+(2F_0-m_0)d+d^2$ after quiet subtraction. This proves the claim. No matching at the two gate endpoints is needed.
+
+For $Q_\pm=\pm q+O(\eps^2)$ over the \emph{whole} history, $\av q=0$ on the gate, the two linear history terms cancel on averaging. This proves the two coefficients, whose ratio is three for nonzero leading variance. For a short interval $I$ let $B_I$ be the ratio of counts 1 to 2. Then
+\[
+ \frac{\log B_I-\log B_{I,0}}{1/R_1-1/R_2}=\av{Q}_I+O(\eps^2).
+\]
+Here $\av{Q}_I$ denotes the mean on $I$. The common velocity cancels to first order. One clock gives interval lengths with relative error $O(\eps)$, sufficient for $W$ through order two with resolved sampling. Finite bins miss within-bin variance. Reserve clock 3 for checking the prediction. For a single drive, resolve the entire history from the quiet cone and calibrate $m_0$ independently. The quiet slope alone gives $F_0-m_0$. Rebinning data trivially generates a variance. The dynamical restriction is that the remaining radial dependence has the displayed form, including the independently predictable history.
+
+\lead{A pulse outside the gate}For a nonnegative nonzero leading pulse ending before the gate, $d=W=0$ at leading order. Yet the history terms need not vanish. For each earlier emission put $y=1/x$ and let $b>0$ be half the retarded lag. Up to common positive factors the kernels are $k_\E=y^3/(1+by)^2$ and $k_\J=k_\E+y^3/(1+by)^3$. Their second derivatives are $6y/(1+by)^4$ and $12y/(1+by)^5$. Thus $k_\J$ and $2k_\E-k_\J$ are strictly convex. With $m_0=\eps M+O(\eps^2)$, $M>0$, and the weights of \S1, $0<\Delta D_\J<2\Delta D_\E$ at leading order.
+
+\lead{A support impostor}Even in flat space take $r_i=R_i+b(u)/R_i^2$ with $b=\delta h$ for fixed smooth $h$ and small $\delta$. The leading spurious $D$ is $S_2[b(u_1)-b(u_0)]/(u_1-u_0)$. Independent trajectory information is indispensable.
+\newpage
+\section{Numerical check and physical scale}
+
+The \repo{FIXED-FREEZE.md}{P56 protocol} fixed two pulses, both signs, weak extrapolations and error limits before numerical evaluation. Use metres, $\alpha=1/8$, $m_0=0.4\eps$, $F_0=-\alpha m_0$, $\psi(0,r)=F_0+m_0 F_0/r$, $R=1$, $T=2$ and
+\[
+ Q_\pm(u)=\sin^2(\pi u/T)\left[\pm 0.10\eps\sin(2\pi n u/T)+0.03\eps^2\right].
+\]
+The starting profile agrees with static data to the required order. The common extra term tests a changing mean. Compute $D/S_2$ from the full equations with curvature scattering, subtract quiet and divide by $\eps^2$. For $\eps=2^{-j}$, $7\le j\le11$, extrapolate cubically using each four consecutive values. The table reports the even limit and the predicted odd part $(\Delta D_+-\Delta D_-)/(2S_2\eps^2)$, in m$^2$.
+
+\begin{center}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+$n$ & Support & Predicted even & Numerical even & Predicted odd\\
+\midrule
+1 & Einstein & 0.00078125 & 0.00078125 & $+0.00152287$\\
+1 & Circumference & 0.00234375 & 0.00234375 & $+0.00241032$\\
+3 & Einstein & 0.00093750 & 0.00093750 & $-0.00008778$\\
+3 & Circumference & 0.00281250 & 0.00281250 & $-0.00014055$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Chebyshev evolution and Gauss collocation give extrapolated limits agreeing within $5\times10^{-7}$ of the predicted even scale after correcting an interpolation error caught by refinement. See the \repo{REPLAY.md}{replay log} and \repo{FIXED-TEST.md}{raw data}. The negative drive for $n=1$ at fixed circumference gave positive changes at every sampled amplitude although the extrapolated limit is negative. These are synthetic exterior histories. They do not establish emission by a material.
+
+\lead{What remains open}In the \repo{SOURCE.md}{10 kg acoustic example}, the 25 kHz fractional link amplitude is only $2.0\times10^{-47}$ for radii 0.2 and 0.4 m and $\alpha=10^{-6}$. The weak error estimate need not be small relative to its square. Can two-way ranging and local accelerometers constrain the support error separately from the scalar history? Can an isolated, calibrated source reverse its entire leading waveform? Neither a laboratory detection nor a derivation of the matter metric follows here.
+
+\subsection{Sources and review}
+{\small
+\PlaneRef{1}{R. G\'omez and J. Winicour, J. Math. Phys. \textbf{33}, 1445 (1992), Eqs.~2.5--2.16.}
+\PlaneRef{2}{M. P\"urrer, S. Husa and P. C. Aichelburg, \arx{gr-qc/0411078v2}, \S II.}
+\PlaneRef{3}{W. Barreto, L. Castillo and E. Barrios, \arx{1002.4168v1}, Eqs.~51--56.}
+\PlaneRef{4}{O. Sarbach, \arx{0708.4266v1}, Eq.~16. See also the \repo{SEARCH.md}{comparison} and \repo{REVIEW.md}{internal review}.}
+}
+\end{document}

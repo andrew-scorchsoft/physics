@@ -155,6 +155,7 @@ def page_map():
                   "G33": "No quiet state on an endless web", "G34": "Short pulses", "G36": "Unstable flag spaces", "G37": "Most entangled ball", "G35": "The cost of reading a fast pair", "G38": "Boost and accuracy"})
     short.update({"G42": "Clock shifts and slow radiation", "F19": "A second tuned mode"})
     short["G44"] = "The signed causal-set signal"
+    short["G45"] = "Three clocks and a reversed pulse"
     short["G43"] = "Bound modes of a plucked sphere"
     short.update({"G39": "Two interval lengths", "G40": "Finite boundary balls"})
     o = [NOTE.format("papers, results, claims and directions") .replace(".toml", "") + "# How it all fits together\n", "It began with one question in 2024 and split into two lines of work: the dark universe, and what gravity's mathematics can prove.\n", "## Papers\n",

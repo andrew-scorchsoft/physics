@@ -4309,3 +4309,47 @@ why = "A synthetic forward check of R626. Retain in P54 and G44 with the shared 
 [[skip]]
 result = "R628"
 why = "A prospective synthetic check of the finite response, with detector-specific results in G44 and P52."
+
+[[find]]
+id = "N281"
+title = "Three clocks distinguish a reversed pulse from its curvature tail"
+size = "small"
+results = ["R629","R630"]
+use = "Researchers predicting phase counts from simulations of spherical scalar radiation."
+closest = "Gómez and Winicour give the characteristic equations, Barreto and collaborators the mass expansion, and Sarbach Eq. 16 the monopole scattering integral."
+ours = "We found no prior derivation of this common-gate count test comparing two support rules at fixed radii, including the term that survives the end of the pulse and cancels on reversal."
+search = "full"
+searched = "29 December 2026. See D257 PRIOR, GEOMETRY-SEARCH, SEARCH and FINAL-SEARCH. One recent pulsar timing preprint remained unverified."
+paper = "G45"
+paper_note = "The paper focuses on the finite-radius result and the distinct motions behind the factor of three."
+notes = "explorations/oscillating-phase/TAIL.md"
+
+[[find]]
+id = "N282"
+title = "How much contamination lets local wave power imitate inverse-radius clock differences?"
+size = "small"
+results = ["R631"]
+use = "People testing quadratic redshift proposals with several baseline lengths."
+closest = "Known spherical Hankel identities, radiating surface inequalities and coherent mass interference. See ATTACK."
+ours = "No earlier sharp local error and two-mode visibility thresholds for this three-radius contrast found."
+search = "full"
+searched = "29 December 2026. D257 ATTACK and the primary and final searches on exterior wave response, mixed masses, clock comparisons and spherical means."
+paper = "no"
+paper_note = "Elementary corollaries with tight restrictions on angular coverage and coherence. Retain as a test and failure catalogue."
+notes = "explorations/oscillating-phase/ATTACK.md"
+
+[[skip]]
+result = "R633"
+why = "A synthetic test of R629 and the acoustic trace. P55 records it."
+
+[[skip]]
+result = "R634"
+why = "Synthetic test of R630 under P56, including the failed refinement."
+
+[[skip]]
+result = "R635"
+why = "Specialisation of conformal scalar gravity and rapid-motion averaging to this comparison."
+
+[[skip]]
+result = "R636"
+why = "Benchmark scale using G43 and the stated clock law. No material second-order calibration."
