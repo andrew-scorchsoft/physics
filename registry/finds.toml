@@ -3951,3 +3951,67 @@ why = "Binary testing and a single-copy local twirl give protocol controls. The 
 [[skip]]
 result = "R568"
 why = "A simple controlled-delay counterexample to a proposed inference, with no gravitational dynamics."
+
+[[find]]
+id = "N250"
+title = "How accurate an archive can be at the maximum late-choice fringe"
+size = "useful"
+results = ["R518","R519"]
+use = "An eraser designer can now price a surviving path log and choose a bit or a qubit. Best-case specifications for two separate devices can be incompatible."
+closest = "Kiukas et al. 2011.07239, Prop. 1, give the overlap bound. Werner 1601.03843 treats unrestricted Fourier-pair errors. D219 studies limited returns without the retained guess."
+ours = "We found no earlier example of the exact even-cycle one-bit curve or the hybrid peak threshold and quadratic departure for one capped instrument with a sealed guess."
+search = "full"
+searched = "29 December 2026. PRIOR, PRIOR-RECORDS and PRIOR-FINAL in causal-classicality. Partial erasure, budgets, compatibility, spectra, classical side channels and citation searches."
+paper = "maybe"
+paper_note = "Keep alongside the finite return problem. The four-label trade-off away from the peak is still incomplete."
+notes = "explorations/causal-classicality/HYBRID.md"
+
+[[find]]
+id = "N251"
+title = "When independence changes the decay rate of recoverable interference"
+size = "useful"
+results = ["R520","R521"]
+use = "A five-path test separates fresh errors with a shared alternative from full conditional independence, even with matching marginal accuracy. It tests the detector's record model."
+closest = "Strasberg 2610.09845 Eq. (35) gives the independent affinity product. Nageswaran and Narayan 1802.07851 obtain the binary exponent for decision error. Patekar and Hofmann 1905.09978 relate pairwise coherence and affinity."
+ours = "We found no earlier example of the exact graph criterion for this difference together with a single-bit recovery of the full leading factor uniformly in cycle length."
+search = "full"
+searched = "29 December 2026. Independent initial and final screens in causal-classicality. One related Bavaro deposit could be checked only from its public description."
+paper = "F12"
+paper_note = "Theorems 1 and 2, with an operational all-output corollary and a five-path design. No human specialist check or observations."
+notes = "explorations/causal-classicality/GRAPHS.md"
+
+[[find]]
+id = "N252"
+title = "A qubit on an odd ring has less room than its spectral bound allows"
+size = "small"
+results = ["R524","R526"]
+use = "A detector designer has a tighter contrast ceiling and a verified five-path channel beyond the rotating analyser."
+closest = "R508 left the input marginal unused in the upper bound. The reference papers on cyclic spectra, isometries and readout compression are listed in PRIOR-FINAL."
+ours = "We found no earlier example of the residual support bound on every odd ring or the specified five-path implementation with the verified minimum. We do not know the unrestricted optimum."
+search = "full"
+searched = "29 December 2026. PRIOR and PRIOR-FINAL, including compression, resource counts, twists, compatibility and quantum measurement simulations."
+paper = "no"
+paper_note = "Retain both failed arguments and the exact witnesses. Revisit if the remaining interval closes."
+notes = "explorations/causal-classicality/QUBIT.md"
+
+[[find]]
+id = "N253"
+title = "Bits and qubits become equivalent for a single late phase question on a large block"
+size = "useful"
+results = ["R527","R528"]
+use = "Dimension witnesses using a single interference question must control batching. The resource is the log of the hybrid block dimension sum of squares per site."
+closest = "Classical cyclic rate distortion, represented graph trace domination, frame bounds, linear coding and a perfect Lee code are established. See PRIOR-BLOCK and PRIOR-COMPOSITE."
+ours = "We found no earlier example combining arbitrary quantum edge readouts with this hybrid ceiling and a fixed worst-edge attaining sequence for every cyclic alphabet. This is operational equivalence only for this score."
+search = "full"
+searched = "29 December 2026. Separate searches on the compression model, closed walks, hybrid memory, letter distortion, exact Fourier codes, weighted partitions and polar factors."
+paper = "maybe"
+paper_note = "Separate technical note. Seek a further priority check against quantum source coding and an efficient implementation before proposing another paper."
+notes = "explorations/causal-classicality/ASYMPTOTIC.md"
+
+[[skip]]
+result = "R522"
+why = "Applies outside-witness, voting and operator-norm estimates. Useful for scope. No independent priority claim."
+
+[[skip]]
+result = "R529"
+why = "The prescribed simulations check the device formulas and the search procedures. The stronger P41 witness has its own exact verification."

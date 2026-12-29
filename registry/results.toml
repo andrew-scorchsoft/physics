@@ -4929,3 +4929,109 @@ exploration = "explorations/joint-network-limit/TESTS.md"
 status = "false"
 claim = "At L=floor(√M/2) the P47 coherent probability exceeds 0.70 on the frozen sizes."
 why = "The formula is sin²(L arcsin(1/√M)). The argument tends to half a radian, not one radian. The actual probabilities are about 0.23."
+
+[[result]]
+id = "R518"
+exploration = "explorations/causal-classicality/BINARY.md"
+status = "proved"
+checked = "read"
+claim = "On every even cycle of at least four paths the exact worst-edge frontier for one bit returned before the choice and one separate sealed path guess is the parametric curve in BINARY. The D219 peak persists through path success 1/2."
+why = "A spectral dual bounds both signs at once. An alternating-derivative argument fixes the twist for every slope. One joint POVM attains the bound uniformly. A blind solver derived this curve and a separate reader checked the argument."
+weak = "Coherent paths, calibrated private phases, every trial counted. No choice-dependent routing or access to the archive."
+
+[[result]]
+id = "R519"
+exploration = "explorations/causal-classicality/HYBRID.md"
+status = "proved"
+checked = "read"
+claim = "For K = Mq² between 2 and d with q dividing d, maximum ring visibility is compatible with a sealed uniform path success up to exactly the sum of the K balanced squared loads divided by d². When K divides d the threshold is 1/K and loss above it starts quadratically at fixed d,K."
+why = "The same spectral weights limit path success by a sum of squared amplitude sums. Centred arcs force saturation of the slots. Softened bins with a retained Fourier index give matching order."
+weak = "Full frontier for four labels on eight paths remains open. The unattainable peak for q not dividing d has no such interpretation."
+
+[[result]]
+id = "R520"
+paper = "F12"
+exploration = "explorations/causal-classicality/GRAPHS.md"
+status = "proved"
+checked = "read"
+claim = "For n finite path reports with error at most e in (0,1/2) on every possible prefix, optimal minimum visibility has nth-root limit 2√(e(1−e)) on a fixed nonempty comparison graph. For independent reports given the path the limit equals the largest single-report minimum edge affinity. They differ exactly at maximum degree at least two. One returned bit suffices."
+why = "A binary affinity bound applies prefix by prefix. For product laws average the calibrated matrices. A recorded edge or an adjacency contraction realises each exponent."
+weak = "The graph lists questions. The hypothesis concerns protected reports of one marker. Marginal accuracy alone gives neither decay law."
+
+[[result]]
+id = "R521"
+paper = "F12"
+exploration = "explorations/causal-classicality/GRAPHS.md"
+status = "proved"
+checked = "read"
+claim = "On cycles a one-bit reply reaches at least 1−C exp(−cn) times the optimum minimum visibility for independent reports and unrestricted transmission. C and c depend only on the fixed error e, uniformly for all d at least three."
+why = "The optimal cyclic report has two separated peaks in each edge’s normalised cross term. The detector selects an internal edge by block counting and erases that pair. Mismatches are charged."
+weak = "A relative guarantee on a vanishing visibility. The recipient keeps the paths and the sender may use the entire transcript before the choice."
+
+[[result]]
+id = "R522"
+paper = "F12"
+exploration = "explorations/causal-classicality/RECORDS.md"
+status = "proved"
+checked = "read"
+claim = "Under the prefix condition of the graph theorem, every subsequent output test after marking is within D = min(1,(d−1)s/2,√s+s) in total variation of the path-dephased comparison even with a reference, s = (2√(e(1−e)))ⁿ. Pulled-back effects are within D of one diagonal algebra and their commutators have norm at most 2D."
+why = "Vote using the protected reports and bound the error by exponential moments. Split each dephased transcript block into correctly and incorrectly decoded terms. Independently reviewed."
+weak = "A specified channel and marking basis. It does not bound earlier interventions, identify a unique subsystem structure or explain why an outcome occurs."
+
+[[result]]
+id = "R523"
+exploration = "explorations/causal-classicality/HISTORIES.md"
+status = "false"
+claim = "Persistent reports readable at multiple ports, or their count per unit time, suffice to infer a universal decay rate or an objective classical history."
+why = "One shared noisy guess can be copied without any further loss. A record of an unrelated variable need not suppress the tested coherence. Overlapping record families can encode incompatible logical questions."
+
+[[result]]
+id = "R524"
+exploration = "explorations/causal-classicality/QUBIT.md"
+status = "proved"
+checked = "read"
+claim = "For one qubit on every odd cycle d above four the input marginal imposes a strict additional penalty below the best paired-spectrum relaxation. At five paths the unrestricted mean and minimum are at most 0.889983. The specified rotating transverse analyser has optimum (2+2√2 cos(π/5))/5."
+why = "All transported modes have the same Schmidt spectrum. Restrict residual Kraus effects to a codimension-one input subspace. The corrected proof also handles the alternating order for d equal to 3 modulo 4."
+weak = "Reviewers caught a phase sign, a mode ordering and a false singular-value argument. The support repair was checked again. Exact unrestricted optima remain open."
+
+[[result]]
+id = "R525"
+exploration = "explorations/causal-classicality/MEAN-TESTS.md"
+status = "false"
+claim = "The five-path rotating analyser optimum also bounds the unrestricted mean (P40)."
+why = "All 24 optimised means exceeded it. Rational orthogonalisation and exact comparisons certify a mean above 0.86847016968131382. A public cyclic seed converts this mean to equal averaged edges."
+
+[[result]]
+id = "R526"
+exploration = "explorations/causal-classicality/MIN-TESTS.md"
+status = "proved"
+checked = "rerun"
+claim = "One fixed channel from five marked paths to one qubit has minimum visibility greater than 0.8676175501519871 on all five later questions without a common seed."
+why = "Orthogonalise the saved decimal columns over Gaussian rationals, then compare both singular values through exact trace and determinant inequalities. A separate reader checked the certificate."
+weak = "Explicit lower bound only. Neither the seed advantage nor the unrestricted optimum is settled."
+
+[[result]]
+id = "R527"
+exploration = "explorations/causal-classicality/BLOCK.md"
+status = "proved"
+checked = "read"
+claim = "Twelve pooled five-path markers with twelve qubits or 4¹² labels permit visibility (45+√5)/50 on every single-coordinate neighbour question, above the one-use four-label optimum."
+why = "A radius-one Lee code partitions frequencies. One Bell label per coset and an orthogonalising waste register realise the same corrected path channel."
+weak = "One late site. The receiver keeps the other path registers. No claim of transmitting arbitrary classical messages."
+
+[[result]]
+id = "R528"
+exploration = "explorations/causal-classicality/COMPOSITE.md"
+status = "proved"
+checked = "again"
+claim = "On n cyclic d-path sites, d at least three, the limiting optimal minimum visibility for one late coordinate edge equals the uniform cyclic cosine rate–distortion reward at rate lim log(Mq²)/n. The optimum mean has the same limit for any finite rate."
+why = "A closed-walk heat trace bounds arbitrary noncommuting readouts. Weighted colouring of a Fourier type class and a polar correction control every input column. A separate argument uses a uniform syndrome for prime d."
+weak = "No extra surviving guess is required. The joint controls may be costly. A whole-word comparison and a local phase with summed spectators have different amplitudes."
+
+[[result]]
+id = "R529"
+exploration = "explorations/causal-classicality/TESTS.md"
+status = "numerical"
+claim = "P39 passed two implementations on all 67 specified devices and 600 edges. P41 beat the fixed rotating benchmark at all 64 endpoints."
+why = "The replication used path-basis diagonalisation and FFTs. P40 failed separately. P41’s strongest lower bound has a rational certificate."
+weak = "Synthetic tests of quantum channels only."

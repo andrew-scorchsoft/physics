@@ -40,6 +40,8 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P35](#p35) | An eight-path eraser with a late choice distinguishes one returning bit from one returning qubit | ✅ Came true | R485, R507, R508 |
 | [P36](#p36) | Two resets that agree on classical-input spectator fringes can have different coherent errors | ✅ Came true | R486, R509 |
 | [P38](#p38) | Correcting the transverse shift restores the full derivative and predicts a fresh pentagon and two wave profiles | ✅ Came true | P37 |
+| [P39](#p39) | A permanent path guess and a later phase test can share a finite detector message | ✅ Came true | R507, R508 |
+| [P41](#p41) | Can one fixed five-path channel beat the rotating detector on all five edges? | ✅ Came true | P40 |
 | [P42](#p42) | Six flashes give forbidden arrival rankings in a static product and a vacuum wave | ✅ Came true | R515 |
 | [P43](#p43) | A paired failure check alters reach and the next sealed record law | ✅ Came true | R543 |
 | [P44](#p44) | A small change of state destroys an accurate finite modular clock | ✅ Came true | R285 |
@@ -48,6 +50,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P37](#p37) | One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave | ❌ Wrong | R513 |
+| [P40](#p40) | Can an arbitrary qubit readout beat the five-path rotating analyser? | ❌ Wrong | R508, P39 |
 | [P47](#p47) | A hidden sheet and a coherent choice of detector | ❌ Wrong | R561, R564 |
 | [P16](#p16) | DESI should show that old Sloan redshifts hide part of gravity's pull on light in galaxy clusters | 🌫️ No result | A03, P05 |
 | [P34](#p34) | After-the-fact arithmetic check of the shared-cell inequality | 🕰️ Already seen | R497 |
@@ -76,6 +79,8 @@ These need two or more of our results together, so neither gives them alone.
 - [P36](#p36): Two resets that agree on classical-input spectator fringes can have different coherent errors
 - [P46](#p46): Where a failed reader sits and which way an interval moves
 - [P47](#p47): A hidden sheet and a coherent choice of detector
+- [P39](#p39): A permanent path guess and a later phase test can share a finite detector message
+- [P40](#p40): Can an arbitrary qubit readout beat the five-path rotating analyser?
 
 ## What the labels mean
 
@@ -631,3 +636,42 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** Any graph identity, threshold or 1e−10 probability tolerance fails.
 - **Who else would predict it:** Engineered gates and ports suffice. No natural geometry is predicted.
 - **What happened (2026-12-29):** Frozen at 98c3f2f0. All 40 requested graph rows and 15 distinct probability settings matched the formulas. The coherent threshold failed at every final budget. Probabilities near 0.23, ordinary below 0.07. See R569 and TESTS.md.
+
+<a id="p39"></a>
+### P39 · A permanent path guess and a later phase test can share a finite detector message
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** On eight paths peak visibility allows uniform path success 1/2 with one bit and 1/4 with two bits or one qubit. The softened devices, binary frontier, five-path channel and copied-error controls in FREEZE.md meet all specified equalities within 1e-9.
+- **Why:** D220 and D221. Joint effects refine a single finite return. Their amplitudes govern both the path success and the late fringe.
+- **Follows from:** [R507](RESULTS.md#r507), [R508](RESULTS.md#r508)
+- **Where to look:** explorations/causal-classicality/FREEZE.md. Synthetic devices and matched controls only.
+- **We'd be wrong if:** Any specified equality, ordering, normalisation or positivity check fails on any path, edge, sign, twist or control at the frozen tolerance.
+- **Who else would predict it:** Standard finite quantum mechanics. The test checks formulas and implementations, with no prediction selecting an interpretation.
+- **What happened (2026-12-29):** Frozen at 9fcbddd6. All 67 cases passed, 600 edges and 1662 port scores, maximum residual 4.34e-15. See TESTS.md. No experimental data.
+
+<a id="p40"></a>
+### P40 · Can an arbitrary qubit readout beat the five-path rotating analyser?
+
+**❌ Wrong** · written down 2026-12-29
+
+- **What we'd expect:** Try to falsify the conjecture that none of the 24 optimised channels exceeds (2+2√2 cos(π/5))/5 in mean visibility by more than 1e-7.
+- **Why:** D221. The rotating analyser is optimal in one family. Extending this to every late readout is unproved.
+- **Follows from:** [R508](RESULTS.md#r508), [P39](#p39)
+- **Where to look:** explorations/causal-classicality/CHALLENGE.md. Two waste dimensions and 800 polar iterations per start.
+- **We'd be wrong if:** Any valid mean exceeds the benchmark by more than 1e-7. Isometry, method, score or upper-bound failures above 1e-9 must be reported separately.
+- **Who else would predict it:** An unrestricted optimiser could use noncoplanar axes or different phases. This is a synthetic calculation.
+- **What happened (2026-12-29):** Frozen at 02e38479. All 24 means exceeded the conjecture. Exact orthogonalisation certifies a mean above 0.86847016968131382. Two edges were below the rotating score. See MEAN-TESTS.md.
+
+<a id="p41"></a>
+### P41 · Can one fixed five-path channel beat the rotating detector on all five edges?
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** At least one of 16 starts and four smooth-minimum stages beats the rotating score by 1e-5 on every edge without a common seed.
+- **Why:** The unrestricted P40 mean gain could leave room for some gain after balancing the edges. This is a fresh numerical conjecture only.
+- **Follows from:** [P40](#p40)
+- **Where to look:** explorations/causal-classicality/MINIMUM.md. Disjoint seeds, two waste dimensions and a polar parameterisation.
+- **We'd be wrong if:** No prescribed endpoint beats the benchmark by at least 1e-5 on its weakest edge. Report scoring and feasibility errors over 1e-9.
+- **Who else would predict it:** A strategy that improves the mean only can equalise the edges with a free random rotation. That resource is excluded here.
+- **What happened (2026-12-29):** Frozen at 2398c380. All 64 endpoints exceeded the threshold on every edge. A rational certificate gives a fixed minimum above 0.8676175501519871. See MIN-TESTS.md.

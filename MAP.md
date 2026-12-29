@@ -75,6 +75,7 @@ flowchart TD
     F13["F13<br/>Ball packing and independent evidence"]
     F14["F14<br/>The finite cost of modular dilation"]
     F15["F15<br/>Access to a finite interval"]
+    F12["F12<br/>One bit after many path records"]
   end
   ORIGINAL["2024 experiment"]
   ORIGINAL --> DS09
@@ -143,6 +144,7 @@ flowchart TD
   G35 --> G38
   F08 --> F13
   F14 --> F15
+  F08 --> F12
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed
@@ -443,6 +445,13 @@ Red outline: failed. Dashed outline: superseded.
 | [R564](RESULTS.md#r564) A quiet detector bank with spectral weight above or at one on the backwards excitation exposes an interval commutator of at least order √(L/M) for ordinary products and min(L/√M,1) for coherent choices, in the stated ranges. Both orders are attained with a positive calibrated modular translation comparison and visible reverse separation. | None | [D236](DIRECTIONS.md#d236) |
 | [R565](RESULTS.md#r565) For the specified parity coupling, polynomially close to maximal separation throughout the window forces logarithmic effective rank when forward error is polynomially small. With one operation the optimal forward error has order √(log M/M). | None | [D236](DIRECTIONS.md#d236) |
 | [R566](RESULTS.md#r566) For K=log M and 1≤L≤(M/2)^(1/3), the optimal forward error in that family is of order min(L√(K/M), K√(L/M)) for products and L√(K/M) for coherent queries. The same witness and a fixed right test can separate every cut. | None | [D236](DIRECTIONS.md#d236) |
+| [R518](RESULTS.md#r518) On every even cycle of at least four paths the exact worst-edge frontier for one bit returned before the choice and one separate sealed path guess is the parametric curve in BINARY. The D219 peak persists through path success 1/2. | None | [D226](DIRECTIONS.md#d226) |
+| [R519](RESULTS.md#r519) For K = Mq² between 2 and d with q dividing d, maximum ring visibility is compatible with a sealed uniform path success up to exactly the sum of the K balanced squared loads divided by d². When K divides d the threshold is 1/K and loss above it starts quadratically at fixed d,K. | None | [D226](DIRECTIONS.md#d226) |
+| [R520](RESULTS.md#r520) For n finite path reports with error at most e in (0,1/2) on every possible prefix, optimal minimum visibility has nth-root limit 2√(e(1−e)) on a fixed nonempty comparison graph. For independent reports given the path the limit equals the largest single-report minimum edge affinity. They differ exactly at maximum degree at least two. One returned bit suffices. | None | [D224](DIRECTIONS.md#d224) |
+| [R521](RESULTS.md#r521) On cycles a one-bit reply reaches at least 1−C exp(−cn) times the optimum minimum visibility for independent reports and unrestricted transmission. C and c depend only on the fixed error e, uniformly for all d at least three. | None | [D224](DIRECTIONS.md#d224), [D225](DIRECTIONS.md#d225) |
+| [R522](RESULTS.md#r522) Under the prefix condition of the graph theorem, every subsequent output test after marking is within D = min(1,(d−1)s/2,√s+s) in total variation of the path-dephased comparison even with a reference, s = (2√(e(1−e)))ⁿ. Pulled-back effects are within D of one diagonal algebra and their commutators have norm at most 2D. | None | [D224](DIRECTIONS.md#d224) |
+| [R527](RESULTS.md#r527) Twelve pooled five-path markers with twelve qubits or 4¹² labels permit visibility (45+√5)/50 on every single-coordinate neighbour question, above the one-use four-label optimum. | None | [D225](DIRECTIONS.md#d225) |
+| [R528](RESULTS.md#r528) On n cyclic d-path sites, d at least three, the limiting optimal minimum visibility for one late coordinate edge equals the uniform cyclic cosine rate–distortion reward at rate lim log(Mq²)/n. The optimum mean has the same limit for any finite rate. | None | [D225](DIRECTIONS.md#d225) |
 
 ## The thread running through it
 

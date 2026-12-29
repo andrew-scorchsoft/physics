@@ -574,6 +574,18 @@ None of this says whether a result matters, or whether specialists already know 
 | [R567](#r567) | The binary phase comparison's calibrated shot cost is of order ((1−v)+vε²)/(v²ε⁴). With one nondegenerate fixed-total-charge ladder pair, invariant product ancillas and only local invariant operations and classical messages, the worst Bell parity probability error in the one-call hidden phase test is at least 1/4, attained with exact return. | ✅ Proved | 👀 Read only | [notes](explorations/joint-network-limit/REFERENCE.md) |
 | [R568](#r568) | Two conservative buffer rules agree on the entire specified reference subspace and every calibration of source A, yet give respectively one tick or zero extra delay per excitation of B on both dedicated edge probes with A in its ground state. | ✅ Proved | 👀 Read only | [notes](explorations/joint-network-limit/LEDGER.md) |
 | [R569](#r569) | At L=floor(√M/2) the P47 coherent probability exceeds 0.70 on the frozen sizes. | ❌ False |  | [notes](explorations/joint-network-limit/TESTS.md) |
+| [R518](#r518) | On every even cycle of at least four paths the exact worst-edge frontier for one bit returned before the choice and one separate sealed path guess is the parametric curve in BINARY. The D219 peak persists through path success 1/2. | ✅ Proved | 👀 Read only | [notes](explorations/causal-classicality/BINARY.md) |
+| [R519](#r519) | For K = Mq² between 2 and d with q dividing d, maximum ring visibility is compatible with a sealed uniform path success up to exactly the sum of the K balanced squared loads divided by d². When K divides d the threshold is 1/K and loss above it starts quadratically at fixed d,K. | ✅ Proved | 👀 Read only | [notes](explorations/causal-classicality/HYBRID.md) |
+| [R520](#r520) | For n finite path reports with error at most e in (0,1/2) on every possible prefix, optimal minimum visibility has nth-root limit 2√(e(1−e)) on a fixed nonempty comparison graph. For independent reports given the path the limit equals the largest single-report minimum edge affinity. They differ exactly at maximum degree at least two. One returned bit suffices. | ✅ Proved | 👀 Read only | [F12](PAPERS.md#f12) |
+| [R521](#r521) | On cycles a one-bit reply reaches at least 1−C exp(−cn) times the optimum minimum visibility for independent reports and unrestricted transmission. C and c depend only on the fixed error e, uniformly for all d at least three. | ✅ Proved | 👀 Read only | [F12](PAPERS.md#f12) |
+| [R522](#r522) | Under the prefix condition of the graph theorem, every subsequent output test after marking is within D = min(1,(d−1)s/2,√s+s) in total variation of the path-dephased comparison even with a reference, s = (2√(e(1−e)))ⁿ. Pulled-back effects are within D of one diagonal algebra and their commutators have norm at most 2D. | ✅ Proved | 👀 Read only | [F12](PAPERS.md#f12) |
+| [R523](#r523) | Persistent reports readable at multiple ports, or their count per unit time, suffice to infer a universal decay rate or an objective classical history. | ❌ False |  | [notes](explorations/causal-classicality/HISTORIES.md) |
+| [R524](#r524) | For one qubit on every odd cycle d above four the input marginal imposes a strict additional penalty below the best paired-spectrum relaxation. At five paths the unrestricted mean and minimum are at most 0.889983. The specified rotating transverse analyser has optimum (2+2√2 cos(π/5))/5. | ✅ Proved | 👀 Read only | [notes](explorations/causal-classicality/QUBIT.md) |
+| [R525](#r525) | The five-path rotating analyser optimum also bounds the unrestricted mean (P40). | ❌ False |  | [notes](explorations/causal-classicality/MEAN-TESTS.md) |
+| [R526](#r526) | One fixed channel from five marked paths to one qubit has minimum visibility greater than 0.8676175501519871 on all five later questions without a common seed. | ✅ Proved | ♻️ Rerunnable | [notes](explorations/causal-classicality/MIN-TESTS.md) |
+| [R527](#r527) | Twelve pooled five-path markers with twelve qubits or 4¹² labels permit visibility (45+√5)/50 on every single-coordinate neighbour question, above the one-use four-label optimum. | ✅ Proved | 👀 Read only | [notes](explorations/causal-classicality/BLOCK.md) |
+| [R528](#r528) | On n cyclic d-path sites, d at least three, the limiting optimal minimum visibility for one late coordinate edge equals the uniform cyclic cosine rate–distortion reward at rate lim log(Mq²)/n. The optimum mean has the same limit for any finite rate. | ✅ Proved | ✍️ Worked out again | [notes](explorations/causal-classicality/COMPOSITE.md) |
+| [R529](#r529) | P39 passed two implementations on all 67 specified devices and 600 edges. P41 beat the fixed rotating benchmark at all 64 endpoints. | 🔢 Numerical |  | [notes](explorations/causal-classicality/TESTS.md) |
 
 ## Details
 
@@ -6226,3 +6238,125 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** The formula is sin²(L arcsin(1/√M)). The argument tends to half a radian, not one radian. The actual probabilities are about 0.23.
 - **Source:** [notes](explorations/joint-network-limit/TESTS.md)
+
+<a id="r518"></a>
+### R518 · ✅ Proved
+
+**On every even cycle of at least four paths the exact worst-edge frontier for one bit returned before the choice and one separate sealed path guess is the parametric curve in BINARY. The D219 peak persists through path success 1/2.**
+
+- **Why:** A spectral dual bounds both signs at once. An alternating-derivative argument fixes the twist for every slope. One joint POVM attains the bound uniformly. A blind solver derived this curve and a separate reader checked the argument.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Coherent paths, calibrated private phases, every trial counted. No choice-dependent routing or access to the archive.
+- **Used in:** [D226](DIRECTIONS.md#d226)
+- **Source:** [notes](explorations/causal-classicality/BINARY.md)
+
+<a id="r519"></a>
+### R519 · ✅ Proved
+
+**For K = Mq² between 2 and d with q dividing d, maximum ring visibility is compatible with a sealed uniform path success up to exactly the sum of the K balanced squared loads divided by d². When K divides d the threshold is 1/K and loss above it starts quadratically at fixed d,K.**
+
+- **Why:** The same spectral weights limit path success by a sum of squared amplitude sums. Centred arcs force saturation of the slots. Softened bins with a retained Fourier index give matching order.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Full frontier for four labels on eight paths remains open. The unattainable peak for q not dividing d has no such interpretation.
+- **Used in:** [D226](DIRECTIONS.md#d226)
+- **Source:** [notes](explorations/causal-classicality/HYBRID.md)
+
+<a id="r520"></a>
+### R520 · ✅ Proved
+
+**For n finite path reports with error at most e in (0,1/2) on every possible prefix, optimal minimum visibility has nth-root limit 2√(e(1−e)) on a fixed nonempty comparison graph. For independent reports given the path the limit equals the largest single-report minimum edge affinity. They differ exactly at maximum degree at least two. One returned bit suffices.**
+
+- **Why:** A binary affinity bound applies prefix by prefix. For product laws average the calibrated matrices. A recorded edge or an adjacency contraction realises each exponent.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The graph lists questions. The hypothesis concerns protected reports of one marker. Marginal accuracy alone gives neither decay law.
+- **Used in:** [D224](DIRECTIONS.md#d224)
+- **Source:** [F12](PAPERS.md#f12)
+
+<a id="r521"></a>
+### R521 · ✅ Proved
+
+**On cycles a one-bit reply reaches at least 1−C exp(−cn) times the optimum minimum visibility for independent reports and unrestricted transmission. C and c depend only on the fixed error e, uniformly for all d at least three.**
+
+- **Why:** The optimal cyclic report has two separated peaks in each edge’s normalised cross term. The detector selects an internal edge by block counting and erases that pair. Mismatches are charged.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A relative guarantee on a vanishing visibility. The recipient keeps the paths and the sender may use the entire transcript before the choice.
+- **Used in:** [D224](DIRECTIONS.md#d224), [D225](DIRECTIONS.md#d225)
+- **Source:** [F12](PAPERS.md#f12)
+
+<a id="r522"></a>
+### R522 · ✅ Proved
+
+**Under the prefix condition of the graph theorem, every subsequent output test after marking is within D = min(1,(d−1)s/2,√s+s) in total variation of the path-dephased comparison even with a reference, s = (2√(e(1−e)))ⁿ. Pulled-back effects are within D of one diagonal algebra and their commutators have norm at most 2D.**
+
+- **Why:** Vote using the protected reports and bound the error by exponential moments. Split each dephased transcript block into correctly and incorrectly decoded terms. Independently reviewed.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A specified channel and marking basis. It does not bound earlier interventions, identify a unique subsystem structure or explain why an outcome occurs.
+- **Used in:** [D224](DIRECTIONS.md#d224)
+- **Source:** [F12](PAPERS.md#f12)
+
+<a id="r523"></a>
+### R523 · ❌ False
+
+**Persistent reports readable at multiple ports, or their count per unit time, suffice to infer a universal decay rate or an objective classical history.**
+
+- **Why:** One shared noisy guess can be copied without any further loss. A record of an unrelated variable need not suppress the tested coherence. Overlapping record families can encode incompatible logical questions.
+- **Source:** [notes](explorations/causal-classicality/HISTORIES.md)
+
+<a id="r524"></a>
+### R524 · ✅ Proved
+
+**For one qubit on every odd cycle d above four the input marginal imposes a strict additional penalty below the best paired-spectrum relaxation. At five paths the unrestricted mean and minimum are at most 0.889983. The specified rotating transverse analyser has optimum (2+2√2 cos(π/5))/5.**
+
+- **Why:** All transported modes have the same Schmidt spectrum. Restrict residual Kraus effects to a codimension-one input subspace. The corrected proof also handles the alternating order for d equal to 3 modulo 4.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Reviewers caught a phase sign, a mode ordering and a false singular-value argument. The support repair was checked again. Exact unrestricted optima remain open.
+- **Source:** [notes](explorations/causal-classicality/QUBIT.md)
+
+<a id="r525"></a>
+### R525 · ❌ False
+
+**The five-path rotating analyser optimum also bounds the unrestricted mean (P40).**
+
+- **Why:** All 24 optimised means exceeded it. Rational orthogonalisation and exact comparisons certify a mean above 0.86847016968131382. A public cyclic seed converts this mean to equal averaged edges.
+- **Source:** [notes](explorations/causal-classicality/MEAN-TESTS.md)
+
+<a id="r526"></a>
+### R526 · ✅ Proved
+
+**One fixed channel from five marked paths to one qubit has minimum visibility greater than 0.8676175501519871 on all five later questions without a common seed.**
+
+- **Why:** Orthogonalise the saved decimal columns over Gaussian rationals, then compare both singular values through exact trace and determinant inequalities. A separate reader checked the certificate.
+- **How it was checked:** ♻️ Rerunnable, meaning an exact calculation, or one with every rounding error bounded, decides it, and anyone can run it
+- **Weak point:** Explicit lower bound only. Neither the seed advantage nor the unrestricted optimum is settled.
+- **Source:** [notes](explorations/causal-classicality/MIN-TESTS.md)
+
+<a id="r527"></a>
+### R527 · ✅ Proved
+
+**Twelve pooled five-path markers with twelve qubits or 4¹² labels permit visibility (45+√5)/50 on every single-coordinate neighbour question, above the one-use four-label optimum.**
+
+- **Why:** A radius-one Lee code partitions frequencies. One Bell label per coset and an orthogonalising waste register realise the same corrected path channel.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** One late site. The receiver keeps the other path registers. No claim of transmitting arbitrary classical messages.
+- **Used in:** [D225](DIRECTIONS.md#d225)
+- **Source:** [notes](explorations/causal-classicality/BLOCK.md)
+
+<a id="r528"></a>
+### R528 · ✅ Proved
+
+**On n cyclic d-path sites, d at least three, the limiting optimal minimum visibility for one late coordinate edge equals the uniform cyclic cosine rate–distortion reward at rate lim log(Mq²)/n. The optimum mean has the same limit for any finite rate.**
+
+- **Why:** A closed-walk heat trace bounds arbitrary noncommuting readouts. Weighted colouring of a Fourier type class and a polar correction control every input column. A separate argument uses a uniform syndrome for prime d.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** No extra surviving guess is required. The joint controls may be costly. A whole-word comparison and a local phase with summed spectators have different amplitudes.
+- **Used in:** [D225](DIRECTIONS.md#d225)
+- **Source:** [notes](explorations/causal-classicality/COMPOSITE.md)
+
+<a id="r529"></a>
+### R529 · 🔢 Numerical
+
+**P39 passed two implementations on all 67 specified devices and 600 edges. P41 beat the fixed rotating benchmark at all 64 endpoints.**
+
+- **Why:** The replication used path-basis diagonalisation and FFTs. P40 failed separately. P41’s strongest lower bound has a rational certificate.
+- **Weak point:** Synthetic tests of quantum channels only.
+- **Source:** [notes](explorations/causal-classicality/TESTS.md)

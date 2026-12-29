@@ -944,3 +944,19 @@ How well can a finite modular simulator preserve the operations of one laborator
 - **AI used:** OpenAI Codex
   - OpenAI Codex: literature comparisons, proof and counterexample attempts, finite constructions, independent orbit and detector arguments, adversarial reviews, calculations and manuscript. Andrew Ward posed and steered the shared-system question.
 - **Checks so far:** Separate AI readers checked commutation, parity, spectral multiplicity, rank, the two lower bounds and the revised manuscript. Two independent synthetic replays include a failed numerical threshold. No external specialist review.
+
+<a id="f12"></a>
+## F12 · One bit after many path records
+
+🟢 Current · 2026-12-29 · [PDF](explorations/causal-classicality/one-bit-records.pdf) · [Source and files](explorations/causal-classicality)
+
+A detector keeps several reports and sends one bit before anyone chooses a pair of paths. When do correlations among the reports change the remaining interference?
+
+**Verdict:** The optimal decay rates differ exactly when one path has two possible partners. On cycles a bit recovers the full independent leading factor asymptotically, uniformly in the path count. There is a five-path test. No collapse law follows.
+
+- **Builds on:** [F08](PAPERS.md#f08)
+- **Results:** [R520](RESULTS.md#r520), [R521](RESULTS.md#r521), [R522](RESULTS.md#r522)
+- **What it leaves open:** Can accessible calibration certify intermediate memory dependence and the best prefactor? What survives a short processing deadline?
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: literature searches, proofs, constructions, adversarial reviews, simulations, writing, figure and final reading. Andrew Ward set the question and directed the programme.
+- **Checks so far:** Separate reviews of the graph bounds, uniform recovery and dephased comparison. Fresh reader checked the seven-page manuscript, five-path design and sources. One related deposit was accessible only as a description. No external specialist review.

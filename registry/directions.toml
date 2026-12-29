@@ -3466,7 +3466,9 @@ notes = "explorations/record-access-and-interference/README.md"
 [[direction]]
 id = "D220"
 title = "Can one reader keep the path while another recovers a later choice of fringe?"
-status = "next"
+status = "done"
+outcome = "R518–523, F12. Exact even-cycle one-bit curve, sharp peak threshold, quadratic loss at equal loads and two distinct repeated-record rates. Four-label curve away from the peak remains open."
+verdict = "PROVED in a finite instrument model. Generic persistence alone is insufficient. The separation addresses a specified observer menu, leaving a unique outcome unexplained."
 question = "Split an orthogonal path marker once between a reader with an irreversible log and a second reader with a bounded return link and coherent paths. What late-choice ring visibility is possible at a fixed worst-case error for the first reader on path inputs?"
 why = "A quantitative answer would say how much of the earlier evidence must cease to be independently verifiable before the interference can be recovered. That links the two observer experiments."
 first = "Use eight paths and two or four classical return labels. Fix one joint instrument before either question. Require the first reader to decode each path with error at most e and the second to handle each neighbour pair. Derive a converse and a matching construction or an explicit compatibility gap."
@@ -3475,12 +3477,14 @@ from = ["R507","R508","R444"]
 spark = "The same one-bit wire can deliver a path report or a complementary phase report. A second perfect sealed copy eliminates the latter. What happens in between when the question is not known in advance?"
 closest = "Bagan et al. 1509.04592 relate path discrimination to coherence. Miatto et al. 1502.07030 optimise the accessible fringe for a specified pair. R508 bounds a whole ring of later choices without requiring a separate path report."
 searched = "29 December 2026. Screened multipath discrimination, single-pair erasure and simultaneous channel constraints in PRIOR-ACCESS and PRIOR-CYCLE, and checked Bagan et al. Search the combined constraint again before starting."
-notes = "explorations/record-access-and-interference/RESTART.md"
+notes = "explorations/causal-classicality/RESTART.md"
 
 [[direction]]
 id = "D221"
 title = "What is the exact one-qubit limit for five possible phase comparisons?"
-status = "idea"
+status = "next"
+outcome = "R524–529. Fixed five-path minimum above 0.8676175501519871 and at most 0.889983. P40 failed on the mean. P41 improved every edge. Pooled one-site tests have a common limiting answer for bits and qubits."
+verdict = "OPEN for the exact unrestricted one-use optimum. Only the rotating family is solved exactly. Use the repaired support proof in QUBIT and the rational witnesses before another search."
 question = "Five orthogonal path tags are compressed to one qubit before the reader chooses an edge of a five-cycle. What is the optimal worst-edge visibility?"
 why = "This is the smallest ring where the qubit provably falls short of four classical labels. The size of the gap matters for a practical discrimination experiment."
 first = "Keep the partial trace in the channel optimisation. Either prove a symmetry reduction without sending an extra classical label, or bound all possible net unitary twists for the mean and exhibit a constant-edge channel."
@@ -3489,7 +3493,7 @@ from = ["R508"]
 spark = "The copies of one spectral list cannot adopt the two different offsets needed by the balanced integer bound. The relaxed optimum may itself be unreachable."
 closest = "The twisted spectrum and eigenvalue filling methods in PRIOR-CYCLE are known. R508 and REVIEW-RING give an explicit strict gap from the four-label result without a matching channel."
 searched = "29 December 2026. Focused search for cyclic erasers, weighted shifts and bounded-outcome coherence in PRIOR-CYCLE. The odd-dimensional optimisation needs its own fresh search."
-notes = "explorations/record-access-and-interference/RING-EXTENSION.md"
+notes = "explorations/causal-classicality/RESTART.md"
 
 [[direction]]
 id = "D222"
@@ -3695,3 +3699,45 @@ spark = "F15 obtains logarithmic effective rank by following the same packet for
 closest = "Time-band restrictions, geometric modular action, fermionic mode estimates and full-algebra commutator averages. See LAST-REVIEW and ALGEBRA-SEARCH."
 searched = "29 December 2026. Independent searches for finite inclusions, approximate time-band commutants, multibody access and coherent queries. No general transfer located."
 notes = "explorations/joint-network-limit/RESTART.md"
+
+[[direction]]
+id = "D224"
+title = "Can realistic calibration certify how fast records hide a fringe?"
+status = "next"
+question = "Which testable constraints on a finite-memory detector give sharp intermediate visibility rates and a finite-record prefactor between independent and prefix-calibrated reports?"
+why = "A rare shared failure can dominate a claimed exponential suppression. Testing every possible prefix can itself be exponentially expensive."
+first = "On the five-ring with four readers, limit the controller to a small hidden memory with a calibrated refresh channel. Fix single-reader response laws. Bound the tilted transition matrices uniformly and construct a common late eraser."
+kill = "An exact controlled-sensing or hidden Markov result already answers this score, or a hidden flag can reproduce all calibration laws while evading any improved bound."
+from = ["R520","R521","R522"]
+spark = "Errors can be independent as binary indicators while every wrong answer refers to the same shared alternative."
+closest = "Strasberg 2610.09845 after Eq. (35), Nitinawarat et al. 1205.0858 on controlled sensing. Different objectives."
+searched = "29 December 2026. PRIOR-RECORDS and PRIOR-FINAL on correlations, controlled sensing and privacy. No matching common-eraser calculation found."
+notes = "explorations/causal-classicality/RESTART.md"
+
+[[direction]]
+id = "D225"
+title = "Does one-bit recovery survive a deadline for processing the evidence?"
+status = "idea"
+question = "How close to the leading factor can a detector get if it can inspect only a bounded number of cells before a single bit must leave? What if a collective decoder can use only the requested path register?"
+why = "The rate result permits global counting and the block argument permits large joint controls. These resources can decide which lab protocol is physically available."
+first = "Fix a finite fan-in, depth and ordered release of the records. Compare reading a prefix, reading a sparse sample and keeping a short counter. Keep total error, misses and available blank cells explicit."
+kill = "The optimal leading factor already follows at constant depth without any record-dependent choice, or an existing local decoding theorem settles this model."
+from = ["R521","R527","R528"]
+spark = "A detector can choose an internal pair from its evidence without ever hearing the later question. The computational cost of this step is outside the one-bit accounting."
+closest = "D219 and Foundations 10 address return size and shared dependencies separately. PRIOR-BLOCK reviews quantum compression."
+searched = "29 December 2026. Searches on low-dimensional simulation, communication with later information, local storage and collective rate distortion did not settle the deadline."
+notes = "explorations/causal-classicality/RESTART.md"
+
+[[direction]]
+id = "D226"
+title = "Can four return labels attain an exact intermediate archive trade-off?"
+status = "idea"
+question = "What is the entire eight-path frontier beyond path success 1/4 for four classical labels and for one qubit?"
+why = "The two resources have the same peak and archive threshold. A difference at a matched intermediate log fidelity would give a further single-use witness."
+first = "Try a common dual covering four independently twisted spectral lists, keeping the input partial trace. Test covariance before imposing it."
+kill = "A general compatibility or compression theorem gives the same full answer already, or the candidate silently grants a public seed."
+from = ["R518","R519"]
+spark = "The binary proof uses opposite off-diagonal entries, a property lost at four labels."
+closest = "Werner 1601.03843 and Kiukas et al. 2011.07239 plus R508. See PRIOR-FINAL."
+searched = "29 December 2026. PRIOR and PRIOR-FINAL. No capped common instrument solution for four labels found."
+notes = "explorations/causal-classicality/RESTART.md"
