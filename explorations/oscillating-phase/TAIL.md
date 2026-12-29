@@ -91,7 +91,7 @@ $$
 $$
 This follows from the rates to first order. The common motion term cancels even within a subgate. Use a resolved series from the quiet state, including the front. At leading order one calibrated clock gives the interval lengths $cN_i(I)/\nu_0$ up to relative $O(\varepsilon)$. Over bounded times this relabelling incurs $O(\varepsilon^2)$ in a waveform with derivative $O(\varepsilon)$, enough for all quadratic terms. In the resolved limit one can use these estimates in the variance and in both history integrals. For bounded gate lengths and fixed radii,
 $$
- |\eta[\delta Q](u,x)|\le |m_0|\|\delta Q\|_\infty/x^2.
+ |\eta[\delta Q]\,(u,x)|\le |m_0|\|\delta Q\|_\infty/x^2.
 $$
 The endpoint formula controls the averaged derivative for a fixed positive gate duration. A finite sampling error must be budgeted separately. In particular $\langle Q^2\rangle$ includes variation within bins. A first-order estimate of $m_0$ is needed for the history terms. The quiet radial slope supplies $F_0-m_0$, so independent mass calibration also fixes the needed $F_0$.
 
