@@ -26,6 +26,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D203 · How much calibration buys curvature alone?](#d203)
 - [D204 · Can a scheduled pulse certify the losses of ordinary events?](#d204)
 - [D213 · Can an ordinary plane gravitational wave force a small impossible flat order?](#d213)
+- [D218 · How can a reset be certified without assuming the neighbourhood it is meant to reveal?](#d218)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -170,9 +171,11 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D208 · Can a wave cross a wall that stands still on a random web?](#d208) | Idea | Is there one rule, using only causal order and the mass at each point, that carries a wave past a boundary standing still in space, with the right average and noise that stays below the signal, in two and then four dimensions? The same question stands for a mass that goes up and down in time for ever. |
 | Not yet | [D209 · Is the longest chain a good enough clock for matter in an expanding universe?](#d209) | Idea | On a four-dimensional random web in an expanding universe, does a massive wave keep the right phase and size if the rule reads time from the longest chain of points and not from their number? |
 | Not yet | [D210 · What can imperfect histories rule out about dimension and conformal geometry?](#d210) | Done | Can a finite observable exclude a class of geometries despite shared losses, and does the same evidence predict the response to stress? |
+| Not yet | [D211 · Do enduring, independently testable records select their own neighbours?](#d211) | Done | Can the same quantum process support many persistent records in inequivalent subsystem descriptions with different influence relations? What extra interventions fix the ambiguity? |
 | Not yet | [D213 · Can an ordinary plane gravitational wave force a small impossible flat order?](#d213) | Next | In a causally convex patch of a linearly polarised quadratic vacuum wave before its first focus, does a strict finite order occur that cannot fit in flat four-space? Give a lower bound on its sampling probability or prove that all such orders fit. |
 | Not yet | [D214 · Can one marked event replace four supplied clocks in a curvature experiment?](#d214) | Idea | At one forced interior event in a conformal diamond, with no clock tags or coordinates, which passive exposure and directed replay budget suffice for scalar curvature at that same event? |
 | Not yet | [D215 · Can bounds on curvature control the number of subsets picked out at fixed radius?](#d215) | Done | Do upper bounds on curvature and its first derivatives bound the VC dimension of unit metric balls, and what does the answer imply for time slices of chronological pasts? |
+| Not yet | [D218 · How can a reset be certified without assuming the neighbourhood it is meant to reveal?](#d218) | Next | In a recorder with bounded interaction strength, unknown sparse pair phases and a trusted independent reference, what spectator coverage and precision suffice to certify that a real reset is close enough to an operation on just one cell to infer an influence gap? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -2416,6 +2419,22 @@ Can a finite observable exclude a class of geometries despite shared losses, and
 - **Closest published work:** Nenashev and Baranovskii use exact null incidences. Braun extends dense chronological matches. Searched: 29 December 2026. See the search record in histories-select-geometry.
 - **Working notes:** [explorations/histories-select-geometry/README.md](explorations/histories-select-geometry/README.md)
 
+<a id="d211"></a>
+### D211 · Do enduring, independently testable records select their own neighbours?
+
+**Not scored yet · Done**
+
+Can the same quantum process support many persistent records in inequivalent subsystem descriptions with different influence relations? What extra interventions fix the ambiguity?
+
+- **Why it matters:** Geometry from archives assumes an order. Before using it we need to know which comparisons recover it, even in principle.
+- **First step:** Keep the instruments and their physical prices fixed. Look for two descriptions with different quantum influences and identical record statistics.
+- **What would kill it:** A symmetry of the full experiment relates the descriptions, or the difference vanishes when the controls are priced equally.
+- **How it ended:** R485–489 and R505. Equal word records permit different quantum neighbourhoods even with matched two-body couplings. A trusted reset exposes a hidden link in two writes. One missing phase calibration has a size-independent error bound for short times.
+- **Grows from:** [F08](PAPERS.md#f08), [R448](RESULTS.md#r448), [R449](RESULTS.md#r449), [R450](RESULTS.md#r450)
+- **What we saw:** The archive in D197 forwards ancestry on a given network. The earlier persistence bound already has named cells.
+- **Closest published work:** Cotler, Penington and Ranard 1702.06142 §7.5 ask why observers should privilege spatial subsystems. Riedel 1608.05377 assumes the sites. Searched: 29 December 2026. START, PRIOR, NETWORK-PRIOR, PRIOR-FINAL and DENSE-PRIOR in explorations/records-select-locality.
+- **Working notes:** [explorations/records-select-locality/README.md](explorations/records-select-locality/README.md)
+
 <a id="d213"></a>
 ### D213 · Can an ordinary plane gravitational wave force a small impossible flat order?
 
@@ -2461,6 +2480,21 @@ Do upper bounds on curvature and its first derivatives bound the VC dimension of
 - **What we saw:** Patterns in a fixed smooth spacetime may be more complex than a tangent-space calculation suggests.
 - **Closest published work:** Do et al., Theorem 17, obtain unbounded examples by metric changes. See p.12 for the remaining curvature question. Searched: 29 December 2026. See VC-SEARCH and BALL-SEARCH in histories-select-geometry.
 - **Working notes:** [explorations/histories-select-geometry/BALLS.md](explorations/histories-select-geometry/BALLS.md)
+
+<a id="d218"></a>
+### D218 · How can a reset be certified without assuming the neighbourhood it is meant to reveal?
+
+**Not scored yet · Next**
+
+In a recorder with bounded interaction strength, unknown sparse pair phases and a trusted independent reference, what spectator coverage and precision suffice to certify that a real reset is close enough to an operation on just one cell to infer an influence gap?
+
+- **Why it matters:** An apparent link can be a disturbance from the switch used to probe it. This determines whether the two-call experiment is usable on physical devices.
+- **First step:** Give the verifier independent reference contacts on a chosen subset for each setting. Withhold coherent multi-bit challenges. Bound the remaining half diamond error or construct a pair of indistinguishable recorder and reset combinations that spoils the inferred gap.
+- **What would kill it:** If the same conjugation carries the reference contacts too, every reported test can agree. Requiring a trusted copy of the whole processor would assume the desired answer.
+- **Grows from:** [R485](RESULTS.md#r485), [R486](RESULTS.md#r486), [R505](RESULTS.md#r505)
+- **What we saw:** A conjugated reset looks perfect on every basis input, yet the supplemental echo loses its whole phase contrast. A large coherent disturbance can also consist of many individually weak pair phases.
+- **Closest published work:** Sarovar et al. 1908.09855 detect classes of crosstalk and Lin et al. 1910.07511 use an uncorrelated input to address preparation and measurement ambiguity. The promise and target here are different. Searched: 29 December 2026. Focused screen for reset and spectator crosstalk, independent preparation calibration, hidden qubit tomography and phase-gauge identification. See PRIOR-FINAL.md and RESTART.md. Needs a fresh search before investing.
+- **Working notes:** [explorations/records-select-locality/RESET.md](explorations/records-select-locality/RESET.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

@@ -3366,3 +3366,33 @@ spark = "Patterns in a fixed smooth spacetime may be more complex than a tangent
 closest = "Do et al., Theorem 17, obtain unbounded examples by metric changes. See p.12 for the remaining curvature question."
 searched = "29 December 2026. See VC-SEARCH and BALL-SEARCH in histories-select-geometry."
 notes = "explorations/histories-select-geometry/BALLS.md"
+
+[[direction]]
+id = "D211"
+title = "Do enduring, independently testable records select their own neighbours?"
+status = "done"
+outcome = "R485–489 and R505. Equal word records permit different quantum neighbourhoods even with matched two-body couplings. A trusted reset exposes a hidden link in two writes. One missing phase calibration has a size-independent error bound for short times."
+verdict = "FALSE as a universal inference. The bounds hold in specified finite models. A missing response cannot certify the absence of a timelike path."
+question = "Can the same quantum process support many persistent records in inequivalent subsystem descriptions with different influence relations? What extra interventions fix the ambiguity?"
+why = "Geometry from archives assumes an order. Before using it we need to know which comparisons recover it, even in principle."
+first = "Keep the instruments and their physical prices fixed. Look for two descriptions with different quantum influences and identical record statistics."
+kill = "A symmetry of the full experiment relates the descriptions, or the difference vanishes when the controls are priced equally."
+from = ["F08", "R448", "R449", "R450"]
+spark = "The archive in D197 forwards ancestry on a given network. The earlier persistence bound already has named cells."
+closest = "Cotler, Penington and Ranard 1702.06142 §7.5 ask why observers should privilege spatial subsystems. Riedel 1608.05377 assumes the sites."
+searched = "29 December 2026. START, PRIOR, NETWORK-PRIOR, PRIOR-FINAL and DENSE-PRIOR in explorations/records-select-locality."
+notes = "explorations/records-select-locality/README.md"
+
+[[direction]]
+id = "D218"
+title = "How can a reset be certified without assuming the neighbourhood it is meant to reveal?"
+status = "next"
+question = "In a recorder with bounded interaction strength, unknown sparse pair phases and a trusted independent reference, what spectator coverage and precision suffice to certify that a real reset is close enough to an operation on just one cell to infer an influence gap?"
+why = "An apparent link can be a disturbance from the switch used to probe it. This determines whether the two-call experiment is usable on physical devices."
+first = "Give the verifier independent reference contacts on a chosen subset for each setting. Withhold coherent multi-bit challenges. Bound the remaining half diamond error or construct a pair of indistinguishable recorder and reset combinations that spoils the inferred gap."
+kill = "If the same conjugation carries the reference contacts too, every reported test can agree. Requiring a trusted copy of the whole processor would assume the desired answer."
+from = ["R485","R486","R505"]
+spark = "A conjugated reset looks perfect on every basis input, yet the supplemental echo loses its whole phase contrast. A large coherent disturbance can also consist of many individually weak pair phases."
+closest = "Sarovar et al. 1908.09855 detect classes of crosstalk and Lin et al. 1910.07511 use an uncorrelated input to address preparation and measurement ambiguity. The promise and target here are different."
+searched = "29 December 2026. Focused screen for reset and spectator crosstalk, independent preparation calibration, hidden qubit tomography and phase-gauge identification. See PRIOR-FINAL.md and RESTART.md. Needs a fresh search before investing."
+notes = "explorations/records-select-locality/RESET.md"

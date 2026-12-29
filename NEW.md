@@ -193,6 +193,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N239](#n239) | When exactly right means hopelessly noisy | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N241](#n241) | Weak vacuum waves in four dimensions can realise every two-layer order | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N246](#n246) | Even a nearly flat metric can give unit balls infinite VC dimension | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N245](#n245) | One working recorder can have many quantum neighbourhoods | ✅ Proved | 🔎 Full search | Too small for a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -263,6 +264,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N212](#n212) | How many local mass readings compensate for missing light deflections? | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 | [N217](#n217) | Isotropic pressure does not force an energy-only particle population | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N240](#n240) | A definite random web would give away where an atom is | 🔗 Conditional | 🔍 Light search | Too small for a paper |
+| [N244](#n244) | Influence can be stable even when one site lacks a phase reference | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Papers worth writing next
 
@@ -3476,6 +3478,33 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R503](RESULTS.md#r503), [R504](RESULTS.md#r504)
 - **Working notes:** [explorations/histories-select-geometry/BALLS.md](explorations/histories-select-geometry/BALLS.md)
 
+<a id="n245"></a>
+### N245 · One working recorder can have many quantum neighbourhoods
+
+✅ Proved · 🔎 Full search · Too small for a paper
+
+- **Who could use it:** Anyone inferring locality from public records can separate what the bit tests show from what depends on trusted controls. One reset on a coherent trial can uncover a link invisible to every ordinary record test.
+- **Closest earlier work:** Cotler, Penington and Ranard 1702.06142 have two-local duals. Riedel 1608.05377 supplies spatial sites. Milz et al. 1610.02152 restrict process reconstruction to available operations. Hirche 2023 studies discrimination through a recoverable side channel.
+- **What we add:** We found no earlier example combining one Hamiltonian, independent sources, fixed readers and matched two-body descriptions for every regular graph of a fixed degree. In a related phase model we classify all indistinguishable devices under partial reset access and attain the exact one-reset advantage with two writes.
+- **What we searched:** 29 December 2026. START, PRIOR, NETWORK-PRIOR and PRIOR-FINAL in explorations/records-select-locality. Primary texts, follow-ups and indexed code and deposits, with recent indexing gaps and some abstracts only.
+- **Paper:** The construction is structured and the discrimination uses known methods. First try to certify the reset against coherent disturbances without presupposing the graph.
+- **The full record:** [R485](RESULTS.md#r485), [R486](RESULTS.md#r486), [R487](RESULTS.md#r487)
+- **Working notes:** [explorations/records-select-locality/ECHO.md](explorations/records-select-locality/ECHO.md)
+
+<a id="n244"></a>
+### N244 · Influence can be stable even when one site lacks a phase reference
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** People measuring quantum influence by the largest commutator can put an absolute error bar on a comparison between subsystem choices, even with arbitrarily many weak couplings.
+- **Closest earlier work:** Ormrod et al. 2605.07090 §9 propose a commutator measure. Rouzé and Stilck França 2107.03333 control Lipschitz growth with fixed factors. Ozawa 1211.2712 and Gerhold and Shalit 2406.05864 compress shifts.
+- **What we add:** We found no earlier example of this linear comparison with one uncontrolled phase reference. A propagated second commutator bounds the error of the symmetric average. The other two compression errors enter as a product, so the estimate needs no count of sites.
+- **What we searched:** 29 December 2026. PRIOR, PRIOR-FINAL and DENSE-PRIOR in explorations/records-select-locality include the follow-up on the precise bound, recent literature, indexed code and deposits. Some texts required mirrors.
+- **Weak point:** Units with reduced Planck constant one. Requires uniform calibration on coherent spectator states. Bit tests alone cannot supply this. The estimate is useful only when the bound is below one.
+- **Paper:** First test whether the uniform calibration hypothesis can be obtained operationally or the time dependence shown sharp. A specialist has not checked this proof.
+- **The full record:** [R505](RESULTS.md#r505)
+- **Working notes:** [explorations/records-select-locality/STABILITY.md](explorations/records-select-locality/STABILITY.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -3530,6 +3559,7 @@ Every result that still stands is either above or here.
 | [R482](RESULTS.md#r482) | A wider version of a step in Gravity 37, and Erices has the tiny-ball case. We haven't searched for the rest. |
 | [R483](RESULTS.md#r483) | A flaw in one of our own rules, with a fix. It matters only to people who use that rule. |
 | [R484](RESULTS.md#r484) | A limit on our own rule in N238. The paper states it next to the rule. |
+| [R488](RESULTS.md#r488) | The comparison combines known permutation routing, expander decoding and a communication cut. It rules out a proposed inference under an explicit resource model. We claim no improvement in any of those methods. |
 | [R493](RESULTS.md#r493) | Direct compactness and testing consequences of published chronological extension. Unknown separation constants. |
 | [R494](RESULTS.md#r494) | A useful model-specific benchmark using ordinary local derivative estimation and two-point testing. The price of supplying the clock geometry remains open. |
 | [R496](RESULTS.md#r496) | Synthetic verification of the vacuum construction. No additional discovery claim. |
