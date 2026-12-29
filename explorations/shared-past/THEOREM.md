@@ -1,10 +1,10 @@
 # When comparing notes cannot reveal a hidden influence
 
-29 December 2026 · Claude, lead. Statement and proof. Review status is in [REVIEW2.md](REVIEW2.md) if that file exists. If it does not, nobody has refereed this.
+29 December 2026 · Claude, lead. Statement and proof. A separate agent tried to break it and found [no error in the proof](REVIEW2.md), but asked for two fixes and one limit, all made below. No specialist has read it.
 
 ## Setting
 
-$M$ addresses form a cyclic group. For address $i$, Alice's row is in a state $|a_{i+g}\rangle$ and Bob's in $|b_{i+h}\rangle$. The rows may be imperfect: $a_l,b_l$ are any unit vectors, including inaccessible noise systems. **Before sealing, each row is shifted by its own secret uniform amount** $g$ or $h$. The coalition does not know the shifts. This is the frozen game's independent latch flip, applied on *every* run, influence runs included. A sender setting $x\in\{0,1\}$ acts anywhere on S before the comparison. S may include references, exhaust or other holders. The state is
+$M$ addresses form a cyclic group. For address $i$, Alice's row is in a state $|a_{i+g}\rangle$ and Bob's in $|b_{i+h}\rangle$. The rows may be imperfect: $a_l,b_l$ are any unit vectors, including inaccessible noise systems. **Before sealing, each row is shifted by its own secret uniform amount** $g$ or $h$. The coalition does not know the shifts. It happens on *every* run, influence runs included. A cyclic shift is **not** the frozen game's flip of each latch separately. The upper bound also holds for those flips, but the matching protocol is known only for shifts, so tightness in the frozen game is open for $M>2$. A sender setting $x\in\{0,1\}$ acts anywhere on S before the comparison. S may include references, exhaust or other holders. The state is
 $$|\Psi^x_{gh}\rangle=\sum_i c^x_i\,|\sigma^x_i\rangle_S|a_{i+g}\rangle|b_{i+h}\rangle ,$$
 or a mixture of such states over the S part. The $|\sigma_i^x\rangle$ are orthogonal for different $i$.
 
@@ -47,8 +47,12 @@ At full gap $G=1$, on the same flat packet:
 | no shared entanglement (allow a joint quantum operation) | measure only the relative shifts, then apply R413's gentle test | $1.17/M$ |
 | the secret shifts (audit equal labels only) | read rows in the Fourier basis, test S, rebuild both rows by message | $1.17/M$, and both rows are substitutes |
 | the shifts on influence runs (keep them on calibration runs) | compare random blocks of slots first and test only if they agree ([messages](MESSAGES.md)) | about $0.77/\sqrt M$ by messages, at most $2.24/M$ by a separable instrument |
+| independence of the shifts (let $g=h$) | for a sign that is a character of the shift group, read one row and S in the Fourier basis, test the other row, rebuild one by message | $1.17/M$ |
+| secrecy (reveal both shifts at reunion, before comparing) | undo the shifts, then as in the row on equal labels, then shift back | $1.17/M$, both rows are substitutes |
 | the second keeper | S announces its Fourier reading, Alice tests her own row | $1.17/M$ if the sign is a character of the shift group |
 
 ## What it does not say
+
+**The keepers cannot read their own records.** While the shifts are secret, Alice's row, or both rows together, say nothing about the address. Only whoever holds the shift key can audit them. The protection therefore belongs to a past that is *sealed from its own keepers*, not to one they can read and compare. Once labels are readable, messages alone find the influence at an address cost that vanishes as $M$ grows. This is the main limit on the result.
 
 It bounds what the comparison *finds*. It does not show that no influence is there. In the example the influence on S, Alice and Bob together is complete ($D=1$) while everyone who respects the records finds at most $4\delta(1-\delta)$. The setting acts on S. Influences written into a key split between the rows are outside the theorem and need [the separate correlation term](ORDER.md). The time of the seal, the labels and the no-entanglement condition are supplied. No metric appears.
