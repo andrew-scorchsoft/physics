@@ -4072,7 +4072,7 @@ why = "Darkness puts the noise on the cone where matter gives up energy, positiv
 weak = "Nobody has refereed it. Single-point kicks are assumed and do most of the work. It also assumes that some dark state sees every part of the stress tensor. Mostly known physics: the spectrum condition, positivity and fluctuation-dissipation."
 
 [[result]]
-id = "R485"
+id = "R491"
 exploration = "explorations/histories-select-geometry/VACUUM.md"
 status = "proved"
 checked = "read"
@@ -4081,7 +4081,7 @@ why = "Interpolate the integrated harmonic wave profile on a circle of emitters 
 weak = "Engineered local metrics, unrestricted profile complexity and no common margin. Neither a typicality statement nor a global completion."
 
 [[result]]
-id = "R486"
+id = "R492"
 exploration = "explorations/histories-select-geometry/VACUUM.md"
 status = "proved"
 checked = "read"
@@ -4090,7 +4090,7 @@ why = "An affine dependence forces conflicting signs for two receiver profiles. 
 weak = "Exact induced chronology. Holes, topology, selective forwarding or extra spatial dimensions can defeat the interpretation. Exposure guarantees can be enormous."
 
 [[result]]
-id = "R487"
+id = "R493"
 exploration = "explorations/histories-select-geometry/RECOGNITION.md"
 status = "conditional"
 checked = "read"
@@ -4099,7 +4099,7 @@ why = "Use Braun’s published extension theorem on equal all-size laws. Compact
 weak = "An existence reduction to established theorems. It does not give a computable rate without extra geometric information."
 
 [[result]]
-id = "R488"
+id = "R494"
 exploration = "explorations/histories-select-geometry/CALIBRATION.md"
 status = "proved"
 checked = "read"
@@ -4108,14 +4108,14 @@ why = "Retarded clock boxes locate matched events. Geometric waits estimate thei
 weak = "Conformal diamond, known units, fixed regularity bounds, exact tag comparisons and representative replays. The clocks and address accuracy can dominate the saving."
 
 [[result]]
-id = "R489"
+id = "R495"
 exploration = "explorations/histories-select-geometry/SELECTION.md"
 status = "false"
 claim = "Equal verification cost determines spatial growth, or identical vacuum and one calibrated conserved stress mode determine gravitational response."
 why = "Four-port graphs tie while growing linearly, quadratically or exponentially over growing windows. Two conserved metric responses agree on the calibration but differ by a quarter on a second mode. Each counterexample concerns the stated evidence and model."
 
 [[result]]
-id = "R490"
+id = "R496"
 exploration = "explorations/histories-select-geometry/TESTS.md"
 status = "numerical"
 claim = "The P30 order decoder detected 1,018 of 1,024 targeted blocks with a step gate. All 336 prescribed and 36 withheld integrated ray values matched exactly."

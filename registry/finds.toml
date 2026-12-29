@@ -3488,7 +3488,7 @@ why = "Mostly the spectrum condition and zero-temperature fluctuation-dissipatio
 id = "N241"
 title = "Weak vacuum waves in four dimensions can realise every two-layer order"
 size = "useful"
-results = ["R485","R486"]
+results = ["R491","R492"]
 use = "People inferring dimension from finite causal orders can test whether their argument relies on flatness. A pattern impossible in one flat chart can occur even without a Ricci source."
 closest = "Nenashev and Baranovskii (2302.12209) give the exact null scaffold. Meyer bounds flat profiles. Schrijver represents two layers in growing dimension. Wave action and first variations are known."
 ours = "We found no earlier example prescribing arbitrary strict signs by a local four-dimensional vacuum profile, with a competitor bound, a single smooth example containing all finite sizes and an explicit shared-loss test."
@@ -3499,13 +3499,13 @@ paper_note = "A focused mathematical note may be useful after checking the local
 notes = "explorations/histories-select-geometry/VACUUM.md"
 
 [[skip]]
-result = "R487"
+result = "R493"
 why = "Direct compactness and testing consequences of published chronological extension. Unknown separation constants."
 
 [[skip]]
-result = "R488"
+result = "R494"
 why = "A useful model-specific benchmark using ordinary local derivative estimation and two-point testing. The price of supplying the clock geometry remains open."
 
 [[skip]]
-result = "R490"
+result = "R496"
 why = "Synthetic verification of the vacuum construction. No additional discovery claim."

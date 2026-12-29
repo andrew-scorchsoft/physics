@@ -3195,3 +3195,17 @@ spark = "The clock-assisted upper bound uses high-precision box boundaries. The 
 closest = "Madsen 2610.36695 assumes calibrated volume control and estimates at eligible bases. The four-clock calculation under CALIBRATION uses a stricter localisation input."
 searched = "29 December 2026. See CONTINUUM and CALIBRATION in histories-select-geometry. Additional search for fixed event curvature, gate calibration, adaptive sampling and emission coordinates."
 notes = "explorations/histories-select-geometry/CALIBRATION.md"
+
+[[direction]]
+id = "D215"
+title = "Can bounds on curvature control the number of subsets picked out at fixed radius?"
+status = "active"
+question = "Do upper bounds on curvature and its first derivatives bound the VC dimension of unit metric balls, and what does the answer imply for time slices of chronological pasts?"
+why = "The question at the end of §3.5 of Do et al. arXiv:2611.13337v2 connects the vacuum order construction to a precise geometric learning problem."
+first = "Compare equal-time source and receiver configurations and control every alternative shortest path. Require fixed radius and common curvature bounds."
+kill = "Changing radii, allowing unbounded curvature, or counting ties differently for different subsets. Check existing work on metric balls before claiming an advance."
+from = ["D210"]
+spark = "Patterns in a fixed smooth spacetime may be more complex than a tangent-space calculation suggests."
+closest = "Do et al., Theorem 17, obtain unbounded examples by metric changes. See p.12 for the remaining curvature question."
+searched = "29 December 2026. See VC-SEARCH and BALL-SEARCH in histories-select-geometry."
+notes = "explorations/histories-select-geometry/VC-SEARCH.md"
