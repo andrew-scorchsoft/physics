@@ -36,7 +36,11 @@ The answer itself isn't ours: it's [already published](Q-SEARCH.md). These are g
 
 ## A prediction we'd already written down
 
-[T10-20](../thousand-directions/territories/T10.md#t10-20) is a retired idea that was never started. It says that grids which are positive in this sense can only *slow* high-energy light, never speed it up. Joined to the [breaker's](F-BREAK.md) finding that the direction pattern is fixed, that would give a fingerprint: slower, by a fixed ratio between directions. That's something telescopes can test. An agent is checking it now.
+[T10-20](../thousand-directions/territories/T10.md#t10-20) is a retired idea that was never started. It says that grids which are positive in this sense can only *slow* high-energy light, never speed it up. [An agent tested it](G-SIGN.md):
+
+- **FALSE as worded.** A positive equal-step grid with diagonal links can speed waves up. Positivity caps the speed-up instead.
+- **The direction pattern holds.** At leading order one number fixes the effect in every direction, 3:2 between a grid axis and a body diagonal.
+- **For light the sign is open.** Wilson's standard grid slows it, and every positive gauge grid we could build does too.
 
 ## Other links
 
