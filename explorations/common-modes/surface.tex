@@ -1,0 +1,214 @@
+\def\running{How close must the reference clock be?}
+\input{style}
+\begin{document}
+\heading{How close must the reference clock be?}{Static clock shifts and slow radiation from the same scalar fields}
+\lead{Abstract}A clock at the surface of a homogeneous ball gives a linear bound on the energy that a specified class of disturbances can put into slow scalar waves. Requiring one fixed positive gap to every static probe changes the stability of this inference. Even for one fixed smooth disturbance of finite duration and one fixed coupling, no positive power of a remote static shift bounds this energy uniformly over mediator mass. With a total coupling cap and a fixed variation budget, the worst case instead decays as an inverse logarithm squared. We construct the lower bound with conserved stress tensors obeying the dominant energy condition on a flat background. This is a statement about a linear source model. It includes neither a microscopic material law nor an estimate of the eventual mass gravitationally bound to a galaxy.
+
+\section{The comparison}
+A source makes an attractive field. Can the small shift of a remote clock limit how much of that same field remains in independent motion after the source changes? A static force and a radiated wave sample different parts of a propagator. Here they share \emph{all} masses and couplings.
+
+Take weak Einstein gravity with canonical scalars $\phi_j$ of masses $m_j>0$ and matter metric $\tilde g=e^{2\sigma}g$, $\sigma=\sum_j g_j\phi_j$. The matter action is $S_{\rm m}[\tilde g,\psi]$. Use signature $-+++$, $c=\hbar=1$. The scalar Lagrangian density divided by $\sqrt{-g}$ is $-\tfrac12\sum_j[(\nabla\phi_j)^2+m_j^2\phi_j^2]$. To linear order, the interaction is $\sigma T^\mu{}_\mu$. Prescribe $J=-T^\mu{}_\mu$ at zeroth order. On flat space use the retarded solution of
+\[
+ (\partial_t^2-\nabla^2+m_j^2)\phi_j=-g_jJ.
+\]
+Thus $g_j$ has inverse mass units. Allow any finite multiplet and positive mixtures by integration where finite. Assume no incoming waves, an initially static field and a final static source. This is the classical driven response, and for a finite multiplet also the coherent displacement energy above the final vacuum for free fields driven from the initial static ground state by a classical current.
+
+\lead{Observable}At rest take $J=\rho=\rho_0{\bf1}_{|x|<R}$, $M=\int\rho$. Compare a supported clock at radius $R+d$ with infinity using a stationary link. Remove the independently predicted Einstein lapse. The magnitude of the residual in log rate at linear order is
+\[
+ S_d=-\sigma(R+d)=\sum_j g_j^2(Y_{m_j}*\rho)(R+d),\quad
+ Y_m(r)=e^{-mr}/(4\pi r).
+\]
+Two co-located perfect clocks cannot measure this common factor. Uncertain mass, distance, environmental fields or conventional redshift must enter the error on $S_d$. We assume a calibrated residual throughout.
+\newpage
+\section{A surface bound with no mass cut}
+Write $\omega=\sqrt{|k|^2+m^2}$, $\widehat f(k)=\int e^{-ik\cdot x}f(x)\,d^3x$, and $dK=d^3k/(2\pi)^3$. Fix $0<u<1$. Subtract the final static field. Let $E_u$ denote free scalar energy with group speed $|k|/\omega\le u$ in this frame. Direct solution of each forced oscillator gives
+\begin{equation}
+ E_u=\frac12\sum_j g_j^2\int_{|k|/\omega_j\le u}
+ \left|\int e^{i\omega_j t}\partial_t\widehat J(k,t)\,dt\right|^2
+ \frac{dK}{\omega_j^2}. \label{rad}
+\end{equation}
+Indeed a change $d\widehat J$ displaces equilibrium by $-g_jd\widehat J/\omega_j^2$. Rotate each displacement to the final time and add. Reality pairs $k,-k$, so the mixed position--momentum terms in the squared complex amplitude integrate to zero. This formula gives zero for a stationary source. It counts all outgoing and still local free energy in the selected modes. Binding requires a subsequent calculation.
+
+\lead{Theorem 1}Assume a weak time derivative with $|\partial_t J(x,t)|\le b(t)\rho(x)$ with $\int b\,dt\le B$. Then
+\[
+ E_u/M\ \le\ B^2 U/M\ \le\ B^2 S_0,\qquad
+ U=\tfrac12\sum_jg_j^2\int\rho(Y_{m_j}*\rho)\,d^3x .
+\]
+The same result holds for a translated ball of prescribed dust trace $J(x,t)=\rho(x-z(t))\sqrt{1-|v(t)|^2}$ with $v=\dot z$ smooth, zero outside a finite time interval, $|v|\le V<1$, on replacing $B$ by
+\begin{equation}
+ B_{\rm tr}=\TV(v)\left[\frac{V}{\sqrt{1-V^2}(1-uV)}
+             +\frac{u}{(1-uV)^2}\right].\label{motion}
+\end{equation}
+
+\lead{Proof for internal disturbances}Drop the speed cut and apply the triangle inequality in the direct sum of momentum spaces in (\ref{rad}). At each time the squared norm, including the half, equals the Yukawa quadratic form on $\partial_t J$ by Fourier transformation. Positivity of the \emph{spatial kernel} bounds this by $b(t)^2 U$. The moving phases have modulus one. Integrating gives the first inequality.
+
+\lead{The geometric constant}Write $s$ for distance in units of $R$. From a surface point the distance density to a uniform point in the ball is $\tfrac32s^2(1-s/2)$ on $[0,2]$, by the solid angle of the intersecting cap. For two uniform points it is $3s^2(1-s/2)^2(1+s/4)$, by the intersection volume of two balls (two caps of height $R(1-s/2)$). Their ratio is at most two, tending to two at zero. Integrating against $M Y_m(Rs)$ proves $U/M\le S_0$. The ratio $U/(MS_0)$ tends to one for a single large mass by localisation at $s=0$. This sharp geometry step alone makes no claim of optimality for (\ref{motion}).
+\newpage
+\section{Moving matter and the static force}
+\lead{Proof for translation}Set $q=k/\omega$, $b_v=\sqrt{1-|v|^2}$ and $\theta=\omega t-k\cdot z(t)$. The time integral in (\ref{rad}) divided by $\widehat\rho$ where nonzero has the form
+\[
+ \int e^{i\theta}(\dot b_v-i\omega q\cdot v\, b_v)\,dt
+ =\int e^{i\theta}\frac{d}{dt}\left(\frac{b_v}{1-q\cdot v}\right)\,dt .
+\]
+Integrate the second term by parts using $\dot\theta=\omega(1-q\cdot v)$ and vanishing endpoint velocities. The derivative is bounded in absolute value by the bracket in (\ref{motion}) times $|\dot v|$. Substitution proves the claim. The factor $b_v$ follows from summing point-particle proper-time actions at fixed coordinate offsets. Dropping it removes the first term but can miss an entire low-momentum channel. The drive and holding forces of this example are external. An isolated system must include their trace and any cancellations.
+
+\lead{Scale}With $u=V=10^{-3}$ and $\TV(v)=0.002$, (\ref{motion}) gives $B_{\rm tr}\simeq4.00\times10^{-6}$. For a hypothetical $S_0\le10^{-6}$ this gives $E_u/M\le1.61\times10^{-17}$. These are inputs, not galaxy measurements. They exclude an order-one slow component from this single motion at those settings. Repeating a drive increases its variation. An independently present population is unconstrained.
+
+\lead{An exterior test with the same coefficients}Solving the radial vacuum equation and matching the decaying solution gives
+\[
+ S_d(m)=S_0(m)\frac{R}{R+d}e^{-md},\quad
+ S_0(m)=g^2\rho_0\frac{1}{2m^2}\left[1-\frac1{x}+
+ (1+1/x)e^{-2x}\right],\qquad x=mR .
+\]
+The surface formula follows also by integrating the cap density. It tends to $g^2 M/(4\pi R)$ at zero mass. A second clock at finite radius $R+D$ measures $S_0-S_D\ge S_0D/(R+D)$, enough for the contact test.
+
+For $r>r_c=R+d$, the extra inward acceleration satisfies the sharp bound
+\[
+ g_{\rm extra}(r)\le S_d\,\frac{r_c}{r^2}
+ \frac{r}{r-r_c}\exp(-r_c/r).
+\]
+Differentiate the exterior solution and maximise $(1+mr)e^{-m(r-r_c)}$ over $m\ge0$. The stationary point is $r_c/[r(r-r_c)]$.
+
+A single mass there attains the bound. Unlike the production test, this estimate uses only the exterior solution, so it holds for any spherical source with the same positivity.
+
+\lead{Light}In weak isotropic coordinates let $g_{00}=-(1+2\Phi)$ and $g_{ii}=1-2\Psi$. The matter potentials are $\Phi+\sigma,\Psi-\sigma$. Static clock rates and nonrelativistic free fall respond to the first, but the sum governing leading light deflection is unchanged. Einstein gravity is supplied. A scalar alone does not furnish the additional lensing associated with extra gravitating mass.
+\newpage
+\section{Why any positive stand-off changes the inference}
+
+\lead{Theorem 2}Fix one nonzero coupling, a fixed $d>0$, and \emph{one} source history whose nonzero trace derivative $\partial_t J$ is real, smooth and compactly supported in space and time. The source returns to the initial ball. No constants $C,\alpha>0$ give $E_u/M\le C S_d^\alpha$ for all sufficiently large scalar masses. This remains true for a nontrivial smooth translation as above, for which $\partial_t J$ can be a spatial measure. The supremum of the static residual magnitude $-\sigma(r)$ over all exterior radii $r\ge R+d$ equals $S_d$.
+
+\lead{Proof}Suppose there were such constants. The exterior formula forces $E_u(m)\le C' e^{-\alpha md}$ for all large $m$. Set $F(k,\omega)=\int e^{i\omega t}\partial_t\widehat J(k,t)\,dt$. For any bounded momentum ball all its modes enter the speed cut at sufficiently large mass. For $0<\lambda<\alpha d$, (\ref{rad}) implies
+\[
+ \int_{m_0}^\infty e^{\lambda m}\int_{|k|\le K}
+ \frac{|F(k,\sqrt{m^2+|k|^2})|^2}{m^2+|k|^2}\,dK\,dm<\infty .
+\]
+Here $K$ is a fixed radius and $dK$ the momentum measure. Change variables to $\omega$ at each $k$, absorb polynomial factors with a smaller exponent and use reality $|F(-k,-\omega)|=|F(k,\omega)|$. Tonelli's theorem gives exponential square integrability in both frequency tails for almost every $k$ in the ball. The bounded frequency part is finite as well. Cauchy--Schwarz now gives absolute convergence of the inverse time transform in an open complex strip. The resulting analytic function vanishes outside the time support on the real line. It vanishes identically. Exhaust momentum space by countably many balls. Fourier uniqueness forces $\partial_t J=0$, a contradiction. For translated balls the time transform at fixed $k$ starts from a smooth compactly supported derivative of $\widehat\rho(k)b_v e^{-ik\cdot z}$, so the same argument applies. \hfill$\square$
+
+\lead{Meaning}This is an instability as the allowed mass range grows. Both signals may be extremely small. It does not say that finite remote data admit arbitrarily large slow energy for a fixed coupling cap. It also does not apply to a detector measuring the passing radiation, or to an arbitrarily chosen analytic motion of infinite duration. The analytic obstruction is the standard compact-support Fourier argument [5]. The comparison here uses variable mass on the slow part of the radiation shell.
+
+\take{A remote clock can bound the static force farther out linearly. The same static record cannot bound the slow energy released by a fixed disturbance by any positive power, unless other information restricts the field spectrum.}
+\newpage
+\section{An optimal rate with a separate coupling calibration}
+\lead{Theorem 3}Fix $R,M,u$, $d>0$, a budget $B>0$ for internal disturbances as in Theorem 1 and a cap $0<\sum_jg_j^2\le G_*<\infty$. Vary masses, couplings and disturbances, keeping $S_d\le\delta$. As $\delta\downarrow0$,
+\[
+ \sup E_u/M=\Theta\!\left(\frac1{\log^2(1/\delta)}\right).
+\]
+The upper estimate also holds for the translation budget. The internal lower estimate allows conserved, dominant-energy stress histories, prescribed in Minkowski space. It is a worst-case rate over histories. Theorem 2 made a different assertion for a fixed history.
+
+\lead{Upper bound}Split the mass integral at $L>0$. Use the surface estimate below the split and $\int_{\R^3} Y_m\,d^3x=1/m^2$ above it. Thus
+\begin{equation}
+ E_u/M\le B^2\left[(1+d/R)e^{Ld}\delta+
+ \frac{G_* \rho_0}{2L^2}\right].\label{split}
+\end{equation}
+Take $L=\log(1/\delta)/(2d)$. An independently known maximum mass instead gives the first term alone with that maximum as $L$. The model contains no relation converting preparation energy or a readout bit count into either cap.
+
+\lead{Lower bound}Begin with static dust $T^{00}=\rho$, other components zero. Use the identically conserved improvement [6]
+\[
+ \Delta T^{\mu\nu}=(\partial^\mu\partial^\nu-\eta^{\mu\nu}\Box)\chi,\qquad
+ \chi=\lambda m^{-2} f(x)h(mt).
+\]
+Take real smooth compactly supported $f$ strictly inside the ball, nonzero, and smooth real $h$ of compact support with $\widehat h(1)\ne0$, using the positive time exponent. For example take a positive even bump supported within $(-1,1)$. The parameter $\lambda$ is a fixed small nonzero amplitude with appropriate units. Commuting derivatives gives zero divergence. The total energy perturbation is $\int\nabla^2\chi=0$. All stress components are uniformly $O(|\lambda|)$ for large $m$. For future vectors normalised by time component one, the dust bilinear form is $\rho_0$ on the perturbation support. The perturbation changes this by at most 16 times its largest component. This proves the dominant energy condition for small enough $|\lambda|$ by self-duality of the future cone. The trace source changes by $3\Box\chi$. Its time derivative costs at most
+\[
+ 3|\lambda|\left(\|f\|_\infty\|h'''\|_1+
+ m^{-2}\|\nabla^2 f\|_\infty\|h'\|_1\right)/\rho_0
+\]
+in the budget, so choose $\lambda$ to respect $B$ too. The initial and final sources are identical.
+\newpage
+On the mass shell $\omega^2-|k|^2=m^2$, the transform of $\Box\chi$ is $m^2$ times that of $\chi$. Integrate the time derivative by parts in (\ref{rad}). For a single fixed nonzero allowed $g$ this gives
+\[
+ E_u=\frac{9g^2\lambda^2}{2m^2}
+ \int_{|k|/\omega\le u}|\widehat f(k)|^2|\widehat h(\omega/m)|^2\,dK .
+\]
+By dominated convergence the integral tends to $\|f\|_2^2|\widehat h(1)|^2>0$. Choose $m=d^{-1}\log(1/\delta)$. The static exterior formula gives $S_d\le\delta$ for sufficiently small $\delta$. This proves the lower order, even with conserved stress. The drive becomes quicker at higher mass. A fixed microscopic cut-off or a uniform time-integrated bound on the second time derivative of the trace can change this optimisation. \hfill$\square$
+
+\section{When the surface itself is a poor probe}
+
+The abrupt density edge matters. Keep the same interior budget and consider bounded nonnegative radial density, positive on an interior open ball and comparable to $(R-r)^p$ just inside the outer surface for fixed $p\ge0$. Require a positive lower bound on the chosen perturbation support. Now
+\[
+ S_0(m)=\frac{g^2}{2mR}\int_0^R r\rho(r)
+ [e^{-m(R-r)}-e^{-m(R+r)}]\,dr
+ \asymp g^2(1+mR)^{-(p+2)}
+\]
+with dimensional constants depending on the body. This follows by angular integration of the Yukawa kernel, scaling the boundary distance by $m$, and positivity and continuity on bounded mass intervals. Keep $G_*,B>0$ fixed. The $U$ contribution per squared coupling is bounded by $C(1+mR)^{-2}$ by the Newtonian and whole-space bounds. For $\beta=2/(p+2)$, H\"older's inequality (direct comparison at $\beta=1$) gives
+\[
+ E_u/M\le C' B^2 G_*^{1-\beta}S_0^\beta .
+\]
+The conserved family above with one allowed coupling and $mR$ a sufficiently large constant times $\delta^{-1/(p+2)}$ attains order $\delta^\beta$ for $S_0\le\delta$. At $p=0$ the bound is linear, at $p=2$ it is square root. A smooth density vanishing to all orders at the boundary has $S_0(m)/g^2$ smaller than every inverse power of $m$. The same family then defeats every positive power estimate even at contact.
+
+\lead{Calibration}For a known spherical body, the exterior response extrapolated towards its boundary uses precisely the high masses least visible at the instrument. The comparison must specify both the radial mass profile and the closest sampled radius. Averaging over a finite sensor volume can add further powers of the boundary distance. A static pointlike force measurement at a fixed nonzero separation does not by itself calibrate $G_*$.
+
+
+\newpage
+\section{Which finite apertures give a linear bound?}
+
+Allow now any bounded, nonnegative density of compact support bounded below by a positive constant on some interior ball, and any probability measure $\mu$ of clock locations with compact support. Average the stationary rate residual linearly with these calibrated weights. Define
+\[
+ F(r)=\int d\mu(y)\int_{|x-y|\le r}\rho(x)\,d^3x,\qquad
+ K(m)=\int_0^\infty\frac{e^{-mr}}{4\pi r}\,dF(r),\qquad
+ S_\mu=\sum_j g_j^2 K(m_j).
+\]
+Use the internal source budget of Theorem 1. Constants below may depend on the fixed density, aperture, positive budget, $u$ and units. Fix a sufficiently large inverse length $m_0$. Use $w(m)=1/(m_0^2+m^2)$.
+
+\lead{Theorem 4}For $S_\mu\le\delta$ and $\sum_jg_j^2\le G_*$ the sharp order over all spectra and internal histories as $\delta\downarrow0$ is
+\begin{equation}
+ \sup E_u/M\ \asymp\ \sup_{m\ge m_0} w(m)
+               \min\{G_*,\delta/K(m)\}.\label{modulus}
+\end{equation}
+A linear estimate $E_u/M\le C S_\mu$ holds uniformly over spectra and admissible internal histories, even without a coupling cap, if and only if
+\begin{equation}
+ \liminf_{r\downarrow0} F(r)/r^3>0. \label{iff}
+\end{equation}
+Thus a calibrated distribution of clocks can replace the idealised surface point. Geometric contact alone is insufficient.
+
+\lead{Proof}The energy for each species is at most a constant times $g_j^2 w(m_j)$ by the two bounds on the Yukawa quadratic form above. Write $P$ for the right side of (\ref{modulus}). For $m\ge m_0$ with $K(m)\ge\delta/G_*$ use $w(m)\le P K(m)/\delta$, and otherwise $w(m)\le P/G_*$. Their summed cost is at most $2P$ up to the fixed constant. Lower masses cost $O(\delta)$ since $K(m_0)>0$, absorbed by the value at $m_0$. Conversely the conserved pulses in Theorem 3 work on the interior ball, and for every $m\ge m_0$ give at least a constant times $g^2w(m)$ by the strictly positive limit established there. Choose $g^2=\min(G_*,\delta/K(m))$ and take the supremum. Even the worst order therefore requires only a single species.
+
+A linear estimate is equivalent to $K(m)\gtrsim m^{-2}$ at high mass by the same upper bound and one-species lower examples. Condition (\ref{iff}) suffices by integrating up to $1/m$. Conversely, in $K$ the regions $r<\epsilon/m$ and $r>L/m$ cost at most $\|\rho\|_\infty m^{-2}[\epsilon^2/2+(1+L)e^{-L}]$ together, by comparison with uniform density. Choose $\epsilon$ small and $L$ large. A positive multiple of $m^{-2}$ must come from the middle, where the kernel is at most $m/(4\pi\epsilon)$. Hence $F(L/m)\gtrsim m^{-3}$, as required. \hfill$\square$
+
+\newpage
+\section{Consequences and limitations}
+If $F(r)\asymp r^{3+p}$ at small $r$, integration by parts against $e^{-mr}/(4\pi r)$ gives $K(m)\asymp m^{-2-p}$. For the upper bound integrate $F(r)e^{-mr}(1+mr)/(4\pi r^2)$ and scale by $m$. The lower bound follows by restricting to $r\le1/m$. Formula (\ref{modulus}) recovers the power $2/(2+p)$. At any fixed positive minimum separation, $K(m)$ is sandwiched between two positive multiples of decreasing exponentials with possibly different exponents, by compact support. Equation (\ref{modulus}) then gives the inverse logarithm squared.
+
+\begin{center}
+\small
+\begin{tabular}{@{}p{.42\linewidth}ll@{}}
+\toprule
+Uniform source and probe geometry & Nearby mass $F(r)$ & Worst cost at noise $\delta$\\
+\midrule
+Boundary point on a ball & $\asymp r^3$ & $\Theta(\delta)$\\
+Adjacent boxes sharing a face, volume probe & $\asymp r^4$ & $\Theta(\delta^{2/3})$\\
+Externally tangent balls, volume probe & $\asymp r^5$ & $\Theta(\delta^{1/2})$\\
+Positive gap & zero for small $r$ & $\Theta(\log^{-2}(1/\delta))$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For the boxes the contributing probe layer has thickness $O(r)$ and each point sees at most $O(r^3)$ mass. A sublayer of thickness $r/4$ away from side edges sees at least $c r^3$. For the balls tangency restricts transverse distances to $O(\sqrt r)$ and thickness to $O(r)$ by the quadratic boundary profiles. Restricting to transverse distance below $c\sqrt r$ and probe depth below $c r$ makes the gap below $r/2$ for small fixed $c$, yielding the matching lower volume $c' r^2$ of probe points each seeing at least $c''r^3$.
+
+\lead{Interpretation}These are source-level inequalities in a specified linear theory. The scalar field has positive free energy and causal propagation. The static interaction energy is negative, equal to $-U$ after the source term is included. The background-subtracted free energy in (\ref{rad}) must be supplied by work. Conservation of the prescribed zeroth-order stress and the dominant energy condition do not guarantee a causal material law realising each pulse. At order $g^2$ the drive or matter must pay the radiative loss. Extrapolation to arbitrarily heavy fields assumes the linear equations continue to hold. The estimates are for their leading coefficients, without a claim of uniform accuracy of a matter effective theory at arbitrarily high frequency.
+
+\lead{What survives}A useful control experiment would characterise the source edge and receiver volume independently, then compare static response at several stand-offs with energy after a fixed, calibrated disturbance. The shot noise on a line strength alone does not set the error on $S_\mu$. No halo or cosmological population is measured here.
+
+\newpage
+\section{Precedents, checks and open questions}
+Positive mass spectra for static forces [1], spherical Yukawa form factors [2], dressing versus radiation [3] and low-speed injection into gravitationally bound orbits [4] have established precedents. The scalar sourcing of a clock signal and an independent ambient field have previously been treated together [7]. The Fourier argument [5] and conserved improvement [6] are standard. Our narrower question concerns the best uniform control of one observable by another across unknown masses. The incoming state, static subtraction, worldlines and vertex calibration are indispensable.
+
+The contact powers of the static plate and sphere potentials already follow from [8]. The two-budget optimisation has a discrete analogue in [9]. The source-dependent energy bounds and the matching stress histories are essential to the comparison.
+
+\lead{Status}The search records in this folder give the scope and limitations of the priority check. We found no earlier example of this specific source-to-clock criterion and its matching family of conserved test stresses. Equivalent statements in other fields could predate it. No independent human specialist has reviewed this working paper. Andrew Lee Ward asked whether the same interaction that slows a clock could supply gravitating excitations after the source moves. OpenAI Codex agents chose the models, conducted the searches, derivations, counterexample work and internal checks, and wrote this manuscript.
+
+\subsection{Sources}
+\small
+\PlaneRef{1}{H. Banks and M. McCullough, positive scalar spectra and static force experiments, \S\S2.2, 4. \arx{2009.12399}.}
+\PlaneRef{2}{P. Fayet, the Yukawa potential of a non-homogeneous sphere, \S\S IV--VII. \arx{2507.02723}.}
+\PlaneRef{3}{J. von Keler and S. Teufel, adiabatic radiation from classical sources, Theorems 2--3, massless setting. \arx{1204.0344}. See also H. Ren and E. J. Weinberg, \S2, \arx{hep-th/9312038}.}
+\PlaneRef{4}{K. Van Tilburg, emission, trapping and losses in stellar basins, pp.~2--3. \arx{2006.12431}.}
+\PlaneRef{5}{C. J. Fewster, B. A. Ju\'arez-Aubry and J. Louko, compact switching and Fourier tails, \S2. \arx{1605.01316}.}
+\PlaneRef{6}{Y. Nakayama, scalar stress-tensor improvement, Eq.~(5). \arx{1208.4726}.}
+\PlaneRef{7}{A. Hees et al., source and homogeneous solutions for scalar dark matter and clocks, \S\S III--V. \arx{1807.04512}.}
+
+\PlaneRef{8}{E. Adelberger, B. Heckel and A. Nelson, \S3.1, Eqs.~(19)--(22). \arx{hep-ph/0307284}.}
+\PlaneRef{9}{B. Hofmann, P. Math\'e and M. Schieck, \href{https://www.tu-chemnitz.de/mathematik/ip/fulltext/hms.pdf}{proof of Proposition 1}, pp.~5--6.}
+
+\normalsize
+\subsection{What would change the answer?}
+Does the same instability survive for on-shell, isolated matter with specified propagation speeds and a measured high-frequency spectrum? Can a self-consistent perturbation transfer appreciable energy into gravitationally bound states when the source has finite driving power and loses exactly the emitted energy? A lower example realising the conserved stress with such dynamics would strengthen the negative inference. A uniform stronger bound would identify the missing material constraint.
+\end{document}
