@@ -227,7 +227,6 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D207 · Can a growing causal set let one mass be in two places?](DIRECTIONS.md#d207) 🌱 Ours | Not linked to one yet |
 | [D208 · Can a wave cross a wall that stands still on a random web?](DIRECTIONS.md#d208) 🌱 Ours | Not linked to one yet |
 | [D209 · Is the longest chain a good enough clock for matter in an expanding universe?](DIRECTIONS.md#d209) 🌱 Ours | Not linked to one yet |
-| [D211 · Do enduring, independently testable records select their own neighbours?](DIRECTIONS.md#d211) 🌱 Ours | Not linked to one yet |
 | [D218 · How can a reset be certified without assuming the neighbourhood it is meant to reveal?](DIRECTIONS.md#d218) 🌱 Ours | Not linked to one yet |
 
 ## By area

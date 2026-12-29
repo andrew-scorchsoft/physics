@@ -160,7 +160,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D207 · Can a growing causal set let one mass be in two places?](#d207) | Idea | Which quantum rule for growing a causal set, with matter in it, lets a mass stay in two places at once and still gives Einstein's field? If a rule only ever adds points, and treats different webs as orthogonal states, can it do so at all? |
 | Not yet | [D208 · Can a wave cross a wall that stands still on a random web?](#d208) | Idea | Is there one rule, using only causal order and the mass at each point, that carries a wave past a boundary standing still in space, with the right average and noise that stays below the signal, in two and then four dimensions? The same question stands for a mass that goes up and down in time for ever. |
 | Not yet | [D209 · Is the longest chain a good enough clock for matter in an expanding universe?](#d209) | Idea | On a four-dimensional random web in an expanding universe, does a massive wave keep the right phase and size if the rule reads time from the longest chain of points and not from their number? |
-| Not yet | [D211 · Do enduring, independently testable records select their own neighbours?](#d211) | Active | Can the same quantum process support many persistent records in inequivalent subsystem descriptions with different influence relations? What extra interventions fix the ambiguity? |
+| Not yet | [D211 · Do enduring, independently testable records select their own neighbours?](#d211) | Done | Can the same quantum process support many persistent records in inequivalent subsystem descriptions with different influence relations? What extra interventions fix the ambiguity? |
 | Not yet | [D218 · How can a reset be certified without assuming the neighbourhood it is meant to reveal?](#d218) | Next | In a recorder with bounded interaction strength, unknown sparse pair phases and a trusted independent reference, what spectator coverage and precision suffice to certify that a real reset is close enough to an operation on just one cell to infer an influence gap? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
@@ -2283,17 +2283,18 @@ On a four-dimensional random web in an expanding universe, does a massive wave k
 <a id="d211"></a>
 ### D211 · Do enduring, independently testable records select their own neighbours?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 Can the same quantum process support many persistent records in inequivalent subsystem descriptions with different influence relations? What extra interventions fix the ambiguity?
 
 - **Why it matters:** Geometry from archives assumes an order. Before using it we need to know which comparisons recover it, even in principle.
 - **First step:** Keep the instruments and their physical prices fixed. Look for two descriptions with different quantum influences and identical record statistics.
 - **What would kill it:** A symmetry of the full experiment relates the descriptions, or the difference vanishes when the controls are priced equally.
+- **How it ended:** R485–489 and R502. Equal word records permit different quantum neighbourhoods even with matched two-body couplings. A trusted reset exposes a hidden link in two writes. One missing phase calibration has a size-independent error bound for short times.
 - **Grows from:** [F08](PAPERS.md#f08), [R448](RESULTS.md#r448), [R449](RESULTS.md#r449), [R450](RESULTS.md#r450)
 - **What we saw:** The archive in D197 forwards ancestry on a given network. The earlier persistence bound already has named cells.
-- **Closest published work:** Cotler, Penington and Ranard 1702.06142 §7.5 ask why observers should privilege spatial subsystems. Riedel 1608.05377 assumes the sites. Searched: 29 December 2026. Initial screen and tests in PLAN.md, independent searches under way.
-- **Working notes:** [explorations/records-select-locality/PLAN.md](explorations/records-select-locality/PLAN.md)
+- **Closest published work:** Cotler, Penington and Ranard 1702.06142 §7.5 ask why observers should privilege spatial subsystems. Riedel 1608.05377 assumes the sites. Searched: 29 December 2026. START, PRIOR, NETWORK-PRIOR, PRIOR-FINAL and DENSE-PRIOR in explorations/records-select-locality.
+- **Working notes:** [explorations/records-select-locality/README.md](explorations/records-select-locality/README.md)
 
 <a id="d218"></a>
 ### D218 · How can a reset be certified without assuming the neighbourhood it is meant to reveal?

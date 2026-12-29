@@ -847,7 +847,6 @@ Can a phase test leave an apparently reliable measurement record? We compare a f
 
 - **Results:** [R413](RESULTS.md#r413), [R414](RESULTS.md#r414), [R415](RESULTS.md#r415)
 - **What it leaves open:** Can an unannounced check during the test close the gap? What can local gates achieve before a deadline and how much do independently noisy witnesses cost?
-- **Questions it raised:** [D211](DIRECTIONS.md#d211)
 - **AI used:** OpenAI Codex
   - OpenAI Codex: searches, proofs, independent calculations and adversarial reviews, numerical optimisation, text, figure and final reading
 - **Checks so far:** Blind calculations on both optima and phase models, independent adversarial audit, 45 numerical optimisation cases and fresh final read with separate build. See explorations/record-survival/F08-REVIEW.md. No external specialist review.

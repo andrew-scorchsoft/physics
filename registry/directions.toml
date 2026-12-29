@@ -3204,7 +3204,9 @@ searched = "29 December 2026: explorations/changing-mass/search/PRIOR-WORK-CURVE
 [[direction]]
 id = "D211"
 title = "Do enduring, independently testable records select their own neighbours?"
-status = "active"
+status = "done"
+outcome = "R485–489 and R502. Equal word records permit different quantum neighbourhoods even with matched two-body couplings. A trusted reset exposes a hidden link in two writes. One missing phase calibration has a size-independent error bound for short times."
+verdict = "FALSE as a universal inference. The bounds hold in specified finite models. A missing response cannot certify the absence of a timelike path."
 question = "Can the same quantum process support many persistent records in inequivalent subsystem descriptions with different influence relations? What extra interventions fix the ambiguity?"
 why = "Geometry from archives assumes an order. Before using it we need to know which comparisons recover it, even in principle."
 first = "Keep the instruments and their physical prices fixed. Look for two descriptions with different quantum influences and identical record statistics."
@@ -3212,8 +3214,8 @@ kill = "A symmetry of the full experiment relates the descriptions, or the diffe
 from = ["F08", "R448", "R449", "R450"]
 spark = "The archive in D197 forwards ancestry on a given network. The earlier persistence bound already has named cells."
 closest = "Cotler, Penington and Ranard 1702.06142 §7.5 ask why observers should privilege spatial subsystems. Riedel 1608.05377 assumes the sites."
-searched = "29 December 2026. Initial screen and tests in PLAN.md, independent searches under way."
-notes = "explorations/records-select-locality/PLAN.md"
+searched = "29 December 2026. START, PRIOR, NETWORK-PRIOR, PRIOR-FINAL and DENSE-PRIOR in explorations/records-select-locality."
+notes = "explorations/records-select-locality/README.md"
 
 [[direction]]
 id = "D218"
