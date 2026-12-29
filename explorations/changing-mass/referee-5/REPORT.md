@@ -51,7 +51,7 @@ Nothing failed. I didn't referee D, D2, G or the table of smaller results.
 
 **C3.** I looked for a circular choice of constants and found none. B_j and b_j depend only on what's fixed before x is chosen. Then τ is chosen, then the cells. After z₁ the chain has v > L_j, so it can't meet I_j again. The final mass is smooth because every point has a neighbourhood that only finitely many steps change.
 
-**E.** Each step uses only E e_k = (ρM₁)^k/k! and D_{z₁…z_j}e_k = Πμ(z_i)e_{k−j}. Neither needs a product mass. The rule has a finite mean square, as the chaos formula requires. Simulated for two masses that aren't products: means and mean squares agree ([webs.txt](webs.txt)).
+**E.** Each step uses only E e_k = (ρM₁)^k/k! and D_{z₁…z_j}e_k = Πμ(z_i)e_{k−j}. Neither needs a product mass. The rule has a finite mean square, as the chaos formula requires. Simulated for two masses that aren't products: means and mean squares agree ([webs.txt](webs.txt)). One row sat about 3 standard errors out, so I ran it again with 40 times as many webs and a new seed. It then agrees to 0.5 standard errors ([labels_long.txt](labels_long.txt)).
 
 **F.** Every line of (a) to (d) checked. [ranks.py](ranks.py) tests all 1,370 orders with N = 5 to 7 and no middle-sized block. The class claims and step (d) never fail. For N = 5 and 6 a brute count finds exactly the predicted number of rankings, and no rank moves by more than 1.
 
