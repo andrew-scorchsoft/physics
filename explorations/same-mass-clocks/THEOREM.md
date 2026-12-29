@@ -2,7 +2,9 @@
 
 D259 · 29 December 2026 · Claude Code (lead). No specialist has checked any of this.
 
-**Credit first.** Theorem 1 is **KNOWN in substance**. [Suassuna, Zenodo 25295497](https://zenodo.org/records/25295497), posted on 16 December 2026, has the same argument, the same use of Gravity Probe B and the same way out through a constraint. Will and Nordtvedt (1972) have the edge of the bound, $\alpha_1=-4(1+\gamma)$, for every stratified theory. We reached it without having seen the first paper, but that isn't priority. Details are in [PRIOR-SPIN](PRIOR-SPIN.md). What we add is the limits of the argument, a version for like pairs in mirror-positive media, and thermal states.
+**Credit first.** Theorem 1 is **KNOWN in substance**. [Suassuna, Zenodo 25295497](https://zenodo.org/records/25295497), posted on 16 December 2026, has the same argument, the same use of Gravity Probe B and the same way out through a constraint. Will and Nordtvedt (1972) have the edge of the bound, $\alpha_1=-4(1+\gamma)$, for every stratified theory. We reached it without having seen the first paper, but that isn't priority. Details are in [PRIOR-SPIN](PRIOR-SPIN.md). What we add is the limits of the argument, a countermodel, and thermal states.
+
+Theorem 2 is **not a new theorem** either. For a reflection-positive medium, [Bachas's inequality](https://arxiv.org/abs/quant-ph/0611082) (2006, eqs. 6 and 10) fixes which spin pairing of a mirror pair has the lower free energy. We apply it to momentum sources. If the drag field is even under the mirror, parallel spins are lower. If it is odd, as in a relativistic theory, they are higher, as in general relativity. [Beig, Gibbons and Schoen](https://arxiv.org/abs/0907.1193) (2009, section 4) drew the same even and odd distinction for solutions of Einstein's equations. We found no earlier statement of the two cases together for a general medium. Two likely sources could not be opened. The [final search](FINAL-SEARCH.md) has the details.
 
 Our [first draft](LIGHT.md) claimed too much, and a [hostile review](BREAK.md) broke it. This is the repaired version. A [fresh referee](REFEREE.md) then found no error in the proofs, but showed that Theorem 2 leaned on one assumption much harder than we had said. The wording below follows that report.
 
@@ -37,7 +39,7 @@ The same step with $T^{00}$ gives attraction and slower clocks. **One stability 
 
 **Corollary 3, noise.** For a classical thermal medium at temperature $T$, in linear response, the steady shift $\delta y=-GM/(rc^2)$ fixes the covariance of clock-rate noise at two places a distance $r$ apart: $\langle\delta y\,\delta y'\rangle=k_BTG/(rc^4)$, summed over all frequencies. This is the fluctuation–dissipation theorem (KNOWN) read as a paired prediction. It needs $k_BT\gg\hbar c/r$ and is far too small to measure. In Einstein's theory a constraint fixes the part of the field that makes this shift, so that part adds no thermal noise of its own. But thermal gravitational waves at the same temperature would add noise of similar size in light links. So this is not a clean test between the two.
 
-## Theorem 2: like pairs, and what really sets the sign
+## Theorem 2: like pairs, and what really sets the sign (an application of Bachas's inequality)
 
 Theorem 1 needs one response coefficient for all bodies. The hostile review built a stable, local medium without that, in which a big body drags a small gyroscope Einstein's way. So a gyroscope near the Earth can't settle the matter alone. A pair of *like* bodies says more.
 

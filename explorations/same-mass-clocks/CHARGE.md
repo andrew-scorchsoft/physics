@@ -21,6 +21,8 @@ The $1/r$ comes from the massless field, not from the matter. $Q$ is also the fi
 
 ## Theorem 1. Rigidity inside one kind of matter
 
+**Credit.** The core for finitely many levels is **KNOWN**: [Matsui, 2611.40160v1](https://arxiv.org/abs/2611.40160), section 8.4, posted on 29 November 2026, links a common shift of every transition to a charge proportional to energy. We add the version for mixed states and unbounded energies, and found no earlier example of that ([search](FINAL-SEARCH.md)).
+
 Work in the rest frame, with all conserved labels fixed. Let $H$ be bounded below with a complete set of eigenstates. Let $Q$ be symmetric with $|\langle Q\rangle|\le\alpha\langle H\rangle+\beta$. For any $a,b$ put $X=Q-a-bH$, $R=(H+c)^{-1/2}$ with $H+c\ge1$, and $\hat X=RXR$, which is bounded. These are equivalent.
 
 1. All stationary states with the same mean energy (ground, excited, mixed) have the same $\langle Q\rangle$.
