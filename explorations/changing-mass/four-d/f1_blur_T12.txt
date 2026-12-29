@@ -1,19 +1,19 @@
 Tmax=12. windows: detector 4..T/2 (before the switch), last 4/M. columns: early late, for frozen | step-by-step | fixed reference
 const  Ml=1.0000 rho=    1.0 | 0.0273 0.0037 |    4.417   20.150 | 0.0273 0.0037
-const  Ml=0.7071 rho=    4.0 | 0.0068 0.0009 |    2.727    9.037 | 0.0068 0.0009  late error fell by 4.00 per halving of density^(-1/4)*sqrt2
-const  Ml=0.5000 rho=   16.0 | 0.0024 0.0002 |    1.519    4.016 | 0.0024 0.0002  late error fell by 4.00 per halving of density^(-1/4)*sqrt2
-const  Ml=0.3536 rho=   64.0 | 0.0013 0.0001 |    0.777    1.623 | 0.0013 0.0001  late error fell by 4.01 per halving of density^(-1/4)*sqrt2
-const  Ml=0.2500 rho=  256.0 | 0.0007 0.0000 |    0.402    0.727 | 0.0007 0.0000  late error fell by 4.01 per halving of density^(-1/4)*sqrt2
-const  Ml=0.1768 rho= 1023.5 | 0.0004 0.0000 |    0.214    0.358 | 0.0004 0.0000  late error fell by 4.06 per halving of density^(-1/4)*sqrt2
+const  Ml=0.7071 rho=    4.0 | 0.0068 0.0009 |    2.727    9.037 | 0.0068 0.0009  late error fell by 4.00 when density rose 4-fold
+const  Ml=0.5000 rho=   16.0 | 0.0024 0.0002 |    1.519    4.016 | 0.0024 0.0002  late error fell by 4.00 when density rose 4-fold
+const  Ml=0.3536 rho=   64.0 | 0.0013 0.0001 |    0.777    1.623 | 0.0013 0.0001  late error fell by 4.01 when density rose 4-fold
+const  Ml=0.2500 rho=  256.0 | 0.0007 0.0000 |    0.402    0.727 | 0.0007 0.0000  late error fell by 4.01 when density rose 4-fold
+const  Ml=0.1768 rho= 1023.5 | 0.0004 0.0000 |    0.214    0.358 | 0.0004 0.0000  late error fell by 4.06 when density rose 4-fold
 switch Ml=1.0000 rho=    1.0 | 0.0739 1.7606 |    4.445   19.814 | 0.0289 1.0922
-switch Ml=0.7071 rho=    4.0 | 0.0465 0.3792 |    2.748   18.194 | 0.0130 0.7893  late error fell by 4.64 per halving of density^(-1/4)*sqrt2
-switch Ml=0.5000 rho=   16.0 | 0.0313 0.1340 |    1.532    8.995 | 0.0108 0.5318  late error fell by 2.83 per halving of density^(-1/4)*sqrt2
-switch Ml=0.3536 rho=   64.0 | 0.0137 0.0729 |    0.786    3.488 | 0.0090 0.3225  late error fell by 1.84 per halving of density^(-1/4)*sqrt2
-switch Ml=0.2500 rho=  256.0 | 0.0047 0.0441 |    0.407    1.377 | 0.0068 0.1833  late error fell by 1.65 per halving of density^(-1/4)*sqrt2
-switch Ml=0.1768 rho= 1023.5 | 0.0015 0.0265 |    0.217    0.618 | 0.0046 0.1019  late error fell by 1.66 per halving of density^(-1/4)*sqrt2
+switch Ml=0.7071 rho=    4.0 | 0.0465 0.3792 |    2.748   18.194 | 0.0130 0.7893  late error fell by 4.64 when density rose 4-fold
+switch Ml=0.5000 rho=   16.0 | 0.0313 0.1340 |    1.532    8.995 | 0.0108 0.5318  late error fell by 2.83 when density rose 4-fold
+switch Ml=0.3536 rho=   64.0 | 0.0137 0.0729 |    0.786    3.488 | 0.0090 0.3225  late error fell by 1.84 when density rose 4-fold
+switch Ml=0.2500 rho=  256.0 | 0.0047 0.0441 |    0.407    1.377 | 0.0068 0.1833  late error fell by 1.65 when density rose 4-fold
+switch Ml=0.1768 rho= 1023.5 | 0.0015 0.0265 |    0.217    0.618 | 0.0046 0.1019  late error fell by 1.66 when density rose 4-fold
 drift  Ml=1.0000 rho=    1.0 | 0.2359 0.6831 |    4.592   57.086 | 0.3325 0.8142
-drift  Ml=0.7071 rho=    4.0 | 0.1688 0.2779 |    3.502   32.609 | 0.2150 0.6160  late error fell by 2.46 per halving of density^(-1/4)*sqrt2
-drift  Ml=0.5000 rho=   16.0 | 0.1089 0.1566 |    1.997   10.416 | 0.1322 0.3781  late error fell by 1.77 per halving of density^(-1/4)*sqrt2
-drift  Ml=0.3536 rho=   64.0 | 0.0649 0.0898 |    0.967    3.593 | 0.0770 0.2165  late error fell by 1.74 per halving of density^(-1/4)*sqrt2
-drift  Ml=0.2500 rho=  256.0 | 0.0373 0.0507 |    0.479    1.379 | 0.0437 0.1210  late error fell by 1.77 per halving of density^(-1/4)*sqrt2
-drift  Ml=0.1768 rho= 1023.5 | 0.0211 0.0283 |    0.249    0.624 | 0.0246 0.0673  late error fell by 1.79 per halving of density^(-1/4)*sqrt2
+drift  Ml=0.7071 rho=    4.0 | 0.1688 0.2779 |    3.502   32.609 | 0.2150 0.6160  late error fell by 2.46 when density rose 4-fold
+drift  Ml=0.5000 rho=   16.0 | 0.1089 0.1566 |    1.997   10.416 | 0.1322 0.3781  late error fell by 1.77 when density rose 4-fold
+drift  Ml=0.3536 rho=   64.0 | 0.0649 0.0898 |    0.967    3.593 | 0.0770 0.2165  late error fell by 1.74 when density rose 4-fold
+drift  Ml=0.2500 rho=  256.0 | 0.0373 0.0507 |    0.479    1.379 | 0.0437 0.1210  late error fell by 1.77 when density rose 4-fold
+drift  Ml=0.1768 rho= 1023.5 | 0.0211 0.0283 |    0.249    0.624 | 0.0246 0.0673  late error fell by 1.79 when density rose 4-fold

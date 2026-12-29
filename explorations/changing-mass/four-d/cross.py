@@ -20,4 +20,4 @@ def go(files,r,T):
             out.append(f"noise {p(nr):>5s} error {p(er):>5s} worst noise/env {nr.max():7.2f}, at the end {nr[-1]:7.2f}")
         print(f"rho={r:2d} webs {off:.0f} {case:6s} | frozen: {out[0]} | step: {out[1]}"+(f" | fixed: {out[2]}" if x else ""))
 if __name__=="__main__":
-    go(['r1T8.txt'],1,8); go(['r4T8.txt'],4,8); go(['r8T8.txt'],8,8); go(['r1T12.txt'],1,12)
+    go(['r1T8.txt'],1,8); go(['r4T8.txt'],4,8); go(['r8T8.txt'],8,8); go(['r16T8.txt'],16,8); go(['r1T12.all'],1,12); go(['r1T16.txt'],1,16); go(['r1T20.txt'],1,20)

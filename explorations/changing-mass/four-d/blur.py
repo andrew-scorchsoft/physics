@@ -8,7 +8,8 @@ def bhat(q,R):  # transform of normalised (1-r^2/R^2)^2 on the 3-ball: Gamma(9/2
     from scipy.special import gamma
     x=q*R; return np.where(x<1e-3,1-x*x/18,gamma(4.5)*2**3.5*jv(3.5,np.maximum(x,1e-3))/np.maximum(x,1e-3)**3.5)
 def w(t,s): return np.where(np.abs(t)<s,15/16/s*(1-(t/s)**2)**2,0.)
-def run(ell,Tmax,case,dt=.05,R=2.,s=1.,a=1.,b=2.,nq=36,qmax=7.,ts=None):
+def run(ell,Tmax,case,dt=.05,R=2.,s=1.,a=1.,b=2.,nq=None,qmax=7.,ts=None):
+    nq=nq or int(36+5*max(0,Tmax-8))  # 36 nodes were too few at Tmax=20 (caught by comparing with the webs)
     ts=Tmax/2 if ts is None else ts
     f={'const':lambda x:a,'switch':lambda x:a if x<ts else b,'drift':lambda x:a+(b-a)*min(max(x/Tmax,0),1),}[case]
     n=int(round((Tmax+2*s)/dt)); t=-s+np.arange(n+1)*dt; mu=np.array([f(x) for x in t])

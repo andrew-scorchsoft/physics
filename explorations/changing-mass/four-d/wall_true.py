@@ -3,7 +3,8 @@ Transform across the wall plane (q), finite differences along x. usage: wall_tru
 import numpy as np, sys
 from numpy.polynomial.legendre import leggauss
 from scipy.special import j0
-def go(Tmax,R=2.,S=1.,h=.05,nq=40,qmax=7.,wall=True):
+def go(Tmax,R=2.,S=1.,h=.05,nq=None,qmax=7.,wall=True):
+    nq=nq or int(40+5*max(0,Tmax-8))
     L=Tmax+2*S+R+1; n=int(round(L/h)); X=(np.arange(-n,n)+.5)*h; dt=h/2
     mu=np.where(X<0,1.,2.) if wall else np.ones(len(X))
     x,w=leggauss(nq); q=(x+1)*qmax/2; w=w*qmax/2
