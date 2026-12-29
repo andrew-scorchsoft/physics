@@ -4113,3 +4113,12 @@ exploration = "explorations/records-select-locality/TIME.md"
 status = "false"
 claim = "Independent enduring records by themselves select a unique quantum neighbourhood, polynomial spatial growth and a time orientation."
 why = "R485 and R487 allow inequivalent neighbourhoods. R488 supplies a fast-growing alternative. Reversing the blank preparation and tick convention preserves preparation-relative copying data. An asymmetric feedback rule can supply direction separately."
+
+[[result]]
+id = "R497"
+exploration = "explorations/records-select-locality/STABILITY.md"
+status = "proved"
+checked = "again"
+claim = "For two qubit descriptions with the same complete labelled bit readings, leave one site's phase reference uncalibrated. The error in its commutator influence with another site costs at most that other site's phase diameter plus the sum of calibrated diameters within its propagation region and twice the operator tail."
+why = "Freeze the missing phase rotation only on the relevant region. Outside it the rotations just permute the ball of test operators separately in each sector. The finite-time bound is uniform in size for bounded degree."
+weak = "Requires uniform transverse calibrations on the other sites. No such guarantee follows from classical bit tests."

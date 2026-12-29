@@ -123,7 +123,7 @@ def main():
     failures = []
     rows = [*two_blocks(), *three_blocks()]
     errors = []
-    print('P31 numerical tests: case, test, observed, predicted, absolute error')
+    print('P33 numerical tests: case, test, observed, predicted, absolute error')
     for tag, kind, observed, predicted in rows:
         error = abs(observed - predicted)
         errors.append(error)
