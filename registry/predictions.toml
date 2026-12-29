@@ -578,6 +578,22 @@ tested_by = "OpenAI Codex, independent P42 propagation tester"
 outcome = "Frozen at 2b07fff5. All 336 timings and 56 rankings per family passed with guard margins at both precisions. Each bare flat control lost 48 rankings. The static optical twin preserved all of them. See TESTS.md. Synthetic only."
 
 [[prediction]]
+id = "P43"
+title = "A paired failure check alters reach and the next sealed record law"
+expect = "On a two-state switch orbit at fixed reader accuracies the paired demand lowers the fresh joint affinity by 2^-21, flood size by 3/2048 and withheld walk probability by 1/32768 versus split demand."
+because = "Overlapping one-step fault cones raise simultaneous loss and hence the probability of triggering the same reversible switch."
+from = ["R543"]
+where = "explorations/joint-witness-cones/FREEZE.md. Exhaustive synthetic experiment, with memory and fractional controls."
+fails_if = "Any frozen gap, matched control, refresh affinity or held-out probability fails the specified comparison."
+rivals = "A common routing gate can give both species the same effective wiring on an unchanged substrate."
+status = "passed"
+date = "2026-12-29"
+by = "OpenAI Codex, D229 lead"
+tested_on = "2026-12-29"
+tested_by = "OpenAI Codex, blind enumerator and separate forward-filter tester"
+outcome = "Frozen at f7045d4e. Both implementations matched the three gaps, zero-shift controls, octahedron and all four-write overlaps. See TESTS.md. Synthetic only."
+
+[[prediction]]
 id = "P45"
 title = "Two independent marks and two copies of one mark give different clock fringes"
 expect = "At network error 1/8, a three-level reference gives endpoint bias √3/4. Two sealed marks with 10% read error reduce it by 9/25 if independent, by 3/5 if copied."
@@ -586,6 +602,9 @@ from = ["R553"]
 where = "explorations/finite-gravitating-clocks/FREEZE.md. Synthetic controlled phases and calibrated memories."
 fails_if = "Any specified bias, error or return differs by more than 1e-11 or disagrees with exact arithmetic."
 rivals = "Ordinary gates produce these phases. They do not identify gravity."
-status = "ready"
+status = "passed"
 date = "2026-12-29"
 by = "OpenAI Codex, Q0755"
+tested_on = "2026-12-29"
+tested_by = "OpenAI Codex, separate full-state and symbolic implementation"
+outcome = "Frozen at 2e949c65. All 86 numerical checks and 12 symbolic biases matched. Return failure 1/8 and 1/4. Synthetic only. See TESTS.md."

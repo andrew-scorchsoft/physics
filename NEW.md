@@ -198,6 +198,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N247](#n247) | How many interference questions can one detector message keep open? | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N249](#n249) | A strict 50-event order distinguishes local conformal flatness in four dimensions | ✅ Proved | 🔎 Full search | In [F11](PAPERS.md#f11) |
 | [N254](#n254) | What one slow propagation scale costs on a connected random wiring | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N256](#n256) | The price of many separate witnesses and the shape of their neighbourhoods | ✅ Proved | 🔎 Full search | In [F13](PAPERS.md#f13) |
 
 ## Small, but we found nobody who'd done it
 
@@ -271,6 +272,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N244](#n244) | Influence can be stable even when one site lacks a phase reference | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N248](#n248) | When sparse comparisons certify a reset on coherent inputs | ✅ Proved | 🔎 Full search | Too small for a paper |
 | [N255](#n255) | When a missing flash matters in a finite test of flat geometry | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N257](#n257) | A hidden memory rate and a five-dimensional coherent return | ✅ Proved | 🔍 Light search | Maybe a paper |
 
 ## Papers worth writing next
 
@@ -3590,6 +3592,33 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R532](RESULTS.md#r532), [R533](RESULTS.md#r533)
 - **Working notes:** [explorations/records-complexity-spacetime-synthesis/FRONTS.md](explorations/records-complexity-spacetime-synthesis/FRONTS.md)
 
+<a id="n256"></a>
+### N256 · The price of many separate witnesses and the shape of their neighbourhoods
+
+✅ Proved · 🔎 Full search · In [F13](PAPERS.md#f13)
+
+- **Who could use it:** Random graph researchers can compare packing and covering costs. A detector designer can turn trusted source limits into a worst-case interference ceiling.
+- **Closest earlier work:** Dankelmann and Erwin give the deterministic covering bound. Benjamini and Hutchcroft obtain local line limits for graphs of linear diameter. Renou and colleagues give the simultaneous-event extremiser. D223 counts small balls.
+- **What we add:** We found no earlier example of this sharp common probability rate for diverging sublinear radii with a prescribed local scale, fraction and volume coefficient under the two packing events. The record calculation applies known probability inequalities.
+- **What we searched:** 29 December 2026. Separate network, graph enumeration, extremal distance, local metric limit and record screens, then the finished paper search. Coverage limits in paper_prior.md.
+- **Paper:** The seven-page draft includes the general degree proof and the conditional interval limit. No external review.
+- **The full record:** [R537](RESULTS.md#r537), [R538](RESULTS.md#r538), [R539](RESULTS.md#r539)
+- **Working notes:** [explorations/joint-witness-cones/README.md](explorations/joint-witness-cones/README.md)
+
+<a id="n257"></a>
+### N257 · A hidden memory rate and a five-dimensional coherent return
+
+✅ Proved · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** Interference experiments that see guesses but cannot read a detector's memory.
+- **Closest earlier work:** Hidden Markov rate theory, the least disturbing channel and the pure-state distance formula give the starting ingredients.
+- **What we add:** An explicit observable renewal sum, leading coefficient and compression for the particular five-path response. We found no earlier example of the combined calculation.
+- **What we searched:** 29 December 2026. Hidden Markov affinity, record complementarity and channel compatibility in priorA.md and final_search.md. Incomplete comparison with recent deposits.
+- **Weak point:** The controller needs coherent seed control for the attainment example. No claim about a one-bit optimum or general hidden Markov devices.
+- **Paper:** Separate from the graph paper. A useful further test would constrain irreversible loss in the detector.
+- **The full record:** [R540](RESULTS.md#r540)
+- **Working notes:** [explorations/joint-witness-cones/BLIND.md](explorations/joint-witness-cones/BLIND.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -3654,3 +3683,7 @@ Every result that still stands is either above or here.
 | [R517](RESULTS.md#r517) | Deterministic controls for the analytic construction. The separate failed prescription is retained at R516 and P37. |
 | [R534](RESULTS.md#r534) | Known optical-metric degeneracy plus conditional coupling. A control against overinterpreting the arrival result. |
 | [R535](RESULTS.md#r535) | Frozen synthetic verification of the arrival construction. No independent observation. |
+| [R541](RESULTS.md#r541) | Explicit constants for a path-flip instance of the graph grammar count of Sleator, Tarjan and Thurston. |
+| [R542](RESULTS.md#r542) | A direct product and waiting-time obstruction for this specific noise process. |
+| [R543](RESULTS.md#r543) | A pilot illustrating the coupling and a finite-time application of jump-chain weighting. |
+| [R544](RESULTS.md#r544) | Independent checks of the finite model, without empirical data. |

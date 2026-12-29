@@ -13,6 +13,7 @@ Scores are judgement calls, so argue with them. **Not yet** means no separate ag
 
 These questions are marked **Next** in the registry, in score order. Each link includes a first step and a test that could stop the project.
 
+- [D227 · Can a reversible local update approach the cost of slow reach?](#d227)
 - [D46 · Can a horizon change state before shear reveals its area?](#d46)
 - [D134 · Can a simulator afford a certified duration measurement?](#d134)
 - [D172 · Can a finite set of tilted scans separate both directions of energy flow?](#d172)
@@ -27,7 +28,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D204 · Can a scheduled pulse certify the losses of ordinary events?](#d204)
 - [D220 · Can one reader keep the path while another recovers a later choice of fringe?](#d220)
 - [D222 · How many events does the 50-event Weyl test actually need?](#d222)
-- [D227 · Can a reversible local update approach the cost of slow reach?](#d227)
+- [D232 · Can the identity of a failed witness steer local rewiring at scale?](#d232)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -38,6 +39,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | 27 | [D01 · Prove how compact a star can be when sound is slower](#d01) | Done | If sound inside a star never passes a given speed, how compact can the star be and stay stable? |
 | 26 | [D12 · Prove the exact limit for every sound speed cap at once](#d12) | Done | For any cap on the speed of sound, is the stiffest matter always what makes the most compact stable star, in full relativity? |
 | 25 | [D223 · When can fallible devices exclude a flat causal order?](#d223) | Done | Can an embedded observer certify the signs of a flat-forbidden pattern despite incomplete delivery, and which physical access distinguishes a lost report from an unavailable path? |
+| 25 | [D229 · Can the same physical probes certify independent evidence and restricted reach?](#d229) | Done | Under one paid dynamics can verification change unconditional reach, and can the probes also certify the noise correlations that limit interference? |
 | 25 | [D24 · Does a redshift fault hide part of gravity's pull on light in galaxy clusters?](#d24) | Parked | Light from the middle of a galaxy cluster should arrive slightly redder than light from its edge. How much do the published Sloan measurements of this move once each galaxy's redshift is corrected for the error we found in galaxies full of old stars? |
 | 25 | [D25 · Which claims about galaxy flows change if 34,000 Sloan distances are reversed?](#d25) | Parked | About 34,000 Sloan distances in the public copy of the Cosmicflows-4 list look reversed: nearer galaxies are listed as farther. Which published results on large-scale galaxy motion change when they're flipped, and by how much? |
 | 24 | [D04 · The least squeezable star](#d04) | Parked | What's the smallest tidal deformability a stable star can have? |
@@ -49,6 +51,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | 22 | [D06 · Close the horizon area gap](#d06) | Parked | What's the exact area limit between 74.7664% and 75.09%? |
 | 22 | [D10 · Redo the galaxy warp test with full surroundings](#d10) | Parked | Does the dark force limit survive a realistic map of what surrounds each galaxy? |
 | 22 | [D19 · Can less familiar symmetry groups give an even smaller string theory?](#d19) | Idea | The smallest known string models with eight supersymmetries have two photon-like and neutral matter fields in total in five dimensions, and three in four dimensions. Most of those models divide space by simple cyclic symmetries. Do groups whose order of operations matters, such as the quaternion group, give fewer? |
+| 22 | [D227 · Can a reversible local update approach the cost of slow reach?](#d227) | Next | On a uniform connected labelled four-regular graph, can a uniform, relabelling-covariant, bounded-radius reversible rule generate a graph with all radius r balls at most r³ for r=ceil((ln n)²), while retaining two separate n-bit copies, at leading clean cost n log₂ n and in polylogarithmic time? |
 | 22 | [D50 · Can short Bell questions extract nearly one bit per pair?](#d50) | Done | Can n Bell pairs give n minus a sublinear number of bits of evidence with only O(n) bits of entropy in each setting? |
 | 21 | [D05 · The true minimum speed of chaos with charge](#d05) | Parked | How slowly can chaos spread in a charged brane that's stable in every way? |
 | 21 | [D07 · Make the instability count watertight](#d07) | Idea | Can computer-assisted proof show that the starting solutions in G06 exist? |
@@ -185,8 +188,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D220 · Can one reader keep the path while another recovers a later choice of fringe?](#d220) | Next | Split an orthogonal path marker once between a reader with an irreversible log and a second reader with a bounded return link and coherent paths. What late-choice ring visibility is possible at a fixed worst-case error for the first reader on path inputs? |
 | Not yet | [D221 · What is the exact one-qubit limit for five possible phase comparisons?](#d221) | Idea | Five orthogonal path tags are compressed to one qubit before the reader chooses an edge of a five-cycle. What is the optimal worst-edge visibility? |
 | Not yet | [D222 · How many events does the 50-event Weyl test actually need?](#d222) | Next | For the symmetric plane wave in a fixed bounded pre-focus window, what retained count gives 95% power to the five-anchor certificate scan as amplitude tends to zero, uniformly over independent measurable retention above a fixed floor? |
-| Not yet | [D227 · Can a reversible local update approach the cost of slow reach?](#d227) | Next | On a uniform connected labelled four-regular graph, can a uniform, relabelling-covariant, bounded-radius reversible rule generate a graph with all radius r balls at most r³ for r=ceil((ln n)²), while retaining two separate n-bit copies, at leading clean cost n log₂ n and in polylogarithmic time? |
 | Not yet | [D228 · Can a physical receiver bound the delay of a first front?](#d228) | Idea | With finite bandwidth, energy and integration time, can independent calibration of a specified dispersive field and latch give a delay bound small enough for the six-flash gap under the flat null? |
+| Not yet | [D232 · Can the identity of a failed witness steer local rewiring at scale?](#d232) | Next | Can a fixed reversible parallel controller use which independently challenged readers disagree to change the leading graph probability cost, under the same detector law, clean budget and traffic as a split-frame control? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -277,6 +280,7 @@ Each question gets 1 to 5. Importance counts twice, so the maximum is 35.
 | [D01](#d01) | 4 | 3 | 5 | 4 | 3 | 4 | **27** |
 | [D12](#d12) | 3 | 4 | 5 | 3 | 3 | 5 | **26** |
 | [D223](#d223) | 3 | 4 | 5 | 2 | 3 | 5 | **25** |
+| [D229](#d229) | 3 | 4 | 5 | 2 | 3 | 5 | **25** |
 | [D24](#d24) | 3 | 3 | 4 | 5 | 3 | 4 | **25** |
 | [D25](#d25) | 3 | 3 | 4 | 5 | 3 | 4 | **25** |
 | [D04](#d04) | 4 | 2 | 4 | 4 | 3 | 3 | **24** |
@@ -288,6 +292,7 @@ Each question gets 1 to 5. Importance counts twice, so the maximum is 35.
 | [D06](#d06) | 2 | 3 | 5 | 1 | 4 | 5 | **22** |
 | [D10](#d10) | 3 | 2 | 4 | 5 | 3 | 2 | **22** |
 | [D19](#d19) | 3 | 3 | 4 | 1 | 3 | 5 | **22** |
+| [D227](#d227) | 3 | 3 | 4 | 1 | 3 | 5 | **22** |
 | [D50](#d50) | 3 | 2 | 4 | 2 | 4 | 4 | **22** |
 | [D05](#d05) | 2 | 3 | 4 | 1 | 4 | 5 | **21** |
 | [D07](#d07) | 2 | 3 | 5 | 1 | 4 | 4 | **21** |
@@ -363,6 +368,22 @@ Can an embedded observer certify the signs of a flat-forbidden pattern despite i
 - **What we saw:** Foundations 11 tests an inherited order. The other experiments only promise outcomes of allowed interventions. Andrew asked whether persistent verification closes the gap.
 - **Closest published work:** Foundations 11 §8 and the D210 interface. Earliest-light inverse problems and silence on given networks use different physical inputs. Searched: 29 December 2026. See PRIOR, FINAL-SEARCH and EMERGENCE in the synthesis directory.
 - **Working notes:** [explorations/records-complexity-spacetime-synthesis/README.md](explorations/records-complexity-spacetime-synthesis/README.md)
+
+<a id="d229"></a>
+### D229 · Can the same physical probes certify independent evidence and restricted reach?
+
+**25 out of 35 · Done**
+
+Under one paid dynamics can verification change unconditional reach, and can the probes also certify the noise correlations that limit interference?
+
+- **Why it matters:** An observer using evidence to infer a geometry needs to distinguish shared acquisition and shared transport from genuinely independent records of a common influence structure.
+- **First step:** Use a five-path marked input, refreshed faults and swappable recorders. Hold out a second propagation test. Charge formation, comparison and failed probes separately.
+- **What would kill it:** An existing result covers the joint experiment, the geometry is programmed into the score, or a shared layer matches the entire intervention law.
+- **How it ended:** F13 and R537–545. The sharp guarantee across independent-site fault laws has a graph-counting price and a conditional interval limit. A paid verification request changes wiring on a finite example. A shared gate defeats physical identification.
+- **Grows from:** [D211](DIRECTIONS.md#d211), [D219](DIRECTIONS.md#d219), [D223](DIRECTIONS.md#d223), [D227](DIRECTIONS.md#d227)
+- **What we saw:** Andrew asked for a common physical origin of reliable histories and causal reach. The two predecessor bounds condition on different physical inputs.
+- **Closest published work:** D223 and the pinned Foundations 12 in PR 112. The restricted graph experiment is a precursor to the emergence question in Q0034. Searched: 29 December 2026. Independent screens on acquisition, adaptive networks, graph counting, upper tails, calibration and interval limits. See the searches in the exploration.
+- **Working notes:** [explorations/joint-witness-cones/README.md](explorations/joint-witness-cones/README.md)
 
 <a id="d24"></a>
 ### D24 · Does a redshift fault hide part of gravity's pull on light in galaxy clusters?
@@ -522,6 +543,22 @@ The smallest known string models with eight supersymmetries have two photon-like
 - **Closest published work:** arXiv 2309.15152 (Table 3 and sections 4 and 5 read) finds a five-dimensional model with two vector multiplets and no hypermultiplets, and a minimum of three in four dimensions, using cyclic groups. It couldn't build smaller ones or rule them out. arXiv 2602.22354 (section 4.3.3) has a five-dimensional model with two as well. arXiv 2607.15349 (parts read) classifies non-cyclic groups, including the quaternion group, but for models with no supersymmetry. Searched: 27 December 2026, a light search. arXiv abstracts and the web for non-abelian asymmetric orbifolds in five dimensions with eight supercharges, plus Zenodo. None with a smaller total found. An earlier version of this entry wrongly gave three as the five-dimensional minimum.
 - **Published problems it would move:** [Q0215 · What is the smallest possible string theory with eight supersymmetries?](explorations/open-problems/areas/strings.md#q0215) (narrow it: A smaller model settles it. A scan with no hit only narrows it, because other constructions exist.)
 - **Working notes:** [explorations/named-problems](explorations/named-problems)
+
+<a id="d227"></a>
+### D227 · Can a reversible local update approach the cost of slow reach?
+
+**22 out of 35 · Next**
+
+On a uniform connected labelled four-regular graph, can a uniform, relabelling-covariant, bounded-radius reversible rule generate a graph with all radius r balls at most r³ for r=ceil((ln n)²), while retaining two separate n-bit copies, at leading clean cost n log₂ n and in polylogarithmic time?
+
+- **Why it matters:** The best unconstrained permutation explicitly selects the desired event. A local cost gap would limit proposed dynamical explanations of locality.
+- **First step:** Specify the local degree-preserving switches, charge selector and workspace bits and prove a finite-depth obstruction or construction. Use independent floods on the final wiring. Compare the same update with verification disabled.
+- **What would kill it:** An existing reversible construction already meets these resources, or the only evidence is conditioned on rare verification success, a preloaded target layout or suppressed forwarding.
+- **How it ended:** R541–542. A path-flip library costs at least (1/20−o(1))N log₂ N actual flips on high-probability success. Fixed double-loss feedback can need exponentially many fresh trials.
+- **Grows from:** [R530](RESULTS.md#r530), [R531](RESULTS.md#r531)
+- **What we saw:** Connected chains attain the counting exponent, but a table implementing the attaining permutation can be exponentially large. The equal-log control leaves the graph distribution unchanged.
+- **Closest published work:** Konopka 0805.2283 studies graph entropy. Arrighi and Martiel 1607.06700 consider localisability. Neither provides this simultaneous cost and depth. Searched: 29 December 2026. EMERGENCE and FINAL-SEARCH. Checked graphity, local graph dynamics, rewiring and graph counting. No resolution located.
+- **Working notes:** [explorations/joint-witness-cones/LOCAL.md](explorations/joint-witness-cones/LOCAL.md)
 
 <a id="d50"></a>
 ### D50 · Can short Bell questions extract nearly one bit per pair?
@@ -2634,21 +2671,6 @@ For the symmetric plane wave in a fixed bounded pre-focus window, what retained 
 - **Closest published work:** Meyer counts flat profiles. Nenashev and Baranovskii use exact nulls. The D213 power guarantee needs only one product of arcs. Searched: 29 December 2026. PLANE-PRIOR and WEYL-PRIOR cover partial-order support, local Weyl tests and plane waves. No rate for this fixed certificate found.
 - **Working notes:** [explorations/histories-select-geometry/PLANE.md](explorations/histories-select-geometry/PLANE.md)
 
-<a id="d227"></a>
-### D227 · Can a reversible local update approach the cost of slow reach?
-
-**Not scored yet · Next**
-
-On a uniform connected labelled four-regular graph, can a uniform, relabelling-covariant, bounded-radius reversible rule generate a graph with all radius r balls at most r³ for r=ceil((ln n)²), while retaining two separate n-bit copies, at leading clean cost n log₂ n and in polylogarithmic time?
-
-- **Why it matters:** The best unconstrained permutation explicitly selects the desired event. A local cost gap would limit proposed dynamical explanations of locality.
-- **First step:** Specify the local degree-preserving switches, charge selector and workspace bits and prove a finite-depth obstruction or construction. Use independent floods on the final wiring. Compare the same update with verification disabled.
-- **What would kill it:** An existing reversible construction already meets these resources, or the only evidence is conditioned on rare verification success, a preloaded target layout or suppressed forwarding.
-- **Grows from:** [R530](RESULTS.md#r530), [R531](RESULTS.md#r531)
-- **What we saw:** Connected chains attain the counting exponent, but a table implementing the attaining permutation can be exponentially large. The equal-log control leaves the graph distribution unchanged.
-- **Closest published work:** Konopka 0805.2283 studies graph entropy. Arrighi and Martiel 1607.06700 consider localisability. Neither provides this simultaneous cost and depth. Searched: 29 December 2026. EMERGENCE and FINAL-SEARCH. Checked graphity, local graph dynamics, rewiring and graph counting. No resolution located.
-- **Working notes:** [explorations/records-complexity-spacetime-synthesis/RESTART.md](explorations/records-complexity-spacetime-synthesis/RESTART.md)
-
 <a id="d228"></a>
 ### D228 · Can a physical receiver bound the delay of a first front?
 
@@ -2663,6 +2685,21 @@ With finite bandwidth, energy and integration time, can independent calibration 
 - **What we saw:** The static optical twin matches every scheduled stationary probe. The projection bound uses speed and turning controls over the entire received flight.
 - **Closest published work:** Gordon optical geometry and Fathi and Thompson 1602.08341 distinguish matching optical metrics from arbitrary beam data. Earliest-light reconstruction starts from a stronger observation law. Searched: 29 December 2026. PRIOR and FINAL-SEARCH cover propagation, delay, timing, inverse geometry and optical analogues. No complete calibrated protocol located.
 - **Working notes:** [explorations/records-complexity-spacetime-synthesis/RESTART.md](explorations/records-complexity-spacetime-synthesis/RESTART.md)
+
+<a id="d232"></a>
+### D232 · Can the identity of a failed witness steer local rewiring at scale?
+
+**Not scored yet · Next**
+
+Can a fixed reversible parallel controller use which independently challenged readers disagree to change the leading graph probability cost, under the same detector law, clean budget and traffic as a split-frame control?
+
+- **Why it matters:** Changing only the rate of an unbiased proposal leaves a severe concentration bound. A directional response would couple the operational need to the topology.
+- **First step:** Give the controller only local error syndromes and fresh blinded challenges, with no radius input or quality oracle. Bound the change in the probability of high fractional packing by measuring how far the conditional proposal moves uniform measure. Compare a permutation of the same syndrome addresses.
+- **What would kill it:** A likelihood-ratio bound forces subleading bias at every allowed horizon, or the controller embeds a preferred network, loses failures or needs an unpaid choice of fault geometry.
+- **Grows from:** [F13](PAPERS.md#f13), [D227](DIRECTIONS.md#d227), [D229](DIRECTIONS.md#d229)
+- **What we saw:** The paired pilot changes finite reach, yet its trigger becomes rare and its uniform-preserving switch cannot pay the counting cost.
+- **Closest published work:** Jump-chain reweighting and adaptive graph models are covered in final_search.md and priorB.md. Their hypotheses do not supply this resource-limited comparison. Searched: 29 December 2026. Checked failure-driven updates, adaptive networks, location-dependent repair, local flips, jump chains and conditioned graph costs including indexed arXiv, Zenodo and GitHub results. No matched protocol located.
+- **Working notes:** [explorations/joint-witness-cones/RESTART.md](explorations/joint-witness-cones/RESTART.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

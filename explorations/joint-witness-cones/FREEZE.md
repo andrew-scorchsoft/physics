@@ -1,0 +1,19 @@
+# P43 · Frozen experiment, before implementation
+
+OpenAI Codex, 29 December 2026. Exact synthetic tests of [MODEL](MODEL.md). No experiment on nature. No parameter fit. Exhaustive finite laws, so there is no Monte Carlo seed or statistical cut. Independent implementers should derive the outputs from the following specification. Fail on any mismatch. Compare square roots within $10^{-12}$ absolute or exactly. Do not change this file to accommodate a failure.
+
+## Inputs
+
+Use two copies of $K_5$, on 0–4 and 5–9. Replace 12 and 67 (unordered edges written by concatenation) by 16 and 27 to get U. For V switch 03 and 68 into 08 and 36. Select readers 0 and 5. This is a **conditional two-state slice** of a uniform ensemble under an involutive proposal. Give each state half the weight. Use the same two calls of ten fair site bits for both demands. A reader has a miss iff all five bits in its closed one-step neighbourhood vanish, else a correct path. Joint demand toggles U↔V on two misses at 0,5 in call one. Split demand instead takes the 5 reading from call two. Retain both calls in both cases. No switch on other outcomes. No conditioning on success. Repeat with independent private misses of probability 1/32, and with a locked graph. Measure a fresh pair after the toggle.
+
+AX floods to all sites out to two steps from 0, including 0, AY repeats. BX calibrates with one step to each neighbour. BY is withheld. Use a fresh two-step simple random walk from 0 with four equally likely choices including backtracking at the second step. Read its endpoint in Y, scoring a hit at 5. Also swap the banks. A flag is one bit. A two-step AX or AY run reserves 80 directed edge bit slots and 30 site latch bits across the three time slices. A two-step BY run can reserve the same slots with four extra random choice bits for the active walker, or 40 bits if all sites draw on both ticks. Read and store both ten-bit final masks. The two probe ticks exclude later gathering. With fresh separate carriers and banks count the slots separately. For a shared gating control use a fixed substrate that sends both carriers and the seeds through the U or V routing selected by the same trigger. Test both public banks, and a private unfiltered adjacency tap on 03 if the substrate keeps that bond.
+
+Test the five-path hidden neighbour model in MODEL on paths 0 vs 1 and 0 vs 2 with four writes, refresh 0, 1/2 and 1. Use a separate control copying one cyclic guess four times. For six sites take the octahedral graph (all except antipodal edges), all six reports, one-step cones, the same fair-bit erasures. Check the fractional effective count with primal and dual witnesses or an independent optimisation.
+
+## Predictions
+
+* Each reader misses with probability 1/32 in either graph. The joint affinities are 1/1024 and 1/512. The latter is **below** the worst common-source ceiling of 1/32. Joint demand raises the unconditional U probability by 1/2048 from 1/2, split demand by zero. The fresh joint affinity falls by $2^{-21}$. The locked and private controls show zero shift in wiring probabilities.
+* Flood sizes 7 and 10. Withheld walk hits 0 and 1/16 respectively, so mean flood size and mean BY hit probability fall by 3/2048 and 1/32768. No bank effect. The common gate can match both. A trusted single-hop bypass of a gate on 03 distinguishes V from a persistent physical 03 bond.
+* Octahedron marginal 1/32, joint 1/64 and effective count 6/5. The control copying one guess has adjacent affinity $\sqrt{3/8}$. Put $a=\sqrt3/4$. At refresh 0, 1/2 and 1 the adjacent four-write affinities are respectively $a^4(7+\sqrt2)$, $9(23+3\sqrt6+2\sqrt{30}+3\sqrt3)/2048$ and $9/64$. At distance two expect $(1-f/2)^3/512$. Observing an internal orientation is a different test.
+
+Keep all costs including unused slots. The large-N entropy exponent and the depth obstruction are analytic. Do not claim them from this fixture.

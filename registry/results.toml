@@ -4640,3 +4640,81 @@ exploration = "explorations/records-complexity-spacetime-synthesis/LEDGER.md"
 status = "false"
 claim = "Demanding persistent, separately readable computational records forces short-range geometry, identifies its background cone and fixes universal gravity."
 why = "The copying update can leave a uniform wiring unchanged. Matching ray laws hide a different background. The already calibrated stress control R495 still predicts different held-out responses."
+
+[[result]]
+id = "R537"
+paper = "F13"
+status = "proved"
+checked = "read"
+claim = "At fixed degree D at least three, growing sublinear radius r and 0<c<3/(D+1), the negative log probability of packing, fractionally packing or needing to cover with at least cN/r balls is asymptotic to (D/2−1)(D+1)c N log₂ N/3."
+why = "Localise the distance-three net by grouping fast centres, charge their tree heights, count the slow fraction and attach many thin regular pieces to an arbitrary regular core."
+weak = "Uniform connected simple labelled ensemble. This prices a graph event and supplies no local generator."
+
+[[result]]
+id = "R538"
+paper = "F13"
+status = "proved"
+checked = "again"
+claim = "Conditional on either packing event in R537, a fraction (D+1)c/3 of sites have shorter h-balls approaching a rooted interval after rescaling, with size asymptotic to 2(D+1)h/3."
+why = "Geodesic stars exhaust the weighted slow mass. Excess volume and distance to the geodesic vanish relatively. A separate argument and a paper review checked the interval estimate."
+weak = "h is the smaller of the integer parts of √r and ln N. The metric is the restricted graph metric. This does not describe the remaining sites or force a dimension globally."
+
+[[result]]
+id = "R539"
+paper = "F13"
+status = "proved"
+checked = "blind"
+claim = "For independent site sources on a fixed graph and common marginal affinity cap p, the largest joint affinity is p to the fractional packing number of the source cones."
+why = "Independent weighted Cauchy and Finner derivations. The known simultaneous-event extremiser, applied to erasures, attains the value with a coherent marker return."
+weak = "Backward supports and independent inputs are supplied. One particular detector can do much better."
+
+[[result]]
+id = "R540"
+exploration = "explorations/joint-witness-cones/BLIND.md"
+status = "proved"
+checked = "read"
+claim = "For a five-path detector with a persistent hidden neighbour the observable guesses have an exact renewal rate and prefactor. A five-dimensional coherent return achieves the maximum distance to input dephasing at every length."
+why = "Separate alternating runs, diagonalise the difference for each sealed word and combine words with disjoint supports or aligned differences. An independent filter tested eighteen cases."
+weak = "The controller needs coherent seed control for the attainment example. No claim about a one-bit optimum or general hidden Markov devices."
+
+[[result]]
+id = "R541"
+exploration = "explorations/joint-witness-cones/LOCAL.md"
+status = "proved"
+checked = "read"
+claim = "At least (1/20−o(1))N log₂ N actual four-port path flips are necessary to form the all-site D227 event with probability bounded away from zero under a work cap."
+why = "Encode inverse local moves by participant lists of 32 symbols, then use the D223 labelled event probability."
+weak = "A graph grammar counting application. This permits highly parallel schedules."
+
+[[result]]
+id = "R542"
+exploration = "explorations/joint-witness-cones/LOCAL.md"
+status = "proved"
+checked = "read"
+claim = "In the fixed OR detector, all-site transcript affinity equals the probability of the first paired failure opportunity per frame on any graph of diameter at most r. Informative slow outputs can make activation exponentially rare."
+why = "Every site sees every seed on the initial fast graphs. On a qualifying slow graph the product of individual erasure probabilities controls total silence."
+weak = "Fixed independent seed probabilities, no switch before a failure and predetermined trial allowance."
+
+[[result]]
+id = "R543"
+exploration = "explorations/joint-witness-cones/FEEDBACK.md"
+status = "proved"
+checked = "read"
+claim = "A paid simultaneous check changes the unconditional graph and fresh pair affinity under a fixed reversible proposal. Positive activation from O(N) fair bits alone cannot make the R537 event typical at any predetermined epoch."
+why = "Pair a graph with its involution. For the scale obstruction the uniform measure divided by the activation function is invariant."
+weak = "The conditional proposal must preserve uniform measure, with the same positive activation function through time. Address-dependent repair can escape this argument."
+
+[[result]]
+id = "R544"
+exploration = "explorations/joint-witness-cones/TESTS.md"
+status = "numerical"
+claim = "P43 passed. On the two-state fixture, paired checking reduces the fresh affinity by 1/2097152 and the held-out walk probability by 1/32768."
+why = "A blind enumerator and an independent matrix and filtering calculation matched the frozen values and controls."
+weak = "Synthetic, under fixed matched slots and paid auxiliary registers."
+
+[[result]]
+id = "R545"
+exploration = "explorations/joint-witness-cones/AUDIT.md"
+status = "false"
+claim = "Two swappable propagation probes, matching final seed responses and complete report laws always identify whether microscopic wiring changed."
+why = "Two four-regular blocks differ in triangle count. Their gateway distances and long-radius balls agree. A common gate hides the changed bonds from every public policy. A trusted one-hop bypass detects them."
