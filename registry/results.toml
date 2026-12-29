@@ -4098,3 +4098,47 @@ status = "numerical"
 claim = "The order estimate beat pooling on all 80 preselected simulations. Two devices with equal passive marked histories gave early flag gaps 7/64 and 63/128 on scheduled tests. A permanent extra copy suppressed both."
 why = "P25 and P26 frozen at 926cdfef before a separate tester ran the two geometries and two delayed-copy placements. A different grouping calculation and integer gate paths cross-check the simulations."
 weak = "Synthetic tests. The volume estimates still run low. A source that knows the schedule can fake end records and a classical scheduled trial can also expose misses."
+
+[[result]]
+id = "R464"
+paper = "F09"
+status = "proved"
+checked = "blind"
+claim = "One positive weight per match, fitted without coordinates, controls volume simultaneously in every bounded-boost diamond, even with unseen tips. The error is O(√(v log ρ / ρ) + log ρ / ρ). Assume a four-dimensional conformal Minkowski sampling diamond, exact induced orders, known density ρ, independent captures with joint floor and profile-Lipschitz visible probabilities."
+why = "The vanishing profile variation at the null rim offsets the widening strip of possible crossings. Complete groups cancel first derivatives. Independent proofs use a positive polynomial and clipped Chapman weights. See WINDOWS, BLIND-ORDER and their reviews in shared-geometry/calibration."
+weak = "Membership is evaluated in the true embedding. This does not locate an unseen event. Dependent readers target a different volume form."
+
+[[result]]
+id = "R465"
+paper = "F09"
+status = "proved"
+checked = "again"
+claim = "The same passive data give an ordinary induced order satisfying Madsen’s deterministic counting hypotheses. Invoking that preprint gives uniform curvature error O((log ρ / ρ)^(1/32)) at eligible retained bases under its geometric assumptions and construction thresholds."
+why = "Independently retain matches in proportion to bounded weights. Group concentration covers the extra randomisation. REVIEW-WINDOWS checks the height cutoff, closed boundaries, unweighted counts, interior bases and frames."
+weak = "The subset need not be Poisson. A 50% marginal floor gives conservative nominal density ρ/5929. We did not reprove the underlying preprint. No demonstration of practical accuracy or physical emergence."
+
+[[result]]
+id = "R466"
+paper = "F09"
+status = "proved"
+checked = "read"
+claim = "With a known positive joint floor below one and arbitrary shared losses, representative replays at matched ports can supply a homogeneous Poisson order. The worst-case replay budget for simultaneous volume accuracy as in R464 is linear in ρ, even allowing adaptive tests. For estimates on sampled labels a common sublinear cap cannot work eventually on every fixed smooth model."
+why = "Apply known reciprocal Bernoulli factories before a cost cap. Many disjoint smooth changes preserve every passive law and central clocks. Two derivations bound joint decoding, by posterior factorisation and by neighbouring alternatives. BLIND-REPLAY adds the fixed-model argument, separately checked in REVIEW-REPLAY."
+weak = "The fixed-model refinement is in the supporting note only, checked by reading. Tests do not receive metric-dependent tips in that refinement. The cap can fail with exponentially small probability. No lower bound for curvature alone."
+
+[[result]]
+id = "R467"
+paper = "F09"
+status = "proved"
+checked = "again"
+claim = "At fixed confidence a worst log shared-loss certificate of width e on the specified non-degenerate four-dimensional Lipschitz class needs order e^(−4) expected matches and e^(−6) scheduled attempts. For one selectable volume bounded above and below both costs have order e^(−2)."
+why = "A near-maximum mass guarantee and successive halving suffice. Invisible bumps preserve the passive law and central clock. Geometric resampling estimates one volume. GATE and REVIEW-GATE give the proofs, lower examples and confidence dependence."
+weak = "Independent representative trials with double misses logged, room for volume and response to vary and a positive coverage floor below one. A scalar maximum is not a map of bad locations."
+
+[[result]]
+id = "R468"
+exploration = "explorations/shared-geometry/calibration/TEST-SHELL.md"
+status = "numerical"
+claim = "In P27 a gate reproduced both passive shell contrasts. Replaying through the first joint success separated the two models at both clock durations, within the frozen half-gap tolerances."
+why = "A separate implementation ran all 24 frozen seeds. A closed expression, series and quadrature check the contrasts."
+weak = "Synthetic response profiles. This neither tests the curvature algorithm nor measures gravity."
