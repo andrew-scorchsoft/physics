@@ -151,6 +151,7 @@ def page_map():
                   "G28": "Measuring trapping", "G29": "Fixed-energy absorption",
                   "G30": "Retimed pulses", "G31": "Second expansion", "G32": "Charge that keeps space smooth",
                   "G33": "No quiet state on an endless web", "G34": "Short pulses", "G36": "Unstable flag spaces", "G37": "Most entangled ball", "G35": "The cost of reading a fast pair", "G38": "Boost and accuracy"})
+    short.update({"G42": "Clock shifts and slow radiation", "F19": "A second tuned mode"})
     short.update({"G39": "Two interval lengths", "G40": "Finite boundary balls"})
     o = [NOTE.format("papers, results, claims and directions") .replace(".toml", "") + "# How it all fits together\n", "It began with one question in 2024 and split into two lines of work: the dark universe, and what gravity's mathematics can prove.\n", "## Papers\n",
          "Solid arrows mean *led to*. Dotted arrows mean *corrected by*.\n", "```mermaid", "flowchart TD"]

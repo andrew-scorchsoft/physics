@@ -1005,3 +1005,37 @@ How much planar spectral weight reproduces both a steady force and the frequency
 - **AI used:** OpenAI Codex
   - OpenAI Codex: literature, spectral matching, constructive proof, limitations, manuscript and independent internal checks. Andrew Ward suggested reversing the inference from force law to dimension.
 - **Checks so far:** Independent checks of the kernel normalisation, Herglotz converse, residual construction, singular cases, endpoints, Fano comparison and full manuscript. No specialist validation.
+
+<a id="f19"></a>
+## F19 · When a second mode follows the tuning knob
+
+🟢 Current · 2026-12-29 · [PDF](explorations/common-modes/tuning.pdf) · [Source and files](explorations/common-modes)
+
+How often can an unresolved spectrum imitate a slower clock when a second mode also responds to the control?
+
+**Verdict:** Exact tracking with substantial weight can occur at the matching slope. A bounded mean energy restores a fifth-root limit above that slope for fixed lower weight. The general law covers several fast modes.
+
+- **Builds on:** [F17](PAPERS.md#f17)
+- **Results:** [R594](RESULTS.md#r594), [R595](RESULTS.md#r595), [R596](RESULTS.md#r596)
+- **What it leaves open:** What happens when the weight and slope approach their thresholds together with a measured energy ceiling (D250)?
+- **Questions it raised:** [D250](DIRECTIONS.md#d250)
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: literature searches, independent spectral derivations, examples, protocol, computations, paper and internal proof reviews. Andrew Ward asked for the calibrated test.
+- **Checks so far:** Independent derivations of the scan and fifth-root laws. Separate final read of the determinant, interpolation and construction. High-precision replays and separate threshold calculation. No specialist review.
+
+<a id="g42"></a>
+## G42 · How close must the reference clock be?
+
+🟢 Current · 2026-12-29 · [PDF](explorations/common-modes/surface.pdf) · [Source and files](explorations/common-modes)
+
+Can a bound on a static clock shift limit the energy the same source puts into slow scalar waves?
+
+**Verdict:** For a uniform ball a surface clock gives linear control under a source budget. At fixed positive separation even a fixed smooth motion defeats any power uniform in mass. A coupling cap gives sharp worst-case rates across internal disturbances.
+
+- **Builds on:** [G41](PAPERS.md#g41)
+- **Results:** [R597](RESULTS.md#r597), [R598](RESULTS.md#r598), [R599](RESULTS.md#r599)
+- **What it leaves open:** Can an isolated material system achieve these rates, pay for its radiation and retain a gravitationally bound population (D249)?
+- **Questions it raised:** [D249](DIRECTIONS.md#d249)
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: common-field model, source calculations, literature comparisons, independent derivations and criticisms, computation, manuscript and internal review. Andrew Ward supplied the common-interaction question.
+- **Checks so far:** Rechecked the stress example, energy normalisation and translation term. Independent derivation of the aperture criterion and rates. Final reader checked the proofs. No specialist validation or measured halo.

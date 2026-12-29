@@ -242,9 +242,9 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D224 · Can realistic calibration certify how fast records hide a fringe?](DIRECTIONS.md#d224) 🌱 Ours | Not linked to one yet |
 | [D225 · Does one-bit recovery survive a deadline for processing the evidence?](DIRECTIONS.md#d225) 🌱 Ours | Not linked to one yet |
 | [D226 · Can four return labels attain an exact intermediate archive trade-off?](DIRECTIONS.md#d226) 🌱 Ours | Not linked to one yet |
-| [D246 · How much control of a second mode defeats the clock test?](DIRECTIONS.md#d246) 🌱 Ours | Not linked to one yet |
-| [D247 · What can a finite pulse reveal about a hidden spatial direction?](DIRECTIONS.md#d247) 🌱 Ours | Not linked to one yet |
-| [D248 · Can resolved velocity data certify a smooth outer force measurement?](DIRECTIONS.md#d248) 🌱 Ours | Not linked to one yet |
+| [D249 · Can an isolated source populate slow bound modes at the allowed rate?](DIRECTIONS.md#d249) 🌱 Ours | Not linked to one yet |
+| [D250 · What is the scan length near both spectral thresholds with bounded energy?](DIRECTIONS.md#d250) 🌱 Ours | Not linked to one yet |
+| [D251 · Can one short unsigned aperture test exclude the planar rival?](DIRECTIONS.md#d251) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

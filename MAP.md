@@ -60,6 +60,7 @@ flowchart TD
     G39["G39<br/>Two interval lengths"]
     G40["G40<br/>Finite boundary balls"]
     G41["G41<br/>Exterior forces from extended sources"]
+    G42["G42<br/>Clock shifts and slow radiation"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -79,6 +80,7 @@ flowchart TD
     F12["F12<br/>One bit after many path records"]
     F17["F17<br/>A tunable clock and hidden modes"]
     F18["F18<br/>Planar spectral weight"]
+    F19["F19<br/>A second tuned mode"]
   end
   ORIGINAL["2024 experiment"]
   ORIGINAL --> DS09
@@ -148,6 +150,8 @@ flowchart TD
   F08 --> F13
   F14 --> F15
   F08 --> F12
+  F17 --> F19
+  G41 --> G42
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed
@@ -459,6 +463,11 @@ Red outline: failed. Dashed outline: superseded.
 | [R586](RESULTS.md#r586) For fixed 0<a<1 and 0<w<1 the greatest length of the scan retaining weight w within ε of ax is of order ε^(1/3) if w≤a and ε if w>a. | None | [D246](DIRECTIONS.md#d246) |
 | [R590](RESULTS.md#r590) Smooth separated radial averages of the corrected outer force admit a sharp one-sided allowance GM W_L max(k′/R) for arbitrary extra mass at most M under the stated spectral calibration. Abrupt bins can diverge. | None | [D248](DIRECTIONS.md#d248) |
 | [R591](RESULTS.md#r591) In the doubled scalar normalisation, matching finitely many exact static wave numbers and an almost-everywhere band with reflection tolerance ρ costs total planar weight Σq plus bandwidth times log(1/ρ)/π. A finite semidefinite optimisation handles static error bars. | None | [D247](DIRECTIONS.md#d247) |
+| [R596](RESULTS.md#r596) For d controlled slopes strictly above a, all others separated below, fixed 0<w<a and mean energy bound B on the other fast modes, the optimal passing length has order min(1,(B^(d−1) ε)^(1/(2d+1))) with sufficiently many untuned modes and sufficiently large B. | None | [D250](DIRECTIONS.md#d250) |
+| [R598](RESULTS.md#r598) At any fixed positive probe gap, no positive power of the static residual controls slow radiation uniformly in mass even for one fixed nonzero smooth compact disturbance. With bounded total squared coupling and internal variation, the worst energy fraction at error δ has order 1/log²(1/δ). | None | [D249](DIRECTIONS.md#d249) |
+| [R599](RESULTS.md#r599) For the bounded densities and internal sources of G42, a nonnegative probe gives uniform linear control precisely when its mean nearby source mass F(r) has positive liminf of F(r)/r³ at zero. With capped couplings the sharp error powers for adjacent boxes and tangent balls with volume probes are 2/3 and 1/2. | None | [D249](DIRECTIONS.md#d249) |
+| [R601](RESULTS.md#r601) For the finite disk pulse and steady gate with errors and delay at most 0.01, either reading alone permits weight below one. The same positive planar spectrum needs about 1.030825 for both, attained by one mass. | None | [D251](DIRECTIONS.md#d251) |
+| [R605](RESULTS.md#r605) For two fast controls, fixed w<a and positive slope gap κ=η−a, the sharp fifth-root cost involves B ε/κ with a whole-spectrum ceiling and B ε/κ² when only the second mean is bounded. The lengths saturate at order one. | None | [D250](DIRECTIONS.md#d250) |
 
 ## The thread running through it
 

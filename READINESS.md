@@ -16,7 +16,7 @@ This shows what we've recorded for each paper, and what it still needs before it
 | Stage | Papers |
 | --- | --- |
 | 🟢 A person has checked it | 0 |
-| 🔵 AI checks done | 21 |
+| 🔵 AI checks done | 23 |
 | 🟠 AI checks incomplete | 38 |
 | ⚫ Not for sharing | 6 |
 
@@ -45,6 +45,8 @@ This shows what we've recorded for each paper, and what it still needs before it
 | **[F17](PAPERS.md#f17)** How often can a coupled oscillator imitate a slower clock? | 🔵 AI checks done | ✅ Full | ✅ All 5 | ✅ Final text | No | No |
 | **[G41](PAPERS.md#g41)** Can a spectrum of attractive forces imitate a galactic halo? | 🔵 AI checks done | ✅ Full | ✅ All 2 | ✅ Final text | No | No |
 | **[F18](PAPERS.md#f18)** Can a plane imitate an extra spatial dimension? | 🔵 AI checks done | ✅ Full | ✅ All 1 | ✅ Final text | No | No |
+| **[F19](PAPERS.md#f19)** When a second mode follows the tuning knob | 🔵 AI checks done | ✅ Full | ✅ All 3 | ✅ Final text | No | No |
+| **[G42](PAPERS.md#g42)** How close must the reference clock be? | 🔵 AI checks done | ✅ Full | ✅ All 3 | ✅ Final text | No | No |
 | **[DS12](PAPERS.md#ds12)** Can entanglement link dark matter and dark energy? (v12) | 🟠 AI checks incomplete | ⚪ None recorded | 🟠 0 of 2 | ⚪ Not recorded | No | No |
 | **[G01](PAPERS.md#g01)** Can entanglement recover gravity? | 🟠 AI checks incomplete | ⚪ None recorded | 🟠 0 of 1 | ⚪ Not recorded | No | No |
 | **[G02](PAPERS.md#g02)** The energy of a quantum signal and a gravitational wave | 🟠 AI checks incomplete | ⚪ None recorded | 🟠 0 of 1 | ⚪ Not recorded | No | No |
@@ -90,7 +92,7 @@ Each paper listed here has its own public entry. A working paper is out for anyo
 
 - **G10, working paper, version 0.1**, 2026-12-28, [10.5281/zenodo.25712953](https://doi.org/10.5281/zenodo.25712953). Its AI checks are done and Andrew said yes to it. It isn't more than a working paper because no person has checked the proof. It isn't under review at a journal.
 
-Every other paper has no entry of its own. Checked, but Andrew hasn't said yes to them yet: G33, F05, F06, G34, G35, G38, G39, G40, F07, F08, F09, F10, F11, F13, F14, F15, F12, F17, G41, F18. The rest are missing a check, listed below, or aren't for sharing. A copy of the whole repo as it stood on 28 December 2026 is also [on Zenodo](https://doi.org/10.5281/zenodo.25709345).
+Every other paper has no entry of its own. Checked, but Andrew hasn't said yes to them yet: G33, F05, F06, G34, G35, G38, G39, G40, F07, F08, F09, F10, F11, F13, F14, F15, F12, F17, G41, F18, F19, G42. The rest are missing a check, listed below, or aren't for sharing. A copy of the whole repo as it stood on 28 December 2026 is also [on Zenodo](https://doi.org/10.5281/zenodo.25709345).
 
 ## What each one still needs
 

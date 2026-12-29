@@ -4061,3 +4061,53 @@ searched = "29 December 2026. Reduced electrodynamics, defect fields, passive ma
 paper = "F18"
 paper_note = "An application of known theory. It does not count hidden dimensions."
 notes = "explorations/clock-mode-transfer/PLANE.md"
+
+[[find]]
+id = "N272"
+title = "How many settings can imitate a slower clock with several tuned modes?"
+size = "useful"
+results = ["R594","R595","R596","R605"]
+use = "Researchers comparing a measured spectral scan with a fixed coupled device, including unresolved lines and continuous baths."
+closest = "Indefinite-pencil theory gives local contact of order 2d+1. Finite-rank spectral averaging and singular pencil theory cover related fixed-set and exact questions."
+ours = "We found no earlier example of these uniform passing lengths with fixed probe and first moment, the matching energy cost for d fast slopes or the two distinct slope-gap laws under mean and global ceilings."
+search = "full"
+searched = "29 December 2026. Spectral averaging, structured pencils, indefinite spaces, moment bounds, critical eigencurves and singularity distance. Initial and final web, arXiv and indexed GitHub and Zenodo searches. See CLOCK-SEARCH and CEILING-SEARCH."
+paper = "F19"
+paper_note = "Conditional laboratory test. The known local chain length is credited separately."
+notes = "explorations/common-modes/CEILING-SEARCH.md"
+
+[[find]]
+id = "N273"
+title = "When does a static clock comparison limit the production of slow scalar waves?"
+size = "useful"
+results = ["R597","R598","R599"]
+use = "Researchers comparing fifth-force and clock constraints with source production of massive fields. The probe size, standoff and source history determine what can be inferred."
+closest = "Static Yukawa form factors and contact powers, classical radiation, compact switching, conserved stress improvements, source and ambient clock signals and positive two-budget optimisation have established precedents."
+ours = "We found no earlier example of the common surface inequality, the fixed-history failure at positive separation and the sharp general aperture criterion with matching prescribed stresses in this model."
+search = "full"
+searched = "29 December 2026. Scalar clocks, available energy, stellar capture, moving sources, Fourier tails, extended-body forces, inverse problems and arbitrary apertures. Web and arXiv, including indexed GitHub and Zenodo. See JOINT-SEARCH and GAP-SEARCH."
+paper = "G42"
+paper_note = "The central result concerns leading-order free energy. A material realisation and a retained population remain open."
+notes = "explorations/common-modes/GAP-SEARCH.md"
+
+[[skip]]
+result = "R600"
+why = "A conditional corollary combining the independent-boson line formula with the comparison in G42. Separate priority is uncertain."
+
+[[find]]
+id = "N274"
+title = "A finite disk pulse and steady mask with a sharp common cost"
+size = "small"
+results = ["R601"]
+use = "Designers of finite probes for distinguishing a bulk scalar response from a lower-dimensional positive spectrum with calibrated weight."
+closest = "Positive quadrature, moment duality, bounds on smeared spectra and F18 already give the general framework."
+ours = "We found no earlier example of this pair of finite gates, its common optimal atom and the analytic all-mass certificate with timing uncertainty."
+search = "full"
+searched = "29 December 2026. Positive cubature, retarded fields, passive response, finite masks and noisy dual spectral filters, including arXiv and indexed GitHub and Zenodo. See PLANE-SEARCH."
+paper = "no"
+paper_note = "Keep the design with F18 until a shorter and easier mask is available."
+notes = "explorations/common-modes/APERTURE.md"
+
+[[skip]]
+result = "R602"
+why = "The propagation of deterministic errors is a method for testing G41. The prospective test has no outcome yet."
