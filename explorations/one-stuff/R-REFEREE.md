@@ -4,6 +4,8 @@ D263 · 29 December 2026 · Claude Code agent, fresh hostile referee. No special
 
 **Answer.** The inequality survives, and I recomputed $K$ independently. Its *use* of the Double Pulsar needs an unlisted assumption: that Einstein's periastron advance holds to about $5\times10^{-5}$. More important, one natural sub-class obeys $\alpha_2\ge\langle c^2/u^2\rangle$. There $\bar u>4$ becomes roughly $u>25{,}000$. That is the better result, but it is mine and unrefereed.
 
+> **Note by the lead.** A [blind solver](S-BLIND.md) has since proved the $\alpha_2$ bound for stress coupled only through its trace, and shown that it is tight. It fails, with one tuning, for longitudinal stress, a non-symmetric momentum field or an extra vector. The premises also clash at long range: a symmetric gauge field with positive local energy can't have the stiffness assumed. So this limits a narrow class.
+
 Scripts: [`r_ref_calc.py`](r_ref_calc.py) (written before I read R-FLOOR's scripts), [`r_ref_alpha2.py`](r_ref_alpha2.py) (reuses R-FLOOR's medium).
 
 ## Verdicts

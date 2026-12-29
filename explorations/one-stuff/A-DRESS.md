@@ -2,6 +2,14 @@
 
 D260 · 29 December 2026 · Claude Code agent, constructor (route A). No specialist has checked this.
 
+> **Correction by the lead, after a [referee's report](N-REFEREE.md).** The no-go stands with narrower wording. The text below is kept as first written.
+>
+> - **Safe wording:** *within these assumptions, finite-range lattice gravity with Einstein's fields alone closes exactly at order $\kappa^2$ only if matter's own charges generate exact boosts. Finitely many bands of free particles with bounded energy can't.*
+> - **It doesn't exclude gravity that emerges only at long wavelength**, which is what most lattice models aim for.
+> - Way out 2 ($1/r$ tails) is **FALSE**. The miss then never falls with distance.
+> - Lemma 1 also assumes no field–matter mixing that is linear in matter at order $\kappa$. That is a real gap. Theorem 2 needs a self-adjoint boost and stable one-particle states. Theorem 4 excludes strictly local charges only.
+> - The mathematics of Theorem 2 is **KNOWN**, and its use here is implied by earlier work: [Thacker](https://arxiv.org/abs/hep-lat/9809141), [Dittrich](https://arxiv.org/abs/1201.3840) and [Marolf](https://arxiv.org/abs/1409.2509).
+
 **Answer.** It depends on which slow stretches the field's own part of the rules ignores.
 
 - **Einstein's fields alone: no.** Energy and momentum on a lattice can't close as gravity needs. Exponentially small tails don't help. One extra vector in the mass rule doesn't help either.
