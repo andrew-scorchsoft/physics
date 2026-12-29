@@ -3855,7 +3855,7 @@ verdict = "The test needs calibrated centre offsets, mass tails and surface brig
 [[direction]]
 id = "D249"
 title = "Can an isolated source populate slow bound modes at the allowed rate?"
-status = "idea"
+status = "active"
 question = "For a finite elastic body with a universal scalar coupling, how much energy can remain gravitationally bound after an internal excitation with measured frequency content and total mechanical energy?"
 why = "The prescribed stresses of G42 bound energy in transit. A bound on a lasting component would directly test source production of missing mass."
 first = "Include the actuator in a spherical linear elastic model. Project the conserved trace onto the bound and continuum scalar eigenmodes of a weak static potential, then enforce energy loss and recoil."
