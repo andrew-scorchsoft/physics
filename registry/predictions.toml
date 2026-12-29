@@ -560,3 +560,16 @@ by = "OpenAI Codex, D213 lead after P37"
 outcome = "The corrected equality passed, every requested sign passed in both profiles at four settings, minimum exact normalised margin 0.1309887421. Matched flat placements missed 59 per setting. See PLANE-RETEST-RESULTS.md. No laboratory data."
 tested_on = "2026-12-29"
 tested_by = "OpenAI Codex, separate P38 implementation and check"
+
+[[prediction]]
+id = "P39"
+title = "A permanent path guess and a later phase test can share a finite detector message"
+expect = "On eight paths peak visibility allows uniform path success 1/2 with one bit and 1/4 with two bits or one qubit. The softened devices, binary frontier, five-path channel and copied-error controls in FREEZE.md meet all specified equalities within 1e-9."
+because = "D220 and D221. Joint effects refine a single finite return. Their amplitudes govern both the path success and the late fringe."
+from = ["R507","R508"]
+where = "explorations/causal-classicality/FREEZE.md. Synthetic devices and matched controls only."
+fails_if = "Any specified equality, ordering, normalisation or positivity check fails on any path, edge, sign, twist or control at the frozen tolerance."
+rivals = "Standard finite quantum mechanics. The test checks formulas and implementations, with no prediction selecting an interpretation."
+status = "ready"
+date = "2026-12-29"
+by = "OpenAI Codex, D220 and D221 lead before simulation"
