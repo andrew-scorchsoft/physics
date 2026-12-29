@@ -503,6 +503,12 @@ None of this says whether a result matters, or whether specialists already know 
 | [R482](#r482) | In flat spacetime of any dimension from three up, matter whose stress has no trace changes a round ball's edge area, at first order, by exactly what its energy calls for when the spacetime volume is held fixed. With a trace, the extra term has the same coefficient in every dimension. | ✅ Proved | ✍️ Worked out again | [G37](PAPERS.md#g37) |
 | [R483](#r483) | In flat four-dimensional spacetime, the average of Gravity 13's quiet massive rule contains a faint extra massless wave. For a field kicked everywhere at once, the error reaches 15% of the signal after 100 units of 1/mass at mass times spacing 0.3, and it keeps growing. Scaling one term by one number cuts that to 0.07%. | 🔢 Numerical |  | [G13](PAPERS.md#g13) |
 | [R484](#r484) | The rule of R469 isn't quiet for a mass that keeps going up and down in time. In two dimensions, with the mass squared switching between 1 and 2 every 6 units of time at one point per unit volume, its mean square reaches several thousand by time 48, where the true wave is about 0.05. | 🔢 Numerical |  | [G13](PAPERS.md#g13) |
+| [R485](#r485) | A reversible two-archive copier with arbitrary hidden phases on one archive can have any simple graph of full quantum influence between blocks. Without calibrated writes to that archive every allowed transcript agrees, even with coherent source controls. With trusted bit resets, the remaining ambiguity is exactly a phase on the unresettable bits times individual phases. All but one address suffice and are needed in the worst case. | ✅ Proved | ✍️ Worked out again | [notes](explorations/records-select-locality/ECHO.md) |
+| [R486](#r486) | In the same phase family, the best distinction with one trusted reset and arbitrary calls equals the half diamond distance of the transformed reset from the nearest operation confined to the addressed bit. Two calls and at most three coherent words attain it. | ✅ Proved | 👀 Read only | [notes](explorations/records-select-locality/RESET.md) |
+| [R487](#r487) | For any fixed degree r ≥ 3, one time-independent two-body Hamiltonian admits subsystem descriptions indexed by simple r-regular graphs on the sources. All give the same independently writable and readable copies, time and strength budgets. Their full one-step influence graphs recover the indexing graphs, so non-isomorphic choices remain different under every dynamical symmetry. | ✅ Proved | 👀 Read only | [notes](explorations/records-select-locality/BLIND.md) |
+| [R488](#r488) | In the packet model a constant-degree expander sustains independent bits linear in working memory with a logarithmic hold and arbitrary predetermined permutation comparisons in logarithmic time, even at sufficiently small fixed stochastic fault rate. A fixed-dimensional grid of the same equipped sites needs at least order its side length for some requests. | ✅ Proved | 👀 Read only | [notes](explorations/records-select-locality/NETWORK.md) |
+| [R489](#r489) | Independent enduring records by themselves select a unique quantum neighbourhood, polynomial spatial growth and a time orientation. | ❌ False |  | [notes](explorations/records-select-locality/TIME.md) |
+| [R505](#r505) | For two qubit descriptions sharing the same complete labelled bit readings, suppose every transverse X except at one site is within operator norm η of acting on its site alone in the other description. If one description has a static two-body Hamiltonian with sum of incident norms at most J per site, their normalised commutator influences involving the uncalibrated site differ by at most 16η exp(4J|t|), with no degree or size factor. | ✅ Proved | ✍️ Worked out again | [notes](explorations/records-select-locality/STABILITY.md) |
 
 ## Details
 
@@ -5090,7 +5096,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Different histories differ in an entry of the same cell, so they stay orthogonal and only later changes to old entries can interfere.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** It covers questions put to the records and compares with the watched process. The schedule condition is needed: see R449. Its present wording came from the last reader and only the lead has checked it since.
-- **Used in:** [D199](DIRECTIONS.md#d199)
+- **Used in:** [D199](DIRECTIONS.md#d199), [D211](DIRECTIONS.md#d211)
 - **Source:** [notes](explorations/persistent-histories/THEOREM.md)
 
 <a id="r449"></a>
@@ -5099,6 +5105,7 @@ None of this says whether a result matters, or whether specialists already know 
 **If no written entry is ever seen to change, the unread and the watched histories agree, whatever decides when the entries are written.**
 
 - **Why:** Let a superposed qubit decide whether the entry is written now or one step later. No entry changes and the end record is always the same, but looking in between gives distance 1/2. It survived one repair, where the note that nothing was written went into a shared cell. It survived a second, where each step only noted that it was done. Each such step needs its own cell saying exactly which cells it wrote.
+- **Used in:** [D211](DIRECTIONS.md#d211)
 - **Source:** [notes](explorations/persistent-histories/THEOREM.md)
 
 <a id="r450"></a>
@@ -5109,7 +5116,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Outcomes are orthogonal, so replacing one write by an ideal one lowers the overlap of the two runs by second order in the error, and these losses add. Theorem 3 handles later disturbance. The lead had a weaker linear form. Its referee found and proved this one, and the lead checked the proof and ran separate code.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Needs a separate fragment for each event and knowledge of when it was written. The linear form follows from Strasberg's (39) once fragments are separate. The method follows adaptive channel discrimination.
-- **Used in:** [D199](DIRECTIONS.md#d199)
+- **Used in:** [D199](DIRECTIONS.md#d199), [D211](DIRECTIONS.md#d211)
 - **Source:** [notes](explorations/persistent-histories/THEOREM.md)
 
 <a id="r451"></a>
@@ -5448,3 +5455,64 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** One pair of masses and one period. At four times the density it still grows, but more slowly.
 - **Used in:** [D208](DIRECTIONS.md#d208)
 - **Source:** [G13](PAPERS.md#g13)
+
+<a id="r485"></a>
+### R485 · ✅ Proved
+
+**A reversible two-archive copier with arbitrary hidden phases on one archive can have any simple graph of full quantum influence between blocks. Without calibrated writes to that archive every allowed transcript agrees, even with coherent source controls. With trusted bit resets, the remaining ambiguity is exactly a phase on the unresettable bits times individual phases. All but one address suffice and are needed in the worst case.**
+
+- **Why:** Conjugations cancel through an adaptive experiment. Reset one bit between two calls and the phase around a square becomes readable. The maximum absolute square angle α gives full replacement contrast sin(min(α,π/2)) and blank-input contrast sin(α/2).
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** This compares full candidate matrix algebras or distinct channels in fixed ports. No common experiment can distinguish two descriptions of one device. A reset needs calibration on coherent spectators.
+- **Used in:** [D218](DIRECTIONS.md#d218)
+- **Source:** [notes](explorations/records-select-locality/ECHO.md)
+
+<a id="r486"></a>
+### R486 · ✅ Proved
+
+**In the same phase family, the best distinction with one trusted reset and arbitrary calls equals the half diamond distance of the transformed reset from the nearest operation confined to the addressed bit. Two calls and at most three coherent words attain it.**
+
+- **Why:** All device differences move to one reset. On its occupied branch the spectator phase reduces to unitary discrimination. The returned sources attain the extremal convex average.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Two specified alternatives, a coherent source controller and a joint decision on the sources. Finding the best words from unrestricted tables may require exponential work.
+- **Used in:** [D218](DIRECTIONS.md#d218)
+- **Source:** [notes](explorations/records-select-locality/RESET.md)
+
+<a id="r487"></a>
+### R487 · ✅ Proved
+
+**For any fixed degree r ≥ 3, one time-independent two-body Hamiltonian admits subsystem descriptions indexed by simple r-regular graphs on the sources. All give the same independently writable and readable copies, time and strength budgets. Their full one-step influence graphs recover the indexing graphs, so non-isomorphic choices remain different under every dynamical symmetry.**
+
+- **Why:** Pair the written targets along each edge with a controlled phase. In that chart the Hamiltonian subdivides each edge twice. At the copying time each target has exactly the two endpoint sources as neighbours. A separate operator argument controls disagreement given approximate transverse calibrations.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The pointer labels and source controls are fixed. Continuous retention after writing needs a hold window with the drive off. This structured example says nothing about generic spectra.
+- **Source:** [notes](explorations/records-select-locality/BLIND.md)
+
+<a id="r488"></a>
+### R488 · ✅ Proved
+
+**In the packet model a constant-degree expander sustains independent bits linear in working memory with a logarithmic hold and arbitrary predetermined permutation comparisons in logarithmic time, even at sufficiently small fixed stochastic fault rate. A fixed-dimensional grid of the same equipped sites needs at least order its side length for some requests.**
+
+- **Why:** Use permutation routing, a parallel expander decoder and a uniform fault bound. Across a grid bisection even entanglement-assisted communication has a finite bit budget.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Trusted clocks, control programme, supplied coded settings, readout and heat disposal. The request rewards connectivity. This does not select a graph dynamically.
+- **Source:** [notes](explorations/records-select-locality/NETWORK.md)
+
+<a id="r489"></a>
+### R489 · ❌ False
+
+**Independent enduring records by themselves select a unique quantum neighbourhood, polynomial spatial growth and a time orientation.**
+
+- **Why:** R485 and R487 allow inequivalent neighbourhoods. R488 supplies a fast-growing alternative. Reversing the blank preparation and tick convention preserves preparation-relative copying data. An asymmetric feedback rule can supply direction separately.
+- **Source:** [notes](explorations/records-select-locality/TIME.md)
+
+<a id="r505"></a>
+### R505 · ✅ Proved
+
+**For two qubit descriptions sharing the same complete labelled bit readings, suppose every transverse X except at one site is within operator norm η of acting on its site alone in the other description. If one description has a static two-body Hamiltonian with sum of incident norms at most J per site, their normalised commutator influences involving the uncalibrated site differ by at most 16η exp(4J|t|), with no degree or size factor.**
+
+- **Why:** Bound two successive commutators with the missing phase by propagating through overlapping interactions. A symmetric weighted shift cancels the first difference and its two leakage errors enter as a product. There is a separate bound for a known propagation region.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Units with reduced Planck constant one. Requires uniform calibration on coherent spectator states. Bit tests alone cannot supply this. The estimate is useful only when the bound is below one.
+- **Used in:** [D218](DIRECTIONS.md#d218)
+- **Source:** [notes](explorations/records-select-locality/STABILITY.md)

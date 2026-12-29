@@ -3604,3 +3604,35 @@ why = "A flaw in one of our own rules, with a fix. It matters only to people who
 [[skip]]
 result = "R484"
 why = "A limit on our own rule in N238. The paper states it next to the rule."
+
+[[find]]
+id = "N245"
+title = "One working recorder can have many quantum neighbourhoods"
+size = "useful"
+results = ["R485", "R486", "R487"]
+use = "Anyone inferring locality from public records can separate what the bit tests show from what depends on trusted controls. One reset on a coherent trial can uncover a link invisible to every ordinary record test."
+closest = "Cotler, Penington and Ranard 1702.06142 have two-local duals. Riedel 1608.05377 supplies spatial sites. Milz et al. 1610.02152 restrict process reconstruction to available operations. Hirche 2023 studies discrimination through a recoverable side channel."
+ours = "We found no earlier example combining one Hamiltonian, independent sources, fixed readers and matched two-body descriptions for every regular graph of a fixed degree. In a related phase model we classify all indistinguishable devices under partial reset access and attain the exact one-reset advantage with two writes."
+search = "full"
+searched = "29 December 2026. START, PRIOR, NETWORK-PRIOR and PRIOR-FINAL in explorations/records-select-locality. Primary texts, follow-ups and indexed code and deposits, with recent indexing gaps and some abstracts only."
+paper = "no"
+paper_note = "The construction is structured and the discrimination uses known methods. First try to certify the reset against coherent disturbances without presupposing the graph."
+notes = "explorations/records-select-locality/ECHO.md"
+
+[[find]]
+id = "N244"
+title = "Influence can be stable even when one site lacks a phase reference"
+size = "small"
+results = ["R505"]
+use = "People measuring quantum influence by the largest commutator can put an absolute error bar on a comparison between subsystem choices, even with arbitrarily many weak couplings."
+closest = "Ormrod et al. 2605.07090 §9 propose a commutator measure. Rouzé and Stilck França 2107.03333 control Lipschitz growth with fixed factors. Ozawa 1211.2712 and Gerhold and Shalit 2406.05864 compress shifts."
+ours = "We found no earlier example of this linear comparison with one uncontrolled phase reference. A propagated second commutator bounds the error of the symmetric average. The other two compression errors enter as a product, so the estimate needs no count of sites."
+search = "full"
+searched = "29 December 2026. PRIOR, PRIOR-FINAL and DENSE-PRIOR in explorations/records-select-locality include the follow-up on the precise bound, recent literature, indexed code and deposits. Some texts required mirrors."
+paper = "maybe"
+paper_note = "First test whether the uniform calibration hypothesis can be obtained operationally or the time dependence shown sharp. A specialist has not checked this proof."
+notes = "explorations/records-select-locality/STABILITY.md"
+
+[[skip]]
+result = "R488"
+why = "The comparison combines known permutation routing, expander decoding and a communication cut. It rules out a proposed inference under an explicit resource model. We claim no improvement in any of those methods."
