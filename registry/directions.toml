@@ -2793,7 +2793,7 @@ verdict = "PROVED for the two-setting existence and the noise obstruction in thi
 [[direction]]
 id = "D177"
 title = "Can two overlapping wave measurements give a usable advantage?"
-status = "next"
+status = "done"
 question = "For the weak G21 pair at unit density, can an appreciable overlap give a certified two-threshold advantage over fresh samples for a stated finite budget, read noise and position tolerance?"
 why = "Two settings suffice in the weak limit, but the proven geometry samples the flat edges of four windows. A simulator needs a usable margin before changing its sampling plan."
 first = "Move the two mirrored poses inwards. Condition on the endpoints and integrate the common insertion and private score in BOUND167 together. Look for threshold pairs with a signed margin, then freeze the design and check it on independent draws against a fresh-sample bound."
@@ -2801,8 +2801,10 @@ kill = "Reject covariance at a single field, thresholds chosen on the evaluation
 from = ["R375", "R402", "R403"]
 spark = "At read noise of 10⁻¹² the two almost touching settings have a gain below 10⁻⁹⁸⁰ per pair despite their optimal weak-signal exponent."
 closest = "Crossed beams localise turbulence and Poisson interpolation controls shared points, but neither calibrates two thresholds for the signed count inverse."
-searched = "28 December 2026. See explorations/detector-threshold/FINAL167.md. No certified practical two-setting contrast found."
-notes = "explorations/detector-threshold/NOISE167.md"
+searched = "28 December 2026. See explorations/detector-threshold/PRIOR177.md and FINAL177.md."
+notes = "explorations/detector-threshold/REACH177.md"
+outcome = "R418 and R419. At amplitude up to 0.001, even giving away all accessible point coordinates rules out both targets across the stated placements. The four-window estimate separately bounds the change from sharing for mirror poses."
+verdict = "PROVED exclusion at the two preset budgets. Smaller gains remain open."
 
 [[direction]]
 id = "D180"
@@ -2831,3 +2833,17 @@ spark = "The weak-field powers match but the coefficients do not. An unfiltered 
 closest = "See kinetic/SEARCH.md and kinetic/PERTURBED.md. The comparison and tomography kernel alone give no optimum for a positive distribution."
 searched = "28 December 2026. Aperture-limited inversion, velocity dispersion, kinetic positivity and mass extremisers. No matching certified optimum found."
 notes = "explorations/galactic-inference/kinetic/BOUNDS.md"
+
+[[direction]]
+id = "D183"
+title = "Can a stronger pulse make sharing worthwhile before fresh sampling catches up?"
+status = "next"
+question = "At what admissible amplitude, if any, can two individually blind G21 settings gain five percentage points in equal-prior success over the best fresh rule at the same settings for a million pairs?"
+why = "A simulator needs a range in which a shared draw pays for itself. Increasing amplitude can also make independent readings good enough."
+first = "Keep the R375 pair at unit density. Recheck positivity on the proposed hulls. Compare a lower bound on joint threshold discrimination to a fresh upper bound from reversal symmetrisation at that amplitude. Require read noise 10⁻¹² and a 0.01 placement interval."
+kill = "Discard parameters where even accessible points fail the target or a fresh rule already exceeds 95%. Freeze thresholds before validation and reject a margin lost under the positioning error."
+from = ["R402", "R418", "R419"]
+spark = "At amplitude 0.001 even the enlarged experiment gains at most 0.47 percentage points at a million pairs. A tenfold increase may still leave too little information."
+closest = "D90 studies larger changes of other fields. The weak limit for the R375 pair does not compare the constants at finite amplitude."
+searched = "28 December 2026. See explorations/detector-threshold/FINAL177.md. No certified finite-amplitude interval found."
+notes = "explorations/detector-threshold/REACH177.md"

@@ -3212,3 +3212,17 @@ searched = "28 December 2026. See PRIOR167.md and FINAL167.md in explorations/de
 paper = "maybe"
 paper_note = "Consider with R375 and R377–378 in a future G21 revision. A useful margin at larger overlap would improve the case for a separate paper."
 notes = "explorations/detector-threshold/TWO167.md"
+
+[[find]]
+id = "N220"
+title = "Even perfect access to the sampled wave paths leaves a million pairs near chance"
+size = "useful"
+results = ["R418", "R419"]
+use = "Simulators can reject an expensive threshold search for these two weak profiles before choosing the overlap, read precision or decision rule."
+closest = "D90 already bounds information using reachable points. Poisson affinity, adaptive testing and common-point interpolation are known."
+ours = "We found no earlier example of the uniform seven-moment bound for these poses or the four-window bound on dependence at substantial overlap."
+search = "full"
+searched = "28 December 2026. See PRIOR177.md and FINAL177.md in explorations/detector-threshold. Some archives were inaccessible."
+paper = "maybe"
+paper_note = "Combine with R375 and the shared tests of R378 and R402 in a future G21 revision. The finite bound explains what their exponents mean for simulations."
+notes = "explorations/detector-threshold/REACH177.md"

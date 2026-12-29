@@ -170,6 +170,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N206](#n206) | Sharing a random spacetime changes the sample cost for some wave scans | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N216](#n216) | Smooth collisionless spheres can hide different mass profiles even with a radial stability margin | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N215](#n215) | Two readings recover the weak wave signal, with a severe cost at finite precision | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N220](#n220) | Even perfect access to the sampled wave paths leaves a million pairs near chance | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -3129,6 +3130,19 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Consider with R375 and R377–378 in a future G21 revision. A useful margin at larger overlap would improve the case for a separate paper.
 - **The full record:** [R402](RESULTS.md#r402), [R403](RESULTS.md#r403)
 - **Working notes:** [explorations/detector-threshold/TWO167.md](explorations/detector-threshold/TWO167.md)
+
+<a id="n220"></a>
+### N220 · Even perfect access to the sampled wave paths leaves a million pairs near chance
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Simulators can reject an expensive threshold search for these two weak profiles before choosing the overlap, read precision or decision rule.
+- **Closest earlier work:** D90 already bounds information using reachable points. Poisson affinity, adaptive testing and common-point interpolation are known.
+- **What we add:** We found no earlier example of the uniform seven-moment bound for these poses or the four-window bound on dependence at substantial overlap.
+- **What we searched:** 28 December 2026. See PRIOR177.md and FINAL177.md in explorations/detector-threshold. Some archives were inaccessible.
+- **Paper:** Combine with R375 and the shared tests of R378 and R402 in a future G21 revision. The finite bound explains what their exponents mean for simulations.
+- **The full record:** [R418](RESULTS.md#r418), [R419](RESULTS.md#r419)
+- **Working notes:** [explorations/detector-threshold/REACH177.md](explorations/detector-threshold/REACH177.md)
 
 ## What we left out, and why
 

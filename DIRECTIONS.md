@@ -17,7 +17,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D134 · Can a simulator afford a certified duration measurement?](#d134)
 - [D172 · Can a finite set of tilted scans separate both directions of energy flow?](#d172)
 - [D173 · How costly is the first departure from radial symmetry?](#d173)
-- [D177 · Can two overlapping wave measurements give a usable advantage?](#d177)
+- [D183 · Can a stronger pulse make sharing worthwhile before fresh sampling catches up?](#d183)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -127,9 +127,10 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D172 · Can a finite set of tilted scans separate both directions of energy flow?](#d172) | Next | In a finite causal diamond, with no known vacuum reference, can fixed spacelike separations and a finite set of boosts recover both independent reparametrisations up to projective freedom? What error survives finite sampling? |
 | Not yet | [D173 · How costly is the first departure from radial symmetry?](#d173) | Next | For a prescribed boundary Fourier band, a vacuum collar and controlled radial regularity, how does the minimax cost of recovering a time-slice Einstein projection grow with frequency at fixed bulk depth? |
 | Not yet | [D174 · When do interactions reveal a compact direction?](#d174) | Idea | How many low-mode couplings at finite precision separate a local interacting circle from a specified lower-dimensional species model with independently restricted couplings? |
-| Not yet | [D177 · Can two overlapping wave measurements give a usable advantage?](#d177) | Next | For the weak G21 pair at unit density, can an appreciable overlap give a certified two-threshold advantage over fresh samples for a stated finite budget, read noise and position tolerance? |
+| Not yet | [D177 · Can two overlapping wave measurements give a usable advantage?](#d177) | Done | For the weak G21 pair at unit density, can an appreciable overlap give a certified two-threshold advantage over fresh samples for a stated finite budget, read noise and position tolerance? |
 | Not yet | [D179 · How large is the leading mass ambiguity at a fixed aperture?](#d179) | Idea | Under explicit scaled derivative bounds and a radial energy margin, can we bracket the best weak-field coefficient for one target radius and aperture by certified positive examples and upper bounds? |
 | Not yet | [D180 · Does the ambiguity survive perturbations that change orbital planes?](#d180) | Idea | Can the weak collisionless pair remain bounded under the coupled quadrupole evolution, including changes of angular momentum, in a physical gauge and norm? |
+| Not yet | [D183 · Can a stronger pulse make sharing worthwhile before fresh sampling catches up?](#d183) | Next | At what admissible amplitude, if any, can two individually blind G21 settings gain five percentage points in equal-prior success over the best fresh rule at the same settings for a million pairs? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -1831,17 +1832,18 @@ How many low-mode couplings at finite precision separate a local interacting cir
 <a id="d177"></a>
 ### D177 · Can two overlapping wave measurements give a usable advantage?
 
-**Not scored yet · Next**
+**Not scored yet · Done**
 
 For the weak G21 pair at unit density, can an appreciable overlap give a certified two-threshold advantage over fresh samples for a stated finite budget, read noise and position tolerance?
 
 - **Why it matters:** Two settings suffice in the weak limit, but the proven geometry samples the flat edges of four windows. A simulator needs a usable margin before changing its sampling plan.
 - **First step:** Move the two mirrored poses inwards. Condition on the endpoints and integrate the common insertion and private score in BOUND167 together. Look for threshold pairs with a signed margin, then freeze the design and check it on independent draws against a fresh-sample bound.
 - **What would kill it:** Reject covariance at a single field, thresholds chosen on the evaluation draws or a nonzero derivative without a controlled finite-amplitude comparison. Check the total variation ceiling from NOISE167 before simulation.
+- **How it ended:** R418 and R419. At amplitude up to 0.001, even giving away all accessible point coordinates rules out both targets across the stated placements. The four-window estimate separately bounds the change from sharing for mirror poses.
 - **Grows from:** [R375](RESULTS.md#r375), [R402](RESULTS.md#r402), [R403](RESULTS.md#r403)
 - **What we saw:** At read noise of 10⁻¹² the two almost touching settings have a gain below 10⁻⁹⁸⁰ per pair despite their optimal weak-signal exponent.
-- **Closest published work:** Crossed beams localise turbulence and Poisson interpolation controls shared points, but neither calibrates two thresholds for the signed count inverse. Searched: 28 December 2026. See explorations/detector-threshold/FINAL167.md. No certified practical two-setting contrast found.
-- **Working notes:** [explorations/detector-threshold/NOISE167.md](explorations/detector-threshold/NOISE167.md)
+- **Closest published work:** Crossed beams localise turbulence and Poisson interpolation controls shared points, but neither calibrates two thresholds for the signed count inverse. Searched: 28 December 2026. See explorations/detector-threshold/PRIOR177.md and FINAL177.md.
+- **Working notes:** [explorations/detector-threshold/REACH177.md](explorations/detector-threshold/REACH177.md)
 
 <a id="d179"></a>
 ### D179 · How large is the leading mass ambiguity at a fixed aperture?
@@ -1872,6 +1874,21 @@ Can the weak collisionless pair remain bounded under the coupled quadrupole evol
 - **What we saw:** The radial energy cancellation uses angular momentum conservation. Changing the orbital plane takes the perturbation outside that proof.
 - **Closest published work:** See kinetic/PRIOR-STABILITY.md for the radial and nonlinear limits and the axisymmetric literature. Searched: 28 December 2026. Non-spherical perturbations, mode instability and nearby kinetic stability work. No applicable theorem found.
 - **Working notes:** [explorations/galactic-inference/kinetic/STABILITY.md](explorations/galactic-inference/kinetic/STABILITY.md)
+
+<a id="d183"></a>
+### D183 · Can a stronger pulse make sharing worthwhile before fresh sampling catches up?
+
+**Not scored yet · Next**
+
+At what admissible amplitude, if any, can two individually blind G21 settings gain five percentage points in equal-prior success over the best fresh rule at the same settings for a million pairs?
+
+- **Why it matters:** A simulator needs a range in which a shared draw pays for itself. Increasing amplitude can also make independent readings good enough.
+- **First step:** Keep the R375 pair at unit density. Recheck positivity on the proposed hulls. Compare a lower bound on joint threshold discrimination to a fresh upper bound from reversal symmetrisation at that amplitude. Require read noise 10⁻¹² and a 0.01 placement interval.
+- **What would kill it:** Discard parameters where even accessible points fail the target or a fresh rule already exceeds 95%. Freeze thresholds before validation and reject a margin lost under the positioning error.
+- **Grows from:** [R402](RESULTS.md#r402), [R418](RESULTS.md#r418), [R419](RESULTS.md#r419)
+- **What we saw:** At amplitude 0.001 even the enlarged experiment gains at most 0.47 percentage points at a million pairs. A tenfold increase may still leave too little information.
+- **Closest published work:** D90 studies larger changes of other fields. The weak limit for the R375 pair does not compare the constants at finite amplitude. Searched: 28 December 2026. See explorations/detector-threshold/FINAL177.md. No certified finite-amplitude interval found.
+- **Working notes:** [explorations/detector-threshold/REACH177.md](explorations/detector-threshold/REACH177.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

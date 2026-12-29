@@ -431,6 +431,8 @@ None of this says whether a result matters, or whether specialists already know 
 | [R410](#r410) | Two sampled kinetic inversions give fractional mass differences of 1.61×10⁻¹³ and 8.32×10⁻¹¹ relative to the zero-pressure value at optical radius 0.04, with positive sampled populations and energy slopes of the required sign. | 🔢 Numerical |  | [notes](explorations/galactic-inference/kinetic/TESTS.md) |
 | [R402](#r402) | For the two weak G21 duration profiles of R375 at unit density, two fixed individually reversal-blind scalar poses on one sample suffice for order a⁻² independent pairs as a tends to zero. One threshold per channel suffices at each fixed Gaussian read noise from zero to one. Fresh points per scalar at these poses require at least order a⁻⁴ readings. | ✅ Proved | 👀 Read only | [notes](explorations/detector-threshold/TWO167.md) |
 | [R403](#r403) | For the nearly touching poses of R402 with independent Gaussian read noise of standard deviation at least 10⁻¹² and 0 < a ≤ 0.001, the joint law at either profile is within 10⁻⁹⁸⁰ in total variation of the product of its marginals. | ✅ Proved | ✍️ Worked out again | [notes](explorations/detector-threshold/NOISE167.md) |
+| [R418](#r418) | For the R375 fields at unit density and amplitude at most 0.001, even all points accessible to two rigid poses per draw give equal-prior success below 50.47% at a million pairs and 64.49% at a billion. This allows any overlap and spatial rotation with midpoint time zero and midpoint radius at most 1.01 in the yz plane. | ✅ Proved | 👀 Read only | [notes](explorations/detector-threshold/REACH177.md) |
+| [R419](#r419) | For either R375 field with amplitude at most 0.001, the D167 mirror poses through overlap width 1.04 have exact joint law within 4.53 × 10⁻⁸ in total variation of their fresh product. Through width 0.50 the bound is 1.31 × 10⁻¹². | ✅ Proved | ✍️ Worked out again | [notes](explorations/detector-threshold/CAP177.md) |
 
 ## Details
 
@@ -4624,7 +4626,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** The two causal hulls overlap off-centre. A common insertion usually adds a two-edge chain to each reading. Controlling the direct counts, extra vertices and changes in the private regions gives a clipped covariance derivative above 10⁻⁵⁰⁰⁴ a along the profile interpolation. Separate reviews checked geometry and the signed estimate.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Known alternatives, amplitude and separation. The deterministic thresholds are existential. An explicit randomised test and the sample ceiling are impractical. No claim about general duration estimation, gravity or computational limits.
-- **Used in:** [D177](DIRECTIONS.md#d177)
+- **Used in:** [D177](DIRECTIONS.md#d177), [D183](DIRECTIONS.md#d183)
 - **Source:** [notes](explorations/detector-threshold/TWO167.md)
 
 <a id="r403"></a>
@@ -4637,3 +4639,25 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Only this geometry and read model. This bounds the gain from sharing. It does not bound all information about the two profiles, or exclude other pairs.
 - **Used in:** [D177](DIRECTIONS.md#d177)
 - **Source:** [notes](explorations/detector-threshold/NOISE167.md)
+
+<a id="r418"></a>
+### R418 · ✅ Proved
+
+**For the R375 fields at unit density and amplitude at most 0.001, even all points accessible to two rigid poses per draw give equal-prior success below 50.47% at a million pairs and 64.49% at a billion. This allows any overlap and spatial rotation with midpoint time zero and midpoint radius at most 1.01 in the yz plane.**
+
+- **Why:** Condition on the unchanged endpoints. Seven outward-rounded moments control the Poisson affinity of the union of sampled diamonds. An independent disk calculation excludes both targets with looser constants. A separate reader checked the proof and reproduced 49 spatial sums.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Fixed unit windows with one axis along propagation. Choose poses before each independent draw, possibly using earlier draws. The bounds do not estimate achievable success or rule out a smaller gain.
+- **Used in:** [D183](DIRECTIONS.md#d183)
+- **Source:** [notes](explorations/detector-threshold/REACH177.md)
+
+<a id="r419"></a>
+### R419 · ✅ Proved
+
+**For either R375 field with amplitude at most 0.001, the D167 mirror poses through overlap width 1.04 have exact joint law within 4.53 × 10⁻⁸ in total variation of their fresh product. Through width 0.50 the bound is 1.31 × 10⁻¹².**
+
+- **Why:** A common change requires causal contact with four disjoint windows. Integrate the product of four endpoint volume bounds over the strip. Independent resampling yields the same inequality. Integer sums check the constants.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** This controls dependence at one field. Only the stated mirrored placements with separation error are covered. The four independent endpoint regions need not exist at larger overlaps.
+- **Used in:** [D183](DIRECTIONS.md#d183)
+- **Source:** [notes](explorations/detector-threshold/CAP177.md)
