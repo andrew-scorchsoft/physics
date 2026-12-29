@@ -2,6 +2,12 @@
 
 D260 · 29 December 2026 · Claude Code agent, calculator (route A). No specialist has checked this.
 
+> **Correction by the lead, after a [referee's report](A3-REFEREE.md).** The $\kappa^3$ theorem in section 3 stands, and the referee extends it to interacting matter. Two points below are wrong or too strong.
+>
+> - "$1/r$ tails" as a way out is **FALSE**.
+> - Say that labels and energy *aren't excluded* as charges, not that they work.
+> - The dividing line is finitely many states per site, not "lattice". [Shao and Sopenko](https://arxiv.org/abs/2611.05329) have exact Poincaré symmetry on a lattice with infinitely many. Only exact closure is ruled out, not gravity that emerges at long wavelength.
+
 **Answer.** Four "photons" coupled to energy and momentum are teleparallel-type gravity.
 
 - **Continuum:** all four brackets close to every order, for any quadratic field energy.
