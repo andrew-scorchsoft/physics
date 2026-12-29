@@ -4485,6 +4485,58 @@ why = "Couple the fresh noise and simulate each gate with garbage beyond reach. 
 weak = "Designed circuits, matched upper budget, clean logic, clock and communications, noise at storage only. A particular waste socket and trustworthy access to it are extra physical inputs."
 
 [[result]]
+id = "R507"
+exploration = "explorations/record-access-and-interference/RETURN.md"
+status = "proved"
+checked = "again"
+claim = "For d orthogonally marked paths send one of M labels and a q-dimensional register before the reader chooses which two paths to interfere. For each fixed path the sum of squared recoverable visibilities against all paths, including itself, is at most Mq². Perfect recovery on any requested graph is possible exactly when every component has at most Mq² paths."
+why = "Each positive channel block has largest eigenvalue at most q. Equal states of the discarded environment propagate along edges of unit visibility. Orthogonal Bell labels and Fourier phases attain the threshold."
+weak = "One use, no shared entanglement, feedback or side channel. The experimenter retains the path register coherently, can control the readout and scores every outcome. A requested pair occupies only 2/d of the trials."
+
+[[result]]
+id = "R508"
+exploration = "explorations/record-access-and-interference/RING-EXTENSION.md"
+status = "proved"
+checked = "again"
+claim = "In R507 let the later question be any neighbour pair around a cycle of d paths. For K = Mq² ≤ d, split d as evenly as possible into K integers h. The mean and minimum visibilities are bounded by the sum of sin(πh/d) divided by d sin(π/d). Both bounds can be attained exactly when q divides d."
+why = "Optimising the readout gives a cyclic shift with unitary weights. Its real part gives shifted cosine lists, each repeated q times. Balanced loads on identical lists cannot all be centred when q fails to divide d. Grouping Fourier frequencies into q translates attains equality otherwise."
+weak = "This cycle lists possible questions. It has no spatial meaning. For q not dividing d and K below d the upper bound is strict and the exact optimum remains open."
+
+[[result]]
+id = "R509"
+exploration = "explorations/record-access-and-interference/RESET-BLIND.md"
+status = "proved"
+checked = "read"
+claim = "For a qubit reset perfect on basis words, test spectator pairs on a connected graph of diameter D. At complex fringe error δ the worst half diamond error scales as D√δ using two classical reset inputs and as D²δ with two extra coherent inputs, capped at one. For fixed tests, linear dependence on δ holds exactly when the anchored qubit expectation differences have full rank."
+why = "Waste isometries may rotate invisibly to first order. Probes spanning the Hermitian directions control that rotation. A kernel field gives an explicit attack on a deficient design. Four spanning trees give a minimal design when the probes can be chosen."
+weak = "Needs trusted independent spectator preparations and coherent measurements, repeated uses of the same channel and no returned waste. The number of words can be exponential. The improvement in precision need not save shots."
+
+[[result]]
+id = "R510"
+exploration = "explorations/record-access-and-interference/BASIS.md"
+status = "proved"
+checked = "read"
+claim = "With N spectator words, basis population error at most ε and real fringe defect at most α, cycling the probe phase gives the R509 graph estimates with an extra worst-case term of order √(N min(ε,α)), capped at one. The dimension cost is necessary for these tests."
+why = "The observed Fourier component isolates the correct output blocks. The discarded amplitude is bounded by its squared column sum. A phase on one delocalised superposition can disturb it strongly even while all basis words pass accurately."
+weak = "A worst-case calibration rule for a particular measurement protocol. It does not impose the same dimension cost on devices with a separate physical promise or a more capable verifier."
+
+[[result]]
+id = "R511"
+exploration = "explorations/record-access-and-interference/SPARSE.md"
+status = "proved"
+checked = "read"
+claim = "For a reset preceded only by pair phases between the bit and spectators, the largest coherent disturbance on k accessible spectators is the sine of half the sum of the k largest absolute principal angles, with that sum capped at π. Up to three coherently prepared words suffice."
+why = "The discarded bit selects a diagonal unitary on the occupied branch. Partial sums of absolute angles form attainable phases. At the first crossing of π three of them surround the origin."
+weak = "This uses a promise on the switch itself. For two-word tests alone the unrestricted formula fails at large angles, as the cube roots of unity show."
+
+[[result]]
+id = "R512"
+exploration = "explorations/record-access-and-interference/RETURN.md"
+status = "false"
+claim = "Establishing a causal link to an unread detector is sufficient to restore interference, and the first human reading must be what removes the local fringe."
+why = "A path-marking interaction can remove the local fringe before a reading. A later classical path report and a report of the complementary phase can use identical wires and produce different recovery. An inaccessible second orthogonal copy destroys recovery through the first tag."
+
+[[result]]
 id = "R513"
 exploration = "explorations/histories-select-geometry/TILTED.md"
 status = "proved"

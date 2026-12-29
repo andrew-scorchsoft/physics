@@ -3709,6 +3709,38 @@ result = "R501"
 why = "The gate dilation and loss of access to discarded information are standard. The example identifies how little the learner test can certify."
 
 [[find]]
+id = "N247"
+title = "How many interference questions can one detector message keep open?"
+size = "useful"
+results = ["R507","R508"]
+use = "Quantum eraser experiments in which the desired interference measurement is chosen after a detector releases its information. Eight paths around a ring separate one returning bit from one returning qubit. On an odd ring with more than four paths, two classical bits beat a single qubit for this task."
+closest = "Baek et al. 2008.03999 and Kiukas et al. give the classical measurement score and perfect endpoint. Miatto et al. 1502.07030 recover a specified fringe. Root fidelity, Bell labels and twisted cycle spectra are known."
+ours = "We found no earlier example combining the per-path squared visibility budget for a hybrid channel with the sharp cyclic comparison bound. For K = Mq² ≤ d, the balanced bound is attainable precisely when the quantum dimension q divides d."
+search = "full"
+searched = "29 December 2026. Independent PRIOR-ACCESS and PRIOR-CYCLE in explorations/record-access-and-interference, plus searches for the precise channel and spectral statements. The Bavaro Zenodo PDF was inaccessible. Recent indexing and citing chains are incomplete."
+paper = "maybe"
+paper_note = "A possible short paper on late phase choice. Resolve the smallest strict case or give an experimentally costed robust protocol, then check remaining overlap and get a specialist review."
+notes = "explorations/record-access-and-interference/README.md"
+
+[[find]]
+id = "N248"
+title = "When sparse comparisons certify a reset on coherent inputs"
+size = "small"
+results = ["R509","R510"]
+use = "People using a physical reset as a trusted part of an interference or storage experiment. Testing only basis inputs can miss a first-order phase error. The bounds also distinguish imperfect populations from imperfect fringes."
+closest = "Gladden, Hexagon 2612.10565v1, gives a four-word full-comparison diamond certificate. Mayer and Knill 1805.04491 use paths for unitary process fidelity. The four-tree criterion is known frame rigidity."
+ours = "We found no earlier example of the fixed-setting rank equivalence to linear diamond sensitivity together with the sharp graph-diameter error orders and matching dimension penalty for phase-cycled tests on imperfect basis outputs."
+search = "full"
+searched = "29 December 2026. PRIOR-RESET and PRIOR-CERTIFICATE in explorations/record-access-and-interference. Includes Hexagon, arXiv, journal sources and indexed GitHub and Zenodo, with incomplete deposit coverage."
+paper = "no"
+paper_note = "Use the certificate in a physical test first. Its independent control assumptions are strong and a small complete case has a close precedent."
+notes = "explorations/record-access-and-interference/RESET-BLIND.md"
+
+[[skip]]
+result = "R511"
+why = "A useful application of R486 and the standard spectral arc rule for discriminating unitary operations. The three-phase counterexample is already in D211."
+
+[[find]]
 id = "N249"
 title = "A strict 50-event order distinguishes local conformal flatness in four dimensions"
 size = "useful"

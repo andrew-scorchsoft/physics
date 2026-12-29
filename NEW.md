@@ -195,6 +195,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N246](#n246) | Even a nearly flat metric can give unit balls infinite VC dimension | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N245](#n245) | One working recorder can have many quantum neighbourhoods | ✅ Proved | 🔎 Full search | Too small for a paper |
 | [N242](#n242) | When linear storage doubles the leading cost of reliable decoding | ✅ Proved | 🔎 Full search | In [F10](PAPERS.md#f10) |
+| [N247](#n247) | How many interference questions can one detector message keep open? | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N249](#n249) | A strict 50-event order distinguishes local conformal flatness in four dimensions | ✅ Proved | 🔎 Full search | Worth a paper |
 
 ## Small, but we found nobody who'd done it
@@ -267,6 +268,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N217](#n217) | Isotropic pressure does not force an energy-only particle population | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N240](#n240) | A definite random web would give away where an atom is | 🔗 Conditional | 🔍 Light search | Too small for a paper |
 | [N244](#n244) | Influence can be stable even when one site lacks a phase reference | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N248](#n248) | When sparse comparisons certify a reset on coherent inputs | ✅ Proved | 🔎 Full search | Too small for a paper |
 
 ## Papers worth writing next
 
@@ -3521,6 +3523,32 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R497](RESULTS.md#r497), [R498](RESULTS.md#r498), [R499](RESULTS.md#r499)
 - **Working notes:** [explorations/requirements-for-complexity/SHARING.md](explorations/requirements-for-complexity/SHARING.md)
 
+<a id="n247"></a>
+### N247 · How many interference questions can one detector message keep open?
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Quantum eraser experiments in which the desired interference measurement is chosen after a detector releases its information. Eight paths around a ring separate one returning bit from one returning qubit. On an odd ring with more than four paths, two classical bits beat a single qubit for this task.
+- **Closest earlier work:** Baek et al. 2008.03999 and Kiukas et al. give the classical measurement score and perfect endpoint. Miatto et al. 1502.07030 recover a specified fringe. Root fidelity, Bell labels and twisted cycle spectra are known.
+- **What we add:** We found no earlier example combining the per-path squared visibility budget for a hybrid channel with the sharp cyclic comparison bound. For K = Mq² ≤ d, the balanced bound is attainable precisely when the quantum dimension q divides d.
+- **What we searched:** 29 December 2026. Independent PRIOR-ACCESS and PRIOR-CYCLE in explorations/record-access-and-interference, plus searches for the precise channel and spectral statements. The Bavaro Zenodo PDF was inaccessible. Recent indexing and citing chains are incomplete.
+- **Paper:** A possible short paper on late phase choice. Resolve the smallest strict case or give an experimentally costed robust protocol, then check remaining overlap and get a specialist review.
+- **The full record:** [R507](RESULTS.md#r507), [R508](RESULTS.md#r508)
+- **Working notes:** [explorations/record-access-and-interference/README.md](explorations/record-access-and-interference/README.md)
+
+<a id="n248"></a>
+### N248 · When sparse comparisons certify a reset on coherent inputs
+
+✅ Proved · 🔎 Full search · Too small for a paper
+
+- **Who could use it:** People using a physical reset as a trusted part of an interference or storage experiment. Testing only basis inputs can miss a first-order phase error. The bounds also distinguish imperfect populations from imperfect fringes.
+- **Closest earlier work:** Gladden, Hexagon 2612.10565v1, gives a four-word full-comparison diamond certificate. Mayer and Knill 1805.04491 use paths for unitary process fidelity. The four-tree criterion is known frame rigidity.
+- **What we add:** We found no earlier example of the fixed-setting rank equivalence to linear diamond sensitivity together with the sharp graph-diameter error orders and matching dimension penalty for phase-cycled tests on imperfect basis outputs.
+- **What we searched:** 29 December 2026. PRIOR-RESET and PRIOR-CERTIFICATE in explorations/record-access-and-interference. Includes Hexagon, arXiv, journal sources and indexed GitHub and Zenodo, with incomplete deposit coverage.
+- **Paper:** Use the certificate in a physical test first. Its independent control assumptions are strong and a small complete case has a close precedent.
+- **The full record:** [R509](RESULTS.md#r509), [R510](RESULTS.md#r510)
+- **Working notes:** [explorations/record-access-and-interference/RESET-BLIND.md](explorations/record-access-and-interference/RESET-BLIND.md)
+
 <a id="n249"></a>
 ### N249 · A strict 50-event order distinguishes local conformal flatness in four dimensions
 
@@ -3594,4 +3622,5 @@ Every result that still stands is either above or here.
 | [R496](RESULTS.md#r496) | Synthetic verification of the vacuum construction. No additional discovery claim. |
 | [R50](RESULTS.md#r50) | Mostly known: McGaugh (astro-ph/0403610) and Lelli and others (1610.08981) already showed that pull sorts the data best. |
 | [R501](RESULTS.md#r501) | The gate dilation and loss of access to discarded information are standard. The example identifies how little the learner test can certify. |
+| [R511](RESULTS.md#r511) | A useful application of R486 and the standard spectral arc rule for discriminating unitary operations. The three-phase counterexample is already in D211. |
 | [R517](RESULTS.md#r517) | Deterministic controls for the analytic construction. The separate failed prescription is retained at R516 and P37. |

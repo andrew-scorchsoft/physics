@@ -523,6 +523,12 @@ None of this says whether a result matters, or whether specialists already know 
 | [R499](#r499) | With b=floor(βk), β fixed below one, T polynomial and f=o(kT) allowed errors, the leading minimum per-epoch dependency budget is (1−β)k ln(kT/(f+1))/A. The flip converse also holds when every single bit conditional on all others, side information, target and history stays between p and 1−p. | ✅ Proved | 👀 Read only | [notes](explorations/requirements-for-complexity/BOUND.md) |
 | [R500](#r500) | Single-epoch noise floors alone force the same growing-horizon read cost, even with unpriced public randomness or persistent faults. | ❌ False |  | [notes](explorations/requirements-for-complexity/ATTACK.md) |
 | [R501](#r501) | The two-bank learner has identical public classical record laws on a reset machine with no nonconstant conserved charge on its legal states, a reversible tape machine and a basis-state quantum implementation. A single new waste-register reading separates the first two at total variation one. | ✅ Proved | 👀 Read only | [notes](explorations/requirements-for-complexity/WORLDS.md) |
+| [R507](#r507) | For d orthogonally marked paths send one of M labels and a q-dimensional register before the reader chooses which two paths to interfere. For each fixed path the sum of squared recoverable visibilities against all paths, including itself, is at most Mq². Perfect recovery on any requested graph is possible exactly when every component has at most Mq² paths. | ✅ Proved | ✍️ Worked out again | [notes](explorations/record-access-and-interference/RETURN.md) |
+| [R508](#r508) | In R507 let the later question be any neighbour pair around a cycle of d paths. For K = Mq² ≤ d, split d as evenly as possible into K integers h. The mean and minimum visibilities are bounded by the sum of sin(πh/d) divided by d sin(π/d). Both bounds can be attained exactly when q divides d. | ✅ Proved | ✍️ Worked out again | [notes](explorations/record-access-and-interference/RING-EXTENSION.md) |
+| [R509](#r509) | For a qubit reset perfect on basis words, test spectator pairs on a connected graph of diameter D. At complex fringe error δ the worst half diamond error scales as D√δ using two classical reset inputs and as D²δ with two extra coherent inputs, capped at one. For fixed tests, linear dependence on δ holds exactly when the anchored qubit expectation differences have full rank. | ✅ Proved | 👀 Read only | [notes](explorations/record-access-and-interference/RESET-BLIND.md) |
+| [R510](#r510) | With N spectator words, basis population error at most ε and real fringe defect at most α, cycling the probe phase gives the R509 graph estimates with an extra worst-case term of order √(N min(ε,α)), capped at one. The dimension cost is necessary for these tests. | ✅ Proved | 👀 Read only | [notes](explorations/record-access-and-interference/BASIS.md) |
+| [R511](#r511) | For a reset preceded only by pair phases between the bit and spectators, the largest coherent disturbance on k accessible spectators is the sine of half the sum of the k largest absolute principal angles, with that sum capped at π. Up to three coherently prepared words suffice. | ✅ Proved | 👀 Read only | [notes](explorations/record-access-and-interference/SPARSE.md) |
+| [R512](#r512) | Establishing a causal link to an unread detector is sufficient to restore interference, and the first human reading must be what removes the local fringe. | ❌ False |  | [notes](explorations/record-access-and-interference/RETURN.md) |
 | [R513](#r513) | A constant-profile linearly polarised vacuum plane wave realises the 55-event two-sided comparison table before first focus. Thickening short arcs gives a sufficient Poisson intensity of order a^-3 at fixed miss risk and independent gate floor as wave amplitude a decreases on a fixed region. | ✅ Proved | 👀 Read only | [notes](explorations/histories-select-geometry/TILTED.md) |
 | [R514](#r514) | One fixed 50-event induced order occurs arbitrarily near every point of nonzero Weyl curvature in smooth strongly causal four-dimensional spacetime. Local absence around each point is equivalent to local conformal flatness. For the constructed geometry-dependent windows of scale l a sufficient intensity is of order l^-10 under independent retention above a floor. | ✅ Proved | 👀 Read only | [notes](explorations/histories-select-geometry/FIFTY.md) |
 | [R515](#r515) | The original six-source 62-event two-layer order also occurs in a constant-profile vacuum wave and near every nonzero Weyl point in the same local setting. It needs only the future side of the anchors. | ✅ Proved | 👀 Read only | [notes](explorations/histories-select-geometry/SIX.md) |
@@ -5073,6 +5079,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Leaked amplitudes from different words can only add up where they reach the same wrong word. Cauchy–Schwarz over those words and over gates does the rest. One agent given only the question found it, counting patterns of change. The form with W was refereed.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
 - **Weak point:** The skeleton is Mulherkar's Lemma 8, with relatives in Lin and Lin and in one-way-to-hiding. In continuous time it reduces to the integrated strength of the coupling that changes the record.
+- **Used in:** [D220](DIRECTIONS.md#d220)
 - **Source:** [notes](explorations/persistent-histories/THEOREM.md)
 
 <a id="r445"></a>
@@ -5570,7 +5577,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Conjugations cancel through an adaptive experiment. Reset one bit between two calls and the phase around a square becomes readable. The maximum absolute square angle α gives full replacement contrast sin(min(α,π/2)) and blank-input contrast sin(α/2).
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** This compares full candidate matrix algebras or distinct channels in fixed ports. No common experiment can distinguish two descriptions of one device. A reset needs calibration on coherent spectators.
-- **Used in:** [D218](DIRECTIONS.md#d218)
+- **Used in:** [D218](DIRECTIONS.md#d218), [D219](DIRECTIONS.md#d219)
 - **Source:** [notes](explorations/records-select-locality/ECHO.md)
 
 <a id="r486"></a>
@@ -5581,7 +5588,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** All device differences move to one reset. On its occupied branch the spectator phase reduces to unitary discrimination. The returned sources attain the extremal convex average.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Two specified alternatives, a coherent source controller and a joint decision on the sources. Finding the best words from unrestricted tables may require exponential work.
-- **Used in:** [D218](DIRECTIONS.md#d218)
+- **Used in:** [D218](DIRECTIONS.md#d218), [D219](DIRECTIONS.md#d219)
 - **Source:** [notes](explorations/records-select-locality/RESET.md)
 
 <a id="r487"></a>
@@ -5671,6 +5678,66 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Designed circuits, matched upper budget, clean logic, clock and communications, noise at storage only. A particular waste socket and trustworthy access to it are extra physical inputs.
 - **Source:** [notes](explorations/requirements-for-complexity/WORLDS.md)
+
+<a id="r507"></a>
+### R507 · ✅ Proved
+
+**For d orthogonally marked paths send one of M labels and a q-dimensional register before the reader chooses which two paths to interfere. For each fixed path the sum of squared recoverable visibilities against all paths, including itself, is at most Mq². Perfect recovery on any requested graph is possible exactly when every component has at most Mq² paths.**
+
+- **Why:** Each positive channel block has largest eigenvalue at most q. Equal states of the discarded environment propagate along edges of unit visibility. Orthogonal Bell labels and Fourier phases attain the threshold.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** One use, no shared entanglement, feedback or side channel. The experimenter retains the path register coherently, can control the readout and scores every outcome. A requested pair occupies only 2/d of the trials.
+- **Used in:** [D220](DIRECTIONS.md#d220)
+- **Source:** [notes](explorations/record-access-and-interference/RETURN.md)
+
+<a id="r508"></a>
+### R508 · ✅ Proved
+
+**In R507 let the later question be any neighbour pair around a cycle of d paths. For K = Mq² ≤ d, split d as evenly as possible into K integers h. The mean and minimum visibilities are bounded by the sum of sin(πh/d) divided by d sin(π/d). Both bounds can be attained exactly when q divides d.**
+
+- **Why:** Optimising the readout gives a cyclic shift with unitary weights. Its real part gives shifted cosine lists, each repeated q times. Balanced loads on identical lists cannot all be centred when q fails to divide d. Grouping Fourier frequencies into q translates attains equality otherwise.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** This cycle lists possible questions. It has no spatial meaning. For q not dividing d and K below d the upper bound is strict and the exact optimum remains open.
+- **Used in:** [D220](DIRECTIONS.md#d220), [D221](DIRECTIONS.md#d221)
+- **Source:** [notes](explorations/record-access-and-interference/RING-EXTENSION.md)
+
+<a id="r509"></a>
+### R509 · ✅ Proved
+
+**For a qubit reset perfect on basis words, test spectator pairs on a connected graph of diameter D. At complex fringe error δ the worst half diamond error scales as D√δ using two classical reset inputs and as D²δ with two extra coherent inputs, capped at one. For fixed tests, linear dependence on δ holds exactly when the anchored qubit expectation differences have full rank.**
+
+- **Why:** Waste isometries may rotate invisibly to first order. Probes spanning the Hermitian directions control that rotation. A kernel field gives an explicit attack on a deficient design. Four spanning trees give a minimal design when the probes can be chosen.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Needs trusted independent spectator preparations and coherent measurements, repeated uses of the same channel and no returned waste. The number of words can be exponential. The improvement in precision need not save shots.
+- **Source:** [notes](explorations/record-access-and-interference/RESET-BLIND.md)
+
+<a id="r510"></a>
+### R510 · ✅ Proved
+
+**With N spectator words, basis population error at most ε and real fringe defect at most α, cycling the probe phase gives the R509 graph estimates with an extra worst-case term of order √(N min(ε,α)), capped at one. The dimension cost is necessary for these tests.**
+
+- **Why:** The observed Fourier component isolates the correct output blocks. The discarded amplitude is bounded by its squared column sum. A phase on one delocalised superposition can disturb it strongly even while all basis words pass accurately.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A worst-case calibration rule for a particular measurement protocol. It does not impose the same dimension cost on devices with a separate physical promise or a more capable verifier.
+- **Source:** [notes](explorations/record-access-and-interference/BASIS.md)
+
+<a id="r511"></a>
+### R511 · ✅ Proved
+
+**For a reset preceded only by pair phases between the bit and spectators, the largest coherent disturbance on k accessible spectators is the sine of half the sum of the k largest absolute principal angles, with that sum capped at π. Up to three coherently prepared words suffice.**
+
+- **Why:** The discarded bit selects a diagonal unitary on the occupied branch. Partial sums of absolute angles form attainable phases. At the first crossing of π three of them surround the origin.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** This uses a promise on the switch itself. For two-word tests alone the unrestricted formula fails at large angles, as the cube roots of unity show.
+- **Source:** [notes](explorations/record-access-and-interference/SPARSE.md)
+
+<a id="r512"></a>
+### R512 · ❌ False
+
+**Establishing a causal link to an unread detector is sufficient to restore interference, and the first human reading must be what removes the local fringe.**
+
+- **Why:** A path-marking interaction can remove the local fringe before a reading. A later classical path report and a report of the complementary phase can use identical wires and produce different recovery. An inaccessible second orthogonal copy destroys recovery through the first tag.
+- **Source:** [notes](explorations/record-access-and-interference/RETURN.md)
 
 <a id="r513"></a>
 ### R513 · ✅ Proved
