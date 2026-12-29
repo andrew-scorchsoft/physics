@@ -14,8 +14,8 @@
 #include <cstring>
 #include <immintrin.h>
 using namespace std; typedef uint64_t u64;
-double rho; const double PI=M_PI;
-double kern(double n,double mu){ double A=sqrt(rho)/(2*PI*sqrt(6.)); if(n<.5) return A-mu/(8*PI); double t=pow(24*n/(PI*rho),.25),m=sqrt(mu); return -m*j1(m*t)/(4*PI*t);}
+double rho; const double PI=M_PI; double KA=0,KB=0; // KAPPA1, KAPPA2 (environment): link term times (1-kappa) for labels 1 and 2
+double kern(double n,double mu){ double A=sqrt(rho)/(2*PI*sqrt(6.)); if(n<.5) return A*(1-(mu==1?KA:mu==2?KB:0))-mu/(8*PI); double t=pow(24*n/(PI*rho),.25),m=sqrt(mu); return -m*j1(m*t)/(4*PI*t);}
 struct Tab{ vector<float> v; Tab(){} Tab(double mu,long nmax){v.resize(nmax+2); for(long i=0;i<nmax+2;i++)v[i]=kern(i,mu);} float operator()(long n)const{return v[n];}};
 int N,W; vector<float> t,x,y,z;
 struct Bits{ u64*p; size_t n; Bits(size_t n):n(n){p=(u64*)aligned_alloc(64,((n*8+63)/64)*64); memset(p,0,n*8);} ~Bits(){free(p);} };
@@ -28,7 +28,7 @@ void row(int i,int lo,int hi,u64*out){ int a=lo&~63; __m512 T=_mm512_set1_ps(t[i
   for(int j=hi;j<((hi+15)&~15);j++) out[j>>6]&=~(1ull<<(j&63));
   for(int j=a;j<lo;j++) out[j>>6]&=~(1ull<<(j&63)); }
 inline long pop(const u64*a,const u64*b,int w0,int w1){ __m512i s=_mm512_setzero_si512(); int w=w0; for(;w+8<=w1;w+=8) s=_mm512_add_epi64(s,_mm512_popcnt_epi64(_mm512_and_si512(_mm512_loadu_si512(a+w),_mm512_loadu_si512(b+w)))); long r=_mm512_reduce_add_epi64(s); for(;w<w1;w++) r+=__builtin_popcountll(a[w]&b[w]); return r; }
-int main(int c,char**v){ rho=atof(v[1]); double T=atof(v[2]),ts=atof(v[3]); int webs=atoi(v[4]); unsigned seed=atoi(v[5]); bool point=!strcmp(v[6],"point"); int full=atoi(v[7]); int dr=c>8?atoi(v[8]):0;
+int main(int c,char**v){ rho=atof(v[1]); if(getenv("KAPPA1")){KA=atof(getenv("KAPPA1"));KB=atof(getenv("KAPPA2"));} double T=atof(v[2]),ts=atof(v[3]); int webs=atoi(v[4]); unsigned seed=atoi(v[5]); bool point=!strcmp(v[6],"point"); int full=atoi(v[7]); int dr=c>8?atoi(v[8]):0;
   double a=1,b=2,D=b-a; double R=point?0:2,s=point?0:1; 
   double A0=sqrt(rho)/(2*PI*sqrt(6.));
   long nmax=(long)(1.3*rho*PI*pow(T+2*s,4)/24)+3000; Tab ka(a,nmax),kb(b,nmax),km((a+b)/2,nmax);

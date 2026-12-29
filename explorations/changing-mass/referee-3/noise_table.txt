@@ -1,0 +1,62 @@
+
+blur rho=1 T=8 switch=4 webs=400 points~3042 signal amp=3.602e-03 true=-3.415e-03 averaged frozen rule (modes)=-1.219e-03
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen        -1.201e-03      0.225 ±  0.010      0.210      0.655   0.37
+  sender        -3.755e-03      0.455 ±  0.021      0.425      0.464   0.39
+  new only       1.767e-03      0.187 ±  0.008      0.179      1.451   0.34
+  old only      -1.653e-03      0.161 ±  0.007      0.152      0.515   0.34
+  mean label    -1.691e-03      0.179 ±  0.010      0.162      0.511   0.36
+  average mass  -1.550e-03      0.164 ±  0.008      0.151      0.543   0.34
+  step          -5.720e-04      5.237 ±  0.278      4.272      5.289   0.40
+  old+ins       -4.246e-03      0.445 ±  0.020      0.445      0.501   0.36
+  new+ins        4.236e-03      0.527 ±  0.020      0.543      2.189   0.31
+  gen           -1.201e-03      0.225 ±  0.011      0.210      0.655   0.37
+
+blur rho=1 T=12 switch=6 webs=400 points~9468 signal amp=2.742e-03 true=-2.719e-03 averaged frozen rule (modes)=-4.739e-04
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen        -5.153e-04      0.259 ±  0.013      0.223      0.845   0.38
+  sender        -3.363e-03      0.516 ±  0.019      0.504      0.567   0.31
+  new only       3.810e-04      0.089 ±  0.004      0.079      1.134   0.36
+  old only       1.306e-03      0.158 ±  0.006      0.154      1.476   0.33
+  mean label    -1.041e-03      0.140 ±  0.006      0.126      0.628   0.34
+  average mass  -1.248e-03      0.157 ±  0.006      0.146      0.559   0.34
+  step           7.860e-02     20.909 ±  0.884     19.237     36.272   0.33
+  old+ins       -1.304e-03      0.393 ±  0.016      0.362      0.649   0.33
+  new+ins       -3.317e-03      0.629 ±  0.026      0.593      0.665   0.35
+  gen           -5.153e-04      0.259 ±  0.013      0.223      0.845   0.38
+
+blur rho=1 T=16 switch=8 webs=200 points~22783 signal amp=8.698e-04 true=-5.814e-04 averaged frozen rule (modes)=1.506e-03
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen         1.473e-03      0.655 ±  0.036      0.544      2.451   0.33
+  sender        -9.712e-04      0.812 ±  0.043      0.698      0.926   0.31
+  new only      -2.497e-04      0.182 ±  0.012      0.171      0.422   0.36
+  old only      -4.702e-04      0.185 ±  0.011      0.162      0.225   0.39
+  mean label     3.371e-04      0.206 ±  0.013      0.198      1.076   0.38
+  average mass   1.358e-04      0.147 ±  0.009      0.139      0.837   0.33
+  step          -9.466e-01    411.103 ± 23.742    396.656   1162.375   0.30
+  old+ins       -8.794e-04      0.859 ±  0.049      0.736      0.923   0.34
+  new+ins       -6.788e-03      3.084 ±  0.196      2.764      7.771   0.36
+  gen            1.473e-03      0.655 ±  0.036      0.544      2.451   0.33
+
+blur rho=1 T=20 switch=10 webs=58 points~46725 signal amp=1.701e-03 true=5.999e-04 averaged frozen rule (modes)=2.349e-03
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen         2.150e-03      0.438 ±  0.037      0.409      1.009   0.21
+  sender         6.396e-04      0.263 ±  0.025      0.204      0.261   0.22
+  new only      -4.307e-04      0.081 ±  0.009      0.070      0.611   0.26
+  old only      -1.771e-04      0.054 ±  0.006      0.052      0.460   0.28
+  mean label     5.153e-04      0.105 ±  0.008      0.091      0.116   0.16
+  average mass   5.732e-04      0.109 ±  0.009      0.098      0.109   0.16
+  step          -1.125e+00    739.270 ± 79.278    601.778    987.408   0.24
+
+blur rho=4 T=8 switch=4 webs=200 points~14689 signal amp=3.602e-03 true=-3.415e-03 averaged frozen rule (modes)=-1.219e-03
+  rule           mean        noise/signal   (median|dev|/.6745)/signal   full rms error/signal   top 5% share
+  frozen        -2.745e-03      0.157 ±  0.007      0.163      0.244   0.27
+  sender        -3.093e-03      0.182 ±  0.008      0.189      0.202   0.25
+  new only       1.852e-03      0.102 ±  0.004      0.111      1.466   0.26
+  old only      -1.718e-03      0.088 ±  0.004      0.095      0.479   0.26
+  mean label    -1.710e-03      0.085 ±  0.005      0.078      0.481   0.33
+  average mass  -1.545e-03      0.076 ±  0.004      0.077      0.525   0.30
+  step          -4.706e-02      3.226 ±  0.191      3.148     12.537   0.33
+  old+ins       -4.953e-03      0.260 ±  0.011      0.293      0.499   0.24
+  new+ins       -1.614e-04      0.132 ±  0.007      0.112      0.913   0.32
+  gen           -2.745e-03      0.157 ±  0.008      0.163      0.244   0.27
