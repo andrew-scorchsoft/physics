@@ -1,0 +1,22 @@
+1. Static coupling of each spin part, source T_ab = rho u_a u_b, for any s > 0:
+   spin 2: TT - T^2/3 = 0.6667  spin 0: T^2/3 = 0.3333  massless: TT - T^2/2 = 0.5  ratio massive/massless = 1.3333
+2. At s = 0 the positivity test is on a TT + b T^2 with P.T = 0, P lightlike:
+   a=1, b=-0.500 eigenvalues [0.  0.  0.  0.  0.5 1. ]
+   a=1, b=-0.490 eigenvalues [0.   0.   0.   0.02 0.5  1.  ]
+   a=1, b=-0.510 eigenvalues [-0.02  0.    0.    0.    0.5   1.  ]
+   a=1, b=-0.333 eigenvalues [0.    0.    0.    0.333 0.5   1.   ]
+   a=1, b=+0.000 eigenvalues [0.  0.  0.  0.5 1.  1. ]
+3. COUNTEREXAMPLE without equal couplings. Healthy scalar coupled to g1 T1 + g2 T2, g1=-g2=1. Im F_ij = g_i g_j x positive.
+   Im F eigenvalues [0. 2.] (positive, so dark is allowed); force 1-1: 1.0 attractive; force 1-2: -1.0 REPULSIVE
+   macroscopic bodies with fractions (x,1-x):
+     1 1 alpha_AB sign and size 1.0
+     0.6 0.6 alpha_AB sign and size 0.04
+     1 0 alpha_AB sign and size -1.0
+     0.6 0.3 alpha_AB sign and size -0.08
+4. Growth bound matters. F(k)=exp(-k^2 L^2)/k^2 has the same Im F as Newton's (P^2=0 only) but is WEAKER at short range:
+   r=0.5L: force/Newton = 0.0113;  exp(+s L^2) growth at timelike s breaks the power bound
+   r=1L: force/Newton = 0.0811;  exp(+s L^2) growth at timelike s breaks the power bound
+   r=2L: force/Newton = 0.4276;  exp(+s L^2) growth at timelike s breaks the power bound
+   r=5L: force/Newton = 0.9941;  exp(+s L^2) growth at timelike s breaks the power bound
+5. Force from a positive mixture (any subtractions only add delta functions at r=0): r^2 x force is never less than its long-range value and falls with r:
+   [5.5478, 5.5179, 5.0816, 4.3703, 2.3623, 1.2249, 1.0013]

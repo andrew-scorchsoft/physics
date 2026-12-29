@@ -3476,6 +3476,15 @@ why = "A direct consequence of known results on quantum combs, phrased for recor
 result = "R454"
 why = "A short step from Debarba, Huber and Friis. Useful as bookkeeping only."
 
+[[skip]]
+result = "R462"
+why = "The input nearly contains the answer. Useful as a warning about what 'the same average' means."
+
+[[skip]]
+result = "R463"
+why = "Mostly the spectrum condition and zero-temperature fluctuation-dissipation, which are known, and the proof has no referee. Look again if D202 removes the single-point assumption."
+
+
 [[find]]
 id = "N238"
 title = "Letting a wave's mass change on a random spacetime"

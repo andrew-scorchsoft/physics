@@ -473,6 +473,9 @@ None of this says whether a result matters, or whether specialists already know 
 | [R452](#r452) | Requiring records to last picks out a direction of time. | ❌ False |  | [notes](explorations/persistent-histories/ARROW-AND-SELF.md) |
 | [R453](#r453) | Every set of statistics from interventions at fixed times on given registers has one mechanism in which the record was left alone between those times and another in which it was blanked and rebuilt. No later test at those times tells them apart. | ✅ Proved | ⚪ No separate check | [notes](explorations/persistent-histories/ARROW-AND-SELF.md) |
 | [R454](#r454) | If K separate registers must all end up holding a perfect copy of a d-way word, starting from a pure source and a memory of rank r and dimension D, then r≤D/d^(K−1), and equality is possible when the division is exact. Each extra perfect copy uses log₂d bits of blank memory. | ✅ Proved | ⚪ No separate check | [notes](explorations/persistent-histories/ARROW-AND-SELF.md) |
+| [R461](#r461) | If gravity acts linearly at first order, has Einstein's average pull, and leaves empty space, single particles and ground-state atoms exactly dark, then its whole law is graviton exchange and nothing else. | ❌ False |  | [notes](explorations/dark-means-quantum) |
+| [R462](#r462) | If a first-order law has the same averages as graviton exchange for each kind of matter on its own, whatever joint state they start in, then it is graviton exchange, joint kicks included. Darkness isn't needed. | ✅ Proved | ✍️ Worked out again | [notes](explorations/dark-means-quantum) |
+| [R463](#r463) | Suppose that gravity's kicks happen at single points, respect cause and effect whatever people do, leave empty space, stable particles and ground-state atoms dark, and give Einstein's response of stress to stress, drags included. Then at first order the graviton noise and force are there in full. Other quantum fields, random couplings and contact terms can only be added. | ✅ Proved | ⚪ No separate check | [notes](explorations/dark-means-quantum/check/REPORT.md) |
 | [R469](#r469) | On a random web in flat two-dimensional spacetime, one rule using only causal order and the mass at each point has exactly the right average for every bounded, non-negative mass. Its noise grows more slowly than any exponential when the mass changes by a limited total amount along every causal chain, as with a switch in time or a steady one-way drift. | ✅ Proved | ✍️ Worked out again | [G13](PAPERS.md#g13) |
 | [R470](#r470) | In two dimensions a rule using only order and local masses can be exactly right on average for every bounded mass, and quiet at every uniform mass at once. | ✅ Proved | 👀 Read only | [notes](explorations/changing-mass/build/PROOF.md) |
 | [R471](#r471) | In two dimensions, no rule that sees the mass only at a random web's points can be exactly right on average for every bounded mass near a given value and also keep its noise in proportion to the signal. The noise must grow exponentially for some mass that flickers below the point spacing, even if the rule knows every position. | ✅ Proved | 👥 Found twice | [G13](PAPERS.md#g13) |
@@ -488,6 +491,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R481](#r481) | One exact identity or simple formula explains why the critical charge is so close to the weak gravity charge. | ❌ False |  | [notes](explorations/charge-limit/exact-reason/REPORT.md) |
 | [R482](#r482) | In flat spacetime of any dimension from three up, matter whose stress has no trace changes a round ball's edge area, at first order, by exactly what its energy calls for when the spacetime volume is held fixed. With a trace, the extra term has the same coefficient in every dimension. | ✅ Proved | ✍️ Worked out again | [G37](PAPERS.md#g37) |
 | [R483](#r483) | In flat four-dimensional spacetime, the average of Gravity 13's quiet massive rule contains a faint extra massless wave. For a field kicked everywhere at once, the error reaches 15% of the signal after 100 units of 1/mass at mass times spacing 0.3, and it keeps growing. Scaling one term by one number cuts that to 0.07%. | 🔢 Numerical |  | [G13](PAPERS.md#g13) |
+| [R484](#r484) | The rule of R469 isn't quiet for a mass that keeps going up and down in time. In two dimensions, with the mass squared switching between 1 and 2 every 6 units of time at one point per unit volume, its mean square reaches several thousand by time 48, where the true wave is about 0.05. | 🔢 Numerical |  | [G13](PAPERS.md#g13) |
 
 ## Details
 
@@ -5133,6 +5137,36 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** A short step from Debarba, Huber and Friis. The best accuracy of a single copy for any starting spectrum is in the same note.
 - **Source:** [notes](explorations/persistent-histories/ARROW-AND-SELF.md)
 
+<a id="r461"></a>
+### R461 · ❌ False
+
+**If gravity acts linearly at first order, has Einstein's average pull, and leaves empty space, single particles and ground-state atoms exactly dark, then its whole law is graviton exchange and nothing else.**
+
+- **Why:** Add a second hidden quantum field, in its vacuum, coupled to two kinds of matter at the same point. It gives joint kicks, is causal, keeps everything dark and leaves the pull of stress on stress alone. One agent found it from the question, and a fresh checker reached the same law before reading that proof. The added field is quantum, so this doesn't give a non-quantum gravity.
+- **Used in:** [D202](DIRECTIONS.md#d202)
+- **Source:** [notes](explorations/dark-means-quantum)
+
+<a id="r462"></a>
+### R462 · ✅ Proved
+
+**If a first-order law has the same averages as graviton exchange for each kind of matter on its own, whatever joint state they start in, then it is graviton exchange, joint kicks included. Darkness isn't needed.**
+
+- **Why:** Equal averages force the kicks to match up to an isometry, and one-way energy loss removes the rest. Two agents proved it separately and a third followed both proofs.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Proved for bounded kicks. For real fields it's formal. The input is very strong, since those averages already say that matter only loses energy. One of the two provers was told the idea.
+- **Source:** [notes](explorations/dark-means-quantum)
+
+<a id="r463"></a>
+### R463 · ✅ Proved
+
+**Suppose that gravity's kicks happen at single points, respect cause and effect whatever people do, leave empty space, stable particles and ground-state atoms dark, and give Einstein's response of stress to stress, drags included. Then at first order the graviton noise and force are there in full. Other quantum fields, random couplings and contact terms can only be added.**
+
+- **Why:** Darkness puts the noise on the cone where matter gives up energy, positivity removes the cross terms, and Einstein's response fixes what's left.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** Nobody has refereed it. Single-point kicks are assumed and do most of the work. It also assumes that some dark state sees every part of the stress tensor. Mostly known physics: the spectrum condition, positivity and fluctuation-dissipation.
+- **Used in:** [D202](DIRECTIONS.md#d202)
+- **Source:** [notes](explorations/dark-means-quantum/check/REPORT.md)
+
 <a id="r469"></a>
 ### R469 · ✅ Proved
 
@@ -5140,7 +5174,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** At every stop it uses the quiet kernel for the mass at that point, and inserts only the changes. A blind agent proved it and a referee rederived it with separate code.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
-- **Weak point:** The idea is known in probability as the parametrix method. It isn't quiet for a wall standing still in space. For single points, noise outlasts the signal until the receiver has waited about twice the switch time.
+- **Weak point:** The idea is known in probability as the parametrix method. It isn't quiet for a wall standing still in space, or for a mass that goes up and down for ever (R484). For single points, noise outlasts the signal until the receiver has waited about twice the switch time.
 - **Used in:** [D208](DIRECTIONS.md#d208)
 - **Source:** [G13](PAPERS.md#g13)
 
@@ -5190,7 +5224,7 @@ None of this says whether a result matters, or whether specialists already know 
 **Gravity 13's two quiet rules for a massive wave have the wrong average in an expanding universe, however dense the web. They read time from the number of points. Once the wave has turned many times, and well before the universe's age, its phase is out by about m c H² τ³, with c = −1/24 in four-dimensional de Sitter space and 1/40 in the radiation era.**
 
 - **Why:** A count measures volume, and in curved spacetime volume and elapsed time drift apart. Webs in two dimensions show the wrong average.
-- **Weak point:** The clock bias is known (Gibbons and Solodukhin, hep-th/0703098). Four dimensions is by formula only. A counting rule that's told a constant expansion rate can be exact in two dimensions, so this isn't about every counting rule. A referee rederived the numbers and ran new webs in two dimensions.
+- **Weak point:** The clock bias is known (Gibbons and Solodukhin, hep-th/0703098). Four dimensions is by formula only. A counting rule that's told a constant expansion rate does better in two dimensions, for a while, so this isn't about every counting rule. A referee rederived the numbers and ran new webs in two dimensions.
 - **Used in:** [D209](DIRECTIONS.md#d209)
 - **Source:** [G13](PAPERS.md#g13)
 
@@ -5265,7 +5299,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 **In flat spacetime of any dimension from three up, matter whose stress has no trace changes a round ball's edge area, at first order, by exactly what its energy calls for when the spacetime volume is held fixed. With a trace, the extra term has the same coefficient in every dimension.**
 
-- **Why:** Two agents proved it by different routes. Exact fractions agree for 70 random sources in three to seven dimensions.
+- **Why:** One agent proved it, and a cold reader derived it again. A third had the case with no trace by another route. Exact fractions agree for 70 random sources in three to seven dimensions.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** First order and flat space only. Erices has it for tiny balls (Zenodo 25606173, equation 4). Nobody has searched for the full version, so we don't say it's ours.
 - **Source:** [G37](PAPERS.md#g37)
@@ -5277,4 +5311,14 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Two agents found the same strength by different methods. One derived the logarithm in it exactly.
 - **Weak point:** The fix doesn't help sharp fronts or early times. It was tried on four-dimensional webs at one density only.
+- **Source:** [G13](PAPERS.md#g13)
+
+<a id="r484"></a>
+### R484 · 🔢 Numerical
+
+**The rule of R469 isn't quiet for a mass that keeps going up and down in time. In two dimensions, with the mass squared switching between 1 and 2 every 6 units of time at one point per unit volume, its mean square reaches several thousand by time 48, where the true wave is about 0.05.**
+
+- **Why:** A long chain of points meets every change, so the changes add up without limit. Two programs by different agents agree, and the median grows too.
+- **Weak point:** One pair of masses and one period. At four times the density it still grows, but more slowly.
+- **Used in:** [D208](DIRECTIONS.md#d208)
 - **Source:** [G13](PAPERS.md#g13)

@@ -12,7 +12,7 @@ Three of our papers lean on the same idea, that empty space is quiet and looks t
 | --- | --- |
 | 1. Gravity's average effect is causal, relativistic and matches Newton, and empty space stays dark | Too weak as we worded it. It allows a gravity with no waves like Einstein's |
 | 2. So gravity can entangle ([Gravity 23](../../papers/gravity/gravity-23/README.md)) | Only if gravity also acts linearly. Semiclassical gravity stays dark without entangling |
-| 3. So its noise is the least its average effect allows, which is a quantum vacuum's noise | **Holds after two repairs, in Gravity 23's first-order setting.** Atoms must stay dark too, and kicks that hit two kinds of matter at once aren't covered. The argument is in BREAK.md and nobody has refereed it. It's mostly standard physics |
+| 3. So its noise is the least its average effect allows, which is a quantum vacuum's noise | **Holds after two repairs, in Gravity 23's first-order setting.** Atoms must stay dark too, and kicks that hit two kinds of matter at once aren't covered. The argument is in BREAK.md. A [referee](../dark-means-quantum/referee/REPORT.md) found that it holds with repairs. It's mostly standard physics |
 | 4. That vacuum is thermal inside a ball | Known, for massless fields |
 | 5. Only an entropy of area over 4G leaves empty space level ([Gravity 37](../../papers/gravity/gravity-37/README.md)) | Holds, but it's Jacobson's argument read backwards |
 | 6. So Einstein's equations follow | **Circular.** Gravity 37 already assumes them |
@@ -33,4 +33,4 @@ Bianchi ([1211.0522](https://arxiv.org/abs/1211.0522)) and then Chirco, Haggard,
 
 ## What it leaves open
 
-Can kicks that hit two kinds of matter at once respect cause and effect, leave everything exactly dark, copy gravity's average pull, and still not be quantum? That's [D196](../../DIRECTIONS.md#d196).
+Can kicks that hit two kinds of matter at once respect cause and effect, leave everything exactly dark, copy gravity's average pull, and still not be quantum? That was [D196](../../DIRECTIONS.md#d196). **The answer came the same day:** yes, a law can do all that without being gravitons alone, but the best example is still quantum. See [dark-means-quantum](../dark-means-quantum/README.md).

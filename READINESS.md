@@ -49,7 +49,7 @@ This shows what we've recorded for each paper, and what it still needs before it
 | **[G09](PAPERS.md#g09)** What can finite shear readings tell us about a horizon? | 🟠 AI checks incomplete | 🟠 Light | ✅ All 3 | ⚪ Not recorded | No | No |
 | **[G11](PAPERS.md#g11)** How tightly can a gas cloud be packed? | 🟠 AI checks incomplete | ✅ Full | ✅ All 2 | 🟠 Changed since | No | No |
 | **[G12](PAPERS.md#g12)** How much horizon entropy can shear measurements reveal? | 🟠 AI checks incomplete | 🟠 Light | ✅ All 4 | ⚪ Not recorded | No | No |
-| **[G13](PAPERS.md#g13)** Why noise blows up on a random spacetime, and how to stop it | 🟠 AI checks incomplete | ✅ Full | 🟠 11 of 14 | 🟠 Changed since | No | No |
+| **[G13](PAPERS.md#g13)** Why noise blows up on a random spacetime, and how to stop it | 🟠 AI checks incomplete | ✅ Full | 🟠 11 of 15 | 🟠 Changed since | No | No |
 | **[G14](PAPERS.md#g14)** What noise hides about a horizon | 🟠 AI checks incomplete | ✅ Full | 🟠 3 of 4 | ⚪ Not recorded | No | No |
 | **[G15](PAPERS.md#g15)** Infinitely many horizon areas | 🟠 AI checks incomplete | ✅ Full | ✅ All 2 | ⚪ Not recorded | No | No |
 | **[G16](PAPERS.md#g16)** Mode stability at every wavelength | 🟠 AI checks incomplete | ✅ Full | ✅ All 1 | ⚪ Not recorded | No | No |
@@ -98,7 +98,7 @@ Every other paper has no entry of its own. Checked, but Andrew hasn't said yes t
 - **G09:** a full search for earlier work on every find (some were light); a fresh agent to read the finished paper.
 - **G11:** a fresh read of the changes made since the last read.
 - **G12:** a full search for earlier work on every find (some were light); a fresh agent to read the finished paper.
-- **G13:** a separate check of R473, R474, R483; a fresh read of the changes made since the last read.
+- **G13:** a separate check of R473, R474, R483, R484; a fresh read of the changes made since the last read.
 - **G14:** a separate check of R119; a fresh agent to read the finished paper.
 - **G15:** a fresh agent to read the finished paper.
 - **G16:** a fresh agent to read the finished paper.

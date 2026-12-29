@@ -4047,6 +4047,32 @@ why = "Perfect reading makes supports orthogonal in every register. Unitarity an
 weak = "A short step from Debarba, Huber and Friis. The best accuracy of a single copy for any starting spectrum is in the same note."
 
 [[result]]
+id = "R461"
+exploration = "explorations/dark-means-quantum"
+status = "false"
+claim = "If gravity acts linearly at first order, has Einstein's average pull, and leaves empty space, single particles and ground-state atoms exactly dark, then its whole law is graviton exchange and nothing else."
+why = "Add a second hidden quantum field, in its vacuum, coupled to two kinds of matter at the same point. It gives joint kicks, is causal, keeps everything dark and leaves the pull of stress on stress alone. One agent found it from the question, and a fresh checker reached the same law before reading that proof. The added field is quantum, so this doesn't give a non-quantum gravity."
+
+[[result]]
+id = "R462"
+exploration = "explorations/dark-means-quantum"
+status = "proved"
+checked = "again"
+claim = "If a first-order law has the same averages as graviton exchange for each kind of matter on its own, whatever joint state they start in, then it is graviton exchange, joint kicks included. Darkness isn't needed."
+why = "Equal averages force the kicks to match up to an isometry, and one-way energy loss removes the rest. Two agents proved it separately and a third followed both proofs."
+weak = "Proved for bounded kicks. For real fields it's formal. The input is very strong, since those averages already say that matter only loses energy. One of the two provers was told the idea."
+
+[[result]]
+id = "R463"
+exploration = "explorations/dark-means-quantum/check/REPORT.md"
+status = "proved"
+checked = "author"
+claim = "Suppose that gravity's kicks happen at single points, respect cause and effect whatever people do, leave empty space, stable particles and ground-state atoms dark, and give Einstein's response of stress to stress, drags included. Then at first order the graviton noise and force are there in full. Other quantum fields, random couplings and contact terms can only be added."
+why = "Darkness puts the noise on the cone where matter gives up energy, positivity removes the cross terms, and Einstein's response fixes what's left."
+weak = "Nobody has refereed it. Single-point kicks are assumed and do most of the work. It also assumes that some dark state sees every part of the stress tensor. Mostly known physics: the spectrum condition, positivity and fluctuation-dissipation."
+
+
+[[result]]
 id = "R469"
 exploration = "explorations/changing-mass/check-repairs/THEOREMS.md"
 paper = "G13"

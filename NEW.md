@@ -3368,7 +3368,7 @@ The strongest case comes first. None of these is ready yet.
 
 🔢 Numerical · 🔎 Full search · In [G13](PAPERS.md#g13)
 
-- **Who could use it:** People who simulate massive or interacting fields on causal sets can put the local mass in the kernel and insert only the changes, when the mass changes in time.
+- **Who could use it:** People who simulate massive or interacting fields on causal sets can put the local mass in the kernel and insert only the changes, when the mass switches a few times or drifts one way.
 - **Closest earlier work:** Bally and Kohatsu-Higa (1510.06909) have the same identity for diffusions. Henry-Labordère, Tan and Touzi (1504.06107), and Oates, Girolami and Chopin (1410.2392), have the other parts.
 - **What we add:** We found no earlier example of a rule for a changing mass that uses only causal order and local masses and is proved quiet, or of a four-dimensional simulation of one.
 - **What we searched:** 28 December 2026 to 29 December 2026. Three searches in explorations/changing-mass/search: arXiv, INSPIRE, Zenodo, GitHub listings and the web. No MathSciNet. One Zenodo record (Bai, 22810458) is locked until March 2027, and Liu and Brown 1993 couldn't be opened.
@@ -3446,9 +3446,12 @@ Every result that still stands is either above or here.
 | [R425](RESULTS.md#r425) | A check on the shape variation and ambiguity in G37. The round coefficient follows already by radial rescaling. No independent entropy or response law. |
 | [R453](RESULTS.md#r453) | A direct consequence of known results on quantum combs, phrased for records. |
 | [R454](RESULTS.md#r454) | A short step from Debarba, Huber and Friis. Useful as bookkeeping only. |
+| [R462](RESULTS.md#r462) | The input nearly contains the answer. Useful as a warning about what 'the same average' means. |
+| [R463](RESULTS.md#r463) | Mostly the spectrum condition and zero-temperature fluctuation-dissipation, which are known, and the proof has no referee. Look again if D202 removes the single-point assumption. |
 | [R474](RESULTS.md#r474) | The clock bias is known, with the same numbers. It mainly corrects our own Gravity 13. |
 | [R477](RESULTS.md#r477) | The first half is the known uncertainty bound, and the second is one line of algebra on a published rule. |
 | [R480](RESULTS.md#r480) | A check of a limit we argued for. Nobody has searched for it separately. |
 | [R482](RESULTS.md#r482) | A wider version of a step in Gravity 37, and Erices has the tiny-ball case. We haven't searched for the rest. |
 | [R483](RESULTS.md#r483) | A flaw in one of our own rules, with a fix. It matters only to people who use that rule. |
+| [R484](RESULTS.md#r484) | A limit on our own rule in N238. The paper states it next to the rule. |
 | [R50](RESULTS.md#r50) | Mostly known: McGaugh (astro-ph/0403610) and Lelli and others (1610.08981) already showed that pull sorts the data best. |

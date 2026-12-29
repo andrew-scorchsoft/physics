@@ -1,0 +1,5 @@
+wave mass 0.800, momentum index 1, whole run: pairs/eps^2 1.05e-11   kicks to particles/eps^2 4.71e-06
+wave mass 1.500, momentum index 0, whole run: pairs/eps^2 1.13e-08   kicks to particles/eps^2 1.57e-05
+wave mass 1.500, momentum index 2, whole run: pairs/eps^2 9.62e-11   kicks to particles/eps^2 1.33e-05
+wave mass 2.896, momentum index 0, whole run: pairs/eps^2 1.35e+03   kicks to particles/eps^2 2.28e-03
+wave mass 1.500, momentum index 2, cut off half-way: pairs/eps^2 2.28e+00   kicks to particles/eps^2 1.15e+00

@@ -1,0 +1,3 @@
+kick rate 0: change on states with a species missing 0.0e+00, pull on 1 +2.000, lowest PT eigenvalue/eps -1.0000, worst of 4000 -0.9997
+kick rate 0.5: change on states with a species missing 0.0e+00, pull on 1 +2.000, lowest PT eigenvalue/eps -0.5000, worst of 4000 -0.5000
+kick rate 1.0: change on states with a species missing 0.0e+00, pull on 1 +2.000, lowest PT eigenvalue/eps -0.0000, worst of 4000 -0.0000

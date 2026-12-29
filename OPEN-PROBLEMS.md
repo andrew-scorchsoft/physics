@@ -221,9 +221,9 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D191 · Can the logarithmic current gain preserve a fixed interference signal?](DIRECTIONS.md#d191) 🌱 Ours | Not linked to one yet |
 | [D192 · What common contrast curve do the ladder and continuous sensor approach?](DIRECTIONS.md#d192) 🌱 Ours | Not linked to one yet |
 | [D193 · Can a pair of mobile clocks implement an annular measurement?](DIRECTIONS.md#d193) 🌱 Ours | Not linked to one yet |
-| [D196 · If gravity leaves everything dark, can it be anything but quantum?](DIRECTIONS.md#d196) 🌱 Ours | Not linked to one yet |
 | [D198 · What does a readable record cost when time is continuous?](DIRECTIONS.md#d198) 🌱 Ours | Not linked to one yet |
 | [D199 · Do records still add up safely when events share the same fragment?](DIRECTIONS.md#d199) 🌱 Ours | Not linked to one yet |
+| [D202 · Is there a dark law that isn't the shadow of a quantum field?](DIRECTIONS.md#d202) 🌱 Ours | Not linked to one yet |
 | [D207 · Can a growing causal set let one mass be in two places?](DIRECTIONS.md#d207) 🌱 Ours | Not linked to one yet |
 | [D208 · Can a wave cross a wall that stands still on a random web?](DIRECTIONS.md#d208) 🌱 Ours | Not linked to one yet |
 | [D209 · Is the longest chain a good enough clock for matter in an expanding universe?](DIRECTIONS.md#d209) 🌱 Ours | Not linked to one yet |
