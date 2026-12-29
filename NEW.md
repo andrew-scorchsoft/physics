@@ -194,6 +194,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N241](#n241) | Weak vacuum waves in four dimensions can realise every two-layer order | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N246](#n246) | Even a nearly flat metric can give unit balls infinite VC dimension | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N245](#n245) | One working recorder can have many quantum neighbourhoods | ✅ Proved | 🔎 Full search | Too small for a paper |
+| [N242](#n242) | When linear storage doubles the leading cost of reliable decoding | ✅ Proved | 🔎 Full search | In [F10](PAPERS.md#f10) |
 
 ## Small, but we found nobody who'd done it
 
@@ -3505,6 +3506,19 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R505](RESULTS.md#r505)
 - **Working notes:** [explorations/records-select-locality/STABILITY.md](explorations/records-select-locality/STABILITY.md)
 
+<a id="n242"></a>
+### N242 · When linear storage doubles the leading cost of reliable decoding
+
+✅ Proved · 🔎 Full search · In [F10](PAPERS.md#f10)
+
+- **Who could use it:** Coding theorists and memory designers can separate the number of distinct cells from the number of noisy inputs each output may depend on.
+- **Closest earlier work:** Lu, He and Tang (2612.37062) give a logarithmic degree requirement. Tanabe (2611.35518) treats disjoint blocks. The classical zero-rate exponent explains the upper construction with separate blocks.
+- **What we add:** We found no earlier example of the matching lower trade-off across arbitrary overlapping supports, the second term with unrestricted space or the growing error allowance with a conditional noise floor.
+- **What we searched:** 29 December 2026. PRIOR.md, STORAGE-SOURCES.md and FINAL-SEARCH.md in explorations/requirements-for-complexity. Recent preprints can be poorly indexed.
+- **Paper:** F10 treats R497. The second term and conditional extension are separate research notes.
+- **The full record:** [R497](RESULTS.md#r497), [R498](RESULTS.md#r498), [R499](RESULTS.md#r499)
+- **Working notes:** [explorations/requirements-for-complexity/SHARING.md](explorations/requirements-for-complexity/SHARING.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -3564,3 +3578,4 @@ Every result that still stands is either above or here.
 | [R494](RESULTS.md#r494) | A useful model-specific benchmark using ordinary local derivative estimation and two-point testing. The price of supplying the clock geometry remains open. |
 | [R496](RESULTS.md#r496) | Synthetic verification of the vacuum construction. No additional discovery claim. |
 | [R50](RESULTS.md#r50) | Mostly known: McGaugh (astro-ph/0403610) and Lelli and others (1610.08981) already showed that pull sorts the data best. |
+| [R501](RESULTS.md#r501) | The gate dilation and loss of access to discarded information are standard. The example identifies how little the learner test can certify. |

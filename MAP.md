@@ -70,6 +70,7 @@ flowchart TD
     F07["F07<br/>Multipath boundary"]
     F08["F08<br/>Record survival"]
     F09["F09<br/>Incomplete causal orders"]
+    F10["F10<br/>Shared storage and decoding"]
   end
   ORIGINAL["2024 experiment"]
   ORIGINAL --> DS09
@@ -416,6 +417,7 @@ Red outline: failed. Dashed outline: superseded.
 | [R485](RESULTS.md#r485) A reversible two-archive copier with arbitrary hidden phases on one archive can have any simple graph of full quantum influence between blocks. Without calibrated writes to that archive every allowed transcript agrees, even with coherent source controls. With trusted bit resets, the remaining ambiguity is exactly a phase on the unresettable bits times individual phases. All but one address suffice and are needed in the worst case. | None | [D218](DIRECTIONS.md#d218) |
 | [R486](RESULTS.md#r486) In the same phase family, the best distinction with one trusted reset and arbitrary calls equals the half diamond distance of the transformed reset from the nearest operation confined to the addressed bit. Two calls and at most three coherent words attain it. | None | [D218](DIRECTIONS.md#d218) |
 | [R505](RESULTS.md#r505) For two qubit descriptions sharing the same complete labelled bit readings, suppose every transverse X except at one site is within operator norm η of acting on its site alone in the other description. If one description has a static two-body Hamiltonian with sum of incident norms at most J per site, their normalised commutator influences involving the uncalibrated site differ by at most 16η exp(4J|t|), with no degree or size factor. | None | [D218](DIRECTIONS.md#d218) |
+| [R497](RESULTS.md#r497) Let k independent fair bits cross a noisy memory with b protected bits, n=k−b growing. Let m count distinct noisy cells and L add the sizes of the fixed sets of cells that can affect each answer. A fixed positive chance of getting every answer right requires L+m ≥ (2−o(1))n ln(n)/A. Here A is −ln p for independent erasures and −ln(2√(p(1−p))) for independent flips below half. | None | [D217](DIRECTIONS.md#d217) |
 
 ## The thread running through it
 

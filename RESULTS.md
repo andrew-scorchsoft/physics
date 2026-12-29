@@ -518,6 +518,11 @@ None of this says whether a result matters, or whether specialists already know 
 | [R488](#r488) | In the packet model a constant-degree expander sustains independent bits linear in working memory with a logarithmic hold and arbitrary predetermined permutation comparisons in logarithmic time, even at sufficiently small fixed stochastic fault rate. A fixed-dimensional grid of the same equipped sites needs at least order its side length for some requests. | ✅ Proved | 👀 Read only | [notes](explorations/records-select-locality/NETWORK.md) |
 | [R489](#r489) | Independent enduring records by themselves select a unique quantum neighbourhood, polynomial spatial growth and a time orientation. | ❌ False |  | [notes](explorations/records-select-locality/TIME.md) |
 | [R505](#r505) | For two qubit descriptions sharing the same complete labelled bit readings, suppose every transverse X except at one site is within operator norm η of acting on its site alone in the other description. If one description has a static two-body Hamiltonian with sum of incident norms at most J per site, their normalised commutator influences involving the uncalibrated site differ by at most 16η exp(4J|t|), with no degree or size factor. | ✅ Proved | ✍️ Worked out again | [notes](explorations/records-select-locality/STABILITY.md) |
+| [R497](#r497) | Let k independent fair bits cross a noisy memory with b protected bits, n=k−b growing. Let m count distinct noisy cells and L add the sizes of the fixed sets of cells that can affect each answer. A fixed positive chance of getting every answer right requires L+m ≥ (2−o(1))n ln(n)/A. Here A is −ln p for independent erasures and −ln(2√(p(1−p))) for independent flips below half. | ✅ Proved | ✍️ Worked out again | [F10](PAPERS.md#f10) |
+| [R498](#r498) | With no restriction on noisy space the minimum total dependency count at 90% whole-run success is H/A times [ln H − γ ln ln H + O(1)], where H=(k−b)T grows, A is as in R497 and γ is zero for erasures and one half for flips. | ✅ Proved | 👀 Read only | [notes](explorations/requirements-for-complexity/BLIND.md) |
+| [R499](#r499) | With b=floor(βk), β fixed below one, T polynomial and f=o(kT) allowed errors, the leading minimum per-epoch dependency budget is (1−β)k ln(kT/(f+1))/A. The flip converse also holds when every single bit conditional on all others, side information, target and history stays between p and 1−p. | ✅ Proved | 👀 Read only | [notes](explorations/requirements-for-complexity/BOUND.md) |
+| [R500](#r500) | Single-epoch noise floors alone force the same growing-horizon read cost, even with unpriced public randomness or persistent faults. | ❌ False |  | [notes](explorations/requirements-for-complexity/ATTACK.md) |
+| [R501](#r501) | The two-bank learner has identical public classical record laws on a reset machine with no nonconstant conserved charge on its legal states, a reversible tape machine and a basis-state quantum implementation. A single new waste-register reading separates the first two at total variation one. | ✅ Proved | 👀 Read only | [notes](explorations/requirements-for-complexity/WORLDS.md) |
 
 ## Details
 
@@ -5612,3 +5617,52 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Units with reduced Planck constant one. Requires uniform calibration on coherent spectator states. Bit tests alone cannot supply this. The estimate is useful only when the bound is below one.
 - **Used in:** [D218](DIRECTIONS.md#d218)
 - **Source:** [notes](explorations/records-select-locality/STABILITY.md)
+
+<a id="r497"></a>
+### R497 · ✅ Proved
+
+**Let k independent fair bits cross a noisy memory with b protected bits, n=k−b growing. Let m count distinct noisy cells and L add the sizes of the fixed sets of cells that can affect each answer. A fixed positive chance of getting every answer right requires L+m ≥ (2−o(1))n ln(n)/A. Here A is −ln p for independent erasures and −ln(2√(p(1−p))) for independent flips below half.**
+
+- **Why:** Fix heavily used cells, group messages with reliable outputs and test opposite targets within each prefix. The conditional variance increments of each cell sum to at most one. A separate blind calculation found the same trade-off without protected bits. Private copies and small shared codes approach the whole leading frontier.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The factor two at linear storage is an infimum over positive rates. The exact price at any prescribed positive rate remains open. This counts dependencies, not gates, energy or actual adaptive probes.
+- **Used in:** [D217](DIRECTIONS.md#d217)
+- **Source:** [F10](PAPERS.md#f10)
+
+<a id="r498"></a>
+### R498 · ✅ Proved
+
+**With no restriction on noisy space the minimum total dependency count at 90% whole-run success is H/A times [ln H − γ ln ln H + O(1)], where H=(k−b)T grows, A is as in R497 and γ is zero for erasures and one half for flips.**
+
+- **Why:** After fixing heavily used cells, short reliable outputs with large overlaps must change together. One representative per class gives a bounded expected number of errors by the second moment. Entropy counts the remaining messages. Repetition attains both terms.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Independent fresh faults, fixed input sets before each message and pathwise budgets. REFEREE.md covers large erasure probabilities and feedback between epochs. The bounded term is open.
+- **Source:** [notes](explorations/requirements-for-complexity/BLIND.md)
+
+<a id="r499"></a>
+### R499 · ✅ Proved
+
+**With b=floor(βk), β fixed below one, T polynomial and f=o(kT) allowed errors, the leading minimum per-epoch dependency budget is (1−β)k ln(kT/(f+1))/A. The flip converse also holds when every single bit conditional on all others, side information, target and history stays between p and 1−p.**
+
+- **Why:** Reveal heavily used cells, then count hard target values and select disjoint residual sets. Conditional binary testing bounds the error even in a correlated field. A conditional exponential moment controls all epochs. Independent faults attain the leading price.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The upper bound uses a chosen channel. A wholly uninformative channel also satisfies the conditional constraint. The law must hold after conditioning on all past outcomes and visible coins.
+- **Source:** [notes](explorations/requirements-for-complexity/BOUND.md)
+
+<a id="r500"></a>
+### R500 · ❌ False
+
+**Single-epoch noise floors alone force the same growing-horizon read cost, even with unpriced public randomness or persistent faults.**
+
+- **Why:** Reusing one flip mask over time makes the errors repeat. Revealing an independent key that also drives the flips removes them altogether.
+- **Source:** [notes](explorations/requirements-for-complexity/ATTACK.md)
+
+<a id="r501"></a>
+### R501 · ✅ Proved
+
+**The two-bank learner has identical public classical record laws on a reset machine with no nonconstant conserved charge on its legal states, a reversible tape machine and a basis-state quantum implementation. A single new waste-register reading separates the first two at total variation one.**
+
+- **Why:** Couple the fresh noise and simulate each gate with garbage beyond reach. A known spent bit is either cleared or retained. P32 checks the separate learning logic.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Designed circuits, matched upper budget, clean logic, clock and communications, noise at storage only. A particular waste socket and trustworthy access to it are extra physical inputs.
+- **Source:** [notes](explorations/requirements-for-complexity/WORLDS.md)
