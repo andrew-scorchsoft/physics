@@ -202,6 +202,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D237 · Does a record of energy that nobody can erase force gravity?](#d237) | Done | Suppose energy in any region can always be read from outside, no operation inside can erase or fake that record, all forms of energy can be converted into each other, and observers who slice history differently must agree. Is the low-energy response of geometry then Einstein's, up to G and the cosmological constant? |
 | Not yet | [D241 · Does entanglement through gravity prove as much if matter and field aren't separate systems?](#d241) | Active | With gravity's constraints imposed, so that a mass can't be separated from its field, does it still follow that a classical mediator can't entangle two masses? Is the correction small compared with the entangling phase, or as large as the phase? |
 | Not yet | [D242 · Does exact agreement on a network always stop signals?](#d242) | Active | If the points of a finite-range network can be advanced in any order with exactly the same result, up to relabelling, must every signal stop within a few cells? Does that still hold for pure gravity, where no site owns its own clock? |
+| Not yet | [D243 · Does empty space shine in a published classical gravity with a preferred frame?](#d243) | Active | In the preferred-frame theory of equation (C1) of 2605.05375, how fast does empty flat space make light and electron pairs, for every allowed coupling? Does any choice stay dark, and is its average law still acceptable? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -2899,6 +2900,21 @@ If the points of a finite-range network can be advanced in any order with exactl
 - **What we saw:** A solver testing whether agreement between observers forces general relativity found that on a lattice it stops signals instead.
 - **Closest published work:** Bahr, Dittrich and He 1011.3667 expect perfect lattice actions to be non-local. Wieland 2305.01803 leaves many cells open. Searched: 29 December 2026. arXiv and web by one agent. Zenodo, GitHub and the loop quantum gravity propagation papers still to do.
 - **Working notes:** [explorations/exact-agreement/QUESTION.md](explorations/exact-agreement/QUESTION.md)
+
+<a id="d243"></a>
+### D243 · Does empty space shine in a published classical gravity with a preferred frame?
+
+**Not scored yet · Active**
+
+In the preferred-frame theory of equation (C1) of 2605.05375, how fast does empty flat space make light and electron pairs, for every allowed coupling? Does any choice stay dark, and is its average law still acceptable?
+
+- **Why it matters:** Gravity 23 leaves this theory as 'yes, if'. A clear answer would either hand its authors a surviving theory or give a number that data can limit.
+- **First step:** Two agents work from the published equation, one of them blind. Compare the noise with the least that the theory's average response allows, over all energies and directions.
+- **What would kill it:** Already done, the equation doesn't fix the noise at the energies that matter, or it follows from Gravity 23 with nothing to add.
+- **Grows from:** [G23](PAPERS.md#g23)
+- **What we saw:** A fresh referee of Gravity 23 found that this row of its table could be settled by a direct calculation.
+- **Closest published work:** Oppenheim and Sajjad 2605.05375, Appendix C. Gravity 23, Theorem 3 and Table 3. Searched: 29 December 2026. This repository, and the referee's search of arXiv, INSPIRE and the web. Each solver searches again.
+- **Working notes:** [explorations/preferred-frame-glow/QUESTION.md](explorations/preferred-frame-glow/QUESTION.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

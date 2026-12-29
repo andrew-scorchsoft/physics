@@ -1,0 +1,4 @@
+T=0  response left: linear kicks 1.000   counting kicks 1.000 (exp(-T/2)=1.000)
+T=1  response left: linear kicks 1.000   counting kicks 0.607 (exp(-T/2)=0.607)
+T=2  response left: linear kicks 1.000   counting kicks 0.368 (exp(-T/2)=0.368)
+T=4  response left: linear kicks 1.000   counting kicks 0.135 (exp(-T/2)=0.135)

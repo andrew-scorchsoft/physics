@@ -1,0 +1,6 @@
+sum over polarisations |T_ij|^2 / s^2 = 2.0 (paper: 2); times 1/8pi * 1/2 = s^2/8pi
+Einstein's response on light to 40 um: m0=4.93 meV, sky fails above pair energy 0.52 MeV, boost 1.1e+08
+Einstein's response on light to 52 um: m0=3.79 meV, sky fails above pair energy 0.71 MeV, boost 1.9e+08
+cut at 1e+06 eV: pairs per m^3 per Gyr 5.83e-06 ; energy injected per Hubble time / critical density 1.13e-08
+cut at 1e+09 eV: pairs per m^3 per Gyr 5.83e+00 ; energy injected per Hubble time / critical density 1.13e+01
+cut at 1e+12 eV: pairs per m^3 per Gyr 5.83e+06 ; energy injected per Hubble time / critical density 1.13e+10

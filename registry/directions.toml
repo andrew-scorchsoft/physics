@@ -3785,3 +3785,17 @@ spark = "A solver testing whether agreement between observers forces general rel
 closest = "Bahr, Dittrich and He 1011.3667 expect perfect lattice actions to be non-local. Wieland 2305.01803 leaves many cells open."
 searched = "29 December 2026. arXiv and web by one agent. Zenodo, GitHub and the loop quantum gravity propagation papers still to do."
 notes = "explorations/exact-agreement/QUESTION.md"
+
+[[direction]]
+id = "D243"
+title = "Does empty space shine in a published classical gravity with a preferred frame?"
+status = "active"
+question = "In the preferred-frame theory of equation (C1) of 2605.05375, how fast does empty flat space make light and electron pairs, for every allowed coupling? Does any choice stay dark, and is its average law still acceptable?"
+why = "Gravity 23 leaves this theory as 'yes, if'. A clear answer would either hand its authors a surviving theory or give a number that data can limit."
+first = "Two agents work from the published equation, one of them blind. Compare the noise with the least that the theory's average response allows, over all energies and directions."
+kill = "Already done, the equation doesn't fix the noise at the energies that matter, or it follows from Gravity 23 with nothing to add."
+from = ["G23"]
+spark = "A fresh referee of Gravity 23 found that this row of its table could be settled by a direct calculation."
+closest = "Oppenheim and Sajjad 2605.05375, Appendix C. Gravity 23, Theorem 3 and Table 3."
+searched = "29 December 2026. This repository, and the referee's search of arXiv, INSPIRE and the web. Each solver searches again."
+notes = "explorations/preferred-frame-glow/QUESTION.md"
