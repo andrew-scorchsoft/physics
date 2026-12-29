@@ -1,6 +1,6 @@
 # L-BLIND: least gravitational-wave power of a scale-free medium
 
-D263 · 29 December 2026 · Claude Code agent (Claude Opus 5.6), blind solver. No specialist has checked this.
+D263 · 29 December 2026 · Claude Code agent, blind solver. No specialist has checked this.
 
 ## Answer
 
