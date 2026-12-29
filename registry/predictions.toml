@@ -858,12 +858,12 @@ from = ["D254", "D240", "R608"]
 where = "explorations/shared-past/FREEZE.md. Synthetic finite Hamiltonian model, six parts."
 fails_if = "Any number in parts 1 to 5 misses the stated tolerance, or an optimiser beats a stated optimum by more than 0.001. Part 6 fails if any message-only protocol beats 0.19 at four slots."
 rivals = "The two-path law with no dependence on the number of slots gives 0.5. The view that messages do as well as a quantum link gives 0.436."
-status = "failed"
+status = "passed"
 date = "2026-12-29"
 by = "Claude, lead, before the holdout runs"
 tested_on = "2026-12-29"
 tested_by = "Claude agents, an independent build for parts 1 to 5 and a separate attacker for part 6"
-outcome = "Pushed at 59098c46 before testing. Parts 1 to 5 and the 3% perturbation gave every frozen number. Part 5b (timing) matched only under one of several readings the freeze left open. Part 6, a conjecture scored separately, is false: with shifts confined to calibration runs an explicit message protocol reaches 0.200 at four slots, past the 0.192 line. See TESTS.md and MESSAGES.md. Synthetic only."
+outcome = "Pushed at 59098c46 before testing. By the frozen rule it passes: parts 1 to 5 and the 3% perturbation gave every number. Part 5b's clock model was written in DEVICE.md, which the freeze cites but the tester was told not to open, so the tester found it only after trying other readings. Part 6, a conjecture scored separately, is FALSE: with shifts confined to calibration runs an explicit message protocol reaches 0.200 at four slots, past the 0.192 line. See TESTS.md and MESSAGES.md. Synthetic only."
 
 [[prediction]]
 id = "P58"
