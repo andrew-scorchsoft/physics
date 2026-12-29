@@ -66,6 +66,47 @@ $d$ and $\max k'/R$ like $1/d$. The cap must cover **all** allowed
 distances, spectra and corresponding mass estimates. Finiteness of each
 individual $W_L$ gives no common numerical upper bound.
 
+## From sky pixels to two records
+
+The following reduction expands the assumptions of the test. It does not change the cuts. Use nearby, nonrelativistic, optically thin emission. Let $X=(R,\theta,z)$ denote position in the source, $D_{\rm gal}$ its distance and $\Pi_i X$ its projected physical sky position. Let $j(X)$ be the line luminosity per volume, $\ell_X$ a centred unit-area intrinsic profile, $L_X$ a calibrated centred spectral response and $P_p(X)$ the fraction of the point spread function at $\Pi_iX/D_{\rm gal}$ collected by pixel $p$. With a spatial response constant across the line, the predicted flux density relative to systemic velocity is
+
+$$
+ I_p(v)=\int \frac{j(X)}{4\pi D_{\rm gal}^2}P_p(X)
+       (\ell_X*L_X)(v-c_X)\,d^3X,\quad
+ c_X=\sin i\,[v_\phi(X)\cos\theta+v_R(X)\sin\theta]+v_z(X)\cos i .
+$$
+
+Here the receding major axis has $\theta=0$. Pixel area is included in $P_p$. Integrating each channel over its actual velocity edges gives its predicted flux. A frequency-dependent beam requires the joint response instead. Include the residual from channel binning, incomplete wings, continuum removal, spatial leakage and systemic error in the simultaneous calibration. For bin width $\Delta v$ and centre $v_b$ the raw second-moment substitution costs at most $(|v_b|\Delta v+\Delta v^2/4)$ times the true nonnegative channel flux.
+
+For a sum of pixels with weights $a_{lp}$ let $W_l=\sum_p a_{lp}P_p$. Its ideal second moment is the integral of $W_l(X)[c_X^2+\mathrm{Var}(\ell_X)+\mathrm{Var}(L_X)]$ against the unblurred flux measure. Normalise the two input annuli to the same known flux as required below. For unweighted input masks the mixing law holds if $W_l$ has the required constant value on each input annulus and vanishes elsewhere. With tapering or reweighting the ideal mask is $W_l(X)=\sum_j B_{lj}a_j(X)$ in the common flux units defined below. Otherwise a conservative modelling cost is the same positive integral with the absolute difference of the actual and ideal masks in place of $W_l$. Unknown emission outside the windows needs a bound on its moment contribution. Its gravitational mass allowance alone cannot supply that bound. The intrinsic radial flux is proportional to $R\int j\,dz\,d\theta$ per unit physical radius. Projection, distance and any reweighting must be propagated to this profile as well as to the mixing matrix. For extended emission use the conditional distribution in $z$ at each $(r,\theta)$ in every expectation below. Its marginal must be the specified $d\mu_j$.
+
+For a general calibrated beam let $dF$ be the unblurred flux measure divided by the common annulus flux. Nonnegative input masks $a_j$ give unit measures $a_j dF$. For a photon with intrinsic velocity $v$ at $X$, write $H_l(X,v)$ for the expected measured squared velocity times output mask $l$ under the full pixel and spectral response. Let $R_2(X,v)$ be its expected squared velocity under the reference spectral response used for the annuli. With $B_{lj}$ the nominal mixing matrix, a sufficient bound on the reduction error before adding noise and background is
+
+$$
+ \sup \int dF(X)\int dv\,\ell_X(v-c_X)
+ \left|H_l(X,v)-R_2(X,v)\sum_j B_{lj}a_j(X)\right|.
+$$
+
+Take the supremum over the simultaneous uncertainty set and include all sky emission that could enter the outputs. This follows by the triangle inequality. It avoids division by a taper at its zeros. If the total exceeds the allowed error, the reduction has failed to certify the cuts.
+
+In a stationary axisymmetric gas with purely circular mean flow and isotropic pressure, radial balance gives $v_\phi^2=R\partial_R\Phi(R,z)+R\partial_R P_{\rm gas}/\rho_{\rm gas}$. Subtract the midplane circular term and include both the height correction and pressure term in bounding $v_\phi-v_j$. For nonnegative speeds the squared difference of the speeds is at most the absolute difference of their squares. Together with $v_R,v_z$ and any departures from equilibrium, these corrections must bound the flux-weighted RMS of $c_X-S$. An upper bound on line width in one pixel cannot replace a pressure-gradient measurement.
+
+For example, bound the absolute midplane pressure term by $D_P$ in squared-speed units. Bound the rotational departure from the equilibrium midplane gas speed by $\Lambda |z|+|s_\phi|$ and the remaining systematic centre error by $|s_c|$. A sufficient bound for each lifted annular measure is
+
+$$
+ \sin i_+\big(\sqrt{D_P}+\Lambda\|z\|_2+\|s_\phi\|_2+\|v_R\|_2\big)
+ +\cos i_-\|v_z\|_2+\|s_c\|_2\le u.
+$$
+
+To bound the gravitating mass, deproject the photometry and gas maps for each allowed geometry. For a disc-plane area element $dA$, use stellar surface luminosity $\mathcal L$ with mass-to-light ratio $\Upsilon$, gas tracer intensity $I_g$ with conversion $\alpha_g$ (including any helium correction), other nonnegative material $\Sigma_o$, and normalised vertical profiles $f_s,f_g,f_o$. Integrate
+
+$$
+ M_{\rm extra}=\int_{\rm mapped}dA\,dz\ {\bf1}_{\{R>A\ {\rm or}\ |z|>H\}}
+ \left[\Upsilon\mathcal L f_s+\alpha_g I_g f_g+\Sigma_o f_o\right]+M_{\rm unmapped}
+$$
+
+where the last term conservatively counts all unmeasured mass. Use disc-plane areas, so an angular element converts as $D_{\rm gal}^2 d\Omega/\cos i$ for the simple flat projection at $i<90^\circ$. A thick source requires a three-dimensional deprojection or a bound over all admissible ones. Vary the calibrations, vertical profiles, geometry and tails jointly with the velocity model when bounding $K$. A bright tracer need not dominate the mass. This explains why resolved velocities alone cannot certify the required cap. The [cube and pressure references](JOINT-SEARCH.md) describe the underlying physical reductions.
+
 ## A deterministic observation interval
 
 Use the probability measure
