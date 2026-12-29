@@ -1,0 +1,4 @@
+tau 10 light-ray step: true 0.09656 mean 0.09759+-0.00197 | mean square theory 0.01517 sim 0.01534+-0.00030
+        control, step at rest: true 0.02762 mean 0.09725+-0.00195
+tau 20 light-ray step: true -0.07737 mean -0.07900+-0.00259 | mean square theory 0.00828 sim 0.00825+-0.00029
+        control, step at rest: true 0.00301 mean -0.08024+-0.00269

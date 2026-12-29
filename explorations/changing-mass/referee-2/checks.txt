@@ -1,0 +1,18 @@
+1. uniform mass, tau 12, rho 1, 6000 webs
+   errors from order->rank step: 0  largest rank displacement 84.0
+   M vs L_N/2: max diff 4.972101730338352e-09
+   E K^2, density-rho rule: theory 0.00726 sim 0.00724+-0.00009
+   E X^2 (=U), kappa=m^2/rho: theory 0.01592 sim 0.01606+-0.00016
+   E C^2 theory 0.2861 sim 0.2885+-0.0098
+   closed form in Theorem 6: tau 12 0.2905 (exact 0.2861); tau 30 15.4191 (exact 15.4195)
+2. exactness of rule X and of M's average, tau 6 (many webs)
+   A true -0.09914 chain -0.09825+-0.00129  X -0.09950+-0.00147  M -0.09566+-0.00068  Mraw -0.10048+-0.00069 fails 0
+   B true -0.24334 chain -0.24180+-0.00112  X -0.24315+-0.00133  M -0.24122+-0.00049  Mraw -0.24230+-0.00051 fails 0
+   C true -0.04638 chain -0.04529+-0.00161  X -0.04881+-0.00165  M -0.05339+-0.00081  Mraw -0.05283+-0.00080 fails 0
+   D true -0.17279 chain -0.17205+-0.00110  X -0.17316+-0.00067  M -0.17236+-0.00041  Mraw -0.17260+-0.00041 fails 0
+   E true -0.03383 chain -0.03296+-0.00166  X -0.03463+-0.00118  M -0.03223+-0.00079  Mraw -0.03308+-0.00079 fails 0
+   G true -0.12851 chain -0.12940+-0.00157  X -0.12903+-0.00165  M -0.13323+-0.00075  Mraw -0.13212+-0.00074 fails 0
+3. realisers of small orders: brute force against 'flip + swap twins' rule
+   n=5: orders with no interval of size 3..n-1: 22 of 120; claim holds on all tested: 22
+   n=6: orders with no interval of size 3..n-1: 154 of 720; claim holds on all tested: 154
+   n=7: orders with no interval of size 3..n-1: 1194 of 5040; claim holds on all tested: 29

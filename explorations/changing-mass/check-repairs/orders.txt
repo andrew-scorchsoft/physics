@@ -1,0 +1,10 @@
+N=5: orders with no interval of size 3..N-1: 22; claim holds on 22
+N=6: orders with no interval of size 3..N-1: 154; claim holds on 154
+N=7: orders with no interval of size 3..N-1: 1194; claim holds on 1194
+N=8: orders with no interval of size 3..N-1: 10930; claim holds on 10930
+N=20, random: 256 without such intervals; claim holds on 256
+N=60, random: 52 without such intervals; claim holds on 52
+N=10: expected number of intervals of size 3..N-1 = 1.7619; times N = 17.62 (tends to 10)
+N=30: expected number of intervals of size 3..N-1 = 0.3852; times N = 11.56 (tends to 10)
+N=100: expected number of intervals of size 3..N-1 = 0.1038; times N = 10.38 (tends to 10)
+N=1000: expected number of intervals of size 3..N-1 = 0.0100; times N = 10.04 (tends to 10)

@@ -1,0 +1,7 @@
+cell side 2.0 A=0.80 tau=   16: E G^2=0.007792 (constant mass 0.00765)  mean degree 0.234 (0.008)
+cell side 2.0 A=0.80 tau=   32: E G^2=0.005495 (constant mass 0.00477)  mean degree 0.428 (0.023)
+cell side 2.0 A=0.80 tau=   64: E G^2=0.00446 (constant mass 0.00214)  mean degree 0.864 (0.088)
+cell side 2.0 A=0.80 tau=  128: E G^2=0.004018 (constant mass 5.42e-07)  mean degree 2.123 (0.323)
+cell side 4.0 A=0.80 tau=   16: E G^2=0.004886 (constant mass 0.00765)  mean degree 0.748 (0.035)
+cell side 4.0 A=0.80 tau=   32: E G^2=0.004609 (constant mass 0.00477)  mean degree 1.138 (0.069)
+cell side 4.0 A=0.80 tau=   64: E G^2=0.003187 (constant mass 0.00214)  mean degree 2.288 (0.227)

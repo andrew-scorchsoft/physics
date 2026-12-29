@@ -1,0 +1,26 @@
+leading mean-square rate s = 0.8431 sqrt(m/l); rms 0.4215
+m l=0.3: late rate of the mean square from the equation 0.453, leading formula C sqrt(m) = 0.462
+   t=1.5  |mean|^2     1.004  mean square: theory     1.005  webs     1.007 +- 0.000  median     1.004
+   t=2.5  |mean|^2     1.262  mean square: theory     1.295  webs     1.291 +- 0.009  median     1.253
+   t=3.5  |mean|^2     1.708  mean square: theory     1.897  webs     1.896 +- 0.034  median     1.775
+   t=4.5  |mean|^2     2.014  mean square: theory     2.630  webs     2.624 +- 0.021  median     2.288
+   t=5.5  |mean|^2     2.402  mean square: theory     3.943  webs     3.957 +- 0.055  median     3.213
+   t=6.5  |mean|^2     2.856  mean square: theory     6.166  webs     6.272 +- 0.122  median     4.847
+m l=1: late rate of the mean square from the equation 0.937, leading formula C sqrt(m) = 0.843
+   t=1.5  |mean|^2     1.042  mean square: theory     1.058  webs     1.087 +- 0.002  median     1.042
+   t=2.5  |mean|^2     3.909  mean square: theory     4.275  webs     4.284 +- 0.092  median     3.912
+   t=3.5  |mean|^2     9.215  mean square: theory    11.361  webs    11.489 +- 0.132  median    10.108
+   t=4.5  |mean|^2    22.002  mean square: theory    29.908  webs    29.970 +- 0.562  median    25.467
+   t=5.5  |mean|^2    59.856  mean square: theory    85.197  webs    86.220 +- 2.272  median    75.831
+   t=6.5  |mean|^2   144.133  mean square: theory   219.423  webs   219.494 +- 7.442  median   190.024
+m l=3: late rate of the mean square from the equation 1.900, leading formula C sqrt(m) = 1.460
+   t=1.5  |mean|^2     1.376  mean square: theory     1.521  webs     1.792 +- 0.035  median     1.380
+   t=2.5  |mean|^2    27.204  mean square: theory    30.513  webs    31.479 +- 0.399  median    27.326
+   t=3.5  |mean|^2   102.162  mean square: theory   125.059  webs   133.361 +- 1.835  median   116.344
+   t=4.5  |mean|^2   966.738  mean square: theory  1122.948  webs  1170.533 +- 27.796  median  1050.235
+   t=5.5  |mean|^2  5303.354  mean square: theory  6326.122  webs  6648.307 +- 109.734  median  5937.553
+
+Late rates from the equation (mean square; and the average field squared on its own), against C sqrt(m):
+   m l=0.3: mean square 0.4529  (C sqrt m = 0.4618);  |mean|^2 88 -> 230 -> 599,  mean square 1.1e+05 -> 2.53e+07
+   m l=0.1: mean square 0.2647  (C sqrt m = 0.2666);  |mean|^2 1.41 -> 1.48 -> 1.56,  mean square 1.77e+04 -> 2.07e+06
+   m l=0.03: mean square 0.1457  (C sqrt m = 0.1460);  |mean|^2 1.03 -> 1.03 -> 1.03,  mean square 6.75e+03 -> 5.34e+05

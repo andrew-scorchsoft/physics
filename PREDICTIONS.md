@@ -29,6 +29,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P20](#p20) | A spin sensing a random field phase should lose high harmonics below a fixed interaction time | ✅ Came true | R421 |
 | [P22](#p22) | An engineered spin chain should turn a charge cat into a parity signal at half the mirror time | ✅ Came true | R420 |
 | [P23](#p23) | A bounded five-setting sensor keeps contrast at the first harmonic deadline | ✅ Came true | R422 |
+| [P30](#p30) | Turning the six emitters changes three two-hit receivers to six hits, and three four-hit receivers to none | ✅ Came true | R491, R492 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P16](#p16) | DESI should show that old Sloan redshifts hide part of gravity's pull on light in galaxy clusters | 🌫️ No result | A03, P05 |
@@ -48,6 +49,7 @@ These need two or more of our results together, so neither gives them alone.
 - [P19](#p19): A large outer speed excess survives even an optimally chosen local average in SPARC
 - [P21](#p21): Three logical records can pass an endpoint test that rules out a comparably reliable sealed witness
 - [P24](#p24): An eight-qubit record stays about 90% readable at a hidden moment while a phase test sees the superposition of all its words
+- [P30](#p30): Turning the six emitters changes three two-hit receivers to six hits, and three four-hit receivers to none
 
 ## What the labels mean
 
@@ -356,3 +358,16 @@ These need two or more of our results together, so neither gives them alone.
 - **Where to look:** explorations/persistent-histories/EXPERIMENT.md. 18 settings, 4,000 shots each, secret interleaving, phase setting fixed beforehand, no discarded runs. Tolerances are simultaneous 99% margins plus calibration allowances, which are a judgement.
 - **We'd be wrong if:** On a calibrated device, the lower limit on the gap doesn't exceed the sealed-record ceiling S₂₅₆ at the upper limit on word error, unread or with the random reader. Or a gap beyond 0.07 appears with a reading before the pulse. Or watching doesn't lower the split-pulse error. If calibration misses its allowances, report unclear.
 - **Who else would predict it:** Ordinary quantum theory predicts all of it, so passing supports nothing new. It would rule out the blunt rule that a word which could be read has lost its coherence. The inequality in R444 is not seriously tested at this noise. Collapse models make no useful prediction for these qubits.
+
+<a id="p30"></a>
+### P30 · Turning the six emitters changes three two-hit receivers to six hits, and three four-hit receivers to none
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** All 336 training integrals exactly ±1. In the fixed local vacuum wave all 18 withheld rays to opposite-pair receivers have integral −1/3, all 18 to their complements +1/3. The order test triggers on every complete block and at least 1,000 of 1,024 trials. No flat triggers.
+- **Why:** The specified six harmonics cancel in pairs on the rotated sources. Competing paths cannot reverse the signs at this amplitude. Test signals must share the metric. This is a mathematical prediction in a tuned geometry.
+- **Follows from:** [R491](RESULTS.md#r491), [R492](RESULTS.md#r492)
+- **Where to look:** explorations/histories-select-geometry/FREEZE.md. Exact integrals, synthetic Poisson box counts, order-only decoding and graph controls.
+- **We'd be wrong if:** Any wrong integral or sign, missed threshold, flat rejection, partial-block rejection or graph count mismatch in the frozen design.
+- **Who else would predict it:** A different wave with additional angular modes can fit the original comparisons and disagree after rotation. The family was specified independently of test outputs.
+- **What happened (2026-12-29):** Frozen as P28 at f0632d30 before testing. Renumbered after simultaneous claims. All 372 integrals matched exactly. Detection on 1,018 of 1,024 blocks, exactly all complete ones. Zero flat triggers. Only the thin torus returned at eight ticks. See TESTS.md.

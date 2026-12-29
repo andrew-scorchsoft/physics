@@ -1,0 +1,25 @@
+error of the kicked field times m (true amplitude is 1)
+m l=0.1: kappa=-0.0000255 (closed form -0.0000255)
+   mt=     1  as published -0.007861   kappa*mt -0.000025   link term x(1-kappa) -0.007836   with closed form -0.007836
+   mt=     3  as published -0.002667   kappa*mt -0.000076   link term x(1-kappa) -0.002590   with closed form -0.002590
+   mt=    10  as published -0.001032   kappa*mt -0.000255   link term x(1-kappa) -0.000777   with closed form -0.000777
+   mt=    30  as published -0.001024   kappa*mt -0.000765   link term x(1-kappa) -0.000260   with closed form -0.000260
+   mt=   100  as published -0.002628   kappa*mt -0.002549   link term x(1-kappa) -0.000079   with closed form -0.000079
+   mt=   300  as published -0.007677   kappa*mt -0.007646   link term x(1-kappa) -0.000031   with closed form -0.000031
+   mt=  1000  as published -0.025510   kappa*mt -0.025487   link term x(1-kappa) -0.000024   with closed form -0.000025
+m l=0.3: kappa=-0.0015333 (closed form -0.0015332)
+   mt=     1  as published -0.075435   kappa*mt -0.001533   link term x(1-kappa) -0.074016   with closed form -0.074016
+   mt=     3  as published -0.027260   kappa*mt -0.004600   link term x(1-kappa) -0.022697   with closed form -0.022697
+   mt=    10  as published -0.022139   kappa*mt -0.015333   link term x(1-kappa) -0.006817   with closed form -0.006818
+   mt=    30  as published -0.048269   kappa*mt -0.045999   link term x(1-kappa) -0.002273   with closed form -0.002275
+   mt=   100  as published -0.154006   kappa*mt -0.153331   link term x(1-kappa) -0.000676   with closed form -0.000683
+   mt=   300  as published -0.460200   kappa*mt -0.459993   link term x(1-kappa) -0.000207   with closed form -0.000227
+   mt=  1000  as published -1.533309   kappa*mt -1.533309   link term x(1-kappa) -0.000000   with closed form -0.000067
+m l=1.0: kappa=-0.1174103 (closed form -0.1174323)
+   mt=     1  as published -0.742359   kappa*mt -0.117410   link term x(1-kappa) -0.711331   with closed form -0.711325
+   mt=     3  as published -0.513718   kappa*mt -0.352231   link term x(1-kappa) -0.194582   with closed form -0.194522
+   mt=    10  as published -1.222994   kappa*mt -1.174103   link term x(1-kappa) -0.058102   with closed form -0.057884
+   mt=    30  as published -3.538718   kappa*mt -3.522309   link term x(1-kappa) -0.019462   with closed form -0.018803
+   mt=   100  as published -11.745182   kappa*mt -11.741030   link term x(1-kappa) -0.005068   with closed form -0.002868
+   mt=   300  as published -35.222023   kappa*mt -35.223090   link term x(1-kappa) +0.000761   with closed form +0.007359
+   mt=  1000  as published -117.401614   kappa*mt -117.410299   link term x(1-kappa) +0.008591   with closed form +0.030585

@@ -186,6 +186,10 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N232](#n232) | A sharp geometrical decision costs more than a smooth distance reading | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N233](#n233) | What it costs to see interference while a record stays readable | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N234](#n234) | Records kept one event at a time: errors grow only as the square root of the number of events | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N238](#n238) | Letting a wave's mass change on a random spacetime | 🔢 Numerical | 🔎 Full search | In [G13](PAPERS.md#g13) |
+| [N239](#n239) | When exactly right means hopelessly noisy | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N241](#n241) | Weak vacuum waves in four dimensions can realise every two-layer order | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N243](#n243) | Even a nearly flat metric can give unit balls infinite VC dimension | ✅ Proved | 🔎 Full search | Worth a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -255,6 +259,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N208](#n208) | The boundary cost of using one length on a flat patch | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N212](#n212) | How many local mass readings compensate for missing light deflections? | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 | [N217](#n217) | Isotropic pressure does not force an energy-only particle population | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N240](#n240) | A definite random web would give away where an atom is | 🔗 Conditional | 🔍 Light search | Too small for a paper |
 
 ## Papers worth writing next
 
@@ -282,6 +287,8 @@ The strongest case comes first. None of these is ready yet.
 | **Can predecessor counts select a vacuum on an expanding causal set?** | [N225](#n225), [N226](#n226) | Two prescriptions remove the supplied continuum vacuum in G33. The finite one gives a sharp threshold and the other works on the whole patch. | Consolidate the proofs and check the nearest archive preprints in full. Preserve the conditioning on the geometry, the distinct limits, the mixed-state qualification and all boundary counterexamples. Obtain a fresh review of any rewritten proof. |
 | **How quickly one contact can test a many-spin phase** | [N221](#n221) | The same integrated contact current gives two different thresholds for different physical implementations. The coefficient is sharp even against interacting controls. | Specialist comparison with the many-body transport literature, independent check of the charged interface and an explicit separation of data acquisition from delivery. Avoid claiming optimality of the finite profile. |
 | **How fast can charge cross one occupied spin chain?** | [N230](#n230) | A uniform finite-time current bound, a matching order of excess for a prescribed domain wall and two-sided subleading interference bounds make a single transport question. | Check the full priority record with a transport specialist, especially homogeneous counting statistics. Keep the logarithmic mean and the fixed-gap bounds distinct. Obtain a fresh manuscript review. |
+| **Which finite comparisons can occur in an arbitrarily weak vacuum wave?** | [N241](#n241) | A smooth four-dimensional vacuum can have all two-layer orders arbitrarily close to a point with the flat metric jet. An analytic metric has a sharp local polynomial bound. | A specialist check of local vacuum interpolation, the infinite construction and the analytic comparison. Keep the statistical example explicitly separate. |
+| **Small curvature does not bound the VC dimension of fixed-radius balls** | [N243](#n243) | A direct response to the open question at the end of Do et al. §3.5, with a three-dimensional version and one compact four-dimensional metric. | Check for a subsequent solution including the companion paper. Independently review the curvature norms and vanishing margins before formal publication. |
 
 ## Details
 
@@ -3360,6 +3367,73 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R448](RESULTS.md#r448), [R450](RESULTS.md#r450)
 - **Working notes:** [explorations/persistent-histories/THEOREM.md](explorations/persistent-histories/THEOREM.md)
 
+<a id="n238"></a>
+### N238 · Letting a wave's mass change on a random spacetime
+
+🔢 Numerical · 🔎 Full search · In [G13](PAPERS.md#g13)
+
+- **Who could use it:** People who simulate massive or interacting fields on causal sets can put the local mass in the kernel and insert only the changes, when the mass switches a few times or drifts one way.
+- **Closest earlier work:** Bally and Kohatsu-Higa (1510.06909) have the same identity for diffusions. Henry-Labordère, Tan and Touzi (1504.06107), and Oates, Girolami and Chopin (1410.2392), have the other parts.
+- **What we add:** We found no earlier example of a rule for a changing mass that uses only causal order and local masses and is proved quiet, or of a four-dimensional simulation of one.
+- **What we searched:** 28 December 2026 to 29 December 2026. Three searches in explorations/changing-mass/search: arXiv, INSPIRE, Zenodo, GitHub listings and the web. No MathSciNet. One Zenodo record (Bai, 22810458) is locked until March 2027, and Liu and Brown 1993 couldn't be opened.
+- **Paper:** Section 9 of version 11.
+- **The full record:** [R469](RESULTS.md#r469), [R470](RESULTS.md#r470), [R472](RESULTS.md#r472), [R473](RESULTS.md#r473)
+- **Working notes:** [explorations/changing-mass/README.md](explorations/changing-mass/README.md)
+
+<a id="n239"></a>
+### N239 · When exactly right means hopelessly noisy
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** People designing wave rules for causal sets can stop asking for an exact average on every background, and say how much error they accept.
+- **Closest earlier work:** The statistics is textbook (Last and Penrose, 0909.3205). Bhatt (zenodo.23029357, section 10) bounds the noise of one family of average-preserving rules. Chen and Dalang (1401.6506) have the massless rate.
+- **What we add:** We found no earlier use on causal sets showing that an exact average on every nearly flat web forces the step-by-step rule.
+- **What we searched:** 28 December 2026 to 29 December 2026. Three searches in explorations/changing-mass/search: arXiv, INSPIRE, Zenodo, GitHub listings and the web. No MathSciNet. One Zenodo record (Bai, 22810458) is locked until March 2027, and Liu and Brown 1993 couldn't be opened.
+- **Paper:** R471 is in Section 9 of Gravity 13. The other two are short, and mostly textbook.
+- **The full record:** [R471](RESULTS.md#r471), [R475](RESULTS.md#r475), [R476](RESULTS.md#r476)
+- **Working notes:** [explorations/changing-mass/expanding/THEOREM.md](explorations/changing-mass/expanding/THEOREM.md)
+
+<a id="n240"></a>
+### N240 · A definite random web would give away where an atom is
+
+🔗 Conditional · 🔍 Light search · Too small for a paper
+
+- **Who could use it:** Anyone proposing a rule for growing a causal set with matter gets a test: webs with different pasts must be able to interfere.
+- **Closest earlier work:** Oppenheim, Sparaciari, Soda and Weller-Davies (2203.01982) have the trade-off between a record and lost coherence for any classical gravity.
+- **What we add:** We found no earlier example with the noise set by a web's density, or a number from the order alone.
+- **What we searched:** 29 December 2026, a quick search by two agents: arXiv, INSPIRE, Zenodo and the web.
+- **Weak point:** The principle is known (Oppenheim and others, 2203.01982). We found nobody who holds the view it rules out. It assumes that a single atom sources Einstein's field. The breaker's own additions are unchecked, and the experiment's figures weren't read at source.
+- **Paper:** It needs a full search and a referee for the breaker's additions.
+- **The full record:** [R478](RESULTS.md#r478)
+- **Working notes:** [explorations/changing-mass/breaker/REPORT.md](explorations/changing-mass/breaker/REPORT.md)
+
+<a id="n241"></a>
+### N241 · Weak vacuum waves in four dimensions can realise every two-layer order
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** People inferring dimension from finite causal orders can test whether their argument relies on flatness. A pattern impossible in one flat chart can occur even without a Ricci source.
+- **Closest earlier work:** Nenashev and Baranovskii (2302.12209) give the exact null scaffold. Meyer bounds flat profiles. Schrijver represents two layers in growing dimension. Wave action and first variations are known.
+- **What we add:** We found no earlier example prescribing arbitrary strict signs by a local four-dimensional vacuum profile, with a competitor bound, a single smooth example containing all finite sizes and an explicit shared-loss test.
+- **What we searched:** 29 December 2026. SEARCH, CONTINUUM and FINAL-SEARCH under histories-select-geometry. Includes sphere orders, finite supports, null scattering, inverse geometry, wave causality and recent preprints. Index and access gaps remain.
+- **Paper:** A local representation theorem with a sharp analytic contrast. The worked density is impractical. No specialist review.
+- **The full record:** [R491](RESULTS.md#r491), [R492](RESULTS.md#r492), [R502](RESULTS.md#r502)
+- **Working notes:** [explorations/histories-select-geometry/VACUUM.md](explorations/histories-select-geometry/VACUUM.md)
+
+<a id="n243"></a>
+### N243 · Even a nearly flat metric can give unit balls infinite VC dimension
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Geometric learning and causal-set researchers deciding whether curvature bounds justify a bound on exact classifications.
+- **Closest earlier work:** Do, Bhusal, Merkurjev, Miller and Wojtowytsch 2611.13337v2, Theorem 17 and the open question on p.12. Lenz supplied the orthogonal circles. Binary patterns are known in doubling spaces.
+- **What we add:** We found no earlier example with infinite VC dimension at all sufficiently small fixed radii in one compact smooth metric arbitrarily close to flat, with any finite number of curvature bounds. There is also a three-dimensional construction for curvature and its first derivative.
+- **What we searched:** 29 December 2026. BALL-SEARCH and VC-SEARCH in histories-select-geometry. Primary preprint v2, references, adjacent fields, recent preprints, GitHub and Zenodo. Companion abstract only.
+- **Paper:** The fixed-radius upper-bound question has a direct counterexample. Preserve its margin and dimension qualifications.
+- **Who might want to know:** The authors of 2611.13337v2 ask this question directly. No contact made. Verify the later literature and obtain specialist scrutiny before considering outreach.
+- **The full record:** [R503](RESULTS.md#r503), [R504](RESULTS.md#r504)
+- **Working notes:** [explorations/histories-select-geometry/BALLS.md](explorations/histories-select-geometry/BALLS.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -3405,4 +3479,13 @@ Every result that still stands is either above or here.
 | [R454](RESULTS.md#r454) | A short step from Debarba, Huber and Friis. Useful as bookkeeping only. |
 | [R462](RESULTS.md#r462) | The input nearly contains the answer. Useful as a warning about what 'the same average' means. |
 | [R463](RESULTS.md#r463) | Mostly the spectrum condition and zero-temperature fluctuation-dissipation, which are known, and the proof has no referee. Look again if D202 removes the single-point assumption. |
+| [R474](RESULTS.md#r474) | The clock bias is known, with the same numbers. It mainly corrects our own Gravity 13. |
+| [R477](RESULTS.md#r477) | The first half is the known uncertainty bound, and the second is one line of algebra on a published rule. |
+| [R480](RESULTS.md#r480) | A check of a limit we argued for. Nobody has searched for it separately. |
+| [R482](RESULTS.md#r482) | A wider version of a step in Gravity 37, and Erices has the tiny-ball case. We haven't searched for the rest. |
+| [R483](RESULTS.md#r483) | A flaw in one of our own rules, with a fix. It matters only to people who use that rule. |
+| [R484](RESULTS.md#r484) | A limit on our own rule in N238. The paper states it next to the rule. |
+| [R493](RESULTS.md#r493) | Direct compactness and testing consequences of published chronological extension. Unknown separation constants. |
+| [R494](RESULTS.md#r494) | A useful model-specific benchmark using ordinary local derivative estimation and two-point testing. The price of supplying the clock geometry remains open. |
+| [R496](RESULTS.md#r496) | Synthetic verification of the vacuum construction. No additional discovery claim. |
 | [R50](RESULTS.md#r50) | Mostly known: McGaugh (astro-ph/0403610) and Lelli and others (1610.08981) already showed that pull sorts the data best. |

@@ -1,0 +1,4 @@
+tau=4 rho=1: times-only forced noise 0.0695(0.0020); bound 1.36
+tau=8 rho=1: times-only forced noise 0.0491(0.0021); bound 2.72
+tau=12 rho=1: times-only forced noise 0.0396(0.0020); bound 4.08
+tau=16 rho=2: times-only forced noise 0.0162(0.0005); bound 1.17

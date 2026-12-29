@@ -49,7 +49,7 @@ This shows what we've recorded for each paper, and what it still needs before it
 | **[G09](PAPERS.md#g09)** What can finite shear readings tell us about a horizon? | 🟠 AI checks incomplete | 🟠 Light | ✅ All 3 | ⚪ Not recorded | No | No |
 | **[G11](PAPERS.md#g11)** How tightly can a gas cloud be packed? | 🟠 AI checks incomplete | ✅ Full | ✅ All 2 | 🟠 Changed since | No | No |
 | **[G12](PAPERS.md#g12)** How much horizon entropy can shear measurements reveal? | 🟠 AI checks incomplete | 🟠 Light | ✅ All 4 | ⚪ Not recorded | No | No |
-| **[G13](PAPERS.md#g13)** Why noise blows up on a random spacetime, and how to stop it | 🟠 AI checks incomplete | ✅ Full | ✅ All 9 | 🟠 Changed since | No | No |
+| **[G13](PAPERS.md#g13)** Why noise blows up on a random spacetime, and how to stop it | 🟠 AI checks incomplete | ✅ Full | 🟠 11 of 15 | 🟠 Changed since | No | No |
 | **[G14](PAPERS.md#g14)** What noise hides about a horizon | 🟠 AI checks incomplete | ✅ Full | 🟠 3 of 4 | ⚪ Not recorded | No | No |
 | **[G15](PAPERS.md#g15)** Infinitely many horizon areas | 🟠 AI checks incomplete | ✅ Full | ✅ All 2 | ⚪ Not recorded | No | No |
 | **[G16](PAPERS.md#g16)** Mode stability at every wavelength | 🟠 AI checks incomplete | ✅ Full | ✅ All 1 | ⚪ Not recorded | No | No |
@@ -72,7 +72,7 @@ This shows what we've recorded for each paper, and what it still needs before it
 | **[G31](PAPERS.md#g31)** Measuring the second null expansion from causal order | 🟠 AI checks incomplete | ✅ Full | ✅ All 1 | ⚪ Not recorded | No | No |
 | **[G32](PAPERS.md#g32)** How much charge keeps a driven universe smooth? | 🟠 AI checks incomplete | ✅ Full | 🟠 7 of 11 | 🟠 Changed since | No | No |
 | **[G36](PAPERS.md#g36)** The flag-space solutions behind M-theory dark bubbles are unstable | 🟠 AI checks incomplete | ✅ Full | 🟠 1 of 2 | ⚪ Not recorded | No | No |
-| **[G37](PAPERS.md#g37)** Is the vacuum the most entangled state of a ball once gravitons count? | 🟠 AI checks incomplete | ✅ Full | ✅ All 4 | 🟠 Changed since | No | No |
+| **[G37](PAPERS.md#g37)** Is the vacuum the most entangled state of a ball once gravitons count? | 🟠 AI checks incomplete | ✅ Full | ✅ All 5 | 🟠 Changed since | No | No |
 
 ## What's on Zenodo, and why
 
@@ -98,7 +98,7 @@ Every other paper has no entry of its own. Checked, but Andrew hasn't said yes t
 - **G09:** a full search for earlier work on every find (some were light); a fresh agent to read the finished paper.
 - **G11:** a fresh read of the changes made since the last read.
 - **G12:** a full search for earlier work on every find (some were light); a fresh agent to read the finished paper.
-- **G13:** a fresh read of the changes made since the last read.
+- **G13:** a separate check of R473, R474, R483, R484; a fresh read of the changes made since the last read.
 - **G14:** a separate check of R119; a fresh agent to read the finished paper.
 - **G15:** a fresh agent to read the finished paper.
 - **G16:** a fresh agent to read the finished paper.

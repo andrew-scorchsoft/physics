@@ -1,0 +1,20 @@
+t(160 GeV) = 9.2e-12 s
+Higgs     X before the switch 0.0046; after it, down to 1 GeV 0.046, to 1 MeV 0.11
+            all inserted instead: first e-fold (rms) at t = 4e-09 s, noise=signal at blur 1/m at 2.4e-07 s
+top mass  X before the switch 0.0086; after it, down to 1 GeV 0.088, to 1 MeV 0.21
+            all inserted instead: first e-fold (rms) at t = 2.1e-09 s, noise=signal at blur 1/m at 1.2e-07 s
+electron  X before the switch 7.6e-14; after it, down to 1 GeV 7.7e-13, to 1 MeV 1.8e-12
+            all inserted instead: first e-fold (rms) at t = 2.4e+02 s, noise=signal at blur 1/m at 1.9e+04 s
+Uniform thermal mass dm2 = c g^2T^2 in the radiation era: X = 0.2549 c g^2 T^2 t = 0.0074 c g^2 per e-fold of time; from 1 MP to 160 GeV (78 e-folds of t): 0.58 c g^2
+A mass equal to T/x when it switches on: X = 0.0074 /x^2 (g*=106.75), 0.024 /x^2 (g*=10)
+electron  today: X over the age of the universe if ALL inserted 3.6e+15; so a lasting offset dm2/m^2 is harmless (X<1) below 3e-16, and noise stays under signal (X<155, blur 1/m) below 4e-14
+Higgs     today: X over the age of the universe if ALL inserted 2.2e+26; so a lasting offset dm2/m^2 is harmless (X<1) below 5e-27, and noise stays under signal (X<117, blur 1/m) below 5e-25
+top mass  today: X over the age of the universe if ALL inserted 4.1e+26; so a lasting offset dm2/m^2 is harmless (X<1) below 2e-27, and noise stays under signal (X<116, blur 1/m) below 3e-25
+
+GLOW. Continuum field with the mass (or the difference dm2) switched on only at Poisson points = white-noise mass, strength kap=dm2^2 l^4.
+First order: pairs per volume per time = kap L^4/(128 pi^4), energy rate = kap L^5/(96 pi^4), L = largest momentum that feels it (PROVED for this model; infinite with no L).
+electron: kap=3.1e-90; energy made in the age of the universe reaches the critical density if L > 11 GeV; with L = Planck it is 2e+90 times critical
+Higgs: kap=1.1e-68; energy made in the age of the universe reaches the critical density if L > 0.00054 GeV; with L = Planck it is 6e+111 times critical
+
+The same for a Higgs-sized difference inserted only while the mass is changing (t ~ 9e-12 s, T=160 GeV):
+energy made / energy present = 2e+26 (L/Planck)^5, so harmless only if L < 7e+13 GeV

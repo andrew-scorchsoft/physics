@@ -1,0 +1,21 @@
+(1) max |E f(N) - f(tau)| / (m^2/8pi), rho=1; Gravity 13 says 0.009 at m l=0.3 and 0.09 at 1
+    0.3 0.008538752808959016
+    1.0 0.09444284698757738
+(2) exact kernels in the frozen march, T=12: rms error/true
+   dt 0.04 q 0.0 const frozen 5.7e-06 step 4.7e-04 fixed 5.7e-06
+   dt 0.04 q 0.0 drift frozen 4.7e-05 step 7.3e-04 fixed 9.8e-05
+   dt 0.04 q 1.0 const frozen 6.2e-07 step 4.2e-04 fixed 6.2e-07
+   dt 0.04 q 1.0 drift frozen 5.9e-05 step 6.3e-04 fixed 8.8e-05
+   dt 0.02 q 0.0 const frozen 5.7e-06 step 1.2e-04 fixed 5.7e-06
+   dt 0.02 q 0.0 drift frozen 1.1e-05 step 1.8e-04 fixed 2.5e-05
+   dt 0.02 q 1.0 const frozen 6.1e-07 step 1.0e-04 fixed 6.1e-07
+   dt 0.02 q 1.0 drift frozen 1.5e-05 step 1.6e-04 fixed 2.2e-05
+(3) massless residue A(m l), and A/(m l)^4
+    ml=1.414  A=-0.38644  A/ml^4=-0.0967   I=1.0005
+    ml=1.000  A=-0.11740  A/ml^4=-0.1174   I=1.0006
+    ml=0.800  A=-0.05355  A/ml^4=-0.1307   I=1.0012
+    ml=0.600  A=-0.01917  A/ml^4=-0.1479   I=1.0026
+    ml=0.500  A=-0.00992  A/ml^4=-0.1588   I=0.9992
+    ml=0.400  A=-0.00441  A/ml^4=-0.1721   I=1.0075
+    ml=0.300  A=-0.00153  A/ml^4=-0.1893   I=0.9975
+    ml=0.200  A=-0.00034  A/ml^4=-0.2135   I=1.0483

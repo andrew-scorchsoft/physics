@@ -1,0 +1,1 @@
+mean 0.02283+-0.00039, formula 0.02298; mean square 0.03073+-0.00005, formula 0.03080

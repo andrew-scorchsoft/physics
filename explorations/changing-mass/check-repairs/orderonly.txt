@@ -1,0 +1,5 @@
+4 rankings of A, 2 after removing flips; good cells 15 of 36
+listed cells are the true ones
+p=(0.0, 0.0) q=(1.0, 1.0): mean of Q' 0.06922 +- 0.00153   target G_r 0.06854   (large webs done by plain sum: 0.1%)
+p=(0.07, 0.1) q=(0.93, 0.97): mean of Q' 0.17471 +- 0.00155   target G_r 0.17365   (large webs done by plain sum: 0.0%)
+p=(0.2, 0.25) q=(0.7, 0.93): mean of Q' 0.37269 +- 0.00120   target G_r 0.37307   (large webs done by plain sum: 0.0%)

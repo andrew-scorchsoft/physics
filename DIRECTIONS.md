@@ -23,6 +23,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D191 · Can the logarithmic current gain preserve a fixed interference signal?](#d191)
 - [D192 · What common contrast curve do the ladder and continuous sensor approach?](#d192)
 - [D193 · Can a pair of mobile clocks implement an annular measurement?](#d193)
+- [D213 · Can an ordinary plane gravitational wave force a small impossible flat order?](#d213)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -47,7 +48,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | 21 | [D05 · The true minimum speed of chaos with charge](#d05) | Parked | How slowly can chaos spread in a charged brane that's stable in every way? |
 | 21 | [D07 · Make the instability count watertight](#d07) | Idea | Can computer-assisted proof show that the starting solutions in G06 exist? |
 | 21 | [D16 · What does a strongly driven charged star turn into when smooth solutions run out?](#d16) | Idea | As the edge field is slowly turned up past the last smooth solution, does a hidden black hole form, or does curvature keep growing in plain view? |
-| 21 | [D17 · Can matter on a discrete spacetime cope when the field that gives it mass changes?](#d17) | Idea | If spacetime is a random web of points, is there a rule for how a field moves on it, using only the order of cause and effect, that stays stable when the particle's mass changes from place to place or over time? |
+| 21 | [D17 · Can matter on a discrete spacetime cope when the field that gives it mass changes?](#d17) | Done | If spacetime is a random web of points, is there a rule for how a field moves on it, using only the order of cause and effect, that stays stable when the particle's mass changes from place to place or over time? |
 | 21 | [D21 · How badly must non-quantum gravity break relativity to drag space around a planet?](#d21) | Done | A classical gravity that treats all observers alike and leaves pairs of matter states some coherence can't produce frame dragging. If it has a slightly preferred state of rest instead, how large must that preference be to give the frame dragging we see, and how much of it leaks into ordinary matter? |
 | 21 | [D29 · Can a hidden state of rest hide by jittering at the network's own spacing?](#d29) | Idea | Networks with finite links pick out a hidden state of rest. That should give different particles slightly different top speeds, far more than experiments allow. If the hidden frame changes at random from one link to the next, does the mismatch shrink, or does it stay? |
 | 20 | [D08 · Get direction from entanglement alone](#d08) | Idea | Can a quantum state supply the directional information that G01 needs, without assuming any geometry? |
@@ -83,7 +84,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D121 · Is one cause behind the noise on random spacetimes and the glow of classical gravity?](#d121) | Dropped | Exact relativity has no fastest boost. Is there one theorem that says when a random but relativistic law must have growing noise or a glowing vacuum, and exactly what lets it escape? |
 | Not yet | [D122 · Is there one law for when a limited observer stops seeing quantum behaviour?](#d122) | Done | For additive readouts of many independent entangled pairs, does the size of the commutator inside the largest jointly measured block set the noise at which every Bell signal disappears, for any pair state, count noise, block size and error rate per pair? |
 | Not yet | [D123 · Does removing heat force every error-corrected machine to grow like its surface?](#d123) | Done | If each physical qubit suffers errors at a fixed rate and entropy can leave only through the boundary, how many protected qubits can a region of radius R hold, whatever the code and layout, and which machines escape? |
-| Not yet | [D124 · Does a charged star in an uneven, accelerating trap give the exact gap?](#d124) | Idea | Solve for the critical charged star in the trap found at the balance point of a driven AdS4 universe, with its real unevenness and acceleration. Does it give the measured critical charge, and does it still work with a dilaton that the star's particle doesn't feel? |
+| Not yet | [D124 · Does a charged star in an uneven, accelerating trap give the exact gap?](#d124) | Parked | Solve for the critical charged star in the trap found at the balance point of a driven AdS4 universe, with its real unevenness and acceleration. Does it give the measured critical charge, and does it still work with a dilaton that the star's particle doesn't feel? |
 | Not yet | [D125 · Does empty space light up on a spacetime made of random points?](#d125) | Dropped | On a random, relativistic web of points, no rule conserves energy and momentum. If fields on it interact by the published rules, does the chance per volume of making particles from nothing go to zero, to a finite number or to infinity as the region grows? And would ordinary matter notice? |
 | Not yet | [D126 · Does a noisy counter have a finite critical constant with three or more settings?](#d126) | Idea | At count noise c n^(1/4), is there a finite c beyond which no Bell inequality with m binned settings on Alice's side is violated, and does it stay finite as m grows? |
 | Not yet | [D127 · What fraction of the pairs must Bob join at a given count noise?](#d127) | Idea | At s = c n^(1/4), what is the smallest fraction of pairs Bob must measure jointly, as a function of c? Do two halves suffice at c = 0.05? |
@@ -156,6 +157,13 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D198 · What does a readable record cost when time is continuous?](#d198) | Idea | For a local Hamiltonian of coupling strength J, what is the least word error, held at all times, that still allows a gap of one half between a superposition of n-bit words and their mixture after time t? |
 | Not yet | [D199 · Do records still add up safely when events share the same fragment?](#d199) | Idea | If several events write imperfect records into one shared environment that is never fully read, does the error of the whole history still grow as the square root of the number of events? |
 | Not yet | [D202 · Is there a dark law that isn't the shadow of a quantum field?](#d202) | Idea | Swap two packets of matter into a memory inside the past light cone, test them, kick if both are there, and swap back. Summed over all places and velocities, does the total effect stay finite when somebody makes and moves matter in the middle? |
+| Not yet | [D207 · Can a growing causal set let one mass be in two places?](#d207) | Idea | Which quantum rule for growing a causal set, with matter in it, lets a mass stay in two places at once and still gives Einstein's field? If a rule only ever adds points, and treats different webs as orthogonal states, can it do so at all? |
+| Not yet | [D208 · Can a wave cross a wall that stands still on a random web?](#d208) | Idea | Is there one rule, using only causal order and the mass at each point, that carries a wave past a boundary standing still in space, with the right average and noise that stays below the signal, in two and then four dimensions? The same question stands for a mass that goes up and down in time for ever. |
+| Not yet | [D209 · Is the longest chain a good enough clock for matter in an expanding universe?](#d209) | Idea | On a four-dimensional random web in an expanding universe, does a massive wave keep the right phase and size if the rule reads time from the longest chain of points and not from their number? |
+| Not yet | [D210 · What can imperfect histories rule out about dimension and conformal geometry?](#d210) | Done | Can a finite observable exclude a class of geometries despite shared losses, and does the same evidence predict the response to stress? |
+| Not yet | [D213 · Can an ordinary plane gravitational wave force a small impossible flat order?](#d213) | Next | In a causally convex patch of a linearly polarised quadratic vacuum wave before its first focus, does a strict finite order occur that cannot fit in flat four-space? Give a lower bound on its sampling probability or prove that all such orders fit. |
+| Not yet | [D214 · Can one marked event replace four supplied clocks in a curvature experiment?](#d214) | Idea | At one forced interior event in a conformal diamond, with no clock tags or coordinates, which passive exposure and directed replay budget suffice for scalar curvature at that same event? |
+| Not yet | [D215 · Can bounds on curvature control the number of subsets picked out at fixed radius?](#d215) | Done | Do upper bounds on curvature and its first derivatives bound the VC dimension of unit metric balls, and what does the answer imply for time slices of chronological pasts? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -534,17 +542,18 @@ As the edge field is slowly turned up past the last smooth solution, does a hidd
 <a id="d17"></a>
 ### D17 · Can matter on a discrete spacetime cope when the field that gives it mass changes?
 
-**21 out of 35 · Idea**
+**21 out of 35 · Done**
 
 If spacetime is a random web of points, is there a rule for how a field moves on it, using only the order of cause and effect, that stays stable when the particle's mass changes from place to place or over time?
 
 - **Why it matters:** Real particles get their mass from the Higgs field, which has changed since the Big Bang. The only stable rule we have fixes the mass once and for all. Without a rule that lets it change, causal set theory can't carry ordinary matter through the early universe. A no-go would steer people to other kernels or to a quantum sum.
 - **First step:** In two dimensions, build the mass into the step rule on each side of a boundary, with a different mass on each side. Work out the average exactly, then measure whether the noise grows near the join.
 - **What would kill it:** A proof that every order-only rule that handles two masses grows exponentially at the join. That would be a result in itself.
+- **How it ended:** Yes for a mass that switches a few times or drifts one way in time. No simple rule yet for one that goes up and down for ever, or for a wall standing still in space (R484). In two dimensions the rule is exact on average and proved quiet for a switch or a steady drift (R469). In four it's approximate and useful only when the mass is well below the grain scale (R473). It fails in an expanding universe, because counting points is a poor clock (R474). Asking to be exact for every mass or every nearly flat web forces growing noise (R471, R475).
 - **Grows from:** [R101](RESULTS.md#r101), [R100](RESULTS.md#r100)
 - **What we saw:** explorations/named-problems/q0031/escape/REPORT.md, section 5: a uniform background is the worst case for noise, it must be absorbed into the rule, and 'nobody has a rule for changing the kernel when a background changes'. The referee added that it's also the case nature uses.
 - **Closest published work:** arXiv 2306.12484 (searched, not read in full) sets up interacting fields on causal sets. We saw nothing in it on the growth of noise from a changing background. arXiv 2407.03395 (abstract and parts) treats the size of fluctuations in causal sets, not this. Searched: 27 December 2026, a light search. arXiv abstracts and the web for causal sets with varying mass, outside potentials and interactions, plus Zenodo. No rule for a changing mass found.
-- **Working notes:** [explorations/named-problems](explorations/named-problems)
+- **Working notes:** [explorations/changing-mass/README.md](explorations/changing-mass/README.md)
 
 <a id="d21"></a>
 ### D21 · How badly must non-quantum gravity break relativity to drag space around a planet?
@@ -1092,13 +1101,14 @@ If each physical qubit suffers errors at a fixed rate and entropy can leave only
 <a id="d124"></a>
 ### D124 · Does a charged star in an uneven, accelerating trap give the exact gap?
 
-**Not scored yet · Idea**
+**Not scored yet · Parked**
 
 Solve for the critical charged star in the trap found at the balance point of a driven AdS4 universe, with its real unevenness and acceleration. Does it give the measured critical charge, and does it still work with a dilaton that the star's particle doesn't feel?
 
 - **Why it matters:** We can say why the charge needed lands near the weak gravity value, but the size of the gap rests on multiplying two effects with no derivation. Doing it properly would turn a partial reason into a theory of the gap, or show that the reason is wrong.
 - **First step:** Treat the unevenness as a small change to the round star in empty anti-de Sitter space, and work out the first shift in its critical charge. Compare with 0.9857 at lowest energy 4 and 1.0022 at 7.
 - **What would kill it:** The first shift has the wrong sign, or doesn't put the crossing of the weak gravity charge just above 6.
+- **How it ended:** The first shift from unevenness is about 26 times too small to matter, and the formula never crosses the weak gravity charge, so the kill condition was met (R481). Only the limit of very heavy particles survives. Its blind test at lowest energy 16 hit the predicted height and just missed the position (R480).
 - **Grows from:** [G32](PAPERS.md#g32), [R292](RESULTS.md#r292), [R293](RESULTS.md#r293)
 - **What we saw:** explorations/charge-limit/why-close/REPORT.md: the leftover error is the same for every edge shape at lowest energy 4 to 6, so it belongs to the star and not to the edge.
 - **Closest published work:** 1709.07880, section V (opened), suggests a small charged black hole as the reason but calculates nothing. 1412.1830 (opened) has the hovering condition. Searched: 27 December 2026. The full search in explorations/charge-limit/why-close/PRIOR-WORK.md.
@@ -2226,6 +2236,113 @@ Swap two packets of matter into a memory inside the past light cone, test them, 
 - **What we saw:** One swap event was proved exactly dark and causal, but it picks out a place, so it isn't a law. The checker could neither prove nor break the sum.
 - **Closest published work:** Oppenheim and Reznik (0902.2361) have noise that acts only on pairs, with no exact darkness for fields. Buchholz and Roberts (1304.2794) have the fact about past cones that the swap uses. Searched: 28 December 2026: explorations/dark-means-quantum/test/REPORT.md covers pair-only noise. The swap over all events wasn't searched on its own, so search again before starting.
 - **Working notes:** [explorations/dark-means-quantum/counterexample/REPORT.md](explorations/dark-means-quantum/counterexample/REPORT.md)
+
+<a id="d207"></a>
+### D207 · Can a growing causal set let one mass be in two places?
+
+**Not scored yet · Idea**
+
+Which quantum rule for growing a causal set, with matter in it, lets a mass stay in two places at once and still gives Einstein's field? If a rule only ever adds points, and treats different webs as orthogonal states, can it do so at all?
+
+- **Why it matters:** Atoms are seen in two places at once. If a web keeps a permanent record of where matter was, that couldn't happen, so any quantum theory of causal sets has to say how webs with different pasts interfere. It gives a pass or fail test for proposed rules.
+- **First step:** Take a published growth rule in which webs do interfere, such as complex percolation (1007.2725), add the simplest label that stands for a mass in one of two places, and work out the coherence left after a few hundred points.
+- **What would kill it:** A published rule that already does this with matter, or a short proof that no growth rule can.
+- **Grows from:** [R478](RESULTS.md#r478)
+- **What we saw:** The agent breaking our link found that adding up webs in amplitudes isn't enough. If past webs never change, the same loss of coherence follows in one line.
+- **Closest published work:** Dowker, Johnston and Surya (1007.2725) have a growth rule with interference but no matter. Surya's review (1903.11544, section 6) takes the quantum measure as the route. Oppenheim and others (2203.01982) have the trade-off for classical gravity. Searched: 29 December 2026, light: arXiv, INSPIRE, Zenodo and the web, by the breaker and again before logging. Nothing found on a mass in two places. It needs a full search first.
+- **Working notes:** [explorations/changing-mass/breaker/REPORT.md](explorations/changing-mass/breaker/REPORT.md)
+
+<a id="d208"></a>
+### D208 · Can a wave cross a wall that stands still on a random web?
+
+**Not scored yet · Idea**
+
+Is there one rule, using only causal order and the mass at each point, that carries a wave past a boundary standing still in space, with the right average and noise that stays below the signal, in two and then four dimensions? The same question stands for a mass that goes up and down in time for ever.
+
+- **Why it matters:** A mass that differs from place to place for ever is the hard case that our rule for a changing mass can't handle. Without it, a random web can't hold matter in a background that varies in space.
+- **First step:** Try the referee's two cheap changes in four dimensions: scale the link term by the one number that removes a false massless wave, and treat the mass at both ends alike. See whether the average at a wall stops growing.
+- **What would kill it:** A proof that every exact rule using order and local masses grows at a wall standing still, or a published rule that already copes.
+- **Grows from:** [R469](RESULTS.md#r469), [R472](RESULTS.md#r472), [R473](RESULTS.md#r473), [R484](RESULTS.md#r484)
+- **What we saw:** The same rule is quiet for a switch in time and grows at a wall. In four dimensions even its average grows there, and the referee traced much of the error elsewhere to one false massless wave with a one-number fix.
+- **Closest published work:** Šikula (zenodo.24427611, section 25) evolves a field with a kink on a web, step by step. Pellegrin (zenodo.23007130) rebuilds positions for one constant mass. Searched: 28 December 2026: explorations/changing-mass/search. arXiv, INSPIRE, Zenodo, GitHub listings and the web. No rule for this found.
+- **Working notes:** [explorations/changing-mass/referee-3/REPORT.md](explorations/changing-mass/referee-3/REPORT.md)
+
+<a id="d209"></a>
+### D209 · Is the longest chain a good enough clock for matter in an expanding universe?
+
+**Not scored yet · Idea**
+
+On a four-dimensional random web in an expanding universe, does a massive wave keep the right phase and size if the rule reads time from the longest chain of points and not from their number?
+
+- **Why it matters:** Counting points gives the wrong time once space expands, so our quiet rules lose the beat of a Higgs field almost at once. The longest chain is made from order alone. If it works, matter with mass could live on a web in a universe like ours.
+- **First step:** Simulate four-dimensional webs in de Sitter space and the radiation era with one constant mass. Compare the average with the exact wave, then measure how the clock's jitter shrinks as points are added.
+- **What would kill it:** The jitter spoils the wave no later than noise spoils the step-by-step rule, as it does in two dimensions, or the wave's size stays wrong by a factor of two or more.
+- **Grows from:** [R474](RESULTS.md#r474)
+- **What we saw:** In two dimensions the longest chain fixes the phase but its jitter wastes the gain. A rough scaling says that the jitter should be tiny in four.
+- **Closest published work:** X, Dowker and Surya (1701.07212) use the longest chain as a clock for a massless wave in flat 2+1 dimensions. Rideout and Wallden warn that it reads low at finite size. Xu (2607.26672, section 17.4) has a cut-up clock with no waves. Searched: 29 December 2026: explorations/changing-mass/search/PRIOR-WORK-CURVED.md. No use in a massive kernel in curved space found.
+- **Working notes:** [explorations/changing-mass/expanding/REPORT.md](explorations/changing-mass/expanding/REPORT.md)
+
+<a id="d210"></a>
+### D210 · What can imperfect histories rule out about dimension and conformal geometry?
+
+**Not scored yet · Done**
+
+Can a finite observable exclude a class of geometries despite shared losses, and does the same evidence predict the response to stress?
+
+- **Why it matters:** A causal-set experiment needs a test of geometric consistency before it interprets clocks or fits curvature.
+- **First step:** Test the Weyl question of PR #103 (D205), with fixed-target replay and pulse controls (D203–204). Keep record generation separate.
+- **What would kill it:** A flat realisation, hidden timing or unjustified sampling destroys a proposed certificate. Test on a second family of signals.
+- **How it ended:** R491–496 and R502. A 62-event order excludes flat four-space. Smooth vacuum waves can realise any two-layer order. Trusted negative comparisons remain essential. D213 and D214 continue the physics.
+- **Grows from:** [D132](DIRECTIONS.md#d132), [D139](DIRECTIONS.md#d139), [D161](DIRECTIONS.md#d161), [D186](DIRECTIONS.md#d186)
+- **What we saw:** A detector can change volume while leaving all retained comparisons intact.
+- **Closest published work:** Nenashev and Baranovskii use exact null incidences. Braun extends dense chronological matches. Searched: 29 December 2026. See the search record in histories-select-geometry.
+- **Working notes:** [explorations/histories-select-geometry/README.md](explorations/histories-select-geometry/README.md)
+
+<a id="d213"></a>
+### D213 · Can an ordinary plane gravitational wave force a small impossible flat order?
+
+**Not scored yet · Next**
+
+In a causally convex patch of a linearly polarised quadratic vacuum wave before its first focus, does a strict finite order occur that cannot fit in flat four-space? Give a lower bound on its sampling probability or prove that all such orders fit.
+
+- **Why it matters:** A low-complexity physical source would make a test for curvature under unknown losses more useful than an engineered interpolation.
+- **First step:** Fix H proportional to x²−y² on a short slab. Use the transverse oscillator action before conjugacy. Bound the flat realisation independently of the chosen source layout.
+- **What would kill it:** High transverse powers or fitting a different metric to every comparison no longer test this source. A fitted flat realisation kills that pattern.
+- **Grows from:** [D210](DIRECTIONS.md#d210)
+- **What we saw:** The strict order construction needs higher harmonics and a very small event budget per unit density. A plane wave lacks those harmonics.
+- **Closest published work:** Nenashev and Baranovskii need exact nulls. Ibrahim and Bombelli use a geodesic-deviation estimate. Neither yields this strict finite witness. Searched: 29 December 2026. See FINAL-SEARCH.md and SEARCH.md in histories-select-geometry. Targeted searches also included plane waves, causal sets, forbidden orders and finite Weyl estimates.
+- **Working notes:** [explorations/histories-select-geometry/VACUUM.md](explorations/histories-select-geometry/VACUUM.md)
+
+<a id="d214"></a>
+### D214 · Can one marked event replace four supplied clocks in a curvature experiment?
+
+**Not scored yet · Idea**
+
+At one forced interior event in a conformal diamond, with no clock tags or coordinates, which passive exposure and directed replay budget suffice for scalar curvature at that same event?
+
+- **Why it matters:** This would tell a causal-set simulator whether locating small test regions eats the statistical saving from directing trials.
+- **First step:** Treat the target as a supplied comparison row. Try to locate a local frame by retarded ranks and bound selection bias before fitting second derivatives. Keep every other comparison induced through losses.
+- **What would kill it:** Estimating at an arbitrary nearby surviving point or importing synchronised clock emissions would change the experiment.
+- **Grows from:** [D210](DIRECTIONS.md#d210)
+- **What we saw:** The clock-assisted upper bound uses high-precision box boundaries. The passive and trial lower bounds give the observer even more information.
+- **Closest published work:** Madsen 2610.36695 assumes calibrated volume control and estimates at eligible bases. The four-clock calculation under CALIBRATION uses a stricter localisation input. Searched: 29 December 2026. See CONTINUUM and CALIBRATION in histories-select-geometry. Additional search for fixed event curvature, gate calibration, adaptive sampling and emission coordinates.
+- **Working notes:** [explorations/histories-select-geometry/CALIBRATION.md](explorations/histories-select-geometry/CALIBRATION.md)
+
+<a id="d215"></a>
+### D215 · Can bounds on curvature control the number of subsets picked out at fixed radius?
+
+**Not scored yet · Done**
+
+Do upper bounds on curvature and its first derivatives bound the VC dimension of unit metric balls, and what does the answer imply for time slices of chronological pasts?
+
+- **Why it matters:** The question at the end of §3.5 of Do et al. arXiv:2611.13337v2 connects the vacuum order construction to a precise geometric learning problem.
+- **First step:** Compare equal-time source and receiver configurations and control every alternative shortest path. Require fixed radius and common curvature bounds.
+- **What would kill it:** Changing radii, allowing unbounded curvature, or counting ties differently for different subsets. Check existing work on metric balls before claiming an advance.
+- **How it ended:** R503 and R504. No for positive upper norm bounds in dimension three or more. A single compact example in dimension four covers every sufficiently small fixed radius.
+- **Grows from:** [D210](DIRECTIONS.md#d210)
+- **What we saw:** Patterns in a fixed smooth spacetime may be more complex than a tangent-space calculation suggests.
+- **Closest published work:** Do et al., Theorem 17, obtain unbounded examples by metric changes. See p.12 for the remaining curvature question. Searched: 29 December 2026. See VC-SEARCH and BALL-SEARCH in histories-select-geometry.
+- **Working notes:** [explorations/histories-select-geometry/BALLS.md](explorations/histories-select-geometry/BALLS.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?
