@@ -57,6 +57,8 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | [quiet-principle](quiet-principle) | Whether a quiet empty space forces gravity to be quantum, and Einstein's equations with it | Done. No: the last step is circular. [One question survives](../DIRECTIONS.md#d196) |
 | [old-redshifts](old-redshifts) | Whether an old software fault leaked into measurements of gravity's pull on light | Parked. One paper cleared (P17), one unsettled (P16) |
 | [joining-up](joining-up) | Whether our own results say more together than apart | Finished. Two linked theorems on what gravity gives up if it isn't quantum. Worth a specialist paper; nothing meets the bar |
+| [changing-mass](changing-mass) | Whether a wave's mass can change on a spacetime made of random points | Done. Yes for a change in time, within limits. [A wall standing still is open](../DIRECTIONS.md#d208) |
+| [why-four](why-four) | Why four dimensions turned up in two of our calculations | Killed. It's a coincidence |
 
 ## Start a new one
 
