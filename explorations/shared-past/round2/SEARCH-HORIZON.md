@@ -86,7 +86,7 @@ A companion, [record 24484768](https://zenodo.org/records/24484768) (23 November
 
 * **INSPIRE:** full citation lists of gr-qc/9806093, gr-qc/9804066, 2603.09948 (none yet), 2205.06279, 2301.00026, 2311.11461, 2405.00804, 2405.02227, 2407.02567, 1205.5587, gr-qc/0103008, Gal'tsov 1982 and Hartle 1973. The decoherence lists run to 22 December 2026. Also about 40 abstract, title and full-text queries: static charge, friction, drag, torque, membrane paradigm, Brownian motion, atoms outside Schwarzschild, finite lifetime, soft photons, least decoherence.
 * **arXiv, OpenAlex and web search:** the same ideas in other words.
-* **Zenodo, public search only:** about 20 queries. Two Michail records matter. The rest were unrelated or not about these quantities. One query, on de Sitter decoherence in titles, failed, though a wider version of it had worked.
+* **Zenodo, public search only:** about 20 queries. Two Michail records matter. The rest were unrelated or not about these quantities. Two title queries kept failing: de Sitter with decoherence (a wider version had worked), and Unruh with electric field (not covered another way).
 * **GitHub:** four repository searches, no hits.
 
 **Could not open:** Gal'tsov 1982; Hartle, Phys. Rev. D 8, 1010 (1973), abstract only; Suen, Price and Redmount, Phys. Rev. D 37, 2761 (1988), abstract only; Candelas and Sciama, Phys. Rev. Lett. 38, 1372 (1977), abstract only; Sciama, Candelas and Deutsch, Adv. Phys. 30, 327 (1981), not even an abstract. The theses by Crispino, Castiñeiras and Danielson I know only from their listings or abstracts. Semantic Scholar refused requests.
