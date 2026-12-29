@@ -33,6 +33,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P26](#p26) | A timed interference test separates two matching passive histories | ✅ Came true | R413, R414 |
 | [P27](#p27) | At two clock durations a hidden gate mimics a smaller cavity until readers replay the matched events | ✅ Came true | R458, R459 |
 | [P28](#p28) | Resetting one archive bit between two copies reveals a hidden pair phase | ✅ Came true | R414, R485 |
+| [P30](#p30) | Turning the six emitters changes three two-hit receivers to six hits, and three four-hit receivers to none | ✅ Came true | R491, R492 |
 | [P33](#p33) | Weak phase links give different contrasts with blank and freely prepared memories | ✅ Came true | R485, R486 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
@@ -55,6 +56,7 @@ These need two or more of our results together, so neither gives them alone.
 - [P24](#p24): An eight-qubit record stays about 90% readable at a hidden moment while a phase test sees the superposition of all its words
 - [P26](#p26): A timed interference test separates two matching passive histories
 - [P27](#p27): At two clock durations a hidden gate mimics a smaller cavity until readers replay the matched events
+- [P30](#p30): Turning the six emitters changes three two-hit receivers to six hits, and three four-hit receivers to none
 - [P28](#p28): Resetting one archive bit between two copies reveals a hidden pair phase
 - [P33](#p33): Weak phase links give different contrasts with blank and freely prepared memories
 
@@ -404,6 +406,19 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** Any half-gap miss or tie, trial budget overrun, or integration check error above 1e-10.
 - **Who else would predict it:** A gate that recognises calibration traffic can defeat the test. No data on physical gravity.
 - **What happened (2026-12-28):** Frozen at 46642736. Passed at both durations. All 24 seeds within budget. Largest contrast error 0.000192 rounded upwards, below the smaller half-gap 0.001276. See calibration/TEST-SHELL.md. Synthetic only.
+
+<a id="p30"></a>
+### P30 · Turning the six emitters changes three two-hit receivers to six hits, and three four-hit receivers to none
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** All 336 training integrals exactly ±1. In the fixed local vacuum wave all 18 withheld rays to opposite-pair receivers have integral −1/3, all 18 to their complements +1/3. The order test triggers on every complete block and at least 1,000 of 1,024 trials. No flat triggers.
+- **Why:** The specified six harmonics cancel in pairs on the rotated sources. Competing paths cannot reverse the signs at this amplitude. Test signals must share the metric. This is a mathematical prediction in a tuned geometry.
+- **Follows from:** [R491](RESULTS.md#r491), [R492](RESULTS.md#r492)
+- **Where to look:** explorations/histories-select-geometry/FREEZE.md. Exact integrals, synthetic Poisson box counts, order-only decoding and graph controls.
+- **We'd be wrong if:** Any wrong integral or sign, missed threshold, flat rejection, partial-block rejection or graph count mismatch in the frozen design.
+- **Who else would predict it:** A different wave with additional angular modes can fit the original comparisons and disagree after rotation. The family was specified independently of test outputs.
+- **What happened (2026-12-29):** Frozen as P28 at f0632d30 before testing. Renumbered after simultaneous claims. All 372 integrals matched exactly. Detection on 1,018 of 1,024 blocks, exactly all complete ones. Zero flat triggers. Only the thin torus returned at eight ticks. See TESTS.md.
 
 <a id="p28"></a>
 ### P28 · Resetting one archive bit between two copies reveals a hidden pair phase

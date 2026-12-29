@@ -4311,6 +4311,84 @@ why = "A long chain of points meets every change, so the changes add up without 
 weak = "One pair of masses and one period. At four times the density it still grows, but more slowly."
 
 [[result]]
+id = "R491"
+exploration = "explorations/histories-select-geometry/VACUUM.md"
+status = "proved"
+checked = "read"
+claim = "Every finite two-layer partial order occurs with strict separations in an arbitrarily weak, analytic, local four-dimensional Ricci-flat wave chosen for that order. One smooth local vacuum metric can contain them all."
+why = "Interpolate the integrated harmonic wave profile on a circle of emitters and a hyperbola of receivers. A quadratic energy bound excludes faster detours. Shrinking disjoint bands with derivative control handle all finite matrices. A fresh reader checked the assumptions and a second checked the band boundary."
+weak = "Engineered local metrics, unrestricted profile complexity and no common margin. Neither a typicality statement nor a global completion."
+
+[[result]]
+id = "R492"
+exploration = "explorations/histories-select-geometry/VACUUM.md"
+status = "proved"
+checked = "read"
+claim = "A 62-event pattern rules out a single causally convex conformal Minkowski chart in at most four dimensions. Specified vacuum alternatives have miss probability at most 62 exp(−ρ p₀ v) for independent event retention at least p₀ and explicit minimum box volume v."
+why = "An affine dependence forces conflicting signs for two receiver profiles. The vacuum construction gives open boxes. A blind solver also found an ultrastatic alternative. Separate agents checked path costs, timing, occupancy and the required negative comparisons."
+weak = "Exact induced chronology. Holes, topology, selective forwarding or extra spatial dimensions can defeat the interpretation. Exposure guarantees can be enormous."
+
+[[result]]
+id = "R493"
+exploration = "explorations/histories-select-geometry/RECOGNITION.md"
+status = "conditional"
+checked = "read"
+claim = "Any fixed smooth globally hyperbolic four-dimensional finite-volume region with nonzero Weyl somewhere can be separated by finite array frequencies from a fixed flat reference diamond, uniformly under bounded measurable reweightings with a positive floor."
+why = "Use Braun’s published extension theorem on equal all-size laws. Compactness after density bounds and continuity away from null ties give a finite gap. Disjoint blocks give exponential errors."
+weak = "An existence reduction to established theorems. It does not give a computable rate without extra geometric information."
+
+[[result]]
+id = "R494"
+exploration = "explorations/histories-select-geometry/CALIBRATION.md"
+status = "proved"
+checked = "read"
+claim = "For scalar curvature at a fixed interior event with four calibrated reference clocks, smoothness s>2 and fixed confidence, directed replay costs order e^(−2s/(s−2)) at accuracy e. Passive exposure and uniform replay each cost order e^(−(2s+4)/(s−2))."
+why = "Retarded clock boxes locate matched events. Geometric waits estimate their volume. A smooth local bump changes curvature while a common gate cancels the entire passive law. Two readers checked the local estimation and information bounds."
+weak = "Conformal diamond, known units, fixed regularity bounds, exact tag comparisons and representative replays. The clocks and address accuracy can dominate the saving."
+
+[[result]]
+id = "R495"
+exploration = "explorations/histories-select-geometry/SELECTION.md"
+status = "false"
+claim = "Equal verification cost determines spatial growth, or identical vacuum and one calibrated conserved stress mode determine gravitational response."
+why = "Four-port graphs tie while growing linearly, quadratically or exponentially over growing windows. Two conserved metric responses agree on the calibration but differ by a quarter on a second mode. Each counterexample concerns the stated evidence and model."
+
+[[result]]
+id = "R496"
+exploration = "explorations/histories-select-geometry/TESTS.md"
+status = "numerical"
+claim = "The P30 order decoder detected 1,018 of 1,024 targeted blocks with a step gate. All 336 prescribed and 36 withheld integrated ray values matched exactly."
+why = "An independent tester integrated the expanded wave with rational arithmetic, checked by quadrature and tested randomly relabelled orders. All six misses lacked a required event."
+weak = "Targeted occupancy and integral checks. The full random spacetime was not simulated. No physical data."
+
+[[result]]
+id = "R503"
+exploration = "explorations/histories-select-geometry/BALLS.md"
+status = "proved"
+checked = "read"
+claim = "Upper bounds on curvature and any fixed finite list of its derivative norms do not bound the VC dimension of fixed-radius balls in dimension four. One smooth metric on a compact torus arbitrarily close to flat works simultaneously at every radius up to a prescribed cutoff. One complete example on Euclidean space works at every positive radius."
+why = "Two solvers independently used Lenz circles. The blind solver’s angular extension separates countably many pairs for all radii. Increasing lengths makes any detour at the old distance impossible. Shifting each centre makes both inequalities strict. Two further readers checked the construction."
+weak = "The distance gaps may be arbitrarily small. No uniform claim about classification under fixed noise, positive margins or a particular data distribution."
+
+[[result]]
+id = "R504"
+exploration = "explorations/histories-select-geometry/BALL-BLIND.md"
+status = "proved"
+checked = "read"
+claim = "In three dimensions even arbitrarily small bounds on curvature and its first covariant derivative permit unbounded unit-ball VC dimension across metrics on a fixed torus, and infinite dimension on one complete noncompact example."
+why = "An independent solver built close-to-equidistant chords with fourth-order excess. A small discount in disjoint tubes beats that excess while paths short enough to matter cannot reach the wrong tube. A separate reader checked the estimates."
+weak = "In the compact three-dimensional construction the metric can depend on the requested size. Only derivatives through the first curvature derivative are controlled."
+
+[[result]]
+id = "R506"
+exploration = "explorations/histories-select-geometry/LOCAL.md"
+status = "proved"
+checked = "read"
+claim = "In a smooth four-dimensional vacuum every neighbourhood of one point where every metric derivative agrees with flat space can realise all 2^n past profiles on n spacelike sources for every n. For any fixed analytic strongly causal spacetime in that dimension the local maximal count grows as n^4."
+why = "Accumulate complete subset tables in shrinking null bands. Use definability of the analytic inverse exponential and the known four-parameter trace bound for the contrast. Tetrahedral sources give the matching power. A separate reader checked both limits."
+weak = "Zero uniform margin. The analytic constant depends on the metric and neighbourhood. This compares existence, not typicality."
+
+[[result]]
 id = "R485"
 exploration = "explorations/records-select-locality/ECHO.md"
 status = "proved"

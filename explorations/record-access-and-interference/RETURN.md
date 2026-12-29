@@ -10,7 +10,7 @@ $$
 $$
 An ideal path marker made this state by a controlled copy. Assume stable path labels and phase references. Vary the phases privately. The test should track them, ruling out a device that just prepares a known fringe. The rival dephases S in the path basis. Locally the two states of S are both $I/d$. Nobody has to read E for that to happen.
 
-A detector station performs an arbitrary channel $\Phi$ on E **before** learning the requested pair. By the deadline it can return one of M classical labels and a quantum register of dimension q. This means a direct sum of M matrix algebras of size q. A clock signal, loss flag or label carried by silence also counts. Include every outcome. There is no pre-shared entanglement with the reader, side channel, extra copy or input from S. The channel can keep arbitrary inaccessible waste. This is a one-way, single-preparation problem. The reader retains S coherently. The paths and ports, the return channel and its deadline are physical inputs. No spacetime is derived.
+A detector station performs an arbitrary channel $\Phi$ on E **before** learning the requested pair. By the deadline it can return one of M classical labels and a quantum register of dimension q. This means a direct sum of M matrix algebras of size q. A clock signal, loss flag or label carried by silence also counts. Include every outcome. There is no pre-shared entanglement with the reader, side channel, extra copy or input from S. The channel can keep arbitrary inaccessible waste. This is a one-way, single-preparation problem. The reader retains S coherently. Score each externally selected pair across the whole ensemble, without sorting requests by the message or a random seed. The paths and ports, the return channel and its deadline are physical inputs. No spacetime is derived.
 
 For any two paths i,j the observer can now apply a relative unitary to the returned register, controlled by the path and classical label, then interfere just those paths. The other paths are scored as zero in the signed port difference. Define
 $$
@@ -18,7 +18,7 @@ $$
 $$
 For one relative unitary U the signed mean is $2/d$ times the real part of $e^{i(\theta_i-\theta_j)}\operatorname{Tr}(U B_{ij})$, up to convention. Maximising the fringe amplitude independently for this question gives **$2v_{ij}/d$** by polar decomposition in each classical block. For the rival it is zero. In particular $v_{ij}$ is a normalised visibility and the underlying probability of reaching that two-path comparison is $2/d$. No trial has been discarded. A known pair admits unit visibility with one classical bit, by measuring the symmetric and antisymmetric tag states for that pair and assigning the orthogonal complement to either result.
 
-For a pure dilation $|i\rangle\mapsto |u_i\rangle$ of the channel, $v_{ij}$ is also the root fidelity of the two states of the inaccessible waste. Indeed maximising the overlap of the two purifications over unitaries on the returned register gives that fidelity. Block diagonal unitaries already attain the maximum because $B_{ij}$ is block diagonal. This standard identity gives $0\le v_{ij}\le1$, with equality at one exactly for identical waste states. For classical returns the score reduces to the known sum of moduli of the off-diagonal entries of the measurement effects. See [the prior work](PRIOR-ACCESS.md).
+For a pure dilation $|i\rangle\mapsto |u_i\rangle$ of the channel, $v_{ij}$ is also the root fidelity of the two states of the inaccessible waste. Indeed maximising the overlap of the two purifications over unitaries on the returned register gives that fidelity. Block diagonal unitaries already attain the maximum because $B_{ij}$ is block diagonal. This standard identity gives $0\le v_{ij}\le1$, with equality at one exactly for identical waste states. For classical returns the score reduces to the known sum of moduli of the off-diagonal entries of the measurement effects. See [the prior work](PRIOR-ACCESS.md) and [the exact source comparisons](PRIOR-CYCLE.md).
 
 ## 1. How many different questions can survive?
 
@@ -55,7 +55,7 @@ $$
  {d\sin(\pi/d)}
  \le \frac{K\sin(\pi/K)}{d\sin(\pi/d)}. \tag{3}
 $$
-Indices are cyclic. For **every classical return budget** ($q=1$) the middle expression is attained on every edge. For **every hybrid budget with $K\mid d$** both upper bounds are attained on every edge. For $K\ge d$ use (2). We leave the optimum for nondivisible hybrid budgets open.
+Indices are cyclic. For **every classical return budget** ($q=1$) the middle expression is attained on every edge. For **every hybrid budget with $K\mid d$** both upper bounds are attained on every edge. For $K\ge d$ use (2). The [extension](RING-EXTENSION.md) settles further hybrid budgets. For $K<d$ the middle bound is attained exactly when q divides d. The optimum when q fails to divide d remains open.
 
 **Proof of the bound.** In block m choose a unitary $U_{mi}$ for each edge making $\operatorname{Tr}(U_{mi}B^m_{i,i+1})$ real and maximal. Let
 $$
