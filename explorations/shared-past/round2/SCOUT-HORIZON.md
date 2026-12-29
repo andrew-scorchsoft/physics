@@ -72,6 +72,8 @@ See the next section.
 
 ## 4. The surprise: an exact equality
 
+> **Update, 29 December 2026.** Now [derived in full](WHY-HORIZON.md), [found again blind](BLIND-HORIZON.md) and [refereed](REVIEW4.md). It holds for a charge split along the sphere. It does not hold for a single mass, only for the trace-free part of the tide.
+
 While checking coefficients, two numbers agreed that needn't.
 
 **Statement.** Take a static laboratory at radius r outside a Schwarzschild hole in the Unruh state, with proper acceleration α = M/(r²√(1−2M/r)). Look at the zero-frequency noise, per unit proper time, of the field component of helicity ±s about the radial direction: the field itself (s = 0), the electric field along the sphere (s = 1), the trace-free tidal field along the sphere (s = 2). It equals the noise for uniform acceleration α in flat space, **at every radius**. So a tangential charge splitting decoheres at exactly q²d²α³/6π² quanta per unit time.

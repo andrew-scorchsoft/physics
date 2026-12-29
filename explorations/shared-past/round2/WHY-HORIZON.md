@@ -9,6 +9,15 @@
 
 Charge, spin and a cosmological constant break the equality. The law in part 1 predicts by exactly how much for charge, and on the axis of a spinning hole. Those predictions passed.
 
+> **Corrections, 29 December 2026.** [A separate referee](REVIEW4.md) redid the identity, the mode weights and the absolute constants for light and gravity. The law stands for all three spins. These statements below do **not**:
+> * **FALSE:** "A charge or *mass* held split along the sphere…" It is true for a charge. A single split mass also feels the radial tide, and far away its rate is 1.3 to 10 times the uniform value, depending on how it is moved and held. For gravity the true example is a bar that points east in one branch and north in the other.
+> * **FALSE:** "a non-turning lab on the axis fails the equality even at the horizon." The lab in that calculation is fixed to the distant stars, so it turns relative to its own gyroscopes. One that keeps to its gyroscopes recovers the equality at the horizon.
+> * For a charged hole, "light" always means a *test* field. Real light mixes with gravity there.
+> * With two holes and a smooth outer axis, the ratio between them is 28.5, not 31.
+> * "Up to 4 times" for radial splitting is for charge only. For a mass it reaches 36 in one way of holding the laboratory.
+> * The map to H³ is shown only for s = 0. The review gives the line needed for s = 1 and 2.
+> * No author "asked for this". They left open whether something deeper lies behind the scalar case.
+
 ## 1. The identity (PROVED)
 
 Let z > 1, integer s ≥ 0, and let p be real (p = 0 now, needed for spin later). Put
