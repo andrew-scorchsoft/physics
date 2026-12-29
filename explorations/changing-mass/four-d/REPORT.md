@@ -16,7 +16,7 @@
 
 1. **It needs a mass well below the grain scale.** With mass × spacing near 1, the average is wrong by more than the signal itself after a switch.
 2. **It only works blurred.** Between two single points, the noise after a switch beats the signal at every density.
-3. **It doesn't yet beat the lazy rule by much.** Keeping the *old* mass in the kernel for ever gives similar noise until τ of about 15. The frozen rule wins on the average, by up to four times, and wins on noise only later.
+3. **It doesn't yet beat the lazy rule by much.** Keeping the *old* mass in the kernel for ever gives similar noise until τ of about 15. The frozen rule's average is worse at density 1, then better from density 4 up, by nearly four times at the highest density. It wins on noise only at late times.
 
 ## How far the evidence goes
 
@@ -97,7 +97,7 @@ One source point, one receiver, density 1, switch at t = 10/M ([far.cpp](far.cpp
 
 ## The wall at rest
 
-**In four dimensions even the average fails.** In two dimensions the average was exact and only the noise grew. Here the averaged rule at density 1 grows about e^(0.14 Mτ), read off from peak to peak between τ = 18 and 36. It still grows at mass × spacing 0.71 (about half that rate), and at 0.5 it turns up only after τ of about 45 ([wall_avg.py](wall_avg.py), [wall_q0.txt](wall_q0.txt)). NUMERICAL. The rates are read by eye off a wobbling curve.
+**In four dimensions even the average fails.** In two dimensions the average was exact and only the noise grew. Here the averaged rule at density 1 grows about e^(0.17 Mτ), read off between two similar points of its wobble at τ = 21 and 39. It still grows at mass × spacing 0.71 (about half that rate), and at 0.5 it turns up only after τ of about 45 ([wall_avg.py](wall_avg.py), [wall_q0.txt](wall_q0.txt)). NUMERICAL. The rates are read by eye off a wobbling curve.
 
 ## How the code was checked
 
