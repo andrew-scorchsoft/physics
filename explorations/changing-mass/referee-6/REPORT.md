@@ -45,7 +45,7 @@ Yes, at short times and for a heavy enough field. The true wave has corrections 
 
 **mcH²τ³ + (1/6 − ξ)Rτ/(2m).**
 
-The first part is the clock error. The second is the true wave's own shift. In the flat-space formula (51) of X, Dowker and Surya, for 2D, the same shift appears if you expand it. I solved the wave equation in all six universes and read the difference at the zeros of the true wave ([waves.py](waves.py)). With ξ = 0:
+The first part is the clock error. The second is the true wave's own shift. The nearly flat 2D formula of X, Dowker and Surya, equation (51), contains the same shift once you expand it. I solved the wave equation in all six universes and read the difference at the zeros of the true wave ([waves.py](waves.py)). With ξ = 0:
 
 | Case | mτ | Measured | mcH²τ³ | Both parts |
 | --- | --- | --- | --- | --- |
@@ -100,7 +100,7 @@ So the published average drifts without limit for a uniform source, and passes t
 
 **Two cautions.**
 
-- It's only a massless wave when seen from far away. Just 60% to 75% of κ sits within 6 spacings of the light cone. The rest is spread out to τ of about 3/m ([spread.py](spread.py)). So the scaling is exact for slow, long waves, not for sharp fronts.
+- It's only a massless wave when seen from far away. Only 56% to 75% of κ (at mℓ = 0.1 and 0.3) sits within 6 spacings of the light cone. The rest is spread out to τ of about 3/m ([spread.py](spread.py)). So the scaling is exact for slow, long waves, not for sharp fronts.
 - κ is one number for one mass at one density. It's computed in flat spacetime, and it cures nothing in claim 1.
 
 ## Weakest steps
