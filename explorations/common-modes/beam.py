@@ -152,6 +152,8 @@ def self_test():
     right = 10 * 8 * (sqrt(19) + 1)**2 / (7/8) - 2 * 8 * (sqrt(17) - 1)**2 / (9/8)
     agree(lo, min(2 * left, 3 * left))
     agree(hi, max(2 * right, 3 * right))
+    print("Constant speed, truth and interval", truth, (lo, hi))
+    assert lo < 0 < truth < hi
     # An unequal pair tests mixing in both directions. With v = 2r and
     # E_p[s^2] = 1/7, the luminosity tilt affects the moments alone.
     ramp = replace(source, speed=6, exponent=-1, stream=0, errors=(0, 0))
@@ -160,6 +162,9 @@ def self_test():
     agree(outputs[0], (3*a + b) / 4)
     agree(outputs[1], (a + 3*b) / 4)
     agree(truth, 10 * (9**3 - 3**3 + 18/7))
+    lo, hi = reduce_pair(outputs, cuts)
+    print("Rising speed, truth and interval", truth, (lo, hi))
+    assert 0 < lo < truth < hi
     agree(window(3, (1, 5), cuts)[0], 0)
     try:
         unmixed((1, 1), 0.5, 0)

@@ -32,7 +32,7 @@ and zero outside. This integrates to one in radius, with value and
 derivative zero at both edges. The physical weight is $p_j(R/d)/d$.
 Require a well-defined circular signal with $g(dr)=v_j(r)^2/(dr)$, where
 $g$ is the azimuthal mean inward midplane acceleration. This identification
-is a dynamical assumption. In particular a single ray, a warp or unbounded
+is a dynamical assumption. Require equality as distributions on the windows, so the pairing with the test weight also equals the weak derivative pairing with the mean potential. An almost-everywhere speed alone need not capture a singular force term. In particular a single ray, a warp or unbounded
 vertical disequilibrium need not measure it.
 
 With $J(R)=R^2(1+H^2/R^2)^{3/2}$, define
@@ -211,6 +211,8 @@ check is `python beam.py --self-test`. The invented constant and
 linearly rising speed laws have analytic moments, including an unequal
 pair with non-uniform brightness. The self-test also checks inverse error
 propagation, clipping, signed distance scaling and a singular beam.
+
+**Separate analytic illustration, not part of the prospective test.** In the self-test's arbitrary units with zero tail allowance, the constant-speed record has truth 1500. The interval is about [−2011, 7461], so the method fails to recover even its sign. In the rising-speed record the truth is approximately 7046 and the interval is [2170, 15565]. Here it recovers the positive sign. Both intervals use the same 25% inter-channel mixing and nuisance box. These fixtures verify the mathematics with known inputs. They were not blind predictions.
 
 Only after the freeze has been pushed to the research branch, run `python beam.py --frozen`.
 This explicit switch is a procedural safeguard. The program does not
