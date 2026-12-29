@@ -589,3 +589,16 @@ rivals = "An unrestricted optimiser could use noncoplanar axes or different phas
 status = "ready"
 date = "2026-12-29"
 by = "OpenAI Codex, D221 lead before any optimisation runs"
+
+[[prediction]]
+id = "P41"
+title = "Can one fixed five-path channel beat the rotating detector on all five edges?"
+expect = "At least one of 16 starts and four smooth-minimum stages beats the rotating score by 1e-5 on every edge without a common seed."
+because = "The unrestricted P40 mean gain could leave room for some gain after balancing the edges. This is a fresh numerical conjecture only."
+from = ["P40"]
+where = "explorations/causal-classicality/MINIMUM.md. Disjoint seeds, two waste dimensions and a polar parameterisation."
+fails_if = "No prescribed endpoint beats the benchmark by at least 1e-5 on its weakest edge. Report scoring and feasibility errors over 1e-9."
+rivals = "A strategy that improves the mean only can equalise the edges with a free random rotation. That resource is excluded here."
+status = "ready"
+date = "2026-12-29"
+by = "OpenAI Codex, lead after the mean search and before the fixed-minimum search"
