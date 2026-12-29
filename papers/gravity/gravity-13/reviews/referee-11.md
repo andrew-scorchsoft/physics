@@ -93,7 +93,7 @@ Each block gives the text to find, then what replaces it. I applied all of these
 
 ### 1. A mass that oscillates in time breaks the rule
 
-The biggest fault. The section, its summary, "What we add" and Section 10 all say that the rule handles a mass that changes in time. Theorem 16(b) and the drift bound cover a fixed number of switches and one-way drifts. The records' bound needs the total change along a chain to grow more slowly than τ. A mass that goes up and down for ever isn't covered, and in my runs it's worse than the wall (table below). If you'd rather not quote my numbers before they're rerun in the records, leave out the sentence that starts "At $\rho=1$".
+The biggest fault. The section, its summary, "What we add" and Section 10 all say that the rule handles a mass that changes in time. Theorem 16(b) and the drift bound cover a fixed number of switches and one-way drifts. The records' bound needs the total change along a chain to grow more slowly than τ. A mass that goes up and down for ever isn't covered, and in my runs it's worse than the wall (table above). If you'd rather not quote my numbers before they're rerun in the records, leave out the sentence that starts "At $\rho=1$".
 
 Find:
 
