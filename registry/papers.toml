@@ -928,6 +928,23 @@ read = "final"
 checks = "Separate readers checked the five-anchor proof and the one-sided construction. A fresh reader checked all eight sources and reread the revised paper. The original derivative failure and corrected numerical checks are reproducible. See explorations/histories-select-geometry/PAPER-CHECK.md. No external specialist review."
 
 [[paper]]
+id = "F13"
+title = "Upper tails for ball packings and coverings in regular graphs"
+date = "2026-12-29"
+line = "foundations"
+status = "current"
+folder = "explorations/joint-witness-cones"
+pdf = "packing-witnesses.pdf"
+summary = "If errors can spread, how rare is a network that still guarantees many effective witnesses?"
+verdict = "The same sharp logarithmic cost applies to packing, fractional packing and covering. Under the packing conditions, a calculable fraction of shorter neighbourhoods approach intervals. This is conditional geometry."
+leaves_open = "Can local feedback using the addresses of failed witnesses select those graphs (D232)? Can the propagation test certify every potential source of shared noise?"
+builds_on = ["F08"]
+ai = "OpenAI Codex"
+ai_work = ["OpenAI Codex: literature, derivations, independent calculations and proof attacks, paper, diagram, code and final checks. Andrew Ward directed the synthesis."]
+read = "final"
+checks = "Independent counts, a weighted tree argument, a separate short-ball derivation, blind finite tests and a final paper referee. See paper_review.md. No specialist review."
+
+[[paper]]
 id = "F14"
 title = "The finite cost of modular dilation"
 date = "2026-12-29"

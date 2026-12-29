@@ -72,6 +72,7 @@ flowchart TD
     F09["F09<br/>Incomplete causal orders"]
     F10["F10<br/>Shared storage and decoding"]
     F11["F11<br/>Local conformal flatness from 50 events"]
+    F13["F13<br/>Ball packing and independent evidence"]
     F14["F14<br/>The finite cost of modular dilation"]
   end
   ORIGINAL["2024 experiment"]
@@ -139,6 +140,7 @@ flowchart TD
   G27 --> G34
   G29 --> G34
   G35 --> G38
+  F08 --> F13
   classDef failed stroke:#c0392b,stroke-width:2px
   classDef superseded stroke-dasharray:4 3
   class ORIGINAL failed

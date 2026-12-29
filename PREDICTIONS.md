@@ -41,6 +41,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P36](#p36) | Two resets that agree on classical-input spectator fringes can have different coherent errors | ✅ Came true | R486, R509 |
 | [P38](#p38) | Correcting the transverse shift restores the full derivative and predicts a fresh pentagon and two wave profiles | ✅ Came true | P37 |
 | [P42](#p42) | Six flashes give forbidden arrival rankings in a static product and a vacuum wave | ✅ Came true | R515 |
+| [P43](#p43) | A paired failure check alters reach and the next sealed record law | ✅ Came true | R543 |
 | [P44](#p44) | A small change of state destroys an accurate finite modular clock | ✅ Came true | R285 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
@@ -560,6 +561,19 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** Any wrong sign, missing guard margin, unbracketed wave root, precision disagreement or failed control.
 - **Who else would predict it:** A flat refracting medium can also give the static rankings. These simulations could check the geometry and readout, without certifying the physical origin of the cone.
 - **What happened (2026-12-29):** Frozen at 2b07fff5. All 336 timings and 56 rankings per family passed with guard margins at both precisions. Each bare flat control lost 48 rankings. The static optical twin preserved all of them. See TESTS.md. Synthetic only.
+
+<a id="p43"></a>
+### P43 · A paired failure check alters reach and the next sealed record law
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** On a two-state switch orbit at fixed reader accuracies the paired demand lowers the fresh joint affinity by 2^-21, flood size by 3/2048 and withheld walk probability by 1/32768 versus split demand.
+- **Why:** Overlapping one-step fault cones raise simultaneous loss and hence the probability of triggering the same reversible switch.
+- **Follows from:** [R543](RESULTS.md#r543)
+- **Where to look:** explorations/joint-witness-cones/FREEZE.md. Exhaustive synthetic experiment, with memory and fractional controls.
+- **We'd be wrong if:** Any frozen gap, matched control, refresh affinity or held-out probability fails the specified comparison.
+- **Who else would predict it:** A common routing gate can give both species the same effective wiring on an unchanged substrate.
+- **What happened (2026-12-29):** Frozen at f7045d4e. Both implementations matched the three gaps, zero-shift controls, octahedron and all four-write overlaps. See TESTS.md. Synthetic only.
 
 <a id="p44"></a>
 ### P44 · A small change of state destroys an accurate finite modular clock

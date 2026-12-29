@@ -541,6 +541,15 @@ None of this says whether a result matters, or whether specialists already know 
 | [R534](#r534) | A non-conformally-flat ultrastatic spacetime and a flat lab with one scalar refractive index have identical laws for every finite adaptive stationary-clock and ray experiment with the stated matched local instruments. A second carrier coupled to the background separates the pair. | ✅ Proved | 👀 Read only | [notes](explorations/records-complexity-spacetime-synthesis/TWINS.md) |
 | [R535](#r535) | P42 passed all 336 timing comparisons per family. Minimum arrival gaps exceeded 31 and 58 guard widths in the static product and the vacuum wave respectively. Both bare flat controls lost 48 of the 56 rankings. | 🔢 Numerical |  | [notes](explorations/records-complexity-spacetime-synthesis/TESTS.md) |
 | [R536](#r536) | Demanding persistent, separately readable computational records forces short-range geometry, identifies its background cone and fixes universal gravity. | ❌ False |  | [notes](explorations/records-complexity-spacetime-synthesis/LEDGER.md) |
+| [R537](#r537) | At fixed degree D at least three, growing sublinear radius r and 0<c<3/(D+1), the negative log probability of packing, fractionally packing or needing to cover with at least cN/r balls is asymptotic to (D/2−1)(D+1)c N log₂ N/3. | ✅ Proved | 👀 Read only | [F13](PAPERS.md#f13) |
+| [R538](#r538) | Conditional on either packing event in R537, a fraction (D+1)c/3 of sites have shorter h-balls approaching a rooted interval after rescaling, with size asymptotic to 2(D+1)h/3. | ✅ Proved | ✍️ Worked out again | [F13](PAPERS.md#f13) |
+| [R539](#r539) | For independent site sources on a fixed graph and common marginal affinity cap p, the largest joint affinity is p to the fractional packing number of the source cones. | ✅ Proved | 👥 Found twice | [F13](PAPERS.md#f13) |
+| [R540](#r540) | For a five-path detector with a persistent hidden neighbour the observable guesses have an exact renewal rate and prefactor. A five-dimensional coherent return achieves the maximum distance to input dephasing at every length. | ✅ Proved | 👀 Read only | [notes](explorations/joint-witness-cones/BLIND.md) |
+| [R541](#r541) | At least (1/20−o(1))N log₂ N actual four-port path flips are necessary to form the all-site D227 event with probability bounded away from zero under a work cap. | ✅ Proved | 👀 Read only | [notes](explorations/joint-witness-cones/LOCAL.md) |
+| [R542](#r542) | In the fixed OR detector, all-site transcript affinity equals the probability of the first paired failure opportunity per frame on any graph of diameter at most r. Informative slow outputs can make activation exponentially rare. | ✅ Proved | 👀 Read only | [notes](explorations/joint-witness-cones/LOCAL.md) |
+| [R543](#r543) | A paid simultaneous check changes the unconditional graph and fresh pair affinity under a fixed reversible proposal. Positive activation from O(N) fair bits alone cannot make the R537 event typical at any predetermined epoch. | ✅ Proved | 👀 Read only | [notes](explorations/joint-witness-cones/FEEDBACK.md) |
+| [R544](#r544) | P43 passed. On the two-state fixture, paired checking reduces the fresh affinity by 1/2097152 and the held-out walk probability by 1/32768. | 🔢 Numerical |  | [notes](explorations/joint-witness-cones/TESTS.md) |
+| [R545](#r545) | Two swappable propagation probes, matching final seed responses and complete report laws always identify whether microscopic wiring changed. | ❌ False |  | [notes](explorations/joint-witness-cones/AUDIT.md) |
 | [R546](#r546) | For a calibrated energy E, translation window A, boost window S, AE and S at least one and small vector error ε, put F=AE exp(S)/ε. The optimal joint dimension is of order SF and boost bandwidth of order F. | ✅ Proved | 👥 Found twice | [F14](PAPERS.md#f14) |
 | [R547](#r547) | In the standard representation of a matrix factor, size of order √(SF) and log condition number of order F suffice and are necessary, even with vacuum and reflection. Certifying the promised phase error from copies alone costs at least exp(πF/32)/(3d) copies for d no larger than exp(πF/32). | ✅ Proved | 👀 Read only | [F14](PAPERS.md#f14) |
 | [R548](#r548) | Under positive translations, vacuum invariance, modular reflection, one-sided whole-factor near inclusion and left preparation of success at least one half, the minimum translation cap approaches twice E exp(S) as both errors vanish. | ✅ Proved | ✍️ Worked out again | [F14](PAPERS.md#f14) |
@@ -5872,6 +5881,93 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** The copying update can leave a uniform wiring unchanged. Matching ray laws hide a different background. The already calibrated stress control R495 still predicts different held-out responses.
 - **Source:** [notes](explorations/records-complexity-spacetime-synthesis/LEDGER.md)
+
+<a id="r537"></a>
+### R537 · ✅ Proved
+
+**At fixed degree D at least three, growing sublinear radius r and 0<c<3/(D+1), the negative log probability of packing, fractionally packing or needing to cover with at least cN/r balls is asymptotic to (D/2−1)(D+1)c N log₂ N/3.**
+
+- **Why:** Localise the distance-three net by grouping fast centres, charge their tree heights, count the slow fraction and attach many thin regular pieces to an arbitrary regular core.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Uniform connected simple labelled ensemble. This prices a graph event and supplies no local generator.
+- **Source:** [F13](PAPERS.md#f13)
+
+<a id="r538"></a>
+### R538 · ✅ Proved
+
+**Conditional on either packing event in R537, a fraction (D+1)c/3 of sites have shorter h-balls approaching a rooted interval after rescaling, with size asymptotic to 2(D+1)h/3.**
+
+- **Why:** Geodesic stars exhaust the weighted slow mass. Excess volume and distance to the geodesic vanish relatively. A separate argument and a paper review checked the interval estimate.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** h is the smaller of the integer parts of √r and ln N. The metric is the restricted graph metric. This does not describe the remaining sites or force a dimension globally.
+- **Source:** [F13](PAPERS.md#f13)
+
+<a id="r539"></a>
+### R539 · ✅ Proved
+
+**For independent site sources on a fixed graph and common marginal affinity cap p, the largest joint affinity is p to the fractional packing number of the source cones.**
+
+- **Why:** Independent weighted Cauchy and Finner derivations. The known simultaneous-event extremiser, applied to erasures, attains the value with a coherent marker return.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Backward supports and independent inputs are supplied. One particular detector can do much better.
+- **Source:** [F13](PAPERS.md#f13)
+
+<a id="r540"></a>
+### R540 · ✅ Proved
+
+**For a five-path detector with a persistent hidden neighbour the observable guesses have an exact renewal rate and prefactor. A five-dimensional coherent return achieves the maximum distance to input dephasing at every length.**
+
+- **Why:** Separate alternating runs, diagonalise the difference for each sealed word and combine words with disjoint supports or aligned differences. An independent filter tested eighteen cases.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The controller needs coherent seed control for the attainment example. No claim about a one-bit optimum or general hidden Markov devices.
+- **Source:** [notes](explorations/joint-witness-cones/BLIND.md)
+
+<a id="r541"></a>
+### R541 · ✅ Proved
+
+**At least (1/20−o(1))N log₂ N actual four-port path flips are necessary to form the all-site D227 event with probability bounded away from zero under a work cap.**
+
+- **Why:** Encode inverse local moves by participant lists of 32 symbols, then use the D223 labelled event probability.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A graph grammar counting application. This permits highly parallel schedules.
+- **Source:** [notes](explorations/joint-witness-cones/LOCAL.md)
+
+<a id="r542"></a>
+### R542 · ✅ Proved
+
+**In the fixed OR detector, all-site transcript affinity equals the probability of the first paired failure opportunity per frame on any graph of diameter at most r. Informative slow outputs can make activation exponentially rare.**
+
+- **Why:** Every site sees every seed on the initial fast graphs. On a qualifying slow graph the product of individual erasure probabilities controls total silence.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Fixed independent seed probabilities, no switch before a failure and predetermined trial allowance.
+- **Source:** [notes](explorations/joint-witness-cones/LOCAL.md)
+
+<a id="r543"></a>
+### R543 · ✅ Proved
+
+**A paid simultaneous check changes the unconditional graph and fresh pair affinity under a fixed reversible proposal. Positive activation from O(N) fair bits alone cannot make the R537 event typical at any predetermined epoch.**
+
+- **Why:** Pair a graph with its involution. For the scale obstruction the uniform measure divided by the activation function is invariant.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The conditional proposal must preserve uniform measure, with the same positive activation function through time. Address-dependent repair can escape this argument.
+- **Source:** [notes](explorations/joint-witness-cones/FEEDBACK.md)
+
+<a id="r544"></a>
+### R544 · 🔢 Numerical
+
+**P43 passed. On the two-state fixture, paired checking reduces the fresh affinity by 1/2097152 and the held-out walk probability by 1/32768.**
+
+- **Why:** A blind enumerator and an independent matrix and filtering calculation matched the frozen values and controls.
+- **Weak point:** Synthetic, under fixed matched slots and paid auxiliary registers.
+- **Source:** [notes](explorations/joint-witness-cones/TESTS.md)
+
+<a id="r545"></a>
+### R545 · ❌ False
+
+**Two swappable propagation probes, matching final seed responses and complete report laws always identify whether microscopic wiring changed.**
+
+- **Why:** Two four-regular blocks differ in triangle count. Their gateway distances and long-radius balls agree. A common gate hides the changed bonds from every public policy. A trusted one-hop bypass detects them.
+- **Source:** [notes](explorations/joint-witness-cones/AUDIT.md)
 
 <a id="r546"></a>
 ### R546 · ✅ Proved

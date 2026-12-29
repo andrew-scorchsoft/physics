@@ -3532,6 +3532,14 @@ notes = "explorations/records-complexity-spacetime-synthesis/README.md"
 id = "D227"
 title = "Can a reversible local update approach the cost of slow reach?"
 status = "next"
+importance = 3
+tractable = 3
+checkable = 4
+data = 1
+novel = 3
+fit = 5
+outcome = "R541–542. A path-flip library costs at least (1/20−o(1))N log₂ N actual flips on high-probability success. Fixed double-loss feedback can need exponentially many fresh trials."
+verdict = "PARTIAL. Sparse schedules and this feedback mechanism fail. The leading-clean-cost question for unrestricted parallel local controllers stays open."
 question = "On a uniform connected labelled four-regular graph, can a uniform, relabelling-covariant, bounded-radius reversible rule generate a graph with all radius r balls at most r³ for r=ceil((ln n)²), while retaining two separate n-bit copies, at leading clean cost n log₂ n and in polylogarithmic time?"
 why = "The best unconstrained permutation explicitly selects the desired event. A local cost gap would limit proposed dynamical explanations of locality."
 first = "Specify the local degree-preserving switches, charge selector and workspace bits and prove a finite-depth obstruction or construction. Use independent floods on the final wiring. Compare the same update with verification disabled."
@@ -3540,7 +3548,7 @@ from = ["R530","R531"]
 spark = "Connected chains attain the counting exponent, but a table implementing the attaining permutation can be exponentially large. The equal-log control leaves the graph distribution unchanged."
 closest = "Konopka 0805.2283 studies graph entropy. Arrighi and Martiel 1607.06700 consider localisability. Neither provides this simultaneous cost and depth."
 searched = "29 December 2026. EMERGENCE and FINAL-SEARCH. Checked graphity, local graph dynamics, rewiring and graph counting. No resolution located."
-notes = "explorations/records-complexity-spacetime-synthesis/RESTART.md"
+notes = "explorations/joint-witness-cones/LOCAL.md"
 
 [[direction]]
 id = "D228"
@@ -3555,6 +3563,42 @@ spark = "The static optical twin matches every scheduled stationary probe. The p
 closest = "Gordon optical geometry and Fathi and Thompson 1602.08341 distinguish matching optical metrics from arbitrary beam data. Earliest-light reconstruction starts from a stronger observation law."
 searched = "29 December 2026. PRIOR and FINAL-SEARCH cover propagation, delay, timing, inverse geometry and optical analogues. No complete calibrated protocol located."
 notes = "explorations/records-complexity-spacetime-synthesis/RESTART.md"
+
+[[direction]]
+id = "D229"
+title = "Can the same physical probes certify independent evidence and restricted reach?"
+status = "done"
+importance = 3
+tractable = 4
+checkable = 5
+data = 2
+novel = 3
+fit = 5
+outcome = "F13 and R537–545. The sharp guarantee across independent-site fault laws has a graph-counting price and a conditional interval limit. A paid verification request changes wiring on a finite example. A shared gate defeats physical identification."
+verdict = "PARTIAL. A conditional mathematical link and a feedback obstruction. Neither the rare ensemble nor independent sources have been derived from fundamental physics."
+question = "Under one paid dynamics can verification change unconditional reach, and can the probes also certify the noise correlations that limit interference?"
+why = "An observer using evidence to infer a geometry needs to distinguish shared acquisition and shared transport from genuinely independent records of a common influence structure."
+first = "Use a five-path marked input, refreshed faults and swappable recorders. Hold out a second propagation test. Charge formation, comparison and failed probes separately."
+kill = "An existing result covers the joint experiment, the geometry is programmed into the score, or a shared layer matches the entire intervention law."
+from = ["D211","D219","D223","D227"]
+spark = "Andrew asked for a common physical origin of reliable histories and causal reach. The two predecessor bounds condition on different physical inputs."
+closest = "D223 and the pinned Foundations 12 in PR 112. The restricted graph experiment is a precursor to the emergence question in Q0034."
+searched = "29 December 2026. Independent screens on acquisition, adaptive networks, graph counting, upper tails, calibration and interval limits. See the searches in the exploration."
+notes = "explorations/joint-witness-cones/README.md"
+
+[[direction]]
+id = "D232"
+title = "Can the identity of a failed witness steer local rewiring at scale?"
+status = "next"
+question = "Can a fixed reversible parallel controller use which independently challenged readers disagree to change the leading graph probability cost, under the same detector law, clean budget and traffic as a split-frame control?"
+why = "Changing only the rate of an unbiased proposal leaves a severe concentration bound. A directional response would couple the operational need to the topology."
+first = "Give the controller only local error syndromes and fresh blinded challenges, with no radius input or quality oracle. Bound the change in the probability of high fractional packing by measuring how far the conditional proposal moves uniform measure. Compare a permutation of the same syndrome addresses."
+kill = "A likelihood-ratio bound forces subleading bias at every allowed horizon, or the controller embeds a preferred network, loses failures or needs an unpaid choice of fault geometry."
+from = ["F13","D227","D229"]
+spark = "The paired pilot changes finite reach, yet its trigger becomes rare and its uniform-preserving switch cannot pay the counting cost."
+closest = "Jump-chain reweighting and adaptive graph models are covered in final_search.md and priorB.md. Their hypotheses do not supply this resource-limited comparison."
+searched = "29 December 2026. Checked failure-driven updates, adaptive networks, location-dependent repair, local flips, jump chains and conditioned graph costs including indexed arXiv, Zenodo and GitHub results. No matched protocol located."
+notes = "explorations/joint-witness-cones/RESTART.md"
 
 [[direction]]
 id = "D230"
