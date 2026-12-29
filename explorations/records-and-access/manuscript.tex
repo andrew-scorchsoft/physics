@@ -1,0 +1,202 @@
+\input{style}
+\newcommand{\M}{\mathcal M}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\Ad}{\operatorname{Ad}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\one}{\mathbf1}
+\begin{document}
+\raggedbottom
+\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}MATHEMATICAL PHYSICS\hfill FOUNDATIONS 16\quad / \quad WORKING PAPER}
+\vspace{6mm}
+
+{\sffamily\bfseries\fontsize{26}{29}\selectfont\color{ink}What a fixed verifier can see\par}
+\vspace{2mm}
+{\sffamily\large\color{teal}Forward errors and reverse witnesses in a finite modular experiment\par}
+\vspace{4mm}
+{\small Andrew Ward's research programme\enspace $\cdot$\enspace Version 1, 29 December 2026\par}
+{\small Andrew Ward directed the investigation. OpenAI Codex agents supplied the mathematics, writing and internal reviews. No external specialist validation.\par}
+\vspace{3mm}
+{\color{teal}\hrule height 1pt}
+
+\ssec{Abstract}
+A laboratory can look approximately closed under translation while one of its observables stays far from the translated algebra. The result depends on how the observer tests both statements. We determine the optimal forward error in a finite fermionic experiment among interactions acting freely on one full vacuum column. A programmable interaction removes the logarithmic cost of a previously studied common parity coupling. Its reverse test uses a cut-dependent right program on a fixed reference. Keeping both the state and the right operation fixed costs a growing factor in the one-letter forward error for the same packet family. We also give a three-comparison protocol that exposes a forward error without reversing time if the verifier can transport two specified operations on the reference.
+
+\section{Which experiment is fixed?}
+Let $\M$ be a left matrix factor on Hilbert--Schmidt space, $\M'$ its right factor, $Jx=x^*$, and $\Omega=\sqrt\rho$ for a faithful density matrix. Write $\alpha_a=\Ad_{U(a)}$ for one group $U(a)=e^{iaP}$ with $P\ge0$, $JPJ=P$ and $P\Omega=0$. A proposed interval observable $Z\in\M$ is unitary. The three requirements in [1] are
+\begin{align*}
+ \dist(\alpha_a(V),\M_1)&\le\theta &&(0\le a\le e),\\
+ \norm{[Z,\alpha_a(V)]}&\le\epsilon_{\rm com} &&(1\le a\le2),\\
+ \dist(Z,\alpha_a(\M))&\ge 1-\eta &&(1\le a\le2).
+\end{align*}
+Here $\M_1$ is the contraction ball. The first two tests run over a specified word list. The last distance allows different norm witnesses at different cuts. For a single state $x$ and a single right unitary R, an additional experiment asks for a substantial mean of $\norm{[\alpha_{-a}(Z),R]x}^2/4$. This is a balanced interferometer probability when the two orders can actually be controlled.
+
+\take{The order of the choices matters. A large operator distance at every cut does not ensure a large signal from one fixed preparation and right operation.}
+
+\clearpage
+\section{A forward-only test with two calibrations}
+This first result holds without the fermion model. Fix a cut and write $U=U(a)$. Let $Y\in\M'$ be unitary, $A=JZJ$, $B=JYJ$. Suppose a verifier has linear unitaries $A,A'\in\M'$ and $B,V\in\M$. Define
+\[
+ d=\norm{(UA-A')\Omega}+\norm{(UV-B)\Omega},\qquad
+ g=\norm{UVA\Omega-BA'\Omega}.
+\]
+The operator V must be a reusable operation of the left laboratory for the conclusion to challenge that laboratory's forward bound.
+
+\boldlead{Proposition 1.} For $r=\norm{[U^*ZU,Y]\Omega}$,
+\[
+ \boxed{\quad \dist(UVU^*,\M)\ \ge\ (g-d)/2\ \ge\ r/2-d .\quad}
+\]
+Apply J to the reverse vector. It becomes $UAU^*B\Omega-BUA\Omega$. Replace $U^*B\Omega$ by $V\Omega$ and $UA\Omega$ by $A'\Omega$. Since $AV=VA$, the resulting vector has norm g, at cost at most d. Now start with $[UVU^*,A']\Omega$. Replace $U^*A'\Omega$ by $A\Omega$ and $UV\Omega$ by $B\Omega$. Since $A'B=BA'$, one reaches the same vector for the same cost. Subtract any left representative inside this latter commutator and divide by two. \done
+
+\ssec{Experimental meaning}
+Each of the three residuals uses one forward call per shot. On the idle branch insert U on $\Omega$. For g apply VA before the common U in one arm and $BA'$ after it in the other. Neither a gate for J nor a controlled inverse of U is required. The forward inequality using g and d does not need J. For $g\ge1.8$ and $d\le0.1$, the forward distance is at least 0.85. Lower and upper confidence limits can be inserted directly.
+
+For pure complete output paths with cross term z the ideal minus probability is $(1-\operatorname{Re}z)/2$. A calibrated scalar visibility c replaces z by $cz$. Estimate both quadratures against the idle reference, counting every null or failed outcome. If each scalar probability is resolved to $\xi$ and $|c|\ge v>2\sqrt2\xi$, division bounds the error of the corrected minus probability by $2\sqrt2\xi/(v-2\sqrt2\xi)$. Sum errors before taking claims about norms. Vanishing visibility or unaccounted controllers invalidate this procedure.
+
+A fresh source of $V\Omega$ need not implement V on other inputs. Nor does an abstract antiunitary supply the corresponding laboratory controls. The proposition prices those missing calibrations explicitly. Other forward-only correlator protocols [2,3,8] use different inputs and measurements.
+
+\clearpage
+\section{The cost with variable witnesses}
+
+Use the group, state and packet conventions specified below. Let $F_a$ be the free evolution, o the vacuum dyad, $T o=\Omega$, $\tau=4\norm{T-I}=O(M^{-6})$. Require $\widetilde U_a=T^*U(a)T$ to equal $F_a$ on every $|x\rangle\langle0|$. This condition is much stronger than calibration of single-particle lines. There are M groups and two flavours A,C. The normalised packet $v_t$ evolves freely in the span of one mode per group per flavour. Use fields $\gamma(u)=c^*(u)+c(u)$, with anticommutator $2\operatorname{Re}\langle u,v\rangle$ and $\norm{\gamma(u)}=\norm u$. Write $Z_t=i\gamma_A(v_t)\gamma_C(v_t)$ and $Z=Z_0$.
+
+Allow products of at most L letters. A letter is any contraction of one group's field algebra, either packet field or $Z_t$ for $0\le t\le e$. Odd fields are accessible spin operators. Coherent queries allow arbitrary address rotations and address-controlled unitary letters, with the M-dimensional address retained on the left. Translate the entire word once.
+
+\boldlead{Theorem 2.} For reverse distance $1-O(M^{-6})$ throughout the window, the optimal orders of $\theta$ along the sizes of Section 4 in the stated class are
+\[
+ \begin{array}{ll}
+ \Theta(\sqrt{L/M}) & 1\le L\le(M/2)^{1/3}\text{ for products},\\
+ \Theta(\min(L/\sqrt M,1)) & L\ge1\text{ for coherent queries}.
+ \end{array}
+\]
+The example also attains these orders for the commutator bounds. The matching lower orders follow from [1, Props. 1--2] on the single A excitation with quiet vacuum. In [1, Theorem 6] the corresponding forward orders with common parity were $\min(L\sqrt{\log M/M},\log M\sqrt{L/M})$ and $L\sqrt{\log M/M}$ in the shorter range.
+
+\ssec{Lower bounds}
+At a cut put $D_a=F_{-a}\widetilde U_a$ and $\delta=\theta+\tau$. After removing T and conjugating back by F, $D_aVD_a^*$ is within $\delta$ of a left contraction. On the right-vacuum column it equals V. The same approximant on every input thus differs from V by at most $\delta$. Hence
+\[
+ \norm{[D_a,V]}\le2\delta,\qquad
+ \dist(Z,\alpha_a(\M))\le\tau+\norm{[D_a,Z_{-a}]}.
+\]
+The second inequality tries $Z_{-a}$ before translation. Write either packet field at $-a$ as $\sum b_jG_j$ with $b_j\ge0$, $\sum b_j^2=1$, phases absorbed into the group fields $G_j$. Partition into blocks of length at most L. In each block average $D_a$ over conjugations by all subset products of its fields. Signs cancel under conjugation, so the average commutes with each field there, and moves $D_a$ by at most $2\delta$. Thus the block commutator costs at most $4\delta$ times its coefficient Euclidean norm. Sum by Cauchy--Schwarz and use both flavours to obtain $1-\eta\le\tau+8\delta\sqrt{\lceil M/L\rceil}$.
+
+\clearpage
+\ssec{Coherent lower bound}
+Let $Q=\sum |j\rangle\langle j|\otimes G_j$, s the uniform address and b the coefficient vector. The address block from s to b is $\gamma(v_{-a})/\sqrt M$. Put $P_x=|x\rangle\langle x|\otimes I$. For odd $k=2m+1\le L$ the block of
+\[
+ [Q(2P_s-I)Q^*(I-2P_b)]^m Q
+\]
+is $\sin(kz)\gamma(v_{-a})$ for $z=\arcsin(1/\sqrt M)$. Indeed $Q(s\otimes y)$ has component $\sin z$ along $b\otimes\gamma(v_{-a})y$ and the adjoint block projects this direction back with the same factor. The two reflections rotate their plane by $2z$ [4]. Compress the commutator with $D_a$ using these addresses and sum the two flavours. This gives $1-\eta\le\tau+4\delta/|\sin(kz)|$. Use the largest odd $k\le\min(L,\sqrt M)$.
+
+\section{An interaction attaining both rates}
+We give the parameters to specify one positive translation and its modular comparison. We use [1, §§3,6,11] for the clock estimate. Let $r$ be a large integer, $g_0=\lceil e^{cr}\rceil$ for sufficiently small fixed $c>0$, $M=(r+1)g_0$. Use $E_j=1+j\pi/4$, $p_j=2^{-r}\binom rj$ for $0\le j\le r$. Give each energy at least $\lfloor g_0/2\rfloor+\lfloor Mp_j/2\rfloor$ groups, distributing the remainder arbitrarily. Within each flavour let $e_j$ be the normalised sum of calibrated lines at that energy,
+\[
+ v_t=\sum_j\sqrt{p_j}\,e^{it E_j}e_j .
+\]
+Group mass is at most $2/M$. The overlap modulus is $|\cos(\pi(t-u)/8)|^r$. In particular the overlap between times in $[-2,-1]$ and $[0,2e]$ is at most $\epsilon=M^{-8}$ by shrinking c, since $2+2e<8$.
+
+Each group and flavour has $n=\lceil3\pi e E_r M/2\rceil$ modes. In the Fourier basis $f_l(x)=e^{i\pi lx}/\sqrt n$ on $x=2j/n$, $0\le l,j<n$, put $kf_l=\pi l f_l$, $w=\sqrt{2/n}\sum_l\sin(\pi l/n)f_l$ and $Q_w=I-ww^*$. On a group of energy E set
+\[
+ h=E(ww^*+Q_w\operatorname{diag}(e^{\min(x,2-x)})Q_w).
+\]
+Use h,k also for direct sums. On Fock space with $d_*=2Mn$ modes take
+\[
+ H=d\Gamma(h),\quad F_a X=e^{iaH}Xe^{iaH},\qquad
+ \rho\propto\exp[-2\pi d\Gamma(k+\lambda_0 I)],\quad
+ \lambda_0=\log(d_* M^{12})/(2\pi).
+\]
+Here $d\Gamma$ sums the generator over occupied particles. The vacuum probability is at least $1-M^{-12}$. Rotate o to $\Omega$ in their real plane, extend complex linearly and leave its orthogonal complement fixed. This gives the stated T and $\tau$.
+
+
+\clearpage
+\ssec{A conserved choice of packet}
+Use one unused C energy eigenmode orthogonal to w per group for program bits. Let $P_b$ project onto a string of these occupations. Take $K=M^8+1$ equally spaced points $a_i$ on $[1,2]$. Give each a distinct $q=1+\lceil\log_2 K\rceil$ bit label beginning with one. Repeat each bit $h_0=\lfloor M/(3q)\rfloor$ times and append $\lfloor M/3\rfloor$ ones, filling spare positions with zeros. The resulting centres $b^i$ are separated by at least $h_0$ in Hamming distance and far from zero. Put
+\begin{align*}
+ f_i(b)&=(1-4d_H(b,b^i)/h_0)_+,\qquad C_i=\sum_b f_i(b)P_b,\\
+ A_i&=c_A^*(v_{-a_i})c_A(v_{-a_i}),\qquad S X=\sum_i A_i X C_i,\\
+ W&=\exp(i\pi(S-JSJ)),\qquad U(a)=TWF_aW^*T^* .
+\end{align*}
+At most one coefficient is positive per string. The $A_i$ commute with all $C_j$, so S commutes with $JSJ$. Anti-linearity gives $JWJ=W$. W fixes both vacuum rows and columns. Thus P is positive, $JPJ=P$ and $U(a)\Omega=\Omega$.
+
+The true boost $B(s)X=\rho^{is/(2\pi)}X\rho^{-is/(2\pi)}$ preserves positive particle number on a vacuum column. There W and T are inert. On calibrated w lines the error of $U(a)B(s)$ versus $B(s)U(ae^s)$ is bounded by $1/M$ for $|a|\le1$, $0\le s\le1$, by the Fourier clock bound in [1]. Exterior degree j costs at most $j/M$. This is a phase test on designated lines, with $\log\kappa(\rho)=\Theta(M^3\log^2 M)$. A small trace error in the state does not control its logarithm.
+
+\ssec{All forward inputs}
+For a product V let G denote the at most L individually used groups. Delete G from each packet in S without renormalising. The number operator changes by at most $2\sqrt{2L/M}$ by the field relations and disjoint program blocks. The modified S commutes with all individual letters in G by disjoint even commutation [5]. Its commutator with a packet letter is at most $2(\epsilon+2L/M)$ by the overlap bound and Cauchy--Schwarz on G. These estimates also apply to the free image of V.
+
+In $JSJ$ set the bits of G to zero when evaluating the coefficient functions. The result commutes with the word and its free image. At most two active labels enter the difference, each changing by at most $4L/h_0$. Integrating the exponential therefore bounds the commutators of W and $W^*$ with either word by
+\[
+ B_L=\pi(4\sqrt{2L/M}+2L(\epsilon+2L/M)+16L/h_0).
+\]
+
+\clearpage
+The distance from the free image is at most $2B_L+\tau=O(\sqrt{L/M})$ for $L^3\le M/2$. For the free commutator pull Z back to $Z_{-a}$. Deleting G from its two fields costs at most $4\sqrt{2L/M}$ in commutator norm. Anticommuting the remaining fields through packet letters costs at most $8L(\epsilon+2L/M)$. Add twice the distance from the free image. For coherent queries use the maximum one-letter bound over the address blocks and telescope L times, capping both norms by constants.
+
+\ssec{Reverse separation}
+Commute W past Z at cost $2\pi\epsilon$. Since $JSJ$ commutes with $Z_{-a}$,
+\[
+ \norm{U(a)^*ZU(a)-e^{i\pi S}Z_{-a}e^{-i\pi S}}\le\tau+2\pi\epsilon.
+\]
+The comparison operator is $Z_{-a}$ on the zero string. On the nearest centre it reflects the A field about the perpendicular complement of $v_{-a_i}$. It is therefore within $2E_r M^{-8}$ of $-Z_{-a}$. Every left operator acts identically on these two right sectors. Half their norm difference proves the reverse lower bound and completes Theorem 2. \done
+
+A right spin flip taking zero to this centre exhibits the commutator on o and hence on $\Omega$ up to $O(M^{-6})$. It changes $\Theta(M)$ bits. Fewer than $\lfloor M/3\rfloor-h_0/4$ program excitations cannot activate any coefficient. On an accessible spin array a parallel flip takes one layer but still uses order M operations. For Proposition 1 take $V=F_{-a}BF_a$ and $A'=F_aAF_{-a}$. The two calibrations are exact on o before T and have error $O(M^{-6})$ on $\Omega$. They require controls for local energy phases and both packet ports. Giving the mirror program to the left laboratory violates the forward bound if it counts as affordable.
+
+\section{A lower bound for a fixed verifier}
+There is a cost to keeping the physical witness fixed which applies beyond this construction. Regard $\mathbb C^M$ as a real Euclidean space of dimension $2M$. For any probability law $\mu$ on $[1,2]$ let
+\[
+ H_\mu=\int v_{-a} v_{-a}^{\mathsf T}\,d\mu(a),\qquad \lambda=\norm{H_\mu}.
+\]
+The transpose uses real coordinates.
+
+\boldlead{Theorem 3.} In the free-column class of Section 3, for any fixed unit input x and fixed right unitary R,
+\[
+ \left(\int\norm{[U(a)^*ZU(a),R]x}^2\,d\mu(a)\right)^{1/2}
+ \le 2\tau+4\delta+24\sqrt M\,\delta\,\lambda^{1/6}.
+\]
+Only Z at times $[0,1]$ and the individual calibrated field quadratures at time 2 need the forward error bound. The input must be fixed before the cut is drawn.
+
+\clearpage
+\ssec{Proof by inserting one matching pair}
+Set $D=D_2$. From $D=F_{-a}D_{2-a}F_aD_a$ and the bound for $[D_{2-a},Z]$,
+\[
+ \norm{U(a)^* Z U(a)-D^*Z_{-a}D}\le\tau+2\delta .
+\]
+Since R commutes with $Z_{-a}$ it remains to bound $\norm{[D,Z_{-a}]y}$ in root mean square for $y=x,Rx$ and sum the two bounds. For either flavour and fixed unit z the real-linear map $v\mapsto[D,\gamma(v)]z$ has squared Hilbert--Schmidt norm at most $b^2=2M(2\delta)^2$ by the field quadratures. For a random unit direction v with second moment norm h,
+\[
+ \mathbb E\norm{[D,\gamma(v)]z}^2\le b^2 h .
+\]
+The same bound holds conditionally for a fixed conditional input.
+
+Write $f(P)=P^*DPy$ for unitary words P. A left step by a field G costs $\norm{[D,G]Py}$. Take k independent draws $v_j=v_{-a_j}$, with corresponding fields $A_j,C_j$ in the two flavours, and an independent uniform index i. Compare three paths in root mean square.
+
+\textbf{1.} From I to $P=A_k\cdots A_1$ the independent steps cost at most $kb\sqrt\lambda$ in total.
+
+\textbf{2.} From $A_i C_i$ to $PC_i$ left multiply in ascending order by $A_i A_j A_i$ for $j<i$, followed by $A_j$ for $j>i$. The first multipliers telescope. By the field relations conjugation reflects $v_j$ about the real line through $v_i$. Conditional on $i,v_i$, the next direction is independent of the preceding path and its second moment has unchanged norm. This costs at most $(k-1)b\sqrt\lambda$.
+
+\textbf{3.} The final comparison of P to $PC_i$ can use $C_iP$, since the sign cancels in f. Conditional on the entire list, i remains uniform. The mean squared cost is at most $b^2\norm{\sum v_jv_j^{\mathsf T}}/k$. This sum has the same norm as the Gram matrix. The expected squared Frobenius norm off its diagonal is $k(k-1)\tr H_\mu^2\le k(k-1)\lambda$. Thus the cost is at most $b\sqrt{1/k+\sqrt\lambda}$.
+
+The distance of $f(I)$ from $f(A_iC_i)$ is precisely the desired commutator norm. With $k=\lfloor\lambda^{-1/3}\rfloor\ge\lambda^{-1/3}/2$ the sum is at most $(2+\sqrt3)b\lambda^{1/6}$. Apply this twice and include the initial replacement in both orders. \done
+
+For uniform cuts the frame norm is bounded by the maximum absolute row integral of the symmetric Gram kernel. Indeed the operator taking scalar functions to their integral against $v_{-a}$ gives the two operators by multiplication with its adjoint in opposite orders. The kernel is bounded by $\exp(-r\pi^2(a-t)^2/128)$, giving $\lambda\le\sqrt{128/(\pi r)}$. A constant positive mean minus probability thus forces $\theta=\Omega((\log M)^{1/12}/\sqrt M)$ for Section 4's packets.
+
+\clearpage
+\section{What this costs physically}
+Consider a bank that really uses the same modes to read a payload. Let $D_j$ flag any A occupation in group j. On o, the product $\prod_j(I-2D_j)$ is positive. On $F_{-a}Zo$ it is negative, since precisely one A group is occupied. In the free-column model with T removed this is also the backwards excitation. Restoring T changes the half commutator on $\Omega$ by $O(M^{-6})$. A parallel layer of supplied group signs can therefore destroy the small commutator without any coherent address register. Coherently comparing orders, reading local clicks and delivering a joint answer are different costs.
+
+On a bounded-degree graph, a known spanning tree of depth R permits a single excitation to be distributed in $O(R)$ layers by splitting squared amplitudes in proportion to subtree masses. One logical slot per group, angle commands, clean storage and $O(M)$ total active gates are assumed for this sector. A readout bit can return by a reversible OR in another $O(R)$ layers. Requiring a fresh challenge at the root, a response at the farthest site and its receipt at the root already takes at least $2R$ graph steps on a shortest-path tree. A narrow bottleneck can still constrain the return of the raw records. A general many-particle gate need not have the cost of this restricted preparation.
+
+Our programmable example uses very different resources. A direct implementation of W checks $M^8+1$ centres, computing Hamming distances reversibly, rotating each selected mode to one site, phasing its occupation and restoring the basis. An upper bound of $O((M^8+1)d_*^3)$ adjacent gates follows by allowing $O(d_*)$ swaps per two-mode rotation and reversible scans for the controls. The free evolution, reference preparation and T still require separate synthesis. Each pulse can have norm bounded by J at duration $\pi\hbar/J$. For H pulses the sum of H operator errors bounds the total vector error. A translation parameter is not a duration of this apparatus.
+
+\take{A test of a finite simulator should specify who can choose the right input, when the cut is announced and whether the corresponding left operation can be used again.}
+
+\ssec{Scope and open questions}
+Exact half-sided modular theory [6] assumes an inclusion. Restricted time-band algebras [7] already illustrate how access to a collective projector changes the answer. Our bounds concern a finite list of types of operations and a particular calibrated sector. We have not derived a relativistic medium. Is the exponent $1/12$ optimal for the binomial orbit? Can a dynamical restriction on the available phases be verified without supplying the mirror operation of Proposition 1?
+
+{\footnotesize
+[1] \href{https://github.com/andrew-scorchsoft/physics/tree/8ade613c80c013cb371e0e7aa78f6918772b55ab/explorations/joint-network-limit}{Foundations 15, \emph{How access limits a finite interval}}, §§2--11.\\
+{}[2] Blocher et al., §II, \arx{2003.03980}. \enspace
+[3] Vermersch et al., §§II A--B, \arx{1807.09087}.\\
+{}[4] Berry et al., Lemma 3.6, \arx{1312.1414}.\enspace
+[5] Nachtergaele et al., Prop. 2.1, \arx{1705.08553}.\\
+{}[6] Araki and Zsid\'o, Thm. 2.1, \arx{math/0412061}.\enspace
+[7] Banerjee et al., §3, \arx{1603.02812}.\\
+{}[8] Lantagne-Hurtubise et al., §II, \arx{1907.01628}.}
+\end{document}
