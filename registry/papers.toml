@@ -1062,3 +1062,37 @@ ai = "OpenAI Codex"
 ai_work = ["OpenAI Codex: literature, spectral matching, constructive proof, limitations, manuscript and independent internal checks. Andrew Ward suggested reversing the inference from force law to dimension."]
 read = "final"
 checks = "Independent checks of the kernel normalisation, Herglotz converse, residual construction, singular cases, endpoints, Fano comparison and full manuscript. No specialist validation."
+
+[[paper]]
+id = "F19"
+title = "When a second mode follows the tuning knob"
+date = "2026-12-29"
+line = "foundations"
+status = "current"
+folder = "explorations/common-modes"
+pdf = "tuning.pdf"
+summary = "How often can an unresolved spectrum imitate a slower clock when a second mode also responds to the control?"
+verdict = "Exact tracking with substantial weight can occur at the matching slope. A bounded mean energy restores a fifth-root limit above that slope for fixed lower weight. The general law covers several fast modes."
+leaves_open = "What happens when the weight and slope approach their thresholds together with a measured energy ceiling (D250)?"
+builds_on = ["F17"]
+ai = "OpenAI Codex"
+ai_work = ["OpenAI Codex: literature searches, independent spectral derivations, examples, protocol, computations, paper and internal proof reviews. Andrew Ward asked for the calibrated test."]
+read = "final"
+checks = "Independent derivations of the scan and fifth-root laws. Separate final read of the determinant, interpolation and construction. High-precision replays and separate threshold calculation. No specialist review."
+
+[[paper]]
+id = "G42"
+title = "How close must the reference clock be?"
+date = "2026-12-29"
+line = "gravity"
+status = "current"
+folder = "explorations/common-modes"
+pdf = "surface.pdf"
+summary = "Can a bound on a static clock shift limit the energy the same source puts into slow scalar waves?"
+verdict = "For a uniform ball a surface clock gives linear control under a source budget. At fixed positive separation even a fixed smooth motion defeats any power uniform in mass. A coupling cap gives sharp worst-case rates across internal disturbances."
+leaves_open = "Can an isolated material system achieve these rates, pay for its radiation and retain a gravitationally bound population (D249)?"
+builds_on = ["G41"]
+ai = "OpenAI Codex"
+ai_work = ["OpenAI Codex: common-field model, source calculations, literature comparisons, independent derivations and criticisms, computation, manuscript and internal review. Andrew Ward supplied the common-interaction question."]
+read = "final"
+checks = "Rechecked the stress example, energy normalisation and translation term. Independent derivation of the aperture criterion and rates. Final reader checked the proofs. No specialist validation or measured halo."

@@ -212,6 +212,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N265](#n265) | What local record calibration guarantees for a coherent packet | ✅ Proved | 🔎 Full search | Too small for a paper |
 | [N269](#n269) | How often a frequency shift can keep enough signal | ✅ Proved | 🔎 Full search | In [F17](PAPERS.md#f17) |
 | [N270](#n270) | A sharp exterior slope test for thick sources and a tolerance for stray mass | ✅ Proved | 🔎 Full search | In [G41](PAPERS.md#g41) |
+| [N272](#n272) | How many settings can imitate a slower clock with several tuned modes? | ✅ Proved | 🔎 Full search | In [F19](PAPERS.md#f19) |
+| [N273](#n273) | When does a static clock comparison limit the production of slow scalar waves? | ✅ Proved | 🔎 Full search | In [G42](PAPERS.md#g42) |
 
 ## Small, but we found nobody who'd done it
 
@@ -288,6 +290,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N257](#n257) | A hidden memory rate and a five-dimensional coherent return | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N252](#n252) | A qubit on an odd ring has less room than its spectral bound allows | ✅ Proved | 🔎 Full search | Too small for a paper |
 | [N271](#n271) | A noisy static and pulsed test for a planar field | ✅ Proved | 🔎 Full search | In [F18](PAPERS.md#f18) |
+| [N274](#n274) | A finite disk pulse and steady mask with a sharp common cost | ✅ Proved | 🔎 Full search | Too small for a paper |
 
 ## Papers worth writing next
 
@@ -3831,6 +3834,46 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R591](RESULTS.md#r591)
 - **Working notes:** [explorations/clock-mode-transfer/PLANE.md](explorations/clock-mode-transfer/PLANE.md)
 
+<a id="n272"></a>
+### N272 · How many settings can imitate a slower clock with several tuned modes?
+
+✅ Proved · 🔎 Full search · In [F19](PAPERS.md#f19)
+
+- **Who could use it:** Researchers comparing a measured spectral scan with a fixed coupled device, including unresolved lines and continuous baths.
+- **Closest earlier work:** Indefinite-pencil theory gives local contact of order 2d+1. Finite-rank spectral averaging and singular pencil theory cover related fixed-set and exact questions.
+- **What we add:** We found no earlier example of these uniform passing lengths with fixed probe and first moment, the matching energy cost for d fast slopes or the two distinct slope-gap laws under mean and global ceilings.
+- **What we searched:** 29 December 2026. Spectral averaging, structured pencils, indefinite spaces, moment bounds, critical eigencurves and singularity distance. Initial and final web, arXiv and indexed GitHub and Zenodo searches. See CLOCK-SEARCH and CEILING-SEARCH.
+- **Paper:** Conditional laboratory test. The known local chain length is credited separately.
+- **The full record:** [R594](RESULTS.md#r594), [R595](RESULTS.md#r595), [R596](RESULTS.md#r596), [R605](RESULTS.md#r605)
+- **Working notes:** [explorations/common-modes/CEILING-SEARCH.md](explorations/common-modes/CEILING-SEARCH.md)
+
+<a id="n273"></a>
+### N273 · When does a static clock comparison limit the production of slow scalar waves?
+
+✅ Proved · 🔎 Full search · In [G42](PAPERS.md#g42)
+
+- **Who could use it:** Researchers comparing fifth-force and clock constraints with source production of massive fields. The probe size, standoff and source history determine what can be inferred.
+- **Closest earlier work:** Static Yukawa form factors and contact powers, classical radiation, compact switching, conserved stress improvements, source and ambient clock signals and positive two-budget optimisation have established precedents.
+- **What we add:** We found no earlier example of the common surface inequality, the fixed-history failure at positive separation and the sharp general aperture criterion with matching prescribed stresses in this model.
+- **What we searched:** 29 December 2026. Scalar clocks, available energy, stellar capture, moving sources, Fourier tails, extended-body forces, inverse problems and arbitrary apertures. Web and arXiv, including indexed GitHub and Zenodo. See JOINT-SEARCH and GAP-SEARCH.
+- **Paper:** The central result concerns leading-order free energy. A material realisation and a retained population remain open.
+- **The full record:** [R597](RESULTS.md#r597), [R598](RESULTS.md#r598), [R599](RESULTS.md#r599)
+- **Working notes:** [explorations/common-modes/GAP-SEARCH.md](explorations/common-modes/GAP-SEARCH.md)
+
+<a id="n274"></a>
+### N274 · A finite disk pulse and steady mask with a sharp common cost
+
+✅ Proved · 🔎 Full search · Too small for a paper
+
+- **Who could use it:** Designers of finite probes for distinguishing a bulk scalar response from a lower-dimensional positive spectrum with calibrated weight.
+- **Closest earlier work:** Positive quadrature, moment duality, bounds on smeared spectra and F18 already give the general framework.
+- **What we add:** We found no earlier example of this pair of finite gates, its common optimal atom and the analytic all-mass certificate with timing uncertainty.
+- **What we searched:** 29 December 2026. Positive cubature, retarded fields, passive response, finite masks and noisy dual spectral filters, including arXiv and indexed GitHub and Zenodo. See PLANE-SEARCH.
+- **Weak point:** A long gate and signed spatial mask are involved. The ceiling on total weight needs separate calibration.
+- **Paper:** Keep the design with F18 until a shorter and easier mask is available.
+- **The full record:** [R601](RESULTS.md#r601)
+- **Working notes:** [explorations/common-modes/APERTURE.md](explorations/common-modes/APERTURE.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -3911,3 +3954,5 @@ Every result that still stands is either above or here.
 | [R568](RESULTS.md#r568) | A simple controlled-delay counterexample to a proposed inference, with no gravitational dynamics. |
 | [R577](RESULTS.md#r577) | Prospective synthetic check of the accompanying analytical bounds and controls. |
 | [R588](RESULTS.md#r588) | A test of the formulas with synthetic spectra. The exact comparison and its verification are included with F17. |
+| [R600](RESULTS.md#r600) | A conditional corollary combining the independent-boson line formula with the comparison in G42. Separate priority is uncertain. |
+| [R602](RESULTS.md#r602) | The propagation of deterministic errors is a method for testing G41. The prospective test has no outcome yet. |

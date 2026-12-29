@@ -243,9 +243,9 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D238 · How much does one fixed reverse comparison cost?](DIRECTIONS.md#d238) 🌱 Ours | Not linked to one yet |
 | [D239 · Can a local controller build the long branches it can exploit?](DIRECTIONS.md#d239) 🌱 Ours | Not linked to one yet |
 | [D240 · Can the transport hardware enforce an asymmetric choice of controls?](DIRECTIONS.md#d240) 🌱 Ours | Not linked to one yet |
-| [D246 · How much control of a second mode defeats the clock test?](DIRECTIONS.md#d246) 🌱 Ours | Not linked to one yet |
-| [D247 · What can a finite pulse reveal about a hidden spatial direction?](DIRECTIONS.md#d247) 🌱 Ours | Not linked to one yet |
-| [D248 · Can resolved velocity data certify a smooth outer force measurement?](DIRECTIONS.md#d248) 🌱 Ours | Not linked to one yet |
+| [D249 · Can an isolated source populate slow bound modes at the allowed rate?](DIRECTIONS.md#d249) 🌱 Ours | Not linked to one yet |
+| [D250 · What is the scan length near both spectral thresholds with bounded energy?](DIRECTIONS.md#d250) 🌱 Ours | Not linked to one yet |
+| [D251 · Can one short unsigned aperture test exclude the planar rival?](DIRECTIONS.md#d251) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

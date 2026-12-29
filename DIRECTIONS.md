@@ -203,9 +203,12 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D239 · Can a local controller build the long branches it can exploit?](#d239) | Idea | Can bounded local memory selecting the next roles from earlier pilot records achieve the uniform-start F13 threshold in C log N epochs? |
 | Not yet | [D240 · Can the transport hardware enforce an asymmetric choice of controls?](#d240) | Idea | Can one coupled local dynamics carry the record payload and modular probe and supply a reproducible reverse comparison while physically excluding the reusable mirror and phase controls at the same deadline? |
 | Not yet | [D245 · Can transfer to hidden oscillations imitate the slowing of every clock?](#d245) | Done | When a calibrated clock can exchange excitation with a passive sector, how closely can several tunings reproduce a common time dilation without giving away the transfer? Can the same kind of positive response explain an exterior halo or select three dimensions? |
-| Not yet | [D246 · How much control of a second mode defeats the clock test?](#d246) | Idea | With a fixed readout e and slope operator P_e plus eta times an orthogonal rank-one projector, how does the maximum length of a successful frequency scan depend on the second slope eta and the resolution? |
-| Not yet | [D247 · What can a finite pulse reveal about a hidden spatial direction?](#d247) | Idea | For a source and detector of known finite aperture, which time gates and steady readings force the largest lower bound on positive planar spectral weight at fixed noise and duration? |
-| Not yet | [D248 · Can resolved velocity data certify a smooth outer force measurement?](#d248) | Idea | With a known telescope beam, bounded departures from circular motion and a resolved tracer map, what upper and lower bounds on the signed radial force average remain valid? |
+| Not yet | [D246 · How much control of a second mode defeats the clock test?](#d246) | Done | With a fixed readout e and slope operator P_e plus eta times an orthogonal rank-one projector, how does the maximum length of a successful frequency scan depend on the second slope eta and the resolution? |
+| Not yet | [D247 · What can a finite pulse reveal about a hidden spatial direction?](#d247) | Done | For a source and detector of known finite aperture, which time gates and steady readings force the largest lower bound on positive planar spectral weight at fixed noise and duration? |
+| Not yet | [D248 · Can resolved velocity data certify a smooth outer force measurement?](#d248) | Parked | With a known telescope beam, bounded departures from circular motion and a resolved tracer map, what upper and lower bounds on the signed radial force average remain valid? |
+| Not yet | [D249 · Can an isolated source populate slow bound modes at the allowed rate?](#d249) | Idea | For a finite elastic body with a universal scalar coupling, how much energy can remain gravitationally bound after an internal excitation with measured frequency content and total mechanical energy? |
+| Not yet | [D250 · What is the scan length near both spectral thresholds with bounded energy?](#d250) | Idea | How does the passing length depend jointly on energy, resolution, retained weight and slope when both thresholds of F19 are approached? |
+| Not yet | [D251 · Can one short unsigned aperture test exclude the planar rival?](#d251) | Idea | Can two gates within twenty travel units using the same nonnegative spatial mask force weight above one in the D247 normalisation at 0.01 errors and delay? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -2924,47 +2927,95 @@ When a calibrated clock can exchange excitation with a passive sector, how close
 <a id="d246"></a>
 ### D246 · How much control of a second mode defeats the clock test?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 With a fixed readout e and slope operator P_e plus eta times an orthogonal rank-one projector, how does the maximum length of a successful frequency scan depend on the second slope eta and the resolution?
 
 - **Why it matters:** In a laboratory the knob may tune more than one bare mode. A bound that survives measured cross-sensitivity could distinguish a genuine additional interaction from that fault.
 - **First step:** Bound the difference of the two projected resolvents and seek exact affine eigenbranches in a positive three-mode pencil. Keep the first moment and both slopes calibrated.
 - **What would kill it:** A two-mode example tracks any desired slope with arbitrarily small leakage, or an existing matrix spectral estimate gives the sharp law.
+- **How it ended:** F19 gives sharp scan lengths with a second control and a mean-energy bound for several fast modes.
 - **Grows from:** [D245](DIRECTIONS.md#d245), [R586](RESULTS.md#r586)
 - **What we saw:** One fixed mode permits cubic contact with a redshifted line. A coupling tuned from scratch each time escapes the obstruction.
 - **Closest published work:** Rank-one and finite-rank spectral averaging in FINAL-CLOCK.md. Searched: 29 December 2026. Finite-rank spectral averaging, matrix Clark measures, eigenvalue speed and concentration near moving spectral targets. No sharp cross-sensitivity law located.
-- **Working notes:** [explorations/clock-mode-transfer/FRACTION.md](explorations/clock-mode-transfer/FRACTION.md)
+- **Working notes:** [explorations/common-modes/README.md](explorations/common-modes/README.md)
 
 <a id="d247"></a>
 ### D247 · What can a finite pulse reveal about a hidden spatial direction?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 For a source and detector of known finite aperture, which time gates and steady readings force the largest lower bound on positive planar spectral weight at fixed noise and duration?
 
 - **Why it matters:** The continuum frequency constraint costs spectral weight, while point samples can miss resonances. A real probe has finite time and size.
 - **First step:** Choose radial source and receiver profiles, compact time gates and an error box. Form the moment cone of the smeared retarded kernels and compare optimal dual filters with the ideal band bound.
 - **What would kill it:** Published bounds on smeared spectra already give the same optimal gates, or no finite protocol separates a calibrated budget.
+- **How it ended:** The joint finite-disk test costs about 1.030825 at 0.01 error and delay. One mass attains the minimum.
 - **Grows from:** [D245](DIRECTIONS.md#d245), [R591](RESULTS.md#r591)
 - **What we saw:** A continuum on a plane can reproduce every linear bulk pulse at infinite spectral cost. Neither the sharp front nor a continuous frequency band is a finite record.
 - **Closest published work:** PLANE-SEARCH.md and work on bounding smeared spectral functions. Searched: 29 December 2026. Finite-aperture Huygens tests, finite-time matching, positive spectral reconstruction and noisy moment optimisation. No solution for the joint aperture design found.
-- **Working notes:** [explorations/clock-mode-transfer/PLANE.md](explorations/clock-mode-transfer/PLANE.md)
+- **Working notes:** [explorations/common-modes/APERTURE.md](explorations/common-modes/APERTURE.md)
 
 <a id="d248"></a>
 ### D248 · Can resolved velocity data certify a smooth outer force measurement?
 
-**Not scored yet · Idea**
+**Not scored yet · Parked**
 
 With a known telescope beam, bounded departures from circular motion and a resolved tracer map, what upper and lower bounds on the signed radial force average remain valid?
 
 - **Why it matters:** The exterior test survives a limited amount of unmodelled mass. A galaxy survey measures emission and projected velocities, so relating them to this statistic is the remaining hurdle.
 - **First step:** Use an axisymmetric thin tracer with inclination bounds. Forward model line profiles and optimise the two smoothed force windows over admissible brightness and streaming errors before choosing a galaxy.
 - **What would kill it:** Admissible velocity and brightness rearrangements make every certificate vacuous or a published inversion already supplies this bound.
+- **How it ended:** Derived an interval from raw line moments, including beam mixing and nuisance bounds. Separate analytic fixtures demonstrate sign recovery and loss. A separate tester confirmed all four synthetic cases in P50 after the protocol was pushed.
 - **Grows from:** [D245](DIRECTIONS.md#d245), [R590](RESULTS.md#r590)
 - **What we saw:** Squaring a beam-averaged speed misses its within-beam variance. A tiny ring defeats abrupt radial bins.
 - **Closest published work:** The galactic-inference dead ends, THINGS mass models and HALO-SEARCH.md. Searched: 29 December 2026. Resolved rotation curves, beam smearing, tilted rings, non-circular flows, Yukawa slopes, annular filters and tails. No bound on this signed force statistic located.
-- **Working notes:** [explorations/clock-mode-transfer/APERTURE.md](explorations/clock-mode-transfer/APERTURE.md)
+- **Working notes:** [explorations/common-modes/BEAM.md](explorations/common-modes/BEAM.md)
+
+<a id="d249"></a>
+### D249 · Can an isolated source populate slow bound modes at the allowed rate?
+
+**Not scored yet · Idea**
+
+For a finite elastic body with a universal scalar coupling, how much energy can remain gravitationally bound after an internal excitation with measured frequency content and total mechanical energy?
+
+- **Why it matters:** The prescribed stresses of G42 bound energy in transit. A bound on a lasting component would directly test source production of missing mass.
+- **First step:** Include the actuator in a spherical linear elastic model. Project the conserved trace onto the bound and continuum scalar eigenmodes of a weak static potential, then enforce energy loss and recoil.
+- **What would kill it:** A work or spectral bound puts the bound fraction far below the required mass for the allowed source histories, or an explicit isolated matter solution achieves it.
+- **Grows from:** [G42](PAPERS.md#g42), [R598](RESULTS.md#r598), [R599](RESULTS.md#r599)
+- **What we saw:** The conserved trial stresses can oscillate at a tunable mass with no material equation. Translation also leaves the holding forces external.
+- **Closest published work:** Van Tilburg on stellar basins, Hees et al. on a sourced field plus an ambient population, and the stress example in G42. Searched: 29 December 2026. Stellar capture, moving scalar sources, slow radiation, scalar clocks, conserved improvements and formation of bound fields. See JOINT-SEARCH and GAP-SEARCH.
+- **Working notes:** [explorations/common-modes/FIELD.md](explorations/common-modes/FIELD.md)
+
+<a id="d250"></a>
+### D250 · What is the scan length near both spectral thresholds with bounded energy?
+
+**Not scored yet · Idea**
+
+How does the passing length depend jointly on energy, resolution, retained weight and slope when both thresholds of F19 are approached?
+
+- **Why it matters:** An experiment needs to tell if slightly better slope and weight calibration can substitute for a bound on the entire spectrum.
+- **First step:** Optimise the five-mode witness with variable slope gap and vanishing weight slack. Compare it with the three-setting and separated-vector bounds.
+- **What would kill it:** Every mixed regime is realised by one of the existing devices up to uniform constants, or an earlier spectral averaging theorem supplies the combined estimate.
+- **Grows from:** [F19](PAPERS.md#f19), [R596](RESULTS.md#r596), [R605](RESULTS.md#r605)
+- **What we saw:** Mean and maximum energy have different slope costs at fixed weight. Both must meet a cube-root law at the weight threshold.
+- **Closest published work:** The indefinite-pencil and finite-rank literature in CEILING-SEARCH deals with local contact or fixed spectral sets. Searched: 29 December 2026. Scans near singularity, bounded pencils, moment ceilings, spectral projections and near-unity targets. See CLOCK-SEARCH and CEILING-SEARCH.
+- **Working notes:** [explorations/common-modes/THREE-POINT.md](explorations/common-modes/THREE-POINT.md)
+
+<a id="d251"></a>
+### D251 · Can one short unsigned aperture test exclude the planar rival?
+
+**Not scored yet · Idea**
+
+Can two gates within twenty travel units using the same nonnegative spatial mask force weight above one in the D247 normalisation at 0.01 errors and delay?
+
+- **Why it matters:** The current design uses signed subtraction and a long settling period. A short positive measurement could be built with simpler hardware.
+- **First step:** Use a radial compact mask and optimise two gate times with a joint gain bound. Certify a global dual maximum including ringing beyond the sampled range.
+- **What would kill it:** Construct a rival at cost at most one for every design in the stated class, or recover a published finite-time certificate.
+- **Grows from:** [D247](DIRECTIONS.md#d247), [R601](RESULTS.md#r601)
+- **What we saw:** Increasing the gate delay from 0.01 to 0.05 already erases the unit-budget exclusion.
+- **Closest published work:** Positive quadrature and noisy spectral reconstruction in PLANE-SEARCH. Those tools leave the particular mask and time constraints open. Searched: 29 December 2026. Smeared positive spectra, finite-time passive response, retarded fields, signed dual filters and robust discrimination.
+- **Working notes:** [explorations/common-modes/APERTURE.md](explorations/common-modes/APERTURE.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

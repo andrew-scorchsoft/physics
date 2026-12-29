@@ -605,6 +605,18 @@ None of this says whether a result matters, or whether specialists already know 
 | [R591](#r591) | In the doubled scalar normalisation, matching finitely many exact static wave numbers and an almost-everywhere band with reflection tolerance ρ costs total planar weight Σq plus bandwidth times log(1/ρ)/π. A finite semidefinite optimisation handles static error bars. | ✅ Proved | 👀 Read only | [F18](PAPERS.md#f18) |
 | [R592](#r592) | An inverse-square field and a sharp pulse together force three spatial dimensions from observations restricted to one plane. | ❌ False |  | [notes](explorations/clock-mode-transfer/PLANE.md) |
 | [R593](#r593) | A shifted frequency alone forces an appreciable loss of line strength in every stable oscillator model. | ❌ False |  | [notes](explorations/clock-mode-transfer/SCAN.md) |
+| [R594](#r594) | For the calibrated rank-two control with slopes 1 and η, a visible exact target ax on a set of positive length requires η=a. A three-mode positive semidefinite device attains the optimal exact passing length at any fixed weight 0<w<a. | ✅ Proved | 👀 Read only | [F19](PAPERS.md#f19) |
+| [R595](#r595) | At fixed a and bounded nonnegative η, optimal passing length at small resolution ε scales as ε for w>a and ε^(1/3) for w=a. For fixed w<a the order is ε^(1/3) below the target slope and one at or above it, with no uniform energy cap. | ✅ Proved | ✍️ Worked out again | [F19](PAPERS.md#f19) |
+| [R596](#r596) | For d controlled slopes strictly above a, all others separated below, fixed 0<w<a and mean energy bound B on the other fast modes, the optimal passing length has order min(1,(B^(d−1) ε)^(1/(2d+1))) with sufficiently many untuned modes and sufficiently large B. | ✅ Proved | 👀 Read only | [F19](PAPERS.md#f19) |
+| [R597](#r597) | For a uniform ball with a common linear conformal scalar vertex, the slow free energy in rest-mass units satisfies E_u/M ≤ B² S_0 for the stated internal variation or translation budget. S_0 is the static surface log-rate residual against infinity. | ✅ Proved | 👀 Read only | [G42](PAPERS.md#g42) |
+| [R598](#r598) | At any fixed positive probe gap, no positive power of the static residual controls slow radiation uniformly in mass even for one fixed nonzero smooth compact disturbance. With bounded total squared coupling and internal variation, the worst energy fraction at error δ has order 1/log²(1/δ). | ✅ Proved | ✍️ Worked out again | [G42](PAPERS.md#g42) |
+| [R599](#r599) | For the bounded densities and internal sources of G42, a nonnegative probe gives uniform linear control precisely when its mean nearby source mass F(r) has positive liminf of F(r)/r³ at zero. With capped couplings the sharp error powers for adjacent boxes and tangent balls with volume probes are 2/3 and 1/2. | ✅ Proved | 👥 Found twice | [G42](PAPERS.md#g42) |
+| [R600](#r600) | For the specified diagonal zero-temperature clock and a shared trace coupling, the log loss −log Z bounds exterior acceleration by a calculable linear factor. A cap on total squared coupling gives optimal slow-energy order (−log Z)^(2/3) over the stated internal drives. | ✅ Proved | 👀 Read only | [notes](explorations/common-modes/FIELD.md) |
+| [R601](#r601) | For the finite disk pulse and steady gate with errors and delay at most 0.01, either reading alone permits weight below one. The same positive planar spectrum needs about 1.030825 for both, attained by one mass. | ✅ Proved | 👀 Read only | [notes](explorations/common-modes/APERTURE.md) |
+| [R602](#r602) | The two-channel full-annulus model gives a deterministic interval on the G41 signed force statistic from flux-weighted second moments and the specified nuisance bounds. | ✅ Proved | 👀 Read only | [notes](explorations/common-modes/BEAM.md) |
+| [R603](#r603) | A complete isolated clock record uniquely fixes how much energy the same modes receive from arbitrary ordinary sources. | ❌ False |  | [notes](explorations/common-modes/FIELD.md) |
+| [R604](#r604) | Remote redshift forces a material clock to stop locally at a regular Schwarzschild horizon, and a number-conserving exchange produces Hawking radiation from its vacuum. | ❌ False |  | [notes](explorations/common-modes/HORIZON.md) |
+| [R605](#r605) | For two fast controls, fixed w<a and positive slope gap κ=η−a, the sharp fifth-root cost involves B ε/κ with a whole-spectrum ceiling and B ε/κ² when only the second mean is bounded. The lengths saturate at order one. | ✅ Proved | 👀 Read only | [notes](explorations/common-modes/THREE-POINT.md) |
 
 ## Details
 
@@ -6574,3 +6586,124 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** At one setting place the remaining weight high enough to preserve the bare mean. With completely retuned couplings this works throughout a scan. A change of time standard has no such weight cost.
 - **Source:** [notes](explorations/clock-mode-transfer/SCAN.md)
+
+<a id="r594"></a>
+### R594 · ✅ Proved
+
+**For the calibrated rank-two control with slopes 1 and η, a visible exact target ax on a set of positive length requires η=a. A three-mode positive semidefinite device attains the optimal exact passing length at any fixed weight 0<w<a.**
+
+- **Why:** The shifted pencil pairs distinct settings in a null subspace. The remaining affine vector and the compressed determinant give the interval. The complex determinant and the extremiser were checked separately.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A single fixed device, fixed probe, exact atom and first moment are required. Dark eigenvectors do not count.
+- **Source:** [F19](PAPERS.md#f19)
+
+<a id="r595"></a>
+### R595 · ✅ Proved
+
+**At fixed a and bounded nonnegative η, optimal passing length at small resolution ε scales as ε for w>a and ε^(1/3) for w=a. For fixed w<a the order is ε^(1/3) below the target slope and one at or above it, with no uniform energy cap.**
+
+- **Why:** Separated readouts and residual orthogonality bound the full passing set. Explicit devices attain the orders. Independent derivations and a separate near-unity analysis check the transitions.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The order-one construction at fixed η>a needs increasing energy as resolution improves. The result tests a laboratory family in supplied time units.
+- **Source:** [F19](PAPERS.md#f19)
+
+<a id="r596"></a>
+### R596 · ✅ Proved
+
+**For d controlled slopes strictly above a, all others separated below, fixed 0<w<a and mean energy bound B on the other fast modes, the optimal passing length has order min(1,(B^(d−1) ε)^(1/(2d+1))) with sufficiently many untuned modes and sufficiently large B.**
+
+- **Why:** Approximate closure of d lists under multiplication by the setting bounds a polynomial by interpolation. A positive chain of 2d+1 modes attains the order under a global ceiling. The fifth root has a separate three-setting proof.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Fixed slope gaps and probe calibration. The known local chain length by itself gives no uniform estimate over mixtures.
+- **Used in:** [D250](DIRECTIONS.md#d250)
+- **Source:** [F19](PAPERS.md#f19)
+
+<a id="r597"></a>
+### R597 · ✅ Proved
+
+**For a uniform ball with a common linear conformal scalar vertex, the slow free energy in rest-mass units satisfies E_u/M ≤ B² S_0 for the stated internal variation or translation budget. S_0 is the static surface log-rate residual against infinity.**
+
+- **Why:** Solve the retarded oscillator equations and compare the self-pair distribution with the surface distance distribution. The geometry factor is sharp. The translation check includes the proper-time derivative.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Requires an initially static field, no incoming waves and subtraction of the ordinary lapse. Translation uses an imposed drive. Free energy need not remain bound.
+- **Source:** [G42](PAPERS.md#g42)
+
+<a id="r598"></a>
+### R598 · ✅ Proved
+
+**At any fixed positive probe gap, no positive power of the static residual controls slow radiation uniformly in mass even for one fixed nonzero smooth compact disturbance. With bounded total squared coupling and internal variation, the worst energy fraction at error δ has order 1/log²(1/δ).**
+
+- **Why:** An exponential on-shell bound would force analytic time dependence and a zero compact pulse. A mass split and matching conserved stresses give the optimal worst-case rate. Independent work checked both arguments.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The lower examples for the sharp rate vary with resolution. They are prescribed stresses on flat space. Physical bandwidth or a mass cut can change the conclusion.
+- **Used in:** [D249](DIRECTIONS.md#d249)
+- **Source:** [G42](PAPERS.md#g42)
+
+<a id="r599"></a>
+### R599 · ✅ Proved
+
+**For the bounded densities and internal sources of G42, a nonnegative probe gives uniform linear control precisely when its mean nearby source mass F(r) has positive liminf of F(r)/r³ at zero. With capped couplings the sharp error powers for adjacent boxes and tangent balls with volume probes are 2/3 and 1/2.**
+
+- **Why:** Compare the Yukawa kernel to the inverse squared mass at large mass. A positive two-budget optimisation and conserved stresses match the upper bound. An independent agent derived the aperture criterion and rates before reading the manuscript.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** A known nonnegative aperture and source variation are essential. The powers describe a family of histories, without an isolated material equation.
+- **Used in:** [D249](DIRECTIONS.md#d249)
+- **Source:** [G42](PAPERS.md#g42)
+
+<a id="r600"></a>
+### R600 · ✅ Proved
+
+**For the specified diagonal zero-temperature clock and a shared trace coupling, the log loss −log Z bounds exterior acceleration by a calculable linear factor. A cap on total squared coupling gives optimal slow-energy order (−log Z)^(2/3) over the stated internal drives.**
+
+- **Why:** Complete the square, compare the line and force kernels species by species and apply Hölder to the inverse-cubic line cost. G42 supplies matching stresses.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Requires the transition trace, no other coherent contribution and an absolute line probability. This need not be a scan weight.
+- **Source:** [notes](explorations/common-modes/FIELD.md)
+
+<a id="r601"></a>
+### R601 · ✅ Proved
+
+**For the finite disk pulse and steady gate with errors and delay at most 0.01, either reading alone permits weight below one. The same positive planar spectrum needs about 1.030825 for both, attained by one mass.**
+
+- **Why:** A supporting filter attains its global maximum at the common atom. Analytic endpoint and tail bounds rule out hidden peaks. Direct spectral and radial calculations agree.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** A long gate and signed spatial mask are involved. The ceiling on total weight needs separate calibration.
+- **Used in:** [D251](DIRECTIONS.md#d251)
+- **Source:** [notes](explorations/common-modes/APERTURE.md)
+
+<a id="r602"></a>
+### R602 · ✅ Proved
+
+**The two-channel full-annulus model gives a deterministic interval on the G41 signed force statistic from flux-weighted second moments and the specified nuisance bounds.**
+
+- **Why:** Invert the mixing matrix with propagated errors, remove the variance interval, bound projected centres in RMS and apply geometry and brightness extrema. Analytic records exhibit sign recovery and loss.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** This is a conditional observation map. A general telescope beam needs separate reduction and an independent bound on unobserved matter.
+- **Source:** [notes](explorations/common-modes/BEAM.md)
+
+<a id="r603"></a>
+### R603 · ❌ False
+
+**A complete isolated clock record uniquely fixes how much energy the same modes receive from arbitrary ordinary sources.**
+
+- **Why:** With a separately conserved external species its charge may double without changing any isolated clock experiment. Its pair force and emitted energy then quadruple for fixed motion.
+- **Source:** [notes](explorations/common-modes/FIELD.md)
+
+<a id="r604"></a>
+### R604 · ❌ False
+
+**Remote redshift forces a material clock to stop locally at a regular Schwarzschild horizon, and a number-conserving exchange produces Hawking radiation from its vacuum.**
+
+- **Why:** Ingoing coordinates give finite elapsed time, velocity components and curvature at crossing. A passive exchange preserves the joint vacuum.
+- **Source:** [notes](explorations/common-modes/HORIZON.md)
+
+<a id="r605"></a>
+### R605 · ✅ Proved
+
+**For two fast controls, fixed w<a and positive slope gap κ=η−a, the sharp fifth-root cost involves B ε/κ with a whole-spectrum ceiling and B ε/κ² when only the second mean is bounded. The lengths saturate at order one.**
+
+- **Why:** Three separated settings constrain the residual. The whole-spectrum ceiling controls the norm of its action on the hidden vector. Mean control alone needs a form estimate. Explicit chains match both, with a separate check of the gap powers.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Constants are uniform in κ for fixed a,w and bounded slopes, with B sufficiently large. They need not be uniform as w approaches a.
+- **Used in:** [D250](DIRECTIONS.md#d250)
+- **Source:** [notes](explorations/common-modes/THREE-POINT.md)

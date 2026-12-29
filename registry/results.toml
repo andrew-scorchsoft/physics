@@ -5200,3 +5200,107 @@ exploration = "explorations/clock-mode-transfer/SCAN.md"
 status = "false"
 claim = "A shifted frequency alone forces an appreciable loss of line strength in every stable oscillator model."
 why = "At one setting place the remaining weight high enough to preserve the bare mean. With completely retuned couplings this works throughout a scan. A change of time standard has no such weight cost."
+
+[[result]]
+id = "R594"
+paper = "F19"
+status = "proved"
+checked = "read"
+claim = "For the calibrated rank-two control with slopes 1 and η, a visible exact target ax on a set of positive length requires η=a. A three-mode positive semidefinite device attains the optimal exact passing length at any fixed weight 0<w<a."
+why = "The shifted pencil pairs distinct settings in a null subspace. The remaining affine vector and the compressed determinant give the interval. The complex determinant and the extremiser were checked separately."
+weak = "A single fixed device, fixed probe, exact atom and first moment are required. Dark eigenvectors do not count."
+
+[[result]]
+id = "R595"
+paper = "F19"
+status = "proved"
+checked = "again"
+claim = "At fixed a and bounded nonnegative η, optimal passing length at small resolution ε scales as ε for w>a and ε^(1/3) for w=a. For fixed w<a the order is ε^(1/3) below the target slope and one at or above it, with no uniform energy cap."
+why = "Separated readouts and residual orthogonality bound the full passing set. Explicit devices attain the orders. Independent derivations and a separate near-unity analysis check the transitions."
+weak = "The order-one construction at fixed η>a needs increasing energy as resolution improves. The result tests a laboratory family in supplied time units."
+
+[[result]]
+id = "R596"
+paper = "F19"
+status = "proved"
+checked = "read"
+claim = "For d controlled slopes strictly above a, all others separated below, fixed 0<w<a and mean energy bound B on the other fast modes, the optimal passing length has order min(1,(B^(d−1) ε)^(1/(2d+1))) with sufficiently many untuned modes and sufficiently large B."
+why = "Approximate closure of d lists under multiplication by the setting bounds a polynomial by interpolation. A positive chain of 2d+1 modes attains the order under a global ceiling. The fifth root has a separate three-setting proof."
+weak = "Fixed slope gaps and probe calibration. The known local chain length by itself gives no uniform estimate over mixtures."
+
+[[result]]
+id = "R597"
+paper = "G42"
+status = "proved"
+checked = "read"
+claim = "For a uniform ball with a common linear conformal scalar vertex, the slow free energy in rest-mass units satisfies E_u/M ≤ B² S_0 for the stated internal variation or translation budget. S_0 is the static surface log-rate residual against infinity."
+why = "Solve the retarded oscillator equations and compare the self-pair distribution with the surface distance distribution. The geometry factor is sharp. The translation check includes the proper-time derivative."
+weak = "Requires an initially static field, no incoming waves and subtraction of the ordinary lapse. Translation uses an imposed drive. Free energy need not remain bound."
+
+[[result]]
+id = "R598"
+paper = "G42"
+status = "proved"
+checked = "again"
+claim = "At any fixed positive probe gap, no positive power of the static residual controls slow radiation uniformly in mass even for one fixed nonzero smooth compact disturbance. With bounded total squared coupling and internal variation, the worst energy fraction at error δ has order 1/log²(1/δ)."
+why = "An exponential on-shell bound would force analytic time dependence and a zero compact pulse. A mass split and matching conserved stresses give the optimal worst-case rate. Independent work checked both arguments."
+weak = "The lower examples for the sharp rate vary with resolution. They are prescribed stresses on flat space. Physical bandwidth or a mass cut can change the conclusion."
+
+[[result]]
+id = "R599"
+paper = "G42"
+status = "proved"
+checked = "blind"
+claim = "For the bounded densities and internal sources of G42, a nonnegative probe gives uniform linear control precisely when its mean nearby source mass F(r) has positive liminf of F(r)/r³ at zero. With capped couplings the sharp error powers for adjacent boxes and tangent balls with volume probes are 2/3 and 1/2."
+why = "Compare the Yukawa kernel to the inverse squared mass at large mass. A positive two-budget optimisation and conserved stresses match the upper bound. An independent agent derived the aperture criterion and rates before reading the manuscript."
+weak = "A known nonnegative aperture and source variation are essential. The powers describe a family of histories, without an isolated material equation."
+
+[[result]]
+id = "R600"
+exploration = "explorations/common-modes/FIELD.md"
+status = "proved"
+checked = "read"
+claim = "For the specified diagonal zero-temperature clock and a shared trace coupling, the log loss −log Z bounds exterior acceleration by a calculable linear factor. A cap on total squared coupling gives optimal slow-energy order (−log Z)^(2/3) over the stated internal drives."
+why = "Complete the square, compare the line and force kernels species by species and apply Hölder to the inverse-cubic line cost. G42 supplies matching stresses."
+weak = "Requires the transition trace, no other coherent contribution and an absolute line probability. This need not be a scan weight."
+
+[[result]]
+id = "R601"
+exploration = "explorations/common-modes/APERTURE.md"
+status = "proved"
+checked = "read"
+claim = "For the finite disk pulse and steady gate with errors and delay at most 0.01, either reading alone permits weight below one. The same positive planar spectrum needs about 1.030825 for both, attained by one mass."
+why = "A supporting filter attains its global maximum at the common atom. Analytic endpoint and tail bounds rule out hidden peaks. Direct spectral and radial calculations agree."
+weak = "A long gate and signed spatial mask are involved. The ceiling on total weight needs separate calibration."
+
+[[result]]
+id = "R602"
+exploration = "explorations/common-modes/BEAM.md"
+status = "proved"
+checked = "read"
+claim = "The two-channel full-annulus model gives a deterministic interval on the G41 signed force statistic from flux-weighted second moments and the specified nuisance bounds."
+why = "Invert the mixing matrix with propagated errors, remove the variance interval, bound projected centres in RMS and apply geometry and brightness extrema. Analytic records exhibit sign recovery and loss."
+weak = "This is a conditional observation map. A general telescope beam needs separate reduction and an independent bound on unobserved matter."
+
+[[result]]
+id = "R603"
+exploration = "explorations/common-modes/FIELD.md"
+status = "false"
+claim = "A complete isolated clock record uniquely fixes how much energy the same modes receive from arbitrary ordinary sources."
+why = "With a separately conserved external species its charge may double without changing any isolated clock experiment. Its pair force and emitted energy then quadruple for fixed motion."
+
+[[result]]
+id = "R604"
+exploration = "explorations/common-modes/HORIZON.md"
+status = "false"
+claim = "Remote redshift forces a material clock to stop locally at a regular Schwarzschild horizon, and a number-conserving exchange produces Hawking radiation from its vacuum."
+why = "Ingoing coordinates give finite elapsed time, velocity components and curvature at crossing. A passive exchange preserves the joint vacuum."
+
+[[result]]
+id = "R605"
+exploration = "explorations/common-modes/THREE-POINT.md"
+status = "proved"
+checked = "read"
+claim = "For two fast controls, fixed w<a and positive slope gap κ=η−a, the sharp fifth-root cost involves B ε/κ with a whole-spectrum ceiling and B ε/κ² when only the second mean is bounded. The lengths saturate at order one."
+why = "Three separated settings constrain the residual. The whole-spectrum ceiling controls the norm of its action on the hidden vector. Mean control alone needs a form estimate. Explicit chains match both, with a separate check of the gap powers."
+weak = "Constants are uniform in κ for fixed a,w and bounded slopes, with B sufficiently large. They need not be uniform as w approaches a."

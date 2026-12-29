@@ -49,6 +49,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P46](#p46) | Where a failed reader sits and which way an interval moves | ✅ Came true | R543, R550 |
 | [P48](#p48) | Can a well calibrated array miss a whole coherent packet? | ✅ Came true | R564, R561 |
 | [P49](#p49) | How much of a tuned oscillator survives a common fractional shift? | ✅ Came true | R553 |
+| [P50](#p50) | Can a two-channel beam preserve an exterior force exclusion? | ✅ Came true | R589, R590 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P37](#p37) | One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave | ❌ Wrong | R513 |
@@ -84,6 +85,7 @@ These need two or more of our results together, so neither gives them alone.
 - [P39](#p39): A permanent path guess and a later phase test can share a finite detector message
 - [P40](#p40): Can an arbitrary qubit readout beat the five-path rotating analyser?
 - [P48](#p48): Can a well calibrated array miss a whole coherent packet?
+- [P50](#p50): Can a two-channel beam preserve an exterior force exclusion?
 
 ## What the labels mean
 
@@ -704,3 +706,16 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** Any missed threshold, eigenvalue or spectral weight outside the specified tolerances, or failure of the interval certificate.
 - **Who else would predict it:** This is a check on a passive device design. A direct change of frequency can retain all the weight.
 - **What happened (2026-12-29):** Pushed at 558ef804. Minimum weights 0.711449, 0.577598 and 0.810425. The proposed 72% band retention would force negative energy by an exact rational certificate. See TESTS.md. No external measurements.
+
+<a id="p50"></a>
+### P50 · Can a two-channel beam preserve an exterior force exclusion?
+
+**✅ Came true** · written down 2026-12-29
+
+- **What we'd expect:** Synthetic lower bounds above 30000 for flat and held-out gently declining speeds. No exclusion of the point source or of the flat case with widened errors.
+- **Why:** R589 and R590 have an observable sign only after flux, beam, inclination, support, distance and tail errors are propagated.
+- **Follows from:** [R589](RESULTS.md#r589), [R590](RESULTS.md#r590)
+- **Where to look:** explorations/common-modes/FREEZE.md. Synthetic protocol with explicit observational cuts.
+- **We'd be wrong if:** Any lower bound misses its threshold, either control excludes, or an interval misses the truth.
+- **Who else would predict it:** A separately populated component could give the same positive sign. Failure to exclude does not confirm a static model.
+- **What happened (2026-12-29):** Pushed at 20eaecef. Flat and synthetic hold-out lower limits 80017.80 and 54546.11. Both controls inconclusive. All intervals covered truth. See explorations/common-modes/TESTS.md. No observed galaxy tested.
