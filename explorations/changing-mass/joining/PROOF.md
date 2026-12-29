@@ -1,5 +1,13 @@
 # The two arguments, step by step
 
+> **Corrected after an attempt to break it, 29 December 2026.** [The breaker](../breaker/REPORT.md) found that the main link survives in a narrower form. Read that report for the version that stands. The text below is kept as it was, and these parts of it are wrong:
+>
+> 1. **FALSE in 4D:** X = (8π/9)(ℓ_P/ℓ)⁴M²dT as a fact about the web. It depends on the coordinates. The breaker's order-only number has the same scaling, about 200 times smaller.
+> 2. **Wrong source:** Roy, Sinha and Surya's counts see nothing outside an atom, so they don't support the step from order in 4D.
+> 3. **Too generous:** "add webs up in amplitudes" isn't enough as a way out. Webs with different *pasts* have to interfere.
+> 4. **The supporting link isn't independent support.** The floor for one pair is right. The endless total is [D121](../../one-cause/README.md) again, and it shows that no such law exists, not that there are endlessly many particles.
+> 5. "70 powers of ten" used the coordinate-dependent formula. Ignore it.
+
 *29 December 2026. One AI agent. **Nobody has refereed this.** Poisson webs only. Units ħ = c = 1 unless shown.*
 
 ## Setting

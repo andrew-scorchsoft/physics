@@ -1,5 +1,14 @@
 # In two dimensions, only the noisy rule is exactly right on every curved web
 
+> **Corrected after refereeing, 29 December 2026.** [The referee](../referee-4/REPORT.md) checked every step. Both theorems hold. Four things below are wrong or need care, and the text is kept as it was:
+>
+> 1. **FALSE:** "This one does need bumps finer than the web" (Theorem 2). Bumps as smooth and gentle as you like are enough.
+> 2. **FALSE:** "For a blurred source and detector the bound is finite." There's still no exact rule with a finite mean square.
+> 3. **"Exact" does nearly all the work.** Near flat space it means right to every order in the bumps. A small error in the average is the main way out.
+> 4. **Uniqueness is textbook statistics.** What's added is that in 2D a change of geometry is a change of density, and that the one exact rule is the noisy one.
+>
+> [The search](../search/PRIOR-WORK-CURVED.md) found no earlier use on causal sets.
+
 *29 December 2026. Written by the agent that found it. **Nobody else has checked it**, and no full search has been done. Notation is from [THEOREMS.md](../check-repairs/THEOREMS.md). Random (Poisson) webs only.*
 
 ## Setting
