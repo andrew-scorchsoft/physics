@@ -1,0 +1,29 @@
+rate density at random P: direct / closed form   (photon, electron m=0.3)
+  cov  s=1.06 k=2.08  1.00000000 1.00000000
+  cov  s=3.85 k=1.28  1.00000000 1.00000000
+  cov  s=1.60 k=1.64  1.00000000 1.00000000
+  cov  s=2.81 k=1.36  1.00000000 1.00000000
+  A    s=3.40 k=3.16  1.00000000 1.00000000
+  A    s=3.47 k=1.41  1.00000000 1.00000000
+  A    s=2.47 k=0.85  1.00000000 1.00000000
+  A    s=3.72 k=1.90  1.00000000 1.00000000
+  C    s=0.69 k=2.24  1.00000000 1.00000000
+  C    s=2.22 k=1.45  1.00000000 1.00000000
+  C    s=2.88 k=1.08  1.00000000 1.00000000
+  C    s=2.23 k=1.39  1.00000000 1.00000000
+  worst mismatch 6.4e-15
+average law: h = 8piG x response vs Einstein exchange (2/P^2)(T.T' - T T'/2), timelike and spacelike P
+  P^2=+2.09  ratio 1.00000000
+  P^2=+3.03  ratio 1.00000000
+  P^2=+1.87  ratio 1.00000000
+  P^2=-19.19  ratio 1.00000000
+  P^2=+3.40  ratio 1.00000000
+  P^2=-0.98  ratio 1.00000000
+smallest eigenvalue of D2^-1 on the six conserved directions, 1200 random P (alpha=1):
+  cov  beta/alpha=0.10 c1=+0.0:  timelike positive  spacelike NEGATIVE
+  A    beta/alpha=0.10 c1=+0.5:  timelike positive  spacelike positive
+  A    beta/alpha=0.30 c1=+0.5:  timelike positive  spacelike positive
+  C    beta/alpha=0.10 c1=+0.5:  timelike positive  spacelike positive
+  C    beta/alpha=0.30 c1=+0.5:  timelike positive  spacelike positive
+  C    beta/alpha=0.34 c1=+0.5:  timelike NEGATIVE  spacelike NEGATIVE
+  C    beta/alpha=0.10 c1=-0.5:  timelike positive  spacelike NEGATIVE
