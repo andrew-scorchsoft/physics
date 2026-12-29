@@ -3483,3 +3483,29 @@ why = "The input nearly contains the answer. Useful as a warning about what 'the
 [[skip]]
 result = "R463"
 why = "Mostly the spectrum condition and zero-temperature fluctuation-dissipation, which are known, and the proof has no referee. Look again if D202 removes the single-point assumption."
+
+[[find]]
+id = "N241"
+title = "Weak vacuum waves in four dimensions can realise every two-layer order"
+size = "useful"
+results = ["R485","R486"]
+use = "People inferring dimension from finite causal orders can test whether their argument relies on flatness. A pattern impossible in one flat chart can occur even without a Ricci source."
+closest = "Nenashev and Baranovskii (2302.12209) give the exact null scaffold. Meyer bounds flat profiles. Schrijver represents two layers in growing dimension. Wave action and first variations are known."
+ours = "We found no earlier example prescribing arbitrary strict signs by a local four-dimensional vacuum profile, with a competitor bound, a single smooth example containing all finite sizes and an explicit shared-loss test."
+search = "full"
+searched = "29 December 2026. SEARCH, CONTINUUM and FINAL-SEARCH under histories-select-geometry. Includes sphere orders, finite supports, null scattering, inverse geometry, wave causality and recent preprints. Index and access gaps remain."
+paper = "maybe"
+paper_note = "A focused mathematical note may be useful after checking the local complexity implication and existing representation results. The worked density is impractical. No specialist review."
+notes = "explorations/histories-select-geometry/VACUUM.md"
+
+[[skip]]
+result = "R487"
+why = "Direct compactness and testing consequences of published chronological extension. Unknown separation constants."
+
+[[skip]]
+result = "R488"
+why = "A useful model-specific benchmark using ordinary local derivative estimation and two-point testing. The price of supplying the clock geometry remains open."
+
+[[skip]]
+result = "R490"
+why = "Synthetic verification of the vacuum construction. No additional discovery claim."

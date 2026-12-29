@@ -4070,3 +4070,54 @@ checked = "author"
 claim = "Suppose that gravity's kicks happen at single points, respect cause and effect whatever people do, leave empty space, stable particles and ground-state atoms dark, and give Einstein's response of stress to stress, drags included. Then at first order the graviton noise and force are there in full. Other quantum fields, random couplings and contact terms can only be added."
 why = "Darkness puts the noise on the cone where matter gives up energy, positivity removes the cross terms, and Einstein's response fixes what's left."
 weak = "Nobody has refereed it. Single-point kicks are assumed and do most of the work. It also assumes that some dark state sees every part of the stress tensor. Mostly known physics: the spectrum condition, positivity and fluctuation-dissipation."
+
+[[result]]
+id = "R485"
+exploration = "explorations/histories-select-geometry/VACUUM.md"
+status = "proved"
+checked = "read"
+claim = "Every finite two-layer partial order occurs with strict separations in an arbitrarily weak, analytic, local four-dimensional Ricci-flat wave chosen for that order. One smooth local vacuum metric can contain them all."
+why = "Interpolate the integrated harmonic wave profile on a circle of emitters and a hyperbola of receivers. A quadratic energy bound excludes faster detours. Shrinking disjoint bands with derivative control handle all finite matrices. A fresh reader checked the assumptions and a second checked the band boundary."
+weak = "Engineered local metrics, unrestricted profile complexity and no common margin. Neither a typicality statement nor a global completion."
+
+[[result]]
+id = "R486"
+exploration = "explorations/histories-select-geometry/VACUUM.md"
+status = "proved"
+checked = "read"
+claim = "A 62-event pattern rules out a single causally convex conformal Minkowski chart in at most four dimensions. Specified vacuum alternatives have miss probability at most 62 exp(−ρ p₀ v) for independent event retention at least p₀ and explicit minimum box volume v."
+why = "An affine dependence forces conflicting signs for two receiver profiles. The vacuum construction gives open boxes. A blind solver also found an ultrastatic alternative. Separate agents checked path costs, timing, occupancy and the required negative comparisons."
+weak = "Exact induced chronology. Holes, topology, selective forwarding or extra spatial dimensions can defeat the interpretation. Exposure guarantees can be enormous."
+
+[[result]]
+id = "R487"
+exploration = "explorations/histories-select-geometry/RECOGNITION.md"
+status = "conditional"
+checked = "read"
+claim = "Any fixed smooth globally hyperbolic four-dimensional finite-volume region with nonzero Weyl somewhere can be separated by finite array frequencies from a fixed flat reference diamond, uniformly under bounded measurable reweightings with a positive floor."
+why = "Use Braun’s published extension theorem on equal all-size laws. Compactness after density bounds and continuity away from null ties give a finite gap. Disjoint blocks give exponential errors."
+weak = "An existence reduction to established theorems. It does not give a computable rate without extra geometric information."
+
+[[result]]
+id = "R488"
+exploration = "explorations/histories-select-geometry/CALIBRATION.md"
+status = "proved"
+checked = "read"
+claim = "For scalar curvature at a fixed interior event with four calibrated reference clocks, smoothness s>2 and fixed confidence, directed replay costs order e^(−2s/(s−2)) at accuracy e. Passive exposure and uniform replay each cost order e^(−(2s+4)/(s−2))."
+why = "Retarded clock boxes locate matched events. Geometric waits estimate their volume. A smooth local bump changes curvature while a common gate cancels the entire passive law. Two readers checked the local estimation and information bounds."
+weak = "Conformal diamond, known units, fixed regularity bounds, exact tag comparisons and representative replays. The clocks and address accuracy can dominate the saving."
+
+[[result]]
+id = "R489"
+exploration = "explorations/histories-select-geometry/SELECTION.md"
+status = "false"
+claim = "Equal verification cost determines spatial growth, or identical vacuum and one calibrated conserved stress mode determine gravitational response."
+why = "Four-port graphs tie while growing linearly, quadratically or exponentially over growing windows. Two conserved metric responses agree on the calibration but differ by a quarter on a second mode. Each counterexample concerns the stated evidence and model."
+
+[[result]]
+id = "R490"
+exploration = "explorations/histories-select-geometry/TESTS.md"
+status = "numerical"
+claim = "The P30 order decoder detected 1,018 of 1,024 targeted blocks with a step gate. All 336 prescribed and 36 withheld integrated ray values matched exactly."
+why = "An independent tester integrated the expanded wave with rational arithmetic, checked by quadrature and tested randomly relabelled orders. All six misses lacked a required event."
+weak = "Targeted occupancy and integral checks. The full random spacetime was not simulated. No physical data."
