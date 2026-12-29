@@ -199,6 +199,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N249](#n249) | A strict 50-event order distinguishes local conformal flatness in four dimensions | ✅ Proved | 🔎 Full search | In [F11](PAPERS.md#f11) |
 | [N254](#n254) | What one slow propagation scale costs on a connected random wiring | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N256](#n256) | The price of many separate witnesses and the shape of their neighbourhoods | ✅ Proved | 🔎 Full search | In [F13](PAPERS.md#f13) |
+| [N258](#n258) | How the last part of a boost sets the cost of the whole clock | ✅ Proved | 🔎 Full search | In [F14](PAPERS.md#f14) |
+| [N259](#n259) | When an accessible modular clock needs twice the translation range | ✅ Proved | 🔎 Full search | In [F14](PAPERS.md#f14) |
 
 ## Small, but we found nobody who'd done it
 
@@ -3619,6 +3621,32 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R540](RESULTS.md#r540)
 - **Working notes:** [explorations/joint-witness-cones/BLIND.md](explorations/joint-witness-cones/BLIND.md)
 
+<a id="n258"></a>
+### N258 · How the last part of a boost sets the cost of the whole clock
+
+✅ Proved · 🔎 Full search · In [F14](PAPERS.md#f14)
+
+- **Who could use it:** Quantum simulator designers can separate a programmed boost from a state-derived motion and price the rare levels in a proposed finite regulator.
+- **Closest earlier work:** Guido and Longo on exact dilation, Yang et al. on stopwatch dimension, Bužek et al. on sine clocks, Lim and Kim on implementing modular flow.
+- **What we add:** We found no earlier example of the matching continuous-window bounds for a resolved translation probe together with the matrix construction and copy-only obstruction.
+- **What we searched:** 29 December 2026. PRIOR and FINAL-SEARCH cover affine relations, finite clocks, energy estimation, approximate representations and state access. Some recent records could not be opened.
+- **Paper:** Sections 1–4 and 7 derive the costs. No general continuum reconstruction.
+- **The full record:** [R546](RESULTS.md#r546), [R547](RESULTS.md#r547)
+- **Working notes:** [explorations/finite-modular-dilation/MODULAR.md](explorations/finite-modular-dilation/MODULAR.md)
+
+<a id="n259"></a>
+### N259 · When an accessible modular clock needs twice the translation range
+
+✅ Proved · 🔎 Full search · In [F14](PAPERS.md#f14)
+
+- **Who could use it:** A finite implementation can be tested against an energy cap and a matrix-size requirement before an apparent inclusion is interpreted geometrically.
+- **Closest earlier work:** Christensen corrects near inclusions, Borchers–Arveson treats exact positive implementers, and modular overhead bounds price local preparations.
+- **What we add:** We found no earlier example of the asymptotically sharp factor two under the stated one-sided preparation and reflection conditions, or the matching matrix-size bound without a cap.
+- **What we searched:** 29 December 2026. FINAL-SEARCH includes a fresh check after the stronger proof, covering algebras, perturbation, semicausal unitaries, modular clocks and finite-N approximations.
+- **Paper:** Sections 5–6. The attaining construction nearly preserves the algebra in both directions.
+- **The full record:** [R548](RESULTS.md#r548), [R549](RESULTS.md#r549)
+- **Working notes:** [explorations/finite-modular-dilation/LEFT.md](explorations/finite-modular-dilation/LEFT.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -3687,3 +3715,5 @@ Every result that still stands is either above or here.
 | [R542](RESULTS.md#r542) | A direct product and waiting-time obstruction for this specific noise process. |
 | [R543](RESULTS.md#r543) | A pilot illustrating the coupling and a finite-time application of jump-chain weighting. |
 | [R544](RESULTS.md#r544) | Independent checks of the finite model, without empirical data. |
+| [R550](RESULTS.md#r550) | Short fixed-observable consequence of established algebra projection and averaged commutator identities. Included as a practical control. |
+| [R551](RESULTS.md#r551) | Two numerical checks of a designed construction, not an independent empirical signal. |
