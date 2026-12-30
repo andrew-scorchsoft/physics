@@ -68,6 +68,8 @@ flowchart TD
     G47["G47<br/>Hidden proton decay"]
     G48["G48<br/>Two gravitons"]
     G49["G49<br/>D-instantons on a D3-brane"]
+    G50["G50<br/>Angular moments of soft scattering"]
+    G51["G51<br/>Correlation of separated grains"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -553,7 +555,9 @@ Red outline: failed. Dashed outline: superseded.
 | [R742](RESULTS.md#r742) For a massive spinless target with linear Einstein response, no correction to the four-dimensional Weyl current with a direction-independent forward limit restores both conservation and tracelessness. The sharp worst error in the specified electric trace and scaled longitudinal tests is |κM|/4. | None | [D299](DIRECTIONS.md#d299) |
 | [R743](RESULTS.md#r743) For a crossing-even forward amplitude softer than quadratic, with the stated complex growth, regularity and diagonal unitarity, nonzero absorption requires convergence of the integral of T/(1+B(T)), where B accumulates the fourth angular moment up to energy variable exp(T). Every nondecreasing budget with this convergence admits nonzero forward data. | None | [D300](DIRECTIONS.md#d300) |
 | [R744](RESULTS.md#r744) One pair of finite uniform 64-tooth combs switches the two-branch minimal DP entangling verdict at equal absolute gravitational stiffness after a rotation of 80.8476 degrees. A 1 pm split at 10 µm pitch still permits matched absolute finite differences under the stated numerical tolerance. | None | [D301](DIRECTIONS.md#d301) |
-| [R745](RESULTS.md#r745) For two sets of individually neutral density changes whose supporting balls stay disjoint after enlargement by λ > 1, the supremum of absolute normalised Newtonian cross energy is 3/(1+2λ³). Enlargement by 1.174780 suffices to exclude entanglement in the two-position minimal DP model. | None | [D301](DIRECTIONS.md#d301) |
+| [R745](RESULTS.md#r745) For two sets of individually neutral density changes whose supporting balls stay disjoint after enlargement by λ > 1, the supremum of absolute normalised Newtonian cross energy is 3/(1+2λ³). Enlargement by 1.174780 suffices to exclude entanglement in the two-position minimal DP model. | None | [D301](DIRECTIONS.md#d301), [D304](DIRECTIONS.md#d304) |
+| [R746](RESULTS.md#r746) A real half-height cone or a polynomially controlled positive series at imaginary angle gives a sharp reciprocal integral test for the width of soft forward scattering. Every admissible upper budget allows nonzero diagonal data real analytic along positive energies and entire in angle. | None | [D302](DIRECTIONS.md#d302) |
+| [R747](RESULTS.md#r747) For the P78 combs on a registered gold-scale FCC lattice with common Gaussian filtering, a matched switch persists between 80 and 82 degrees under the two averaging rules and widths specified. The cross entry changes from the continuum value by less than 0.00084. | None | [D303](DIRECTIONS.md#d303) |
 
 ## The thread running through it
 

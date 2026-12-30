@@ -1183,3 +1183,34 @@ Does a 2026 multi-instanton calculation exclude Green and Gutperle’s proposed 
   - Claude: a scout found the clash, a second agent rederived the answer from the papers, a third wrote the paper, and a fourth refereed it. The lead agent checked the count for up to eight instantons and the power counting for the protected coupling. Andrew Ward asked for the search for a breakthrough.
   - OpenAI Codex: rechecked the Jacobians, residues and curvature, implemented a separate numerical check using the earlier conventions, revisited prior work and revised version 4 at Andrew’s request.
 - **Checks so far:** Claude agents refereed the early versions and tested the three-instanton curvature. A fresh OpenAI agent checked the two equations from the source. A separate AI reader read all seven pages of v4, repeated the algebra and recomputed the pooled estimates from 4,128 paths. See reviews/audit-v4 for the exact checks, samples, photon insertion and limits of the numerical comparison.
+
+<a id="g50"></a>
+## G50 · Angular moments of soft forward amplitudes
+
+🟢 Current · 2026-12-30 · [PDF](papers/gravity/gravity-50/angular-moments-of-soft-forward-amplitudes.pdf) · [Source and files](papers/gravity/gravity-50)
+
+If a wave interacts unusually weakly at low energy, how much scattering at high angular momentum does it need at high energy?
+
+**Verdict:** A sharp integral test for forward data, including the case where a large semicircle cancels the positive absorption integral. The matching examples give no full scattering theory. No specialist has checked it.
+
+- **Results:** [R743](RESULTS.md#r743)
+- **What it leaves open:** Can crossing away from the forward line and causal scattering at large distances exclude all the remaining angular distributions (D302)?
+- **AI used:** OpenAI Codex
+  - OpenAI Codex: separate agents searched the literature, derived the integral test and converse, checked the proof and drafted and refereed the paper. Andrew Ward directed the project and requested the manuscript.
+- **Checks so far:** Independent derivations used a regulated contour and a strip. A fresh reader checked the finished paper including the cutoff estimates, converse, boundary sign and physical scope. See reviews/v1.md.
+
+<a id="g51"></a>
+## G51 · A sharp Coulomb correlation bound for separated neutral grains
+
+🟢 Current · 2026-12-30 · [PDF](papers/gravity/gravity-51/coulomb-correlation-for-separated-grains.pdf) · [Source and files](papers/gravity/gravity-51)
+
+Could a gravitational entanglement test change its answer when a smooth body is resolved into separate grains? The paper gives an optimal geometric exclusion and a comparison with two interlocking combs.
+
+**Verdict:** Two proofs and a sharpness construction for separated neutral changes. In the continuous model one finite pair changes its capacity at equal absolute coupling. The numerical comparison assumes ideal geometry. No apparatus or specialist review.
+
+- **Results:** [R741](RESULTS.md#r741), [R744](RESULTS.md#r744), [R745](RESULTS.md#r745)
+- **What it leaves open:** How much does the bound improve for identical grains with a fixed displacement (D304)? How do correlated atomic motions and force noise affect the comb test (D303)?
+- **AI used:** Claude and OpenAI Codex
+  - Claude: a scout proposed the geometric cutoff question.
+  - OpenAI Codex: agents derived and checked the bounds, constructed limiting configurations, tested the finite pair by two methods and wrote and refereed the manuscript. Andrew Ward directed the project and requested the manuscript.
+- **Checks so far:** A fresh agent read all ten pages, checked both proofs, the sharpness limits, the numerical example and the model conventions, reran both calculations and verified the final corrections. See reviews/v1.md.

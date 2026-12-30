@@ -12,7 +12,9 @@ $$
 $$
 Here $r$ is an optional independent Gaussian positional spread per site per coordinate. We consider either the mean density, or the **mean of the energy matrices** for independent static offsets carried along with each site in both branches. These represent different averaging rules. The second is not a derivation of thermal dynamics or of an averaged entanglement measure.
 
-For either matrix, assuming the [P78 entries](P78.md) to $10^{-6}$, there is a matched absolute mixed finite difference at an angle between **80° and 82°** relative to x. Along x the margin $\sqrt2|b|-\sqrt{uv}$ exceeds 0.066. At that matched angle it is below −0.28. Here $u,v$ are the two self entries and $b$ the cross entry, in the continuum normalisation. This concerns the generator with the specified coefficients. There is no claim for an individual disordered realisation.
+For either matrix, assuming the [P78 entries](P78.md) to $10^{-6}$, there is a matched absolute mixed finite difference at an angle between **80° and 82°** from x towards y. Along x the margin $\sqrt2|b|-\sqrt{uv}$ exceeds 0.066. At that matched angle it is below −0.28. Here $u,v$ are the two self entries and $b$ the cross entry, in the continuum normalisation. This concerns the generator with the specified coefficients. There is no claim for an individual disordered realisation.
+
+An [independent calculation](LATTICE.md) sharpens the interval to **80.58°–81.12°** for the fixed lattice with common Gaussian smoothing. It partitions reciprocal space into cubes. The [separate review](MATERIAL-CHECK.md) checks the variance argument below.
 
 ## Comparing spectral power without resolving every site
 

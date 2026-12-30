@@ -4915,8 +4915,8 @@ closest = "Tang et al. 2411.12631 give the unrestricted optimum. Braccini et al.
 ours = "A constrained optimum, sharp rate interval for balanced steps and a construction with both outcomes. We found no earlier example of the combined bound and sharpness in the sources read. Al-Jiddah was inaccessible in this round."
 search = "full"
 searched = "30 December 2026. See explorations/shape-limit/PRIOR.md, including access limits. Rechecked shape, normalised coupling, combs and negativity-rate terms after derivation."
-paper = "maybe"
-paper_note = "A short design note may be useful after comparison with the unread preprint and a finite apparatus calculation."
+paper = "G51"
+paper_note = "G51 gives the constrained cutoff and construction in section 6. The detailed rate interval remains in the exploration."
 notes = "explorations/shape-limit/README.md"
 
 [[find]]
@@ -4942,16 +4942,10 @@ results = ["R743"]
 closest = "Bai 1607.07301 treats massless softness and positivity. Singh and Roy (1970) give angular bounds at one energy. Häring and Zhiboedov 2202.08280 use large impact parameter physics."
 ours = "We found no earlier example of this precise reciprocal integral criterion with matching data for every admissible monotone envelope. The examples implement diagonal unitarity on the physical cut, not full scattering."
 search = "full"
-searched = "30 December 2026. See explorations/defect-charge/DISPERSION-SEARCH.md and PRIOR.md. Rechecked logarithmic integrals, angular moments, gapless Froissart bounds, partial-wave unitarity and absorptive derivatives. Two relevant full texts were inaccessible."
-paper = "worth writing"
-paper_note = "A short mathematical physics note about forward data, after checking historical overlap and the exact physical scope."
+searched = "30 December 2026. See explorations/defect-charge/DISPERSION-SEARCH.md and PRIOR.md. Rechecked logarithmic integrals, angular moments, gapless Froissart bounds, partial-wave unitarity and absorptive derivatives. Two full texts were inaccessible during D299. G50 subsequently checked Bocchia et al. in full at the relevant passage. Singh (1975) remains abstract only."
+paper = "G50"
+paper_note = "G50 gives the forward theorem, matching examples and scope of the spin-two application."
 notes = "explorations/defect-charge/TAIL.md"
-
-[[write]]
-title = "Angular moments of soft forward amplitudes"
-finds = ["N314"]
-why = "A necessary and sufficient growth-envelope test within a specified class, with constructive matching examples."
-needs = "Check the older angular literature and nonforward consistency. Keep the exact forward theorem distinct from any application to gravity. A fresh referee must read the paper."
 
 [[find]]
 id = "N315"
@@ -4963,8 +4957,8 @@ closest = "Tang et al. 2411.12631 give finite combs. Layton and Panella 2612.398
 ours = "We found no earlier example in the sources checked of this matched switch using one finite connected pair, with a finite-displacement bound and a joint parasitic-force and noise budget."
 search = "full"
 searched = "30 December 2026. See explorations/finite-combs/PRIOR.md. Follow-up on switching by rotation, conductor dynamics and joint noise. The access limits of N312 still apply."
-paper = "maybe"
-paper_note = "Combine with N312 only after resolving how a real mass profile, shielding and bath affect the signal."
+paper = "G51"
+paper_note = "G51 section 7 gives the finite pair, step bracket and noise scale. The full parasitic-force budget is separate."
 notes = "explorations/finite-combs/README.md"
 
 [[find]]
@@ -4977,12 +4971,34 @@ closest = "Sperzel 2611.00327 relates entangling capacity to Coulomb correlation
 ours = "We found no earlier example of this precise many-ball correlation bound with a matching sequence of common rigid shifts of positive grains."
 search = "full"
 searched = "30 December 2026. See explorations/finite-combs/GRAIN-PRIOR.md. Includes disjoint multipole fields, variational bracketing, electrostatic stability, granular DP and rigid sphere comparisons. Priority uncertain."
-paper = "worth writing"
-paper_note = "Combine the exclusion and matching construction with the continuum comparison. Separate the mathematical geometry from claims of feasibility."
+paper = "G51"
+paper_note = "G51 gives both proofs, an attaining sequence and the continuum comparison."
 notes = "explorations/finite-combs/GRAINS.md"
 
-[[write]]
-title = "A sharp correlation bound for separated neutral grains"
-finds = ["N316","N312","N315"]
-why = "A microscopic exclusion and a continuum switch together show when optimising gravitational stiffness can be misleading."
-needs = "Check potential-theory overlap and the earlier inaccessible preprint. Have a fresh reader check the combined paper. Do not claim a working device."
+[[find]]
+id = "N317"
+title = "Two sharp width tests for a soft forward amplitude"
+use = "Tests proposed large-distance restrictions in a gapless scattering problem without assuming an angular derivative."
+size = "small"
+results = ["R746"]
+closest = "Huang et al. 2612.07900 use positive diagonal Wigner sums. The fixed-transfer and gapped literature provides several high-spin estimates."
+ours = "We found no earlier example combining this reciprocal integral with analytic diagonal examples attaining every admissible budget for both kinds of width."
+search = "full"
+searched = "30 December 2026. See explorations/defect-charge/ANGLE-PRIOR.md on cones, shrinking analyticity domains, partial waves and gapless dispersion."
+paper = "maybe"
+paper_note = "A possible extension to G50 if the width can be tied to a dynamical hypothesis."
+notes = "explorations/defect-charge/ANGLE.md"
+
+[[find]]
+id = "N318"
+title = "A finite crystal error bound for the two-angle comb comparison"
+use = "Quantifies when common smearing justifies a continuous density approximation for this two-body model."
+size = "small"
+results = ["R747"]
+closest = "Braccini et al. 2611.38148 compare smearing and atomic spacing. Diffraction and variance estimates have a long history."
+ours = "We found no earlier example of this simultaneous finite lattice bound on both self terms and the cross term with an explicit surviving angle interval."
+search = "full"
+searched = "30 December 2026. See explorations/finite-combs/MATERIAL-PRIOR.md on diffraction, microscopic smearing, radiation and density models, including access limits."
+paper = "maybe"
+paper_note = "Keep as a technical extension of G51 pending a measured structure factor and a joint noise estimate."
+notes = "explorations/finite-combs/MATERIAL.md"

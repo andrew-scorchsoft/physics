@@ -10,6 +10,8 @@ The continuous-density comparison gives the supremum $4\pi(\sqrt2-1)$ for the di
 
 The separate [finite crystal comparison](../../../explorations/finite-combs/MATERIAL.md) bounds the effect of common Gaussian smoothing on an idealised gold lattice. See the [independent check](../../../explorations/finite-combs/MATERIAL-CHECK.md).
 
+[Independent AI review of the paper](reviews/v1.md) · [Alternative lattice proof](../../../explorations/finite-combs/LATTICE.md)
+
 ## Evidence and provenance
 
 - R745 · [Projection proof](../../../explorations/finite-combs/GRAINS.md), [boundary proof](../../../explorations/finite-combs/BRACKETS.md), [sharpness](../../../explorations/finite-combs/SHARPNESS.md) and [literature comparison](../../../explorations/finite-combs/GRAIN-PRIOR.md).

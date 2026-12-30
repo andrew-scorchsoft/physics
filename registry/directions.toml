@@ -4748,9 +4748,11 @@ notes = "explorations/defect-charge/README.md"
 
 [[direction]]
 id = "D300"
+verdict = "PARTIAL. Smooth positive-energy data survive. Crossing away from zero angle remains unresolved."
+outcome = "R746. Real and imaginary angular widths obey sharp integral tests. The jumps in the original examples are removable."
 helps = [{ id = "Q0847", how = "tool", why = "Tests whether a neutral interacting spin-two theory has viable angular data." }]
 title = "Can the neutral forward examples survive crossing at nonzero angle?"
-status = "active"
+status = "done"
 question = "Can a soft neutral spin-two amplitude with positive absorption and a finite forward limit realise the angular tails required by R743 when crossing and unitarity must hold away from the forward direction?"
 why = "R743 gives the exact obstruction for forward data. If full scattering suppresses the remaining high spins it could close the neutral loophole."
 first = "Try a crossing-symmetric amplitude with the forward distribution in TAIL and test the large-impact-parameter phase. Identify exactly which extra premise removes the high-spin tail."
@@ -4759,13 +4761,15 @@ from = ["D299","R743"]
 spark = "The matching forward examples allocate diagonal waves independently at each energy."
 closest = "Häring and Zhiboedov 2202.08280 use additional physics at large impact parameter. Bai 1607.07301 relates softness to high-energy growth."
 searched = "30 December 2026. D299 dispersion search and follow-up on nonforward crossing, gapless Regge behaviour and angular moments."
-notes = "explorations/defect-charge/TAIL.md"
+notes = "explorations/defect-charge/ANGLE.md"
 
 [[direction]]
 id = "D301"
+verdict = "PARTIAL. A finite lattice error now has a bound. Existing measurements do not fix the effective kernel and covariance of a particular comb."
+outcome = "R747. A registered FCC array with common Gaussian smoothing preserves the match and switch under two averaging rules."
 helps = [{ id = "Q0941", how = "tool", why = "Tests the effective density needed for a benchmark prediction in a finite device." }]
 title = "Which density controls the switch in a solid?"
-status = "active"
+status = "done"
 question = "Does the matched finite-comb effect survive realistic nuclear localisation, electronic density, thermal motion and experimentally allowed smearing of the DP kernel?"
 why = "Smooth and tightly localised profiles can give different answers at the same macroscopic stiffness."
 first = "Use measured structure factors for one material to bound the two self terms, including contributions above the inverse lattice spacing. Treat the cross term with the same kernel."
@@ -4774,4 +4778,49 @@ from = ["D298","R744","R745"]
 spark = "The optimal clearance bound applies to compact neutral changes, while even a small extended component violates its literal support premise."
 closest = "Braccini et al. 2611.38148 use smearing above typical atomic spacing. Großardt et al. 1510.01262 separate local and different-site terms."
 searched = "30 December 2026. D298 granular-density screen and follow-up searches on rigid shifts, smearing, microscopic localisation and sphere arrays."
-notes = "explorations/finite-combs/GRAINS.md"
+notes = "explorations/finite-combs/MATERIAL.md"
+
+[[direction]]
+id = "D302"
+helps = [{ id = "Q0847", how = "tool", why = "Tests whether causal scattering can sustain the angular concentration needed by a neutral spin-two interaction." }]
+title = "Does the large-distance phase of a neutral channel bound the forward cone?"
+status = "idea"
+question = "Can crossed-channel discontinuities and a causal large-impact-parameter phase force either of the angular exclusions of R746 without a mass gap?"
+why = "A sufficient width estimate could rule out an entire class of soft interactions without imposing decay of the large arc."
+first = "Start from a crossed spectral density in a mixed massive and massless channel. Bound the physical half-height cone or the positive series at imaginary angle and check the integral."
+kill = "An explicit crossed model satisfies the phase condition while evading both angular exclusions, or the estimate implicitly assumes a gap or high-energy decay."
+from = ["D300","R746"]
+spark = "A real analytic choice of partial waves removes the jumps in R743 without controlling continuation in complex energy at fixed nonzero transfer."
+closest = "Häring and Zhiboedov 2202.08280 use large-distance physics. Huang et al. 2612.07900 use positive angular continuations under additional assumptions."
+searched = "30 December 2026. ANGLE-PRIOR.md plus follow-up on causal eikonal phases, gapless mixed scattering and shrinking angular domains."
+notes = "explorations/defect-charge/ANGLE.md"
+
+[[direction]]
+id = "D303"
+helps = [{ id = "Q0941", how = "tool", why = "Tests whether measured fluctuations permit the two-setting comparison." }]
+title = "Can a measured structure factor constrain the two combs and their force noise?"
+status = "idea"
+question = "Can correlated modes of a real solid be included in the joint matrix with a sufficiently small uncertainty to certify both signs and a tolerable force spectrum?"
+why = "The same fluctuations can affect the density used in the model and the noise in the measurement."
+first = "Separate the elastic peak and diffuse covariance of a specified solid. Integrate the latter with the longitudinal filter and the measurement time window."
+kill = "The input measurements leave the needed cross spectrum undetermined or imply noise above the best achievable contrast."
+from = ["D301","R747"]
+spark = "R747 controls a common motif and independent site offsets. Those estimates do not control a correlated crystal."
+closest = "Braccini et al. 2611.38148 discuss smearing. The diffraction and covariance comparisons are in MATERIAL-PRIOR.md."
+searched = "30 December 2026. Finite-crystal and phonon searches including dynamic structure factors, gravitational decoherence and two-body force noise."
+notes = "explorations/finite-combs/MATERIAL.md"
+
+[[direction]]
+id = "D304"
+helps = [{ id = "Q0941", how = "tool", why = "Quantifies the microscopic exclusion for grains of a single size." }]
+title = "How strong is the exclusion for identical spherical grains?"
+status = "idea"
+question = "For equal uniform balls at a prescribed positive displacement divided by radius, what is the maximal correlation at fixed enlarged clearance?"
+why = "The sharp general bound may be too permissive for solids with a single grain scale."
+first = "Keep higher multipoles of the translated sphere and test periodic packings against the local energy bound."
+kill = "Equal balls already approach the general constant at fixed positive step or a known optimal packing bound decides the ratio."
+from = ["D298","R745"]
+spark = "Gravity 51 fills stripes using many scales and chooses the step after the smallest radius is fixed."
+closest = "Layton and Panella 2612.39828 analyse a pair. The unrestricted many-ball construction in G51 varies radii."
+searched = "30 December 2026. GRAIN-PRIOR.md and follow-up on fixed-step many-sphere displacement, hard dipole packings and Coulomb correlation."
+notes = "explorations/finite-combs/SHARPNESS.md"
