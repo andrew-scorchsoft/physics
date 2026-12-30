@@ -261,8 +261,10 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D295 · Does the first correction around one D-instanton on a D3-brane vanish?](#d295) | Idea | Green and Gutperle’s proposed function has no power corrections around the one-instanton D4F4 term. Does a direct string calculation at next order give zero? |
 | Not yet | [D296 · Is the best-shaped gravity experiment the one that classical gravity can fake?](#d296) | Done | At what normalised coupling must the minimal Diósi–Penrose model have entangling capacity for two disjoint bodies, and is the bound sharp for actual shapes? |
 | Not yet | [D297 · Can a hot early universe with extra matter magnetise itself in equilibrium?](#d297) | Idea | A 2012 paper says that a lepton or baryon excess makes the hot plasma grow large-scale magnetic fields, even in full equilibrium. Is that effect exactly zero to all orders, because a uniform shift of the field is only a change of gauge? |
-| Not yet | [D298 · Can a finite shielded comb switch the DP verdict without changing the gravitational coupling?](#d298) | Idea | Can two orientations of one finite device retain a measurable rate contrast at matched coupling once caps, clearances, electrostatic shielding and calibrated noise enter? |
-| Not yet | [D299 · What fixes the charges of the lines that break a free gravitational current identity?](#d299) | Idea | Can a microscopic model fix the defect charges of unlike matter, a bound state and the carrier itself without assuming a proper-time coupling? |
+| Not yet | [D298 · Can a finite shielded comb switch the DP verdict without changing the gravitational coupling?](#d298) | Done | Can two orientations of one finite device retain a measurable rate contrast at matched coupling once caps, clearances, electrostatic shielding and calibrated noise enter? |
+| Not yet | [D299 · What fixes the charges of the lines that break a free gravitational current identity?](#d299) | Done | Can a microscopic model fix the defect charges of unlike matter, a bound state and the carrier itself without assuming a proper-time coupling? |
+| Not yet | [D300 · Can the neutral forward examples survive crossing at nonzero angle?](#d300) | Idea | Can a soft neutral spin-two amplitude with positive absorption and a finite forward limit realise the angular tails required by R743 when crossing and unitarity must hold away from the forward direction? |
+| Not yet | [D301 · Which density controls the switch in a solid?](#d301) | Idea | Does the matched finite-comb effect survive realistic nuclear localisation, electronic density, thermal motion and experimentally allowed smearing of the DP kernel? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -3896,34 +3898,68 @@ A 2012 paper says that a lepton or baryon excess makes the hot plasma grow large
 <a id="d298"></a>
 ### D298 · Can a finite shielded comb switch the DP verdict without changing the gravitational coupling?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Can two orientations of one finite device retain a measurable rate contrast at matched coupling once caps, clearances, electrostatic shielding and calibrated noise enter?
 
 - **Why it matters:** A differential test could separate geometric noise from the Newtonian coupling in an actual apparatus.
 - **First step:** Bound finite-edge errors for the P77 cells with conducting surfaces and a measured noise budget.
 - **What would kill it:** The permitted gaps or added noise erase every distinguishable rate difference in the proposed device.
+- **How it ended:** R744 and R745. Localised grains with sufficient clearance preclude the effect. A finite continuum pair matches at 80.8476 degrees. P78 passed. The 1 pm model needs independent white force noise below 5.55e−24 N per square root Hz per body even without parasitic stiffness.
 - **Grows from:** [D296](DIRECTIONS.md#d296), [R741](RESULTS.md#r741)
 - **What we saw:** Rotation reversed the sign of the cross term but changed the rate verdict only for the narrower pair.
 - **Closest published work:** Tang et al. 2411.12631 consider caps and gaps. Layton and Panella 2612.39828 discuss stray forces. Searched: 30 December 2026. Shape-limit screen and a follow-up on shielded combs, rotation and DP noise. No matched device found.
 - **Published problems it would move:** [Q0941 · Do rival quantum gravity theories predict different entanglement in tabletop tests?](explorations/open-problems/areas/gravity-quantum-tests.md#q0941) (give a tool: Tests whether a matched apparatus can separate a classical benchmark from unitary evolution.)
-- **Working notes:** [explorations/shape-limit/README.md](explorations/shape-limit/README.md)
+- **Working notes:** [explorations/finite-combs/README.md](explorations/finite-combs/README.md)
 
 <a id="d299"></a>
 ### D299 · What fixes the charges of the lines that break a free gravitational current identity?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Can a microscopic model fix the defect charges of unlike matter, a bound state and the carrier itself without assuming a proper-time coupling?
 
 - **Why it matters:** A soft symmetry can coexist with charged matter. A common nonzero charge law is the missing step.
 - **First step:** Match a concrete defect insertion to the directional forward term in R742 and check which coefficients remain free under changes of species.
 - **What would kill it:** Independent charge parameters survive or the action supplies the common coupling as an input.
+- **How it ended:** R743. For a soft crossing-even amplitude with diagonal unitarity, a reciprocal integral gives the exact growth-envelope criterion for the fourth angular moment of forward data.
 - **Grows from:** [D282](DIRECTIONS.md#d282), [R742](RESULTS.md#r742)
 - **What we saw:** The scalar test needs a non-regular directional term. Charged lines already lie outside the excluded class.
 - **Closest published work:** Etezad-Razavi et al. 2612.39790 §3 start from the Einstein coupling and recover charged lines. Searched: 30 December 2026. Current-source screen, defect and Wilson line searches. No model settling this question identified.
 - **Published problems it would move:** [Q0847 · Can gravity emerge from something simpler and still treat everything equally?](explorations/open-problems/areas/quantum-gravity.md#q0847) (give a tool: Tests whether the charge of an excitation follows from its microscopic origin.)
-- **Working notes:** [explorations/current-source/README.md](explorations/current-source/README.md)
+- **Working notes:** [explorations/defect-charge/README.md](explorations/defect-charge/README.md)
+
+<a id="d300"></a>
+### D300 · Can the neutral forward examples survive crossing at nonzero angle?
+
+**Not scored yet · Idea**
+
+Can a soft neutral spin-two amplitude with positive absorption and a finite forward limit realise the angular tails required by R743 when crossing and unitarity must hold away from the forward direction?
+
+- **Why it matters:** R743 gives the exact obstruction for forward data. If full scattering suppresses the remaining high spins it could close the neutral loophole.
+- **First step:** Try a crossing-symmetric amplitude with the forward distribution in TAIL and test the large-impact-parameter phase. Identify exactly which extra premise removes the high-spin tail.
+- **What would kill it:** An explicit neutral completion survives, or an existing result already proves the required bound in this class.
+- **Grows from:** [D299](DIRECTIONS.md#d299), [R743](RESULTS.md#r743)
+- **What we saw:** The matching forward examples allocate diagonal waves independently at each energy.
+- **Closest published work:** Häring and Zhiboedov 2202.08280 use additional physics at large impact parameter. Bai 1607.07301 relates softness to high-energy growth. Searched: 30 December 2026. D299 dispersion search and follow-up on nonforward crossing, gapless Regge behaviour and angular moments.
+- **Published problems it would move:** [Q0847 · Can gravity emerge from something simpler and still treat everything equally?](explorations/open-problems/areas/quantum-gravity.md#q0847) (give a tool: Tests whether a neutral interacting spin-two theory has viable angular data.)
+- **Working notes:** [explorations/defect-charge/TAIL.md](explorations/defect-charge/TAIL.md)
+
+<a id="d301"></a>
+### D301 · Which density controls the switch in a solid?
+
+**Not scored yet · Idea**
+
+Does the matched finite-comb effect survive realistic nuclear localisation, electronic density, thermal motion and experimentally allowed smearing of the DP kernel?
+
+- **Why it matters:** Smooth and tightly localised profiles can give different answers at the same macroscopic stiffness.
+- **First step:** Use measured structure factors for one material to bound the two self terms, including contributions above the inverse lattice spacing. Treat the cross term with the same kernel.
+- **What would kill it:** The experimental constraints already force one regime, or the residual modelling uncertainty spans both verdicts.
+- **Grows from:** [D298](DIRECTIONS.md#d298), [R744](RESULTS.md#r744), [R745](RESULTS.md#r745)
+- **What we saw:** The optimal clearance bound applies to compact neutral changes, while even a small extended component violates its literal support premise.
+- **Closest published work:** Braccini et al. 2611.38148 use smearing above typical atomic spacing. Großardt et al. 1510.01262 separate local and different-site terms. Searched: 30 December 2026. D298 granular-density screen and follow-up searches on rigid shifts, smearing, microscopic localisation and sphere arrays.
+- **Published problems it would move:** [Q0941 · Do rival quantum gravity theories predict different entanglement in tabletop tests?](explorations/open-problems/areas/gravity-quantum-tests.md#q0941) (give a tool: Tests the effective density needed for a benchmark prediction in a finite device.)
+- **Working notes:** [explorations/finite-combs/GRAINS.md](explorations/finite-combs/GRAINS.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

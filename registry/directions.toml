@@ -4716,7 +4716,9 @@ notes = "explorations/go-for-gold/scouts/clashes.md"
 id = "D298"
 helps = [{ id = "Q0941", how = "tool", why = "Tests whether a matched apparatus can separate a classical benchmark from unitary evolution." }]
 title = "Can a finite shielded comb switch the DP verdict without changing the gravitational coupling?"
-status = "active"
+status = "done"
+outcome = "R744 and R745. Localised grains with sufficient clearance preclude the effect. A finite continuum pair matches at 80.8476 degrees. P78 passed. The 1 pm model needs independent white force noise below 5.55e−24 N per square root Hz per body even without parasitic stiffness."
+verdict = "PARTIAL. The continuum geometry works. Measured shield isolation, the microscopic density and coherence remain unresolved."
 question = "Can two orientations of one finite device retain a measurable rate contrast at matched coupling once caps, clearances, electrostatic shielding and calibrated noise enter?"
 why = "A differential test could separate geometric noise from the Newtonian coupling in an actual apparatus."
 first = "Bound finite-edge errors for the P77 cells with conducting surfaces and a measured noise budget."
@@ -4725,13 +4727,15 @@ from = ["D296","R741"]
 spark = "Rotation reversed the sign of the cross term but changed the rate verdict only for the narrower pair."
 closest = "Tang et al. 2411.12631 consider caps and gaps. Layton and Panella 2612.39828 discuss stray forces."
 searched = "30 December 2026. Shape-limit screen and a follow-up on shielded combs, rotation and DP noise. No matched device found."
-notes = "explorations/shape-limit/README.md"
+notes = "explorations/finite-combs/README.md"
 
 [[direction]]
 id = "D299"
 helps = [{ id = "Q0847", how = "tool", why = "Tests whether the charge of an excitation follows from its microscopic origin." }]
 title = "What fixes the charges of the lines that break a free gravitational current identity?"
-status = "active"
+status = "done"
+outcome = "R743. For a soft crossing-even amplitude with diagonal unitarity, a reciprocal integral gives the exact growth-envelope criterion for the fourth angular moment of forward data."
+verdict = "PARTIAL. A neutral low-energy interaction survives. Its high-energy angular cost can exclude a class of completions. The assumptions do not force the universal charge."
 question = "Can a microscopic model fix the defect charges of unlike matter, a bound state and the carrier itself without assuming a proper-time coupling?"
 why = "A soft symmetry can coexist with charged matter. A common nonzero charge law is the missing step."
 first = "Match a concrete defect insertion to the directional forward term in R742 and check which coefficients remain free under changes of species."
@@ -4740,4 +4744,34 @@ from = ["D282","R742"]
 spark = "The scalar test needs a non-regular directional term. Charged lines already lie outside the excluded class."
 closest = "Etezad-Razavi et al. 2612.39790 §3 start from the Einstein coupling and recover charged lines."
 searched = "30 December 2026. Current-source screen, defect and Wilson line searches. No model settling this question identified."
-notes = "explorations/current-source/README.md"
+notes = "explorations/defect-charge/README.md"
+
+[[direction]]
+id = "D300"
+helps = [{ id = "Q0847", how = "tool", why = "Tests whether a neutral interacting spin-two theory has viable angular data." }]
+title = "Can the neutral forward examples survive crossing at nonzero angle?"
+status = "idea"
+question = "Can a soft neutral spin-two amplitude with positive absorption and a finite forward limit realise the angular tails required by R743 when crossing and unitarity must hold away from the forward direction?"
+why = "R743 gives the exact obstruction for forward data. If full scattering suppresses the remaining high spins it could close the neutral loophole."
+first = "Try a crossing-symmetric amplitude with the forward distribution in TAIL and test the large-impact-parameter phase. Identify exactly which extra premise removes the high-spin tail."
+kill = "An explicit neutral completion survives, or an existing result already proves the required bound in this class."
+from = ["D299","R743"]
+spark = "The matching forward examples allocate diagonal waves independently at each energy."
+closest = "Häring and Zhiboedov 2202.08280 use additional physics at large impact parameter. Bai 1607.07301 relates softness to high-energy growth."
+searched = "30 December 2026. D299 dispersion search and follow-up on nonforward crossing, gapless Regge behaviour and angular moments."
+notes = "explorations/defect-charge/TAIL.md"
+
+[[direction]]
+id = "D301"
+helps = [{ id = "Q0941", how = "tool", why = "Tests the effective density needed for a benchmark prediction in a finite device." }]
+title = "Which density controls the switch in a solid?"
+status = "idea"
+question = "Does the matched finite-comb effect survive realistic nuclear localisation, electronic density, thermal motion and experimentally allowed smearing of the DP kernel?"
+why = "Smooth and tightly localised profiles can give different answers at the same macroscopic stiffness."
+first = "Use measured structure factors for one material to bound the two self terms, including contributions above the inverse lattice spacing. Treat the cross term with the same kernel."
+kill = "The experimental constraints already force one regime, or the residual modelling uncertainty spans both verdicts."
+from = ["D298","R744","R745"]
+spark = "The optimal clearance bound applies to compact neutral changes, while even a small extended component violates its literal support premise."
+closest = "Braccini et al. 2611.38148 use smearing above typical atomic spacing. Großardt et al. 1510.01262 separate local and different-site terms."
+searched = "30 December 2026. D298 granular-density screen and follow-up searches on rigid shifts, smearing, microscopic localisation and sphere arrays."
+notes = "explorations/finite-combs/GRAINS.md"

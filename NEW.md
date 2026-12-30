@@ -235,6 +235,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N310](#n310) | A counterexample to a leading-power exclusion for massive spin-2 scattering | 🔢 Numerical | 🔎 Full search | In [G48](PAPERS.md#g48) |
 | [N311](#n311) | Two questions about the D3-brane multi-instanton coefficient | 🔗 Conditional | 🔎 Full search | In [G49](PAPERS.md#g49) |
 | [N312](#n312) | How much gravitational coupling can a two-branch test keep while excluding entanglement from minimal DP? | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N314](#n314) | How much high angular momentum must a soft scattering amplitude carry? | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N316](#n316) | A sharp geometric exclusion for mass that moves in separate grains | ✅ Proved | 🔎 Full search | Worth a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -334,6 +336,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N304](#n304) | An expanding wall can't rescue an unstable vacuum, if the wall is healthy | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 | [N305](#n305) | A dark bubble's own gravity may upset the tuning of its dark energy | 🔢 Numerical | 🔍 Light search | Too small for a paper |
 | [N313](#n313) | A three-direction test of the source term in a spin-two current | ✅ Proved | 🔎 Full search | Too small for a paper |
+| [N315](#n315) | A finite pair of combs with opposite verdicts at matched coupling | 🔢 Numerical | 🔎 Full search | Maybe a paper |
 
 ## Papers worth writing next
 
@@ -366,6 +369,8 @@ The strongest case comes first. None of these is ready yet.
 | **The probability of small balls at one growing radius in connected regular graphs** | [N254](#n254) | Matching leading growth cost with partial coverage and connected lower examples, plus an application to separate records. | Check for a general counting theorem with these hypotheses, review the connected constructions and distinguish the standard purity bound. Commission a fresh read of the complete manuscript before any publication decision. |
 | **One finite reference for two timing tests** | [N260](#n260) | An exact finite optimum and sharp crossover separate phase control from disturbance of neighbouring clocks. | Check the spectral priority with a specialist, identify a concrete restricted analyser and give finite onset examples. Keep universal gravitational claims out. |
 | **When a black hole and a uniform acceleration cost a split charge the same coherence** | [N292](#n292) | One reason covers scalar fields, light and trace-free tides at every radius, and says where the match ends. A blind calculation and a hostile referee agree with it. | Credit Teukolsky's 1973 thesis first. Say openly that Gal'tsov (1982) and Hartle (1973) could not be read. Use a turned bar and not a split mass for gravity. A fresh read of the complete manuscript. |
+| **Angular moments of soft forward amplitudes** | [N314](#n314) | A necessary and sufficient growth-envelope test within a specified class, with constructive matching examples. | Check the older angular literature and nonforward consistency. Keep the exact forward theorem distinct from any application to gravity. A fresh referee must read the paper. |
+| **A sharp correlation bound for separated neutral grains** | [N316](#n316), [N312](#n312), [N315](#n315) | A microscopic exclusion and a continuum switch together show when optimising gravitational stiffness can be misleading. | Check potential-theory overlap and the earlier inaccessible preprint. Have a fresh reader check the combined paper. Do not claim a working device. |
 
 ## Details
 
@@ -4499,6 +4504,48 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** A narrow consequence of familiar identities. The origin of the coupling is still missing.
 - **The full record:** [R742](RESULTS.md#r742)
 - **Working notes:** [explorations/current-source/README.md](explorations/current-source/README.md)
+
+<a id="n314"></a>
+### N314 · How much high angular momentum must a soft scattering amplitude carry?
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Test a proposed neutral interaction by bounding an integrated angular moment. No presumption that a quadratic outer contour vanishes is needed.
+- **Closest earlier work:** Bai 1607.07301 treats massless softness and positivity. Singh and Roy (1970) give angular bounds at one energy. Häring and Zhiboedov 2202.08280 use large impact parameter physics.
+- **What we add:** We found no earlier example of this precise reciprocal integral criterion with matching data for every admissible monotone envelope. The examples implement diagonal unitarity on the physical cut, not full scattering.
+- **What we searched:** 30 December 2026. See explorations/defect-charge/DISPERSION-SEARCH.md and PRIOR.md. Rechecked logarithmic integrals, angular moments, gapless Froissart bounds, partial-wave unitarity and absorptive derivatives. Two relevant full texts were inaccessible.
+- **Weak point:** The examples supply forward data and diagonal waves only. Nonforward crossing, microscopic completion, singular forward limits and any dynamical reason to impose a small moment budget remain outside the proof.
+- **Paper:** A short mathematical physics note about forward data, after checking historical overlap and the exact physical scope.
+- **The full record:** [R743](RESULTS.md#r743)
+- **Working notes:** [explorations/defect-charge/TAIL.md](explorations/defect-charge/TAIL.md)
+
+<a id="n315"></a>
+### N315 · A finite pair of combs with opposite verdicts at matched coupling
+
+🔢 Numerical · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Separates a calculable geometric effect from much harder noise and shielding requirements for a two-position test.
+- **Closest earlier work:** Tang et al. 2411.12631 give finite combs. Layton and Panella 2612.39828 give the criterion. R741 treats limiting shapes and P77 uses two periodic cells.
+- **What we add:** We found no earlier example in the sources checked of this matched switch using one finite connected pair, with a finite-displacement bound and a joint parasitic-force and noise budget.
+- **What we searched:** 30 December 2026. See explorations/finite-combs/PRIOR.md. Follow-up on switching by rotation, conductor dynamics and joint noise. The access limits of N312 still apply.
+- **Weak point:** The density is continuous. Space for a conductor is not evidence of adequate screening. The nominal independent white force ceiling is only 5.55e−24 N per square root Hz per body. No physical device was tested.
+- **Paper:** Combine with N312 only after resolving how a real mass profile, shielding and bath affect the signal.
+- **The full record:** [R744](RESULTS.md#r744)
+- **Working notes:** [explorations/finite-combs/README.md](explorations/finite-combs/README.md)
+
+<a id="n316"></a>
+### N316 · A sharp geometric exclusion for mass that moves in separate grains
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Determine when local self energies rule out entanglement in a two-branch minimal DP calculation regardless of how the objects interlock.
+- **Closest earlier work:** Sperzel 2611.00327 relates entangling capacity to Coulomb correlation. Layton and Panella 2612.39828 analyse two balls. Local electrostatic energy estimates and harmonic replacement have extensive prior art.
+- **What we add:** We found no earlier example of this precise many-ball correlation bound with a matching sequence of common rigid shifts of positive grains.
+- **What we searched:** 30 December 2026. See explorations/finite-combs/GRAIN-PRIOR.md. Includes disjoint multipole fields, variational bracketing, electrostatic stability, granular DP and rigid sphere comparisons. Priority uncertain.
+- **Weak point:** Each ball must contain the entire change of one mass-preserving grain, including both positions. The supremum allows arbitrary sizes and arbitrarily small steps. It says nothing automatic about noncompact smearing or a real crystal.
+- **Paper:** Combine the exclusion and matching construction with the continuum comparison. Separate the mathematical geometry from claims of feasibility.
+- **The full record:** [R745](RESULTS.md#r745)
+- **Working notes:** [explorations/finite-combs/GRAINS.md](explorations/finite-combs/GRAINS.md)
 
 ## What we left out, and why
 

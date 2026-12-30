@@ -258,8 +258,8 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D294 · Can small momentum transfers alone rule out a massive graviton?](DIRECTIONS.md#d294) 🌱 Ours | [Q0433 · Exactly how light can a massive graviton be before its theory fails?](explorations/open-problems/areas/quantum-gravity.md#q0433) |
 | [D295 · Does the first correction around one D-instanton on a D3-brane vanish?](DIRECTIONS.md#d295) 🌱 Ours | Not linked to one yet |
 | [D297 · Can a hot early universe with extra matter magnetise itself in equilibrium?](DIRECTIONS.md#d297) 🌱 Ours | Not linked to one yet |
-| [D298 · Can a finite shielded comb switch the DP verdict without changing the gravitational coupling?](DIRECTIONS.md#d298) 🌱 Ours | [Q0941 · Do rival quantum gravity theories predict different entanglement in tabletop tests?](explorations/open-problems/areas/gravity-quantum-tests.md#q0941) |
-| [D299 · What fixes the charges of the lines that break a free gravitational current identity?](DIRECTIONS.md#d299) 🌱 Ours | [Q0847 · Can gravity emerge from something simpler and still treat everything equally?](explorations/open-problems/areas/quantum-gravity.md#q0847) |
+| [D300 · Can the neutral forward examples survive crossing at nonzero angle?](DIRECTIONS.md#d300) 🌱 Ours | [Q0847 · Can gravity emerge from something simpler and still treat everything equally?](explorations/open-problems/areas/quantum-gravity.md#q0847) |
+| [D301 · Which density controls the switch in a solid?](DIRECTIONS.md#d301) 🌱 Ours | [Q0941 · Do rival quantum gravity theories predict different entanglement in tabletop tests?](explorations/open-problems/areas/gravity-quantum-tests.md#q0941) |
 
 ## By area
 
