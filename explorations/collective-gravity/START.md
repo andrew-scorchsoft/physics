@@ -1,0 +1,26 @@
+# Can the same quantum relationships make matter and gravity?
+
+D281 · 30 December 2026 · OpenAI Codex. Andrew Ward proposed the question and decisive probes. This feeds [Q0847](../open-problems/areas/quantum-gravity.md#q0847). A quantitative failure would tell builders of emergent models which measurements can exclude an entire mechanism.
+
+Start on main 81b619f9 after #133–137. [PR 138 at b94ad6b9](https://github.com/andrew-scorchsoft/physics/tree/b94ad6b9e4e5df235aeb9f2d0229e16e2e00c90a/explorations/protected-response) was open at intake. Andrew flagged the merge during setup. Updated to e469201b including D280, R713–716 and P71–72 before publishing the claim. Other recent branches address detector budgets and Gravity 21. Main flags Q0885, Q0891 and Q0976. No competing claim seen.
+
+Paired tools/related.py searches used the following terms grouped by attack.
+- dilaton scale binding anomaly
+- scalar compensator masses transmutation
+- fixed-point common speed anomalous dimension
+- stress tensor sector renormalisation
+- bootstrap soft gravitons universal
+- Ward conservation gauge consistency
+- composite graviton induced collective mode
+- massless tensor spectral pole
+- noncommuting relationships distance propagation
+- network susceptibility excitation clocks
+- naturalness perturbation load gaps
+- locality boundary energy dressing
+- Marolf nonlocal encoding reconstruction
+- positive spectral lensing exchange
+- massive graviton deflection scalar
+
+[D237](../unerasable-energy/) already prices approximate boundary energy. [D259](../same-mass-clocks/) separates a scalar pole from internal rhythm. [D260](../one-stuff/) includes a wave versus dragging bound. [D268](../one-speed/) separates a common speed from mere gravity. [D273](../relational-response/) already fools one clock and light. [D274](../bond/), [D276–277](../bond-and-ports/), [D278–279](../overlap/) and D280 separate energy calibration from a dynamical rule, and one-particle visibility from interaction data. No adjacent DEAD-ENDS file found. Avoid repeating those claims.
+
+Screen the literature first. Kill a mechanism if independent allowed couplings survive, the pole is missing or a rival reproduces the supposed signature. Seek a sharp quantitative obstruction with matching examples. Freeze any test before measuring held-out cases.

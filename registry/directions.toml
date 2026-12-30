@@ -4427,3 +4427,17 @@ spark = "After the overlap tests, Andrew Ward asked to continue. The local circu
 closest = "D259 classifies a single fixed device given every stationary reading. D274 controls an entire finite block. Cotler, Penington and Ranard 1702.06142 consider generic Hamiltonians with the same spectrum."
 searched = "30 December 2026. Paired internal searches for protected response, energy charge, commutator, isospectral deformations, local Hamiltonian spectrum and spectral rigidity. See protected-response for the separate primary screen."
 notes = "explorations/protected-response/README.md"
+
+[[direction]]
+id = "D281"
+title = "Can one collection of quantum relationships force both energy coupling and gravitational exchange?"
+status = "active"
+question = "Can infrared dynamics select one stress tensor, produce a long-range carrier and fix the geometry measured by independent matter, light and current probes? What can finite response data actually force?"
+why = "A static energy rule could be manufactured. A mechanism must also pay for the carrier and predict responses outside its calibration."
+first = "Screen common-scale, renormalisation, soft consistency, composite, relational and naturalness routes. Challenge the best link with a rival that matches the calibration."
+kill = "A surviving independent coupling, missing physical pole or observationally equivalent non-gravitational response defeats the claimed implication."
+from = ["Q0847","D237","D259","D260","D268","D273","D274","D276","D277","D278","D279"]
+spark = "Andrew Ward asked whether exciting matter changes the same relationships that set propagation, including the energy of that change. PR 138 tests an imposed static law."
+closest = "D237 distinguishes prompt and eventual energy records. D260 connects waves and currents. D278 and PR 138 separate calibration from a reason for universality."
+searched = "30 December 2026. Paired internal searches in START. Independent primary-source comparisons to follow."
+notes = "explorations/collective-gravity/START.md"
