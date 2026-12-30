@@ -41,7 +41,13 @@ def least(g, k1, k2, starts=14):
 print('B. five proton channels only (nu K pi, no nu K+ or nu pi+): least rate in units K1^2 (0.1 GeV)^5, never zero')
 ch, la = check.forms('chiral'), check.forms('lattice'); F5 = ([np.diag([19.7, 19.7])]*2, [np.diag([6.7, 6.7])]*2, 0, None, sum(Q[k] for k in Q if 'C.10' in k)); F5 = (*F5[:4], F5[4]*np.array([[1, -1], [-1, 1]]))
 g5 = total(F5, True)
-for r in (.01, 1, 21, 400): print("   M_X'/M_X = %-5.3g least rate %.2e" % (r**.5, least(g5, 1., 1/r, 24)[0]))
+RR = (.01, 1, 21, 400); xs = [least(g5, 1., 1/r, 14)[1] for r in RR]
+for r in RR:                                                            # the minima are narrow, so try every other ratio's best point too
+    f = jax.jit(jax.value_and_grad(lambda q: jnp.log(g5(q, 1., 1/r)))); v = []
+    for x0 in xs + [rng.normal(size=42) for _ in range(6)]:
+        for _ in range(3): x0 = (s_ := minimize(lambda q: [np.asarray(t, float) for t in f(q)], x0, jac=True, method='BFGS', options=dict(maxiter=500, gtol=1e-7))).x
+        v.append((float(np.exp(s_.fun)), float(jnp.linalg.norm(ops(jnp.array(x0), 1., 1/r)[2]))))
+    print('   M_X\'/M_X = %-5.3g least rate found %.2e, with |N11| = %.1e K1' % (r**.5, *min(v)))
 print('C. X\' alone: explicit matrices a=e3, dc1=d3, dc2=d2 give every operator zero')
 x = np.zeros(42); e1, e2, a = np.linalg.qr(rng.normal(size=(3, 3)) + 1j*rng.normal(size=(3, 3)))[0].T
 z = np.concatenate([a, E3[2], E3[1], *np.linalg.qr(rng.normal(size=(3, 3)))[0][:2], e1, e2]); x = np.r_[z.real, z.imag]

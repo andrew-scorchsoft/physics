@@ -1,6 +1,6 @@
 # One matrix decides which multi-centre black holes are causal
 
-**Gravity 46 · Version 1, 30 December 2026 · AI-assisted research, not reviewed by a specialist**
+**Gravity 46 · Version 2, 30 December 2026 · AI-assisted research, not reviewed by a specialist**
 
 [Read the paper](one-matrix-decides-causality.pdf) · [LaTeX](manuscript.tex) · [Notes, referees' reports and code](../../../explorations/go-for-gold/bubbles)
 
@@ -31,7 +31,7 @@ For the general matrix, the complex kernel, the energy identity and the proof th
 - [Another agent](../../../explorations/go-for-gold/bubbles/blind/BLIND.md) was told the candidate criterion and the notation, and asked if it was true or false. It wasn't told that we believed it, and it didn't see our proofs. It proved both directions with the same kernel and identity, under narrower conditions, and found no mismatch in 1,863 solutions. It defined "regular" by the time function, so it didn't check the step that starts from closed timelike curves. Nobody has refereed its proof.
 - Two more referees checked the earlier five-dimensional results.
 - [A second referee](reviews/referee-1.md) read the finished draft before seeing any notes, and redid every proof. It found no wrong step in the theorems, but asked for seven fixes, made here. The recipe could have passed a bad solution, and one argument was incomplete.
-- **Checked only by the referee who wrote them and the lead agent:** the proof for the case where I4 touches zero, a weaker condition at centres without a horizon, and the corollary on five-dimensional black holes.
+- **Written by the second referee, then rederived by the lead agent and a [final reader](reviews/final-read.md):** the proof for the case where I4 touches zero, a weaker condition at centres without a horizon, and the corollary on five-dimensional black holes.
 - No specialist has checked any of it.
 
 ## What it doesn't show

@@ -4829,9 +4829,9 @@ ours = "We found no earlier example of the general matrix, the complex kernel, t
 search = "full"
 searched = "30 December 2026: arXiv, INSPIRE citation lists, Zenodo and the web, by two agents. We couldn't find a copy of Gaasbeek's 2007 thesis. See PRIOR-WORK.md and PRIOR-WORK-2.md in explorations/go-for-gold/bubbles."
 paper = "G46"
-paper_note = "In Gravity 46. It needs one fresh read of the late changes, then a specialist."
+paper_note = "In Gravity 46. It needs a specialist."
 notes = "explorations/go-for-gold/bubbles/EXTEND.md"
-tell = "It answers questions asked in print by the authors of 1709.03985, 1712.07092 and 1103.1887. Nobody has been written to. It would be better to have a last fresh read of the changed proofs first."
+tell = "It settles most of a conjecture in 1709.03985 and proves a version of what 1103.1887 expected. It bears on a question in 1712.07092 without settling it. Nobody has been written to."
 
 [[find]]
 id = "N307"
@@ -4856,9 +4856,9 @@ results = ["R733", "R734", "R735"]
 closest = "Kolešová and Malinský (1612.09178) saw the interference and lifetimes about 1,000 times longer. Doršner and Fileviez Pérez (hep-ph/0410198) have the ceiling. Fan, Liao and Ma have the three-body rates."
 ours = "We found no earlier example of the exact two-body zero, its condition, the six-channel and five-channel sets, or the limit set by three-body decays."
 search = "full"
-searched = "30 December 2026: INSPIRE citation lists, arXiv, Zenodo and the web. Nandi, Stern and Sudarshan (1982) treats an arbitrary gauge group and we could only read the abstract."
+searched = "30 December 2026: INSPIRE citation lists, arXiv, Zenodo and the web. Nandi, Stern and Sudarshan (1982) treats an arbitrary gauge group and we could only read the abstract. The first search missed two relevant papers, which a referee found."
 paper = "G47"
-paper_note = "In Gravity 47. Version 3 needs one fresh read."
+paper_note = "In Gravity 47. It needs a specialist."
 notes = "explorations/go-for-gold/scouts/unification.md"
 
 [[find]]

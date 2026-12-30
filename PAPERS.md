@@ -1135,7 +1135,7 @@ Can you tell if a space full of black holes lets you visit your own past without
 - **What it leaves open:** Does a positive quartic invariant alone force the matrix to be positive? Which charges allow a causal solution at all (D292)? Is there a matrix for other models or non-Abelian fields?
 - **AI used:** Claude, with parallel agents for proofs, searches and checks
   - Claude: a scout found the matrix identity, and other agents extended it, searched, refereed and wrote it up. The lead agent checked the late steps by hand. Andrew Ward asked for the search for a breakthrough and chose the parallel approach.
-- **Checks so far:** Two agents refereed it in turn with their own code. Another proved both directions knowing only the criterion. They found circular reasoning, a hole in the recipe and overclaims, all fixed. The last fixes were checked only by the referee who wrote them and the lead agent.
+- **Checks so far:** Two agents refereed it in turn with their own code. Another proved both directions knowing only the criterion. They found circular reasoning, a hole in the recipe and overclaims, all fixed. The lead agent and a final reader rederived the last fixes.
 
 <a id="g47"></a>
 ## G47 · Two-body proton decay can vanish at tree level in SO(10), but not together with neutron decay
@@ -1149,8 +1149,8 @@ Could the unmeasured mixing of particle families hide proton decay? With both ki
 - **Results:** [R733](RESULTS.md#r733), [R734](RESULTS.md#r734), [R735](RESULTS.md#r735)
 - **What it leaves open:** What do loops put back at the zero (D293)? How fast is the decay to an antineutrino, a kaon and a pion? Could a flavour symmetry make the zero natural? Does a complete SO(10) model survive there?
 - **AI used:** Claude, with parallel agents for derivations, searches and checks
-  - Claude: a scout found the zero, a blind agent rederived the rates, a third wrote the paper, and two refereed it. The lead agent made the version 3 changes. Andrew Ward asked for the search for a breakthrough and gave permission for the edits.
-- **Checks so far:** The first referee showed that version 1's main claim about the lifetime ceiling was wrong, because a three-body decay was missing. The second recomputed the lifetimes in version 2 with separate code and agreed to about 2%. Version 3 makes its fixes. Nobody has read version 3 in full.
+  - Claude: a scout found the zero, a blind agent rederived the rates, a third wrote the paper, and two refereed it. The lead agent made the version 3 and 4 changes. Andrew Ward asked for the search for a breakthrough and gave permission for the edits.
+- **Checks so far:** The first referee showed that version 1's main claim about the lifetime ceiling was wrong, because a three-body decay was missing. The second recomputed the lifetimes in version 2 with separate code and agreed to about 2%. Version 3 makes its fixes. A final reader read version 3 in full and checked its new claims. Version 4 makes only the changes they worded.
 
 <a id="g48"></a>
 ## G48 · Does a massless graviton rescue a massive one?

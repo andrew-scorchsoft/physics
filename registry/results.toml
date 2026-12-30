@@ -6446,7 +6446,7 @@ status = "proved"
 checked = "read"
 claim = "The reverse holds too: with no closed timelike curves and a positive quartic invariant, the matrix has no negative eigenvalue, given a mild condition at centres without a horizon."
 why = "An exact identity writes the matrix as an energy integral over space."
-weak = "The case where the invariant touches zero, and the weaker condition at horizonless centres, were written by the last referee and checked only by the lead agent. Whether a positive invariant alone is enough stays open."
+weak = "The case where the invariant touches zero, and the weaker condition at horizonless centres, were written by the last referee, then rederived by the lead agent and a final reader. Whether a positive invariant alone is enough stays open."
 
 [[result]]
 id = "R729"
@@ -6490,7 +6490,7 @@ paper = "G47"
 status = "proved"
 checked = "again"
 claim = "With both kinds of SO(10) gauge boson, flavour matrices consistent with the measured quark mixing make every two-body proton decay to a pion, kaon or eta vanish exactly at tree level, if the second boson is at most 4.6(6) times heavier than the first."
-why = "Explicit matrices, with a condition for when they exist. A blind agent and two referees rebuilt the operators and found the same zero."
+why = "Explicit matrices, with a condition for when they exist. A blind agent and the first referee each rebuilt the operators and confirmed the zero."
 weak = "Finely tuned. The proton still decays into three particles, and faster there than the published ceiling. One zero depends on a ratio from lattice calculations. Loops aren't included."
 
 [[result]]
@@ -6500,7 +6500,7 @@ status = "proved"
 checked = "read"
 claim = "Two-body decays of protons and neutrons can't all vanish. Within that mass range one set of six channels excludes every exact zero, and it includes a neutron decaying to a neutral kaon and an antineutrino. If one three-body decay is counted, five proton channels are enough."
 why = "A short argument from unitary flavour matrices and a nonzero mixing between the first and third families."
-weak = "Gauge bosons at tree level, three families and Majorana neutrinos only. The five-channel version came from the last referee and was checked by the lead agent."
+weak = "Gauge bosons at tree level, three families and Majorana neutrinos only. The five-channel version came from the last referee and was checked by the lead agent and a final reader. It covers exact zeros only."
 
 [[result]]
 id = "R735"

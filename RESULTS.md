@@ -8145,7 +8145,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** An exact identity writes the matrix as an energy integral over space.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** The case where the invariant touches zero, and the weaker condition at horizonless centres, were written by the last referee and checked only by the lead agent. Whether a positive invariant alone is enough stays open.
+- **Weak point:** The case where the invariant touches zero, and the weaker condition at horizonless centres, were written by the last referee, then rederived by the lead agent and a final reader. Whether a positive invariant alone is enough stays open.
 - **Used in:** [D292](DIRECTIONS.md#d292)
 - **Source:** [G46](PAPERS.md#g46)
 
@@ -8195,7 +8195,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 **With both kinds of SO(10) gauge boson, flavour matrices consistent with the measured quark mixing make every two-body proton decay to a pion, kaon or eta vanish exactly at tree level, if the second boson is at most 4.6(6) times heavier than the first.**
 
-- **Why:** Explicit matrices, with a condition for when they exist. A blind agent and two referees rebuilt the operators and found the same zero.
+- **Why:** Explicit matrices, with a condition for when they exist. A blind agent and the first referee each rebuilt the operators and confirmed the zero.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Finely tuned. The proton still decays into three particles, and faster there than the published ceiling. One zero depends on a ratio from lattice calculations. Loops aren't included.
 - **Used in:** [D293](DIRECTIONS.md#d293)
@@ -8208,7 +8208,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** A short argument from unitary flavour matrices and a nonzero mixing between the first and third families.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** Gauge bosons at tree level, three families and Majorana neutrinos only. The five-channel version came from the last referee and was checked by the lead agent.
+- **Weak point:** Gauge bosons at tree level, three families and Majorana neutrinos only. The five-channel version came from the last referee and was checked by the lead agent and a final reader. It covers exact zeros only.
 - **Source:** [G47](PAPERS.md#g47)
 
 <a id="r735"></a>

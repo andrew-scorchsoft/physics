@@ -4397,8 +4397,8 @@ The strongest case comes first. None of these is ready yet.
 - **Closest earlier work:** Avila, Ramírez and Ruipérez (1709.03985) conjectured the five-dimensional version and proved two centres. Gaasbeek (1203.4752) has a two-way test for two scaling centres. S. Kang (Zenodo 25689429) has a one-way bound for one three-centre family.
 - **What we add:** We found no earlier example of the general matrix, the complex kernel, the energy identity, or the proof that causality is constant along connected families.
 - **What we searched:** 30 December 2026: arXiv, INSPIRE citation lists, Zenodo and the web, by two agents. We couldn't find a copy of Gaasbeek's 2007 thesis. See PRIOR-WORK.md and PRIOR-WORK-2.md in explorations/go-for-gold/bubbles.
-- **Paper:** In Gravity 46. It needs one fresh read of the late changes, then a specialist.
-- **Who might want to know:** It answers questions asked in print by the authors of 1709.03985, 1712.07092 and 1103.1887. Nobody has been written to. It would be better to have a last fresh read of the changed proofs first.
+- **Paper:** In Gravity 46. It needs a specialist.
+- **Who might want to know:** It settles most of a conjecture in 1709.03985 and proves a version of what 1103.1887 expected. It bears on a question in 1712.07092 without settling it. Nobody has been written to.
 - **The full record:** [R727](RESULTS.md#r727), [R728](RESULTS.md#r728), [R729](RESULTS.md#r729), [R730](RESULTS.md#r730)
 - **Working notes:** [explorations/go-for-gold/bubbles/EXTEND.md](explorations/go-for-gold/bubbles/EXTEND.md)
 
@@ -4423,8 +4423,8 @@ The strongest case comes first. None of these is ready yet.
 - **Who could use it:** Groups planning nucleon decay searches can see which channels close every exact hiding place, and why a neutron channel matters. Theorists can stop quoting one lifetime ceiling as true for any unified theory.
 - **Closest earlier work:** Kolešová and Malinský (1612.09178) saw the interference and lifetimes about 1,000 times longer. Doršner and Fileviez Pérez (hep-ph/0410198) have the ceiling. Fan, Liao and Ma have the three-body rates.
 - **What we add:** We found no earlier example of the exact two-body zero, its condition, the six-channel and five-channel sets, or the limit set by three-body decays.
-- **What we searched:** 30 December 2026: INSPIRE citation lists, arXiv, Zenodo and the web. Nandi, Stern and Sudarshan (1982) treats an arbitrary gauge group and we could only read the abstract.
-- **Paper:** In Gravity 47. Version 3 needs one fresh read.
+- **What we searched:** 30 December 2026: INSPIRE citation lists, arXiv, Zenodo and the web. Nandi, Stern and Sudarshan (1982) treats an arbitrary gauge group and we could only read the abstract. The first search missed two relevant papers, which a referee found.
+- **Paper:** In Gravity 47. It needs a specialist.
 - **The full record:** [R733](RESULTS.md#r733), [R734](RESULTS.md#r734), [R735](RESULTS.md#r735)
 - **Working notes:** [explorations/go-for-gold/scouts/unification.md](explorations/go-for-gold/scouts/unification.md)
 

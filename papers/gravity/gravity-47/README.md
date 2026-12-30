@@ -1,6 +1,6 @@
 # Two-body proton decay can vanish at tree level in SO(10), but not together with neutron decay
 
-**Gravity 47 · Version 3, 30 December 2026 · AI-assisted research, not reviewed by a specialist**
+**Gravity 47 · Version 4, 30 December 2026 · AI-assisted research, not reviewed by a specialist**
 
 [Read the paper](two-body-proton-decay.pdf) · [LaTeX](manuscript.tex) · [Script](check.py) and [its output](check-output.txt) · Referee reports on [version 1](reviews/referee-1.md) and [version 2](reviews/referee-2.md) · Notes: [scout](../../../explorations/go-for-gold/scouts/unification.md), [blind check](../../../explorations/go-for-gold/proton/blind/BLIND.md)
 
@@ -14,7 +14,7 @@ All of this is for heavy gauge bosons at the simplest level of calculation ("tre
 - **Both bosons, as in SO(10).** Every two-body proton decay can vanish exactly, if the second boson is no more than about 4.6 times heavier than the first. We give the matrices.
 - **Protons and neutrons together.** Their two-body decays can't all vanish. Inside that mass range, one set of six channels rules out every exact zero. One of the six is a neutron decaying to a neutral kaon and an antineutrino.
 - **How long a proton could live.** Once three-body decays are counted, the total can't vanish. For equal boson masses of 10¹⁶ GeV, the longest tree-level lifetime we find is 5 to 7 × 10⁴⁴ years. That's about 1,500 times longer than one boson alone allows. It's a numerical result, and it uses approximate three-body rates. If the second boson is lighter than the first, it can be longer still.
-- **Proton searches alone would do, in principle.** Count one three-body decay, and five proton channels rule out every exact zero.
+- **Proton searches alone would do, in principle.** Count one three-body decay, and five proton channels rule out every exact zero. A real search would need the decay to a pion and an antineutrino too.
 - **A published ceiling on the proton's lifetime, said to apply to "any GUT", fails when both bosons act.** It fails near the exact zero, not on it. At the zero itself, three-body decays make the proton die sooner than that ceiling allows.
 - **Models.** With only the 10 and 126 Higgs fields, the two-body decays can't all vanish. Adding a 120 lets them come close, in one very finely tuned fit.
 
@@ -45,7 +45,7 @@ For the exact zero, the six channels and the two-boson lifetimes we found no ear
 - One AI agent found the zero and the channel lists. A second, given only the question, derived the same results.
 - An AI referee checked version 1 with its own code. It confirmed the operators, the three theorems and the mass limits. It also found that our claim about the lifetime ceiling was wrong as argued, because we'd left out a three-body decay.
 - A second AI referee recomputed the lifetimes in version 2 with separate code and agreed to about 2 per cent. It also checked the proof that the total can't vanish, and the passage on loops.
-- It suggested two additions in version 3: the longer lifetimes for a lighter second boson, which our own searches reproduce, and the five-channel statement, which the lead agent checked by hand.
+- It suggested two additions in version 3: the longer lifetimes for a lighter second boson, which our own searches reproduce, and the five-channel statement, which the lead agent and a [final reader](reviews/final-read.md) checked.
 - No specialist has checked any of it.
 
 ## Check it yourself
