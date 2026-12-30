@@ -756,7 +756,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R735](#r735) | Counting three-body decays, the longest tree-level proton lifetime we find for equal boson masses of 1e16 GeV is 5 to 7e44 years, about 1,500 times longer than one boson alone allows. A published ceiling said to hold for any unified theory fails near the zero. | 🔢 Numerical |  | [G47](PAPERS.md#g47) |
 | [R736](#r736) | A massless graviton doesn't rescue a massive one. For ghost-free bimetric gravity in flat space the tree-level sum rules fail at leading order for every coupling and mass ratio. The massless pole adds only a logarithm. | 🔗 Conditional | 👀 Read only | [G48](PAPERS.md#g48) |
 | [R737](#r737) | Under the same assumptions, new states must appear below about 71 graviton masses. Allowing momentum transfers up to half the cutoff squared gives about 30. | 🔢 Numerical |  | [G48](PAPERS.md#g48) |
-| [R738](#r738) | Bimetric gravity at β1 = β3 keeps all 625 tree-level helicity amplitudes within s² at fixed t. That contradicts the published statement (2311.00022) that any theory of one massive spin-2 particle with gravity grows strictly faster. | 🔢 Numerical |  | [G48](PAPERS.md#g48) |
+| [R738](#r738) | For β₁ = β₃, all 625 four-massive tree amplitudes in flat bimetric gravity grow at most as s² at fixed negative t. This challenges the leading-power exclusion in JHEP 05 (2024) 139, equations (3.2)–(3.3). | 🔢 Numerical |  | [G48](PAPERS.md#g48) |
 | [R739](#r739) | In SWY’s Appendix C conventions, the centre-of-mass measure gives k^(−5/2). The leading D4F4 coefficient relative to k = 1 would be the divisor sum if the physical integral reduces to the bulk Euler integral and the geometric comparison holds for all k. | 🔗 Conditional | ✍️ Worked out again | [G49](PAPERS.md#g49) |
 | [R740](#r740) | At k = 2 the undeformed matrix simulations favour 3/2 over 2. A separate implementation gave 1.499 pooled and 1.478 with photon insertions. At k = 3 the Euler density integral gave 1.348 ± 0.020 from the scatter across three runs, close to 4/3. | 🔢 Numerical |  | [G49](PAPERS.md#g49) |
 
@@ -8245,10 +8245,10 @@ None of this says whether a result matters, or whether specialists already know 
 <a id="r738"></a>
 ### R738 · 🔢 Numerical
 
-**Bimetric gravity at β1 = β3 keeps all 625 tree-level helicity amplitudes within s² at fixed t. That contradicts the published statement (2311.00022) that any theory of one massive spin-2 particle with gravity grows strictly faster.**
+**For β₁ = β₃, all 625 four-massive tree amplitudes in flat bimetric gravity grow at most as s² at fixed negative t. This challenges the leading-power exclusion in JHEP 05 (2024) 139, equations (3.2)–(3.3).**
 
-- **Why:** Two separate codes agree on all 625, one by expanding the action directly, and a third agrees on the ten it tested. The difference appears to come from the sign of an outgoing momentum in the paper's notebook: correcting it changes a rank from 197 to 97, the number the paper gives.
-- **Weak point:** The original Mathematica wasn't rerun, and the general case with more derivatives wasn't redone. The authors' physical conclusion may still hold.
+- **Why:** A separate symbolic expansion confirms the numerical checks. In the reconstructed contact calculation the rank changes from 197 to 97 when the outgoing fourth momentum is reversed. Real two-derivative completions exist for minimal coupling.
+- **Weak point:** The slope in (1.1) can exceed two at finite energy. The massive exchange prescription affects the restricted test. We did not run Mathematica, repeat the full classification or establish what caused its result. The Swampland conclusion remains open.
 - **Source:** [G48](PAPERS.md#g48)
 
 <a id="r739"></a>

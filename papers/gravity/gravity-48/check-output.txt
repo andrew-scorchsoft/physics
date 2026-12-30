@@ -1,29 +1,29 @@
 1. Sum rules against the tree amplitudes (contour integrals), 6 random points, |t| up to 60
-PASS a_2 and a_3 rules worst difference 6e-09, 8e-11 [4s]
+PASS a_2 and a_3 rules worst difference 6e-09, 8e-11 [6s]
 2. Growth at beta_1=beta_3
-PASS no helicity class grows faster than s^2 97 classes, largest s^3..s^6 coefficient 5e-14 [8s]
-PASS nothing faster than s^3 when beta_1 is not beta_3 1e-15 [10s]
+PASS no helicity class grows faster than s^2 97 classes, largest s^3..s^6 coefficient 5e-14 [12s]
+PASS nothing faster than s^3 when beta_1 is not beta_3 1e-15 [16s]
 3. Exact crossing: M(ab->ab) at s<0 from the rotated physical u-channel amplitudes
-PASS eight elastic helicities at two points worst relative difference 9e-09 [11s]
-PASS control: a heavy spin-2 state put in by hand, seven elastic helicities worst relative difference 1e-12, spectral matrix positive to 2e-16 [11s]
+PASS eight elastic helicities at two points worst relative difference 9e-09 [18s]
+PASS control: a heavy spin-2 state put in by hand, seven elastic helicities worst relative difference 1e-12, spectral matrix positive to 2e-16 [18s]
 4. The closed-form certificate (leading order in |t|/s0)
-PASS transforms are the squares 2e-11 [11s]
-PASS moments 1/8, 1/32, 0, -1/64, -1/2, -5/4 [11s]
-PASS w that cancels beta_+ w = 3*(T - 6*v - 8)/(4*T) [12s]
-PASS formula on beta_1=beta_3 [12s]
-PASS T^2 part for v=1/2 is -(5-2y b+b^2/2)T^2/6144 [12s]
-PASS beta_1=beta_3: fails above |t| = 54.3 (x=1), 73.6 (x=.99, log 75), 225.2 (x=.5, log 75), 298.1 (x=.5, log 140) [12s]
-PASS every coupling: fails above |t| = 83.6 (x=1), 104.2 (x=.99, log 75), 262.1 (all x, log 75), 344.5 (all x, log 140) [12s]
+PASS transforms are the squares 2e-11 [18s]
+PASS moments 1/8, 1/32, 0, -1/64, -1/2, -5/4 [19s]
+PASS w that cancels beta_+ w = 3*(T - 6*v - 8)/(4*T) [19s]
+PASS formula on beta_1=beta_3 [19s]
+PASS T^2 part for v=1/2 is -(5-2y b+b^2/2)T^2/6144 [19s]
+PASS beta_1=beta_3: fails above |t| = 54.3 (x=1), 73.6 (x=.99, log 75), 225.2 (x=.5, log 75), 298.1 (x=.5, log 140) [19s]
+PASS every coupling: fails above |t| = 83.6 (x=1), 104.2 (x=.99, log 75), 262.1 (all x, log 75), 344.5 (all x, log 140) [19s]
 5. The finite-s0 functionals, exact kinematics and crossing. Six values of s and a coarse J grid here; functional.py is the fine check
-PASS s0=16000 (E=126 m), |t|<=400 least eigenvalue 1.8e-03 at J=2, s/s0=25; largest action -0.1195 (log 140), -0.2118 (log 75); extra growth needed 34% [13s]
-PASS s0=5000 (E=71 m), |t|<=350 least eigenvalue 1.9e-03 at J=2, s/s0=25; largest action -0.0527 (log 140), -0.1540 (log 75); extra growth needed 17% [14s]
-PASS s0=900 (E=30 m), |t|<=450 least eigenvalue 6.3e-03 at J=2, s/s0=25; largest action -0.0501 (log 140), -0.1415 (log 75); extra growth needed 18% [14s]
+PASS s0=16000 (E=126 m), |t|<=400 least eigenvalue 1.8e-03 at J=2, s/s0=25; largest action -0.1195 (log 140), -0.2118 (log 75); extra growth needed 34% [21s]
+PASS s0=5000 (E=71 m), |t|<=350 least eigenvalue 1.9e-03 at J=2, s/s0=25; largest action -0.0527 (log 140), -0.1540 (log 75); extra growth needed 17% [23s]
+PASS s0=900 (E=30 m), |t|<=450 least eigenvalue 6.3e-03 at J=2, s/s0=25; largest action -0.0501 (log 140), -0.1415 (log 75); extra growth needed 18% [24s]
 6. arXiv:2311.00022
-PASS minimal coupling plus real <=2-derivative contact terms: no growth beyond s^2 largest coefficient 1.1 before, 1e-14 after [41s]
-PASS notebook's structures as coded, then with the sign corrected rank 197 then 97; true structures missed 27 then 0 of 32 [48s]
+PASS minimal coupling plus real <=2-derivative contact terms: no growth beyond s^2 largest coefficient 1.1 before, 1e-14 after [66s]
+PASS notebook's structures as coded, then with the sign corrected rank 197 then 97; contact candidates missed 27 then 0 of 32 [81s]
 7. Logs. hbar c = 1.973e-7 eV m, L = c/H0 = 1.37e26 m (H0 = 67.4 km/s/Mpc)
    ln(mL) for m = 1 eV: 76
    ln(mL) for m = 1 TeV: 103
    ln(mL) for m = 100 TeV: 108
    ln(mL) for m = reduced Planck mass: 139
-ALL PASS 17 checks, 48s
+ALL PASS 17 checks, 81s

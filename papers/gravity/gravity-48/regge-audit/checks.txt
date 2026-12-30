@@ -1,0 +1,55 @@
+Selected output from the symbolic checks, 30 December 2026.
+
+python rank.py
+distinct trace patterns checked 168
+seed and invariant counts Counter({4: 246, 6: 216, 2: 84, 8: 81, 0: 6}) Counter({4: 75, 6: 63, 2: 30, 8: 27, 0: 6})
+(5, 4, 3, 3, 4, 5) 1 [197, 197]
+integer rank 197
+(5, 4, 3, 3, 4, 5) -1 [97, 97]
+integer rank 97
+(13, 12, 5, -5, 12, 13) 1 [197, 197]
+(13, 12, 5, -5, 12, 13) -1 [97, 97]
+(17, 8, 15, 8, 15, 17) 1 [197, 197]
+(17, 8, 15, 8, 15, 17) -1 [97, 97]
+
+python bounds.py
+null vector 0 pivot 8*x^2 + 16*x + 8 residual terms 0 nonzero entries 28
+null vector 1 pivot 8*x^2 + 16*x + 8 residual terms 0 nonzero entries 73
+null vector 2 pivot 8*x^2 + 16*x + 8 residual terms 0 nonzero entries 117
+null vector 3 pivot 8*x^2 + 16*x + 8 residual terms 0 nonzero entries 177
+
+python amplitudes.py
+full terms 76936 den degree 4 powers Counter({1.0: 220, 2.0: 179, 0.0: 152, -1.0: 60, 3.0: 12, -2.0: 2}) zero 0
+tuned terms 40316 den degree 4 powers Counter({1.0: 168, 2.0: 143, 0.0: 138, -1.0: 104, -2.0: 72}) zero 0
+tuned equal terms 17727 den degree 4 powers Counter({0.0: 152, 1.0: 148, -2.0: 132, -1.0: 96, 2.0: 89}) zero 8
+detuned equal terms 23249 den degree 4 powers Counter({1.0: 220, 0.0: 168, 2.0: 155, -1.0: 68, 3.0: 12, -2.0: 2}) zero 0
+
+python elastic.py
+All six elastic a2 and a3 checks passed.
+22 at t=-1, equal scales, beta1=beta3=0 (s**7 - 20*s**6 + 154*s**5 - 564*s**4 + 1022*s**3 - 1244*s**2 + 2250*s - 2240)/(4*s*(s - 5)*(s - 4)**3)
+slope at 100 2.03204203808571
+
+python solve.py
+contact global rank 9
+sign 1 rank 197 physical rank at point 9 extra rank 5 missed 27
+sign 1 rank 197 physical rank at point 9 extra rank 5 missed 27
+sign -1 rank 97 physical rank at point 9 extra rank 0 missed 0
+sign -1 rank 97 physical rank at point 9 extra rank 0 missed 0
+growth ['square'] rank base 8 augmented 8 bad pivot cols [0, 2, 3, 5, 6, 7, 8, 15, 32]
+exchange constraint [1]
+real solution for unit F squared exchange {'dt': Fraction(-3, 128), 'dt12': Fraction(-1, 128), 'st12': Fraction(1, 4), (2, 1, 0): Fraction(1, 8), (4, 1, 0): Fraction(-1, 4), (1, 1, 1): Fraction(1, 4), (4, 1, 1): Fraction(-1, 4), (4, 2, 0): Fraction(1, 2)}
+growth ['nb'] rank base 8 augmented 8 bad pivot cols [0, 2, 3, 5, 6, 7, 8, 15, 32]
+exchange constraint [1]
+real solution for unit F squared exchange {'dt': Fraction(-1, 32), 'dt12': Fraction(-1, 32), 'st12': Fraction(1, 4), (2, 1, 0): Fraction(1, 8), (4, 1, 0): Fraction(-1, 4), (1, 1, 1): Fraction(1, 4), (4, 1, 1): Fraction(-1, 4), (4, 2, 0): Fraction(1, 2)}
+growth ['nbraw'] rank base 8 augmented 9 bad pivot cols [0, 2, 3, 5, 6, 7, 8, 15, 32]
+exchange constraint [1]
+exchange constraint [1]
+growth ['nb', 'mass'] rank base 8 augmented 8 bad pivot cols [0, 2, 3, 5, 6, 7, 8, 15, 32]
+exchange constraint [1, 1]
+growth ['nb', 'massNB'] rank base 8 augmented 9 bad pivot cols [0, 2, 3, 5, 6, 7, 8, 15, 32, 33]
+exchange constraint [0, 1]
+exchange constraint [1, 0]
+exchange constraint [0, 1]
+Massive longitudinal shift verified exactly.
+completed square terms 7369 den degree 2 powers Counter({2.0: 143, 1.0: 136, 0.0: 134, -2.0: 132, -1.0: 72}) zero 8
+completed nb terms 7369 den degree 2 powers Counter({2.0: 143, 1.0: 136, 0.0: 134, -2.0: 132, -1.0: 72}) zero 8
