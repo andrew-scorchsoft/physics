@@ -1,5 +1,6 @@
 """Hostile check of CAUSALITY.md. Own code; shares nothing with causality_check.py. About a minute.
 Formulas typed from hep-th/0701216 (Bena-Warner) secs 5-6: Z_I, mu, k, omega_ij, metric; matrix from 1709.03985."""
+import os; os.environ["OMP_NUM_THREADS"]="1"
 import numpy as np, mpmath as mp, time
 rng=np.random.default_rng(20261230)
 # ---------- A. full 5D metric at 40 digits: is -g^{tt} (ZV) = I4-|w|^2, and is w the string-free solution? ----------
@@ -83,8 +84,16 @@ for l in range(1,7):
     for k in (0,.7,2,5):
         a,b,d=g(l-1,k),g(l,k),g(l+1,k); er=max(er,abs(((2*l+1)*b+l*a+(l+1)*d)/(l*(a-d))/(((l+.5)**2+k*k)/(2*l))-1))
 print(f"B channel (l,k) allows constant c up to ((l+1/2)^2+k^2)/(2l): max rel. error {er:.1e}; minimum 9/8 at l=1,k=0")
-m=48; ph=2*np.pi*np.arange(m)/m; rad=np.exp(np.linspace(-14,14,29)); Y=np.array([[r*np.cos(a),r*np.sin(a),0] for r in rad for a in ph[::4]])
-f=rng.normal(size=(60,3)); f/=np.linalg.norm(f,axis=1)[:,None]; Y3=np.concatenate([r*f[:30] for r in np.exp(np.linspace(-12,12,25))])
+mp.mp.dps=40; el=mp.mpf(0)
+def Fr(a,b): d=mp.norm([x-y for x,y in zip(a,b)]); A,Bn=mp.norm(a),mp.norm(b); return (d-(A+Bn)*mp.log(A+Bn+d))/A
+for _ in range(50):
+    a,b=[[mp.mpf(float(v)) for v in rng.normal(size=3)] for _ in range(2)]; h=mp.mpf(10)**-8; tot=-6*Fr(a,b)
+    for c in range(3):
+        for s_ in (h,-h): e=list(a); e[c]+=s_; tot+=Fr(e,b)
+    el=max(el,abs(mp.norm(a)**3*tot/h**2-mp.norm(b)+mp.norm([x-y for x,y in zip(a,b)])))
+print("  |a|^3 Lap(F/|a|) = |b|-|a-b|, F=|a-b|-(|a|+|b|)log P: error",mp.nstr(el,3))
+m=48; ph=2*np.pi*np.arange(m)/m; rad=np.exp(np.linspace(-12,12,17)); Y=np.array([[r*np.cos(a),r*np.sin(a),0] for r in rad for a in ph[::4]])
+f=rng.normal(size=(60,3)); f/=np.linalg.norm(f,axis=1)[:,None]; Y3=np.concatenate([r*f[:30] for r in np.exp(np.linspace(-12,12,17))])
 print("  smallest eigenvalue, 3D matrix kernel, c=1,1.12,1.2:",[f"{np.linalg.eigvalsh(Kern(Y3,c))[0]:.1e}" for c in (1,1.12,1.2)],
       "| one-n kernel, planar points, c=1,1.12,1.2:",[f"{np.linalg.eigvalsh(Kern(Y,c,np.array([0,0,1.])))[0]:.1e}" for c in (1,1.12,1.2)])
 # ---------- C. adversarial search ----------
@@ -102,11 +111,19 @@ def ratio(q,X,P0,P1,l,b,p):
     S0=NG.sum((1,2)); c=(NG*P2).sum((1,2))/S0; t=P2[None]-c[:,None]; m=np.einsum('mij,mi,mj->m',NG,t,t)+l[0]*l[1]; I4=S0*m
     g=q[:,None]*q[None]*DD*(P2[None]-P2[:,None])/r/den/(ra[:,:,None]*ra[:,None])
     w=.5*np.einsum('mij,mijc->mc',g,np.cross(u[:,:,None],u[:,None])); return (w**2).sum(1)/I4,S0,I4
-best={};viol=0;count=0;gmin=9;other=0;keep=(0,None);kinds=np.zeros(5);t0=time.time()
+viol=0;count=0;other=0;kinds=np.zeros(5);elite={};floor=9.
 def points(X,m):
     n=len(X); i,j=rng.integers(n,size=(2,m)); d=np.linalg.norm(X[i]-X[(i+1+rng.integers(n-1,size=m))%n],axis=1)
     return X[i]+(X[j]-X[i])*rng.uniform(-.2,1.2,(m,1))+rng.normal(size=(m,3))*(d*10**rng.uniform(-3,1,m))[:,None]
-while time.time()-t0<50:
+def test(q,X,P0,P1,l,b,p):
+    """counts violations of the sharper floor; also tracks min -g^tt = (I4-w^2)/(ZV) for l0l1l2=1."""
+    global viol,floor
+    R,S0,I4=ratio(q,X,P0,P1,l,b,p); viol+=(I4*(1-81/64*R)<l[0]*l[1]*S0*(1-1e-7)).sum()
+    P2=b[1]; ra=np.linalg.norm(X[None]-p[:,None],axis=2); r=b[2]; T=(q[:,None]*q[None])/(ra[:,:,None]*ra[:,None]); ZV=1
+    for i,(A,B) in enumerate(((P1,P2),(P0,P2),(P0,P1))): ZV=ZV*(l[i]*(q/ra).sum(1)-(T*(A-A[:,None])*(B-B[:,None])).sum((1,2))/2)
+    floor=min(floor,(I4*(1-R)/np.cbrt(ZV))[(ra.min(1)>1e-3*r.min())&(np.abs(P2).max()<1e3)].min(initial=9)); return R
+t0=time.time()
+while time.time()-t0<22:
     n=int(rng.integers(2,9)); kind=int(rng.integers(5)); q=rng.integers(-4,5,n).astype(float); q[-1]=1-q[:-1].sum()
     if (q==0).any(): continue
     X=rng.normal(size=(n,3))
@@ -127,28 +144,32 @@ while time.time()-t0<50:
             else: lo=md
         lam=lo; b=build(q,X*lam,P0,P1,l)
     X=X*lam; p=points(X,60)
-    def test(X,P0,P1,b,p):
-        global viol,gmin
-        R,S0,I4=ratio(q,X,P0,P1,l,b,p); viol+=(I4*(1-81/64*R)<l[0]*l[1]*S0*(1-1e-7)).sum(); return R
-    R=test(X,P0,P1,b,p); count+=1; kinds[kind]+=1
-    P2=b[1]
+    tr=test(q,X,P0,P1,l,b,p); count+=1; kinds[kind]+=1; P2=b[1]
     for A,B,lc in ((P1,P2,l[[1,2,0]]),(P0,P2,l[[0,2,1]])): other+=build(q,X,A,B,lc) is None
-    cur=(R.max(),X,P0,P1,p[R.argmax()][None]); sg=.3
-    if cur[0]>.03:
-        for it in range(150):                                 # climb in positions, fluxes and p together
-            c=X.mean(0) if 0 else 0; sX=cur[1]+sg*rng.normal(size=X.shape)*np.linalg.norm(cur[1]-cur[4],axis=1)[:,None]*rng.integers(0,2)
-            a=cur[2]*(1+sg*rng.normal(size=n)*rng.integers(0,2)); d=cur[3]*(1+sg*rng.normal(size=n)*rng.integers(0,2)); bb=build(q,sX,a,d,l)
-            if bb is None: sg=max(sg*.97,1e-4); continue
-            pp=cur[4]+sg*rng.normal(size=(8,3))*np.linalg.norm(sX-cur[4],axis=1).min(); RR=test(sX,a,d,bb,pp)
-            if RR.max()>cur[0]: cur=(RR.max(),sX,a,d,pp[RR.argmax()][None]); sg=min(sg*1.3,.5)
-            else: sg=max(sg*.97,1e-4)
-    if cur[0]>best.get(n,0): best[n]=cur[0]
-    if cur[0]>keep[0]: keep=(cur[0],(q,)+cur[1:]+(l,))
+    e=elite.setdefault(n,[]); e.append((tr.max(),q,X,P0,P1,l,p[tr.argmax()][None])); e.sort(key=lambda z:-z[0]); del e[8:]
+best={}; keep=(0,)
+for n,e in sorted(elite.items()):                             # climb from the eight best of each n
+    for st in e:
+        cur=list(st); sg=.3; t1=time.time(); q,l=st[1],st[5]
+        while time.time()-t1<.5:                              # move positions, fluxes and p together
+            f=lambda k: sg*rng.normal(size=k)*(rng.random(k)<.5)
+            sX=cur[2]+f((n,3))*np.linalg.norm(cur[2]-cur[6],axis=1)[:,None]; a=cur[3]*(1+f(n)); d=cur[4]*(1+f(n)); bb=build(q,sX,a,d,l)
+            if bb is not None:
+                pp=np.concatenate([cur[6],cur[6]+sg*rng.normal(size=(7,3))*np.linalg.norm(sX-cur[6],axis=1).min()]); RR=test(q,sX,a,d,l,bb,pp)
+                if RR.max()>cur[0]: cur=[RR.max(),q,sX,a,d,l,pp[RR.argmax()][None]]; sg=min(sg*1.5,.5); continue
+            sg=sg*.98 if sg>1e-5 else .3
+        if cur[0]>best.get(n,0): best[n]=cur[0]
+        if cur[0]>keep[0]: keep=cur
 print("C solutions with M2>0:",count,"by kind (generic, collinear, coincident, hierarchical, near-wall):",kinds.astype(int))
 print("  violations of I4-(81/64)|w|^2 >= l0 l1 Z2V:",viol,"| M0 or M1 not positive:",other)
+print("  lowest -g^{tt} seen (l0l1l2=1; expected floor 1):",floor)
 print("  best |w|^2/I4 by n:",{k:round(float(v),4) for k,v in sorted(best.items())})
+# worst point found in a longer run (three seeds, 7 minutes each)
+q=np.array([1.,1,-1]); X=np.array([[-.00070477,-.00148706,.00361264],[.00038757,-.00168963,-.00056876],[-.00201428,.00164116,.00015914]])
+P0=np.array([2.63947209,5.12924487,-2.90357837]); P1=np.array([.37310461,2.0119846,-.63679437]); l=np.array([.58874792,1.64446062,0]); l[2]=1/(l[0]*l[1]); p=np.array([[-.00076904,-.00047557,.0011044600]])
+b=build(q,X,P0,P1,l); R=ratio(q,X,P0,P1,l,b,p)[0][0]; keep=max(keep,(R,q,X,P0,P1,l,p),key=lambda z:z[0])
 # confirm the best point from the original harmonic functions, 40 digits
-q,X,P0,P1,p,l=keep[1]; _,P2,_,_=build(q,X,P0,P1,l); F=lambda a:[mp.mpf(float(v)) for v in a]
+_,q,X,P0,P1,l,p=keep; _,P2,_,_=build(q,X,P0,P1,l); F=lambda a:[mp.mpf(float(v)) for v in a]
 r=lambda a,b: mp.norm([mp.mpf(float(X[a][i]))-mp.mpf(float(X[b][i])) for i in range(3)])
 P2=F(P2); sol=([int(x) for x in q],[F(x) for x in X],[F(P0),F(P1),P2],F(l),None,r); V,K,L,Mh=fields(sol,F(p[0])); w=omega(sol,F(p[0]))
 J=-(Mh*V)**2-2*Mh*K[0]*K[1]*K[2]-Mh*V*sum(K[i]*L[i] for i in range(3))-sum(K[i]*L[i] for i in range(3))**2/4+V*L[0]*L[1]*L[2]+sum(L[i]*L[j]*K[i]*K[j] for i,j in ((0,1),(0,2),(1,2)))

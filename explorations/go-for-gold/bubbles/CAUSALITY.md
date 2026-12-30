@@ -1,18 +1,18 @@
 # Proof: a positive bubble matrix gives full stable causality
 
-30 December 2026. Written by Claude (lead agent), building on the scout's [proof for I4](../scouts/gravity/PROOF-bubbles.md) and its [referee](REFEREE.md). **Not yet refereed.** No specialist has seen it.
+30 December 2026. Written by Claude (lead agent), building on the scout's [proof for I4](../scouts/gravity/PROOF-bubbles.md) and its [referee](REFEREE.md). A fresh AI referee [checked it against the original papers](REFEREE-CAUSALITY.md) and it stands, with three fixes made here. No specialist has seen it. [EXTEND.md](EXTEND.md) has the later, wider version.
 
-The scout proved I4 > 0. What the field calls causality is stronger: I4 > |ω|², so that t is a time function (Berglund, Gimon and Levi hep-th/0505167 eq. 4.10; Gibbons and Warner 1305.0957 eq. 6.39). Warner's lectures (1912.13108 §4.8) say of this step, "there are no theorems". The same matrix gives it.
+The scout proved I4 > 0. What the field calls causality is stronger: I4 > |ω|², so that t is a time function (Berglund, Gimon and Levi hep-th/0505167 eq. 4.10; Gibbons and Warner 1305.0957 eq. 6.39). The same matrix gives it. (Warner's lectures, 1912.13108 §4.8, say "there are no theorems" about a neighbouring step, from Z_I V > 0 to stable causality. That needs the converse as well, which is in EXTEND.md.)
 
 **Setting and notation.** As in the I4 proof. Centres x_a, charges q_a ≠ 0, fluxes P^I_a, Π^I_ab = P^I_b − P^I_a, r_ab = |x_a − x_b|, r_a = |p − x_a|. W_ab = −q_a q_b Π0_ab Π1_ab / r_ab. N[y,y] = Σ_{a<b} W_ab |y_a − y_b|² + Σ_a μ_a |y_a|². S(p; x2) = S0 x2² + 2 S1 x2 + S2 and I4 = S0 S2 − S1². The rotation one-form solves ∇×ω = V∇M − M∇V + ½(K^I∇L_I − L_I∇K^I). Once the bubble equations hold, the solution without Dirac strings is
 
 ω(p) = Σ_{a<b} q_a q_b Π0Π1Π2 (p − x_a)×(p − x_b) / [ r_ab r_a r_b (r_a + r_b + r_ab) ].
 
-**Theorem (PROVED, unrefereed).** Take five-dimensional flat asymptotics (moduli l_I > 0, Σq_a = 1), the bubble equations, and the matrix M2 of 1709.03985 positive definite. Then at every point away from the centres
+**Theorem (PROVED).** Take five-dimensional flat asymptotics (moduli l_I > 0, Σq_a = 1), the bubble equations, and the matrix M2 of 1709.03985 positive definite. Then at every point away from the centres
 
 **I4 − |ω|² ≥ l_0 l_1 Z_2V > 0.**
 
-So the solution is stably causal there, with t a time function. By symmetry the same floor holds with the other two pairings of the labels 0, 1, 2.
+So the solution is stably causal there, with t a time function. The bound extends to the smooth centres, where −g^tt → Z² > 0, so this covers the whole five-dimensional space (the referee's addition). The same floor with the labels 0, 1, 2 swapped needs the matching matrix to be positive too. We have no proof of that, and no exception in about 27,000 solutions.
 
 ## Lemma (a complex version of "distance is of negative type")
 
@@ -54,15 +54,19 @@ The real part is the scout's kernel. So |z(a)|² = |a| and |z(a) − z(b)|² = |
 | Kernel identity, 2,000 random pairs | error 9e-16 |
 | ∇×ω = ½⟨H, ∇H⟩, fixing the size of ω, 300 solutions with 2 to 6 centres | error 7e-8 (finite differences) |
 | The exact complex identity, same solutions | error 3e-14 |
-| The floor, 3,534 solutions with M2 > 0, 40 points each | no violations. Largest \|ω\|²/I4 was 0.11 |
+| The floor, 3,534 solutions with M2 > 0, 40 points each | no violations. Largest \|ω\|²/I4 was 0.11 here and 0.2136 in the referee's harder search |
 
 The sign of n·ω depends on orientation and drops out.
 
 ## What it doesn't do
 
-- It doesn't show the converse, that a solution without closed timelike curves must have M2 > 0.
+- It doesn't show the converse. EXTEND.md has a draft proof.
 - It covers Abelian fields and centres with q_a ≠ 0. It doesn't cover centres with horizons.
 - It says nothing about whether positive matrices are common, only that they are enough.
+
+## A stronger constant (found by the referee, not checked by anyone else)
+
+The matrix kernel stays positive with i σ·(a × b) multiplied by up to 9/8. That gives I4 − (81/64)|ω|² ≥ l_0 l_1 Z_2V. The argument is in the referee's report.
 
 ## Credit
 
