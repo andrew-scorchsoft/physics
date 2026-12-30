@@ -1,6 +1,8 @@
 # Must every small universe without supersymmetry fall apart?
 
-**[Q0182](../../OPEN-PROBLEMS.md) and part of [Q0150](../../OPEN-PROBLEMS.md) · Started 28 December 2026 · Part 1 done, part 2 parked.**
+**[Q0182](../../OPEN-PROBLEMS.md) and part of [Q0150](../../OPEN-PROBLEMS.md) · Started 28 December 2026 · Part 1 done and audited, part 2 parked.**
+
+**Start with [the independent audit of 30 December 2026](independent-audit/README.md).** It confirms the main result, gives a second proof, and says what we know about the bubble's wall.
 
 String theory and its cousin M-theory have solutions with a negative vacuum energy and no supersymmetry. A well-known conjecture (Ooguri and Vafa, [1610.01533](https://arxiv.org/abs/1610.01533)) says that all of them decay. If it's right, it limits how our own universe can come out of string theory. If one solution survives every test, the conjecture is in trouble.
 
@@ -32,12 +34,12 @@ Written on 28 December 2026, before any check began.
 
 **What stands now**
 
-- **Every solution in the flag family has a growing vibration. PROVED, with computer algebra.** There's always a mode below −4.45, and the closest approach is −4.4528 (NUMERICAL). [A second referee](checks/referee-2.md) replaced the fitted formula with an exact symbolic one and closed the gap. All 15 masses match the blind agent's code at 30 points. It isn't a hand proof: the key determinant has 35,460 terms.
+- **Every solution in the flag family has a growing vibration. PROVED, with computer algebra.** There's always a mode below −4.45, and the closest approach is −4.45275812 (exact to eight decimals since [the audit](independent-audit/README.md)). [A second referee](checks/referee-2.md) replaced the fitted formula with an exact symbolic one and closed the gap. All 15 masses match the blind agent's code at 30 points. It isn't a hand proof: the key determinant has 35,460 terms.
 - **The eigenvalue at the symmetric point is exactly 9 − √33**, so the mass is 30 − 6√33. PROVED with computer algebra, two ways. At s = (4,4) the mass is exactly 40 − 8√33.
 - **The October paper's own conclusions near p1 and p2 stand.** Its three uniform modes leave out a fourth, but no sign changes.
 - **Dividing the space by a symmetry doesn't rescue it.** Only a few such divisions are allowed, and every one stays unstable (NUMERICAL).
 - **CP3 passes the vibration test exactly on the bound, but it's already known to decay** through a bubble ([1703.03105](https://arxiv.org/abs/1703.03105)).
-- **Not settled:** how the two torus solutions decay, if they do, and how the mode behaves in the full dark bubble set-up with its wall.
+- **Not settled:** how the two torus solutions decay, if they do. With the bubble's wall there's only [a conditional answer](independent-audit/WALL.md).
 
 ## What the search changed
 

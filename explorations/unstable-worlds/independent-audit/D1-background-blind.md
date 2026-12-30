@@ -75,7 +75,7 @@ Hence centre/wall amplitude ~ nu sqrt(1+nu^2) (e^{2x_w}/12)/|sin(nu x_w - arctan
 
 ### 2.1 Back-reaction changes eps at O(delta) (NUMERICAL, smeared)
 Exact force balance from the constraint 12(K^2-H^2) = G X'X' - V on each side (action R - G X'X' - V, wall sigma^(X)):
-  4 Kbar sigma^(X_0) = [V](X_0) - [G X'X'],  2G[X'] = d sigma^.
+  4 Kbar sigma^(X_0) = [V] (X_0) - [G X'X'],  2G[X'] = d sigma^.
 Corrections relative to the probe ratio at the outer vacuum are O(1/n). Solving with interior-regular and exterior-normalisable linear tails for the four singlets, with rho_+ = 1 exactly:
 | | n2=1e3 | 1e4 | 1e5 |
 |---|---|---|---|

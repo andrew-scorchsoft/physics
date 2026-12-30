@@ -247,7 +247,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D280 · Can one robust energy reading force all the other clocks to agree?](#d280) | Done | For a finite network with independently adjustable site and bond terms, can a single local source rule keep one stationary energy response exact on an open set without being energy scaling in a common local basis? What does the answer imply after scalar field relaxation? |
 | Not yet | [D281 · Can one collection of quantum relationships force both energy coupling and gravitational exchange?](#d281) | Done | Can infrared dynamics select one stress tensor, produce a long-range carrier and fix the geometry measured by independent matter, light and current probes? What can finite response data actually force? |
 | Not yet | [D282 · Can a symmetry that protects a spin-two mode also force it to act on matter?](#d282) | Next | Can the mixed anomaly of two Riemann-type currents survive coupling to interacting matter and force a nonzero common pole in scattering of two unlike species, a bound state and the mode itself? |
-| Not yet | [D289 · Does the flag-space instability survive a dark bubble's wall?](#d289) | Active | With the expanding M5-brane wall in place, does the growing mode of the parent and interior AdS5 vacua still grow, and does it grow faster than the bubble forms or the wall expands? |
+| Not yet | [D289 · Does the flag-space instability survive a dark bubble's wall?](#d289) | Done | With the expanding M5-brane wall in place, does the growing mode of the parent and interior AdS5 vacua still grow, and does it grow faster than the bubble forms or the wall expands? |
+| Not yet | [D290 · Where does the flag-space vibration end once it's large?](#d290) | Idea | When the growing vibration of the flag-space vacua is no longer small, does the hidden space settle into another solution, and would an M5-brane there still be nearly balanced? |
+| Not yet | [D291 · Does a dark bubble's tiny dark energy survive the brane's own gravity?](#d291) | Idea | With the M5-brane placed at one point of the hidden space and its gravity included, what is the full shift of order 1/N in the balance that sets the dark energy, and does it cancel? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -3647,17 +3649,48 @@ Can the mixed anomaly of two Riemann-type currents survive coupling to interacti
 <a id="d289"></a>
 ### D289 · Does the flag-space instability survive a dark bubble's wall?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 With the expanding M5-brane wall in place, does the growing mode of the parent and interior AdS5 vacua still grow, and does it grow faster than the bubble forms or the wall expands?
 
 - **Why it matters:** It decides whether the M-theory dark bubble of October 2026 has a parent that lasts. The authors of 2610.08939 and others who work on dark bubbles could use the answer.
 - **First step:** Solve the scalar mode in de Sitter slices on both sides of a thin wall. Look for a growing trial mode that vanishes at the wall, so the wall's details don't matter.
 - **What would kill it:** A wall with positive kinetic energy removes every growing mode, or the solution isn't close to the vacuum away from the wall.
+- **How it ended:** R723–726. The audit confirmed Gravity 36 and gave a second proof. The vibration survives any large bubble if the system is closed, has no wrong-sign fields and is close to the unstable solution just behind the wall. Those conditions aren't derived for the real M5-brane. The brane also pushes on the vibration by itself.
 - **Grows from:** [R366](RESULTS.md#r366)
 - **What we saw:** Gravity 36 lists the wall as its main gap. Andrew Ward asked for an independent audit of the paper and a direct answer about the wall.
 - **Closest published work:** 2610.08939 section 3.5 checks three uniform modes and leaves the full spectrum open. G36 only estimates the room the mode needs in empty AdS5. Searched: 30 December 2026. Our own repo with tools/related.py. The full literature search is part of the audit.
-- **Working notes:** [explorations/unstable-worlds/independent-audit/START.md](explorations/unstable-worlds/independent-audit/START.md)
+- **Working notes:** [explorations/unstable-worlds/independent-audit/README.md](explorations/unstable-worlds/independent-audit/README.md)
+
+<a id="d290"></a>
+### D290 · Where does the flag-space vibration end once it's large?
+
+**Not scored yet · Idea**
+
+When the growing vibration of the flag-space vacua is no longer small, does the hidden space settle into another solution, and would an M5-brane there still be nearly balanced?
+
+- **Why it matters:** The M-theory dark bubble survives only if the growth ends somewhere harmless. This decides more about the model than any further work on the wall.
+- **First step:** Take the 8 at the symmetric point, where the vibration is known exactly. Work out its cubic and quartic terms, then look for less symmetric solutions with the same fluxes and lower energy.
+- **What would kill it:** The leading nonlinear terms make the growth run away, so there's no nearby end state to find.
+- **Grows from:** [R366](RESULTS.md#r366), [R724](RESULTS.md#r724), [R725](RESULTS.md#r725)
+- **What we saw:** The audit of Gravity 36 found that the wall probably can't stop the growth, so the end state is what's left.
+- **Closest published work:** 2612.07967 (Menet) follows walls with an unstable field that includes their own gravity, and finds that the answer depends on what's fixed at the edge. It doesn't treat the flag space. Searched: 30 December 2026. Our own repo, and the audit's search of arXiv, INSPIRE and the web for the flag-space family.
+- **Working notes:** [explorations/unstable-worlds/independent-audit/README.md](explorations/unstable-worlds/independent-audit/README.md)
+
+<a id="d291"></a>
+### D291 · Does a dark bubble's tiny dark energy survive the brane's own gravity?
+
+**Not scored yet · Idea**
+
+With the M5-brane placed at one point of the hidden space and its gravity included, what is the full shift of order 1/N in the balance that sets the dark energy, and does it cancel?
+
+- **Why it matters:** The dark energy in the October 2026 model comes from a balance tuned to about 1 part in 10⁶². A shift of order 1/N is far bigger than that.
+- **First step:** Add the lowest vibrations that vary over the two-sphere's surroundings, one by one, and see if their sum converges and which sign it has.
+- **What would kill it:** The sum cancels exactly, or the unstable vibration makes the shift meaningless.
+- **Grows from:** [R726](RESULTS.md#r726)
+- **What we saw:** Two agents checking the wall for the Gravity 36 audit both found the averaged shift, and it was much larger than the tuning.
+- **Closest published work:** 2211.10191 and 2311.14589 get dark energy from 1/N quantum and string corrections in string dark bubbles. 2612.31519, section 8, says the size of corrections to the averaged picture isn't known. Searched: 30 December 2026. A light search of INSPIRE, arXiv and the web, and the text of ten dark bubble papers.
+- **Working notes:** [explorations/unstable-worlds/independent-audit/D5-backreaction-blind.md](explorations/unstable-worlds/independent-audit/D5-backreaction-blind.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

@@ -81,7 +81,7 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 | [web-waves](web-waves) | Whether a random web can carry waves correctly across an expanding universe | Done. Partly: one rule gets the light-cone strength nearly right, but no fixed rule is always right |
 | [quiet-tests](quiet-tests) | Which random spacetimes can supply a quiet field state | Done. An expanding de Sitter patch can. The slow-sound filter fails |
 | [most-entangled](most-entangled) | Whether empty space is the most entangled state once gravity's waves count | Done. Yes at fixed spacetime volume in four dimensions. Led to [G37](../papers/gravity/gravity-37) |
-| [unstable-worlds](unstable-worlds) | Whether every small universe without supersymmetry falls apart | Part 1 done, in [G36](../papers/gravity/gravity-36). Part 2 parked |
+| [unstable-worlds](unstable-worlds) | Whether every small universe without supersymmetry falls apart | Part 1 done, in [G36](../papers/gravity/gravity-36), then [audited independently](unstable-worlds/independent-audit), with the bubble's wall. Part 2 parked |
 | [record-survival](record-survival) | When collapse works as a description | Done. Led to [F07](../papers/foundations/foundations-07) and [F08](../papers/foundations/foundations-08) |
 | [scaling-limits](scaling-limits) | Whether heat caps the size of a quantum computer | Done. Not in general |
 | [detector-threshold](detector-threshold) | What a detector on a random web sees at the transition | Led to [G21](../papers/gravity/gravity-21). [Next test](../DIRECTIONS.md#d177) |
