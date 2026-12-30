@@ -1,0 +1,38 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=20mm,top=17mm,bottom=18mm]{geometry}
+\usepackage{amsmath,amssymb,xcolor,lmodern,microtype}
+\usepackage[T1]{fontenc}
+\usepackage[hidelinks]{hyperref}
+\pagestyle{empty}
+\definecolor{deep}{HTML}{124859}
+\definecolor{muted}{HTML}{485968}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\linespread{1.045}
+\newcommand{\head}[1]{\par\vspace{2pt}{\color{deep}\bfseries\sffamily #1}\par\nobreak}
+\newcommand{\pf}{\operatorname{Pf}}
+\begin{document}
+\noindent{\color{deep}\sffamily\bfseries G49 \quad / \quad TECHNICAL NOTE FOR REVIEW}\hfill{\color{muted}\small 30 December 2026}\\[-1pt]
+{\color{deep}\rule{\linewidth}{0.65pt}}\par
+{\LARGE\bfseries A finite-FI test for two D-instantons}\par
+{\color{muted}One D3-brane, centred Euclidean integral, no equivariant mass or rotation.}\par
+\head{What can be established}
+For the polynomial action in \href{https://github.com/andrew-scorchsoft/physics/blob/92e73a62969b37ada3c032b2861d09cf8d4782b3/papers/gravity/gravity-49/reviews/audit-v4/newmc.py}{\texttt{newmc.py} at 92e73a6}, let $C=C_{D^2}>0$ and shift the moment triple by $h\,\mathbf1_2/2$. Use the ordered 72-row fermion matrix $M$ and 44 real coordinates $x$. With the complex $w$ measure of SWY footnote 5, the result of our checks is
+\[
+ X_2(h,C)=\frac{16\int_{\mathbb R^{44}}\pf(M)\, e^{-S_h}\,d^{44}x}
+ {2^{23}\pi^{23} C^6}=\frac32,\qquad h\in\mathbb C^3 .
+\]
+Here the continued square is bilinear. This transfers to a specific Euclidean reading of (4.9). Identification with the component action (4.11) needs a convention check.
+\head{Finite coupling and the end of the integration region}
+Two constant $L$ and quadratic $R$ pairs satisfy $MR=L^T\nabla S_h$ and
+$\sum_m(L_m\psi)(\psi^T\partial_mM\psi)=0$ coefficient by coefficient. Trace-$\lambda$ entries span the three FI derivatives. Contracting with signed Pfaffian minors gives polynomial divergence identities at singular $M$ as well. In a largest traceless pivot frame the required weighted minors have worst radial power $-2$ near the two trace-$\chi$ centres and $-18$ after integration in the far region. Cutoff flux vanishes. For $T=\mathrm{Tr}\,W$ this gives $\langle e^{t\cdot T}\rangle=e^{8Ct\cdot t}$, hence $256 C^2$ per fourth-moment pairing. For $t=-iJ/\sqrt2$ the exponent is $-4CJ^2$ on the real Fourier contour. The sign issue in (4.19) leaves (4.20) unchanged.
+\head{A controlled limit at nonzero FI}
+Scaling gives $X_2(h,C)=X_2(h/\sqrt C,1)$. At fixed $h=2\zeta e_3$, $\zeta>0$, the complement of a fixed moment tube is exponentially small up to a power of $C$. In the tube the large-separation absolute bound is $O(R^{-9})\,dR$ after normalisation. The resolved representative is $X=\left(\begin{smallmatrix}0&v\\t&0\end{smallmatrix}\right)$, $Y=J_{\rm ADHM}=0$, $I=\sqrt{2\zeta}\,e_1$, $t^2-v^2=\zeta$. Writing $\rho^2=t^2+v^2$, the 32 $\lambda$ constraints leave eight pure $\theta$ directions. The Gaussian average divided by the fourth power of the $\chi$ mass determinant is exactly $192\zeta^4/\rho^{12}$. Coarea and angular volume give $12\zeta^4\rho^{-9}d\rho$ from $\sqrt\zeta$ to infinity. This is the known bulk value. The full Euler number includes a further $1/2$ at infinity.
+\head{The specific convention to check}
+With $E=i\tau_2$, both spinors upper, $\sigma=(i\vec\tau,-1)$ to implement (3.11), and colour rows as in (C.7), denote the relative $\lambda\lambda\chi$ and $\bar\mu\mu\chi$ multipliers by $(\ell,q)$ after matching the other blocks. Literal (4.11) with $a_{\alpha\dot\alpha}=\kappa(\sigma\cdot a)_{\alpha\dot\alpha}$ gives $(-1/\kappa^2,i\kappa^2)$. A rank certificate excludes the above constant-$L$ polynomial identities unless $(\ell,q)=(1,1)$. Using $C_{10}\Gamma^M$ in (4.9) with Euclidean left chirality $+1$ gives $(1,1)$ and a determinant-one fermion map. Which relative phases follow from the intended Wick rotation and spin-field normalisation? The linked notebook postpones the mixed vertex check.
+\head{A reproducible distinction}
+For $\kappa=1$, take $w=0$, $a_4=2T_3$, $\chi_1=T_3+T_4$ and all other coordinates zero, with $T=(\vec\tau,\mathbf1)/\sqrt2$. The bosonic action vanishes. The literal matrix has rank 24, whereas the implemented matrix has rank 40 at the mapped point and never 24 on its zero-action set. This tests the convention independently of any Monte Carlo estimate. The notebook's $-IJ$ versus printed $+IJ$ in (C.8) is a separate bosonic discrepancy. Neither it nor the known centre-of-mass factor selects the physical prescription.
+\vfill
+{\footnotesize\color{muted}\href{https://arxiv.org/pdf/2602.21281}{SWY, arXiv:2602.21281v1, \S4 and Apps.\ A,C}\quad
+\href{https://arxiv.org/pdf/hep-th/0011247}{DHK, hep-th/0011247, \S4}\quad
+\href{https://arxiv.org/pdf/hep-th/0105090}{hep-th/0105090, (4.10)}\\
+Independent computational and analytic review. No specialist validation or priority claim.}
+\end{document}

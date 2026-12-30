@@ -1,0 +1,307 @@
+## ward/full_vector_certificate
+M_int nonzero coefficients: 1856
+Basis 0 Fierz coefficients exactly zero: 321
+Basis 1 Fierz coefficients exactly zero: 321
+G polynomial nonzero monomials: 916
+Basis 0 Ward polynomial identity exactly verified: 2528 nonzero coefficients in 72 rows
+Basis 1 Ward polynomial identity exactly verified: 2528 nonzero coefficients in 72 rows
+All three FI trace identities exactly verified
+## ward/independent
+pinned newmc.py d2703ca78c5d32669fe6c4fc4f214390005bdaa446c8485de59a67f60062b11b numpy 2.3.5 sympy 1.14.0
+direct ADHM real, complex and commutator norm identities hold
+nonzero upper fermion terms 928
+nonzero G coefficients 916
+basis 0 Fierz equations 321 Ward equations including cancellation-only 8120 full rank after fixing L[0] 565
+L_int rows [(0, '-2*I'), (1, '-2*I'), (2, '-2*I'), (0, '-2'), (1, '-2'), (2, '-2'), (12, '2*I'), (13, '2*I'), (14, '2*I'), (12, '-2'), (13, '-2'), (14, '-2'), (32, '-1'), (33, '-1'), (34, '-1'), (35, '-1'), (28, '-1'), (29, '-1'), (30, '-1'), (31, '-1'), (36, '-1'), (37, '-1'), (38, '-1'), (39, '-1'), (36, 'I'), (37, 'I'), (38, 'I'), (39, 'I'), (28, 'I'), (29, 'I'), (30, 'I'), (31, 'I'), (32, 'I'), (33, 'I'), (34, 'I'), (35, 'I'), (64, '2'), (65, '2'), (56, '2'), (57, '2'), (64, '-2*I'), (65, '-2*I'), (56, '2*I'), (57, '2*I')]
+all 521 R_int coefficients recovered
+basis 1 Fierz equations 321 Ward equations including cancellation-only 8120 full rank after fixing L[0] 565
+L_int rows [(12, '2*I'), (13, '2*I'), (14, '2*I'), (12, '-2'), (13, '-2'), (14, '-2'), (0, '2*I'), (1, '2*I'), (2, '2*I'), (0, '2'), (1, '2'), (2, '2'), (48, '-1'), (49, '-1'), (50, '-1'), (51, '-1'), (44, '-1'), (45, '-1'), (46, '-1'), (47, '-1'), (52, '-1'), (53, '-1'), (54, '-1'), (55, '-1'), (52, 'I'), (53, 'I'), (54, 'I'), (55, 'I'), (44, 'I'), (45, 'I'), (46, 'I'), (47, 'I'), (48, 'I'), (49, 'I'), (50, 'I'), (51, 'I'), (56, '-2'), (57, '-2'), (64, '2'), (65, '2'), (56, '-2*I'), (57, '-2*I'), (64, '-2*I'), (65, '-2*I')]
+all 521 R_int coefficients recovered
+all three trace identities hold
+all matching type constraints hold Counter({'O': 32, 'F': 16, 'T': 8, 'D': 8, 'U': 8})
+delete none relaxed cases 25 worst near-R, far-y, far-R (-3, -12, -21)
+delete UT relaxed cases 29 worst near-R, far-y, far-R (-2, -12, -18)
+delete UD relaxed cases 34 worst near-R, far-y, far-R (-2, -9, -18)
+delete UU relaxed cases 34 worst near-R, far-y, far-R (-2, -9, -18)
+delete UO relaxed cases 29 worst near-R, far-y, far-R (-4, -12, -20)
+delete UF relaxed cases 25 worst near-R, far-y, far-R (-3, -11, -20)
+## source/source_matrix
+newmc.py d2703ca78c5d32669fe6c4fc4f214390005bdaa446c8485de59a67f60062b11b
+full_vector_certificate.py 8b3d6bfcff527c4fd81bc4b74549948578ad71326b68db5652cb0e3042039880
+newmc vs exact B max abs error after sqrt(2) scaling 8.881784197001252e-16
+4.11 kappa=1 ll -1 q I det +1; coefficients checked 228096 nonzeros 1856 differences from B 672
+4.11 kappa=i ll 1 q -I det +1; coefficients checked 228096 nonzeros 1856 differences from B 384
+4.9 C Gamma printed A.1 ll -1 q I det +1; coefficients checked 228096 nonzeros 1856 differences from B 672
+4.9 C Gamma Euclidean left + ll 1 q 1 det +1; coefficients checked 228096 nonzeros 1856 differences from B 0
+4.9 C Gamma Euclidean left - ll 1 q -1 det +1; coefficients checked 228096 nonzeros 1856 differences from B 384
+literal adjoint/fundamental/full ranks (16, 8, 24)
+B at mapped point adjoint/fundamental/full ranks (32, 8, 40)
+n 1 Pf mod 101 [B, printed kappa=1, printed kappa=i] [61, 29, 26]
+n 2 Pf mod 101 [B, printed kappa=1, printed kappa=i] [32, 0, 56]
+all 990 quadratic basis/pair checks for W, P+W and projected B moments passed
+all source tests passed
+## source/orientation
+newmc.py d2703ca78c5d32669fe6c4fc4f214390005bdaa446c8485de59a67f60062b11b
+full_vector_certificate.py 8b3d6bfcff527c4fd81bc4b74549948578ad71326b68db5652cb0e3042039880
+all 81 theta orientations and values match Eq (3.10)
+Eq (3.3), coefficient 1
+Eq (3.3), coefficient 810000
+all orientation tests passed
+## rank
+M_int nonzero coefficients: 1856
+p and i 1009 469
+G polynomial nonzero monomials: 916
+q,ll 1 1
+exterior rows 24352 rank 3160 nullity 8
+rank of third difference restricted to exterior kernel 0 remaining dimension <= 8
+q,ll 469 1
+exterior rows 24352 rank 3160 nullity 8
+rank of third difference restricted to exterior kernel 8 remaining dimension <= 0
+q,ll -469 1
+exterior rows 24352 rank 3160 nullity 8
+rank of third difference restricted to exterior kernel 8 remaining dimension <= 0
+q,ll 469 -1
+exterior rows 24352 rank 3160 nullity 8
+rank of third difference restricted to exterior kernel 8 remaining dimension <= 0
+q,ll -469 -1
+exterior rows 24352 rank 3160 nullity 8
+rank of third difference restricted to exterior kernel 8 remaining dimension <= 0
+q,ll -1 1
+exterior rows 24352 rank 3160 nullity 8
+rank of third difference restricted to exterior kernel 8 remaining dimension <= 0
+q,ll 1 -1
+exterior rows 24352 rank 3160 nullity 8
+rank of third difference restricted to exterior kernel 8 remaining dimension <= 0
+q,ll -1 -1
+exterior rows 24352 rank 3160 nullity 8
+rank of third difference restricted to exterior kernel 8 remaining dimension <= 0
+## allphases
+M_int nonzero coefficients: 1856
+p and i 1009 469
+G polynomial nonzero monomials: 916
+exterior rows 24352 rank 3160 nullity 8
+stacked necessary rank 40
+[(0, np.int64(1)), (5, np.int64(-1))]
+[(1, np.int64(1)), (5, np.int64(-1))]
+[(2, np.int64(1)), (5, np.int64(-1))]
+[(3, np.int64(1)), (5, np.int64(-1))]
+[(4, np.int64(1)), (5, np.int64(-1))]
+A xor 0 gives [1, 2, 3, 4, 5, 6]
+A xor 1 gives [1, -2, -3, 4, -5, -6]
+A xor 2 gives [-1, -2, 3, -4, 5, -6]
+A xor 3 gives [-1, 2, -3, -4, -5, 6]
+## pointwise
+M_int nonzero coefficients: 1856
+p and i 1009 469
+first vector [-2, 2, 0, -2, 2, -3, 3, -2, 2, 0, -2, 2, -4, -3, 0, 5, 1, -1, -1, 1, 5, 0, -3, -4, -3, 0, 5, 1, -1, -1, 1, 5, 0, -3, -4, -3, 2, 0, -2, 2, -3, 3, -2, 2]
+a multiplier 1 Pf mod p, sampler, literal, alternative, negative chirality [622, 509, 324, 850]
+a multiplier 2 Pf mod p, sampler, literal, alternative, negative chirality [42, 559, 919, 822]
+ratios [[1, 833, 445, 501], [1, 710, 142, 452]]
+## source/phase_crosscheck
+M_int nonzero coefficients: 1856
+p and i 2017 229
+G polynomial nonzero monomials: 916
+exterior rows 24352 rank 3160 nullity 8
+stacked necessary rank 40
+[(0, np.int64(1)), (5, np.int64(-1))]
+[(1, np.int64(1)), (5, np.int64(-1))]
+[(2, np.int64(1)), (5, np.int64(-1))]
+[(3, np.int64(1)), (5, np.int64(-1))]
+[(4, np.int64(1)), (5, np.int64(-1))]
+A xor 0 gives [1, 2, 3, 4, 5, 6]
+A xor 1 gives [1, -2, -3, 4, -5, -6]
+A xor 2 gives [-1, -2, 3, -4, 5, -6]
+A xor 3 gives [-1, 2, -3, -4, -5, 6]
+M_int nonzero coefficients: 1856
+p and i 2017 229
+G polynomial nonzero monomials: 916
+q,ll 1 1
+exterior rows 24352 rank 3160 nullity 8
+rank of third difference restricted to exterior kernel 0 remaining dimension <= 8
+q,ll 229 1
+exterior rows 24352 rank 3160 nullity 8
+rank of third difference restricted to exterior kernel 8 remaining dimension <= 0
+q,ll -229 1
+exterior rows 24352 rank 3160 nullity 8
+rank of third difference restricted to exterior kernel 8 remaining dimension <= 0
+q,ll 229 -1
+exterior rows 24352 rank 3160 nullity 8
+rank of third difference restricted to exterior kernel 8 remaining dimension <= 0
+q,ll -229 -1
+exterior rows 24352 rank 3160 nullity 8
+rank of third difference restricted to exterior kernel 8 remaining dimension <= 0
+q,ll -1 1
+exterior rows 24352 rank 3160 nullity 8
+rank of third difference restricted to exterior kernel 8 remaining dimension <= 0
+q,ll 1 -1
+exterior rows 24352 rank 3160 nullity 8
+rank of third difference restricted to exterior kernel 8 remaining dimension <= 0
+q,ll -1 -1
+exterior rows 24352 rank 3160 nullity 8
+rank of third difference restricted to exterior kernel 8 remaining dimension <= 0
+## tail/tail_check
+numpy scipy sympy 2.3.5 1.17.0 1.14.0
+moment check on 210 vectors, max error 0.0
+pivot 1 complex determinant 64*I*d0*(d0**2 + d1**2 + d2**2 + d3**2) singular values verified
+pivot 2 complex determinant -64*I*d1*(d0**2 + d1**2 + d2**2 + d3**2) singular values verified
+pivot 3 complex determinant 64*I*d2*(d0**2 + d1**2 + d2**2 + d3**2) singular values verified
+pivot 4 complex determinant -64*I*d3*(d0**2 + d1**2 + d2**2 + d3**2) singular values verified
+linear support check 928 upper-triangular terms {'t': 8, 'o': 32, 'd': 8, 'z': 8, 'f': 16}
+fixed C classes 25 worst exponents near, y, far (-3, -12, -21)
+cofactors Matrix([[q**2*t*(t + v), -I*q**2*t*(t - v), 0, 0, 0]]) Matrix([[q**2*t*(t + v), I*q**2*t*(t - v), 0, 0, 0]])
+compressed transverse coefficients [0, 0, -4*sqrt(2)*q**4*t**2*(t - v)*(t + v), 0]
+Gaussian ratio 192*(t - v)**4*(t + v)**4/(t**2 + v**2)**6
+complex Jacobian 2*q**2*t**2
+delta, final radial density and bulk pi**5/(2048*H**2*T0) -24*H**4*T0/(H - 2*T0**2)**5 3/2
+## core/exact
+SymPy 1.14.0
+minor, restriction q**4*t**2*(t - v)**2 -4*sqrt(2)*(t + v)/(t - v)
+L Matrix([[2*t*(t - v), 0, 0, 0], [0, 2*t*(t + v), 0, 0], [0, 0, 3*t**2 + v**2, (t - v)*(t + v)], [0, 0, (t - v)*(t + v), (t - v)*(t + v)]]) det L 8*t**2*(t - v)**2*(t + v)**2*(t**2 + v**2) L inverse[2,2] 1/(2*(t**2 + v**2))
+permutations and sign pass, Pf of transverse block -u0**2 - u1**2 - u2**2 - u3**2 - u4**2 - u5**2
+Wick Pf / det(L)^4 192*(t - v)**4*(t + v)**4/(t**2 + v**2)**6
+moment Gram pass
+phase metric 4*t**2*v**2/(t**2 + v**2)
+Riem^2 384*h**4/rho**12 density prefactor 1/(16*pi**2) bulk 3/2
+## core/symmetry
+44 directions, max symmetry error 1.3344610130523425e-15 det (0.999999999999999+1.4432899320127007e-15j)
+20 angular checks, including bolt, max relative Pf error 2.342014403748386e-14
+## checks/algebra
+nonzero trace words on lhs 135
+corrected residual {}
+printed residual at b=0 number of distinct trace words 32
+printed error is 4 Re tr(H† I J) for the unscaled action at b=0
+exact cubature moments through degree five 462
+beta moments 3/40 1/112
+## checks/variance
+M_int nonzero coefficients: 1856
+determinant nonzero coefficients (degree, residue) [(40, 36), (42, 85), (44, 26), (46, 14), (48, 94), (50, 24), (54, 95), (56, 78), (58, 15), (60, 37), (62, 81), (64, 17), (66, 70), (68, 43), (72, 62)]
+Upper bound on generic order in t for Pf with t^16 from w restored: 36
+Real Pf coefficients mod 97: [(20, 91), (22, 1), (24, 6), (26, 16), (28, 14), (30, 81), (32, 65), (36, 16)]
+## angular_witness
+Pf(sqrt(2) M) by degree, reduced fixture {20: (17592186044416, 0), 22: (281474976710656, 0), 24: (1688849860263936, 0), 26: (4503599627370496, 0), 28: (4847197011050496, 0), 30: (2748779069440000, 0), 32: (5497558138880000, 0), 36: (1677721600000000, 0)}
+t^20 coefficient in the real Pf(M) 67108864
+## checks/diagnostic
+hypergeometric independent quadrature worst relative discrepancy 3.2415654486344324e-14
+sample count 4128 Q limits 4.783679883103083e-05 0.4327658012982913
+max imaginary weight 1.4344986298405157e-14
+
+ Gaussian proposal seeds 621..626 paths 1728 seed count 6 signed mass 0.9274216380887051 mean 1.402820003077184
+observable	E	path_se	seed_jack_se	absESS	max seed ratio
+raw h= 2	0.998267653	0.0038659	0.0048267	890.95	0.98408..1.0154
+RB  h= 2	0.99955902	0.0042871	0.0057027	882.37	0.98348..1.0211
+raw h= 4	0.990003271	0.015266	0.018695	684.28	0.9304..1.0598
+RB  h= 4	0.99933328	0.01849	0.023922	622.89	0.939..1.0985
+raw h= 6	0.96533988	0.033548	0.039566	386	0.82823..1.1191
+RB  h= 6	1.00205181	0.048106	0.059519	263.13	0.87013..1.2736
+raw h= 8	0.908310452	0.056355	0.062643	184.41	0.67725..1.1553
+RB  h= 8	1.0099629	0.1034	0.12178	81.186	0.75693..1.6018
+raw h=12	0.650167225	0.08811	0.083151	49.108	0.32088..0.95535
+RB  h=12	1.01874638	0.30642	0.33566	10.657	0.4478..2.7287
+raw h=16	0.29270232	0.064078	0.052376	19.953	0.085202..0.43632
+RB  h=16	0.874059594	0.46492	0.49211	3.4657	0.16592..3.4072
+moment n=1 / beta	0.995696536	0.033597	0.045081	381.96	0.86411..1.159
+moment n=2 / beta	1.00397032	0.083007	0.10313	112.86	0.76429..1.4697
+moment n=3 / beta	1.02085966	0.1609	0.18784	36.27	0.62084..1.9393
+moment n=4 / beta	1.04076076	0.26462	0.29586	14.656	0.47914..2.5306
+moment n=5 / beta	1.05500213	0.37896	0.41198	7.4906	0.34997..3.1552
+moment n=6 / beta	1.05208382	0.48262	0.51557	4.6358	0.24169..3.6961
+Jacobi n=1	-0.00561548886	0.043839	0.058825	382.64	-0.17732..0.20742
+Jacobi n=2	0.0207267429	0.0554	0.058686	184.12	-0.13435..0.28277
+Jacobi n=3	-0.00200156778	0.040677	0.028216	295.87	-0.065322..0.10828
+Jacobi n=4	-0.00922491274	0.035188	0.02927	353.03	-0.10757..0.10407
+
+ Student proposal seeds 641..646 paths 2400 seed count 6 signed mass 0.9340316683044612 mean 1.5674205723881542
+observable	E	path_se	seed_jack_se	absESS	max seed ratio
+raw h= 2	1.00080234	0.0029828	0.0032175	1233.8	0.98958..1.0133
+RB  h= 2	1.00207432	0.0029673	0.0024538	1227.5	0.99176..1.0106
+raw h= 4	1.002927	0.011678	0.013765	1071.6	0.95492..1.0577
+RB  h= 4	1.00888068	0.011708	0.010145	1050.9	0.96744..1.0465
+raw h= 6	1.00402655	0.025919	0.034319	699.34	0.88636..1.1401
+RB  h= 6	1.02105206	0.02624	0.025067	678.62	0.92606..1.1137
+raw h= 8	0.996492854	0.046368	0.067032	350.28	0.77268..1.2515
+RB  h= 8	1.03637283	0.047494	0.051355	346.28	0.86142..1.2066
+raw h=12	0.89271593	0.10264	0.14617	73.129	0.42859..1.365
+RB  h=12	1.03864996	0.11374	0.14894	79.037	0.62937..1.5876
+raw h=16	0.586918206	0.1268	0.15465	21.334	0.12822..1.0857
+RB  h=16	0.903099435	0.1808	0.26242	24.7	0.31608..2.0364
+moment n=1 / beta	1.01610277	0.023907	0.019555	712.46	0.93353..1.0814
+moment n=2 / beta	1.04048813	0.047683	0.044824	336.31	0.8763..1.219
+moment n=3 / beta	1.06323878	0.074668	0.081305	172.53	0.80367..1.3484
+moment n=4 / beta	1.07415607	0.10515	0.12645	96.217	0.70169..1.4591
+moment n=5 / beta	1.06834626	0.13809	0.17663	57.379	0.58009..1.6915
+moment n=6 / beta	1.04516402	0.17049	0.22721	36.747	0.4571..1.9262
+Jacobi n=1	0.0210121264	0.031196	0.025516	746.99	-0.08674..0.10621
+Jacobi n=2	0.0165774102	0.0276	0.035862	724.81	-0.15949..0.10816
+Jacobi n=3	-0.0177690977	0.025312	0.028567	781.99	-0.11445..0.079263
+Jacobi n=4	-0.014514619	0.02249	0.011493	850.05	-0.068784..0.0067934
+
+ Pooled (two proposal families, unequal seed sizes) paths 4128 seed count 12 signed mass 0.9314301878771373 mean 1.4985180084905387
+observable	E	path_se	seed_jack_se	absESS	max seed ratio
+raw h= 2	0.999809071	0.0023609	0.0026289	2118.7	0.98408..1.0154
+RB  h= 2	1.00108865	0.0024631	0.0025779	2104.3	0.98348..1.0211
+raw h= 4	0.997862555	0.0092733	0.010829	1755.9	0.9304..1.0598
+RB  h= 4	1.00513933	0.010148	0.010749	1671.3	0.939..1.0985
+raw h= 6	0.988866332	0.02049	0.025647	1081.7	0.82823..1.1401
+RB  h= 6	1.0136064	0.024676	0.026616	889.37	0.87013..1.2736
+raw h= 8	0.961936655	0.035744	0.047776	533.09	0.67725..1.2515
+RB  h= 8	1.02602353	0.049724	0.054324	341.82	0.75693..1.6018
+raw h=12	0.797667928	0.071196	0.098954	118.91	0.32088..1.365
+RB  h=12	1.03085031	0.13853	0.15176	53.105	0.4478..2.7287
+raw h=16	0.471623292	0.081001	0.10381	33.55	0.085202..1.0857
+RB  h=16	0.89171954	0.21273	0.23846	17.261	0.16592..3.4072
+moment n=1 / beta	1.00810614	0.019595	0.020439	1087.3	0.86411..1.159
+moment n=2 / beta	1.02617783	0.043536	0.046645	410.89	0.76429..1.4697
+moment n=3 / beta	1.0466316	0.077646	0.084529	160.19	0.62084..1.9393
+moment n=4 / beta	1.06106939	0.12178	0.13227	71.311	0.47914..2.5306
+moment n=5 / beta	1.06311707	0.17057	0.18414	37.451	0.34997..3.1552
+moment n=6 / beta	1.04787569	0.21565	0.23241	23.038	0.24169..3.6961
+Jacobi n=1	0.0105775144	0.025568	0.02667	1115	-0.17732..0.20742
+Jacobi n=2	0.0182034168	0.027441	0.030328	739.57	-0.15949..0.28277
+Jacobi n=3	-0.011590247	0.022164	0.019911	1011.6	-0.11445..0.10828
+Jacobi n=4	-0.0124417322	0.019418	0.012734	1147.2	-0.10757..0.10407
+## checks/trace_reduce
+cubature nodes 77 tensor nodes 729 all moments residual 4.440892098500626e-16
+config 0 W2=11.018906 Smin=71.0941551 mean_trace=[ 0.01079347 -0.00087509  0.24833663  0.19904257 -0.40858866 -0.27337664]
+  max action discrepancy 2.84e-14, line quartic 1.88e-15, GH cross-check 1.7e-16, variance polynomial 1.19e-15
+  Pf contributions at sigma: p0=4.1018534e+17+288j, p2=4.6640348e+18-8029.7295j, p4=4.6177022e+17+2258.0303j, total=5.5359904e+18-5483.6992j, abs avg GH=6.2849705e+18
+  scaling lambda=0.7: residual 7.47e-16
+  scaling lambda=1.4: residual 9.73e-16
+config 1 W2=12.758573 Smin=56.3259811 mean_trace=[-0.2362126  -0.17313683 -0.09269197 -0.21038704 -0.19506642  0.71905423]
+  max action discrepancy 2.84e-14, line quartic 4.62e-15, GH cross-check 2.09e-16, variance polynomial 7.55e-16
+  Pf contributions at sigma: p0=1.5828694e+19+512j, p2=3.6767142e+18+5153.832j, p4=1.3818082e+17-2017.8789j, total=1.9643589e+19+3647.9531j, abs avg GH=1.9643589e+19
+  scaling lambda=0.7: residual 1.01e-15
+  scaling lambda=1.4: residual 1.08e-15
+config 2 W2=2.5704293 Smin=8.44535964 mean_trace=[ 0.08731808  0.18956138  0.39163134  0.097436   -0.25448195 -0.07605636]
+  max action discrepancy 3.55e-15, line quartic 7.65e-16, GH cross-check 3.42e-16, variance polynomial 9.9e-16
+  Pf contributions at sigma: p0=2.9109952e+10+1.335144e-05j, p2=1.234439e+11-4.433273e-05j, p4=3.7898535e+10+1.1558368e-05j, total=1.9045239e+11-1.9422921e-05j, abs avg GH=1.9122366e+11
+  scaling lambda=0.7: residual 1.37e-16
+  scaling lambda=1.4: residual 2.12e-16
+## checks/fast_trace_reduce
+cubature nodes 77 tensor nodes 729 all moments residual 4.440892098500626e-16
+case 0 rel error 3.2773887441123323e-15 fallback False W2 2.071301682150448 Smin 22.943964155850754
+case 1 rel error 3.390612937154117e-16 fallback False W2 3.6243059173343797 Smin 41.335912317673184
+case 2 rel error 2.1608929385801748e-15 fallback False W2 8.490217234290505 Smin 42.59862974650277
+case 3 rel error 1.2135997560995408e-15 fallback False W2 3.522411505603709 Smin 7.224453261824708
+case 4 rel error 1.0698270406409913e-15 fallback False W2 14.585316529524878 Smin 40.63865852357964
+## checks/angular_pilot
+cubature nodes 77 tensor nodes 729 all moments residual 4.440892098500626e-16
+base 49501410 mean [0.69526095 0.26478885 0.57524568 0.32439476] [0.15623897 0.08319036 0.13070727 0.08153791] [22.49989576 11.49762719 21.75877771 17.69568417] fallback/Q/sign (np.float64(3.0), np.float64(0.00023644122542766836), np.float64(0.30742917961778965), np.float64(0.8953257814314627))
+base 49501411 mean [1.45300887 2.94611108 1.86297991 2.46475014] [0.870894   2.54091411 1.31995065 2.05341226] [3.10219003 1.34805987 2.11393267 1.46157542] fallback/Q/sign (np.float64(3.0), np.float64(0.0004428000284647452), np.float64(0.2880924358276969), np.float64(0.9428896781135747))
+base 49501412 mean [1.11941985 1.44030065 1.19037276 1.3077524 ] [0.37635602 1.21262664 0.58135763 0.99868903] [10.07154813  1.41916712  4.60877884  1.7662243 ] fallback/Q/sign (np.float64(3.0), np.float64(0.0007261011733495252), np.float64(0.2083760686631279), np.float64(0.9186455726225217))
+base 49501413 mean [1.52757868 0.54762619 1.27277567 0.69096751] [0.39600581 0.22603071 0.35149716 0.22624331] [15.42498903  5.87759469 13.47230031  9.45128595] fallback/Q/sign (np.float64(0.0), np.float64(0.001020488252104118), np.float64(0.2504030421700217), np.float64(0.9484907391937422))
+base pooled 768 mean [1.19881709 1.29970669 1.2253435  1.1969662 ] pathSE [0.25973037 0.70605694 0.37220097 0.57363146] ESS [23.90847141  3.43505844 11.81852752  4.50640697] seedSE [0.18986187 0.60326156 0.26341984 0.46877191] fallback/Q/sign [np.float64(9.0), np.float64(0.00023644122542766836), np.float64(0.30742917961778965), np.float64(0.9317256122304975)]
+broader-a 49501420 mean [0.04675912 0.00184634 0.03102991 0.00916828] [0.07400521 0.00288543 0.04927071 0.01456293] [11.33080047  8.67303759 11.44460948 11.59924078] fallback/Q/sign (np.float64(2.0), np.float64(0.00011354625300051985), np.float64(0.06914675544798111), np.float64(0.18799843459955626))
+broader-a 49501421 mean [1.06667354 0.33750329 0.88660813 0.45699157] [0.50193338 0.17218496 0.42449361 0.22268121] [4.78550963 3.79158168 4.5441934  4.26338251] fallback/Q/sign (np.float64(1.0), np.float64(0.00029298963902144905), np.float64(0.17277928852393712), np.float64(0.962677041038687))
+broader-a 49501422 mean [0.8633791  0.06348316 0.60317267 0.20493083] [0.58813753 0.03420117 0.40464626 0.12912138] [2.26105029 3.56880481 2.32655367 2.6233925 ] fallback/Q/sign (np.float64(2.0), np.float64(9.316694837611697e-05), np.float64(0.11313809137802497), np.float64(0.9733413467295435))
+broader-a 49501423 mean [10.05015625 28.03098377 14.91022282 22.82181926] [ 6.87399827 19.86966156 10.35541041 16.16216391] [2.14505485 1.98058105 2.07021074 1.98533675] fallback/Q/sign (np.float64(4.0), np.float64(0.000109842333245445), np.float64(0.20583947705521094), np.float64(0.9953169300799498))
+broader-a pooled 768 mean [3.006742   7.10845414 4.10775838 5.87322749] pathSE [1.73233935 4.97703593 2.59775754 4.04859545] ESS [3.16368771 2.03895384 2.55928542 2.11254097] seedSE [2.35812519 6.974558   3.60521478 5.65027398] fallback/Q/sign [np.float64(9.0), np.float64(9.316694837611697e-05), np.float64(0.20583947705521094), np.float64(0.9745365082970883)]
+pooled all 1536 mean [2.10277954 4.20408042 2.66655094 3.53509684] pathSE [0.87586955 2.51370853 1.31223129 2.04472073] ESS [6.20969434 2.80322844 4.29979866 3.01811564] seedSE [1.14719229 3.4215277  1.75976964 2.76934416] fallback/Q/sign [np.float64(18.0), np.float64(9.316694837611697e-05), np.float64(0.30742917961778965), np.float64(0.9619373292540737)]
+columns Z0, Z_inserted, Z(h=4), Z(h=8); absolute weights mean [2.18598393 4.21112448 2.72380741 3.55453629]
+weighted ratio estimates [1.9992968  1.26810771 1.68115429] imaginary residual sum [1.76535989e-12 9.70105069e-13 1.46082019e-12 1.02799690e-12]
+sector contributions average [1.69281373+6.39300886e-17j 0.3517522 +1.31662002e-17j
+ 0.05821361+1.84950279e-16j]
+## singular_check
+cubature nodes 77 tensor nodes 729 all moments residual 4.440892098500626e-16
+U, S_min and corrected fallback 1.0 0.062499999999999986 [0.+0.j 0.+0.j 0.+0.j]
+20 generic matrices unchanged
+Completed 19 checks
