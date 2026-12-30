@@ -138,6 +138,8 @@ Selected handovers with evidence in the public record:
 
 The detailed `ai` and `ai_work` entries, signed commits and paper-specific review records take precedence over this summary. Independent AI checks, including cross-provider challenges, help expose errors but do not substitute for independent human-specialist review.
 
+**30 December 2026.** Andrew asked whether independent calculations would support five preliminary AI investigations. The [five reviews](explorations/five-track-audit/README.md) separated convergence from an unproved Ward identity, exposed a missing assumption in the curvature detector’s error bound and corrected a numerical estimate for a small stellar core. The full physical questions remain open.
+
 ## Keeping the story accurate
 
 Record only turning points: an original question or useful connection Andrew offered, a choice that changed the direction, a failed assumption that mattered, or a substantive cross-model challenge. Add the date, the question (quoted only if accurately recorded, otherwise labelled a paraphrase), why it changed the research, a public link to the resulting work, and what remains unknown. Link to existing `ORIGINS.md` notes for detail; do not duplicate them or append every prompt or result. Preserve uncertainty and correction history. Never include private conversation links, unrelated personal details, or infer a model's role from a branch name alone.
