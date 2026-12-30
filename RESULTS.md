@@ -723,6 +723,12 @@ None of this says whether a result matters, or whether specialists already know 
 | [R704](#r704) | On the fixed two-control binding rectangle the minimum worst relative error for the stated independent positive spin banks is 32.8761 percent with a stable linear empty medium and 3.3833 percent with rigid empty rotations, rounded. A full single rotating gate gives 5.8676 percent. | ✅ Proved | ✍️ Worked out again | [notes](explorations/bond-and-ports/FLAGS.md) |
 | [R705](#r705) | A deliberately nonlinear spin completion counts the full local binding exactly with finite source and an unscreened classical static field. Its local contact can undo this and its own clock need not agree. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/bond-and-ports/SYMMETRY.md) |
 | [R706](#r706) | Applying the exact single-spin law independently to contact and conversion always preserves the binding response. | ❌ False |  | [notes](explorations/bond-and-ports/TESTS.md) |
+| [R707](#r707) | With one positive two-state flag per local projector and a pinned harmonic scalar, the absolute charge error is at most 9dβ times the total relaxed ground energy, independent of length. Here d counts noncommuting neighbours and β is maximum link strength divided by flag penalty, at most one half. | ✅ Proved | ✍️ Worked out again | [notes](explorations/overlap/MAIN.md) |
+| [R708](#r708) | For the open Pauli chain of R707, with separated transitions blocked and 72dβ² below 1−β², the absolute error in the change of charge divided by relaxed binding is at most 63dβ divided by 1−72dβ²/(1−β²), uniformly in length and spring stiffness. | ✅ Proved | 👀 Read only | [notes](explorations/overlap/BIND.md) |
+| [R709](#r709) | Two layers of local rotations on the same flags can make the relaxed static energy derivative exact for arbitrary overlapping chain projectors. No matter-only energy term is visible by tracing out each link flag. | 🔗 Conditional | 👀 Read only | [notes](explorations/overlap/COUNTER.md) |
+| [R710](#r710) | For a concave one-port device with positive charges, two harmonic compliances g1 below g2 force worst absolute error at least λ(g2−g1)q1²/4, sharply. Exact response across a displacement interval requires a quadratic interior energy. A finite matrix with a fixed quadratic coefficient also obeys a spectral exclusion with a Chebyshev error bound. | ✅ Proved | ✍️ Worked out again | [notes](explorations/overlap/LOAD.md) |
+| [R711](#r711) | At equal total relaxed energy 0.69759929 two four-link preparations give charges 0.72421292 and 0.73567239. All 52 frozen synthetic chains show positive joined errors, with binding errors between 0.107 and 1.091 percent. | 🔢 Numerical | ✍️ Worked out again | [notes](explorations/overlap/P70.md) |
+| [R712](#r712) | On any fixed finite core with one uniform semi-infinite lead and on-site repulsion four throughout, double occupancy at a receding point has vanishing transfer amplitude into any fixed state uniformly over time. The visible switched family with a long buffer loses the contrast within linear time in actual port distance. | ✅ Proved | 👀 Read only | [notes](explorations/overlap/DISTANCE.md) |
 
 ## Details
 
@@ -7863,3 +7869,63 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** At the nine frozen noncommuting settings the split-device fractional errors run from about 0.135 percent to 0.995 percent while the shared and commuting controls agree. A high-precision independent matrix check agrees.
 - **Used in:** [D278](DIRECTIONS.md#d278)
 - **Source:** [notes](explorations/bond-and-ports/TESTS.md)
+
+<a id="r707"></a>
+### R707 · ✅ Proved
+
+**With one positive two-state flag per local projector and a pinned harmonic scalar, the absolute charge error is at most 9dβ times the total relaxed ground energy, independent of length. Here d counts noncommuting neighbours and β is maximum link strength divided by flag penalty, at most one half.**
+
+- **Why:** Field clipping and the Euler derivative include the entire spring energy. A blind component calculation bounds even the sum of absolute local errors. An independent trial-state argument gives a weaker bound. Two projections require linear order in β. Repeated projections give linear growth of the leading clamped coefficient in d.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Restricted matrix law with a supplied flat empty branch. No uniform many-body gap, relative bound on arbitrary differences, or protection of kinetic, control and wave energies. Constants are conservative.
+- **Source:** [notes](explorations/overlap/MAIN.md)
+
+<a id="r708"></a>
+### R708 · ✅ Proved
+
+**For the open Pauli chain of R707, with separated transitions blocked and 72dβ² below 1−β², the absolute error in the change of charge divided by relaxed binding is at most 63dβ divided by 1−72dβ²/(1−β²), uniformly in length and spring stiffness.**
+
+- **Why:** A single-site flip that leaves the other links fixed gives a lower bound on the gain from joining one link. The exact quadratic spring remainder converts the signed local estimate into a relative binding estimate. Separate readers checked the sign and the factor seven.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Uses the specified sectors and local Pauli symmetry. The bound is too loose to predict the observed numerical precision at the tested penalties.
+- **Source:** [notes](explorations/overlap/BIND.md)
+
+<a id="r709"></a>
+### R709 · 🔗 Conditional
+
+**Two layers of local rotations on the same flags can make the relaxed static energy derivative exact for arbitrary overlapping chain projectors. No matter-only energy term is visible by tracing out each link flag.**
+
+- **Why:** The rotated Hamiltonian has the quadratic target in its zero-flag sector, positive costs for other flags on the operating range and a global comparison by clipping. No rotation needs the full chain.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The target is supplied in a local basis. An independent energy offset or a clock built from the flag breaks universality.
+- **Source:** [notes](explorations/overlap/COUNTER.md)
+
+<a id="r710"></a>
+### R710 · ✅ Proved
+
+**For a concave one-port device with positive charges, two harmonic compliances g1 below g2 force worst absolute error at least λ(g2−g1)q1²/4, sharply. Exact response across a displacement interval requires a quadratic interior energy. A finite matrix with a fixed quadratic coefficient also obeys a spectral exclusion with a Chebyshev error bound.**
+
+- **Why:** Two identical point devices realise the larger compliance by mutual loading. The supporting tangent controls the energy drop. Integrating the boundary defect bounds the reversed characteristic polynomial. An independent check sharpened the endpoint division.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Assumes flat empty energy, a known scalar exterior and fixed supports. The quantitative matrix test needs an entire load interval and an endpoint outside the spectrum of the quadratic coefficient. It can give a tiny bound.
+- **Source:** [notes](explorations/overlap/LOAD.md)
+
+<a id="r711"></a>
+### R711 · 🔢 Numerical
+
+**At equal total relaxed energy 0.69759929 two four-link preparations give charges 0.72421292 and 0.73567239. All 52 frozen synthetic chains show positive joined errors, with binding errors between 0.107 and 1.091 percent.**
+
+- **Why:** A separate implementation tested P70. A second Poisson and eigensystem calculation, with a global comparison against displaced minima, agrees. Independent blocked stores equalise the energies at the same boundary value.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Floating point, up to eight links, two stiffnesses and two penalties. The comparison uses independent boxes. No real-world data or rigorous eigenvalue enclosures.
+- **Source:** [notes](explorations/overlap/P70.md)
+
+<a id="r712"></a>
+### R712 · ✅ Proved
+
+**On any fixed finite core with one uniform semi-infinite lead and on-site repulsion four throughout, double occupancy at a receding point has vanishing transfer amplitude into any fixed state uniformly over time. The visible switched family with a long buffer loses the contrast within linear time in actual port distance.**
+
+- **Why:** Resolve the point launch into continuum and dimer waves. Choose a time direction for each packet, match the slower reflection, integrate the boundary residual and bound the Gram sum over distant translates. A cyclotomic check preserves joint visibility.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The finite version excludes distant-end returns on the observation budget. It gives no general exclusion for reflecting endpoints or other growing networks. Limited prior screen and internal reading only.
+- **Source:** [notes](explorations/overlap/DISTANCE.md)

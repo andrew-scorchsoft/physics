@@ -224,6 +224,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N291](#n291) | Does being able to date an event also expose what influenced it? | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N292](#n292) | When can a split charge not tell a black hole from a rocket? | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N299](#n299) | When every one-particle mode is visible but a collision changes the answer | 🔗 Conditional | 🔎 Full search | Maybe a paper |
+| [N301](#n301) | How much can overlapping interactions spoil a measurement of energy? | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -4297,6 +4298,19 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R703](RESULTS.md#r703), [R704](RESULTS.md#r704)
 - **Working notes:** [explorations/bond-and-ports/FLAGS.md](explorations/bond-and-ports/FLAGS.md)
 
+<a id="n301"></a>
+### N301 · How much can overlapping interactions spoil a measurement of energy?
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Analogue simulators can bound derivative errors using local penalties and the number of competing terms, even near small positive ground energies. Force experiments can test whether a one-port source counts its own elastic energy.
+- **Closest earlier work:** Bravyi et al. on bounded-strength simulation, Bravyi, DiVincenzo and Loss on connected corrections, Cao et al. on gadget interference, Anshu, Arad and Vidick on projection losses, Giulini on scalar self-energy and Khalil et al. on paired scalar sources.
+- **What we add:** We found no earlier example in the checked passages of the length-independent relative derivative and binding estimates for this device, or the sharp two-load test. Credit the quadratic law, virtual transitions, noncommuting corrections and polynomial inequalities to earlier work.
+- **What we searched:** 30 December 2026. PRIOR and REVIEW in explorations/overlap, including primary texts, cited work and later comparisons, arXiv, recent searches and limited indexed GitHub and Zenodo coverage. Two unavailable texts recorded. No priority claim.
+- **Paper:** Seek independent mathematical review and an application to a real actuator before considering a short simulator paper. No gravity or unification paper warranted.
+- **The full record:** [R707](RESULTS.md#r707), [R708](RESULTS.md#r708), [R710](RESULTS.md#r710)
+- **Working notes:** [explorations/overlap/README.md](explorations/overlap/README.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -4416,3 +4430,6 @@ Every result that still stands is either above or here.
 | [R698](RESULTS.md#r698) | An engineered local realisation of the already known pre-dressed loophole. The finite-bond comparison requires a prescribed gate. |
 | [R699](RESULTS.md#r699) | Additivity, covariance summation and multipoles are standard. The frozen numerical example tests this material only. |
 | [R705](RESULTS.md#r705) | A designed use of the known Halmos dilation, with an imposed classical spring and a local energy law. A control on the scope of R704. |
+| [R709](RESULTS.md#r709) | Designed unitary conjugation of a specified target. It limits the interpretation of R707 and R710. |
+| [R711](RESULTS.md#r711) | A synthetic illustration and control on R707–708, with no independent experimental data. |
+| [R712](RESULTS.md#r712) | One controlled negative test of the growing-lead proposal. The general refocusing question and a full specialist priority check remain open. |
