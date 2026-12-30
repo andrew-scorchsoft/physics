@@ -4721,3 +4721,29 @@ notes = "explorations/bond-and-ports/FLAGS.md"
 [[skip]]
 result = "R705"
 why = "A designed use of the known Halmos dilation, with an imposed classical spring and a local energy law. A control on the scope of R704."
+
+[[find]]
+id = "N301"
+title = "How much can overlapping interactions spoil a measurement of energy?"
+use = "Analogue simulators can bound derivative errors using local penalties and the number of competing terms, even near small positive ground energies. Force experiments can test whether a one-port source counts its own elastic energy."
+size = "useful"
+results = ["R707","R708","R710"]
+closest = "Bravyi et al. on bounded-strength simulation, Bravyi, DiVincenzo and Loss on connected corrections, Cao et al. on gadget interference, Anshu, Arad and Vidick on projection losses, Giulini on scalar self-energy and Khalil et al. on paired scalar sources."
+ours = "We found no earlier example in the checked passages of the length-independent relative derivative and binding estimates for this device, or the sharp two-load test. Credit the quadratic law, virtual transitions, noncommuting corrections and polynomial inequalities to earlier work."
+search = "full"
+searched = "30 December 2026. PRIOR and REVIEW in explorations/overlap, including primary texts, cited work and later comparisons, arXiv, recent searches and limited indexed GitHub and Zenodo coverage. Two unavailable texts recorded. No priority claim."
+paper = "maybe"
+paper_note = "Seek independent mathematical review and an application to a real actuator before considering a short simulator paper. No gravity or unification paper warranted."
+notes = "explorations/overlap/README.md"
+
+[[skip]]
+result = "R709"
+why = "Designed unitary conjugation of a specified target. It limits the interpretation of R707 and R710."
+
+[[skip]]
+result = "R711"
+why = "A synthetic illustration and control on R707–708, with no independent experimental data."
+
+[[skip]]
+result = "R712"
+why = "One controlled negative test of the growing-lead proposal. The general refocusing question and a full specialist priority check remain open."

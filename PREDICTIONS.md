@@ -67,6 +67,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P67](#p67) | Does an exact response survive splitting two binding terms across controllers? | ✅ Came true | R698, R705 |
 | [P68](#p68) | Do interacting pairs still distinguish switched devices with long attached paths? | ✅ Came true | R545, R568 |
 | [P69](#p69) | Can a one-body probe distinguish equal-energy bonds across a longer bridge? | ✅ Came true | R568, R700 |
+| [P70](#p70) | Does one common virtual transition nearly count overlapping bonds after field relaxation? | ✅ Came true | R705, R706 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P37](#p37) | One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave | ❌ Wrong | R513 |
@@ -120,6 +121,7 @@ These need two or more of our results together, so neither gives them alone.
 - [P67](#p67): Does an exact response survive splitting two binding terms across controllers?
 - [P68](#p68): Do interacting pairs still distinguish switched devices with long attached paths?
 - [P69](#p69): Can a one-body probe distinguish equal-energy bonds across a longer bridge?
+- [P70](#p70): Does one common virtual transition nearly count overlapping bonds after field relaxation?
 
 ## What the labels mean
 
@@ -1000,3 +1002,16 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** Either contrast, visibility, binding, derivative, gap or control fails the frozen criteria.
 - **Who else would predict it:** Inferring the slope from the binding and full linear calibration alone predicts zero difference.
 - **What happened (2026-12-30):** Frozen at 1409e119. Both devices matched the binding and all clamped one-body tests. Charge differences were 0.03479754 and 0.03479795. Full diagonalisation, centred derivatives and separate positive-vector certificates passed. Synthetic only.
+
+<a id="p70"></a>
+### P70 · Does one common virtual transition nearly count overlapping bonds after field relaxation?
+
+**✅ Came true** · written down 2026-12-30
+
+- **What we'd expect:** Positive joined relative errors below 0.18, falling by a factor 2.5 to 5.5 on quadrupling the penalty. The matched four-link arrangements differ in charge by more than 1e-6.
+- **Why:** Each isolated projector closes exactly. Overlapping conditional flag rotations leave a mixed energy cost.
+- **Follows from:** [R705](RESULTS.md#r705), [R706](RESULTS.md#r706)
+- **Where to look:** explorations/overlap/FREEZE.md, synthetic chains with pinned classical fields.
+- **We'd be wrong if:** Any frozen numerical, derivative, resource or composition check fails.
+- **Who else would predict it:** Imposed quadratic energy scaling gives no charge difference at matched energy.
+- **What happened (2026-12-30):** Frozen at 6554d33f. All 52 cases, 26 ratios and controls passed. Quadrupling the penalty reduced the relative joined error by factors 3.080–3.676. The matched four-link charge differences ran from 0.003871 to 0.011581. Synthetic tests only.
