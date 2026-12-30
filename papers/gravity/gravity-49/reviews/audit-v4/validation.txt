@@ -1,0 +1,4 @@
+10D chiral Clifford check passed
+Pfaffian, trace insertion and gauge symmetry checks passed
+Max absolute gradient discrepancy 1.1595221849347581e-07
+Gradient and homogeneity checks passed

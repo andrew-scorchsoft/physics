@@ -4892,15 +4892,15 @@ tell = "The authors of 2311.00022. Two agents checked it separately, one startin
 
 [[find]]
 id = "N311"
-title = "String theory passes the D3-brane test it was said to fail"
-use = "People who study D-instantons or higher-derivative terms on branes should use the divisor sum, and shouldn't treat Green and Gutperle's formula as ruled out by this calculation."
+title = "Two questions about the D3-brane multi-instanton coefficient"
+use = "Check the collective-coordinate normalisation and the physical prescription for removing the regulator before drawing conclusions about Green and Gutperle’s function."
 size = "useful"
 results = ["R739", "R740"]
-closest = "Dorey, Hollowood and Khoze (hep-th/0105090) have both numbers and which integral gives which. Bachas, Bain and Green (hep-th/9903210) linked the divisor sum to the same bulk term."
-ours = "We found no earlier comment on 2602.21281. The power of k, the plateau formula, the argument from a compact space and the three-instanton number are ours, as far as we found."
+closest = "Dorey, Hollowood and Khoze (hep-th/0105090) distinguish the bulk and full Euler counts. Bachas, Bain and Green (hep-th/9903210) discuss the bulk term. Bruzzo et al. (hep-th/0211108, §§3.3–3.4) already take the logarithm and discuss the D3 application."
+ours = "We found no earlier comparison with SWY’s (4.14) and (C.24). G49 offers a finite-radius calculation, a conditional Kummer argument and numerical checks. We do not claim priority for the divisor sum or the logarithm."
 search = "full"
 searched = "30 December 2026: all four papers citing 2602.21281, arXiv, INSPIRE, Zenodo, GitHub and the web. Thinner for generalised Kummer varieties. See explorations/go-for-gold/dinstantons/PRIOR-WORK.md."
 paper = "G49"
 paper_note = "In Gravity 49."
 notes = "explorations/go-for-gold/dinstantons/README.md"
-tell = "The authors of 2602.21281. Two later papers repeat the claim (2612.27028 and 2612.31208). A referee told to defend it couldn't. It passes the first test in OUTBOX.md. Nobody has been written to."
+tell = "The authors of 2602.21281 can check the power of k and the regulator prescription directly. The first OUTBOX test applies to those concrete questions. The full physical interpretation remains conditional."

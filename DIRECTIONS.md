@@ -259,7 +259,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D292 · Which sets of charges allow a causal multi-centre solution at all?](#d292) | Idea | The matrix test needs positions that already solve Denef's equations. For which charges is there any solution with no negative eigenvalue, and is a connected family causal exactly when a flow tree ends in it? |
 | Not yet | [D293 · What do loops put back when SO(10) hides proton decay?](#d293) | Idea | At the point where every two-body proton decay cancels at tree level, how large are the decays that one-loop corrections bring back, and is there a true ceiling on the lifetime? |
 | Not yet | [D294 · Can small momentum transfers alone rule out a massive graviton?](#d294) | Idea | With momentum transfers no larger than twice the graviton mass, is there any sum rule that excludes the last line of bimetric couplings, or the best case of massive gravity? |
-| Not yet | [D295 · Does the first correction around one D-instanton on a D3-brane vanish?](#d295) | Idea | S-duality says that the leading term around one D-instanton in the D4F4 coupling has no corrections in the string coupling. Does a direct string calculation at next order give zero? |
+| Not yet | [D295 · Does the first correction around one D-instanton on a D3-brane vanish?](#d295) | Idea | Green and Gutperle’s proposed function has no power corrections around the one-instanton D4F4 term. Does a direct string calculation at next order give zero? |
 | Not yet | [D296 · Is the best-shaped gravity experiment the one that classical gravity can fake?](#d296) | Idea | Interlocked combs give two bodies the strongest gravitational coupling for their mass. Does the standard classical model of gravity, Diósi–Penrose, always entangle them above a fixed coupling, so that seeing entanglement there proves nothing? |
 | Not yet | [D297 · Can a hot early universe with extra matter magnetise itself in equilibrium?](#d297) | Idea | A 2012 paper says that a lepton or baryon excess makes the hot plasma grow large-scale magnetic fields, even in full equilibrium. Is that effect exactly zero to all orders, because a uniform shift of the field is only a change of gauge? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
@@ -3665,12 +3665,12 @@ Can the mixed anomaly of two Riemann-type currents survive coupling to interacti
 
 A 2026 string field theory calculation reports a k-instanton D4F4 coupling of p(k)/k and says it rules out Green and Gutperle's S-duality formula. Does the connected, correctly normalised calculation give their divisor sum instead, for every k?
 
-- **Why it matters:** If it does, a claimed failure of S-duality becomes a first-principles check of it, to every instanton number, in a coupling that supersymmetry isn't known to protect. If it doesn't, the modular formula needs replacing.
+- **Why it matters:** Green and Gutperle proposed one modular function consistent with S-duality. This tests whether the leading coefficients calculated on the brane exclude that proposal.
 - **First step:** Derive the power of k and the connected part without seeing our answer, and compute the unregulated integral for k = 3.
 - **What would kill it:** The published power of k is right once every factor is tracked, or the disconnected part has already been removed.
-- **How it ended:** R739, R740. At leading order the calculation gives the divisor sum, as S-duality predicts. A referee told to defend the published p(k)/k couldn't, and a direct integral for three instantons gave 1.348 against 4/3. Written up as Gravity 49.
+- **How it ended:** G49 v4 finds a factor of k in the measure and a path-dependent regulator limit. The undeformed two-instanton estimates favour 3/2. The three-instanton curvature estimate tests the geometry only.
 - **What we saw:** A scout looking for papers that contradict each other found that Dorey, Hollowood and Khoze had separated the same two numbers, the full and bulk Euler number, in 2001.
-- **Closest published work:** Green and Gutperle hep-th/0002011. Scheinpflug, Wang and Yin 2602.21281. Dorey, Hollowood and Khoze hep-th/0105090. Searched: 30 December 2026. arXiv by a scout: no correction or comment found. A full search is part of the work.
+- **Closest published work:** Green and Gutperle hep-th/0002011, Scheinpflug, Wang and Yin 2602.21281, Dorey, Hollowood and Khoze hep-th/0105090 and Bruzzo et al. hep-th/0211108. Searched: 30 December 2026. See explorations/go-for-gold/dinstantons/PRIOR-WORK.md for the search and its limits.
 - **Working notes:** [explorations/go-for-gold/README.md](explorations/go-for-gold/README.md)
 
 <a id="d284"></a>
@@ -3851,13 +3851,13 @@ With momentum transfers no larger than twice the graviton mass, is there any sum
 
 **Not scored yet · Idea**
 
-S-duality says that the leading term around one D-instanton in the D4F4 coupling has no corrections in the string coupling. Does a direct string calculation at next order give zero?
+Green and Gutperle’s proposed function has no power corrections around the one-instanton D4F4 term. Does a direct string calculation at next order give zero?
 
-- **Why it matters:** If it's zero, something unknown protects a coupling that supersymmetry doesn't. If it isn't, the 2000 formula is wrong after all and S-duality needs a different function. Either answer would interest people who test string dualities.
+- **Why it matters:** A nonzero result would challenge this specific modular function. A cancellation would motivate looking for a protection mechanism without establishing one.
 - **First step:** Set up the next-order diagrams with the string field theory method of 2602.21281, and count which ones can contribute.
 - **What would kill it:** The next-order calculation needs terms that nobody can fix yet, or the answer is already in print.
 - **Grows from:** [R739](RESULTS.md#r739)
-- **What we saw:** The leading terms agree with S-duality for every number of instantons, so the first real chance of failure is the next order.
+- **What we saw:** The single-instanton terms agree at leading order. Going one order higher tests the proposal independently of the multi-instanton dispute.
 - **Closest published work:** Scheinpflug, Wang and Yin 2602.21281 have the leading order and the method. Green and Gutperle hep-th/0002011. Searched: 30 December 2026. The search for Gravity 49, plus two arXiv queries.
 - **Working notes:** [papers/gravity/gravity-49/README.md](papers/gravity/gravity-49/README.md)
 

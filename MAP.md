@@ -548,7 +548,7 @@ Red outline: failed. Dashed outline: superseded.
 | [R735](RESULTS.md#r735) Counting three-body decays, the longest tree-level proton lifetime we find for equal boson masses of 1e16 GeV is 5 to 7e44 years, about 1,500 times longer than one boson alone allows. A published ceiling said to hold for any unified theory fails near the zero. | None | [D293](DIRECTIONS.md#d293) |
 | [R736](RESULTS.md#r736) A massless graviton doesn't rescue a massive one. For ghost-free bimetric gravity in flat space the tree-level sum rules fail at leading order for every coupling and mass ratio. The massless pole adds only a logarithm. | None | [D294](DIRECTIONS.md#d294) |
 | [R737](RESULTS.md#r737) Under the same assumptions, new states must appear below about 71 graviton masses. Allowing momentum transfers up to half the cutoff squared gives about 30. | None | [D294](DIRECTIONS.md#d294) |
-| [R739](RESULTS.md#r739) At leading order, k D-instantons on a D3-brane contribute the sum of 1/d over the divisors of k to the D4F4 coupling, as S-duality predicts, and not p(k)/k as a 2026 string field theory paper reports (2602.21281). | None | [D295](DIRECTIONS.md#d295) |
+| [R739](RESULTS.md#r739) In SWY’s Appendix C conventions, the centre-of-mass measure gives k^(−5/2). The leading D4F4 coefficient relative to k = 1 would be the divisor sum if the physical integral reduces to the bulk Euler integral and the geometric comparison holds for all k. | None | [D295](DIRECTIONS.md#d295) |
 
 ## The thread running through it
 

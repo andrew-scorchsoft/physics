@@ -15,7 +15,7 @@ Seven scouts each took one area ([the brief](BRIEF.md)). Each had to search for 
 | Can you tell if a space full of black holes has time loops, without checking every point? ([Gravity 46](../../papers/gravity/gravity-46/README.md)) | Yes, for a wide class. One small matrix decides, in both directions | Proofs, read by two AI referees. A third agent proved a narrower version from the criterion alone |
 | Can family mixing hide proton decay? ([Gravity 47](../../papers/gravity/gravity-47/README.md)) | All of the proton's two-body decays can cancel in SO(10). Three-body decays and neutrons still give it away | Exact at the simplest level. Loops aren't included, and the hiding place is finely tuned |
 | Does an ordinary graviton rescue a massive one? ([Gravity 48](../../papers/gravity/gravity-48/README.md)) | No, *if* the theory has a weakly coupled completion with the usual analyticity | The calculation held up. The assumption is unproven and disputed |
-| Does string theory fail an S-duality test on a D3-brane? ([Gravity 49](../../papers/gravity/gravity-49/README.md)) | No. A 2026 paper that says so seems to have counted instantons that sit far apart, and one power of k too many | A referee told to defend that paper couldn't. Some steps are argued, not proved |
+| Does the D3-brane calculation rule out Green and Gutperle’s formula? ([Gravity 49](../../papers/gravity/gravity-49/README.md)) | We find a factor of k and a limit that depends on how the regulator is removed | The physical identification remains conditional, even at k = 2 |
 | How rare can the particles demanded by weak gravity be? ([notes](gaps/MAX.md)) | A spacing of 15 with 16 supercharges, and at least 24 with 8. The misses are mild at 15, and rare at 24 | One AI referee. Not a paper yet |
 | Which dark sectors can fake phantom dark energy? ([search](desi/PRIOR-WORK.md)) | Already published | KNOWN. Stopped before a team started |
 
@@ -45,7 +45,7 @@ What they point to: testing a published claim worked better than looking for a b
 - Which charges allow a causal set of black holes at all? ([D292](../../DIRECTIONS.md#d292))
 - What do loops put back when proton decay hides? ([D293](../../DIRECTIONS.md#d293))
 - Can small momentum transfers alone rule out a massive graviton? ([D294](../../DIRECTIONS.md#d294))
-- Does the first correction around one D-instanton vanish? If it does, something unknown protects the coupling. ([D295](../../DIRECTIONS.md#d295))
+- Does the first correction around one D-instanton vanish as Green and Gutperle’s proposed function predicts? ([D295](../../DIRECTIONS.md#d295))
 - Is the best-shaped gravity experiment the one that classical gravity can fake? ([D296](../../DIRECTIONS.md#d296))
 - Can a hot early universe magnetise itself in equilibrium? ([D297](../../DIRECTIONS.md#d297))
 
