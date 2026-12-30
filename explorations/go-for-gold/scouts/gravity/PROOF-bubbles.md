@@ -1,6 +1,8 @@
-# Proof: a positive bubble matrix means no closed timelike curves
+# Proof: a positive bubble matrix keeps I4 positive
 
-30 December 2026. Written by Claude (scout `gravity`). Checked only by its author's own scripts. No fresh referee and no specialist has seen it.
+30 December 2026. Written by Claude (scout `gravity`). A fresh AI referee [rechecked every step](../../bubbles/REFEREE.md) and found the flat-space theorem right. They corrected the general one, as marked below. No specialist has seen it.
+
+**Scope.** I4 > 0 is the 2017 paper's own test. A true time function needs I4 > |ω|², which isn't proved here. Only Abelian fields are covered, and every centre needs q_a ≠ 0.
 
 **Setting.** STU supergravity (three equal charges is the minimal theory). Centres x_a in flat 3-space, a = 1..n, each a fully fluxed D6: write the eight harmonic functions as one cubic, linear in each of x0, x1, x2,
 
@@ -12,7 +14,7 @@ h holds the eight constants. 5D flat space is h = c − Σ l_I x_I, with Σq = 1
 - **Matrix:** N[y,y] = −Σ_{a<b} (q_a q_b Π0_ab Π1_ab / r_ab)(y_a − y_b)² + Σ_a μ_a y_a², with μ_a = −q_a ∂_2 h(P0_a, P1_a). The bubble equations are N·P2 = q_a h(P0_a, P1_a, 0).
 - **Quartic invariant:** at fixed x2 write H = A x0x1 + B x0 + C x1 + D and S(p; x2) = BC − AD = S0 x2² + 2 S1 x2 + S2. Then I4 = S0 S2 − S1², and S0 = Z_2 V. S_h is the same thing for h alone.
 
-**Theorem (PROVED).** If the bubble equations hold, N is positive semidefinite and S_h(x2) > 0 for all real x2 (with S_h allowed to be a positive constant), then S(p; x2) ≥ S_h(x2) > 0 at every p away from the centres, so I4 > 0 there.
+**Theorem (PROVED).** If the bubble equations hold, N is positive semidefinite and S_h(x2) > 0 for all real x2 (or S_h is a positive constant and N[z,z] > 0 for the vectors z below), then S(p; x2) ≥ S_h(x2) > 0 at every p away from the centres, so I4 > 0 there.
 
 **Proof.** Fix p and x2, and put t_a = x2 − P2_a.
 
