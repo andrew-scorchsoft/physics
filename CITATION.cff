@@ -6,6 +6,7 @@ type: dataset
 authors:
   - family-names: Ward
     given-names: Andrew Lee
+    orcid: "https://orcid.org/0009-0003-6382-2204"
     website: "https://www.andrewleeward.com"
 repository-code: "https://github.com/andrew-scorchsoft/physics"
 url: "https://github.com/andrew-scorchsoft/physics"
