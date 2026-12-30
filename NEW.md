@@ -37,7 +37,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N11](#n11) | We found a complete formula for when one Higgs model, the alternative left-right model, has a stable floor. | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N12](#n12) | A published limit on one extension of Einstein's gravity seems to use a formula outside the range where it works. Solving the same equations fully gives a much looser limit at the paper's own settings. | 🔢 Numerical | 🔎 Full search | Worth a paper |
 | [N13](#n13) | The older Sloan survey's redshifts read about 10 to 15 km/s too low for galaxies full of old stars, while young galaxies are about right. | 📊 Possible fault in published work | 🔍 Light search | Maybe a paper |
-| [N14](#n14) | One entry in the 2026 particle data tables looks 100 times too big. | 📊 Possible fault in published work | 🔍 Light search | Too small for a paper |
+| [N14](#n14) | Particle Data Group confirmed a factor-of-100 error in one 2026 decay-rate entry and reported correcting its database. | 📊 Possible fault in published work | 🔍 Light search | Too small for a paper |
 | [N15](#n15) | If the two sides of a Bell test choose their settings independently, the evidence per run is at most half the entanglement, and we found a game that gets at least a sixth. | ✅ Proved | 🔎 Full search | In [F02](PAPERS.md#f02) |
 | [N16](#n16) | In a published game on n entangled pairs that needs only simple quantum circuits, players without quantum links win with chance at most 7 x 2^(-n/2), so one perfect run with 60 pairs gives 27 bits of evidence. | ✅ Proved | 🔎 Full search | In [F01](PAPERS.md#f01) |
 | [N17](#n17) | Two electrically charged model black holes can give the same answers to any finite list of shear tests chosen in advance, yet have different horizon areas, and still pass the standard linear stability tests. | 🔗 Conditional | 🔍 Light search | In [G12](PAPERS.md#g12) |
@@ -544,16 +544,16 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [A03](ANOMALIES.md#a03)
 
 <a id="n14"></a>
-### N14 · One entry in the 2026 particle data tables looks 100 times too big.
+### N14 · Particle Data Group confirmed a factor-of-100 error in one 2026 decay-rate entry and reported correcting its database.
 
 📊 Possible fault in published work · 🔍 Light search · Too small for a paper
 
 - **Who could use it:** The Particle Data Group, and anyone who uses the average rate for the decay of a neutral B meson to K*(892) and a photon.
 - **Closest earlier work:** The Belle II paper (arXiv:2411.10127) and the Particle Data Group's own footnote both give 4.14 x 10^-5. The listing (S042R16) prints 4140 x 10^-6.
-- **What we add:** We spotted the mismatch, and a referee confirmed it. The likely cause is a missing 10^-2 when the result was rescaled, which fits the arithmetic exactly but is our best guess. The wrong value went into the average. By our estimate the average barely moves, from 4.20 to 4.16, but its error is nearly twice as big as it should be. A scan of the other averaged entries found no more slips of this kind.
-- **What we searched:** 26 December 2026: the Particle Data Group's live site and its list of corrections, where it didn't appear. We've written to them and are waiting.
+- **What we add:** AI-assisted cross-checking found the mismatch; Andrew reported it on 26 December. On 30 December PDG confirmed the missing factor of 10^-2 and reported correcting the database entry, average and fit. Our original approximate corrected average was 4.16 +/- 0.14 rather than 4.20 +/- 0.25 (units of 10^-5); the public pdgLive and REST outputs still showed the original average or fit on 30 December. A scan of the other averaged entries found no further slips of this kind. This is a data-quality contribution, not new physics.
+- **What we searched:** 26 December 2026: checked PDG's live site and corrections list; 30 December: PDG confirmed the correction by correspondence, and the June listing PDF (page 134), pdgLive and the REST summary still showed the original row or fit. Public updated-database readback remains open.
 - **Paper:** A correction to the table is all it needs.
-- **Who might want to know:** The Particle Data Group. Sent on 26 December 2026, see [M01](OUTBOX.md#m01).
+- **Who might want to know:** Particle Data Group: sent 26 December 2026; confirmed and database correction reported 30 December, see [M01](OUTBOX.md#m01).
 
 <a id="n15"></a>
 ### N15 · If the two sides of a Bell test choose their settings independently, the evidence per run is at most half the entanglement, and we found a game that gets at least a sixth.

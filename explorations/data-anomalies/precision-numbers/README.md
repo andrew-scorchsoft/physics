@@ -1,8 +1,8 @@
 # Precision numbers: do the disagreements follow a pattern?
 
-**No sign of new physics.** We ran 75 tests on about 11,300 particle measurements and 2,550 measured nuclear masses. Five patterns were strong enough to lock. Three passed on the hidden half, and all three say something about how people estimate errors, not about nature. We also found what looks like a slip in the 2026 particle data tables.
+**No sign of new physics.** We ran 75 tests on about 11,300 particle measurements and 2,550 measured nuclear masses. Five patterns were strong enough to lock. Three passed on the hidden half, and all three say something about how people estimate errors, not about nature. We also found a factor-of-100 error in one 2026 particle data entry, subsequently confirmed by the Particle Data Group.
 
-This is AI work that no outside specialist has checked.
+The broader analysis is AI work with no outside specialist review. PDG confirmed the specific data correction described below.
 
 ## The three patterns that held up
 
@@ -29,9 +29,9 @@ Each has a hidden-half p of 0.0005 or less. Multiplied by all 75 tests, that's a
 - **Guessed masses: partly.** The [AME2020 paper](https://www-nds.iaea.org/amdc/ame2020/AME2020-a.pdf) (section 5) says these errors come from "a guess on how much the estimated mass may change". A [2026 paper](https://arxiv.org/abs/2607.10894) calls them "deliberately generous". We didn't find anyone who had measured how generous. Our answer is about 1.5 times too wide. That doesn't make the search exhaustive.
 - **Drift: not found.** [Bailey (2017)](https://arxiv.org/abs/1612.00778) found far more big misses than a bell curve allows, as we do. He also found that removing pre-2000 results mostly doesn't shrink them.
 
-## A likely slip in the 2026 particle tables
+## A confirmed correction to the 2026 particle tables
 
-A Belle II result for the decay B⁰ → K*(892)⁰γ is stored 100 times too large. PDG identifier: S042R16.
+In the initial 2026 release, a Belle II result for the decay B⁰ → K*(892)⁰γ was stored 100 times too large. PDG identifier: S042R16.
 
 - [Belle II reports](https://arxiv.org/abs/2411.10127) (4.14 ± 0.10 ± 0.11) × 10⁻⁵. PDG's own footnote quotes the same number.
 - The [PDG listing](https://pdg.lbl.gov/2026/listings/rpp2026-list-B-zero.pdf) prints 4140 × 10⁻⁶ next to neighbours of about 40 × 10⁻⁶.
@@ -39,7 +39,13 @@ A Belle II result for the decay B⁰ → K*(892)⁰γ is stored 100 times too la
 
 **The likely cause is a missing "× 10⁻²".** PDG's footnote rescales the result from an assumed 48.61 to (48.6 ± 0.8) × 10⁻². The first number has no "× 10⁻²", so the result gets multiplied by 100: 4.14 × 10⁻⁵ × 48.61 / 0.486 = 0.00414, which is exactly what's stored. The matching entry for the charged decay has the "× 10⁻²" and is stored correctly. Checked on PDG's live site on 26 December 2026. It wasn't on their list of corrections.
 
-So the central value barely moves, but the error is nearly twice as big as it should be, because the most precise result is almost ignored. We scanned the other averaged entries for the same kind of slip and found no more. Andrew wrote to the Particle Data Group on 26 December 2026 ([M01](../../../OUTBOX.md#m01)). Reproduce it with `scripts/09_pdg_entry_check.py`.
+So the central value barely moves, but the error is nearly twice as big as it should be, because the most precise result is almost ignored. We scanned the other averaged entries for the same kind of slip and found no more. Andrew wrote to the Particle Data Group on 26 December 2026 ([M01](../../../OUTBOX.md#m01)). Reproduce the original investigation using the original data snapshot and `scripts/09_pdg_entry_check.py`.
+
+### 30 December 2026: confirmed by PDG
+
+PDG confirmed through direct correspondence that the assumed neutral B-pair production fraction had lost its factor of 10⁻². The correct Belle II branching fraction is 4.14 × 10⁻⁵, not 4.14 × 10⁻³. PDG reported correcting the database entry and updating its average and fit. On 30 December the [original PDF, page 134](https://pdg.lbl.gov/2026/listings/rpp2026-list-B-zero.pdf#page=134) still contained the earlier value and average; the [Belle II paper](https://arxiv.org/abs/2411.10127v3) gives the correct measurement. The public [pdgLive entry](https://pdglive.lbl.gov/DataBlock.action?node=S042R16) also still showed the original average 42.0 ± 2.5 and fit 42.1 ± 2.4 (units of 10⁻⁶). At 20:37 UTC, the [REST summary](https://pdgapi.lbl.gov/summaries/S042R16) still returned the 2026 fit (4.21 ± 0.24) × 10⁻⁵, scale factor 2.027444, consistent with the old fit. The corrected database values had therefore not propagated to these public outputs at the time of checking. The 4.16 ± 0.14 estimate above remains our own calculation, not an official updated value.
+
+This is a narrow but concrete contribution to the reliability of a widely used particle-physics reference. The wrong entry and inflated errors could affect downstream use of that measurement or the uncertainty of its average. We have not established that any particular published analysis was affected. This was a data audit, not a discovery of new physics. Credit Belle II for measuring the decay and PDG for maintaining and correcting the compilation.
 
 ## What failed or was explained away
 

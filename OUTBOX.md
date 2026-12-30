@@ -4,7 +4,7 @@ Andrew has emailed these people about things we found. If a reply comes in, star
 
 | ID | Sent | To | About | Status |
 | --- | --- | --- | --- | --- |
-| [M01](#m01) | 26 Dec 2026 | Particle Data Group | An entry that looks 100 times too big | Waiting |
+| [M01](#m01) | 26 Dec 2026 | Particle Data Group | A factor-of-100 data error | Confirmed (30 Dec); database correction reported |
 | [M02](#m02) | 26 Dec 2026 | Cullan Howlett | Galaxy distances that look reversed | Waiting |
 | [M03](#m03) | 27 Dec 2026 | Joe Davighi, Ben Gripaios and Nakarin Lohitsiri | A symmetry said to be free of anomalies that may have one | Waiting |
 | [M04](#m04) | 27 Dec 2026 | Shigeo Kaneko | Why waves grow on a random spacetime, a question from their paper | Waiting |
@@ -21,8 +21,7 @@ Andrew has emailed these people about things we found. If a reply comes in, star
 - **Likely cause:** a missing "per cent" when the number was rescaled.
 - **How sure we are:** sure about the mismatch. We checked it against the live table and the paper. The cause is our best guess, but the arithmetic fits exactly.
 - **The details:** [what we checked](explorations/data-anomalies/precision-numbers/README.md)
-- **If they agree:** note it on that page, and check whether the average changes as we expect.
-- **If they don't:** mark ours FALSE and say what we misread.
+- **Reply, 30 December 2026:** PDG confirmed the factor-of-100 discrepancy and the missing percentage conversion. They reported correcting the entry and recalculating the average and fit in their database. See the [updated data note](explorations/data-anomalies/precision-numbers/README.md). The public PDF, pdgLive and REST summary still showed the original average and/or fit on 30 December; the updated values had not yet propagated to those outputs. Our original estimate in the data note is not a claim about PDG's new official numbers. No private correspondence is reproduced.
 
 ## M02
 
