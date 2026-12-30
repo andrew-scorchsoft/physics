@@ -729,6 +729,10 @@ None of this says whether a result matters, or whether specialists already know 
 | [R710](#r710) | For a concave one-port device with positive charges, two harmonic compliances g1 below g2 force worst absolute error at least λ(g2−g1)q1²/4, sharply. Exact response across a displacement interval requires a quadratic interior energy. A finite matrix with a fixed quadratic coefficient also obeys a spectral exclusion with a Chebyshev error bound. | ✅ Proved | ✍️ Worked out again | [notes](explorations/overlap/LOAD.md) |
 | [R711](#r711) | At equal total relaxed energy 0.69759929 two four-link preparations give charges 0.72421292 and 0.73567239. All 52 frozen synthetic chains show positive joined errors, with binding errors between 0.107 and 1.091 percent. | 🔢 Numerical | ✍️ Worked out again | [notes](explorations/overlap/P70.md) |
 | [R712](#r712) | On any fixed finite core with one uniform semi-infinite lead and on-site repulsion four throughout, double occupancy at a receding point has vanishing transfer amplitude into any fixed state uniformly over time. The visible switched family with a long buffer loses the contrast within linear time in actual port distance. | ✅ Proved | 👀 Read only | [notes](explorations/overlap/DISTANCE.md) |
+| [R713](#r713) | One simple level with zero affine response on an open set forces the whole response to be a fixed commutator on a qubit network with independent site fields and XX and ZZ controls on a spanning tree. Graph outputs require only site rotations for three or more sites. | ✅ Proved | 👀 Read only | [notes](explorations/protected-response/TWO-AXES.md) |
+| [R714](#r714) | For an analytic scalar core affine in qubit controls, one moving simple relaxed level with charge proportional to energy across an open scan at each of two harmonic loads forces quadratic scaling of the entire Hamiltonian up to one field-dependent unitary common to all controls. | ✅ Proved | ✍️ Worked out again | [notes](explorations/protected-response/FIELD.md) |
+| [R715](#r715) | One moving scan and one pinned scan can both pass exactly while a third load fails. Even two moving scans of absolute energy and charge with arbitrarily small errors permit third-load charge error tending to −1/21 for a fixed finite analytic device family. | ✅ Proved | 👀 Read only | [notes](explorations/protected-response/LIMITS.md) |
+| [R716](#r716) | For two affine perturbation coefficients in the normalised core on the two-axis network, adding the second load removes exactly 4^n invisible response directions on an open scan. Only the two sets of infinitesimal basis rotations remain. | ✅ Proved | 👀 Read only | [notes](explorations/protected-response/TANGENT.md) |
 
 ## Details
 
@@ -7878,6 +7882,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Field clipping and the Euler derivative include the entire spring energy. A blind component calculation bounds even the sum of absolute local errors. An independent trial-state argument gives a weaker bound. Two projections require linear order in β. Repeated projections give linear growth of the leading clamped coefficient in d.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Restricted matrix law with a supplied flat empty branch. No uniform many-body gap, relative bound on arbitrary differences, or protection of kinetic, control and wave energies. Constants are conservative.
+- **Used in:** [D280](DIRECTIONS.md#d280)
 - **Source:** [notes](explorations/overlap/MAIN.md)
 
 <a id="r708"></a>
@@ -7898,6 +7903,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** The rotated Hamiltonian has the quadratic target in its zero-flag sector, positive costs for other flags on the operating range and a global comparison by clipping. No rotation needs the full chain.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The target is supplied in a local basis. An independent energy offset or a clock built from the flag breaks universality.
+- **Used in:** [D280](DIRECTIONS.md#d280)
 - **Source:** [notes](explorations/overlap/COUNTER.md)
 
 <a id="r710"></a>
@@ -7908,6 +7914,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Two identical point devices realise the larger compliance by mutual loading. The supporting tangent controls the energy drop. Integrating the boundary defect bounds the reversed characteristic polynomial. An independent check sharpened the endpoint division.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Assumes flat empty energy, a known scalar exterior and fixed supports. The quantitative matrix test needs an entire load interval and an endpoint outside the spectrum of the quadratic coefficient. It can give a tiny bound.
+- **Used in:** [D280](DIRECTIONS.md#d280)
 - **Source:** [notes](explorations/overlap/LOAD.md)
 
 <a id="r711"></a>
@@ -7929,3 +7936,43 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The finite version excludes distant-end returns on the observation budget. It gives no general exclusion for reflecting endpoints or other growing networks. Limited prior screen and internal reading only.
 - **Source:** [notes](explorations/overlap/DISTANCE.md)
+
+<a id="r713"></a>
+### R713 · ✅ Proved
+
+**One simple level with zero affine response on an open set forces the whole response to be a fixed commutator on a qubit network with independent site fields and XX and ZZ controls on a spanning tree. Graph outputs require only site rotations for three or more sites.**
+
+- **Why:** A resultant extends the zero to every simple level. Sign projection and a resonant path force the generator coefficients at both ends to agree. Independent full-edge derivations and a hostile read checked the argument at different scopes.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Ising edges alone can hide partial rotations. No uniform precision bound on thin control patches. Assumes the same finite Hilbert space and full site controls.
+- **Source:** [notes](explorations/protected-response/TWO-AXES.md)
+
+<a id="r714"></a>
+### R714 · ✅ Proved
+
+**For an analytic scalar core affine in qubit controls, one moving simple relaxed level with charge proportional to energy across an open scan at each of two harmonic loads forces quadratic scaling of the entire Hamiltonian up to one field-dependent unitary common to all controls.**
+
+- **Why:** The two loads give two vanishing sections of a determinant derivative. The first possible Taylor correction would have a double zero and too high an order at the scalar control origin. Independent derivations and a separate hostile reading checked the spectral and unitary steps.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Requires independent site fields, a nonzero scalar control origin, a fixed dimension including any controller, a flat empty sector and regular moving equilibria. Only exact identities. Supplies no dynamical reason for universality.
+- **Source:** [notes](explorations/protected-response/FIELD.md)
+
+<a id="r715"></a>
+### R715 · ✅ Proved
+
+**One moving scan and one pinned scan can both pass exactly while a third load fails. Even two moving scans of absolute energy and charge with arbitrarily small errors permit third-load charge error tending to −1/21 for a fixed finite analytic device family.**
+
+- **Why:** A singlet pins one load. For finite accuracy a positive smoothed window leaves both measured displacement bands exponentially close to the ideal law but changes a third global minimum. A separate reader checked the minima and margins.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Engineered examples with a separate occupied sector. The finite-accuracy family has unrestricted analytic field dependence and the third displacement band lies outside both tested bands.
+- **Source:** [notes](explorations/protected-response/LIMITS.md)
+
+<a id="r716"></a>
+### R716 · ✅ Proved
+
+**For two affine perturbation coefficients in the normalised core on the two-axis network, adding the second load removes exactly 4^n invisible response directions on an open scan. Only the two sets of infinitesimal basis rotations remain.**
+
+- **Why:** On a ray of controls the eigenvectors are fixed and the first-order residual gives a quadratic polynomial. A second load separates the two coefficients. Frozen P71 and P72 and a separate numerical replay tested the mechanisms on paths of two to four sites.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The count is for a prescribed perturbation family at first order. The finite P72 singular-value test is numerical and gives no length-independent noise estimate.
+- **Source:** [notes](explorations/protected-response/TANGENT.md)

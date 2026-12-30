@@ -225,6 +225,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N292](#n292) | When can a split charge not tell a black hole from a rocket? | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N299](#n299) | When every one-particle mode is visible but a collision changes the answer | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 | [N301](#n301) | How much can overlapping interactions spoil a measurement of energy? | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N302](#n302) | When do two changes of load expose a hidden coupling to energy? | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -4310,6 +4311,19 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Seek independent mathematical review and an application to a real actuator before considering a short simulator paper. No gravity or unification paper warranted.
 - **The full record:** [R707](RESULTS.md#r707), [R708](RESULTS.md#r708), [R710](RESULTS.md#r710)
 - **Working notes:** [explorations/overlap/README.md](explorations/overlap/README.md)
+
+<a id="n302"></a>
+### N302 · When do two changes of load expose a hidden coupling to energy?
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Analogue quantum simulators could check a whole candidate static response law using fewer measured levels, and identify what one calibration leaves ambiguous.
+- **Closest earlier work:** Nie, Parrilo and Sturmfels on determinant irreducibility, Van Voorhis on eigenvalue continuation, Cubitt et al. on spectral encodings, Chagouel et al. on commutation, Su and Wang on static equivalence, and Giulini on scalar field energy.
+- **What we add:** We found no earlier example in the inspected passages of inferring the entire energy law from the two moving relaxed derivative identities. The commutator test and finite-accuracy counterexamples specify how much can be hidden. The component spectral methods and the quadratic coupling have precedents.
+- **What we searched:** 30 December 2026. PRIOR, PHYSICAL-PRIOR and FINAL-PRIOR in explorations/protected-response, including primary mathematical and physical texts, cited and citing work, December arXiv, GitHub and Zenodo index searches, with unread sources and access limits recorded.
+- **Paper:** A candidate for independent review as a mathematical inverse problem. Check the prior art and practical conditioning further before deciding on a paper. It supplies no gravitational mechanism.
+- **The full record:** [R713](RESULTS.md#r713), [R714](RESULTS.md#r714), [R715](RESULTS.md#r715), [R716](RESULTS.md#r716)
+- **Working notes:** [explorations/protected-response/README.md](explorations/protected-response/README.md)
 
 ## What we left out, and why
 

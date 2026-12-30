@@ -4,6 +4,7 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 
 | Folder | What it's about | Status |
 | --- | --- | --- |
+| [protected response](protected-response) | When does one moving level reveal the whole energy law? | D280. [Two exact load scans suffice](protected-response/FIELD.md) under specified controls. [Finite precision can hide a third-load error](protected-response/LIMITS.md). |
 | [overlapping bonds](overlap) | Can one local rule count overlapping interactions? | D278. [Relative errors stay bounded](overlap/MAIN.md) with chain length. [Exact local wiring](overlap/COUNTER.md) supplies the law. D279. [A uniform lead loses the pair signal](overlap/DISTANCE.md). |
 | [bond and ports](bond-and-ports) | What does a complete single-pulse calibration miss? | D276 and D277. [Visible networks](bond-and-ports/WALK.md) disagree on a pair. [A stable spin control](bond-and-ports/SYMMETRY.md) counts one bond by design. |
 | [bond](bond) | Does a material source count the energy of a changing bond? | D274. [One moving bound level can exclude a fixed source](bond/SWEEP.md). A repeated error survives in [bulk](bond/BULK.md). Motion fails even at a matched setting. |

@@ -4411,3 +4411,19 @@ spark = "Every route in R700 visits the switch but the growing side path leaves 
 closest = "Childs, Gosset and Webb use prepared packets in 1205.3782. Pair state transfer in 1906.01591 concerns a difference vector, a different preparation."
 searched = "30 December 2026. Paired repository and web searches on growing distance and focusing of interacting walks plus GRAPH-PRIOR and FINAL-GRAPH. No answer identified for these joint constraints."
 notes = "explorations/overlap/DISTANCE.md"
+
+[[direction]]
+id = "D280"
+title = "Can one robust energy reading force all the other clocks to agree?"
+status = "done"
+outcome = "R713–716, P71 and P72. Two exact moving scans determine the whole static energy law. A singlet can hide a pinned level. Even two arbitrarily precise moving scans can leave a finite error elsewhere."
+verdict = "PARTIAL. A sharp inverse result for specified finite devices. It does not make a physical system obey the starting identity. Close at this scope pending a constraint on the allowed couplings."
+question = "For a finite network with independently adjustable site and bond terms, can a single local source rule keep one stationary energy response exact on an open set without being energy scaling in a common local basis? What does the answer imply after scalar field relaxation?"
+why = "Universal coupling has to withstand changes in the device, including an extra symmetry-allowed contact. An inverse theorem could distinguish a hidden energy coupling from a genuine protection mechanism."
+first = "Classify affine responses on the space of graph Hamiltonians, test one extra support and a symmetry restriction, then couple to a harmonic exterior and compare to an independent clock."
+kill = "The relevant classification is already published, a permitted rival evades it or it assumes every measured energy scales at the outset."
+from = ["D278","R707","R709","R710"]
+spark = "After the overlap tests, Andrew Ward asked to continue. The local circuit in R709 hides its quadratic energy rule in two rotations. Can the scaling be detected from much less information?"
+closest = "D259 classifies a single fixed device given every stationary reading. D274 controls an entire finite block. Cotler, Penington and Ranard 1702.06142 consider generic Hamiltonians with the same spectrum."
+searched = "30 December 2026. Paired internal searches for protected response, energy charge, commutator, isospectral deformations, local Hamiltonian spectrum and spectral rigidity. See protected-response for the separate primary screen."
+notes = "explorations/protected-response/README.md"
