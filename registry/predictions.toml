@@ -987,3 +987,16 @@ rivals = "A surface contribution halves on doubling side length. Universal coupl
 status = "ready"
 date = "2026-12-30"
 by = "OpenAI Codex lead"
+
+[[prediction]]
+id = "P66"
+title = "Can two molecular spectra exclude a whole ball of fixed sources?"
+expect = "For the six-neighbour conversion each target is individually inside the norm budget 3, but the spectral witness for the worst mismatch exceeds 0.20 in each box."
+because = "The two eigenvectors must be close if the measured level slopes and divided difference give a large overlap. A bounded operator cannot separate them enough."
+from = ["R640","R689"]
+where = "explorations/bond/FREEZE-SWEEP.md, synthetic extended conversion."
+fails_if = "Either witness misses, either overlap disagrees or any frozen numerical control fails."
+rivals = "A separately fitted constant operator for each setting has zero error."
+status = "ready"
+date = "2026-12-30"
+by = "OpenAI Codex lead"
