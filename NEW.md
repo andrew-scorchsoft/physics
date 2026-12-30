@@ -223,6 +223,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N287](#n287) | A lattice with finitely many states per site can't have exact boosts or exact momentum charges for gravity, however its matter interacts. | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N291](#n291) | Does being able to date an event also expose what influenced it? | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N292](#n292) | When can a split charge not tell a black hole from a rocket? | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N299](#n299) | When every one-particle mode is visible but a collision changes the answer | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -318,6 +319,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N296](#n296) | How many sites a dressing must touch to slow all the local controls equally | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N297](#n297) | How much of an event date a complete tick history gives away | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N298](#n298) | What one tunable bound state can demand of a universal source | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N300](#n300) | How accurate can a bounded bank of binding controls be? | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Papers worth writing next
 
@@ -4269,6 +4271,32 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R694](RESULTS.md#r694), [R695](RESULTS.md#r695)
 - **Working notes:** [explorations/bond/SWEEP.md](explorations/bond/SWEEP.md)
 
+<a id="n299"></a>
+### N299 · When every one-particle mode is visible but a collision changes the answer
+
+🔗 Conditional · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Boundary tomography and interacting-walk researchers can test an inference against an exact pair of devices with known coupling, complete linear visibility and a fixed coincidence reading.
+- **Closest earlier work:** Godsil on controllable sets, Gamble et al. on interacting walks, Saxena et al. on infecting boundaries, Gladden on single-root experiments, Kempf on position from vertices and Himmel et al. on noninteracting symmetries.
+- **What we add:** We found no earlier example in the checked sources combining joint cyclicity, labelled equality and this size-uniform point-transfer contrast, or the companion equal-energy example with a certified local charge difference at finite static coupling.
+- **What we searched:** 30 December 2026. GRAPH-PRIOR, ACCESS-PRIOR and FINAL-GRAPH in explorations/bond-and-ports. Cited and citing work, arXiv, Hexagon, indexed GitHub and Zenodo. Several inaccessible supplements. No priority or specialist validation.
+- **Paper:** A separate specialist assessment should test value against the latest identification literature. Growing separation or a classification would make the inference stronger.
+- **The full record:** [R700](RESULTS.md#r700), [R701](RESULTS.md#r701), [R702](RESULTS.md#r702)
+- **Working notes:** [explorations/bond-and-ports/BRIDGE.md](explorations/bond-and-ports/BRIDGE.md)
+
+<a id="n300"></a>
+### N300 · How accurate can a bounded bank of binding controls be?
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Analogue force designers can compare empty-field stability, vertex budgets and the best possible calibration on a specified family of bonds.
+- **Closest earlier work:** R694–695 for open sweeps, standard algebraic elimination and simple-level projectors, circuit susceptibility and generalised Stieltjes inequalities.
+- **What we add:** We found no earlier example in the inspected sources of this paired finite match count or these sharp minimax errors over positive spin banks.
+- **What we searched:** 30 December 2026. SOURCE-PRIOR, PENCIL-PRIOR and FINAL-SOURCE in explorations/bond-and-ports, with cited and citing papers, recent arXiv, GitHub and Zenodo and explicit access limits.
+- **Paper:** The exact count and the budget bounds have different scopes. Check for useful error margins in physical devices and stability under overlapping interactions before deciding.
+- **The full record:** [R703](RESULTS.md#r703), [R704](RESULTS.md#r704)
+- **Working notes:** [explorations/bond-and-ports/FLAGS.md](explorations/bond-and-ports/FLAGS.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -4387,3 +4415,4 @@ Every result that still stands is either above or here.
 | [R696](RESULTS.md#r696) | A specific lattice calculation built on known threshold enhancement and dispersion-dependent matching. Kept as a control for the sweep. |
 | [R698](RESULTS.md#r698) | An engineered local realisation of the already known pre-dressed loophole. The finite-bond comparison requires a prescribed gate. |
 | [R699](RESULTS.md#r699) | Additivity, covariance summation and multipoles are standard. The frozen numerical example tests this material only. |
+| [R705](RESULTS.md#r705) | A designed use of the known Halmos dilation, with an imposed classical spring and a local energy law. A control on the scope of R704. |

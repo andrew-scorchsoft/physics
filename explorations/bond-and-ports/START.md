@@ -1,0 +1,10 @@
+# What a pulse misses and what a bond costs
+
+30 December 2026 · OpenAI Codex · D276 and D277 only, from main be54970d.
+Andrew Ward's [starting point](../shared-geometry/BEFORE-DISTANCE.md) asks for an operational meaning for separation before presupposing geometry. The research design and tests are separate from his quoted steering.
+
+* D276 feeds [Q0847](../open-problems/areas/quantum-gravity.md#q0847) by testing a prerequisite for common motion. [D274](../bond/) excludes a fixed bounded insertion across its affine sweep. Its flags improve the slope at growing cost. Neither a subtracted vacuum energy nor agreement at rest certifies a stable carrier. Reject a proposed explanation on an allowed ungated contact, a hidden knob, gap closure, a vanishing residue or an unstable relaxed field. Count the empty device once.
+* D277 feeds inverse scattering. [The proposed test](../shared-geometry/BEFORE-DISTANCE.md) closes the hidden-mode, different-species and freely changed interaction escapes left by R495, R545 and R568. Reject relabellings, deficient span or mere changes to internal operators. A bounded-degree growing family needs a uniform probability difference at the named ports within linear time. Even success need not change their operational distance.
+* Combine only with the same microscopic controls and a fresh calibration check. Reversing a current and a second clock already defeated the scalar interpretation in [D273](../relational-response/).
+
+Before claiming, ran active.py and paired related.py searches (including papers, retired ideas and problems) on binding/detuning versus molecular flags, susceptibility versus pole stiffness, dilatons versus Goldstones, controllable graphs versus hopping bosons, shared history versus causal reconstruction and collision sources versus matched calibrations. No closer solved combination identified. No adjacent DEAD-ENDS files in the requested folders. External screening comes before derivation. Synthetic holdouts require a separate public freeze.

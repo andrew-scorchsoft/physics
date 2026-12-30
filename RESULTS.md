@@ -716,6 +716,13 @@ None of this says whether a result matters, or whether specialists already know 
 | [R697](#r697) | Correct static binding at one setting and reciprocal exchange suffice for the same particles to fall and drag a frame as in gravity. | ❌ False |  | [notes](explorations/bond/MOTION.md) |
 | [R698](#r698) | One local uniformly gapped flag path with a fixed source gives identical log slopes for all projected one-site and edge controls on a cubic qubit lattice even though the relative increment is not completely positive. | 🔗 Conditional | 👀 Read only | [notes](explorations/bond/DRESSING.md) |
 | [R699](#r699) | A copyable defect in a neutral cell survives in charge per energy when both quantities add to bulk order. The specified synthetic mixture has a 4.077876 percent excess at both tested sizes, even with matched rest energies. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/bond/BULK.md) |
+| [R700](#r700) | Connected unweighted graphs of every size N at least 134, degree at most six, can match every complex single-particle measurement at two labelled ports with full joint span yet differ by more than 0.0997 in double transfer at time five, for hopping minus one and on-site repulsion four. | ✅ Proved | ♻️ Rerunnable | [notes](explorations/bond-and-ports/WALK.md) |
+| [R701](#r701) | Two labelled versions of the same finite attractive network can have full joint one-particle span, agree on every single pulse even with a port potential and have identical zero-field pair spectra, yet differ by more than 0.033 in bound charge at that port. | ✅ Proved | ♻️ Rerunnable | [notes](explorations/bond-and-ports/BRIDGE.md) |
+| [R702](#r702) | With one calibrated remote reference and the stated classical cubic spring, the two relaxed connected energies in R701 differ by more than 0.024 times the squared coupling times the off-diagonal Green entry for any positive coupling through 0.01. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/bond-and-ports/ATTACK.md) |
+| [R703](#r703) | On two continuous simple levels of finite Hermitian polynomial Hamiltonians of dimensions n,m and degree at most d, fixed observables can track a nonconstant energy difference times a fixed nonzero calibration at no more than d nm(n+m−1) distinct settings of the interval. | ✅ Proved | ✍️ Worked out again | [notes](explorations/bond-and-ports/BLIND-SOURCE.md) |
+| [R704](#r704) | On the fixed two-control binding rectangle the minimum worst relative error for the stated independent positive spin banks is 32.8761 percent with a stable linear empty medium and 3.3833 percent with rigid empty rotations, rounded. A full single rotating gate gives 5.8676 percent. | ✅ Proved | ✍️ Worked out again | [notes](explorations/bond-and-ports/FLAGS.md) |
+| [R705](#r705) | A deliberately nonlinear spin completion counts the full local binding exactly with finite source and an unscreened classical static field. Its local contact can undo this and its own clock need not agree. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/bond-and-ports/SYMMETRY.md) |
+| [R706](#r706) | Applying the exact single-spin law independently to contact and conversion always preserves the binding response. | ❌ False |  | [notes](explorations/bond-and-ports/TESTS.md) |
 
 ## Details
 
@@ -7784,3 +7791,75 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Weak unscreened exchange, controlled assembly energy and derivative, and a calibration for stores. No fixed-coupling limit of arbitrarily large self-gravitating bodies follows.
 - **Source:** [notes](explorations/bond/BULK.md)
+
+<a id="r700"></a>
+### R700 · ✅ Proved
+
+**Connected unweighted graphs of every size N at least 134, degree at most six, can match every complex single-particle measurement at two labelled ports with full joint span yet differ by more than 0.0997 in double transfer at time five, for hopping minus one and on-site repulsion four.**
+
+- **Why:** An orthogonal switch fixes the ports. Deleted-core cyclicity and the path recurrence exclude invisible modes. Integer moments through 248 and a uniform remainder certify the gap. An independent occupation-basis replay agrees.
+- **How it was checked:** ♻️ Rerunnable, meaning an exact calculation, or one with every rounding error bounded, decides it, and anyone can run it
+- **Weak point:** The switched set separates the ports but the size grows on a side path. The two ports remain two hops apart. The measurement separates these candidates only.
+- **Used in:** [D279](DIRECTIONS.md#d279)
+- **Source:** [notes](explorations/bond-and-ports/WALK.md)
+
+<a id="r701"></a>
+### R701 · ✅ Proved
+
+**Two labelled versions of the same finite attractive network can have full joint one-particle span, agree on every single pulse even with a port potential and have identical zero-field pair spectra, yet differ by more than 0.033 in bound charge at that port.**
+
+- **Why:** The one-body switch fixes both ports. Graph reversal preserves the two-channel spectrum but transports the marker. Positive-vector and interlacing certificates and an independent full eigensolve separate the marker occupations.
+- **How it was checked:** ♻️ Rerunnable, meaning an exact calculation, or one with every rounding error bounded, decides it, and anyone can run it
+- **Weak point:** The marker is local and visible to one particle. The spectra are clamped. A uniform label counter shows no contrast.
+- **Source:** [notes](explorations/bond-and-ports/BRIDGE.md)
+
+<a id="r702"></a>
+### R702 · 🔗 Conditional
+
+**With one calibrated remote reference and the stated classical cubic spring, the two relaxed connected energies in R701 differ by more than 0.024 times the squared coupling times the off-diagonal Green entry for any positive coupling through 0.01.**
+
+- **Why:** After completing the reference square the energy difference integrates the dressed local charge. The certified gap bounds both changes of that charge. A separate integer congruence test and a residual check support the bound.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** A static exchange on supplied three-dimensional material. The effect decays with separation. Single-device self-energies need not match.
+- **Source:** [notes](explorations/bond-and-ports/ATTACK.md)
+
+<a id="r703"></a>
+### R703 · ✅ Proved
+
+**On two continuous simple levels of finite Hermitian polynomial Hamiltonians of dimensions n,m and degree at most d, fixed observables can track a nonconstant energy difference times a fixed nonzero calibration at no more than d nm(n+m−1) distinct settings of the interval.**
+
+- **Why:** A projector identity on all joint algebraic conjugates would bound every conjugate energy difference on the real ray, forcing a constant. The nonzero field norm counts matches. A separate elimination proof gives the same affine count and a weaker high-degree bound.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The sharper degree dependence was independently read. No universal noise threshold, arbitrary lookup tables, infinite dynamical field or discontinuous branch selections.
+- **Source:** [notes](explorations/bond-and-ports/BLIND-SOURCE.md)
+
+<a id="r704"></a>
+### R704 · ✅ Proved
+
+**On the fixed two-control binding rectangle the minimum worst relative error for the stated independent positive spin banks is 32.8761 percent with a stable linear empty medium and 3.3833 percent with rigid empty rotations, rounded. A full single rotating gate gives 5.8676 percent.**
+
+- **Why:** The response decreases between two preparations. Concavity and the shared total source budget bound its size and flattening. A single flag attains each bound. Independent optimisation, derivatives, occupied stability and finite-box checks agree.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The limits use specified gaps, weights, bare curvature, density, reference and normalisation. They concern fixed-background slopes. Critical linear response is infinitesimal.
+- **Used in:** [D278](DIRECTIONS.md#d278)
+- **Source:** [notes](explorations/bond-and-ports/FLAGS.md)
+
+<a id="r705"></a>
+### R705 · 🔗 Conditional
+
+**A deliberately nonlinear spin completion counts the full local binding exactly with finite source and an unscreened classical static field. Its local contact can undo this and its own clock need not agree.**
+
+- **Why:** The conditional spin length is affine in the lower-channel energy. A direct second derivative cancels the virtual curvature. The specified bounded completion keeps stationary sources in the linear region and gives exact connected exchange.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Designed using a known dilation of a contraction. It encodes the entire local interaction and supplies the field. It does not count arbitrary self-energy or establish a quantised mediator.
+- **Used in:** [D278](DIRECTIONS.md#d278)
+- **Source:** [notes](explorations/bond-and-ports/SYMMETRY.md)
+
+<a id="r706"></a>
+### R706 · ❌ False
+
+**Applying the exact single-spin law independently to contact and conversion always preserves the binding response.**
+
+- **Why:** At the nine frozen noncommuting settings the split-device fractional errors run from about 0.135 percent to 0.995 percent while the shared and commuting controls agree. A high-precision independent matrix check agrees.
+- **Used in:** [D278](DIRECTIONS.md#d278)
+- **Source:** [notes](explorations/bond-and-ports/TESTS.md)

@@ -4,6 +4,7 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 
 | Folder | What it's about | Status |
 | --- | --- | --- |
+| [bond and ports](bond-and-ports) | What does a complete single-pulse calibration miss? | D276 and D277. [Visible networks](bond-and-ports/WALK.md) disagree on a pair. [A stable spin control](bond-and-ports/SYMMETRY.md) counts one bond by design. |
 | [bond](bond) | Does a material source count the energy of a changing bond? | D274. [One moving bound level can exclude a fixed source](bond/SWEEP.md). A repeated error survives in [bulk](bond/BULK.md). Motion fails even at a matched setting. |
 | [relational-response](relational-response) | Can a stationary source slow clocks, matter and light consistently? | D273 and D270. [The second clock fails](relational-response/MODEL.md). Sharp conditional limits for [dressed controls](relational-response/SUPPORT.md) and [public timing](relational-response/STAMP.md) |
 | [one-speed](one-speed) | Does gravity force everything to share one top speed? | D268, D269, with D29 and D264. No, gravity is too weak. A grid with equal steps in space and imaginary time can do it, which is [KNOWN](one-speed/README.md). One small limit on wave speeds is ours |

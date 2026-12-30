@@ -4689,3 +4689,35 @@ why = "An engineered local realisation of the already known pre-dressed loophole
 [[skip]]
 result = "R699"
 why = "Additivity, covariance summation and multipoles are standard. The frozen numerical example tests this material only."
+
+[[find]]
+id = "N299"
+title = "When every one-particle mode is visible but a collision changes the answer"
+use = "Boundary tomography and interacting-walk researchers can test an inference against an exact pair of devices with known coupling, complete linear visibility and a fixed coincidence reading."
+size = "useful"
+results = ["R700","R701","R702"]
+closest = "Godsil on controllable sets, Gamble et al. on interacting walks, Saxena et al. on infecting boundaries, Gladden on single-root experiments, Kempf on position from vertices and Himmel et al. on noninteracting symmetries."
+ours = "We found no earlier example in the checked sources combining joint cyclicity, labelled equality and this size-uniform point-transfer contrast, or the companion equal-energy example with a certified local charge difference at finite static coupling."
+search = "full"
+searched = "30 December 2026. GRAPH-PRIOR, ACCESS-PRIOR and FINAL-GRAPH in explorations/bond-and-ports. Cited and citing work, arXiv, Hexagon, indexed GitHub and Zenodo. Several inaccessible supplements. No priority or specialist validation."
+paper = "maybe"
+paper_note = "A separate specialist assessment should test value against the latest identification literature. Growing separation or a classification would make the inference stronger."
+notes = "explorations/bond-and-ports/BRIDGE.md"
+
+[[find]]
+id = "N300"
+title = "How accurate can a bounded bank of binding controls be?"
+use = "Analogue force designers can compare empty-field stability, vertex budgets and the best possible calibration on a specified family of bonds."
+size = "small"
+results = ["R703","R704"]
+closest = "R694–695 for open sweeps, standard algebraic elimination and simple-level projectors, circuit susceptibility and generalised Stieltjes inequalities."
+ours = "We found no earlier example in the inspected sources of this paired finite match count or these sharp minimax errors over positive spin banks."
+search = "full"
+searched = "30 December 2026. SOURCE-PRIOR, PENCIL-PRIOR and FINAL-SOURCE in explorations/bond-and-ports, with cited and citing papers, recent arXiv, GitHub and Zenodo and explicit access limits."
+paper = "maybe"
+paper_note = "The exact count and the budget bounds have different scopes. Check for useful error margins in physical devices and stability under overlapping interactions before deciding."
+notes = "explorations/bond-and-ports/FLAGS.md"
+
+[[skip]]
+result = "R705"
+why = "A designed use of the known Halmos dilation, with an imposed classical spring and a local energy law. A control on the scope of R704."
