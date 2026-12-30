@@ -1,0 +1,80 @@
+== refB_algebra.py
+A. y=1 agrees with the published a_2(0) and slopes for 00, 10, 11: True (map: beta_-=3-12c3, beta_+=3-24c3-96d5)
+B. crossing rule on random contact amplitudes, worst relative error 2e-15
+C. moments [np.float64(0.125), np.float64(0.03125), np.float64(-0.0), np.float64(-0.015625), np.float64(-1.19314718056), np.float64(-1.94314718056)] want [0.125, 0.03125, 0, -0.015625, np.float64(-1.1931471805599454), np.float64(-1.9431471805599454)]
+   squares: worst error to z=40: 3e-15
+   w = -3*(-T + 6*v + 8)/(4*T) ; line formula exact: True ; T^2 part v=1/2 exact: True
+   last |t| with S>=0. line, v=0: 54 74 226 299 | all couplings, v=1/2: 84 104 262 345
+   sign of y: the same with y=-0.98 (M_f << M_g), log 75: line 74, all 104
+D. s0=16000 T=400: largest low-energy value -0.1195 (log 140); coefficient of beta_-^2 -1.299; residual beta_+ slope -3e-13; sum phi_h(0)=2.272; at y=+-1: -0.314 -0.314; -phi_h'(0): [2.61 4.24 0.12 0.04 0.08 0.08 0.08]
+   shift of g_00 that escapes: 0.0238 = 34% of |g_00| on the line at beta_+=1; in units of the largest |g_00| terms 3/72: 57%
+      00: shift needed in slope g 0.0238, or in constant c 30.8198
+      10: shift needed in slope g -0.0088, or in constant c 1.1864
+      11: shift needed in slope g -0.1231, or in constant c 12.7350
+      20: shift needed in slope g -0.5041, or in constant c 52.2994
+      21: shift needed in slope g -0.1818, or in constant c 18.5878
+      22: shift needed in slope g -0.1754, or in constant c 18.3178
+D. s0=5000 T=350: largest low-energy value -0.0527 (log 140); coefficient of beta_-^2 -0.135; residual beta_+ slope -1e-13; sum phi_h(0)=2.181; at y=+-1: -0.244 -0.244; -phi_h'(0): [2.25 3.26 0.1  0.04 0.06 0.09 0.03]
+   shift of g_00 that escapes: 0.0121 = 17% of |g_00| on the line at beta_+=1; in units of the largest |g_00| terms 3/72: 29%
+      00: shift needed in slope g 0.0121, or in constant c 13.5472
+      10: shift needed in slope g -0.0045, or in constant c 0.4906
+      11: shift needed in slope g -0.1050, or in constant c 9.3228
+      20: shift needed in slope g -0.3048, or in constant c 27.7584
+      21: shift needed in slope g -0.1086, or in constant c 9.2564
+      22: shift needed in slope g -0.0803, or in constant c 7.2079
+D. s0=900 T=450: largest low-energy value -0.0501 (log 140); coefficient of beta_-^2 -0.047; residual beta_+ slope -5e-13; sum phi_h(0)=2.530; at y=+-1: -0.182 -0.182; -phi_h'(0): [2.13 3.72 0.59 0.23 0.23 0.23 0.01]
+   shift of g_00 that escapes: 0.0126 = 18% of |g_00| on the line at beta_+=1; in units of the largest |g_00| terms 3/72: 30%
+      00: shift needed in slope g 0.0126, or in constant c 3.3541
+      10: shift needed in slope g -0.0046, or in constant c 0.6199
+      11: shift needed in slope g -0.0319, or in constant c 3.4020
+      20: shift needed in slope g -0.1790, or in constant c 19.7263
+      21: shift needed in slope g -0.0467, or in constant c 4.6872
+      22: shift needed in slope g -0.0268, or in constant c 2.7660
+
+== refB_infrared.py
+s0=16000: all phi_h(0)>0 True, all phi_h'(0)<0 True; tolerates ln(mL) up to 224 (y=0). Equivalent log if only b<L is positive, for ln(mL)=76,103,108,139: [115 156 163 210]
+s0=5000: all phi_h(0)>0 True, all phi_h'(0)<0 True; tolerates ln(mL) up to 174 (y=0). Equivalent log if only b<L is positive, for ln(mL)=76,103,108,139: [115 156 163 210]
+s0=900: all phi_h(0)>0 True, all phi_h'(0)<0 True; tolerates ln(mL) up to 176 (y=0). Equivalent log if only b<L is positive, for ln(mL)=76,103,108,139: [115 156 163 210]
+
+== refB_run.py: certificates of the full mode, run while other jobs shared the cores
+s0=16000 T=400: J=0..300, all s>=s0 (b q1 up to 95 at s0): CERTIFIED; 2477 panels, 0 failures; certified floor of least eigenvalue x (1+b q1)^3 (s-4)^3: 2.75e-07 at J=164, s/s0=3.84
+ 133s
+s0=5000 T=350: J=0..300, all s>=s0 (b q1 up to 159 at s0): CERTIFIED; 3812 panels, 0 failures; certified floor of least eigenvalue x (1+b q1)^3 (s-4)^3: 5.43e-08 at J=279, s/s0=1.37
+ 215s
+s0=900 T=450: J=0..200, all s>=s0 (b q1 up to 284 at s0): CERTIFIED; 1422 panels, 0 failures; certified floor of least eigenvalue x (1+b q1)^3 (s-4)^3: 2.01e-06 at J=166, s/s0=1.67
+ 87s
+== refB_run.py beyond
+own X against functional.py at s=17000: largest difference 2e-16 (largest entry 0.05) [1s]
+own X against functional.py at s=5300: largest difference 3e-16 (largest entry 0.05) [1s]
+own X against functional.py at s=900: largest difference 4e-16 (largest entry 0.07) [1s]
+negative control, one coefficient of phi_22 cut by 10%: s0=5000 T=350: J=0..40, all s>=s0 (b q1 up to 21 at s0): NOT certified; 44 panels, 21 failures; certified floor of least eigenvalue x (1+b q1)^3 (s-4)^3: 1.72e-05 at J=39, s/s0=10.3 [2s]
+  s0=16000 J=301, b q1<=150 step 0.1: 0 failures, least eigenvalue x (1+b q1)^3 = 1.520e-03 at b q1=0.10 [7s]
+  s0=16000 J=425, b q1<=150 step 0.1: 0 failures, least eigenvalue x (1+b q1)^3 = 1.520e-03 at b q1=0.10 [17s]
+  s0=16000 J=850, b q1<=150 step 0.1: 0 failures, least eigenvalue x (1+b q1)^3 = 1.520e-03 at b q1=0.10 [37s]
+  s0=16000 J=1700, b q1<=150 step 0.1: 0 failures, least eigenvalue x (1+b q1)^3 = 1.520e-03 at b q1=0.10 [75s]
+  s0=16000 s/s0=1, 120<b q1<1500, every J: 0 failures, least eigenvalue x (1+b q1)^3 = 4.312e-03 at b q1=121.0 [76s]
+  s0=16000 s/s0=1.02, 120<b q1<1500, every J: 0 failures, least eigenvalue x (1+b q1)^3 = 4.336e-03 at b q1=121.0 [77s]
+  s0=16000 s/s0=1.1, 120<b q1<1500, every J: 0 failures, least eigenvalue x (1+b q1)^3 = 4.347e-03 at b q1=121.1 [78s]
+  s0=16000 s/s0=1.5, 120<b q1<1500, every J: 0 failures, least eigenvalue x (1+b q1)^3 = 4.432e-03 at b q1=121.2 [79s]
+  s0=16000 s/s0=3, 120<b q1<1500, every J: 0 failures, least eigenvalue x (1+b q1)^3 = 4.406e-03 at b q1=121.3 [80s]
+  s0=16000 s/s0=10, 120<b q1<1500, every J: 0 failures, least eigenvalue x (1+b q1)^3 = 4.442e-03 at b q1=121.5 [83s]
+  s0=5000 J=301, b q1<=150 step 0.1: 0 failures, least eigenvalue x (1+b q1)^3 = 1.264e-03 at b q1=0.10 [91s]
+  s0=5000 J=425, b q1<=150 step 0.1: 0 failures, least eigenvalue x (1+b q1)^3 = 1.264e-03 at b q1=0.10 [102s]
+  s0=5000 J=850, b q1<=150 step 0.1: 0 failures, least eigenvalue x (1+b q1)^3 = 1.264e-03 at b q1=0.10 [123s]
+  s0=5000 J=1700, b q1<=150 step 0.1: 0 failures, least eigenvalue x (1+b q1)^3 = 1.264e-03 at b q1=0.10 [161s]
+  s0=5000 s/s0=1, 120<b q1<1500, every J: 0 failures, least eigenvalue x (1+b q1)^3 = 4.656e-03 at b q1=126.3 [162s]
+  s0=5000 s/s0=1.02, 120<b q1<1500, every J: 0 failures, least eigenvalue x (1+b q1)^3 = 4.674e-03 at b q1=120.3 [162s]
+  s0=5000 s/s0=1.1, 120<b q1<1500, every J: 0 failures, least eigenvalue x (1+b q1)^3 = 4.647e-03 at b q1=120.4 [163s]
+  s0=5000 s/s0=1.5, 120<b q1<1500, every J: 0 failures, least eigenvalue x (1+b q1)^3 = 4.728e-03 at b q1=126.8 [164s]
+  s0=5000 s/s0=3, 120<b q1<1500, every J: 0 failures, least eigenvalue x (1+b q1)^3 = 4.701e-03 at b q1=121.1 [164s]
+  s0=5000 s/s0=10, 120<b q1<1500, every J: 0 failures, least eigenvalue x (1+b q1)^3 = 4.705e-03 at b q1=121.4 [166s]
+  s0=900 J=301, b q1<=150 step 0.1: 0 failures, least eigenvalue x (1+b q1)^3 = 1.690e-03 at b q1=0.10 [175s]
+  s0=900 J=425, b q1<=150 step 0.1: 0 failures, least eigenvalue x (1+b q1)^3 = 1.690e-03 at b q1=0.10 [186s]
+  s0=900 J=850, b q1<=150 step 0.1: 0 failures, least eigenvalue x (1+b q1)^3 = 1.690e-03 at b q1=0.10 [206s]
+  s0=900 J=1700, b q1<=150 step 0.1: 0 failures, least eigenvalue x (1+b q1)^3 = 1.690e-03 at b q1=0.10 [245s]
+  s0=900 s/s0=1, 120<b q1<1500, every J: 0 failures, least eigenvalue x (1+b q1)^3 = 4.366e-02 at b q1=121.2 [245s]
+  s0=900 s/s0=1.02, 120<b q1<1499, every J: 0 failures, least eigenvalue x (1+b q1)^3 = 4.315e-02 at b q1=121.4 [245s]
+  s0=900 s/s0=1.1, 120<b q1<1500, every J: 0 failures, least eigenvalue x (1+b q1)^3 = 4.218e-02 at b q1=122.3 [246s]
+  s0=900 s/s0=1.5, 120<b q1<1500, every J: 0 failures, least eigenvalue x (1+b q1)^3 = 4.254e-02 at b q1=125.5 [246s]
+  s0=900 s/s0=3, 120<b q1<1500, every J: 0 failures, least eigenvalue x (1+b q1)^3 = 4.255e-02 at b q1=123.8 [246s]
+  s0=900 s/s0=10, 120<b q1<1500, every J: 0 failures, least eigenvalue x (1+b q1)^3 = 4.260e-02 at b q1=120.6 [247s]

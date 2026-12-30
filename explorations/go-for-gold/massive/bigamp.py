@@ -129,7 +129,7 @@ def setup():
     return SGN,kin_,MU,[ (f(1.3,x)/(1.69-1)).real for x in(1.,.7,.4,.1)]
 print("setup sign, kinetic norm, MU, residue check:",setup()) if __name__=="__main__" else setup()
 if __name__=="__main__":
-    import sys,time;sys.path.insert(0,'/home/user/physics/explorations/go-for-gold/scouts/fields')
+    import sys,time,pathlib;sys.path.insert(0,str(pathlib.Path(__file__).resolve().parents[1]/'scouts/fields'))
     import drgt_amp as D; D.SGN=1.; 
     print(D.norm())
     s=np.array([11.3+2j,23.]);hel=[(0,0,0,0),(1,0,1,0),(1,1,1,1),(2,1,2,1)]
