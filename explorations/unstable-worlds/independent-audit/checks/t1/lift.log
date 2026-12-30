@@ -1,0 +1,43 @@
+gell-mann algebra ok True
+
+== N=3 rescaling r_a=2, r_A=4sqrt2 Ricci N010 (standard): [24. 24. 24. 24. 24. 24. 24.]
+  base flag Ricci: [32. 32. 32. 32. 32. 32.]
+  d^2=0: 1.6237011735142914e-15 6.57249265129705e-16
+  N010 functions in 8: [64. 64. 64. 96.]
+   *d*d lambda=96.0000000 lambda/16=6.0000000 J=0.000 states 1 (copies of 2J+1: 1.00)
+   *d*d lambda=128.0000000 lambda/16=8.0000000 J=0.000 states 1 (copies of 2J+1: 1.00)
+   *d*d lambda=192.0000000 lambda/16=12.0000000 J=-0.000 states 1 (copies of 2J+1: 1.00)
+   *d*d lambda=52.0869977 lambda/16=3.2554374 J=1.000 states 3 (copies of 2J+1: 1.00)
+   *d*d lambda=96.0000000 lambda/16=6.0000000 J=1.000 states 6 (copies of 2J+1: 2.00)
+   *d*d lambda=128.0000000 lambda/16=8.0000000 J=1.000 states 3 (copies of 2J+1: 1.00)
+   *d*d lambda=192.0000000 lambda/16=12.0000000 J=1.000 states 3 (copies of 2J+1: 1.00)
+   *d*d lambda=235.9130023 lambda/16=14.7445626 J=1.000 states 3 (copies of 2J+1: 1.00)
+   *d*d lambda=96.0000000 lambda/16=6.0000000 J=2.000 states 5 (copies of 2J+1: 1.00)
+   *d*d lambda=128.0000000 lambda/16=8.0000000 J=2.000 states 5 (copies of 2J+1: 1.00)
+   *d*d lambda=192.0000000 lambda/16=12.0000000 J=2.000 states 5 (copies of 2J+1: 1.00)
+   144-16sqrt33= 52.08699765539154 144+.. 235.91300234460846
+   J^2=-1 for curvature of the circle: 4.440892098500626e-16
+   flag primitive transverse (1,1) in 8: lambda [ 52.08699766 128.         192.         235.91300234]  /16 [ 3.25543735  8.         12.         14.74456265]
+/tmp/claude-0/s/225281194023/scratchpad/final/t1/lift.py:116: RuntimeWarning: invalid value encountered in sqrt
+  print('     pullback %.7f: coclosed res %.1e, eigen res %.1e, J=%.6f'%(e6[q],np.sqrt(y@ld@y/n),np.linalg.norm(dd@y-e6[q]*y)/n**.5,(-1+np.sqrt(1+4*(y@cas@y)/n))/2))
+     pullback 52.0869977: coclosed res nan, eigen res 2.6e-13, J=1.000000
+     pullback 128.0000000: coclosed res 3.8e-08, eigen res 1.5e-13, J=1.000000
+     pullback 192.0000000: coclosed res nan, eigen res 3.6e-13, J=1.302776
+     pullback 235.9130023: coclosed res 8.3e-09, eigen res 3.6e-13, J=1.000000
+
+== other Einstein r_a=10/3, r_A=4sqrt10/3 Ricci N010 (standard): [24. 24. 24. 24. 24. 24. 24.]
+  base flag Ricci: [46.22222222 46.22222222 24.88888889 24.88888889 24.88888889 24.88888889]
+  d^2=0: 1.6237011735142914e-15 6.57249265129705e-16
+  N010 functions in 8: [ 53.33333333 106.66666667 106.66666667 106.66666667]
+   *d*d lambda=49.7777778 lambda/16=3.1111111 J=-0.000 states 1 (copies of 2J+1: 1.00)
+   *d*d lambda=85.3333333 lambda/16=5.3333333 J=-0.000 states 1 (copies of 2J+1: 1.00)
+   *d*d lambda=96.0000000 lambda/16=6.0000000 J=-0.000 states 1 (copies of 2J+1: 1.00)
+   *d*d lambda=96.0000000 lambda/16=6.0000000 J=1.000 states 6 (copies of 2J+1: 2.00)
+   *d*d lambda=106.6666667 lambda/16=6.6666667 J=1.000 states 6 (copies of 2J+1: 2.00)
+   *d*d lambda=138.6666667 lambda/16=8.6666667 J=1.000 states 3 (copies of 2J+1: 1.00)
+   *d*d lambda=156.4444444 lambda/16=9.7777778 J=1.000 states 3 (copies of 2J+1: 1.00)
+   *d*d lambda=213.3333333 lambda/16=13.3333333 J=2.000 states 10 (copies of 2J+1: 2.00)
+   *d*d lambda=273.7777778 lambda/16=17.1111111 J=2.000 states 5 (copies of 2J+1: 1.00)
+   144-16sqrt33= 52.08699765539154 144+.. 235.91300234460846
+   J^2=-1 for curvature of the circle: 1.7777777777777772
+   flag primitive transverse (1,1) in 8: lambda []  /16 []
