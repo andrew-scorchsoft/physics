@@ -249,6 +249,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D282 · Can a symmetry that protects a spin-two mode also force it to act on matter?](#d282) | Next | Can the mixed anomaly of two Riemann-type currents survive coupling to interacting matter and force a nonzero common pole in scattering of two unlike species, a bound state and the mode itself? |
 | Not yet | [D283 · Does S-duality on a D3-brane really fail the multi-instanton test?](#d283) | Active | A 2026 string field theory calculation reports a k-instanton D4F4 coupling of p(k)/k and says it rules out Green and Gutperle's S-duality formula. Does the connected, correctly normalised calculation give their divisor sum instead, for every k? |
 | Not yet | [D284 · Which dark sectors can fake phantom dark energy at all?](#d284) | Active | If dark matter never weighs less than it did at recombination, can any healthy dark sector look phantom to someone who takes the matter density from the microwave background? How much of the DESI signal is left for the best dark energy that obeys that rule, over every possible history? |
+| Not yet | [D285 · Does one matrix decide whether a multi-centre solution has time loops?](#d285) | Active | A 2017 paper conjectured that a smooth five-dimensional multi-centre supergravity solution has no closed timelike curves exactly when its bubble equation matrix is positive definite. Is that true, and does the same idea cover black hole centres and full stable causality? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -3672,6 +3673,21 @@ If dark matter never weighs less than it did at recombination, can any healthy d
 - **What we saw:** A scout asked for the exact best fit over every non-phantom history. BAO with the microwave background gained almost nothing over a cosmological constant, while models with growing dark matter mass claim large gains.
 - **Closest published work:** Lewis and Chamberlain 2412.13894. Sapone and Arratia 2611.12792. Khoury, Lin and Trodden 2503.16415. Searched: 30 December 2026. About 20 arXiv searches by a scout. Citing papers still to check.
 - **Published problems it would move:** [Q0523 · If dark matter and dark energy trade energy, which one gains?](explorations/open-problems/areas/dark-energy.md#q0523) (narrow it: Gives the sign that any healthy dark sector must have to look phantom.)
+- **Working notes:** [explorations/go-for-gold/README.md](explorations/go-for-gold/README.md)
+
+<a id="d285"></a>
+### D285 · Does one matrix decide whether a multi-centre solution has time loops?
+
+**Not scored yet · Active**
+
+A 2017 paper conjectured that a smooth five-dimensional multi-centre supergravity solution has no closed timelike curves exactly when its bubble equation matrix is positive definite. Is that true, and does the same idea cover black hole centres and full stable causality?
+
+- **Why it matters:** People who build smooth stand-ins for black holes either test every point numerically or trust the conjecture. A proof would replace both, and an extension to black hole centres would reach people who count bound states of black holes.
+- **First step:** Referee the one-page proof of the useful direction, search the bound-state literature for it, then attack the converse, the rotation term and horizons.
+- **What would kill it:** The identity fails for some allowed charges, or the result is already in the literature on bound states of black holes.
+- **What we saw:** A scout tried to break the conjecture and found that inverting space about any point turns the quartic invariant into the matrix applied to real vectors.
+- **Closest published work:** Avila, Ramirez and Ruiperez 1709.03985 state the conjecture and prove two centres. 2212.08585 relies on it. Searched: 30 December 2026. INSPIRE citations of 1709.03985, arXiv, Zenodo and the web by a scout. No proof found. A full search is part of the work.
+- **Published problems it would move:** [Q0867 · Is there a simple test for whether a multi-black-hole solution is healthy?](explorations/open-problems/areas/black-holes.md#q0867) (narrow it: Would replace a check at every point of space with one finite matrix for smooth multi-centre solutions.)
 - **Working notes:** [explorations/go-for-gold/README.md](explorations/go-for-gold/README.md)
 
 <a id="d31"></a>

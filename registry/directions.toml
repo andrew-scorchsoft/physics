@@ -4504,3 +4504,18 @@ spark = "A scout asked for the exact best fit over every non-phantom history. BA
 closest = "Lewis and Chamberlain 2412.13894. Sapone and Arratia 2611.12792. Khoury, Lin and Trodden 2503.16415."
 searched = "30 December 2026. About 20 arXiv searches by a scout. Citing papers still to check."
 notes = "explorations/go-for-gold/README.md"
+
+[[direction]]
+id = "D285"
+helps = [{ id = "Q0867", how = "narrows", why = "Would replace a check at every point of space with one finite matrix for smooth multi-centre solutions." }]
+title = "Does one matrix decide whether a multi-centre solution has time loops?"
+status = "active"
+question = "A 2017 paper conjectured that a smooth five-dimensional multi-centre supergravity solution has no closed timelike curves exactly when its bubble equation matrix is positive definite. Is that true, and does the same idea cover black hole centres and full stable causality?"
+why = "People who build smooth stand-ins for black holes either test every point numerically or trust the conjecture. A proof would replace both, and an extension to black hole centres would reach people who count bound states of black holes."
+first = "Referee the one-page proof of the useful direction, search the bound-state literature for it, then attack the converse, the rotation term and horizons."
+from = []
+kill = "The identity fails for some allowed charges, or the result is already in the literature on bound states of black holes."
+spark = "A scout tried to break the conjecture and found that inverting space about any point turns the quartic invariant into the matrix applied to real vectors."
+closest = "Avila, Ramirez and Ruiperez 1709.03985 state the conjecture and prove two centres. 2212.08585 relies on it."
+searched = "30 December 2026. INSPIRE citations of 1709.03985, arXiv, Zenodo and the web by a scout. No proof found. A full search is part of the work."
+notes = "explorations/go-for-gold/README.md"
