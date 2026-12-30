@@ -4775,3 +4775,17 @@ searched = "30 December 2026. PRIOR, PHYSICAL-PRIOR and FINAL-PRIOR in explorati
 paper = "maybe"
 paper_note = "A candidate for independent review as a mathematical inverse problem. Check the prior art and practical conditioning further before deciding on a paper. It supplies no gravitational mechanism."
 notes = "explorations/protected-response/README.md"
+
+[[find]]
+id = "N303"
+title = "When do three probes or three speeds require massless spin-two exchange?"
+use = "Researchers testing a proposed long-range force can select distances, velocities and a charge control that limit how other exchanges hide the missing signal."
+size = "useful"
+results = ["R717","R718","R719","R720","R721"]
+closest = "Niedermann and Padilla on spectral exchange, Francia et al. and Haslehner et al. on spin, Charlton et al. on velocity comparisons, McPeak et al. on crossed signs, Arkani-Hamed et al. on total positivity, Kraus et al. and Eichinger et al. on minimax approximation."
+ours = "No earlier complete example located combining independent vertices with the sharp three-distance region and rank test, or the optimal three-speed pole bounds with a single changed charge. The projectors, positivity, polynomial geometry and approximation methods have precedents. R721 corrects the failed P75 forecast."
+search = "full"
+searched = "30 December 2026. PRIOR, FLOW, CARRIERS and FINAL-PRIOR in explorations/collective-gravity. Primary texts, cited and citing work, recent arXiv and indexed repositories. Coverage and inaccessible sources recorded. No priority claim."
+paper = "maybe"
+paper_note = "Worth independent review in scattering theory and approximation theory. Check finite recoil, feasible source control and prior art before considering a short methods paper. No derivation of gravity."
+notes = "explorations/collective-gravity/README.md"

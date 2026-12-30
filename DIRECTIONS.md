@@ -29,6 +29,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D221 · What is the exact one-qubit limit for five possible phase comparisons?](#d221)
 - [D222 · How many events does the 50-event Weyl test actually need?](#d222)
 - [D224 · Can realistic calibration certify how fast records hide a fringe?](#d224)
+- [D282 · Can a symmetry that protects a spin-two mode also force it to act on matter?](#d282)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -244,6 +245,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D278 · Can one protected response survive overlapping bonds?](#d278) | Done | Can bounded local controls on a chain keep exact common energy slopes for two noncommuting overlapping bond terms while the same empty and occupied static field remains stable, without a function of the whole chain Hamiltonian? |
 | Not yet | [D279 · Can a fixed pair contrast survive increasing port separation?](#d279) | Done | With the same data and bounded-degree constraints as D277, can a constant difference of point-to-point double occupancies occur within linear time if the port hop distance tends to infinity? |
 | Not yet | [D280 · Can one robust energy reading force all the other clocks to agree?](#d280) | Done | For a finite network with independently adjustable site and bond terms, can a single local source rule keep one stationary energy response exact on an open set without being energy scaling in a common local basis? What does the answer imply after scalar field relaxation? |
+| Not yet | [D281 · Can one collection of quantum relationships force both energy coupling and gravitational exchange?](#d281) | Done | Can infrared dynamics select one stress tensor, produce a long-range carrier and fix the geometry measured by independent matter, light and current probes? What can finite response data actually force? |
+| Not yet | [D282 · Can a symmetry that protects a spin-two mode also force it to act on matter?](#d282) | Next | Can the mixed anomaly of two Riemann-type currents survive coupling to interacting matter and force a nonzero common pole in scattering of two unlike species, a bound state and the mode itself? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -3606,6 +3609,39 @@ For a finite network with independently adjustable site and bond terms, can a si
 - **What we saw:** After the overlap tests, Andrew Ward asked to continue. The local circuit in R709 hides its quadratic energy rule in two rotations. Can the scaling be detected from much less information?
 - **Closest published work:** D259 classifies a single fixed device given every stationary reading. D274 controls an entire finite block. Cotler, Penington and Ranard 1702.06142 consider generic Hamiltonians with the same spectrum. Searched: 30 December 2026. Paired internal searches for protected response, energy charge, commutator, isospectral deformations, local Hamiltonian spectrum and spectral rigidity. See protected-response for the separate primary screen.
 - **Working notes:** [explorations/protected-response/README.md](explorations/protected-response/README.md)
+
+<a id="d281"></a>
+### D281 · Can one collection of quantum relationships force both energy coupling and gravitational exchange?
+
+**Not scored yet · Done**
+
+Can infrared dynamics select one stress tensor, produce a long-range carrier and fix the geometry measured by independent matter, light and current probes? What can finite response data actually force?
+
+- **Why it matters:** A static energy rule could be manufactured. A mechanism must also pay for the carrier and predict responses outside its calibration.
+- **First step:** Screen common-scale, renormalisation, soft consistency, composite, relational and naturalness routes. Challenge the best link with a rival that matches the calibration.
+- **What would kill it:** A surviving independent coupling, missing physical pole or observationally equivalent non-gravitational response defeats the claimed implication.
+- **How it ended:** R717–722. A force and two ray impulses, or three speeds with one charge change, bound the necessary massless contribution in specified exchange classes. P73 and P74 passed. P75 failed on its eighth case. The corrected all-positive bound survives independent algebraic review.
+- **Grows from:** [D237](DIRECTIONS.md#d237), [D259](DIRECTIONS.md#d259), [D260](DIRECTIONS.md#d260), [D268](DIRECTIONS.md#d268), [D273](DIRECTIONS.md#d273), [D274](DIRECTIONS.md#d274), [D276](DIRECTIONS.md#d276), [D277](DIRECTIONS.md#d277), [D278](DIRECTIONS.md#d278), [D279](DIRECTIONS.md#d279), [D280](DIRECTIONS.md#d280)
+- **What we saw:** Andrew Ward asked whether exciting matter changes the same relationships that set propagation, including the energy of that change. PR 138 tests an imposed static law.
+- **Closest published work:** D237 distinguishes prompt and eventual energy records. D260 connects waves and currents. D278 and PR 138 separate calibration from a reason for universality. Searched: 30 December 2026. Paired internal searches in START. Primary comparisons in PRIOR, FLOW and CARRIERS, then FINAL-PRIOR on the precise results and the charge-switch test.
+- **Published problems it would move:** [Q0847 · Can gravity emerge from something simpler and still treat everything equally?](explorations/open-problems/areas/quantum-gravity.md#q0847) (give a tool: Tests which matter and light responses require a massless tensor before assuming equal charges.)
+- **Working notes:** [explorations/collective-gravity/README.md](explorations/collective-gravity/README.md)
+
+<a id="d282"></a>
+### D282 · Can a symmetry that protects a spin-two mode also force it to act on matter?
+
+**Not scored yet · Next**
+
+Can the mixed anomaly of two Riemann-type currents survive coupling to interacting matter and force a nonzero common pole in scattering of two unlike species, a bound state and the mode itself?
+
+- **Why it matters:** A protected particle invisible to matter would leave every D281 force test empty. An enforced mixed residue would connect carrier protection to the source law.
+- **First step:** In one local effective theory with two interacting species, classify leading deformations of the current identities and measure the residue of the mixed amplitudes. Allow weak breaking explicitly and compare the induced mass with the coupling.
+- **What would kill it:** Only decoupled modes survive, the pole becomes massive, or the required matter vertex already enters the assumed current identity.
+- **Grows from:** [D281](DIRECTIONS.md#d281), [R717](RESULTS.md#r717), [R721](RESULTS.md#r721)
+- **What we saw:** D281 found that an ordinary conserved stress can align without making a pole. A different pair of currents has a known pole theorem but a direct product can leave the pole invisible.
+- **Closest published work:** Hinterbichler et al. 2205.12272 §4.4 fix a current correlator. Etezad-Razavi et al. 2612.39790 §§3–4 start from Einstein gravity. Guo 2607.21621 v6 §5 supplies additional vertex assumptions. Searched: 30 December 2026. Paired biform, higher-form and helicity searches in START. See the primary comparisons and access limits in CARRIERS. No general matter implication located.
+- **Published problems it would move:** [Q0847 · Can gravity emerge from something simpler and still treat everything equally?](explorations/open-problems/areas/quantum-gravity.md#q0847) (give a tool: Tests whether a protected spin-two excitation has to couple to unlike matter at all.)
+- **Working notes:** [explorations/collective-gravity/CARRIERS.md](explorations/collective-gravity/CARRIERS.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

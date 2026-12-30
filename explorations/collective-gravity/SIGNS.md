@@ -21,7 +21,7 @@ The ordinary encounter of identical bodies has $s=-1$. A plus means replacing **
 | + | − | + | $\delta_{24}$ | 2, 4 |
 | − | − | + | $\delta_{*}$ | 2, 4 or 2, 1 |
 
-Thus **one switch suffices, at the highest speed**, if the other encounters are ordinary. Two speeds, whatever their signs, can be matched by spins two and four. On the geometric grid of SPEED, changing both endpoints attains the full even-only error floor. Changing just the high one can cost sensitivity. This is a sharp statement for the three discrete observations. A continuous minimax claim would need a rule for which source is used between them.
+Thus **one switch suffices, at the highest speed**, if the other encounters are ordinary. At a tie of the two constraints in the last row, mixtures of the two optimal pairs also attain the floor. Two speeds, whatever their signs, can be matched by spins two and four. On the geometric grid of SPEED, changing both endpoints attains the full even-only error floor. Changing just the high one can cost sensitivity. This is a sharp statement for the three discrete observations. A continuous minimax claim would need a rule for which source is used between them.
 
 ### Calculating the floors
 
