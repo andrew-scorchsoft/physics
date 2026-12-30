@@ -251,6 +251,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D284 · Which dark sectors can fake phantom dark energy at all?](#d284) | Dropped | If dark matter never weighs less than it did at recombination, can any healthy dark sector look phantom to someone who takes the matter density from the microwave background? How much of the DESI signal is left for the best dark energy that obeys that rule, over every possible history? |
 | Not yet | [D285 · Does one matrix decide whether a multi-centre solution has time loops?](#d285) | Active | A 2017 paper conjectured that a smooth five-dimensional multi-centre supergravity solution has no closed timelike curves exactly when its bubble equation matrix is positive definite. Is that true, and does the same idea cover black hole centres and full stable causality? |
 | Not yet | [D286 · How rare can the particles demanded by weak gravity be?](#d286) | Active | The sublattice weak gravity conjecture needs a light enough particle at every k-th charge. The largest k in an explicit string model that we found in print is 5. How large can k get in models that keep some supersymmetry, and what fraction of charges can fail? |
+| Not yet | [D287 · Which searches leave proton decay nowhere to hide?](#d287) | Active | If a unified theory has both kinds of force carrier, as SO(10) does, can flavour mixing switch off every two-body proton decay to a pion, kaon or eta at once? What is the smallest set of proton and neutron searches that no choice of flavour can escape? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -3705,6 +3706,21 @@ The sublattice weak gravity conjecture needs a light enough particle at every k-
 - **What we saw:** A scan in this project found no gaps among geometric symmetries. A scout tried symmetries of string theory that have no geometric meaning and found gaps at once.
 - **Closest published work:** Harlow, Heidenreich, Reece and Rudelius 2201.08380. Heidenreich et al. 2502.14951. 2502.19468. 2511.09613. Searched: 30 December 2026. arXiv and web by a scout. Citing papers still to check.
 - **Published problems it would move:** [Q0996 · How rare can the particles demanded by weak gravity be?](explorations/open-problems/areas/strings.md#q0996) (narrow it: Explicit models put a floor under how rare the light charged particles can be.)
+- **Working notes:** [explorations/go-for-gold/README.md](explorations/go-for-gold/README.md)
+
+<a id="d287"></a>
+### D287 · Which searches leave proton decay nowhere to hide?
+
+**Not scored yet · Active**
+
+If a unified theory has both kinds of force carrier, as SO(10) does, can flavour mixing switch off every two-body proton decay to a pion, kaon or eta at once? What is the smallest set of proton and neutron searches that no choice of flavour can escape?
+
+- **Why it matters:** A 2004 lifetime ceiling said to hold for any unified theory is still quoted in a 2023 review. If it fails when both carriers interfere, proton searches alone can't close the question, and a neutron channel becomes essential for Hyper-Kamiokande, DUNE and JUNO.
+- **First step:** Derive the rates and the list of channels without seeing our answer, then try to find a hiding place the list misses.
+- **What would kill it:** The relative sign of the two carriers' terms forbids the cancellation, or real SO(10) models can't reach it.
+- **What we saw:** A scout looked for a guaranteed floor for Hyper-Kamiokande and found explicit mixing matrices where every proton channel vanishes.
+- **Closest published work:** Dorsner and Fileviez Perez hep-ph/0410198. Kolešová and Malinský 1612.09178 note the interference in a numerical scan. Ohlsson 2306.02401. Searched: 30 December 2026. INSPIRE citations and arXiv by a scout. Zenodo and OpenAlex still to do.
+- **Published problems it would move:** [Q0367 · Would the ways a proton decays tell us which unified theory is right?](explorations/open-problems/areas/unification.md#q0367) (narrow it: Says exactly which decays have to be searched before a boson-driven unified theory has nowhere to hide.)
 - **Working notes:** [explorations/go-for-gold/README.md](explorations/go-for-gold/README.md)
 
 <a id="d31"></a>

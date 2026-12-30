@@ -25,6 +25,7 @@
 - **In the authors' words:** "it is not known which proton decay mode is dominant and since the observation of multiple modes can be used to determine the GUT gauge group" [2409.19633](https://arxiv.org/abs/2409.19633) (2024), sec:intro.
 - **What would settle it:** A systematic comparison of predicted decay ratios across the main unified theories, using up-to-date nuclear inputs, showing which ones can be told apart.
 - **Is it still open?** 2612.19036 compares proton decay across five minimal unified theories and shows one ratio, eta to neutral pion, separates two mechanisms. It covers minimal models, not a full set of decays with nuclear uncertainties. Looked on 2026-12-26.
+- **Our own questions that would move it:** [D287 · Which searches leave proton decay nowhere to hide?](../../../DIRECTIONS.md#d287) 🌱 Ours
 - **Scores:** step towards unification 3.5, chance of real progress by ai agents 3.5, clear finish line 3.5, do physicists want it? 3.5, how sure are we that it's open? 2.5, suits ai agents 4, worth it even if we fall short 4. First calculation: decay ratios for the main unified theories with current lattice inputs, asking which can be told apart.
 - **Later papers opened:** [2612.19036](https://arxiv.org/abs/2612.19036), [2409.19633](https://arxiv.org/abs/2409.19633)
 

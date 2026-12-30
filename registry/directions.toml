@@ -4536,3 +4536,18 @@ spark = "A scan in this project found no gaps among geometric symmetries. A scou
 closest = "Harlow, Heidenreich, Reece and Rudelius 2201.08380. Heidenreich et al. 2502.14951. 2502.19468. 2511.09613."
 searched = "30 December 2026. arXiv and web by a scout. Citing papers still to check."
 notes = "explorations/go-for-gold/README.md"
+
+[[direction]]
+id = "D287"
+helps = [{ id = "Q0367", how = "narrows", why = "Says exactly which decays have to be searched before a boson-driven unified theory has nowhere to hide." }]
+title = "Which searches leave proton decay nowhere to hide?"
+status = "active"
+question = "If a unified theory has both kinds of force carrier, as SO(10) does, can flavour mixing switch off every two-body proton decay to a pion, kaon or eta at once? What is the smallest set of proton and neutron searches that no choice of flavour can escape?"
+why = "A 2004 lifetime ceiling said to hold for any unified theory is still quoted in a 2023 review. If it fails when both carriers interfere, proton searches alone can't close the question, and a neutron channel becomes essential for Hyper-Kamiokande, DUNE and JUNO."
+first = "Derive the rates and the list of channels without seeing our answer, then try to find a hiding place the list misses."
+from = []
+kill = "The relative sign of the two carriers' terms forbids the cancellation, or real SO(10) models can't reach it."
+spark = "A scout looked for a guaranteed floor for Hyper-Kamiokande and found explicit mixing matrices where every proton channel vanishes."
+closest = "Dorsner and Fileviez Perez hep-ph/0410198. Kolešová and Malinský 1612.09178 note the interference in a numerical scan. Ohlsson 2306.02401."
+searched = "30 December 2026. INSPIRE citations and arXiv by a scout. Zenodo and OpenAlex still to do."
+notes = "explorations/go-for-gold/README.md"
