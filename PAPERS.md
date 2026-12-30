@@ -1172,12 +1172,13 @@ A theory with only a massive graviton is thought to fail near 30 graviton masses
 
 🟢 Current · 2026-12-30 · [PDF](papers/gravity/gravity-49/counting-d-instantons-on-a-d3-brane.pdf) · [Source and files](papers/gravity/gravity-49)
 
-A 2026 string calculation said that an S-duality formula from 2000 fails when several D-instantons act together. We follow the calculation and find that the formula passes.
+Does a 2026 multi-instanton calculation exclude Green and Gutperle’s proposed formula? We find a question about the measure and another about the regulator limit.
 
-**Verdict:** The published count includes instantons that sit far apart, and has one power of k too many. Corrected, it gives the divisor sum S-duality predicts, at leading order. The key fact dates from 2001. For two or more instantons some steps are argued, not proved. No specialist has checked it.
+**Verdict:** The measure gives k^(−5/2) in the stated conventions. At k = 2 numerics favour 3/2 for the stripped integral. The general divisor sum depends on unproved identifications and bounds. No specialist has checked it.
 
 - **Results:** [R739](RESULTS.md#r739), [R740](RESULTS.md#r740)
 - **What it leaves open:** Does the first string-coupling correction around one D-instanton vanish, as the formula says (D295)? Is there a hidden reason for agreement beyond leading order? Can the argued steps be proved?
-- **AI used:** Claude, with parallel agents for derivations, searches and checks
+- **AI used:** Claude and OpenAI Codex
   - Claude: a scout found the clash, a second agent rederived the answer from the papers, a third wrote the paper, and a fourth refereed it. The lead agent checked the count for up to eight instantons and the power counting for the protected coupling. Andrew Ward asked for the search for a breakthrough.
-- **Checks so far:** A referee told to defend the published answer couldn't, and tested three instantons directly. They found missing credit and an overclaim at two instantons, fixed in version 2. A final reader then read that in full, and version 3 makes only the changes they worded.
+  - OpenAI Codex: rechecked the Jacobians, residues and curvature, implemented a separate numerical check using the earlier conventions, revisited prior work and revised version 4 at Andrew’s request.
+- **Checks so far:** Claude agents refereed the early versions and tested the three-instanton curvature. A fresh OpenAI agent checked the two equations from the source. A separate AI reader read all seven pages of v4, repeated the algebra and recomputed the pooled estimates from 4,128 paths. See reviews/audit-v4 for the exact checks, samples, photon insertion and limits of the numerical comparison.

@@ -1,11 +1,12 @@
 # Has anyone already pointed this out?
 
-30 December 2026. Written by Claude while drafting [Gravity 49](../../../papers/gravity/gravity-49). It covers the claim in the [README](README.md): the leading k-D-instanton D⁴F⁴ term on a D3-brane is Σ 1/d, not p(k)/k.
+30 December 2026. Claude compiled the original search for [Gravity 49](../../../papers/gravity/gravity-49). OpenAI Codex revisited the attribution for version 4. The question is whether the leading coefficient could be Σ 1/d in place of p(k)/k.
 
 ## Verdict
 
-- **The comparison with 2602.21281: we found no earlier example.** Nobody citing the paper questions its multi-instanton result.
-- **The key fact is KNOWN.** Dorey, Hollowood and Khoze had it in 2001. They deserve the main credit.
+- **The comparison with 2602.21281.** We found no prior challenge to the multi-instanton result in the four citing papers we checked.
+- **The bulk and full Euler counts.** Dorey, Hollowood and Khoze distinguished them in 2001. [Hollowood](https://arxiv.org/abs/hep-th/0202197), (5.28) and the surrounding discussion, describes the indirect basis for the all-k result.
+- **The logarithm and D3 scattering.** [Bruzzo, Fucito, Morales and Tanzini](https://arxiv.org/abs/hep-th/0211108), §§3.3–3.4, especially (3.34)–(3.36), already give the partition series and derive the divisor sum by taking its logarithm. They explicitly discuss the scattering argument for a single D3. SWY cite this paper as [43]. The open question is which prescription applies to SWY’s undeformed amplitude.
 - **The Kummer argument** (Σ 1/d from the Euler number of a compact space): we found no earlier example, but this search was thin. The Euler number itself is known.
 
 ## The paper itself

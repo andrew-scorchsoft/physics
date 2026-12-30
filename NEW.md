@@ -233,7 +233,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N308](#n308) | Which searches leave proton decay nowhere to hide | 🔢 Numerical | 🔎 Full search | In [G47](PAPERS.md#g47) |
 | [N309](#n309) | A massless graviton only delays the failure of a massive one | 🔗 Conditional | 🔎 Full search | In [G48](PAPERS.md#g48) |
 | [N310](#n310) | A counterexample to a published growth theorem for massive spin-2 particles | 🔢 Numerical | 🔎 Full search | In [G48](PAPERS.md#g48) |
-| [N311](#n311) | String theory passes the D3-brane test it was said to fail | 🔗 Conditional | 🔎 Full search | In [G49](PAPERS.md#g49) |
+| [N311](#n311) | Two questions about the D3-brane multi-instanton coefficient | 🔗 Conditional | 🔎 Full search | In [G49](PAPERS.md#g49) |
 
 ## Small, but we found nobody who'd done it
 
@@ -4457,16 +4457,16 @@ The strongest case comes first. None of these is ready yet.
 - **Working notes:** [papers/gravity/gravity-48/reviews/referee-A.md](papers/gravity/gravity-48/reviews/referee-A.md)
 
 <a id="n311"></a>
-### N311 · String theory passes the D3-brane test it was said to fail
+### N311 · Two questions about the D3-brane multi-instanton coefficient
 
 🔗 Conditional · 🔎 Full search · In [G49](PAPERS.md#g49)
 
-- **Who could use it:** People who study D-instantons or higher-derivative terms on branes should use the divisor sum, and shouldn't treat Green and Gutperle's formula as ruled out by this calculation.
-- **Closest earlier work:** Dorey, Hollowood and Khoze (hep-th/0105090) have both numbers and which integral gives which. Bachas, Bain and Green (hep-th/9903210) linked the divisor sum to the same bulk term.
-- **What we add:** We found no earlier comment on 2602.21281. The power of k, the plateau formula, the argument from a compact space and the three-instanton number are ours, as far as we found.
+- **Who could use it:** Check the collective-coordinate normalisation and the physical prescription for removing the regulator before drawing conclusions about Green and Gutperle’s function.
+- **Closest earlier work:** Dorey, Hollowood and Khoze (hep-th/0105090) distinguish the bulk and full Euler counts. Bachas, Bain and Green (hep-th/9903210) discuss the bulk term. Bruzzo et al. (hep-th/0211108, §§3.3–3.4) already take the logarithm and discuss the D3 application.
+- **What we add:** We found no earlier comparison with SWY’s (4.14) and (C.24). G49 offers a finite-radius calculation, a conditional Kummer argument and numerical checks. We do not claim priority for the divisor sum or the logarithm.
 - **What we searched:** 30 December 2026: all four papers citing 2602.21281, arXiv, INSPIRE, Zenodo, GitHub and the web. Thinner for generalised Kummer varieties. See explorations/go-for-gold/dinstantons/PRIOR-WORK.md.
 - **Paper:** In Gravity 49.
-- **Who might want to know:** The authors of 2602.21281. Two later papers repeat the claim (2612.27028 and 2612.31208). A referee told to defend it couldn't. It passes the first test in OUTBOX.md. Nobody has been written to.
+- **Who might want to know:** The authors of 2602.21281 can check the power of k and the regulator prescription directly. The first OUTBOX test applies to those concrete questions. The full physical interpretation remains conditional.
 - **The full record:** [R739](RESULTS.md#r739), [R740](RESULTS.md#r740)
 - **Working notes:** [explorations/go-for-gold/dinstantons/README.md](explorations/go-for-gold/dinstantons/README.md)
 

@@ -757,8 +757,8 @@ None of this says whether a result matters, or whether specialists already know 
 | [R736](#r736) | A massless graviton doesn't rescue a massive one. For ghost-free bimetric gravity in flat space the tree-level sum rules fail at leading order for every coupling and mass ratio. The massless pole adds only a logarithm. | 🔗 Conditional | 👀 Read only | [G48](PAPERS.md#g48) |
 | [R737](#r737) | Under the same assumptions, new states must appear below about 71 graviton masses. Allowing momentum transfers up to half the cutoff squared gives about 30. | 🔢 Numerical |  | [G48](PAPERS.md#g48) |
 | [R738](#r738) | Bimetric gravity at β1 = β3 keeps all 625 tree-level helicity amplitudes within s² at fixed t. That contradicts the published statement (2311.00022) that any theory of one massive spin-2 particle with gravity grows strictly faster. | 🔢 Numerical |  | [G48](PAPERS.md#g48) |
-| [R739](#r739) | At leading order, k D-instantons on a D3-brane contribute the sum of 1/d over the divisors of k to the D4F4 coupling, as S-duality predicts, and not p(k)/k as a 2026 string field theory paper reports (2602.21281). | 🔗 Conditional | ✍️ Worked out again | [G49](PAPERS.md#g49) |
-| [R740](#r740) | Integrated over the exact space of three instantons, the Euler density gives 1.348 ± 0.020, against 4/3 predicted and p(3) = 3. For two instantons the original matrix integral gives about 1.5, which excludes 2. | 🔢 Numerical |  | [G49](PAPERS.md#g49) |
+| [R739](#r739) | In SWY’s Appendix C conventions, the centre-of-mass measure gives k^(−5/2). The leading D4F4 coefficient relative to k = 1 would be the divisor sum if the physical integral reduces to the bulk Euler integral and the geometric comparison holds for all k. | 🔗 Conditional | ✍️ Worked out again | [G49](PAPERS.md#g49) |
+| [R740](#r740) | At k = 2 the undeformed matrix simulations favour 3/2 over 2. A separate implementation gave 1.499 pooled and 1.478 with photon insertions. At k = 3 the Euler density integral gave 1.348 ± 0.020 from the scatter across three runs, close to 4/3. | 🔢 Numerical |  | [G49](PAPERS.md#g49) |
 
 ## Details
 
@@ -8254,19 +8254,19 @@ None of this says whether a result matters, or whether specialists already know 
 <a id="r739"></a>
 ### R739 · 🔗 Conditional
 
-**At leading order, k D-instantons on a D3-brane contribute the sum of 1/d over the divisors of k to the D4F4 coupling, as S-duality predicts, and not p(k)/k as a 2026 string field theory paper reports (2602.21281).**
+**In SWY’s Appendix C conventions, the centre-of-mass measure gives k^(−5/2). The leading D4F4 coefficient relative to k = 1 would be the divisor sum if the physical integral reduces to the bulk Euler integral and the geometric comparison holds for all k.**
 
-- **Why:** The centre of mass gives k^(-5/2), and separated instantons drop out once the regulator is removed. A second agent derived it from the papers, and a referee told to defend the published answer couldn't.
+- **Why:** At k = 2, the normalised residues give 2 with mass removed first and 7/5 along the ray (2,5,3). The resolved bulk integral is 3/2. The logarithm of the equivariant series gives the divisor sum after removing the translation factor.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
-- **Weak point:** That the matrix integral equals a curvature integral is a standard argument, not a proof. For three or more instantons the metric's far region is only power counting. Dorey, Hollowood and Khoze had the key fact in 2001.
+- **Weak point:** The source reduction needs FI independence. Exact factorisation leaves unsaturated modes, but finite separation needs bounds. The bulk identification is open from k = 2, and the geometric argument needs uniform estimates for k ≥ 3.
 - **Used in:** [D295](DIRECTIONS.md#d295)
 - **Source:** [G49](PAPERS.md#g49)
 
 <a id="r740"></a>
 ### R740 · 🔢 Numerical
 
-**Integrated over the exact space of three instantons, the Euler density gives 1.348 ± 0.020, against 4/3 predicted and p(3) = 3. For two instantons the original matrix integral gives about 1.5, which excludes 2.**
+**At k = 2 the undeformed matrix simulations favour 3/2 over 2. A separate implementation gave 1.499 pooled and 1.478 with photon insertions. At k = 3 the Euler density integral gave 1.348 ± 0.020 from the scatter across three runs, close to 4/3.**
 
-- **Why:** Monte Carlo with no regulator. The matrix integral has two samplers but one shared code for the integrand. The curvature code gives 1.502 ± 0.003 at two instantons, where the exact answer is 3/2.
-- **Weak point:** Only the referee ran the three-instanton integral. Errors on the matrix integral are rough: run to run scatter is larger than quoted in one set. The matrix integral at three instantons was too noisy.
+- **Why:** Two codes implement the same matrix conventions. The NumPy calculation uses 4,128 paths and checks the insertion on the same paths. The curvature code gives 1.502 ± 0.003 at k = 2, where the geometric answer is exactly 3/2.
+- **Weak point:** The two NumPy batches gave 1.403 and 1.567, a larger discrepancy than nominal errors suggest. Tails and shared conventions remain concerns. Only one referee tested k = 3 curvature. Direct k = 3 matrix runs were too noisy.
 - **Source:** [G49](PAPERS.md#g49)
