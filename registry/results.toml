@@ -3794,6 +3794,24 @@ claim = "Size, rates, volume, energy and memory alone determine whether a finite
 why = "Swap one accessible GHZ wire for a spectator with the same resource allocation. The entire accessible state then agrees with the mixture. With all ports, local X readout and one running parity bit give a pass gap of one half. Global state size alone supplies no such boundary."
 
 [[result]]
+id = "R418"
+exploration = "explorations/detector-threshold/REACH177.md"
+status = "proved"
+checked = "read"
+claim = "For the R375 fields at unit density and amplitude at most 0.001, even all points accessible to two rigid poses per draw give equal-prior success below 50.47% at a million pairs and 64.49% at a billion. This allows any overlap and spatial rotation with midpoint time zero and midpoint radius at most 1.01 in the yz plane."
+why = "Condition on the unchanged endpoints. Seven outward-rounded moments control the Poisson affinity of the union of sampled diamonds. An independent disk calculation excludes both targets with looser constants. A separate reader checked the proof and reproduced 49 spatial sums."
+weak = "Fixed unit windows with one axis along propagation. Choose poses before each independent draw, possibly using earlier draws. The bounds do not estimate achievable success or rule out a smaller gain."
+
+[[result]]
+id = "R419"
+exploration = "explorations/detector-threshold/CAP177.md"
+status = "proved"
+checked = "again"
+claim = "For either R375 field with amplitude at most 0.001, the D167 mirror poses through overlap width 1.04 have exact joint law within 4.53 × 10⁻⁸ in total variation of their fresh product. Through width 0.50 the bound is 1.31 × 10⁻¹²."
+why = "A common change requires causal contact with four disjoint windows. Integrate the product of four endpoint volume bounds over the strip. Independent resampling yields the same inequality. Integer sums check the constants."
+weak = "This controls dependence at one field. Only the stated mirrored placements with separation error are covered. The four independent endpoint regions need not exist at larger overlaps."
+
+[[result]]
 id = "R427"
 status = "proved"
 checked = "read"

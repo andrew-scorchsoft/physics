@@ -173,6 +173,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N215](#n215) | Two readings recover the weak wave signal, with a severe cost at finite precision | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N218](#n218) | The exact multipath boundary for two trace distances | ✅ Proved | 🔎 Full search | In [F07](PAPERS.md#f07) |
 | [N219](#n219) | A final readout and a protected witness allow different interference tests | ✅ Proved | 🔎 Full search | In [F08](PAPERS.md#f08) |
+| [N220](#n220) | Even perfect access to the sampled wave paths leaves a million pairs near chance | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N224](#n224) | Hidden collisionless mass survives finite shape tests, with a limit to the energy argument | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N226](#n226) | A finite causal set can choose the conformal vacuum by counting predecessors | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N227](#n227) | When a point has only finitely many links into its past | ✅ Proved | 🔎 Full search | Maybe a paper |
@@ -3246,6 +3247,19 @@ The strongest case comes first. None of these is ready yet.
 - **What we searched:** 28 December 2026. DUALITY-PRIOR.md, FINAL-PRIOR.md and RATES-PRIOR.md in explorations/record-survival include general theorems, citation trails and targeted final searches. We found no earlier example of the specific comparison.
 - **Paper:** Focused derivation with two separate controls and a laboratory design in the exploration. No specialist review.
 - **The full record:** [R413](RESULTS.md#r413), [R414](RESULTS.md#r414), [R415](RESULTS.md#r415)
+
+<a id="n220"></a>
+### N220 · Even perfect access to the sampled wave paths leaves a million pairs near chance
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Simulators can reject an expensive threshold search for these two weak profiles before choosing the overlap, read precision or decision rule.
+- **Closest earlier work:** D90 already bounds information using reachable points. Poisson affinity, adaptive testing and common-point interpolation are known.
+- **What we add:** We found no earlier example of the uniform seven-moment bound for these poses or the four-window bound on dependence at substantial overlap.
+- **What we searched:** 28 December 2026. See PRIOR177.md and FINAL177.md in explorations/detector-threshold. Some archives were inaccessible.
+- **Paper:** Combine with R375 and the shared tests of R378 and R402 in a future G21 revision. The finite bound explains what their exponents mean for simulations.
+- **The full record:** [R418](RESULTS.md#r418), [R419](RESULTS.md#r419)
+- **Working notes:** [explorations/detector-threshold/REACH177.md](explorations/detector-threshold/REACH177.md)
 
 <a id="n224"></a>
 ### N224 · Hidden collisionless mass survives finite shape tests, with a limit to the energy argument
