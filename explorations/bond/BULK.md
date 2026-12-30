@@ -20,7 +20,7 @@ $$
  f_\infty=\frac{\sum_j p_j d_j}{\sum_j p_j e_j},\qquad d_j=q_j-\lambda e_j .
 $$
 
-An open set of freely variable fractions with zero numerator forces every $d_j=0$ by linearity. Constrained mixtures can cancel. For example a defect proportional to a conserved charge vanishes on neutral combinations, leaving the individual constituents untested.
+An open set of freely variable fractions with zero numerator forces every $d_j=0$ by linearity. For convergence uniform over all admitted mixtures one needs uniform control of the remainder per cell and a common positive lower bound on energy per cell, or directly a remainder uniformly small compared with energy. Pointwise small errors for each material need not be uniform over a family with diverging correlation lengths. Constrained mixtures can cancel. For example a defect proportional to a conserved charge vanishes on neutral combinations, leaving the individual constituents untested.
 
 Three qualifications prevent overusing this argument.
 
@@ -30,7 +30,7 @@ Three qualifications prevent overusing this argument.
 
 ## Mean, fluctuations and boundaries
 
-Write $D_N=\sum_i d_i+D_{\rm edge}$ after including local bonds in the bulk terms. For a stationary ensemble of samples let $\mu=\mathbb E d_i$ and $C(h)=\mathrm{Cov}(d_i,d_{i+h})$. The bulk mean is $N\mu$ and its variance is exactly $\sum_h n_N(h) C(h)$, counting ordered pairs at displacement h. For cubes $n_N(h)/N\to1$ at each fixed h and never exceeds one. Thus summable absolute covariance gives variance $N[\sum_h C(h)+o(1)]$ by dominated convergence. For fixed energy per cell e the resulting rms scatter of $f_N$ is asymptotic to $\sqrt{\sum C}/(e\sqrt N)$ if the sum is positive. Anticorrelations can make the sum vanish. A fixed inventory can impose zero scatter in the monopole exactly. If the energy fluctuates too, use $d_i-f_\infty e_i$ in the numerator of $f_N-f_\infty$ and control the denominator separately.
+Write $D_N=\sum_i d_i+D_{\rm edge}$ after including local bonds in the bulk terms. For a stationary ensemble of samples let $\mu=\mathbb E d_i$ and $C(h)=\mathrm{Cov}(d_i,d_{i+h})$. The bulk mean is $N\mu$ and its variance is exactly $\sum_h n_N(h) C(h)$, counting ordered pairs at displacement h. For cubes $n_N(h)/N\to1$ at each fixed h and never exceeds one. Thus summable absolute covariance gives variance $N[\sum_h C(h)+o(1)]$ by dominated convergence. Assume a deterministic edge or $\mathrm{sd}(D_{\rm edge})=o(\sqrt N)$ here. A single random sign shared across the surface would give order $N^{2/3}$ scatter instead. For fixed energy per cell e the resulting rms scatter of $f_N$ is asymptotic to $\sqrt{\sum C}/(e\sqrt N)$ if the sum is positive. Anticorrelations can make the sum vanish. A fixed inventory can impose zero scatter in the monopole exactly. If the energy fluctuates too, use $d_i-f_\infty e_i$ in the numerator of $f_N-f_\infty$ and control the denominator separately.
 
 At fixed density in three dimensions, a nonzero mean gives an order-one fraction, a systematic surface term gives at most $O(N^{-1/3})$ and independent centred noise gives $O(N^{-1/2})$ rms. Correlated domains of size $\xi$ can replace N by order $(R/\xi)^3$ independent regions. At criticality, summing shells of order $h^2$ sites for a positive tail $C(h)\sim c|h|^{-p}$ gives rms fraction of order $N^{-p/6}$ for $0<p<3$ and $\sqrt{\log N/N}$ for $p=3$. A common random offset survives intact. These are sample statistics. An instantaneous quantum variance need not appear as noise in a static measurement.
 

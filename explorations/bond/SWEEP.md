@@ -47,7 +47,7 @@ Together the conditions imply the rule on **every** negative eigenspace, with no
 
 4. **The only remaining change on the dials is a rotation.** For a projection R the previous orthogonality gives $(I-R)M(R)(I-R)=0$. Applying it to $I-R$ gives $R M(R)R=0$. Thus $M(R)=R M(R)+M(R)R$. Applying this also to sums of orthogonal projections and using spectral decomposition yields $M(T^2)=T M(T)+M(T)T$ for all Hermitian T. Polarise and extend complex linearly to all matrices.
 
-   Here are details to avoid relying on a preserver theorem. For coordinate projections $E_i$ take $K_0=\sum_i M(E_i)E_i$. It is anti-Hermitian since $K_0+K_0^\dagger=\sum_i M(E_i)=0$. Multiplying by $E_i$ shows $[K_0,E_i]=M(E_i)$. Subtract this derivation. The remaining map N kills the diagonal projections. Polarising with each $E_i$ confines $N(E_{ij})$ for $i\ne j$ to the span of $E_{ij},E_{ji}$. The square of $E_{ij}$ is zero, which kills the reverse coefficient. Write $N(E_{ij})=c_{ij}E_{ij}$. The symmetrised product of $E_{ij},E_{ji}$ gives $c_{ij}=-c_{ji}$, so the coefficients are imaginary by adjoint preservation. Three distinct indices give $c_{ik}=c_{ij}+c_{jk}$. Hence $c_{ij}=c_{i1}-c_{j1}$ with $c_{11}=0$, also in dimensions one and two. Add the imaginary diagonal with entries $c_{i1}$ to $K_0$ to obtain K.
+   This step is known from the Lyapunov-like map theorem of [Tao and Gowda](https://userpages.umbc.edu/~gowda/papers/trGOW12-01.pdf), Theorem 2. Here is the finite matrix argument. For coordinate projections $E_i$ take $K_0=\sum_i M(E_i)E_i$. It is anti-Hermitian since $K_0+K_0^\dagger=\sum_i M(E_i)=0$. Multiplying by $E_i$ shows $[K_0,E_i]=M(E_i)$. Subtract this derivation. The remaining map N kills the diagonal projections. Polarising with each $E_i$ confines $N(E_{ij})$ for $i\ne j$ to the span of $E_{ij},E_{ji}$. The square of $E_{ij}$ is zero, which kills the reverse coefficient. Write $N(E_{ij})=c_{ij}E_{ij}$. The symmetrised product of $E_{ij},E_{ji}$ gives $c_{ij}=-c_{ji}$, so the coefficients are imaginary by adjoint preservation. Three distinct indices give $c_{ik}=c_{ij}+c_{jk}$. Hence $c_{ij}=c_{i1}-c_{j1}$ with $c_{11}=0$, also in dimensions one and two. Add the imaginary diagonal with entries $c_{i1}$ to $K_0$ to obtain K.
 
 5. **Remainder and converse.** $H_0 Z_s=P F_s-s Z_s$ where P in this formula includes the finite space into the full space. Consequently $Z_s^\dagger[K,H_0] Z_s=[K,F_s]$. Step 3 now gives the stated condition. Conversely the full residual is $[K,H(V)]+Y$, whose compression to any negative eigenspace vanishes by the eigenvalue equation and that condition. This proves both directions.
 
@@ -66,7 +66,7 @@ $$
  \sqrt{p_i p_j},\qquad
  p_i=-ds_i/dv_i,\qquad G_{ii}=1.
 $$
-Indeed $p_i=1/F'_{s_i}$ by the pole equation and the cross norm is the divided difference of F. For repeated levels take the continuous limit. No arbitrary relative phase changes the following test.
+The overlap identity is known, see [Eq. (3.13)](https://arxiv.org/pdf/1705.02796). Indeed $p_i=1/F'_{s_i}$ by the pole equation and the cross norm is the divided difference of F. For repeated levels take the continuous limit. No arbitrary relative phase changes the following test.
 
 For a fixed Hermitian J of norm at most M and absolute residual tolerance e, the exact finite feasibility criterion is, for all real weights t,
 $$

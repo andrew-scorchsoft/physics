@@ -58,7 +58,7 @@ $$
 $$
 This follows by inserting $T^2/(T+B)^2$ in the exact wavefunction. High momenta shift the critical surface. The low-energy expansion of the **bare insertion** cannot simply be evaluated at the dimer momentum. The dependence of lattice matching on dispersion is known. See [Werner and Castin, III B and VII, (119–124)](https://arxiv.org/pdf/1204.3204) and [Valiente and Zinner, (40–42)](https://arxiv.org/pdf/1506.05458). We evaluate the loop directly.
 
-Test one compensating term in this control, $-\eta h^2 P_m/D_0^2$, fixed once at the chosen U. It cancels the threshold motion, explicitly by hand. Replace the square bracket by that bracket minus $(1-U I)^2/D_0^2$. Therefore
+Test one compensating term in this control, $-\eta h^2 P_m/D_0^2$, fixed once at the chosen U. It cancels the first derivative of the threshold, explicitly by hand. Higher derivatives remain free. Replace the square bracket by that bracket minus $(1-U I)^2/D_0^2$. Therefore
 $$
  d_{4,\rm sub}=
  \begin{cases}
