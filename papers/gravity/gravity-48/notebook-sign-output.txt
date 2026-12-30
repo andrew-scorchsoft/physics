@@ -1,0 +1,11 @@
+s=7.3 t=-1.9 as coded: {'rank': 197, 'asymmetry': np.float64(2.0), 'missed': 27, 'of': 32}
+s=7.3 t=-1.9 corrected: {'rank': 97, 'asymmetry': np.float64(9.869763691873983e-16), 'missed': 0, 'of': 32}
+s=23 t=-5 as coded: {'rank': 197, 'asymmetry': np.float64(2.0), 'missed': 27, 'of': 32}
+s=23 t=-5 corrected: {'rank': 97, 'asymmetry': np.float64(4.0029660424867215e-16), 'missed': 0, 'of': 32}
+corrected sign of p4 : allowed directions (g11,g12,g13,g22,g23,g33,a22)
+ [[1. 0. 0. 0. 0. 0. 0.]
+ [0. 1. 1. 2. 2. 2. 0.]
+ [0. 0. 0. 0. 0. 0. 1.]]
+as coded : allowed directions (g11,g12,g13,g22,g23,g33,a22)
+ [[ 1.  0.  0.  0.  0.  0.  0.]
+ [ 0.  1.  1.  2.  2.  2. -2.]]

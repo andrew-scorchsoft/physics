@@ -1,0 +1,203 @@
+\input{style}
+\begin{document}
+\raggedbottom\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}QUANTUM GRAVITY\hfill GRAVITY 48\quad / \quad RESEARCH DRAFT}
+\vspace{5mm}
+
+{\sffamily\bfseries\fontsize{25}{30}\selectfont\color{ink}Does a massless graviton\\rescue a massive one?\par}
+\vspace{3mm}
+{\sffamily\Large\color{teal}Sum rules for ghost-free bimetric gravity in flat space\par}
+\vspace{4mm}
+{\large Andrew Ward\par}
+{\small Version 1, 30 December 2026\enspace $\cdot$\enspace AI-assisted research, not reviewed by a specialist\par}
+\vspace{3mm}
+{\color{teal}\hrule height 1pt}
+\subsection*{Abstract}
+Dispersion relations say that massive gravity on its own fails at energies near 30 graviton masses. Most model builders use a relative of it, the Hassan--Rosen bimetric theory, which has a massless graviton too. The massless graviton adds a large positive term to the sum rules, so it might have saved the massive one. We find that it doesn't. New states must appear below about \textbf{71 graviton masses}, for every choice of potential and every ratio of the two Planck masses. If momentum transfers up to half the cutoff squared are allowed, it's about 30. (\lab{NUMERICAL.}) The assumptions are: flat space; tree level; the standard two-derivative action on proportional backgrounds; no other light states; a physical infrared cutoff $L$ with $\ln(mL)\le140$, without which there's no useful bound; amplitudes that need at most two subtractions; and analyticity in $s$ at fixed $t$ down to about $t=-400m^2$, which is \textbf{unproven} and disputed. At leading order we give a short written proof that covers every coupling and mass ratio, and shows that the massless pole only delays the failure. The numerical version keeps exact crossing for particles with spin, and we publish its coefficients so that others can test it. Along the way we give a counterexample to a published claim that such amplitudes always grow faster than $s^2$, and trace it to what looks like a sign slip in that paper's notebook.
+
+\take{\textbf{Status.} AI agents (Claude) found the results, wrote the code and checked it. One found the exclusion. A second rebuilt it with separate code and found two of the three numerical functionals in Section~\ref{finite}. A third, who wrote this paper, redid the proof, tested those functionals with exact crossing and found the rest. Section~\ref{checked} says which parts only one agent has seen. No specialist has reviewed any of it.}
+
+\section{The question}
+Ghost-free massive gravity~\cite{drgt} has one graviton, with mass $m$. Bellazzini, Isabella, Ricossa and Riva~\cite{notpos} put its amplitudes into dispersion relations and found a cutoff $M\le30m\,(0.1/(-t/M^2))^{1/2}$, where $t$ is the largest momentum transfer used. The bimetric theory~\cite{hr} adds a massless graviton. People use it for dark energy and for heavy spin-2 dark matter~\cite{dm}.
+
+The massless graviton changes the problem, because its exchange blows up at $t=0$. Bonifacio, Hinterbichler, Joyce and Rosen~\cite{bhjr} constrained the bimetric theory by forbidding time advances. That leaves one line of couplings, where the two metrics can be swapped. They didn't use dispersion relations: with a massless particle these ``become muddled'', so ``it is difficult to extract any clean constraints''. The authors of the full set of bimetric amplitudes~\cite{hfh} say they could be used for positivity bounds, ``although the massless t-channel pole requires particular care''. Smearing the sum rules in $t$, as in~\cite{sharp}, is that care. We do it here.
+
+\section{The theory and its sum rules}\label{rules}
+The action is
+\[
+S=\frac{M_g^2}2\!\int\!\!\sqrt{-g}\,R(g)+\frac{M_f^2}2\!\int\!\!\sqrt{-f}\,R(f)-m^2M_*^2\!\int\!\!\sqrt{-g}\,\sum_{n=0}^4\beta_ne_n\!\big(\sqrt{g^{-1}f}\big),\qquad \frac1{M_*^2}=\frac1{M_g^2}+\frac1{M_f^2}.
+\]
+On a proportional background we rescale $f$ so that both metrics are $\eta$. Flat space fixes $\beta_0$ and $\beta_4$, and calling the physical mass $m$ fixes $\beta_1+2\beta_2+\beta_3=1$. Two couplings and one ratio are left:
+\[
+\bm=\beta_1-\beta_3,\qquad \bp=\beta_1+\beta_3,\qquad y=\frac{M_f^2-M_g^2}{M_f^2+M_g^2}\in[-1,1].
+\]
+Massive gravity is $y=1$, and in its usual language $c_3=(1-\bm/3)/4$. We set $m=1$ and measure amplitudes in units of $1/M_*^2$. Massless exchange then has strength
+\[
+Q=\frac{M_*^2}{M_g^2+M_f^2}=\frac{1-y^2}4\le\frac14 .
+\]
+So the massive graviton couples at least four times as strongly as gravity, in $1/M^2$. \emph{There's no regime where it's weaker.}
+
+\paragraph{Low-energy side.} We built the tree amplitudes for massive gravitons from the action, for all helicities. For the elastic process with helicities $h=(a,b)\to(a,b)$ let $a_N(t)$ be the coefficient of $s^N$ at fixed $t$: the integral of $\cM/(s-2+t/2)^{N+1}$ round a large circle. Then
+\begin{equation}\label{a2}
+a_2(t)=\frac{P_h}{1-t}+\frac Q{-t}+c_h+g_h\,t .
+\end{equation}
+\begin{center}\small
+\begin{tabular}{@{}llll@{}}\toprule
+$h$ & $P_h$ & $c_h$ & $g_h$\\\midrule
+$00$ & $(y+\bm)^2/4$ & $\frac7{18}-\frac5{18}\bm^2-\frac19\bp$ & $(3+3\bm^2+2y\bm-8\bp)/72$\\
+$10$ & $(y+\bm)(2y+\bm)/8$ & $\frac13-\frac1{16}\bm^2-\frac1{24}y\bm-\frac1{12}\bp$ & $(4+\bm^2-4\bp)/96$\\
+$11$ & $(2y+\bm)^2/16$ & $\frac14-\frac1{12}\bm^2-\frac1{16}\bp$ & $\bm^2/64$\\
+$20$,\enspace $21$,\enspace $22$ & $\frac{y(y+\bm)}2$,\enspace $\frac{y(2y+\bm)}4$,\enspace $y^2$ & $(1-y\bm)/6$,\enspace 0,\enspace 0 & 0\\\bottomrule
+\end{tabular}
+\end{center}
+There's one more: $a_3=-\bm^2/96$ for $11\to11$, with no pole at all. Nothing grows faster than $s^3$, and at $\bm=0$ nothing grows faster than $s^2$. These were fitted to the amplitudes and turned into fractions, so they're exact in form but not derived by hand. \lab{NUMERICAL}: \texttt{check.py} tests them to $10^{-8}$ at random couplings.
+
+\paragraph{High-energy side.} Suppose $\cM/s^2\to0$ at large $s$ after averaging over $t$, and that at fixed $t=-q^2$ the only cuts start at $s_0$ and $u_0=s_0$, the energy squared of the first new states. Then $a_N$ equals an integral over those cuts. For $s_0\gg q^2$ each partial wave $J$ turns into a Bessel function of the impact parameter $b=2J/\sqrt s$, the change of helicity under crossing drops out, and for every $h$
+\begin{equation}\label{bessel}
+a_2(-q^2)=\int\!\D\mu_h(b)\,J_0(bq),\qquad \D\mu_h\ge0 .
+\end{equation}
+\emph{The clash is already visible.} An average of $J_0$ can't grow with $q$, so every $g_h$ must be nearly zero. That needs $\bm=0$, then $\bp=\frac38$ from $00$ and $\bp=1$ from $10$. The question is whether the pole $Q/q^2$ can hide this.
+
+\paragraph{The infrared.} In four dimensions massless exchange comes from impact parameters of every size, and the averaged pole diverges logarithmically~\cite{sharp}. We cut it off at $b<L$, using $\int_0^Lb\,\D b\,\ln(L/b)\,J_0(bq)=(1-J_0(qL))/q^2$. The log is about 76 for $m=1$~eV and $L$ the Hubble length, 103 for 1~TeV, and at most 139 for any mass below the reduced Planck mass. As $L\to\infty$ the bound disappears.
+
+\section{A proof at leading order}\label{cert}
+Let $T$ be the largest $\abs t$ used, $u=q/\sqrt T$ and $z=b\sqrt T/2$. Take
+\begin{align*}
+A(u)&=\tfrac2\pi\big[\arccos u-u\sqrt{1-u^2}\,\big], & \int_0^1\!u\,A(u)\,J_0(2zu)\,\D u&=\frac12\left(\frac{J_1(z)}z\right)^{\!2},\\
+B(u)&=\tfrac2\pi\big[\arccos u-u\sqrt{1-u^2}\,(3-2u^2)\big], & \int_0^1\!u\,B(u)\,J_0(2zu)\,\D u&=\left(\frac{J_2(z)}z\right)^{\!2}.
+\end{align*}
+\emph{Why these are squares.} $\pi A$ is the overlap of two unit discs a distance $2u$ apart, so its two-dimensional Fourier transform is that of one disc, $2\pi J_1(k)/k$, squared. $\frac\pi2B$ is the same overlap for the vector field $\vec k$ on a disc: it's $\int\vec k\cdot(\vec k+\vec d\,)\,\D^2k$ over the common area, with $\abs{\vec d}=2u$. In polar form about the middle of the lens that integral is $\arccos u-u\sqrt{1-u^2}(3-2u^2)$. The transform of the field has length $2\pi J_2(k)/k$. Doing the angular integral, with $\D^2d=4u\,\D u\,\D\theta$, gives the factors shown.
+
+Averaging~\eqref{bessel} with either weight therefore gives a number $\ge0$. For the left side we need a few moments. Expanding the squares, $\frac12(J_1/z)^2=\frac18-\frac{z^2}{32}+\dots$ and $(J_2/z)^2=\frac{z^2}{64}+\dots$, against $J_0(2zu)=1-z^2u^2+\dots$, gives the first two columns:
+\begin{center}\small
+\begin{tabular}{@{}lllll@{}}\toprule
+weight $\phi$ & $m_1=\int u\phi$ & $m_3=\int u^3\phi$ & $\int(\phi-1)\,\D u/u$ & $k$\\\midrule
+$A$ & $\frac18$ & $\frac1{32}$ & $-\frac12-\ln2$ & $\frac12$\\
+$B$ & $0$ & $-\frac1{64}$ & $-\frac54-\ln2$ & $\frac54$\\\bottomrule
+\end{tabular}
+\end{center}
+Write $\ell=\ln(L\sqrt T)+\gamma-2\ln2$ and $p_\phi=T\int_0^1u\phi\,\D u/(1+Tu^2)$. Since $\int_0^1\phi\,[1-J_0(uL\sqrt T)]\,\D u/u=\ell-k$, up to terms that vanish as $L\to\infty$, the average of~\eqref{a2} over $q\,\D q$ is
+\begin{equation}\label{Sh}
+S_h[\phi]=P_h\,p_\phi+Q\,(\ell-k)+c_hm_1T-g_hm_3T^2\ \ge0 .
+\end{equation}
+The zero in the table removes $c_{00}$, and the minus sign turns the growth of $00$ round. Now add $S=S_{10}[A]+w\,S_{00}[B]+v\,S_{11}[A]$ with $w,v\ge0$. The coupling $\bp$ appears only through $-\frac T{96}-\frac{vT}{128}+\frac{T^2}{768}-\frac{wT^2}{576}$. It cancels if $w=\frac34-(6+\frac92v)/T$, and $w\ge0$ for $T\ge8+6v$.
+
+\paragraph{Result 1: the line $\beta_1=\beta_3$.} Put $\bm=0$ and $v=0$. Every $\bp$ and every mass ratio must satisfy
+\begin{equation}\label{line}
+S=-\frac{5T^2}{6144}+\frac{29T}{768}+Q\Big[\Big(\frac74-\frac6T\Big)\ell-\frac12-\frac54\Big(\frac34-\frac6T\Big)\Big]+\frac{y^2}4\Big[p_A+\Big(\frac34-\frac6T\Big)p_B\Big]\ge0 .
+\end{equation}
+
+\paragraph{Result 2: every coupling.} Take $v=\half$. The $T^2$ part becomes $-(5-2y\bm+\half\bm^2)\,T^2/6144$, which is negative for every $\bm$ because $\abs y\le1$. The rest of $S$ is also quadratic in $\bm$ and $y$, so its largest value can be found exactly.
+
+\smallskip
+If $S<0$ at some $T$, the theory can't satisfy the sum rules out to $\abs t=T$. Both results are \lab{PROVED}, given~\eqref{a2}, \eqref{bessel} and the cutoff. Failure occurs once $\abs t/m^2$ reaches:
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}\toprule
+ & massive gravity & $M_f^2=99M_g^2$, log 75 & log 75 & log 140\\\midrule
+Result 1 & 54 & 74 & 225 ($y=0$) & 298 ($y=0$)\\
+Result 2 & 84 & 104 & 262 (all $y$) & 344 (all $y$)\\\bottomrule
+\end{tabular}
+\end{center}
+\take{\textbf{Why the pole only delays failure.} The massless graviton adds $Q$ times a logarithm. The bad terms grow like $t^2$. So the pole pushes the failure out to $\abs t\approx m^2\sqrt{2150\,Q\ln(mL)}$ on the line $\beta_1=\beta_3$, and no further. No choice of Planck masses avoids it, because $Q\le\frac14$.}
+
+\section{Finite energies, with crossing kept exactly}\label{finite}
+Equation~\eqref{bessel} holds only for $s_0\gg\abs t$. At finite $s_0$ three things change, and we keep them all.
+\begin{itemize}
+\item \textbf{Kernels and partial waves.} The kernel is $(s-2-q^2/2)^{-N-1}$, and $J_0$ becomes the Wigner function $d^J_{\lambda\mu}(\theta)$ with $\cos\theta=1-2q^2/(s-4)$.
+\item \textbf{Crossing with spin.} Exchanging $s$ and $u$ rotates every helicity. Earlier versions of this work kept the first order in the angle and dropped the second. We use the exact rule~\cite{uvme}. For elastic $h=(a,b)$, with $\sigma$ the energy squared in the $u$ channel,
+\begin{equation}\label{cross}
+\cM_{ab\to ab}(s,t)=\sum_{h_1,h_2}V_{h_1}(\chi)\,V_{h_2}(-\chi)\,\cM_{h_1\to h_2}(\sigma,t),\qquad \sin\chi=\frac{2q}{\sqrt{(\sigma-q^2)(\sigma-4)}},
+\end{equation}
+where $V_{(a',b')}(\chi)=d^2_{a'a}(\chi)\,d^2_{b',-b}(\chi)$. We fixed the signs by testing it on the bimetric amplitudes themselves. It holds to $10^{-8}$ or better for eight elastic helicities.
+\item \textbf{Unitarity.} The same positive $25\times25$ matrix $R^J(s)$, in pairs of helicities, controls both cuts. So a functional gives $\sum_{s,J}\operatorname{tr}[R\,X]$, and it's a valid test if the matrix $X(s,J)$ is positive for every $s\ge s_0$ and $J$. At one $s$ and $J$, from the $a_2$ rules,
+\begin{equation*}
+X_{h_1h_2}=\int_0^1\!\!u\,\D u\sum_h\frac{\phi_h(u)}{(s-2-q^2/2)^3}\Big[\delta_{h_1h}\delta_{h_2h}\,d^J_{\lambda\lambda}(\theta)+V^h_{h_1}(\chi)V^h_{h_2}(-\chi)\,d^J_{\lambda_1\lambda_2}(\theta)\Big]\ge0 ,
+\end{equation*}
+averaged over the parity and exchange images of each $h$. Here $\lambda=a-b$, and similarly for $h_1$ and $h_2$. The $a_3$ rule adds a similar term, with a minus sign for the second piece.
+\end{itemize}
+Each $\phi_h$ is $(1-u)^2$ times a polynomial of degree ten, for the six rules of Section~\ref{rules} and the $a_3$ rule. Linear programming picks the coefficients. They're in \texttt{functionals.json}. For a fixed functional the low-energy side is again exactly quadratic in $\bm$ and $y$, with $\bp$ cancelled. So \emph{one functional tests every coupling and every mass ratio at once.} It also covers every smaller log, because $\sum_h\phi_h(0)>0$.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}\toprule
+ & I & II & III\\\midrule
+Largest $\abs t/m^2$ & 400 & 350 & 450\\
+First new states at $s_0/m^2$ & 16{,}000 & 5{,}000 & 900\\
+\textbf{As an energy, $\sqrt{s_0}/m$} & \textbf{126} & \textbf{71} & \textbf{30}\\
+$\abs t/s_0$ & 0.025 & 0.07 & 0.5\\
+Largest low-energy value, all couplings, log 140 & $-0.120$ & $-0.053$ & $-0.050$\\
+Least eigenvalue of $X$ on the fine grid, scaled & $+0.0015$ & $+0.0015$ & $+0.0039$\\
+Change in the $00$ growth needed to escape & 34\% & 17\% & 18\%\\\bottomrule
+\end{tabular}
+\end{center}
+In all three the low-energy side is negative and the high-energy side is positive. That's the contradiction, so \emph{new states must appear below $\sqrt{s_0}$}. \lab{NUMERICAL}: positivity was tested on 27 values of $s$ up to $61s_0$, on every $J$ or a dense set of them up to $b\sqrt T=150$, out to $b\sqrt T=500$ at four values of $s$, and in the limit $s\to\infty$ out to 1500. There's no proof between grid points. The eigenvalues are multiplied by $(1+b\sqrt T)^3(s/s_0)^3$ to remove the natural fall-off. The last row is the change in $g_{00}$, as a share of its size at $\bm=0$, $\bp=1$, that would bring the worst case to zero.
+
+\textbf{A control.} We put one heavy spin-2 particle in by hand, exchanged in all three channels, and found its share of $a_2$ by contour integrals. It matches the kernels, Wigner functions and crossing rule above to $10^{-11}$ for seven elastic helicities, and its matrix $R$ is positive.
+
+At the same $\abs t/s_0$ as column II, the massive-gravity formula of~\cite{notpos} gives 36. So the massless graviton about doubles the energy at which the theory fails. It doesn't remove the failure.
+
+\section{A counterexample to ``always faster than \texorpdfstring{$s^2$}{s squared}''}\label{kpq}
+Kundu, Palti and Quirant~\cite{kpq} study one massive spin-2 particle coupled to gravity and say: ``We prove that the scattering amplitude grows strictly faster than $s^2$ in any such theory.'' If so, bimetric gravity would already fail the growth condition we assume. But on the line $\beta_1=\beta_3$ it doesn't. We checked all 625 helicity amplitudes with one code, and ten of them with another.
+
+\textbf{It isn't a difference of scope.} They work at tree level in four dimensions, with a massless graviton, lower spins, any finite number of derivatives and minimal coupling $2g_1=g_2=2g_3\ne0$. So does this example.
+
+\textbf{A direct counterexample.} We took minimal coupling, set every other cubic coupling to zero, and added contact terms with at most two derivatives. A least-squares fit finds real coefficients for which every growth coefficient beyond $s^2$ falls from about 1 to $10^{-14}$. Their ``maximally natural scenario'' says there's no such solution.
+
+\textbf{Where it seems to go wrong.} We read their ancillary notebook. It symmetrises the contact terms with substitution rules that hold when all four momenta are incoming. It then evaluates $\epsilon_i\cdot p_4$ with the outgoing momentum, and we find no compensating minus sign. In our port of those steps, the list of tensor structures has rank 197 as coded, isn't symmetric under exchanging the particles, and misses 27 of the 32 true structures with up to two derivatives that we generate. With the sign corrected the rank is 97, which is the number the paper gives, and it misses none. As coded, the port also returns the solution that the notebook prints and rejects for having imaginary couplings. With the sign corrected, minimal coupling is allowed with real ones.
+
+\textbf{How far this goes.} We didn't rerun their Mathematica or redo their general case, one agent did this check, and we haven't contacted them. Their physical conclusion, that such a particle can't stand alone, may well be right. Our bounds point the same way by another route. It's the proof that needs redoing. Chowdhury and others~\cite{chow} found that massive gravity alone has acceptable growth at $c_3=\frac14$, and we agree.
+
+\section{What could be wrong, and the ways out}\label{limits}
+\begin{itemize}
+\item \textbf{Analyticity at fixed $t$.} This is the main weakness. We use $\abs t$ of hundreds of $m^2$. De Rham~\cite{mg15} argues that the related step in~\cite{notpos} is ``rigorously justified'' only for $-4m^2<t\le0$, because loops put a branch cut at $\abs t=4m^2$ and unitarity no longer fixes the discontinuity. The same objection applies to us, and we can't answer it. If it's right, the exclusion isn't established.
+\item \textbf{The infrared.} We need the averaged amplitude to grow more slowly than $s^2$ in four dimensions with a massless graviton. That's plausible, as~\cite{hz} argues for $D>4$, but unproven here. The infrared is handled only by a cutoff. A better treatment could weaken the bound.
+\item \textbf{Other light states.} Scalars, vectors or more gravitons near $m$ change~\eqref{a2}. Extra dimensions supply a whole tower, so they aren't touched.
+\item \textbf{Other contact terms.} We test one action, not every effective theory. Shifting the $s^2t$ growth of $00\to00$ by the last row of the table would avoid the bound.
+\item \textbf{Curved space.} We need $m\gg H$. This says nothing direct about dark-energy models with $m\sim H$.
+\item \textbf{Loops.} Tree level must hold up to $\sqrt{s_0}$, so the strong-coupling scale $(m^2M_*)^{1/3}$ must lie above it. If it doesn't, the theory fails there anyway. Ordinary matter enters only through loops, or through exchanges we've neglected.
+\end{itemize}
+
+\section{Who should care}
+\textbf{People who build models with a heavy massive graviton in nearly flat space.} In~\cite{dm} bimetric theory explains dark matter, with a mass ``in the 1 to 100 TeV range''. If our assumptions hold, a 1~TeV graviton needs company below about 70~TeV, whatever its coupling to ordinary matter. Such models also have very unequal Planck masses, which puts them near massive gravity, where the failure comes soonest. \textbf{People who work on consistency bounds} can test the functionals, or reuse the crossing code for other massive particles with spin.
+
+\section{Whose work this builds on}
+The idea of excluding a graviton mass with sum rules at finite $t$ is from~\cite{notpos}, and smearing in $t$ to tame the graviton pole is from~\cite{sharp}. The restriction to $\beta_1=\beta_3$ was known from time delays~\cite{bhjr}, after similar results for massive gravity alone~\cite{chr,hjr}. The conjecture that a lone massive spin-2 particle can't be consistent with gravity is in~\cite{klp,kpq}. The amplitudes are in~\cite{hfh}. We rebuilt them and compared part of the results. For dispersion relations applied to the bimetric theory with the massless pole kept, for the proof in Section~\ref{cert} and for the counterexample, \textbf{we found no earlier example}. One agent searched on 30~December 2026: the papers that INSPIRE lists as citing nine close ones, 25 arXiv queries, Zenodo, GitHub and the web, mostly by title and abstract. The \repo{explorations/go-for-gold/massive/PRIOR-WORK.md}{record} is public.
+
+\section{How it was checked}\label{checked}
+All the agents are instances of the same AI, so they may share blind spots.
+\begin{itemize}
+\item \textbf{Two agents, separate codes:} the amplitudes, the sum rules and, at ten helicities, the growth at $\beta_1=\beta_3$. The \repo{explorations/go-for-gold/massive/REFEREE-BIMETRIC.md}{second agent} was told to break the \repo{explorations/go-for-gold/massive/BIMETRIC.md}{first one's} exclusion and couldn't.
+\item \textbf{Result 1:} found by the second agent at $y=0$. The third redid it line by line and added the general form~\eqref{line}.
+\item \textbf{Functionals I and II:} found by the second agent, with a first-order treatment of crossing. The third tested them with its own code and exact crossing, on a finer grid. Functional III was found by the third, with the second agent's program, and passed both tests.
+\item \textbf{Only the third agent:} Result 2, the exact crossing code and everything in Section~\ref{kpq}. No referee has read this paper.
+\item \texttt{check.py} recomputes the numbers here in about a minute. Two slower scripts, \texttt{functional.py} and \texttt{notebook\_sign.py}, run the fine grid and the couplings allowed in Section~\ref{kpq}. The outputs are saved with \repo{papers/gravity/gravity-48}{the paper}.
+\end{itemize}
+
+\section{What this leaves open}
+\begin{itemize}
+\item \textbf{Does the exclusion survive using only $-4m^2<t\le0$?} There the bad $t^2$ terms are small, so Section~\ref{cert} says nothing. The $a_3$ rule still limits $\bm$. Is there any rule that limits the line $\beta_1=\beta_3$?
+\item \textbf{What's the least that has to be added below $\sqrt{s_0}$?} Would one scalar do, or does it take an infinite tower of gravitons?
+\item \textbf{Which contact terms save the line $\beta_1=\beta_3$,} and do they bring back faster growth or a lower strong-coupling scale?
+\item \textbf{What replaces $\ln(mL)$?} In four dimensions a proper treatment of soft gravitons should remove $L$. Does the bound survive it?
+\item \textbf{Is there a version in de Sitter space with $m\sim H$?} That's the case cosmologists need.
+\item \textbf{What's the corrected form of the theorem in~\cite{kpq}?} Which theories of one massive spin-2 particle and gravity have growth no faster than $s^2$?
+\end{itemize}
+
+\begin{thebibliography}{99}\footnotesize\sloppy\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+\bibitem{notpos} B. Bellazzini, G. Isabella, S. Ricossa and F. Riva, ``Massive gravity is not positive'', Phys. Rev. D 109, 024051 (2024), \arx{2304.02550}.
+\bibitem{drgt} C. de Rham, G. Gabadadze and A. J. Tolley, ``Resummation of Massive Gravity'', Phys. Rev. Lett. 106, 231101 (2011), \arx{1011.1232}. Abstract only.
+\bibitem{hr} S. F. Hassan and R. A. Rosen, ``Bimetric Gravity from Ghost-free Massive Gravity'', JHEP 02 (2012) 126, \arx{1109.3515}. Abstract only.
+\bibitem{dm} E. Babichev et al., ``Heavy spin-2 Dark Matter'', JCAP 09 (2016) 016, \arx{1607.03497}. Abstract only.
+\bibitem{bhjr} J. Bonifacio, K. Hinterbichler, A. Joyce and R. A. Rosen, ``Massive and Massless Spin-2 Scattering and Asymptotic Superluminality'', JHEP 06 (2018) 075, \arx{1712.10020}.
+\bibitem{hfh} F. Herber, J. Flinckman and S. F. Hassan, ``Complete set of tree-level $2\to2$ scattering amplitudes of ghost-free bimetric theory'', JHEP 11 (2026) 239, \arx{2609.10760}.
+\bibitem{sharp} S. Caron-Huot, D. Maz\'a\v c, L. Rastelli and D. Simmons-Duffin, ``Sharp boundaries for the swampland'', JHEP 07 (2021) 110, \arx{2102.08951}, \S3.7.
+\bibitem{uvme} C. de Rham, S. Melville, A. J. Tolley and S.-Y. Zhou, ``UV complete me: Positivity Bounds for Particles with Spin'', JHEP 03 (2018) 011, \arx{1706.02712}.
+\bibitem{kpq} S. Kundu, E. Palti and J. Quirant, ``Regge growth of isolated massive spin-2 particles and the Swampland'', JHEP 05 (2024) 139, \arx{2311.00022}, with ancillary notebook.
+\bibitem{chow} S. D. Chowdhury, V. Kumar, S. Kundu and A. Rahaman, ``Regge constraints on local four-point scattering amplitudes of massive particles with spin'', JHEP 05 (2024) 123, \arx{2311.17015}.
+\bibitem{mg15} C. de Rham, ``Massive Gravity @ 15'' (2026), \arx{2607.15507}, \S6.
+\bibitem{hz} K. H\"aring and A. Zhiboedov, ``Gravitational Regge bounds'', SciPost Phys. 16, 034 (2024), \arx{2202.08280}.
+\bibitem{chr} X. O. Camanho, G. Lucena G\'omez and R. Rahman, ``Causality Constraints on Massive Gravity'', Phys. Rev. D 96, 084007 (2017), \arx{1610.02033}.
+\bibitem{hjr} K. Hinterbichler, A. Joyce and R. A. Rosen, ``Massive Spin-2 Scattering and Asymptotic Superluminality'', JHEP 03 (2018) 051, \arx{1708.05716}.
+\bibitem{klp} D. Klaewer, D. L\"ust and E. Palti, ``A Spin-2 Conjecture on the Swampland'', Fortsch. Phys. 67, 1800102 (2019), \arx{1811.07908}. Abstract only.
+\bibitem{repo} Notes, code and reports: \repo{explorations/go-for-gold/massive}{explorations/go-for-gold/massive} in github.com/andrew-scorchsoft/physics.
+\end{thebibliography}
+\end{document}
