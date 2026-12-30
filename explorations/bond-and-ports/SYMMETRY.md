@@ -30,7 +30,7 @@ $$
  (v+Ds)^2+(D^2-v^2)c^2=(D+vs)^2 .
 $$
 
-The right-hand square root is positive. The two energies in this channel are $(1-s)v$ and $2D+(1+s)v$. The gap is at least $2(D-1-\sqrt2)$. The ground spin has $\langle X\rangle=(v+Ds)/(D+vs)$ and $\langle Z\rangle=\sqrt{D^2-v^2}\,c/(D+vs)$. Thus $-H_f'(0)=DX$ for every preparation. For the odd angle functions used below $H_f''(0)=C(v) Z$. Its expectation $C(v)^2/D$ cancels the virtual term $2D^2(1-v^2/D^2)/(2D)$ exactly. The empty Hamiltonian alone has a shift combined with a spin rotation for $\theta=u$. The full spectrum changes in matter. Rotating everything together would fail.
+The right-hand square root is positive. The two energies in this channel are $(1-s)v$ and $2D+(1+s)v$. The gap within each fixed v channel is at least $2(D-1-\sqrt2)$. At $s=1$ the lower branches coincide, outside the small stationary fields below. The ground spin has $\langle X\rangle=(v+Ds)/(D+vs)$ and $\langle Z\rangle=\sqrt{D^2-v^2}\,c/(D+vs)$. Thus $-H_f'(0)=DX$ for every preparation. For the odd angle functions used below $H_f''(0)=C(v) Z$. Its expectation $C(v)^2/D$ cancels the virtual term $2D^2(1-v^2/D^2)/(2D)$ exactly. The empty Hamiltonian alone has a shift combined with a spin rotation for $\theta=u$. The full spectrum changes in matter. Rotating everything together would fail.
 
 Equivalently, eliminate the lower Z component at energy E, writing $a=D+v-C(v)c,\ d=D+v+C(v)c,\ b=-(v+Ds)$. The reduced Hamiltonian is $a+b^2/(E-d)$. At the lower root near zero displacement the retained probability is $[1+b^2/(E-d)^2]^{-1}$. This same factor multiplies the partial derivative of the reduced Hamiltonian to give the actual energy derivative. Ignoring the rotation of the flag would give the wrong charge.
 

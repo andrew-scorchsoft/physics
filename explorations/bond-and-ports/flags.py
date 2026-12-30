@@ -59,8 +59,8 @@ def field_test(side):
             if np.max(np.abs(A@u+force(u)))<1e-11: break
         residual=max(abs(A@u+force(u)))
         assert residual<1e-10
-        print('box, mode, u_mid, integrated source, residual',
-              side,kind,u[mid],-sum(force(u)),residual)
+        print('box, mode, u_mid, net source, raw source, residual',
+              side,kind,u[mid],-sum(force(u)), -sum(force(u))+(4*sum(u) if kind=="linear" else 0),residual)
 
 if __name__=='__main__':
     for case in cases:
