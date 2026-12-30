@@ -1,1 +1,4 @@
 bound m^2L^2 = - 4
+  identical as functions on the whole curve: True
+bound m^2L^2 = - 89/20
+  identical as functions on the whole curve: True

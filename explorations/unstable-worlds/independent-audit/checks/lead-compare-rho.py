@@ -17,7 +17,7 @@ for s,v in NUM.items():
     num,d=v; s=Fraction(s); print('bound m^2L^2 = -',s)
     n=fmpq_poly([q(c) for c in reversed(num)]) if isinstance(num,(list,tuple)) else None
     U=hom(n,31); V=hom(fmpq_poly([-48,1])**7*fmpq_poly([928,-16,1])**12,31)*q(d)
-    lam=-fmpq(s.numerator,s.denominator)      # stored keys are the bound itself, 4 and 4.45; val=fmpq_poly([0])
+    lam=-fmpq(s.numerator,s.denominator); val=fmpq_poly([0])   # stored keys are the bound itself, 4 and 4.45
     for c in reversed(co): val=val*lam+c             # den*prod(lam-x_i)
     # rho=prod(s+x/4)=4^-12 prod(x-lam)=4^-12 prod(lam-x) (12 factors, s=-lam/4)
     print('  identical as functions on the whole curve:', val*V==U*den*fmpq(4)**12)
