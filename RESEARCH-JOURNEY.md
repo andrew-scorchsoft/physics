@@ -140,6 +140,8 @@ The detailed `ai` and `ai_work` entries, signed commits and paper-specific revie
 
 **30 December 2026.** Andrew asked whether independent calculations would support five preliminary AI investigations. The [five reviews](explorations/five-track-audit/README.md) separated convergence from an unproved Ward identity, exposed a missing assumption in the curvature detector’s error bound and corrected a numerical estimate for a small stellar core. The full physical questions remain open.
 
+**30 December 2026.** Andrew asked for an independent challenge to the two-instanton follow-up. The [Codex review](explorations/five-track-audit/g49-finite-fi/README.md) obtained 3/2 for the implemented integral by two local calculations and isolated a fermion phase discrepancy. Applying it to the physical amplitude still depends on the source conventions.
+
 ## Keeping the story accurate
 
 Record only turning points: an original question or useful connection Andrew offered, a choice that changed the direction, a failed assumption that mattered, or a substantive cross-model challenge. Add the date, the question (quoted only if accurately recorded, otherwise labelled a paraphrase), why it changed the research, a public link to the resulting work, and what remains unknown. Link to existing `ORIGINS.md` notes for detail; do not duplicate them or append every prompt or result. Preserve uncertainty and correction history. Never include private conversation links, unrelated personal details, or infer a model's role from a branch name alone.
