@@ -1057,3 +1057,16 @@ by = "OpenAI Codex lead"
 tested_on = "2026-12-30"
 tested_by = "OpenAI Codex, separate tester working from the public rule"
 outcome = "Frozen at 1409e119. Both devices matched the binding and all clamped one-body tests. Charge differences were 0.03479754 and 0.03479795. Full diagonalisation, centred derivatives and separate positive-vector certificates passed. Synthetic only."
+
+[[prediction]]
+id = "P70"
+title = "Does one common virtual transition nearly count overlapping bonds after field relaxation?"
+expect = "Positive joined relative errors below 0.18, falling by a factor 2.5 to 5.5 on quadrupling the penalty. The matched four-link arrangements differ in charge by more than 1e-6."
+because = "Each isolated projector closes exactly. Overlapping conditional flag rotations leave a mixed energy cost."
+from = ["R705","R706"]
+where = "explorations/overlap/FREEZE.md, synthetic chains with pinned classical fields."
+fails_if = "Any frozen numerical, derivative, resource or composition check fails."
+rivals = "Imposed quadratic energy scaling gives no charge difference at matched energy."
+status = "ready"
+date = "2026-12-30"
+by = "OpenAI Codex lead"
