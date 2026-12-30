@@ -347,7 +347,7 @@ def sec9b():
     print('halving V_ub divides the least rate by %.1f (X alone) and %.1f (r=1); |V_ub|^2 and |V_ub/V_us|^4 would give 4 and 16' % tuple(strategy_A(F, k, 30)/strategy_A(F, k, 30, v2.conj()) for k in (0., 1.)))
 
 JOBS = [(sec1,), (sec2,), (sec3,), (sec4,), (sec5,), (sec5b, 0, 1), (sec5b, 0, 2), (sec5b, 1., 1), (sec5b, 1., 2), (sec6,), (sec7,), (sec8,)]
-RS = (0, 1, 4, 9, 16); JOBS += [(sec9a, h, True, r) for h in ('chiral', 'lattice') for r in RS] + [(sec9a, 'chiral', False, r) for r in (0, 1)] + [(sec9b,)]
+RS = (0, 1, 4, 9, 16); JOBS += [(sec9a, h, True, r) for h in ('chiral', 'lattice') for r in RS] + [(sec9a, 'chiral', False, r) for r in (0, 1)] + [(sec9b,)] + [(sec9a, h, True, r) for h in ('chiral', 'lattice') for r in (.25, .01)]
 def run(i):
     global rng
     rng = np.random.default_rng(47 + i); buf = io.StringIO(); np.set_printoptions(precision=3, suppress=True)

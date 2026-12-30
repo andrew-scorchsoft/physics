@@ -100,3 +100,7 @@ best point, lattice, r=1: share of nu K pi 0.47; n>nu K0 rate / total proton rat
 three-body widths times 0.3, r=1: longest total lifetime 7.5e+44 yr
 three-body widths times 3.0, r=1: longest total lifetime 2.5e+44 yr
 halving V_ub divides the least rate by 4.0 (X alone) and 14.5 (r=1); |V_ub|^2 and |V_ub/V_us|^4 would give 4 and 16
+chiral   vectors    M'/M=0.50    least rate A 2.572e-08 B 2.563e-08 -> longest total lifetime 1.1e+45 yr (7.0e+41 in the 1/alpha^2 form); at the exact two-body zero 1.2e+39 yr
+chiral   vectors    M'/M=0.10    least rate A 1.767e-08 B 1.755e-08 -> longest total lifetime 1.6e+45 yr (1.0e+42 in the 1/alpha^2 form); at the exact two-body zero 2.9e+36 yr
+lattice  vectors    M'/M=0.50    least rate A 1.673e-08 B 1.661e-08 -> longest total lifetime 1.7e+45 yr (1.1e+42 in the 1/alpha^2 form); at the exact two-body zero 2.0e+39 yr
+lattice  vectors    M'/M=0.10    least rate A 1.139e-08 B 1.132e-08 -> longest total lifetime 2.5e+45 yr (1.6e+42 in the 1/alpha^2 form); at the exact two-body zero 4.9e+36 yr
