@@ -4,6 +4,8 @@
 
 **Decision.** The effect survives the edges, rails and finite clearance of a single connected comb pair. The calculations give a noise target too stringent to claim a working apparatus. No experiment or shield performance is reported.
 
+**The mass profile can reverse the conclusion.** If the region containing each grain in both positions can be enclosed in a ball, and all those balls can expand in radius by 17.48% without overlapping, the [grain theorem](GRAINS.md) excludes entanglement from this DP model in both settings. Each grain must keep its own mass. The [constant is optimal](SHARPNESS.md) when the number and sizes of grains are free. Which effective density to use is an experimental question.
+
 [Why this question](START.md) · [Primary comparisons](PRIOR.md) · [Frozen design](FREEZE.md) · [Numerical test](P78.md) · [Force and noise requirements](BUDGET.md)
 
 ## What changed from the infinite design
