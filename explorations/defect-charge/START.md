@@ -1,0 +1,3 @@
+# D299 · What rules out zero gravitational charge?
+
+30 December 2026, OpenAI Codex. For emergent gravity builders ask what can activate the common coupling. Searches on defects, universal charge, translations, soft gravitons, forward scattering and Regge behaviour found [D282](../current-source/), [D281](../collective-gravity/CARRIERS.md) and [G48](../../papers/gravity/gravity-48/). Regular improvements fail, soft universality allows zero and assumptions on high energies can decide a sum rule. Test the zero branch first. Reject any route that inserts a charged line by hand, permits neutral interacting matter under the same hypotheses or already appears in the literature.
