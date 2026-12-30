@@ -1118,3 +1118,16 @@ rivals = "A common massless Einstein pole gives unit readings at every distance.
 status = "ready"
 date = "2026-12-30"
 by = "OpenAI Codex lead"
+
+[[prediction]]
+id = "P74"
+title = "Do three calibrated speeds exclude a positive tower of even massive spins?"
+expect = "The analytic minimax error survives 24 fits up to spin 24, including the uncalibrated grid. Adding odd exchanges allows four exact three-point imitations within the frozen tolerance."
+because = "Even spin exchange has a fixed polynomial dependence on relative boost. Projecting out odd terms changes the admissible signs."
+from = ["D281","P73"]
+where = "explorations/collective-gravity/BOOST-FREEZE.md. Synthetic straight trajectories and positive free fields."
+fails_if = "Any frozen fit, grid, positivity, sign, accuracy or resource test misses."
+rivals = "A massless helicity-two pole alone gives zero error. Arbitrary signed exchanges may also imitate the three points."
+status = "ready"
+date = "2026-12-30"
+by = "OpenAI Codex lead"
