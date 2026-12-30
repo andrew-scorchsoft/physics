@@ -1009,3 +1009,29 @@ by = "OpenAI Codex lead"
 tested_on = "2026-12-30"
 tested_by = "OpenAI Codex, separate tester who saw the public decision rule before coding"
 outcome = "Frozen at e2fb596a. Overlaps agreed within 4e-11. The lower bounds were 0.360386 and 0.360542. All individual targets were feasible and the fitted rival had zero error to tolerance. Synthetic only."
+
+[[prediction]]
+id = "P67"
+title = "Does an exact response survive splitting two binding terms across controllers?"
+expect = "One common flag and the commuting controls agree to 1e-8. Independent flags on conversion and contact miss by more than 1e-5 in maximum relative error."
+because = "The two spin rotations conditioned on noncommuting channel terms need not implement a common rotation."
+from = ["R698","D276"]
+where = "explorations/bond-and-ports/FREEZE.md, synthetic nine-setting split device."
+fails_if = "Any frozen binding, gap, derivative, error or empty control requirement fails."
+rivals = "Independent exact transfer on each term would give zero mismatch."
+status = "ready"
+date = "2026-12-30"
+by = "OpenAI Codex lead"
+
+[[prediction]]
+id = "P68"
+title = "Do interacting pairs still distinguish switched devices with long attached paths?"
+expect = "Both lengths give an absolute probability difference above 0.005 at five hopping times."
+because = "The accessible core has a collision contrast before extension. A long path changes the loading but should leave some contrast."
+from = ["D277"]
+where = "explorations/bond-and-ports/FREEZE.md, synthetic 24 and 124 vertex extensions."
+fails_if = "Either difference or any stated spanning, equality or control test misses."
+rivals = "Inference from single pulses alone predicts zero difference."
+status = "ready"
+date = "2026-12-30"
+by = "OpenAI Codex lead"
