@@ -50,7 +50,8 @@ The authors' example has L ≈ 37 µm and today's dark energy, so HL ≈ 2.5 × 
 ## What isn't shown
 
 - **The wall's kinetic energy.** Nobody has derived it for this M5-brane with the special boundary conditions that dark bubble gravity uses. Two things soften this. Part of the 8, a triplet under the wall's leftover U(2), can't mix with the massless graviton or with uniform bending of the wall. And it would take at least as many wrong-sign fields as there are trapped growing modes, 15 or more in the example if the inside is vacuum right to its centre.
-- **The vacuum behind the wall.** @@SEED@@
+- **The vacuum behind the wall.** The brane itself pushes on the unstable mode. A probe M5 on the two-sphere S₁ gives it a kick of order 1/N, where N is the number of flux units: about 1.1/N at p1 and 0.86/N at p2, in natural units, on at least one side of the wall ([T3-wall-source.md](T3-wall-source.md), NUMERICAL). Going inwards the disturbance grows. In the authors' example it becomes large about 36 AdS radii behind the wall, unless the conditions outside are tuned. So the inside isn't vacuum down to its centre, and nobody knows what is there. The argument above still works, because it needs only the first few AdS radii.
+- **Starting size.** Because of that kick, growth doesn't have to wait for quantum jitters, which we estimate are smaller, about N^(−3/2). How big the mode really is when a bubble forms is a CONJECTURE.
 - **Where it ends.** A growing mode in linear theory says nothing about the final state. It could settle somewhere harmless.
 - **Early times.** If HL is above the value in the table, this argument says nothing.
 - **A cut-off.** Dark bubble papers put a cut-off outside the wall. It would have to sit within a few L of the centre to save the parent, and then the bubble wouldn't fit inside.
@@ -71,4 +72,4 @@ What we add is a de Sitter wall with an explicit limit on HL, and the use on thi
 
 ## How it was checked
 
-The lead froze [a prediction](START.md) first. Two agents who weren't told it got the same threshold and rate. One evolved the scalar directly behind a moving mirror and matched the rates to about 1.5%. A fourth agent, told to break it, couldn't, but narrowed the wording. Nobody has checked the repaired "overlap grows" step except the agent who wrote it.
+The lead froze [a prediction](START.md) first. Two agents who weren't told it got the same threshold and rate. One evolved the scalar directly behind a moving mirror and matched the rates to about 1.5%. A fourth agent, told to break it, couldn't, but narrowed the wording. The brane's push was computed from one agent's formula by a second agent, with two independent codes for the mode. Nobody has checked the repaired "overlap grows" step except the agent who wrote it.
