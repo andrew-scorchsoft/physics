@@ -46,3 +46,5 @@ python tools/check.py
 ## What remains open
 
 [D200](../../DIRECTIONS.md#d200) asks whether a single measure can handle regular windows whose tips nobody recorded. [D201](../../DIRECTIONS.md#d201) asks how readers can certify the shared loss bound to better than a target curvature signal. Both are needed before attributing such a signal to geometry in this experiment.
+
+**30 December follow-up.** [What puts two particles in the same universe?](BEFORE-DISTANCE.md) Andrew asks whether the geometry assumed in the archive experiment could itself arise from physical relationships. [D277](../../DIRECTIONS.md#d277) proposes a first test with no supplied distances.

@@ -239,6 +239,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D274 · Can a source shift every binding energy correctly after the material has already dressed itself?](#d274) | Done | Take a local interacting material with two inequivalent low-energy excitations and a stable composite. Without prescribing a stress coupling, can a stationary defect induce a leading long-range vertex proportional to total rest energy for all three under an open set of symmetry-preserving changes of their binding interaction? Does the same vertex respond correctly to a slow current? |
 | Not yet | [D275 · How close can a finite arrival detector get to the watched clock limit?](#d275) | Idea | For D270 can an autonomous incoming signal and finite recorders approximate the public history frontier at a specified bandwidth, with no switching clock outside the budget? Require release before the next tick except for a priced tail of arrivals. |
 | Not yet | [D276 · Can a finite physical controller make a tunable bond count without destabilising its source?](#d276) | Idea | Replace a prescribed molecular detuning by a local dynamical control. Can virtual control excitations force the matched derivative on an open family of both conversion and contact terms at finite response, while keeping the same soft mode stable and the actual source strength per cell bounded? |
+| Not yet | [D277 · Can two networks agree on every single pulse but disagree when two pulses meet?](#d277) | Idea | On connected networks with two named access points, the same hopping strength and the same local repulsion, can every one-particle mode be visible and every complex one-particle response agree, yet the probability of receiving a pair at the far end differ by a fixed amount as the networks grow? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -3520,6 +3521,21 @@ Replace a prescribed molecular detuning by a local dynamical control. Can virtua
 - **What we saw:** The local flag in D274 can approximately count a real bond. Its source grows with the penalty. Eliminating physical actuators also need not leave a fixed insertion on the pair.
 - **Closest published work:** D259 separates the pole from its charge. D273 compares bare and dressed dials. D274 fixes the necessary slope for affine controls. External resonances and Ward identities concern specified couplings. Searched: 30 December 2026. Paired actuator, quantum dial and susceptibility searches, D274 THRESHOLD-PRIOR, FIELDS-PRIOR, and follow-up on dynamical detuning, Feshbach feedback and dilaton protection. No matching solution identified. This is our question.
 - **Working notes:** [explorations/bond/DRESSING.md](explorations/bond/DRESSING.md)
+
+<a id="d277"></a>
+### D277 · Can two networks agree on every single pulse but disagree when two pulses meet?
+
+**Not scored yet · Idea**
+
+On connected networks with two named access points, the same hopping strength and the same local repulsion, can every one-particle mode be visible and every complex one-particle response agree, yet the probability of receiving a pair at the far end differ by a fixed amount as the networks grow?
+
+- **Why it matters:** An observer trying to infer distance from propagation would learn whether complete calibration with one excitation predicts the response to interacting probes. A difference would expose missing physical information even without a hidden sector.
+- **First step:** Look for two finite simple graphs with matching port matrix elements of all adjacency powers and full span from the ports. Compare transfer of two bosons from one port to the other with a shared on-site interaction. Bound the observation time and the error before asking for a family.
+- **What would kill it:** A port-preserving relabelling, an invisible one-particle mode, a changed interaction or an unbounded wait invalidates a candidate. A reconstruction theorem covering this access model would settle the inference.
+- **Grows from:** [D08](DIRECTIONS.md#d08), [D197](DIRECTIONS.md#d197), [D229](DIRECTIONS.md#d229), [R495](RESULTS.md#r495), [R545](RESULTS.md#r545), [R568](RESULTS.md#r568)
+- **What we saw:** Andrew asked what could give two particles a meaningful separation before assuming geometry. R545 and R568 leave ambiguities in the wiring and in a second source. Here both tests use the same ports and the same species.
+- **Closest published work:** Blåsten et al. 2101.10026 reconstruct graphs under boundary hypotheses. Gamble et al. 1002.3003 compare two-particle walks. Saxena et al. 2310.14191 use boundary scattering to recover Bose-Hubbard parameters under an infection condition. Searched: 30 December 2026. Paired repository searches and a preliminary literature check on inverse graph problems, indistinguishable scattering, restricted access and interacting walks. No answer identified for this combined test. Check priority before investigation.
+- **Working notes:** [explorations/shared-geometry/BEFORE-DISTANCE.md](explorations/shared-geometry/BEFORE-DISTANCE.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

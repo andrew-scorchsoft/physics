@@ -5713,6 +5713,7 @@ None of this says whether a result matters, or whether specialists already know 
 **Equal verification cost determines spatial growth, or identical vacuum and one calibrated conserved stress mode determine gravitational response.**
 
 - **Why:** Four-port graphs tie while growing linearly, quadratically or exponentially over growing windows. Two conserved metric responses agree on the calibration but differ by a quarter on a second mode. Each counterexample concerns the stated evidence and model.
+- **Used in:** [D277](DIRECTIONS.md#d277)
 - **Source:** [notes](explorations/histories-select-geometry/SELECTION.md)
 
 <a id="r496"></a>
@@ -6129,6 +6130,7 @@ None of this says whether a result matters, or whether specialists already know 
 **Two swappable propagation probes, matching final seed responses and complete report laws always identify whether microscopic wiring changed.**
 
 - **Why:** Two four-regular blocks differ in triangle count. Their gateway distances and long-radius balls agree. A common gate hides the changed bonds from every public policy. A trusted one-hop bypass detects them.
+- **Used in:** [D277](DIRECTIONS.md#d277)
 - **Source:** [notes](explorations/joint-witness-cones/AUDIT.md)
 
 <a id="r546"></a>
@@ -6362,7 +6364,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** The source-controlled swaps are identical when B is unoccupied. Direct one-edge launch and upstream timing separate them.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** A response counterexample for a circuit with supplied clocks and controls. No gravitational interpretation of the delay.
-- **Used in:** [D237](DIRECTIONS.md#d237), [D241](DIRECTIONS.md#d241), [D242](DIRECTIONS.md#d242)
+- **Used in:** [D237](DIRECTIONS.md#d237), [D241](DIRECTIONS.md#d241), [D242](DIRECTIONS.md#d242), [D277](DIRECTIONS.md#d277)
 - **Source:** [notes](explorations/joint-network-limit/LEDGER.md)
 
 <a id="r569"></a>

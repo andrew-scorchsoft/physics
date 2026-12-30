@@ -252,6 +252,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D272 · Is the Hamiltonian of an equal-step lattice short-ranged once particles interact?](DIRECTIONS.md#d272) 🌱 Ours | Not linked to one yet |
 | [D275 · How close can a finite arrival detector get to the watched clock limit?](DIRECTIONS.md#d275) 🌱 Ours | Not linked to one yet |
 | [D276 · Can a finite physical controller make a tunable bond count without destabilising its source?](DIRECTIONS.md#d276) 🌱 Ours | Not linked to one yet |
+| [D277 · Can two networks agree on every single pulse but disagree when two pulses meet?](DIRECTIONS.md#d277) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

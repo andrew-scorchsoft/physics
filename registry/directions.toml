@@ -4361,3 +4361,17 @@ spark = "The local flag in D274 can approximately count a real bond. Its source 
 closest = "D259 separates the pole from its charge. D273 compares bare and dressed dials. D274 fixes the necessary slope for affine controls. External resonances and Ward identities concern specified couplings."
 searched = "30 December 2026. Paired actuator, quantum dial and susceptibility searches, D274 THRESHOLD-PRIOR, FIELDS-PRIOR, and follow-up on dynamical detuning, Feshbach feedback and dilaton protection. No matching solution identified. This is our question."
 notes = "explorations/bond/DRESSING.md"
+
+[[direction]]
+id = "D277"
+title = "Can two networks agree on every single pulse but disagree when two pulses meet?"
+status = "idea"
+question = "On connected networks with two named access points, the same hopping strength and the same local repulsion, can every one-particle mode be visible and every complex one-particle response agree, yet the probability of receiving a pair at the far end differ by a fixed amount as the networks grow?"
+why = "An observer trying to infer distance from propagation would learn whether complete calibration with one excitation predicts the response to interacting probes. A difference would expose missing physical information even without a hidden sector."
+first = "Look for two finite simple graphs with matching port matrix elements of all adjacency powers and full span from the ports. Compare transfer of two bosons from one port to the other with a shared on-site interaction. Bound the observation time and the error before asking for a family."
+kill = "A port-preserving relabelling, an invisible one-particle mode, a changed interaction or an unbounded wait invalidates a candidate. A reconstruction theorem covering this access model would settle the inference."
+from = ["D08","D197","D229","R495","R545","R568"]
+spark = "Andrew asked what could give two particles a meaningful separation before assuming geometry. R545 and R568 leave ambiguities in the wiring and in a second source. Here both tests use the same ports and the same species."
+closest = "Blåsten et al. 2101.10026 reconstruct graphs under boundary hypotheses. Gamble et al. 1002.3003 compare two-particle walks. Saxena et al. 2310.14191 use boundary scattering to recover Bose-Hubbard parameters under an infection condition."
+searched = "30 December 2026. Paired repository searches and a preliminary literature check on inverse graph problems, indistinguishable scattering, restricted access and interacting walks. No answer identified for this combined test. Check priority before investigation."
+notes = "explorations/shared-geometry/BEFORE-DISTANCE.md"
