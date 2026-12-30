@@ -1105,3 +1105,16 @@ by = "OpenAI Codex lead"
 tested_on = "2026-12-30"
 tested_by = "OpenAI Codex independent tester after public freeze, then lead replay"
 outcome = "Frozen at 8cb8f04c. All 672 block checks, 288 gaps and six probes passed. The second load removed 16, 64 and 256 invisible directions. A separate replay needed a force root to resolve a displacement accurately. Synthetic linearised inputs only."
+
+[[prediction]]
+id = "P73"
+title = "Can the impulse between two rays expose a force and bending match?"
+expect = "At matched distances all calibrated massive rivals give more than 4/3 on the third channel. A change of force calibration radius allows a value below 0.1. The frozen crossing and boundary tests also have to pass."
+because = "The five massive polarisations and the different radial and integrated force kernels constrain the three couplings jointly."
+from = ["D281","R641","R654"]
+where = "explorations/collective-gravity/FREEZE.md, synthetic leading exchange between conserved point sources."
+fails_if = "Any frozen equality, strict margin, crossing or resource check fails."
+rivals = "A common massless Einstein pole gives unit readings at every distance. Unmatched distances can hide a positive massive exchange."
+status = "ready"
+date = "2026-12-30"
+by = "OpenAI Codex lead"
