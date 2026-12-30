@@ -444,6 +444,8 @@ None of this says whether a result matters, or whether specialists already know 
 | [R415](#r415) | For n independent inputs of fixed visibility v strictly between zero and one under R413 endpoint calibration, the best gap tends to Φ(−b) when −ln e=nJ+b√(nV)+o(√n). J and V are the mean and variance of the log likelihood for a coin of plus probability (1+v)/2 against a fair coin. | ✅ Proved | 👥 Found twice | [F08](PAPERS.md#f08) |
 | [R416](#r416) | Matching the initial and final reduced witness states on all calibration words and on both hypotheses certifies that a record was continuously protected. | ❌ False |  | [notes](explorations/record-survival/SEALED-BLIND.md) |
 | [R417](#r417) | Size, rates, volume, energy and memory alone determine whether a finite observer can detect coherence in an arbitrarily large cat state. | ❌ False |  | [notes](explorations/record-survival/PHYSICAL.md) |
+| [R418](#r418) | For the R375 fields at unit density and amplitude at most 0.001, even all points accessible to two rigid poses per draw give equal-prior success below 50.47% at a million pairs and 64.49% at a billion. This allows any overlap and spatial rotation with midpoint time zero and midpoint radius at most 1.01 in the yz plane. | ✅ Proved | 👀 Read only | [notes](explorations/detector-threshold/REACH177.md) |
+| [R419](#r419) | For either R375 field with amplitude at most 0.001, the D167 mirror poses through overlap width 1.04 have exact joint law within 4.53 × 10⁻⁸ in total variation of their fresh product. Through width 0.50 the bound is 1.31 × 10⁻¹². | ✅ Proved | ✍️ Worked out again | [notes](explorations/detector-threshold/CAP177.md) |
 | [R427](#r427) | For sufficiently weak R404 pairs the coupled linearised Einstein–Vlasov group is bounded for all time in both quadrupole parities in the specified ADM gauge and supported energy space. For any fixed m ≥ 2 one can choose a pair covering degrees 2 through m together. | ✅ Proved | 👀 Read only | [notes](explorations/galactic-inference/quadrupole/FIELD.md) |
 | [R428](#r428) | For one fixed sufficiently weak R404 star with a nonzero one-signed optical change, in each sufficiently large angular degree and each parity the generated constrained quadratic energy divided by the squared kinetic norm is unbounded in both signs. | ✅ Proved | 👀 Read only | [notes](explorations/galactic-inference/quadrupole/LIMIT.md) |
 | [R429](#r429) | On the entire expanding de Sitter patch an order rule with a density and one reference unit, without time labels or a supplied vacuum, gives finite covariances with flat-slice symmetries converging in mean absolute error on fixed smooth compact pairs to the massless conformal Bunch–Davies state. | ✅ Proved | 👀 Read only | [notes](explorations/quiet-tests/CLOCK.md) |
@@ -4996,7 +4998,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** The two causal hulls overlap off-centre. A common insertion usually adds a two-edge chain to each reading. Controlling the direct counts, extra vertices and changes in the private regions gives a clipped covariance derivative above 10⁻⁵⁰⁰⁴ a along the profile interpolation. Separate reviews checked geometry and the signed estimate.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Known alternatives, amplitude and separation. The deterministic thresholds are existential. An explicit randomised test and the sample ceiling are impractical. No claim about general duration estimation, gravity or computational limits.
-- **Used in:** [D177](DIRECTIONS.md#d177)
+- **Used in:** [D177](DIRECTIONS.md#d177), [D183](DIRECTIONS.md#d183)
 - **Source:** [notes](explorations/detector-threshold/TWO167.md)
 
 <a id="r403"></a>
@@ -5080,6 +5082,28 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** Swap one accessible GHZ wire for a spectator with the same resource allocation. The entire accessible state then agrees with the mixture. With all ports, local X readout and one running parity bit give a pass gap of one half. Global state size alone supplies no such boundary.
 - **Source:** [notes](explorations/record-survival/PHYSICAL.md)
+
+<a id="r418"></a>
+### R418 · ✅ Proved
+
+**For the R375 fields at unit density and amplitude at most 0.001, even all points accessible to two rigid poses per draw give equal-prior success below 50.47% at a million pairs and 64.49% at a billion. This allows any overlap and spatial rotation with midpoint time zero and midpoint radius at most 1.01 in the yz plane.**
+
+- **Why:** Condition on the unchanged endpoints. Seven outward-rounded moments control the Poisson affinity of the union of sampled diamonds. An independent disk calculation excludes both targets with looser constants. A separate reader checked the proof and reproduced 49 spatial sums.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Fixed unit windows with one axis along propagation. Choose poses before each independent draw, possibly using earlier draws. The bounds do not estimate achievable success or rule out a smaller gain.
+- **Used in:** [D183](DIRECTIONS.md#d183)
+- **Source:** [notes](explorations/detector-threshold/REACH177.md)
+
+<a id="r419"></a>
+### R419 · ✅ Proved
+
+**For either R375 field with amplitude at most 0.001, the D167 mirror poses through overlap width 1.04 have exact joint law within 4.53 × 10⁻⁸ in total variation of their fresh product. Through width 0.50 the bound is 1.31 × 10⁻¹².**
+
+- **Why:** A common change requires causal contact with four disjoint windows. Integrate the product of four endpoint volume bounds over the strip. Independent resampling yields the same inequality. Integer sums check the constants.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** This controls dependence at one field. Only the stated mirrored placements with separation error are covered. The four independent endpoint regions need not exist at larger overlaps.
+- **Used in:** [D183](DIRECTIONS.md#d183)
+- **Source:** [notes](explorations/detector-threshold/CAP177.md)
 
 <a id="r427"></a>
 ### R427 · ✅ Proved

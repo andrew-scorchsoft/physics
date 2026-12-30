@@ -210,9 +210,9 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D172 · Can a finite set of tilted scans separate both directions of energy flow?](DIRECTIONS.md#d172) 🌱 Ours | Not linked to one yet |
 | [D173 · How costly is the first departure from radial symmetry?](DIRECTIONS.md#d173) 🌱 Ours | Not linked to one yet |
 | [D174 · When do interactions reveal a compact direction?](DIRECTIONS.md#d174) 🌱 Ours | Not linked to one yet |
-| [D177 · Can two overlapping wave measurements give a usable advantage?](DIRECTIONS.md#d177) 🌱 Ours | Not linked to one yet |
 | [D179 · How large is the leading mass ambiguity at a fixed aperture?](DIRECTIONS.md#d179) 🌱 Ours | Not linked to one yet |
 | [D182 · How many paths must interfere together to exceed the trace-distance circle?](DIRECTIONS.md#d182) 🌱 Ours | Not linked to one yet |
+| [D183 · Can a stronger pulse make sharing worthwhile before fresh sampling catches up?](DIRECTIONS.md#d183) 🌱 Ours | Not linked to one yet |
 | [D187 · Do the opposite energy signs on fine angular scales actually couple?](DIRECTIONS.md#d187) 🌱 Ours | Not linked to one yet |
 | [D190 · Can a hidden collisionless cloud develop an internal dipole?](DIRECTIONS.md#d190) 🌱 Ours | Not linked to one yet |
 | [D188 · Can the uncut infinite web give a pure conformal vacuum?](DIRECTIONS.md#d188) 🌱 Ours | Not linked to one yet |
