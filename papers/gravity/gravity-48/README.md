@@ -1,8 +1,8 @@
 # Does a massless graviton rescue a massive one?
 
-**Gravity 48 · Version 1, 30 December 2026 · AI-assisted research, not reviewed by a specialist**
+**Gravity 48 · Version 2, 30 December 2026 · AI-assisted research, not reviewed by a specialist**
 
-[Read the paper](does-a-massless-graviton-rescue-a-massive-one.pdf) · [LaTeX](manuscript.tex) · [Notes, referee's report and code](../../../explorations/go-for-gold/massive) · [Search record](../../../explorations/go-for-gold/massive/PRIOR-WORK.md)
+[Read the paper](does-a-massless-graviton-rescue-a-massive-one.pdf) · [LaTeX](manuscript.tex) · [Notes, referee's report and code](../../../explorations/go-for-gold/massive) · [Search record](../../../explorations/go-for-gold/massive/PRIOR-WORK.md) · Reviews of version 1: [A](reviews/referee-A.md), [B](reviews/referee-B.md)
 
 A theory with only a massive graviton is thought to fail at energies near 30 graviton masses, because no sensible high-energy theory could sit above it. Most people who use massive gravitons add an ordinary massless one too. That changes the sums a lot, so it might have been a rescue. We find that it isn't: it only delays the failure.
 
@@ -10,14 +10,14 @@ A theory with only a massive graviton is thought to fail at energies near 30 gra
 
 It's for the standard two-graviton (Hassan–Rosen) theory in flat space, at tree level, with nothing else light.
 
-- **New states must appear below about 71 graviton masses**, whatever the couplings and whatever the ratio of the two Planck masses. (NUMERICAL.) A more cautious version gives 126. If momentum transfers up to half the cutoff squared are allowed, it's 30.
+- **If the theory has a weakly coupled completion with the analyticity below, new states must appear below about 71 graviton masses**, whatever the couplings and whatever the ratio of the two Planck masses. (NUMERICAL.) A more cautious version gives 126. If momentum transfers up to half the cutoff squared are allowed, it's 30.
 - **A short proof for the leading-order version.** (PROVED, given the fitted sum rules and the assumptions.) It covers every coupling and mass ratio. It also shows why the massless graviton can't help: it adds a logarithm, and the bad terms grow like the square of the momentum transfer.
-- **A counterexample to a published claim.** [2311.00022](https://arxiv.org/abs/2311.00022) says amplitudes like these always grow faster than s². We give one that doesn't, and trace the difference to what looks like a missing minus sign in that paper's notebook. (NUMERICAL.) Their physical conclusion may still be right.
+- **A counterexample to a published claim.** [2311.00022](https://arxiv.org/abs/2311.00022) says amplitudes like these always grow faster than s². We give one that doesn't, and trace the difference to what looks like a missing minus sign in that paper's notebook. (NUMERICAL.) Their physical conclusion may still be right, and one of the authors has noted a tension with other work in print ([2405.10100](https://arxiv.org/abs/2405.10100)).
 
 ## The big ifs
 
-- **Analyticity at fixed momentum transfer, down to about −400m², is unproven.** De Rham [argues](https://arxiv.org/abs/2607.15507) that a related step is only justified down to −4m². We can't answer that. If it's right, the exclusion isn't established.
-- **It needs a cutoff on long distances**, such as the size of the visible universe. Without one there's no useful bound.
+- **Analyticity at fixed momentum transfer, down to about −400m², is unproven.** De Rham [argues](https://arxiv.org/abs/2607.15507) that a related step is only justified down to −4m². We can't answer that. If it's right, the exclusion isn't established. De Rham does accept a conditional version, for a theory completed at tree level, and that's the one we need. But they see no reason to expect massive gravity to have such a completion.
+- **It needs a cutoff on long distances**, such as the size of the visible universe. Without one there's no useful bound. A stricter treatment weakens it, and one possible treatment removes it.
 - **It needs amplitudes that grow more slowly than s²** after averaging. That's plausible with a massless graviton in four dimensions, but unproven.
 
 ## What isn't ours
@@ -32,15 +32,16 @@ For the exclusion with the massless pole kept, the proof and the counterexample,
 
 - Two AI agents built the amplitudes and sum rules with separate code. [The second](../../../explorations/go-for-gold/massive/REFEREE-BIMETRIC.md) tried to break the exclusion and couldn't.
 - The functionals behind 126 and 71 were found by one agent and tested by another, with its own code and exact crossing. The one behind 30 passed the same two programs.
-- **Seen by only one agent:** the proof for every coupling, the exact crossing code, and everything about 2311.00022.
-- No referee has read this paper. No specialist has checked any of it.
+- Two more agents reviewed version 1. [One](reviews/referee-A.md) looked only at 2311.00022, starting from that paper, and reached the same verdict with its own code. [The other](reviews/referee-B.md) redid the proof and the crossing rule, and closed the gaps between grid points in energy. It found no error there, but said the headline was too strong and the use for dark matter was wrong. Both are fixed.
+- Nobody has refereed the changes in version 2. No specialist has checked any of it.
 
 ## What it doesn't show
 
+- It says nothing new about the heavy dark matter models built on this theory. Their coupling is so strong that loops matter first.
 - It doesn't cover curved space, so it says nothing direct about dark energy models with a graviton mass near the Hubble rate.
 - It doesn't cover extra dimensions or other theories with more light states.
 - It tests one action. Extra contact terms that shift one growth coefficient by about 17% would avoid the 71.
-- Positivity was checked on a fine grid. There's no proof between the grid points.
+- Positivity is certified for all energies up to a high spin, in ordinary computer arithmetic. Beyond that spin it's checked on a grid only.
 
 ## Check it yourself
 
