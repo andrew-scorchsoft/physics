@@ -253,8 +253,8 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D275 · How close can a finite arrival detector get to the watched clock limit?](DIRECTIONS.md#d275) 🌱 Ours | Not linked to one yet |
 | [D282 · Can a symmetry that protects a spin-two mode also force it to act on matter?](DIRECTIONS.md#d282) 🌱 Ours | [Q0847 · Can gravity emerge from something simpler and still treat everything equally?](explorations/open-problems/areas/quantum-gravity.md#q0847) |
 | [D283 · Does S-duality on a D3-brane really fail the multi-instanton test?](DIRECTIONS.md#d283) 🌱 Ours | Not linked to one yet |
-| [D284 · Which dark sectors can fake phantom dark energy at all?](DIRECTIONS.md#d284) 🌱 Ours | [Q0523 · If dark matter and dark energy trade energy, which one gains?](explorations/open-problems/areas/dark-energy.md#q0523) |
 | [D285 · Does one matrix decide whether a multi-centre solution has time loops?](DIRECTIONS.md#d285) 🌱 Ours | [Q0867 · Is there a simple test for whether a multi-black-hole solution is healthy?](explorations/open-problems/areas/black-holes.md#q0867) |
+| [D286 · How rare can the particles demanded by weak gravity be?](DIRECTIONS.md#d286) 🌱 Ours | [Q0996 · How rare can the particles demanded by weak gravity be?](explorations/open-problems/areas/strings.md#q0996) |
 
 ## By area
 

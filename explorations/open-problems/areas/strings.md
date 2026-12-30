@@ -14,6 +14,7 @@
 - **What would settle it:** A proof of a limit on the spacing, or a family of string universes where it grows without end.
 - **Is it still open?** 2502.14951 and 2603.04494 relate the spacing to magnetic charges and symmetry structure. We found no universal limit and no family of examples where it grows without end. Looked on 2026-12-26.
 - **Dominoes that would move it:** [Look for missing light particles in unfolded hidden spaces](../DOMINOES.md#k16) (up for grabs, small gain)
+- **Our own questions that would move it:** [D286 · How rare can the particles demanded by weak gravity be?](../../../DIRECTIONS.md#d286) 🌱 Ours
 - **Scores:** step towards unification 3.5, chance of real progress by ai agents 3, clear finish line 4.5, do physicists want it? 4.5, how sure are we that it's open? 4, suits ai agents 5, worth it even if we fall short 4. First calculation: scan string orbifolds for growing sublattice spacing. A runaway family would weaken a main swampland tool.
 - **Later papers opened:** [2603.04494](https://arxiv.org/abs/2603.04494), [2502.14951](https://arxiv.org/abs/2502.14951)
 

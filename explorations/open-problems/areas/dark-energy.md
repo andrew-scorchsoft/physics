@@ -174,7 +174,6 @@
 - **In the authors' words:** "An important open question in interacting DM/DE models is in which direction is transferred the energy" [1603.08299](https://arxiv.org/abs/1603.08299) (2016), On the direction of the interaction..
 - **What would settle it:** A joint fit to public expansion and galaxy growth data that lets the flow run either way or change sign, with a check from heat and entropy arguments.
 - **Is it still open?** 2506.18477 lets the flow change sign without a set formula and finds hints up to about 2 sigma. Results depend on the supernova set, so there is no settled direction. Looked on 2026-12-26.
-- **Our own questions that would move it:** [D284 · Which dark sectors can fake phantom dark energy at all?](../../../DIRECTIONS.md#d284) 🌱 Ours
 - **Also named in:** [2509.04495](https://arxiv.org/abs/2509.04495)
 - **Scores:** step towards unification 2, chance of real progress by ai agents 3.5, clear finish line 2.5, do physicists want it? 4.5, how sure are we that it's open? 2, suits ai agents 3, worth it even if we fall short 3.5. First calculation: a joint fit with sign-changing exchange. Many groups do this and the answer depends on data choices.
 - **Later papers opened:** [2506.18477](https://arxiv.org/abs/2506.18477), [2612.08161](https://arxiv.org/abs/2612.08161), [2612.13793](https://arxiv.org/abs/2612.13793)

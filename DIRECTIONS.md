@@ -248,8 +248,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D281 · Can one collection of quantum relationships force both energy coupling and gravitational exchange?](#d281) | Done | Can infrared dynamics select one stress tensor, produce a long-range carrier and fix the geometry measured by independent matter, light and current probes? What can finite response data actually force? |
 | Not yet | [D282 · Can a symmetry that protects a spin-two mode also force it to act on matter?](#d282) | Next | Can the mixed anomaly of two Riemann-type currents survive coupling to interacting matter and force a nonzero common pole in scattering of two unlike species, a bound state and the mode itself? |
 | Not yet | [D283 · Does S-duality on a D3-brane really fail the multi-instanton test?](#d283) | Active | A 2026 string field theory calculation reports a k-instanton D4F4 coupling of p(k)/k and says it rules out Green and Gutperle's S-duality formula. Does the connected, correctly normalised calculation give their divisor sum instead, for every k? |
-| Not yet | [D284 · Which dark sectors can fake phantom dark energy at all?](#d284) | Active | If dark matter never weighs less than it did at recombination, can any healthy dark sector look phantom to someone who takes the matter density from the microwave background? How much of the DESI signal is left for the best dark energy that obeys that rule, over every possible history? |
+| Not yet | [D284 · Which dark sectors can fake phantom dark energy at all?](#d284) | Dropped | If dark matter never weighs less than it did at recombination, can any healthy dark sector look phantom to someone who takes the matter density from the microwave background? How much of the DESI signal is left for the best dark energy that obeys that rule, over every possible history? |
 | Not yet | [D285 · Does one matrix decide whether a multi-centre solution has time loops?](#d285) | Active | A 2017 paper conjectured that a smooth five-dimensional multi-centre supergravity solution has no closed timelike curves exactly when its bubble equation matrix is positive definite. Is that true, and does the same idea cover black hole centres and full stable causality? |
+| Not yet | [D286 · How rare can the particles demanded by weak gravity be?](#d286) | Active | The sublattice weak gravity conjecture needs a light enough particle at every k-th charge. The largest k in an explicit string model that we found in print is 5. How large can k get in models that keep some supersymmetry, and what fraction of charges can fail? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -3663,17 +3664,18 @@ A 2026 string field theory calculation reports a k-instanton D4F4 coupling of p(
 <a id="d284"></a>
 ### D284 · Which dark sectors can fake phantom dark energy at all?
 
-**Not scored yet · Active**
+**Not scored yet · Dropped**
 
 If dark matter never weighs less than it did at recombination, can any healthy dark sector look phantom to someone who takes the matter density from the microwave background? How much of the DESI signal is left for the best dark energy that obeys that rule, over every possible history?
 
 - **Why it matters:** Many published explanations of the DESI signal let dark matter gain mass. A sign rule would tell model builders which half of the models to drop, and give DESI and Euclid a fairer yardstick than a cosmological constant.
 - **First step:** Write the proof, check papers citing the closest three, and certify the best fit over all allowed histories with a second method.
 - **What would kill it:** The sign rule is already in print, or the full microwave background data undo it.
+- **How it ended:** Stopped at the full search, before a team started. The sign rule is in 2611.12792, and the best fit over every non-phantom history is in two recent Zenodo preprints, one with a computer-assisted proof.
 - **What we saw:** A scout asked for the exact best fit over every non-phantom history. BAO with the microwave background gained almost nothing over a cosmological constant, while models with growing dark matter mass claim large gains.
 - **Closest published work:** Lewis and Chamberlain 2412.13894. Sapone and Arratia 2611.12792. Khoury, Lin and Trodden 2503.16415. Searched: 30 December 2026. About 20 arXiv searches by a scout. Citing papers still to check.
 - **Published problems it would move:** [Q0523 · If dark matter and dark energy trade energy, which one gains?](explorations/open-problems/areas/dark-energy.md#q0523) (narrow it: Gives the sign that any healthy dark sector must have to look phantom.)
-- **Working notes:** [explorations/go-for-gold/README.md](explorations/go-for-gold/README.md)
+- **Working notes:** [explorations/go-for-gold/desi/PRIOR-WORK.md](explorations/go-for-gold/desi/PRIOR-WORK.md)
 
 <a id="d285"></a>
 ### D285 · Does one matrix decide whether a multi-centre solution has time loops?
@@ -3688,6 +3690,21 @@ A 2017 paper conjectured that a smooth five-dimensional multi-centre supergravit
 - **What we saw:** A scout tried to break the conjecture and found that inverting space about any point turns the quartic invariant into the matrix applied to real vectors.
 - **Closest published work:** Avila, Ramirez and Ruiperez 1709.03985 state the conjecture and prove two centres. 2212.08585 relies on it. Searched: 30 December 2026. INSPIRE citations of 1709.03985, arXiv, Zenodo and the web by a scout. No proof found. A full search is part of the work.
 - **Published problems it would move:** [Q0867 · Is there a simple test for whether a multi-black-hole solution is healthy?](explorations/open-problems/areas/black-holes.md#q0867) (narrow it: Would replace a check at every point of space with one finite matrix for smooth multi-centre solutions.)
+- **Working notes:** [explorations/go-for-gold/README.md](explorations/go-for-gold/README.md)
+
+<a id="d286"></a>
+### D286 · How rare can the particles demanded by weak gravity be?
+
+**Not scored yet · Active**
+
+The sublattice weak gravity conjecture needs a light enough particle at every k-th charge. The largest k in an explicit string model that we found in print is 5. How large can k get in models that keep some supersymmetry, and what fraction of charges can fail?
+
+- **Why it matters:** Limits on axions, dark photons and cut-offs drawn from this rule weaken as k grows. A 2022 review guessed that k stays small. A much larger k, or a proved maximum, would say how far to trust those limits.
+- **First step:** Derive the light particle list of the k = 8 model without seeing our answer, search papers citing the closest four, then maximise k over symmetries that keep eight supercharges.
+- **What would kill it:** Particles that the counting missed fill the gaps, or larger explicit gaps are already in print.
+- **What we saw:** A scan in this project found no gaps among geometric symmetries. A scout tried symmetries of string theory that have no geometric meaning and found gaps at once.
+- **Closest published work:** Harlow, Heidenreich, Reece and Rudelius 2201.08380. Heidenreich et al. 2502.14951. 2502.19468. 2511.09613. Searched: 30 December 2026. arXiv and web by a scout. Citing papers still to check.
+- **Published problems it would move:** [Q0996 · How rare can the particles demanded by weak gravity be?](explorations/open-problems/areas/strings.md#q0996) (narrow it: Explicit models put a floor under how rare the light charged particles can be.)
 - **Working notes:** [explorations/go-for-gold/README.md](explorations/go-for-gold/README.md)
 
 <a id="d31"></a>
