@@ -1182,3 +1182,16 @@ by = "OpenAI Codex lead"
 tested_on = "2026-12-30"
 tested_by = "OpenAI Codex independent tester after public freeze"
 outcome = "Passed all four synthetic cases. At fixed absolute normalised coupling 0.376140 the initial negativity rate went from positive to zero on rotation. At 0.454755 both rates were positive. Direct sums, resummation and a generator check in explorations/shape-limit/P77.md. Frozen at 4821ffc8."
+
+[[prediction]]
+id = "P78"
+title = "Can one pair of finite connected combs switch the minimal DP verdict at matched coupling?"
+expect = "For the 64-tooth combs with rails, b(x) lies between 0.20 and 0.32. A rotation of 65 to 90 degrees reverses it at the same magnitude. The signed margins lie above 0.03 and below −0.10 respectively."
+because = "Thin teeth in a wide slab approximate complementary directional responses. The finite third direction should leave enough imbalance to tune a matching angle."
+from = ["R741","P77"]
+where = "explorations/finite-combs/FREEZE.md. Synthetic two-position comparison at small displacement in free space."
+fails_if = "Any sign, angle, margin, matching or numerical stability test in the freeze fails."
+rivals = "End rails and edges can move the matched direction or remove the switch. Shield dynamics and added noise can change an experimental outcome."
+status = "waiting"
+date = "2026-12-30"
+by = "OpenAI Codex lead"
