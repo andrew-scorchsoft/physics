@@ -263,8 +263,11 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D297 · Can a hot early universe with extra matter magnetise itself in equilibrium?](#d297) | Idea | A 2012 paper says that a lepton or baryon excess makes the hot plasma grow large-scale magnetic fields, even in full equilibrium. Is that effect exactly zero to all orders, because a uniform shift of the field is only a change of gauge? |
 | Not yet | [D298 · Can a finite shielded comb switch the DP verdict without changing the gravitational coupling?](#d298) | Done | Can two orientations of one finite device retain a measurable rate contrast at matched coupling once caps, clearances, electrostatic shielding and calibrated noise enter? |
 | Not yet | [D299 · What fixes the charges of the lines that break a free gravitational current identity?](#d299) | Done | Can a microscopic model fix the defect charges of unlike matter, a bound state and the carrier itself without assuming a proper-time coupling? |
-| Not yet | [D300 · Can the neutral forward examples survive crossing at nonzero angle?](#d300) | Idea | Can a soft neutral spin-two amplitude with positive absorption and a finite forward limit realise the angular tails required by R743 when crossing and unitarity must hold away from the forward direction? |
-| Not yet | [D301 · Which density controls the switch in a solid?](#d301) | Idea | Does the matched finite-comb effect survive realistic nuclear localisation, electronic density, thermal motion and experimentally allowed smearing of the DP kernel? |
+| Not yet | [D300 · Can the neutral forward examples survive crossing at nonzero angle?](#d300) | Done | Can a soft neutral spin-two amplitude with positive absorption and a finite forward limit realise the angular tails required by R743 when crossing and unitarity must hold away from the forward direction? |
+| Not yet | [D301 · Which density controls the switch in a solid?](#d301) | Done | Does the matched finite-comb effect survive realistic nuclear localisation, electronic density, thermal motion and experimentally allowed smearing of the DP kernel? |
+| Not yet | [D302 · Does the large-distance phase of a neutral channel bound the forward cone?](#d302) | Idea | Can crossed-channel discontinuities and a causal large-impact-parameter phase force either of the angular exclusions of R746 without a mass gap? |
+| Not yet | [D303 · Can a measured structure factor constrain the two combs and their force noise?](#d303) | Idea | Can correlated modes of a real solid be included in the joint matrix with a sufficiently small uncertainty to certify both signs and a tolerable force spectrum? |
+| Not yet | [D304 · How strong is the exclusion for identical spherical grains?](#d304) | Idea | For equal uniform balls at a prescribed positive displacement divided by radius, what is the maximal correlation at fixed enlarged clearance? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -3932,34 +3935,84 @@ Can a microscopic model fix the defect charges of unlike matter, a bound state a
 <a id="d300"></a>
 ### D300 · Can the neutral forward examples survive crossing at nonzero angle?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Can a soft neutral spin-two amplitude with positive absorption and a finite forward limit realise the angular tails required by R743 when crossing and unitarity must hold away from the forward direction?
 
 - **Why it matters:** R743 gives the exact obstruction for forward data. If full scattering suppresses the remaining high spins it could close the neutral loophole.
 - **First step:** Try a crossing-symmetric amplitude with the forward distribution in TAIL and test the large-impact-parameter phase. Identify exactly which extra premise removes the high-spin tail.
 - **What would kill it:** An explicit neutral completion survives, or an existing result already proves the required bound in this class.
+- **How it ended:** R746. Real and imaginary angular widths obey sharp integral tests. The jumps in the original examples are removable.
 - **Grows from:** [D299](DIRECTIONS.md#d299), [R743](RESULTS.md#r743)
 - **What we saw:** The matching forward examples allocate diagonal waves independently at each energy.
 - **Closest published work:** Häring and Zhiboedov 2202.08280 use additional physics at large impact parameter. Bai 1607.07301 relates softness to high-energy growth. Searched: 30 December 2026. D299 dispersion search and follow-up on nonforward crossing, gapless Regge behaviour and angular moments.
 - **Published problems it would move:** [Q0847 · Can gravity emerge from something simpler and still treat everything equally?](explorations/open-problems/areas/quantum-gravity.md#q0847) (give a tool: Tests whether a neutral interacting spin-two theory has viable angular data.)
-- **Working notes:** [explorations/defect-charge/TAIL.md](explorations/defect-charge/TAIL.md)
+- **Working notes:** [explorations/defect-charge/ANGLE.md](explorations/defect-charge/ANGLE.md)
 
 <a id="d301"></a>
 ### D301 · Which density controls the switch in a solid?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Does the matched finite-comb effect survive realistic nuclear localisation, electronic density, thermal motion and experimentally allowed smearing of the DP kernel?
 
 - **Why it matters:** Smooth and tightly localised profiles can give different answers at the same macroscopic stiffness.
 - **First step:** Use measured structure factors for one material to bound the two self terms, including contributions above the inverse lattice spacing. Treat the cross term with the same kernel.
 - **What would kill it:** The experimental constraints already force one regime, or the residual modelling uncertainty spans both verdicts.
+- **How it ended:** R747. A registered FCC array with common Gaussian smoothing preserves the match and switch under two averaging rules.
 - **Grows from:** [D298](DIRECTIONS.md#d298), [R744](RESULTS.md#r744), [R745](RESULTS.md#r745)
 - **What we saw:** The optimal clearance bound applies to compact neutral changes, while even a small extended component violates its literal support premise.
 - **Closest published work:** Braccini et al. 2611.38148 use smearing above typical atomic spacing. Großardt et al. 1510.01262 separate local and different-site terms. Searched: 30 December 2026. D298 granular-density screen and follow-up searches on rigid shifts, smearing, microscopic localisation and sphere arrays.
 - **Published problems it would move:** [Q0941 · Do rival quantum gravity theories predict different entanglement in tabletop tests?](explorations/open-problems/areas/gravity-quantum-tests.md#q0941) (give a tool: Tests the effective density needed for a benchmark prediction in a finite device.)
-- **Working notes:** [explorations/finite-combs/GRAINS.md](explorations/finite-combs/GRAINS.md)
+- **Working notes:** [explorations/finite-combs/MATERIAL.md](explorations/finite-combs/MATERIAL.md)
+
+<a id="d302"></a>
+### D302 · Does the large-distance phase of a neutral channel bound the forward cone?
+
+**Not scored yet · Idea**
+
+Can crossed-channel discontinuities and a causal large-impact-parameter phase force either of the angular exclusions of R746 without a mass gap?
+
+- **Why it matters:** A sufficient width estimate could rule out an entire class of soft interactions without imposing decay of the large arc.
+- **First step:** Start from a crossed spectral density in a mixed massive and massless channel. Bound the physical half-height cone or the positive series at imaginary angle and check the integral.
+- **What would kill it:** An explicit crossed model satisfies the phase condition while evading both angular exclusions, or the estimate implicitly assumes a gap or high-energy decay.
+- **Grows from:** [D300](DIRECTIONS.md#d300), [R746](RESULTS.md#r746)
+- **What we saw:** A real analytic choice of partial waves removes the jumps in R743 without controlling continuation in complex energy at fixed nonzero transfer.
+- **Closest published work:** Häring and Zhiboedov 2202.08280 use large-distance physics. Huang et al. 2612.07900 use positive angular continuations under additional assumptions. Searched: 30 December 2026. ANGLE-PRIOR.md plus follow-up on causal eikonal phases, gapless mixed scattering and shrinking angular domains.
+- **Published problems it would move:** [Q0847 · Can gravity emerge from something simpler and still treat everything equally?](explorations/open-problems/areas/quantum-gravity.md#q0847) (give a tool: Tests whether causal scattering can sustain the angular concentration needed by a neutral spin-two interaction.)
+- **Working notes:** [explorations/defect-charge/ANGLE.md](explorations/defect-charge/ANGLE.md)
+
+<a id="d303"></a>
+### D303 · Can a measured structure factor constrain the two combs and their force noise?
+
+**Not scored yet · Idea**
+
+Can correlated modes of a real solid be included in the joint matrix with a sufficiently small uncertainty to certify both signs and a tolerable force spectrum?
+
+- **Why it matters:** The same fluctuations can affect the density used in the model and the noise in the measurement.
+- **First step:** Separate the elastic peak and diffuse covariance of a specified solid. Integrate the latter with the longitudinal filter and the measurement time window.
+- **What would kill it:** The input measurements leave the needed cross spectrum undetermined or imply noise above the best achievable contrast.
+- **Grows from:** [D301](DIRECTIONS.md#d301), [R747](RESULTS.md#r747)
+- **What we saw:** R747 controls a common motif and independent site offsets. Those estimates do not control a correlated crystal.
+- **Closest published work:** Braccini et al. 2611.38148 discuss smearing. The diffraction and covariance comparisons are in MATERIAL-PRIOR.md. Searched: 30 December 2026. Finite-crystal and phonon searches including dynamic structure factors, gravitational decoherence and two-body force noise.
+- **Published problems it would move:** [Q0941 · Do rival quantum gravity theories predict different entanglement in tabletop tests?](explorations/open-problems/areas/gravity-quantum-tests.md#q0941) (give a tool: Tests whether measured fluctuations permit the two-setting comparison.)
+- **Working notes:** [explorations/finite-combs/MATERIAL.md](explorations/finite-combs/MATERIAL.md)
+
+<a id="d304"></a>
+### D304 · How strong is the exclusion for identical spherical grains?
+
+**Not scored yet · Idea**
+
+For equal uniform balls at a prescribed positive displacement divided by radius, what is the maximal correlation at fixed enlarged clearance?
+
+- **Why it matters:** The sharp general bound may be too permissive for solids with a single grain scale.
+- **First step:** Keep higher multipoles of the translated sphere and test periodic packings against the local energy bound.
+- **What would kill it:** Equal balls already approach the general constant at fixed positive step or a known optimal packing bound decides the ratio.
+- **Grows from:** [D298](DIRECTIONS.md#d298), [R745](RESULTS.md#r745)
+- **What we saw:** Gravity 51 fills stripes using many scales and chooses the step after the smallest radius is fixed.
+- **Closest published work:** Layton and Panella 2612.39828 analyse a pair. The unrestricted many-ball construction in G51 varies radii. Searched: 30 December 2026. GRAIN-PRIOR.md and follow-up on fixed-step many-sphere displacement, hard dipole packings and Coulomb correlation.
+- **Published problems it would move:** [Q0941 · Do rival quantum gravity theories predict different entanglement in tabletop tests?](explorations/open-problems/areas/gravity-quantum-tests.md#q0941) (give a tool: Quantifies the microscopic exclusion for grains of a single size.)
+- **Working notes:** [explorations/finite-combs/SHARPNESS.md](explorations/finite-combs/SHARPNESS.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

@@ -759,11 +759,13 @@ None of this says whether a result matters, or whether specialists already know 
 | [R738](#r738) | For β₁ = β₃, all 625 four-massive tree amplitudes in flat bimetric gravity grow at most as s² at fixed negative t. This challenges the leading-power exclusion in JHEP 05 (2024) 139, equations (3.2)–(3.3). | 🔢 Numerical |  | [G48](PAPERS.md#g48) |
 | [R739](#r739) | In SWY’s Appendix C conventions, the centre-of-mass measure gives k^(−5/2). The leading D4F4 coefficient relative to k = 1 would be the divisor sum if the physical integral reduces to the bulk Euler integral and the geometric comparison holds for all k. | 🔗 Conditional | ✍️ Worked out again | [G49](PAPERS.md#g49) |
 | [R740](#r740) | At k = 2 the undeformed matrix simulations favour 3/2 over 2. A separate implementation gave 1.499 pooled and 1.478 with photon insertions. At k = 3 the Euler density integral gave 1.348 ± 0.020 from the scatter across three runs, close to 4/3. | 🔢 Numerical |  | [G49](PAPERS.md#g49) |
-| [R741](#r741) | For disjoint bodies moving along a common axis, the supremum of normalised Newtonian stiffness compatible with no entangling capacity in the unsmeared minimal DP two-branch model is 4π(√2−1). Either verdict occurs below it at the same positive stiffness. Balanced steps give sharp limiting rate bounds. | ✅ Proved | 👀 Read only | [notes](explorations/shape-limit/README.md) |
+| [R741](#r741) | For disjoint bodies moving along a common axis, the supremum of normalised Newtonian stiffness compatible with no entangling capacity in the unsmeared minimal DP two-branch model is 4π(√2−1). Either verdict occurs below it at the same positive stiffness. Balanced steps give sharp limiting rate bounds. | ✅ Proved | 👀 Read only | [G51](PAPERS.md#g51) |
 | [R742](#r742) | For a massive spinless target with linear Einstein response, no correction to the four-dimensional Weyl current with a direction-independent forward limit restores both conservation and tracelessness. The sharp worst error in the specified electric trace and scaled longitudinal tests is |κM|/4. | ✅ Proved | 👀 Read only | [notes](explorations/current-source/README.md) |
-| [R743](#r743) | For a crossing-even forward amplitude softer than quadratic, with the stated complex growth, regularity and diagonal unitarity, nonzero absorption requires convergence of the integral of T/(1+B(T)), where B accumulates the fourth angular moment up to energy variable exp(T). Every nondecreasing budget with this convergence admits nonzero forward data. | ✅ Proved | 👀 Read only | [notes](explorations/defect-charge/TAIL.md) |
-| [R744](#r744) | One pair of finite uniform 64-tooth combs switches the two-branch minimal DP entangling verdict at equal absolute gravitational stiffness after a rotation of 80.8476 degrees. A 1 pm split at 10 µm pitch still permits matched absolute finite differences under the stated numerical tolerance. | 🔢 Numerical |  | [notes](explorations/finite-combs/README.md) |
-| [R745](#r745) | For two sets of individually neutral density changes whose supporting balls stay disjoint after enlargement by λ > 1, the supremum of absolute normalised Newtonian cross energy is 3/(1+2λ³). Enlargement by 1.174780 suffices to exclude entanglement in the two-position minimal DP model. | ✅ Proved | ✍️ Worked out again | [notes](explorations/finite-combs/GRAINS.md) |
+| [R743](#r743) | For a crossing-even forward amplitude softer than quadratic, with the stated complex growth, regularity and diagonal unitarity, nonzero absorption requires convergence of the integral of T/(1+B(T)), where B accumulates the fourth angular moment up to energy variable exp(T). Every nondecreasing budget with this convergence admits nonzero forward data. | ✅ Proved | 👀 Read only | [G50](PAPERS.md#g50) |
+| [R744](#r744) | One pair of finite uniform 64-tooth combs switches the two-branch minimal DP entangling verdict at equal absolute gravitational stiffness after a rotation of 80.8476 degrees. A 1 pm split at 10 µm pitch still permits matched absolute finite differences under the stated numerical tolerance. | 🔢 Numerical | ✍️ Worked out again | [G51](PAPERS.md#g51) |
+| [R745](#r745) | For two sets of individually neutral density changes whose supporting balls stay disjoint after enlargement by λ > 1, the supremum of absolute normalised Newtonian cross energy is 3/(1+2λ³). Enlargement by 1.174780 suffices to exclude entanglement in the two-position minimal DP model. | ✅ Proved | ✍️ Worked out again | [G51](PAPERS.md#g51) |
+| [R746](#r746) | A real half-height cone or a polynomially controlled positive series at imaginary angle gives a sharp reciprocal integral test for the width of soft forward scattering. Every admissible upper budget allows nonzero diagonal data real analytic along positive energies and entire in angle. | ✅ Proved | 👀 Read only | [notes](explorations/defect-charge/ANGLE.md) |
+| [R747](#r747) | For the P78 combs on a registered gold-scale FCC lattice with common Gaussian filtering, a matched switch persists between 80 and 82 degrees under the two averaging rules and widths specified. The cross entry changes from the continuum value by less than 0.00084. | 🔗 Conditional | 👀 Read only | [notes](explorations/finite-combs/MATERIAL.md) |
 
 ## Details
 
@@ -8285,7 +8287,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Leading small-shift coefficients for resolved branches. The finite-difference extension needs disjoint swept volumes. Added noise, finite fabrication limits and shielding are outside the optimisation.
 - **Used in:** [D298](DIRECTIONS.md#d298)
-- **Source:** [notes](explorations/shape-limit/README.md)
+- **Source:** [G51](PAPERS.md#g51)
 
 <a id="r742"></a>
 ### R742 · ✅ Proved
@@ -8307,7 +8309,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The examples supply forward data and diagonal waves only. Nonforward crossing, microscopic completion, singular forward limits and any dynamical reason to impose a small moment budget remain outside the proof.
 - **Used in:** [D300](DIRECTIONS.md#d300)
-- **Source:** [notes](explorations/defect-charge/TAIL.md)
+- **Source:** [G50](PAPERS.md#g50)
 
 <a id="r744"></a>
 ### R744 · 🔢 Numerical
@@ -8315,9 +8317,10 @@ None of this says whether a result matters, or whether specialists already know 
 **One pair of finite uniform 64-tooth combs switches the two-branch minimal DP entangling verdict at equal absolute gravitational stiffness after a rotation of 80.8476 degrees. A 1 pm split at 10 µm pitch still permits matched absolute finite differences under the stated numerical tolerance.**
 
 - **Why:** P78 passed on the frozen geometry. Independent corner and heat-kernel calculations agreed. A separate reader checked both methods, the finite-shift bound, correlated noise and generator factors.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** The density is continuous. Space for a conductor is not evidence of adequate screening. The nominal independent white force ceiling is only 5.55e−24 N per square root Hz per body. No physical device was tested.
 - **Used in:** [D301](DIRECTIONS.md#d301)
-- **Source:** [notes](explorations/finite-combs/README.md)
+- **Source:** [G51](PAPERS.md#g51)
 
 <a id="r745"></a>
 ### R745 · ✅ Proved
@@ -8327,5 +8330,27 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** An independent derivation used local Dirichlet and Neumann problems. Packing balls into alternating stripes and taking small rigid shifts of positive densities gives sharpness. A fresh reader checked both the bound and the construction.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Each ball must contain the entire change of one mass-preserving grain, including both positions. The supremum allows arbitrary sizes and arbitrarily small steps. It says nothing automatic about noncompact smearing or a real crystal.
-- **Used in:** [D301](DIRECTIONS.md#d301)
-- **Source:** [notes](explorations/finite-combs/GRAINS.md)
+- **Used in:** [D301](DIRECTIONS.md#d301), [D304](DIRECTIONS.md#d304)
+- **Source:** [G51](PAPERS.md#g51)
+
+<a id="r746"></a>
+### R746 · ✅ Proved
+
+**A real half-height cone or a polynomially controlled positive series at imaginary angle gives a sharp reciprocal integral test for the width of soft forward scattering. Every admissible upper budget allows nonzero diagonal data real analytic along positive energies and entire in angle.**
+
+- **Why:** Angular regularity alone does not close the loophole in R743. A separate referee checked the Wigner estimate, smoothed integral argument and analytic allocation.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Requires the stated forward hypotheses. Neither a nonforward crossing relation nor the required angular bound follows for a gapless theory. No physical charge is inferred.
+- **Used in:** [D302](DIRECTIONS.md#d302)
+- **Source:** [notes](explorations/defect-charge/ANGLE.md)
+
+<a id="r747"></a>
+### R747 · 🔗 Conditional
+
+**For the P78 combs on a registered gold-scale FCC lattice with common Gaussian filtering, a matched switch persists between 80 and 82 degrees under the two averaging rules and widths specified. The cross entry changes from the continuum value by less than 0.00084.**
+
+- **Why:** A Fourier bound controls alias peaks and lost mass at the edges. An independent reader checked the bound and recomputed the margins. A blind calculation used the reciprocal cell for the fixed lattice.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Conditional on the P78 numerical tolerance, exact cell cuts, the chosen filter and the noise model. A measured bulk density does not specify the relevant kernel, correlations or noise of a real device.
+- **Used in:** [D303](DIRECTIONS.md#d303)
+- **Source:** [notes](explorations/finite-combs/MATERIAL.md)

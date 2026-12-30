@@ -54,7 +54,7 @@
 - **In the authors' words:** "It would be interesting to analyse the phenomenon that leads to the generation of entanglement between the masses and the field comparing different quantum gravity models" [1707.06036](https://arxiv.org/abs/1707.06036) (2017), Supplementary information.
 - **What would settle it:** The same two-mass calculation done in several quantum gravity theories, showing whether any difference from the standard answer survives.
 - **Is it still open?** No side-by-side calculation across theories found. 2511.02683 argues that some classical gravity models can entangle too, and 2401.14342 uses a string-inspired potential for one case only. Looked on 2026-12-26.
-- **Our own questions that would move it:** [D301 · Which density controls the switch in a solid?](../../../DIRECTIONS.md#d301) 🌱 Ours
+- **Our own questions that would move it:** [D303 · Can a measured structure factor constrain the two combs and their force noise?](../../../DIRECTIONS.md#d303) 🌱 Ours, [D304 · How strong is the exclusion for identical spherical grains?](../../../DIRECTIONS.md#d304) 🌱 Ours
 - **Scores:** step towards unification 3.5, chance of real progress by ai agents 3, clear finish line 3, do physicists want it? 4, how sure are we that it's open? 4, suits ai agents 3.5, worth it even if we fall short 3.5. First calculation: put each theory's weak-field potential into the two-mass setup. Differences will probably be far too small to see.
 - **Later papers opened:** [2511.02683](https://arxiv.org/abs/2511.02683), [2401.14342](https://arxiv.org/abs/2401.14342), [2612.39828](https://arxiv.org/abs/2612.39828)
 

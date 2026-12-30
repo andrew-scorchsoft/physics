@@ -258,8 +258,9 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D294 · Can small momentum transfers alone rule out a massive graviton?](DIRECTIONS.md#d294) 🌱 Ours | [Q0433 · Exactly how light can a massive graviton be before its theory fails?](explorations/open-problems/areas/quantum-gravity.md#q0433) |
 | [D295 · Does the first correction around one D-instanton on a D3-brane vanish?](DIRECTIONS.md#d295) 🌱 Ours | Not linked to one yet |
 | [D297 · Can a hot early universe with extra matter magnetise itself in equilibrium?](DIRECTIONS.md#d297) 🌱 Ours | Not linked to one yet |
-| [D300 · Can the neutral forward examples survive crossing at nonzero angle?](DIRECTIONS.md#d300) 🌱 Ours | [Q0847 · Can gravity emerge from something simpler and still treat everything equally?](explorations/open-problems/areas/quantum-gravity.md#q0847) |
-| [D301 · Which density controls the switch in a solid?](DIRECTIONS.md#d301) 🌱 Ours | [Q0941 · Do rival quantum gravity theories predict different entanglement in tabletop tests?](explorations/open-problems/areas/gravity-quantum-tests.md#q0941) |
+| [D302 · Does the large-distance phase of a neutral channel bound the forward cone?](DIRECTIONS.md#d302) 🌱 Ours | [Q0847 · Can gravity emerge from something simpler and still treat everything equally?](explorations/open-problems/areas/quantum-gravity.md#q0847) |
+| [D303 · Can a measured structure factor constrain the two combs and their force noise?](DIRECTIONS.md#d303) 🌱 Ours | [Q0941 · Do rival quantum gravity theories predict different entanglement in tabletop tests?](explorations/open-problems/areas/gravity-quantum-tests.md#q0941) |
+| [D304 · How strong is the exclusion for identical spherical grains?](DIRECTIONS.md#d304) 🌱 Ours | [Q0941 · Do rival quantum gravity theories predict different entanglement in tabletop tests?](explorations/open-problems/areas/gravity-quantum-tests.md#q0941) |
 
 ## By area
 

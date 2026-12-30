@@ -1,0 +1,297 @@
+\input{style}
+\pdftrailerid{}
+\begin{document}
+\raggedbottom\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}GRAVITATIONAL ENTANGLEMENT\hfill GRAVITY 51\quad / \quad RESEARCH DRAFT}
+\vspace{5mm}
+
+{\sffamily\bfseries\fontsize{25}{30}\selectfont\color{ink}A sharp Coulomb correlation bound\\for separated neutral grains\par}
+\vspace{3mm}
+{\sffamily\Large\color{teal}How microscopic localisation limits gravitational entanglement\\in the minimal Di\'osi--Penrose model\par}
+\vspace{4mm}
+{\large Andrew Ward\par}
+{\small Version 1, 30 December 2026\enspace $\cdot$\enspace AI-assisted research, not reviewed by a specialist\par}
+\vspace{3mm}
+{\color{teal}\hrule height 1pt}
+\subsection*{Abstract}
+A body in two positions defines a signed density by subtraction. Suppose each constituent keeps its mass and its change fits inside a ball. If all the balls of both bodies can expand by a common factor $\lambda>1$ without interior overlap, we prove that the absolute Coulomb correlation of the two changes is at most $3/(1+2\lambda^3)$. The constant is sharp even for rigid translations of positive densities, when grain sizes and displacements are free. We give proofs by local boundary conditions and by projection of vector fields. In the unconditional two-position minimal Di\'osi--Penrose model, a radius increase of $17.48\%$ then suffices to exclude entanglement for every arrangement. For continuous bodies we determine the sharp coupling limit compatible with zero entangling capacity. A numerical example uses one finite pair of interlocking combs. Rotating the direction of motion preserves the magnitude of the coupling at a particular angle while changing the predicted capacity. Whether a material admits either density description at the required scales remains open.
+
+\section{The geometric question}
+Newtonian attraction between two non-overlapping spherical grains depends only on their masses and separation. The energy of one grain relative to a slightly displaced copy of itself also depends on its radius. In a model where this second energy controls decoherence, two bodies can retain their mutual stiffness while losing the ability to entangle. The difficulty in making this argument quantitative is that the self energy of a body contains \emph{signed} terms between its different grains. Discarding those terms can move the answer either way.
+
+For bounded, compactly supported real sources in $\R^3$ define
+\begin{equation}\label{E}
+ E(f,g)=\iint\frac{f(x)g(y)}{4\pi|x-y|}\,\D x\,\D y,\quad E(f)=E(f,f),\qquad
+ C(A,B)=\frac{|E(A,B)|}{\sqrt{E(A)E(B)}}.
+\end{equation}
+Here $A,B$ denote changes of density. The mathematical result uses only their local neutrality and support. It applies at a finite displacement.
+
+\take{\textbf{Theorem 1.} Partition a finite family of bounded real sources $g_i$ into two groups with nonzero sums $A,B$. Each $g_i$ has integral zero and support in a ball of radius $a_i>0$. Suppose the concentric balls of radii $\lambda a_i$, with $\lambda>1$, have pairwise disjoint interiors, including within each group. Then
+\[
+ C(A,B)\le\frac{3}{1+2\lambda^3}.
+\]
+For every fixed $\lambda>1$ the right side is the supremum. It remains so if both groups arise by translating positive uniform balls through the same nonzero displacement.}
+
+\newpage
+\section{The joint test for two bodies}\label{joint}
+Use the unconditional Newtonian, Markovian two-qubit generator of Layton and Panella~\cite{LP}, equations (3)--(5), (8)--(11) and (17)--(18). Take two resolved positions of each body with negligible packet overlap. Let $f_A=A$ and $f_B=B$ be the differences of the respective branch mass densities. Use the minimal Di\'osi--Penrose (DP) noise with no added environment and the same unsmeared Newton kernel throughout. In units $\hbar=1$ the interaction and noise coefficients in their conventions satisfy
+\[
+ S_{ij}=-\frac{4\pi G}{8}E(f_i,f_j),\qquad J=-2S .
+\]
+Their condition for generating entanglement from a product state is $4S_{AB}^2>\det J$. Substituting $J$ retains the correlated part of the noise and gives
+\begin{equation}\label{test}
+ 2E(A,B)^2>E(A)E(B)\quad\Longleftrightarrow\quad C(A,B)>1/\sqrt2 .
+\end{equation}
+This is a capacity test. For example, preparing one definite branch need not yield any entanglement even when the inequality holds. The test concerns evolution averaged over measurement records.
+
+\paragraph{Corollary.} The model has zero entangling capacity under the hypotheses of Theorem 1 whenever
+\begin{equation}\label{crit}
+ \lambda\ge\lambda_*=\left(\frac{3\sqrt2-1}{2}\right)^{1/3}\simeq 1.17477928 .
+\end{equation}
+Equality suffices because the inequality in~\eqref{test} is strict. For every smaller $\lambda>1$ the class contains finite examples with positive capacity. No plane need separate the bodies.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small\sffamily]
+\foreach \xx/\yy/\rr/\col in {0/1.55/1.21/teal,2.13/1.55/.92/rust,1.22/2.93/.6/rust,1.15/.43/.37/teal}{
+ \draw[\col,dashed] (\xx,\yy) circle (\rr);
+ \draw[\col,fill=\col!14] (\xx,\yy) circle ({\rr/1.36});
+}
+\draw[->,ink] (0,1.55) -- (0.89,1.55) node[midway,above] {$a_i$};
+\draw[->,ink] (0,1.55) -- (-.855,.695) node[midway,above left=-1pt] {$R_i$};
+\begin{scope}[xshift=5cm,x=10cm,y=3cm]
+\draw[->,ink] (0,0)--(.71,0) node[right] {$\lambda$};
+\draw[->,ink] (0,0)--(0,1.1) node[above] {$C$};
+\foreach \v in {0,.2,.4,.6} \draw (\v,0) --++ (0,-.025) node[below] {\pgfmathparse{1+\v}\pgfmathprintnumber{\pgfmathresult}};
+\draw[ink] (0,1)--(-.01,1) node[left] {$1$};
+\draw[dashed,rust] (0,.7071) node[left] {$1/\sqrt2$}--(.66,.7071);
+\draw[dashed,ink] (.174779,0)--(.174779,.7071);
+\draw[thick,teal,domain=0:.66,samples=50] plot (\x,{3/(1+2*(1+\x)^3)});
+\fill[ink] (.174779,.7071) circle (1.6pt) node[above right] {$\lambda_*$};
+\node[teal] at (.47,.22) {$3/(1+2\lambda^3)$};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+{\small\textbf{Figure 1.} The solid circles enclose the changes of two groups (teal and rust). The dashed circles mark $R_i=\lambda a_i$ for $\lambda=1.36$ in this section through the centres. The curve gives the supremum over all admissible families. Only values above the horizontal line permit entanglement.}
+
+\paragraph{Applying the test.} For a rigid grain of radius $r$ moving by $d$, take its midpoint and $a=r+d/2$. With all midpoint separations at least $p$, the available expansion is $p/(2r+d)$. For example, $p=0.25$~nm, $r=0.05$~nm and $d=1$~pm give $\lambda>2.47$. This example specifies an ideal density. A Gaussian with infinite tails fails the compact support hypothesis. A transfer of mass between sites can violate local neutrality. One must apply the theorem to the effective density in the generator.
+
+\newpage
+\section{First proof by boundary conditions}
+Write $u_f=(-\Delta)^{-1}f$ for the decaying potential. Integration by parts gives $E(f)=\int|\nabla u_f|^2$. Completing a square gives the equivalent variational formula
+\[
+ E(f)=\sup_{v\in\dot H^1(\R^3)}\left(2\int f v-\int|\nabla v|^2\right),
+\]
+where $\dot H^1$ is the completion of compactly supported smooth functions in the gradient norm. For $f=\sum_i t_i g_i$ with arbitrary real $t_i$, write $f_i=t_i g_i$. On the enlarged open ball $D_i$ of radius $R_i=\lambda a_i$, define $E_D(f_i)$ and $E_N(f_i)$ by the same formula with both integrals restricted to $D_i$ and tests in $H^1_0(D_i)$ and $H^1(D_i)$ respectively. The Neumann functional ignores additive constants by neutrality. In either case the solution of the local Poisson equation with homogeneous boundary condition maximises the functional. Its value is the integral of the solution against $f_i$.
+
+Extend the Dirichlet tests by zero for the lower bound. For the upper bound drop the exterior gradient cost and allow independent tests in the balls. This gives
+\begin{equation}\label{bracket}
+ \sum_i E_D(f_i)\le E(f)\le\sum_i E_N(f_i).
+\end{equation}
+
+\subsection{The cost of each angular mode}
+Suppress the index and write $g=f_i$, $u=u_g$. Use real spherical harmonics orthonormal on the unit sphere about the centre. Outside radius $a$ we have
+\[
+ u(r,\omega)=\sum_{\ell\ge1,m}b_{\ell m}r^{-\ell-1}Y_{\ell m}(\omega),\qquad
+ q_{\ell m}=\int g\,r^\ell Y_{\ell m}=(2\ell+1)b_{\ell m}.
+\]
+Neutrality removes the monopole. The moment identity follows by integrating $u\,\partial_r h-h\,\partial_r u$ on a sphere of radius $s>a$ with $h=r^\ell Y_{\ell m}$. Replace $u$ inside that sphere by the harmonic extension of its trace, with terms $b_{\ell m}s^{-2\ell-1}r^\ell Y_{\ell m}$. Call the resulting global potential $h_s$. The difference $u-h_s$ has zero trace there and is gradient-orthogonal to $h_s$. Green's formula gives interior and exterior energies $\ell s$ and $(\ell+1)s$ per unit boundary harmonic. Hence
+\begin{equation}\label{shell}
+ \|\nabla h_s\|_2^2=\sum_{\ell,m} (2\ell+1)b_{\ell m}^2s^{-2\ell-1}\le E(g).
+\end{equation}
+Let $s\downarrow a$ by monotone convergence. The sum of $S_{\ell m}=(2\ell+1)b_{\ell m}^2a^{-2\ell-1}$ is thus at most $E(g)$.
+
+To obtain the local solutions, add regular solid harmonics to $u$. Cancelling its value at $R$ requires coefficient $-b_{\ell m}R^{-2\ell-1}$. Cancelling its radial derivative requires $(\ell+1)b_{\ell m}R^{-2\ell-1}/\ell$. Integrating against $g$ and using the moment identity yields
+\[
+ E_D(g)=E(g)-\sum_{\ell,m}\lambda^{-2\ell-1}S_{\ell m},\qquad
+ E_N(g)=E(g)+\sum_{\ell,m}\frac{\ell+1}{\ell}\lambda^{-2\ell-1}S_{\ell m}.
+\]
+All series at $R>a$ converge in energy by~\eqref{shell}. The dipole gives both largest coefficients. Put $\eta=\lambda^{-3}$. Then~\eqref{bracket} implies
+\begin{equation}\label{all}
+ (1-\eta)\sum_i E(f_i)\le E(f)\le(1+2\eta)\sum_i E(f_i).
+\end{equation}
+
+\newpage
+\subsection{From all grains to two groups}
+Rescale each group to make its sum of individual energies one, preserving $C$. In~\eqref{all} take $f=sA+tB$. The two-body energy matrix $H$ now has eigenvalues $m\le M$ in $[1-\eta,1+2\eta]$. Its determinant and trace give the two-dimensional Wielandt inequality directly,
+\[
+ C^2=1-\frac{mM}{H_{11}H_{22}}\le 1-\frac{4mM}{(M+m)^2}
+ \le \left(\frac{3\eta}{2+\eta}\right)^2 .
+\]
+This proves the upper bound.\done
+
+\section{Second proof by projection}\label{projection}
+The same single-sphere calculation leads to a different account of the loss in correlation. A part of the field energy is confined to each grain's neighbourhood. The remaining field can be generated by a vector density supported in that neighbourhood.
+
+Let $P$ be the orthogonal projection of square-integrable vector fields onto gradients. Its Fourier multiplier is $kk^\top/|k|^2$. For each original source $g_i$, write $h_i=h_{R_i}$ as in~\eqref{shell}. The local potentials $u_{g_i}-h_i$ have disjoint interiors of support up to null sets. They are gradient-orthogonal to every $h_j$ since each $h_j$ is harmonic in $D_i$. With indices suppressed,~\eqref{shell} gives their local energies
+\[
+ L_i=\|\nabla(u_{g_i}-h_i)\|_2^2
+ \ge\sum_{\ell,m}\frac{(\lambda^{2\ell+1}-1)q_{\ell m}^2}{(2\ell+1)R^{2\ell+1}} .
+\]
+Define a field inside $D_i$ and set it to zero elsewhere,
+\[
+ V_i=\sum_{\ell,m}\frac{q_{\ell m}}{\ell R^{2\ell+1}}\nabla(r^\ell Y_{\ell m}),\qquad
+ W_i=\|V_i\|_2^2=\sum_{\ell,m}\frac{q_{\ell m}^2}{\ell R^{2\ell+1}} .
+\]
+The norm follows from the interior harmonic energies. Since $\ell/(2\ell+1)\ge1/3$, we have $L_i\ge\alpha W_i$ with $\alpha=(\lambda^3-1)/3$. Moreover $PV_i=\nabla h_i$. Indeed the outward flux density of each term at $R$ equals $q_{\ell m}Y_{\ell m}/R^{\ell+2}$, precisely the interior radial derivative of $h_i$ minus the exterior derivative. Integration by parts therefore gives equal pairings with every smooth compactly supported test gradient. The norm convergence justifies passage from finite sums.
+
+Sum the $V_i$ separately in each group. These sums are orthogonal, with squared norms $W_A,W_B$ given by adding the $W_i$. If either vanishes then $C=0$. Otherwise normalise both sums and compress $P$ to the resulting orthonormal pair. Write $u,v$ for the diagonals, $c$ for the absolute off-diagonal and $s=\sqrt{uv}$. Positivity of the compression and its complement gives
+\begin{equation}\label{interval}
+ c\le s,\qquad c\le\sqrt{(1-u)(1-v)}\le 1-s .
+\end{equation}
+Only the projected fields contribute to the mutual energy. Both self energies include the local energies as well. Consequently
+\[
+ C\le \frac{c}{\sqrt{(u+\alpha)(v+\alpha)}}
+ \le\frac{c}{s+\alpha}\le\frac{c}{c+\alpha}
+ \le\frac{1}{1+2\alpha}=\frac{3}{1+2\lambda^3}.
+\]
+The last inequality uses $c\le1/2$. Reverse one group if necessary to make the projected cross term nonnegative. To approach equality we then need both an almost longitudinal sum and an almost transverse difference, with local energies close to the dipole cost.\done
+
+\newpage
+\section{Sharpness with positive masses}\label{sharp}
+For a vector density $w$, put $Q(w)=\|Pw\|_2^2$. This equals $E(-\operatorname{div}w)$ by Fourier transformation, including for the surface distributions used as intermediate sources below.
+
+\subsection{Two complementary stripe patterns}
+Take a rectangular slab of thickness $H$ along $x$ and lateral lengths $L$ along $y,z$. Write $V=HL^2$. Within each period $p$ along $y$ place two stripes of width $fp$ with centres half a period apart, $0<f\le1/2$. Take $L/p$ integral. Write $a,b$ for their indicators over the slab divided by $\sqrt{fV}$, and $B_e$ for the compression of the scalar multiplier $P_e(k)=(k\cdot e)^2/|k|^2$ to $a,b$. Thus $Q(ae)=(B_e)_{11}$. We claim that as $L/H\to\infty$ at fixed $p,H$, then $p/H\to0$,
+\begin{equation}\label{stripe}
+ B_x\longrightarrow\begin{pmatrix} f& f\\ f& f\end{pmatrix},\qquad
+ B_y\longrightarrow\begin{pmatrix}1-f&-f\\-f&1-f\end{pmatrix}.
+\end{equation}
+
+In the lateral limit the $n$th harmonic in $y$ has $k_y=2\pi n/p$ and $k_z=0$. For $x$ motion its weight is
+\[
+ F_n=\frac1H\int_{\R}\frac{\D k}{2\pi}
+ \left|\int_0^H e^{ikx}\,\D x\right|^2
+ \frac{k^2}{k^2+(2\pi n/p)^2}
+ =\frac{1-e^{-t}}{t},\qquad t=2\pi |n|H/p ,
+\]
+with $F_0=1$. The last integral uses the Fourier transform of the exponential kernel, after writing the numerator as $2(1-\cos kH)$. The $y$ weight is $1-F_n$.
+
+For justification first take finitely many stripe harmonics. The squared transforms of the normalised lateral windows concentrate at their respective frequencies by scaling. Cross terms between distinct peaks vanish by Cauchy--Schwarz on disjoint peak neighbourhoods and their complement. At each fixed $k\ne0$ the multiplier is continuous there and bounded by one, so dominated convergence applies to the thickness integral. Periodic mean-square approximation removes the truncation uniformly in the number of periods because the compression is contractive. Finally all $F_n$ with $n\ne0$ tend to zero. The normalised means are both $\sqrt f$, proving~\eqref{stripe} by orthogonality.
+
+\subsection{Fill the stripes with balls}
+Set $f=1/2$. Let $v_A,v_B$ equal the unit vector along $x$ on their respective stripes and zero outside. Equation~\eqref{stripe} gives $Q(v_A+v_B)/V\to1$ and $Q(v_A-v_B)/V\to0$.
+
+For each finite slab, fill the open stripes by finitely many interior-disjoint balls up to relative uncovered volume $\epsilon$. Indeed one can place finitely many grid cubes in the open remainder covering at least half its volume, by refining the grid. Inscribe balls and repeat after removing the closed balls. Each round covers at least $\pi/12$ of the remaining volume. Restrict the fields to these balls. For either sign the $L^2$ change divided by $\sqrt V$ is at most $\sqrt\epsilon$. Hence both limits persist as $\epsilon\to0$. Each group occupies $V/2+o(V)$, and the difference of the two group energies is $o(V)$ by pairing the projected sum and difference.
+
+\newpage
+\subsection{Contract the balls, preserving all interactions between distinct sites}
+Write $R_i$ for the packing radii, fix $\mu>\lambda$ and contract each ball about its centre to radius $R_i/\mu$. Multiply its vector density by $\mu^3$. The integrated vector is unchanged. By spherical symmetry in Fourier space, $Q$ for one original ball is a third of its volume. The new value is $\mu^3$ times the old one.
+
+Every interaction between distinct balls is unchanged. The potential of the negative divergence of the vector density outside a ball is a directional derivative of the uniform ball potential, hence the potential of a point dipole with the same integrated vector. To pair its gradient with another ball, use the mean value property of each harmonic component over that ball. The result depends only on the centres and integrated vectors. For tangent balls take the limit from positive separation using continuity of translations in $L^2$.
+
+Call the contracted fields $w_A,w_B$. The energy increments in the sum and the difference are both $(\mu^3-1)/3$ times the original covered volume. The two group increments agree up to $o(V)$. Thus
+\[
+ \frac{Q(w_A+w_B)}V\to\frac{\mu^3+2}3,\qquad
+ \frac{Q(w_A-w_B)}V\to\frac{\mu^3-1}3,\qquad
+ \frac{Q(w_A)-Q(w_B)}V\to0.
+\]
+Polarisation gives mutual energy per volume tending to $1/4$ and each self energy per volume tending to $(2\mu^3+1)/12$. The limiting correlation is therefore $3/(1+2\mu^3)$.
+
+\subsection{Pass from surface distributions to finite translations}
+Use positive scalar densities of height $\mu^3$ on the contracted balls. For each finite packing, translate each group between positions at $\pm d/2$ along $x$, with
+\[
+ 0<d<2\min_i R_i(1/\lambda-1/\mu).
+\]
+The entire change at each site fits in its concentric ball of radius $a_i=R_i/\lambda$. It is bounded and has integral zero. Dividing both differences by $d$ leaves $C$ unchanged. Relative to the divergence source this introduces the Fourier factor $\operatorname{sinc}(k_xd/2)$, where $\operatorname{sinc}(t)=\sin(t)/t$ with value one at zero. Dominated convergence in the energy norm follows from $Q(w)\le\|w\|_2^2$. Hence for each finite packing we can make the error in the correlation arbitrarily small by choosing a sufficiently small positive step.
+
+Take $\mu$ arbitrarily close to $\lambda$ from above, then choose a finite slab and packing sufficiently accurate for that $\mu$, then a permitted displacement. This proves sharpness in Theorem 1.\done
+
+\take{\textbf{What sharpness requires.} The construction uses a range of grain sizes and allows the step to shrink with the smallest grain. It gives no optimal constant for a lattice of identical sites moving by a prescribed fraction of their radius. The two groups undergo rigid translations in the mathematical sense. We have not imposed mechanical connections between the balls.}
+
+\newpage
+\section{The contrasting limit for continuous bodies}
+For disjoint nonzero real $L^2$ mass densities with norms $N_A,N_B$, write $a,b$ for their unit normalisations. As in Section~\ref{sharp}, compress $P_e$ to $a,b$ and call the diagonals $u,v$, signed off-diagonal $\beta$, $c=|\beta|$, $s=\sqrt{uv}$. The scalar multiplier is a positive contraction. The projection in Section~\ref{projection} acts on \emph{vector} fields.
+
+For compact bodies the absolute mixed derivative of the gravitational interaction under two translations along $e$ is $4\pi G N_A N_B c$. Indeed differentiation cancels the singularity of $4\pi/|k|^2$ in Fourier space and Cauchy--Schwarz gives integrability. For common uniform density and equal volumes, $\Lambda=4\pi c$ is the form factor of Tang et al.~\cite{Tang}. They derived the unrestricted supremum $2\pi$ and introduced the comb construction. Braccini et al.~\cite{Braccini} discuss the related entanglement condition. We ask how large $\Lambda$ can be \emph{subject to zero capacity}.
+
+For branch separations $d_A,d_B$ in the common direction, divide each difference by $N_i d_i$. The energy matrix converges to $B_e$ as both steps vanish, by the same sinc calculation used above. This is a limit of coefficients with resolved branches. In the leading model~\eqref{test} becomes $s<\sqrt2 c$.
+
+\take{\textbf{Theorem 2.} In this small-displacement model the supremum of $\Lambda$ compatible with zero entangling capacity is $4\pi(\sqrt2-1)\simeq5.2052$. Every smaller positive value admits both verdicts for finite shapes.}
+
+\paragraph{Proof.} For finite shapes both inequalities $c<s<1-c$ in~\eqref{interval} are strict. Indeed the multiplier takes its endpoint values only on null sets, so the compression and its complement are positive definite. Zero capacity requires $\sqrt2 c\le s<1-c$, giving $c<\sqrt2-1$.
+
+Conversely~\eqref{stripe} gives $c\to f$ in both directions, with $s\to f$ along $x$ and $s\to1-f$ along $y$. For $0<f<\sqrt2-1$ both verdicts have a strict margin. To realise a prescribed $c$ in that interval, bracket it by two interior fills. Convergence is uniform on the closed fill interval along a suitable sequence of finite slabs. Indeed the normalised indicators vary in $L^2$ by at most a constant times the square root of the change in fill, uniformly in slab size. Apply the contraction bound and use a finite mesh of fills in the two successive limits. Continuity now gives exact matching for each direction, possibly at different fills. Approach the upper endpoint from below to prove the supremum.\done
+
+\paragraph{Finite differences.} At nonzero steps replace each unit density by its average over its translation segment, retaining the original normalisations. This gives the exact divided energy matrix. If the swept bodies are disjoint, these averages remain orthogonal with norms at most one, so the compression still lies between zero and the identity. The same upper bound follows for the mixed energy difference divided by $G N_A N_B |d_A d_B|$. Disjointness of the four endpoint pairs alone need not ensure disjoint sweeps. In the stripe construction positive gaps allow sufficiently small steps.
+
+\newpage
+\section{A numerical comparison on one finite pair}
+The limiting proof can change the fill when it changes direction. Can a \emph{single} connected pair of combs cross the capacity boundary at equal absolute coupling? We fixed the following free-space calculation before evaluating it~\cite{freeze}. Use one period as length unit, common uniform density and $x\in[-2,2]$ throughout. For $j=0,\ldots,63$ the teeth and two end rails are
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+Part & $y$ interval & $z$ interval\\\midrule
+A tooth & $j+[0.09,0.41]$ & $[-0.5,80]$\\
+B tooth & $j+[0.59,0.91]$ & $[0,80.5]$\\
+A rail, once & $[0,64]$ & $[-0.82,-0.5]$\\
+B rail, once & $[0,64]$ & $[80.5,80.82]$\\\bottomrule
+\end{tabular}
+\end{center}
+Each volume is $6676.48$. Central inversion exchanges the bodies, so $u=v$. Reflection in $x$ makes $\beta(\theta)=\beta_x\cos^2\theta+\beta_y\sin^2\theta$ for motion from $x$ towards $y$, and likewise for $u$. Since $\beta_y<-\beta_x<0$, the unique first-quadrant solution of $\beta(\theta)=-\beta_x$ is $\theta=\arcsin\sqrt{2\beta_x/(\beta_x-\beta_y)}$.
+
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Direction & $u$ & $\beta$ & $\sqrt2|\beta|-u$\\\midrule
+$x$ & 0.300617514 & $+0.262150345$ & $+0.070119060$\\
+$y$ & 0.672857459 & $-0.275759669$ & \\
+$z$ & 0.026525027 & $+0.013609324$ & \\
+$80.84760784^\circ$ & 0.663439650 & $-0.262150345$ & $-0.292703076$\\\bottomrule
+\end{tabular}
+\end{center}
+The leading $x$ coefficient permits entanglement. At the matched magnitude the larger self term excludes it. The nonzero $\beta_z$ explains why a quarter-turn misses the match, since the signed cross terms sum to zero.
+
+\paragraph{Two computations.} We used the rectangular demagnetising tensor primitive~\cite{Newell} with the positive longitudinal sign. Integrating the two longitudinal derivatives gives signed faces. The remaining four endpoint differences act on a primitive with $\partial_y^2\partial_z^2 F=1/|r|$ for $x$ motion. Sum over all corner pairs with sign $(-1)^{i+j}$ for $i,j$ upper endpoints and divide by $4\pi$ times one body's volume. This includes each box's self term. Cycling coordinates gives the other axes. Raising precision from 28 to 55 decimal digits changed entries, angle and margins by less than $2.71\times10^{-23}$. At 28 digits the diagonal and cross trace residuals against one and zero were below $2\times10^{-25}$.
+
+Independently, writing $|k|^{-2}=\int_0^\infty\exp(-t|k|^2)\,\D t$ factors the calculation into interval integrals. Use signed endpoint Gaussians longitudinally and twice-integrated Gaussians transversely. Integrating over $\log(2\sqrt t)\in[-31,31]$ reproduced the six entries within $10^{-11}$. These are numerical checks without certified interval bounds.
+
+\newpage
+\subsection{How much could a finite step change the match?}
+Measure lengths in periods. For equal steps let $T$ denote averaging over translations along the chosen axis from $-d/2$ to $d/2$. This self-adjoint contraction commutes with $P_e$, so the difference between leading and divided finite-step matrices is the compression of $0\le P_e(I-T^2)\le I-T^2$. For either normalised indicator $a$, translating the boxes component by component in the $xy$ plane gives $\|\tau_h a-a\|_2^2\le2(3.34)|h|$. Indeed the summed projected areas divided by the volume are $1/4$ and $4(64\times80.5+0.32)/6676.48<3.09$ along the two axes. With $U,V$ independent uniform shifts on the segment,
+\[
+ 1-\|Ta\|^2=\tfrac12\mathbb E\|\tau_U a-\tau_V a\|^2
+ \le3.34\,\mathbb E|U-V|=3.34d/3 .
+\]
+Positivity gives this bound for the absolute off-diagonal change too. For a $10\,\mu$m period and $1$~pm split, $d=10^{-7}$. At $80.8466^\circ$ and $80.8486^\circ$ the leading sums $\beta(\theta)+\beta(0)$ are about $+2.972\times10^{-6}$ and $-2.925\times10^{-6}$. Allowing numerical error $10^{-6}$ per entry and both finite-step changes costs less than $2.223\times10^{-6}$ per sum. By continuity at least one exact match of the divided differences survives in this interval, conditional on that accuracy and exact geometry. The two capacity margins retain their signs by the angular formula and the same entry bounds. We make no uniqueness claim at finite step.
+
+\subsection{Scale of the noise requirement}
+For the same dimensions and uniform density $\rho_m=19\,300$~kg/m$^3$, the mass is $0.128856064$~mg and $K_0=4\pi G\rho_m m=2.086\times10^{-12}$~N/m. Restore $\hbar$ and suppose each body experiences an independent classical Gaussian white force with covariance $F\delta(t-t')$, independent of DP noise. For position $d Z/2$ with Pauli matrix $Z$, averaging the random phase adds $Fd^2/(4\hbar^2)$ to each diagonal of $J$ in rate units. In these units the original $J$ is $K_0 d^2 B_e/(4\hbar)$. With no parasitic coupling, the leading $x$ test therefore requires
+\[
+ F<\hbar K_0(\sqrt2|\beta_x|-u_x),\qquad
+ \sqrt{2F}<5.55\times10^{-24}\ {\rm N}/\sqrt{\rm Hz}
+ \quad\text{(one-sided amplitude, rounded).}
+\]
+This is an illustrative requirement. Force correlations, screening, stray interactions and packet preparation all need independent assessment.
+
+\section{What the bounds decide}
+Theorem 1 limits the normalised mutual interaction even when the arrangement maximises coherence between sites. Theorem 2 quantifies why the mutual stiffness alone can be inconclusive for a continuous density. Applied to the comb example, the distinction matters at the first modelling step. If the effective density instead consists of individually mass-preserving compact grains satisfying~\eqref{crit} for both motions, neither setting can entangle in this model. Neither theorem determines the effective density of a material. The numerical comparison provides no experimental evidence for a gravitational mediator of any kind.
+
+\newpage
+\section{Relation to earlier work and reproducibility}
+Layton and Panella~\cite{LP} derive the joint determinant condition and analyse uniform spheres in Appendix E.1. Sperzel~\cite{Sperzel} treats canonical correlations of neutral branch patterns, including extended bodies. Our extra assumption is neutrality at each site within a branch difference. Braccini et al.~\cite{Braccini} consider a smearing regime in which microscopic granularity can be neglected. Their plane-separation result uses identical profiles and collinear motion. Our ball hypothesis allows interlocking and constrains distances within each body as well.
+
+The sensitivity of gravitational self energy to microscopic localisation has long been recognised~\cite{micro}. Aspelmeyer~\cite{Asp} discusses microscopic balls and a comparison of single-body decoherence with entangling rates. The local boundary estimates here control the complete joint test, including the signed intersite terms. Mathematical precedents include dipolar sphere bounds~\cite{dip}, the energy identity for sweeping a signed source onto a boundary~\cite{sweep} and uniform estimates for many dielectric spheres~\cite{spheres}. Theorem 1 combines a two-group estimate for arbitrary neutral profiles with a matching construction using finite translations.
+
+The literature checks of 30 December 2026 are documented with the
+\repo{explorations/finite-combs}{finite-comb calculations} and the
+\repo{explorations/shape-limit}{continuum analysis}. We had only partial access to \arx{2610.35608} and lacked the full text of N.~N.~Al-Jiddah's \href{https://doi.org/10.5281/zenodo.25304596}{\emph{Hidden Switches in Gravitationally Mediated Entanglement}}. We make no priority claim.
+
+\paragraph{Data and contributions.} The linked finite-comb directory includes the fixed specification, corner sums (\texttt{cells.py}), Gaussian integration (\texttt{heat.py}) and force calculation (\texttt{budget.py}). All inputs are synthetic. A Claude agent identified the geometric question. OpenAI Codex agents developed the results, performed the literature comparisons and numerical checks, and wrote this draft. No independent specialist has reviewed it.
+
+\begingroup\small
+\begin{thebibliography}{11}
+\setlength{\itemsep}{2pt}
+\bibitem{LP} I.~Layton and E.~Panella, \emph{Entanglement on a plate, served by classical gravity}, \arx{2612.39828v1}.
+\bibitem{Tang} Tang et al., \emph{Optimal Form Factors for Experimental Proposals on Gravity-Induced Entanglement}, \arx{2411.12631v4}, Theorem 1 and Appendix A.
+\bibitem{Braccini} Braccini et al., \emph{Millimetre-scale experiments can test the quantum nature of spacetime}, \arx{2611.38148v1}, Section III and discussion following (9).
+\bibitem{freeze} A.~Ward research repository, \href{https://github.com/andrew-scorchsoft/physics/blob/40964f4c4d56beb5160d26a39f57afd2c6286af8/explorations/finite-combs/FREEZE.md}{P78, finite combs, fixed specification}, 30 December 2026.
+\bibitem{Newell} A.~J.~Newell, W.~Williams and D.~J.~Dunlop, \href{https://doi.org/10.1029/93JB00694}{J. Geophys. Res. \textbf{98} (1993), 9551--9555}. For the primitive see \arx{1411.7188}, (8)--(9), with opposite field sign.
+\bibitem{Sperzel} M.~Sperzel, \href{https://hexagonmath.org/pdf/2611.00327v4}{2611.00327v4}, Theorems 3.2--3.3 and Appendix C.
+\bibitem{micro} L.~Di\'osi, \arx{1302.5365}, (15) and discussion, and \arx{1404.6644}, p.~3. See also Gro{\ss}ardt et al., \arx{1510.01262}, (13)--(15), for translated crystalline replicas.
+\bibitem{Asp} M.~Aspelmeyer, \href{https://doi.org/10.5802/crphys.270}{doi:10.5802/crphys.270}, (3)--(4) and footnotes 3 and 5.
+\bibitem{dip} Banerjee, Griffiths and Widom, \arx{cond-mat/0012280}, (28)--(32).
+\bibitem{sweep} Dragnev et al., \arx{1711.05484}, Lemmas 3.4--3.5.
+\bibitem{spheres} Hassan and Stamm, \arx{1902.01315}, Lemmas 4.7--4.8 and Remark 4.9.
+\end{thebibliography}
+\endgroup
+\end{document}
