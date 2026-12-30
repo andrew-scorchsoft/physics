@@ -10,16 +10,17 @@ Supergravity, the low-energy limit of string theory, has exact solutions in whic
 
 It's for the STU model and its close relatives (duality group SL(2) × SO(2,m)), at the classical level.
 
-- **If the matrix has no negative eigenvalue, the solution is causal.** Time runs forwards everywhere, with an explicit margin set by the entropies of the black holes.
+- **If the matrix has no negative eigenvalue, the solution is causal.** Each charge must also pass a simple check of its own, set out in the paper's recipe. Time runs forwards everywhere, with an explicit margin set by the entropies of the black holes.
 - **The reverse holds too.** If there are no closed timelike curves and the quartic invariant I4 is positive, the matrix has no negative eigenvalue. This needs a mild condition at centres without a horizon.
 - **One point tests a whole family.** Causality can't be lost part-way along a connected set of solutions. Manschot, Pioline and Sen expected something close to this in 2011.
 - **Entropies.** When black holes can be brought together through causal solutions, their entropies add up to no more than that of the combined black hole. Denef suggested this, and Sen noted in 2011 that there was "no direct proof".
-- **A 2017 conjecture.** Avila, Ramírez and Ruipérez conjectured this kind of test for smooth five-dimensional solutions. We prove it for Abelian fields, with two added conditions that rule out degenerate metrics.
+- **A 2017 conjecture.** Avila, Ramírez and Ruipérez conjectured this kind of test for smooth five-dimensional solutions. We prove it for Abelian fields, with two added conditions that rule out degenerate metrics, if "no closed timelike curves" is meant literally. They test for them with I4 ≥ 0 alone, and for that reading one direction is still open for three or more centres.
+- **Black holes in five dimensions.** The matrix also decides causality for five-dimensional solutions with horizons. Breunhölder and Lucietti called a related question "an important technical problem" in 2017. Our condition uses the positions too, so it doesn't show that their own constraints are enough.
 
 ## What isn't ours
 
 - The matrix for bubbles, the conjecture and the proof for two centres are from [1709.03985](https://arxiv.org/abs/1709.03985).
-- S. Kang proved the causal bound for one three-centre family three days before this ([Zenodo 25689429](https://zenodo.org/records/25689429)). The trick of turning space inside out about a point is there, and so is the form of the rotation term we use.
+- S. Kang proved the causal bound for one three-centre family before this, in a version dated 27 December 2026 ([Zenodo 25689429](https://zenodo.org/records/25689429)). The trick of turning space inside out about a point is there, and so is the form of the rotation term we use.
 - Bena and Warner contracted the bubble equations in 2007. Gaasbeek had a two-way test and the entropy result for two scaling centres in 2012. We couldn't find a copy of his 2007 thesis.
 
 For the general matrix, the complex kernel, the energy identity and the proof that causality is constant on components, we found no earlier example. We searched on 30 December 2026. [PRIOR-WORK.md](../../../explorations/go-for-gold/bubbles/PRIOR-WORK.md) and [PRIOR-WORK-2.md](../../../explorations/go-for-gold/bubbles/PRIOR-WORK-2.md) have the details and the gaps.
@@ -29,7 +30,8 @@ For the general matrix, the complex kernel, the energy identity and the proof th
 - [One AI referee](../../../explorations/go-for-gold/bubbles/REFEREE-EXTEND.md) redid the proofs with its own code. It found circular reasoning in one of them, and some overclaims. They're fixed here.
 - [Another agent](../../../explorations/go-for-gold/bubbles/blind/BLIND.md) was told the candidate criterion and the notation, and asked if it was true or false. It wasn't told that we believed it, and it didn't see our proofs. It proved both directions with the same kernel and identity, under narrower conditions, and found no mismatch in 1,863 solutions. It defined "regular" by the time function, so it didn't check the step that starts from closed timelike curves. Nobody has refereed its proof.
 - Two more referees checked the earlier five-dimensional results.
-- **Checked by nobody else:** the steps added while writing the paper. They're listed in section 12. The main ones are a simpler condition at centres without a horizon, which also widens Theorem 2, and one missing case in Theorem 3 (two-charge supertubes in five dimensions). [The drafter's test](reviews/drafter-supertubes.py) of that case found no mismatch in about 17,800 solutions ([output](reviews/drafter-supertubes.txt)).
+- [A second referee](reviews/referee-1.md) read the finished draft before seeing any notes, and redid every proof. It found no wrong step in the theorems, but asked for seven fixes, made here. The recipe could have passed a bad solution, and one argument was incomplete.
+- **Checked only by the referee who wrote them and the lead agent:** the proof for the case where I4 touches zero, a weaker condition at centres without a horizon, and the corollary on five-dimensional black holes.
 - No specialist has checked any of it.
 
 ## What it doesn't show

@@ -60,6 +60,8 @@ def report(G, h, X, rng=None, N=4000):
     """dict with the least non-trivial eigenvalue (relative), and the sampled minimum of (I4-|w|^2)/bound^2 or of I4."""
     rng = rng or np.random.default_rng(0); X = np.asarray(X, float)
     M, bad = matrix(G, h, X); assert bad < 1e-6, "Denef's equations fail"
+    for g in G:
+        t = np.linalg.eigvalsh(T(g, g)); assert t[0] > -1e-9*max(1, abs(t).max()), "a charge fails T(G,G) >= 0"
     k = kernel_size(G); e = np.linalg.eigvalsh(M); order = np.argsort(np.abs(e)); e = np.sort(np.delete(e, order[:k]))/np.abs(e).max()
     p = points(X, rng, N); _, S, I4 = fields(G, h, X, p); w2 = (omega(G, X, p)**2).sum(1); r = np.linalg.norm(p[:, None]-X[None], axis=2)
     root = lambda t: np.sqrt(max(np.linalg.det(t), 0))

@@ -1,0 +1,43 @@
+== ref_recipe.py
+[[ 7.  4. -3. -3.]
+ [ 4.  6. -2. -4.]
+ [-3. -2.  5.  3.]
+ [-3. -4.  3.  7.]] [ 1.6024  3.4418  4.     15.9558]
+sy12 1.0 sy1h -1.0 I4 [np.float64(1.0), np.float64(1.0), np.float64(1.0)]
+causal True least ratio 1.0000550020990133
+curl [-0.10517898 -0.24541763  0.11714215] J [-0.10517898 -0.24541763  0.11714215]
+S_h [[1.0, 0.0], [0.0, 1.0]]
+trap: Denef 0.0 eigenvalues [2. 2.] T(G,G) [[-3.0, 0.0], [0.0, -3.0]]
+   S at r=1 [[0.0, 0.0], [0.0, 0.0]]
+== ref_borderline.py
+largest ds^2/scale (must be negative): -2.392e-12
+least singular value of H_+ at I4=0 (must be positive): 2.122e-02
+== ref_entropy.py
+{'families': 3689, 'positive': 9, 'violate_when_positive': 0, 'not_positive': 3680, 'violate_when_not_positive': 3650} ; least (S-sum S_a)/S in positive families 0.176
+== ref_theorem3.py
+(M>0 off K0, causal where sampled, S11>0 at every e=(0,1) centre): count
+   (True, True, True) 1613
+   (False, False, True) 5255
+   (False, False, False) 2218
+skipped 0 ; when M>0: least S11 at such a centre 0.0178, least (I4-w^2)/(l0 l1 S11) more than 0.01 from the centres 1.000000502
+== ref_lemma2.py
+signature (2,2), kinds (1, 1) (1: (w,w)>0, 0: null, 2: rank two): worst relative error over 3 planes Q each 4.6e-14; M positive 4/4
+signature (2,2), kinds (1, 0) (1: (w,w)>0, 0: null, 2: rank two): worst relative error over 3 planes Q each 3.2e-15; M positive 4/4
+signature (2,2), kinds (0, 0) (1: (w,w)>0, 0: null, 2: rank two): worst relative error over 3 planes Q each 1.1e-15; M positive 4/4
+signature (2,2), kinds (1, 2) (1: (w,w)>0, 0: null, 2: rank two): worst relative error over 3 planes Q each 3.2e-14; M positive 4/4
+signature (2,4), kinds (1, 1) (1: (w,w)>0, 0: null, 2: rank two): worst relative error over 3 planes Q each 1.2e-13; M positive 4/4
+signature (2,4), kinds (1, 0) (1: (w,w)>0, 0: null, 2: rank two): worst relative error over 3 planes Q each 1.9e-14; M positive 4/4
+signature (2,4), kinds (0, 0) (1: (w,w)>0, 0: null, 2: rank two): worst relative error over 3 planes Q each 1.0e-15; M positive 4/4
+signature (2,4), kinds (1, 2) (1: (w,w)>0, 0: null, 2: rank two): worst relative error over 3 planes Q each 1.6e-14; M positive 4/4
+condition (N'): (y,y)=1e-15, w,y independent, Denef 3e-16: worst relative error 2.1e-13 in 3 cases (1 skipped, not converged)
+== ref_lucietti.py
+(1, 1, -1) l0 39.46 Denef 2e-16 horizon ok True least eigenvalue 1.29e-04 causal where sampled True
+(1, 1, -1) l0 10.09 Denef 4e-16 horizon ok True least eigenvalue 8.24e-04 causal where sampled True
+(1, 1, -1) l0 25.89 Denef 5e-15 horizon ok True least eigenvalue 3.94e-04 causal where sampled True
+(-1, 1, 1) l0 -22.71 Denef 2e-16 horizon ok True least eigenvalue 1.23e-04 causal where sampled True
+(-1, 1, 1) l0 -6.64 Denef 1e-15 horizon ok True least eigenvalue 2.12e-04 causal where sampled True
+(-1, 1, 1) l0 -13.23 Denef 1e-15 horizon ok True least eigenvalue 5.90e-04 causal where sampled True
+(3, -1, -1) l0 53.29 Denef 3e-15 horizon ok True least eigenvalue 1.39e-04 causal where sampled True
+(3, -1, -1) l0 89.06 Denef 3e-16 horizon ok True least eigenvalue 3.07e-05 causal where sampled True
+(3, -1, -1) l0 47.98 Denef 1e-15 horizon ok True least eigenvalue 4.32e-04 causal where sampled True
+(M>0, causal where sampled, mass>0): count {(False, False, True): 7898, (False, False, False): 3017, (True, True, True): 1937}
