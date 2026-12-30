@@ -1,0 +1,6 @@
+rigid-wall mu2 ball -85.819 ; slab trial <A> -78.959
+wall 0: lowest mu2 -130.6, norm 1.000000, weight below 0.95 muS: 0.920, mean -78.959
+wall 1: lowest mu2 -1828, norm 1.000000, weight below 0.95 muS: 0.915, mean -78.959
+wall 2: lowest mu2 -85.85, norm 1.000000, weight below 0.95 muS: 0.998, mean -78.959
+wall 3: lowest mu2 -2.392e+06, norm 1.000000, weight below 0.95 muS: 0.998, mean -78.959
+12 random positive-norm walls + exterior: bound violated in 0 ; smallest weight 0.205 ; smallest overlap/c_mu 1.345

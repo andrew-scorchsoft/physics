@@ -2,7 +2,7 @@
 
 **30 December 2026. AI-assisted, no specialist has checked it. This is separate from the theorem in [Gravity 36](../../../papers/gravity/gravity-36/README.md), which is about the empty solution.**
 
-**CONDITIONAL.** The proof is below. It rests on three assumptions, and one of them hasn't been derived for the real wall.
+**CONDITIONAL.** The proof is below. It rests on three assumptions. None has been fully derived for the real wall, and the third is the most open. A [final referee](F2-final-referee-wall.md) found that an earlier version of the statement claimed more than its assumptions gave. This is the corrected one.
 
 ## The question
 
@@ -14,24 +14,25 @@ Write the wall's Hubble rate as H and the AdS radius inside as L. Slice the insi
 
 **Assume**
 
-1. **Vacuum behind the wall.** Out to some depth behind the wall, the solution is one of the family.
-2. **A closed problem.** The small fluctuations of bulk and wall together have a conserved, self-adjoint evolution with de Sitter symmetry.
-3. **A healthy wall.** The kinetic energy is positive.
+1. **Vacuum behind the wall.** From the wall down to a depth D, in AdS radii, the background is one of the family, up to small corrections.
+2. **A closed problem.** The small fluctuations of everything (bulk, wall, core and whatever lies outside) have a conserved, self-adjoint evolution. It has de Sitter symmetry, at least while the mode grows.
+3. **No wrong-sign fields.** The kinetic energy of all of these is positive, once the gravity constraints are solved.
 
-**Then** the bubble has a growing mode if ρ_w > ρ\*, where ρ\* solves
+**Then** there is a growing disturbance if θ(ρ_w) − θ(ρ_w − D) > π, where θ(ρ) = νρ − arctan(ν tanh ρ).
 
-ν ρ\* = π + arctan(ν tanh ρ\*).
+- **If the vacuum reaches the centre**, that means ρ_w > ρ\*, where ν ρ\* = π + arctan(ν tanh ρ\*).
+- **For a large bubble**, it means D > π/ν.
 
-For a large bubble, a slab of vacuum deeper than π/ν behind the wall is enough. The growth rate, in proper time on the wall, is then at least about x_ν/L, where x_ν is the largest zero of the Bessel function K_iν. It doesn't matter what else the wall does: its tension, mass terms, extra fields and breaking of SU(3) drop out.
+The growth rate, in proper time on the wall, is at least that of a slab with rigid ends. That's zero at D = π/ν, and within 1% of x_ν/L by D = π/ν + 1. Here x_ν is the largest zero of the Bessel function K_iν. It doesn't matter what else the wall does: its tension, mass terms, extra fields and breaking of SU(3) drop out.
 
 ## Why
 
 1. A scalar χ(ρ) times a de Sitter mode of mass² μ²H² obeys −(sinh⁴ρ χ′)′ + m²L² sinh⁴ρ χ = μ² sinh²ρ χ. It grows if μ² < 0.
 2. Take a trial fluctuation that is zero at the wall and beyond. No wall term can see it. So the lowest μ² of the full problem is no higher than the lowest μ² with the field held at zero on the wall. This is where assumptions 2 and 3 are used.
-3. At μ² = 0 the regular solution is sin(θ)/sinh³ρ times a constant, with θ = νρ − arctan(ν tanh ρ). It first vanishes when θ = π, which is the condition above. Past that point the rigid-wall problem has μ² < 0.
+3. At μ² = 0 the regular solution is √(cosh²ρ + ν² sinh²ρ) sin θ/sinh³ρ, up to a constant. It first vanishes when θ = π, which is the condition for vacuum down to the centre. The general solution has sin(θ + φ) instead, so two rigid ends need θ to change by more than π. Past that point the rigid-wall problem has μ² < 0.
 4. For a large bubble the rigid-wall mode becomes z²K_iν, and its first zero gives the rate. ∎
 
-The steps are written out in [D2-survival-blind.md](D2-survival-blind.md) and [D1-background-blind.md](D1-background-blind.md). The full mode needn't sit near the wall. What's proved is that its overlap with a profile just behind the wall grows ([D4-hostile.md](D4-hostile.md)).
+The steps are written out in [D2-survival-blind.md](D2-survival-blind.md) and [D1-background-blind.md](D1-background-blind.md). The growing mode itself needn't sit near the wall. What's shown is this: if there's a cut-off outside, a disturbance that starts at rest just behind the wall keeps an overlap with its starting shape that grows at least this fast ([D4-hostile.md](D4-hostile.md), rechecked in [F2](F2-final-referee-wall.md)).
 
 ## Numbers
 
@@ -49,8 +50,8 @@ The authors' example has L ≈ 37 µm and today's dark energy, so HL ≈ 2.5 × 
 
 ## What isn't shown
 
-- **The wall's kinetic energy.** Nobody has derived it for this M5-brane with the special boundary conditions that dark bubble gravity uses. Two things soften this. Part of the 8, a triplet under the wall's leftover U(2), can't mix with the massless graviton or with uniform bending of the wall. And it would take at least as many wrong-sign fields as there are trapped growing modes, 15 or more in the example if the inside is vacuum right to its centre.
-- **The vacuum behind the wall.** The brane itself pushes on the unstable mode. A probe M5 on the two-sphere S₁ gives it a kick of order 1/N, where N is the number of flux units: about 1.1/N at p1 and 0.86/N at p2, in natural units, on at least one side of the wall ([T3-wall-source.md](T3-wall-source.md), NUMERICAL). Going inwards the disturbance grows. In the authors' example it becomes large about 36 AdS radii behind the wall, unless the conditions outside are tuned. So the inside isn't vacuum down to its centre, and nobody knows what is there. The argument above still works, because it needs only the first few AdS radii.
+- **The wall's kinetic energy.** Nobody has derived it for this M5-brane with the special boundary conditions that dark bubble gravity uses. Two things soften this. Part of the 8, a triplet under the wall's leftover U(2), can't mix with the massless graviton or with uniform bending of the wall. And it would take at least as many wrong-sign fields as there are trapped growing modes. If only the outer 30 AdS radii are vacuum, that's 6 for the weakest member and 13 or more near p1 and p2.
+- **The vacuum behind the wall.** The brane itself pushes on the unstable mode. A probe M5 on the two-sphere S₁ gives it a kick of order 1/N, where N is the number of flux units: about 1.1/N at p1 and 0.86/N at p2, in natural units, on at least one side of the wall ([T3-wall-source.md](T3-wall-source.md), NUMERICAL). Going inwards the disturbance grows. In the authors' example it becomes large about 36 AdS radii behind the wall, unless the conditions outside are tuned. So the inside isn't vacuum down to its centre, and nobody knows what is there. The argument should still work. The disturbance is tiny in the outer 9 or so AdS radii, and nothing deeper can send a signal to the wall before the mode is large. This is an argument, not a proof.
 - **Starting size.** Because of that kick, growth doesn't have to wait for quantum jitters, which we estimate are smaller, about N^(−3/2). How big the mode really is when a bubble forms is a CONJECTURE.
 - **Where it ends.** A growing mode in linear theory says nothing about the final state. It could settle somewhere harmless.
 - **Early times.** If HL is above the value in the table, this argument says nothing.
@@ -58,12 +59,12 @@ The authors' example has L ≈ 37 µm and today's dark energy, so HL ≈ 2.5 × 
 
 ## What it means for the model
 
-- **It doesn't rule the model out.** It removes one escape: the wall can't be what makes the vacua safe, unless it's unhealthy or the vacuum behind it is gone.
+- **It doesn't rule the model out.** It removes one escape: the wall can't be what makes the vacua safe, unless one of the three assumptions fails.
 - **What the model needs** is a reason why the growth ends in a state that still has a barely unstable brane. The tuning is about 1 part in 10⁶².
 
 ## What's already known
 
-- **Delgado and Redi, [hep-th/0301151](https://arxiv.org/abs/hep-th/0301151) (2003)** have the core of this for flat branes: below the bound there are always modes with m² of order −1/L², and a mass term on the brane doesn't cure them.
+- **Delgado and Redi, [hep-th/0301151](https://arxiv.org/abs/hep-th/0301151) (2003)** have the core of this for flat branes: below the bound, once there's enough room, there are modes with m² of order −1/L², and no given mass term on the brane cures them.
 - **Kaplan, Lee, Son and Stephanov, [0905.4752](https://arxiv.org/abs/0905.4752)** have the π/ν condition between two walls.
 - **Ghoroku and Yahiro, [hep-th/0211112](https://arxiv.org/abs/hep-th/0211112)** solved a scalar ending on a de Sitter brane, and stopped at the bound.
 - **[1807.01570](https://arxiv.org/abs/1807.01570) and [2612.31519](https://arxiv.org/abs/2612.31519)** already say that an unstable parent is a worry for dark bubbles.
@@ -72,4 +73,4 @@ What we add is a de Sitter wall with an explicit limit on HL, and the use on thi
 
 ## How it was checked
 
-The lead froze [a prediction](START.md) first. Two agents who weren't told it got the same threshold and rate. One evolved the scalar directly behind a moving mirror and matched the rates to about 1.5%. A fourth agent, told to break it, couldn't, but narrowed the wording. The brane's push was computed from one agent's formula by a second agent, with two independent codes for the mode. Nobody has checked the repaired "overlap grows" step except the agent who wrote it.
+The lead froze [a prediction](START.md) first. Two agents who weren't told it got the same threshold and rate. One evolved the scalar directly behind a moving mirror and matched the rates to about 1.5%. A fourth agent, told to break it, couldn't, but narrowed the wording. The brane's push was computed from one agent's formula by a second agent, with two independent codes for the mode. A [final referee](F2-final-referee-wall.md) rederived the threshold, checked all five rows of the table with its own code, and checked the "overlap grows" step. It asked for a more careful statement, which is now above. It didn't derive the wall's own action, and nobody has.

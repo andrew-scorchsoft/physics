@@ -39,7 +39,7 @@ For the rest of the family we found no earlier example. We searched arXiv, INSPI
 
 ## What it doesn't show
 
-- The theorem doesn't include the wall of the dark bubble. [A separate, conditional note](../../../explorations/unstable-worlds/independent-audit/WALL.md) finds that the vibration survives a large bubble if the wall's own fields have positive kinetic energy. Nobody has derived that for this wall.
+- The theorem doesn't include the wall of the dark bubble. [A separate, conditional note](../../../explorations/unstable-worlds/independent-audit/WALL.md) finds that the vibration survives a large bubble if the space just behind the wall is close to one of these solutions, and the whole system is closed with no wrong-sign fields. Nobody has derived these conditions for this wall.
 - It doesn't undo the authors' work on bubbles or uniform vibrations near their two points. Those conclusions stand.
 - It covers only solutions with the full SU(3) symmetry.
 - It doesn't prove the conjecture that all such spaces decay. It removes one set of possible counterexamples.
