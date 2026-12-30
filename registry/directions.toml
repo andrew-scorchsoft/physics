@@ -4321,7 +4321,7 @@ verdict = "No gravitational mechanism. Two narrower mathematical results with D2
 [[direction]]
 id = "D274"
 title = "Can a source shift every binding energy correctly after the material has already dressed itself?"
-status = "idea"
+status = "active"
 question = "Take a local interacting material with two inequivalent low-energy excitations and a stable composite. Without prescribing a stress coupling, can a stationary defect induce a leading long-range vertex proportional to total rest energy for all three under an open set of symmetry-preserving changes of their binding interaction? Does the same vertex respond correctly to a slow current?"
 why = "A positive answer would address the step missing from D259 and D273. A stable failure under changes of binding would exclude a class of apparent universal clock laws that match a single calibration."
 first = "At fixed independently measured source, isolate the residue at zero momentum. Vary a local interaction, compensate the one-particle gaps and compare the source derivative of the bound-state energy with that of the two separated particles. Price support stresses separately. Check the part odd under source rotation before claiming gravity."

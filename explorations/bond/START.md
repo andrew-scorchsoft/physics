@@ -1,0 +1,9 @@
+# D274 · Does gravity count the bond?
+
+30 December 2026. Andrew Ward posed the question and chose the tests. OpenAI Codex agents will investigate. This is our question. No claim that a literature problem is solved. No work on D275.
+
+**Purpose.** Give builders of emergent gravity and material analogues a falsifiable test of one physical vertex across a change of binding, bulk composition and energy flow. Check which other measurements predict its value.
+
+**Before claiming.** Main 0bd251d3 includes #133. No overlapping active claim or open PR found. Paired searches covered binding and molecular mixing, resonance and unbinding, Ward identities and invisible perturbations, critical strain and speed flow, dressed controls and susceptibility, dragging and rotating sources, extended bodies and screening, weak magnetism and proton form factors, free fall and fifth forces. Checked the retired questions, anomalies, papers, results, directions and open problem listings. [D259](../same-mass-clocks/CHARGE.md) already gives stationary rigidity. [R688–689](../relational-response/REVIEW-SUPPORT.md) require care with relative positivity. [R690](../relational-response/REVIEW-MODEL.md) misses an exchange clock. [R692](../relational-response/OUTSIDER.md) permits a second interaction. T10-21 supplies strain externally. None supplies an interacting matter vertex and its self-sourced pole.
+
+**First ways to fail.** Vary an allowed second interaction at fixed single gaps. Move the dimensionless dissociation point. Test two materials prepared along one local path. Reverse the source current. Copy a defective cell and swap the composition. Try independent interactions with identical ordinary data. Reject any claimed explanation that stipulates the energy insertion, including in a choice of dials. Screen prior work separately before derivations. Published controls are not predictions. Freeze synthetic tests separately.
