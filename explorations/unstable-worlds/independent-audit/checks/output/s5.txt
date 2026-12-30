@@ -1,0 +1,5 @@
+m2=-4.45: Gamma L in WALL units for shell width f*pi/nu: {0.99: 0.0, 1.05: 1.244, 1.5: 13.54, 2.0: 140.8, 3.0: 15220.0}  cutoff units, wide: 0.01204 (x=0.01204); tower ratio M2_0/M2_1=11672.5 vs e^(2pi/nu)=11689.2
+m2=-5.955: Gamma L in WALL units for shell width f*pi/nu: {0.99: 0.0, 1.05: 1.177, 1.5: 5.325, 2.0: 16.38, 3.0: 155.0}  cutoff units, wide: 0.18314 (x=0.18314); tower ratio M2_0/M2_1=90.0 vs e^(2pi/nu)=89.5
+m2=-6.25: Gamma L in WALL units for shell width f*pi/nu: {0.99: 0.0, 1.05: 1.19, 1.5: 5.128, 2.0: 14.62, 3.0: 118.8}  cutoff units, wide: 0.22177 (x=0.22177); tower ratio M2_0/M2_1=66.4 vs e^(2pi/nu)=65.9
+m2=-6.77: Gamma L in WALL units for shell width f*pi/nu: {0.99: 0.0, 1.05: 1.216, 1.5: 4.912, 2.0: 12.64, 3.0: 83.49}  cutoff units, wide: 0.28995 (x=0.28995); tower ratio M2_0/M2_1=44.1 vs e^(2pi/nu)=43.6
+m2=-7.2: Gamma L in WALL units for shell width f*pi/nu: {0.99: 0.0, 1.05: 1.239, 1.5: 4.808, 2.0: 11.6, 3.0: 67.15}  cutoff units, wide: 0.34588 (x=0.34588); tower ratio M2_0/M2_1=34.0 vs e^(2pi/nu)=33.5

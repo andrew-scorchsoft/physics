@@ -1,0 +1,12 @@
+GROWTH RATE: d ln|n.grad phi|/d(Ht) from PDE  vs lambda from separated eigenproblem
+  m2=-7.2 rho_w=3.5 N=1500: PDE slope (last 0.6) 4.0451   separated lambda 4.1256  Gamma*L=0.2494
+  m2=-7.2 rho_w=3.5 N=3000: PDE slope (last 0.6) 4.1052   separated lambda 4.1256  Gamma*L=0.2494
+  m2=-7.2 rho_w=4.0 N=1500: PDE slope (last 0.6) 7.8221   separated lambda 7.8804  Gamma*L=0.2888
+  m2=-7.2 rho_w=4.0 N=3000: PDE slope (last 0.6) 7.8918   separated lambda 7.8804  Gamma*L=0.2888
+  m2=-6.25 rho_w=4.0 N=1500: PDE slope (last 0.6) 4.2926   separated lambda 4.4851  Gamma*L=0.1644
+  m2=-6.25 rho_w=4.0 N=3000: PDE slope (last 0.6) 4.4245   separated lambda 4.4851  Gamma*L=0.1644
+THRESHOLD: m2=-7.20, rho*=2.3450
+  rho_w=2.0: max|flux| on eta in (1,2),(2,3),(3,4): 8.334e-03 5.789e-03 3.025e-03  slope(3.4,4)=-0.715 separated lambda=-0.6328936548074567
+  rho_w=2.2: max|flux| on eta in (1,2),(2,3),(3,4): 2.089e-02 1.761e-02 1.298e-02  slope(3.4,4)=-0.382 separated lambda=-0.2851684487149988
+  rho_w=2.5: max|flux| on eta in (1,2),(2,3),(3,4): 7.879e-02 1.084e-01 1.369e-01  slope(3.4,4)=0.210 separated lambda=0.3425077812486441
+  rho_w=2.7: max|flux| on eta in (1,2),(2,3),(3,4): 2.317e-01 5.289e-01 1.078e+00  slope(3.4,4)=0.688 separated lambda=0.8537562437444968
