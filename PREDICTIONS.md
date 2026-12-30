@@ -64,6 +64,9 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P64](#p64) | Does a fixed vertex follow a second binding interaction? | ✅ Came true | R640, R689, R692 |
 | [P65](#p65) | Does the binding defect survive a change of composition, size and distance? | ✅ Came true | P64, R640 |
 | [P66](#p66) | Can two molecular spectra exclude a whole ball of fixed sources? | ✅ Came true | R640, R689 |
+| [P67](#p67) | Does an exact response survive splitting two binding terms across controllers? | ✅ Came true | R698, R705 |
+| [P68](#p68) | Do interacting pairs still distinguish switched devices with long attached paths? | ✅ Came true | R545, R568 |
+| [P69](#p69) | Can a one-body probe distinguish equal-energy bonds across a longer bridge? | ✅ Came true | R568, R700 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P37](#p37) | One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave | ❌ Wrong | R513 |
@@ -114,6 +117,9 @@ These need two or more of our results together, so neither gives them alone.
 - [P64](#p64): Does a fixed vertex follow a second binding interaction?
 - [P65](#p65): Does the binding defect survive a change of composition, size and distance?
 - [P66](#p66): Can two molecular spectra exclude a whole ball of fixed sources?
+- [P67](#p67): Does an exact response survive splitting two binding terms across controllers?
+- [P68](#p68): Do interacting pairs still distinguish switched devices with long attached paths?
+- [P69](#p69): Can a one-body probe distinguish equal-energy bonds across a longer bridge?
 
 ## What the labels mean
 
@@ -955,3 +961,42 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** Either witness misses, either overlap disagrees or any frozen numerical control fails.
 - **Who else would predict it:** A separately fitted constant operator for each setting has zero error.
 - **What happened (2026-12-30):** Frozen at e2fb596a. Overlaps agreed within 4e-11. The lower bounds were 0.360386 and 0.360542. All individual targets were feasible and the fitted rival had zero error to tolerance. Synthetic only.
+
+<a id="p67"></a>
+### P67 · Does an exact response survive splitting two binding terms across controllers?
+
+**✅ Came true** · written down 2026-12-30
+
+- **What we'd expect:** One common flag and the commuting controls agree to 1e-8. Independent flags on conversion and contact miss by more than 1e-5 in maximum relative error.
+- **Why:** The two spin rotations conditioned on noncommuting channel terms need not implement a common rotation.
+- **Follows from:** [R698](RESULTS.md#r698), [R705](RESULTS.md#r705)
+- **Where to look:** explorations/bond-and-ports/FREEZE.md, synthetic nine-setting split device.
+- **We'd be wrong if:** Any frozen binding, gap, derivative, error or empty control requirement fails.
+- **Who else would predict it:** Independent exact transfer on each term would give zero mismatch.
+- **What happened (2026-12-30):** Frozen at b8c95377. Nine split settings had positive relative errors from 0.00135010 to 0.00994572. Shared and commuting control maximum absolute error below 4e-15. All tests passed. Synthetic only.
+
+<a id="p68"></a>
+### P68 · Do interacting pairs still distinguish switched devices with long attached paths?
+
+**✅ Came true** · written down 2026-12-30
+
+- **What we'd expect:** Both lengths give an absolute probability difference above 0.005 at five hopping times.
+- **Why:** The accessible core has a collision contrast before extension. A long path changes the loading but should leave some contrast.
+- **Follows from:** [R545](RESULTS.md#r545), [R568](RESULTS.md#r568)
+- **Where to look:** explorations/bond-and-ports/FREEZE.md, synthetic 24 and 124 vertex extensions.
+- **We'd be wrong if:** Either difference or any stated spanning, equality or control test misses.
+- **Who else would predict it:** Inference from single pulses alone predicts zero difference.
+- **What happened (2026-12-30):** Frozen at b8c95377. At both lengths probabilities were 0.114177554 and 0.014438600. Integer certificates and independent normalised occupation evolution agree. The lower bound 0.0997 holds for every extension from 124 on. Synthetic only.
+
+<a id="p69"></a>
+### P69 · Can a one-body probe distinguish equal-energy bonds across a longer bridge?
+
+**✅ Came true** · written down 2026-12-30
+
+- **What we'd expect:** At both withheld bridge lengths the left-first charge exceeds the other by over 0.005, with identical single-pulse calibration and binding.
+- **Why:** A switch can preserve the calibrated one-body marker but change how a bound pair occupies its site.
+- **Follows from:** [R568](RESULTS.md#r568), [R700](RESULTS.md#r700)
+- **Where to look:** explorations/bond-and-ports/BRIDGE-FREEZE.md, two synthetic attractive networks.
+- **We'd be wrong if:** Either contrast, visibility, binding, derivative, gap or control fails the frozen criteria.
+- **Who else would predict it:** Inferring the slope from the binding and full linear calibration alone predicts zero difference.
+- **What happened (2026-12-30):** Frozen at 1409e119. Both devices matched the binding and all clamped one-body tests. Charge differences were 0.03479754 and 0.03479795. Full diagonalisation, centred derivatives and separate positive-vector certificates passed. Synthetic only.

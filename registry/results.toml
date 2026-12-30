@@ -6173,3 +6173,64 @@ checked = "again"
 claim = "A copyable defect in a neutral cell survives in charge per energy when both quantities add to bulk order. The specified synthetic mixture has a 4.077876 percent excess at both tested sizes, even with matched rest energies."
 why = "The mean repeats. Short-range centred fluctuations and a regular surface can have different powers. Direct summation in P65 agrees with the monopole and with an analytic symmetry check."
 weak = "Weak unscreened exchange, controlled assembly energy and derivative, and a calibration for stores. No fixed-coupling limit of arbitrarily large self-gravitating bodies follows."
+
+[[result]]
+id = "R700"
+exploration = "explorations/bond-and-ports/WALK.md"
+status = "proved"
+checked = "rerun"
+claim = "Connected unweighted graphs of every size N at least 134, degree at most six, can match every complex single-particle measurement at two labelled ports with full joint span yet differ by more than 0.0997 in double transfer at time five, for hopping minus one and on-site repulsion four."
+why = "An orthogonal switch fixes the ports. Deleted-core cyclicity and the path recurrence exclude invisible modes. Integer moments through 248 and a uniform remainder certify the gap. An independent occupation-basis replay agrees."
+weak = "The switched set separates the ports but the size grows on a side path. The two ports remain two hops apart. The measurement separates these candidates only."
+
+[[result]]
+id = "R701"
+exploration = "explorations/bond-and-ports/BRIDGE.md"
+status = "proved"
+checked = "rerun"
+claim = "Two labelled versions of the same finite attractive network can have full joint one-particle span, agree on every single pulse even with a port potential and have identical zero-field pair spectra, yet differ by more than 0.033 in bound charge at that port."
+why = "The one-body switch fixes both ports. Graph reversal preserves the two-channel spectrum but transports the marker. Positive-vector and interlacing certificates and an independent full eigensolve separate the marker occupations."
+weak = "The marker is local and visible to one particle. The spectra are clamped. A uniform label counter shows no contrast."
+
+[[result]]
+id = "R702"
+exploration = "explorations/bond-and-ports/ATTACK.md"
+status = "conditional"
+checked = "again"
+claim = "With one calibrated remote reference and the stated classical cubic spring, the two relaxed connected energies in R701 differ by more than 0.024 times the squared coupling times the off-diagonal Green entry for any positive coupling through 0.01."
+why = "After completing the reference square the energy difference integrates the dressed local charge. The certified gap bounds both changes of that charge. A separate integer congruence test and a residual check support the bound."
+weak = "A static exchange on supplied three-dimensional material. The effect decays with separation. Single-device self-energies need not match."
+
+[[result]]
+id = "R703"
+exploration = "explorations/bond-and-ports/BLIND-SOURCE.md"
+status = "proved"
+checked = "again"
+claim = "On two continuous simple levels of finite Hermitian polynomial Hamiltonians of dimensions n,m and degree at most d, fixed observables can track a nonconstant energy difference times a fixed nonzero calibration at no more than d nm(n+m−1) distinct settings of the interval."
+why = "A projector identity on all joint algebraic conjugates would bound every conjugate energy difference on the real ray, forcing a constant. The nonzero field norm counts matches. A separate elimination proof gives the same affine count and a weaker high-degree bound."
+weak = "The sharper degree dependence was independently read. No universal noise threshold, arbitrary lookup tables, infinite dynamical field or discontinuous branch selections."
+
+[[result]]
+id = "R704"
+exploration = "explorations/bond-and-ports/FLAGS.md"
+status = "proved"
+checked = "again"
+claim = "On the fixed two-control binding rectangle the minimum worst relative error for the stated independent positive spin banks is 32.8761 percent with a stable linear empty medium and 3.3833 percent with rigid empty rotations, rounded. A full single rotating gate gives 5.8676 percent."
+why = "The response decreases between two preparations. Concavity and the shared total source budget bound its size and flattening. A single flag attains each bound. Independent optimisation, derivatives, occupied stability and finite-box checks agree."
+weak = "The limits use specified gaps, weights, bare curvature, density, reference and normalisation. They concern fixed-background slopes. Critical linear response is infinitesimal."
+
+[[result]]
+id = "R705"
+exploration = "explorations/bond-and-ports/SYMMETRY.md"
+status = "conditional"
+checked = "again"
+claim = "A deliberately nonlinear spin completion counts the full local binding exactly with finite source and an unscreened classical static field. Its local contact can undo this and its own clock need not agree."
+why = "The conditional spin length is affine in the lower-channel energy. A direct second derivative cancels the virtual curvature. The specified bounded completion keeps stationary sources in the linear region and gives exact connected exchange."
+weak = "Designed using a known dilation of a contraction. It encodes the entire local interaction and supplies the field. It does not count arbitrary self-energy or establish a quantised mediator."
+
+[[result]]
+id = "R706"
+exploration = "explorations/bond-and-ports/TESTS.md"
+status = "false"
+claim = "Applying the exact single-spin law independently to contact and conversion always preserves the binding response."
+why = "At the nine frozen noncommuting settings the split-device fractional errors run from about 0.135 percent to 0.995 percent while the shared and commuting controls agree. A high-precision independent matrix check agrees."
