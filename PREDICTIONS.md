@@ -68,6 +68,8 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P68](#p68) | Do interacting pairs still distinguish switched devices with long attached paths? | ✅ Came true | R545, R568 |
 | [P69](#p69) | Can a one-body probe distinguish equal-energy bonds across a longer bridge? | ✅ Came true | R568, R700 |
 | [P70](#p70) | Does one common virtual transition nearly count overlapping bonds after field relaxation? | ✅ Came true | R705, R706 |
+| [P71](#p71) | Can a response hidden on one interaction axis survive two? | ✅ Came true | R709, R710 |
+| [P72](#p72) | Do two loads distinguish ground-state response errors that one load hides? | ✅ Came true | R709, R710 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P37](#p37) | One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave | ❌ Wrong | R513 |
@@ -122,6 +124,8 @@ These need two or more of our results together, so neither gives them alone.
 - [P68](#p68): Do interacting pairs still distinguish switched devices with long attached paths?
 - [P69](#p69): Can a one-body probe distinguish equal-energy bonds across a longer bridge?
 - [P70](#p70): Does one common virtual transition nearly count overlapping bonds after field relaxation?
+- [P71](#p71): Can a response hidden on one interaction axis survive two?
+- [P72](#p72): Do two loads distinguish ground-state response errors that one load hides?
 
 ## What the labels mean
 
@@ -1015,3 +1019,29 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** Any frozen numerical, derivative, resource or composition check fails.
 - **Who else would predict it:** Imposed quadratic energy scaling gives no charge difference at matched energy.
 - **What happened (2026-12-30):** Frozen at 6554d33f. All 52 cases, 26 ratios and controls passed. Quadrupling the penalty reduced the relative joined error by factors 3.080–3.676. The matched four-link charge differences ran from 0.003871 to 0.011581. Synthetic tests only.
+
+<a id="p71"></a>
+### P71 · Can a response hidden on one interaction axis survive two?
+
+**✅ Came true** · written down 2026-12-30
+
+- **What we'd expect:** On two to four qubits the unrestricted two-axis kernel has dimension 4^n−1, and the graph kernel 3n above two sites. Removing XX hides at least n−1 extra unrestricted directions.
+- **Why:** Two complementary interaction axes can resolve a discrepancy between rotations acting on opposite ends of a path. A single Ising axis admits a real basis separately at each setting.
+- **Follows from:** [R709](RESULTS.md#r709), [R710](RESULTS.md#r710)
+- **Where to look:** explorations/protected-response/FREEZE.md, exact modular moment test of synthetic paths.
+- **We'd be wrong if:** Any frozen rank bound, equality or specific partial rotation test misses.
+- **Who else would predict it:** Extra invisible operators might remain even with both axes or escape this finite design.
+- **What happened (2026-12-30):** Frozen at 0f7e1453. All six designs passed. With both axes the unrestricted nullities were 15, 63 and 255. Without XX they were 16, 68 and 272 modulo 1000003. The partial rotation was detected at power three with both axes. Synthetic only.
+
+<a id="p72"></a>
+### P72 · Do two loads distinguish ground-state response errors that one load hides?
+
+**✅ Came true** · written down 2026-12-30
+
+- **What we'd expect:** The two-load ground-only Jacobian loses exactly 4^n invisible directions relative to one load on each of three paths, leaving just two sets of basis rotations.
+- **Why:** The displacement factor multiplying the second perturbation depends on the load. One load confounds a scalar energy adjustment with an offset in the core.
+- **Follows from:** [R709](RESULTS.md#r709), [R710](RESULTS.md#r710)
+- **Where to look:** explorations/protected-response/LOAD-FREEZE.md, synthetic first derivatives on two to four qubits.
+- **We'd be wrong if:** Any block nullity, singular value margin, gap or independent relaxed finite difference misses.
+- **Who else would predict it:** A finite set of ground readings may leave further hidden directions or be too ill-conditioned to distinguish them.
+- **What happened (2026-12-30):** Frozen at 8cb8f04c. All 672 block checks, 288 gaps and six probes passed. The second load removed 16, 64 and 256 invisible directions. A separate replay needed a force root to resolve a displacement accurately. Synthetic linearised inputs only.
