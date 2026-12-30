@@ -18,8 +18,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D134 · Can a simulator afford a certified duration measurement?](#d134)
 - [D172 · Can a finite set of tilted scans separate both directions of energy flow?](#d172)
 - [D173 · How costly is the first departure from radial symmetry?](#d173)
-- [D177 · Can two overlapping wave measurements give a usable advantage?](#d177)
 - [D182 · How many paths must interfere together to exceed the trace-distance circle?](#d182)
+- [D183 · Can a stronger pulse make sharing worthwhile before fresh sampling catches up?](#d183)
 - [D188 · Can the uncut infinite web give a pure conformal vacuum?](#d188)
 - [D191 · Can the logarithmic current gain preserve a fixed interference signal?](#d191)
 - [D192 · What common contrast curve do the ladder and continuous sensor approach?](#d192)
@@ -144,12 +144,13 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D174 · When do interactions reveal a compact direction?](#d174) | Idea | How many low-mode couplings at finite precision separate a local interacting circle from a specified lower-dimensional species model with independently restricted couplings? |
 | Not yet | [D175 · How much interference can an observer see while a measurement record survives?](#d175) | Done | Optimise the coherent versus dephased test with a verifiable record, a causal deadline and a finite observer. Which observer descriptions can be translated or compared? |
 | Not yet | [D176 · Does the trace-distance wave and particle circle hold in four and five paths?](#d176) | Done | Resolve the dimensions left open in Sun et al., arXiv 2609.24074 section IV, for their equations (7) and (8). Can the attainable boundary be found for each dimension? |
-| Not yet | [D177 · Can two overlapping wave measurements give a usable advantage?](#d177) | Next | For the weak G21 pair at unit density, can an appreciable overlap give a certified two-threshold advantage over fresh samples for a stated finite budget, read noise and position tolerance? |
+| Not yet | [D177 · Can two overlapping wave measurements give a usable advantage?](#d177) | Done | For the weak G21 pair at unit density, can an appreciable overlap give a certified two-threshold advantage over fresh samples for a stated finite budget, read noise and position tolerance? |
 | Not yet | [D178 · How much phase reference can reach a coherence test in time?](#d178) | Done | Can local charge conservation and a readout deadline put a sharp price on seeing interference, and does that price predict a second experiment with a different carrier? |
 | Not yet | [D179 · How large is the leading mass ambiguity at a fixed aperture?](#d179) | Idea | Under explicit scaled derivative bounds and a radial energy margin, can we bracket the best weak-field coefficient for one target radius and aperture by certified positive examples and upper bounds? |
 | Not yet | [D180 · Does the ambiguity survive perturbations that change orbital planes?](#d180) | Done | Can the weak collisionless pair remain bounded under the coupled quadrupole evolution, including changes of angular momentum, in a physical gauge and norm? |
 | Not yet | [D181 · Can a randomly timed check catch a record rewrite during an interference test?](#d181) | Done | In the clocked two-qubit circuit of NEXT.md, how small can the per-word joint error at a hidden intermediate read and final read be while a pass gap of one half survives? How does the answer depend on depth? |
 | Not yet | [D182 · How many paths must interfere together to exceed the trace-distance circle?](#d182) | Next | At fixed global population bias and dimension, maximise the accessible wave score with one partition into disjoint groups of size at most b and unrestricted classical comparison. Which b permits a violation? |
+| Not yet | [D183 · Can a stronger pulse make sharing worthwhile before fresh sampling catches up?](#d183) | Next | At what admissible amplitude, if any, can two individually blind G21 settings gain five percentage points in equal-prior success over the best fresh rule at the same settings for a million pairs? |
 | Not yet | [D184 · How much exchange time can a spin detector save near half a mirror transfer?](#d184) | Done | At a fixed acceptance gap between zero and one quarter, is the best saving from πd/(4J) bounded or can it grow as d^(1/3)? |
 | Not yet | [D185 · What can a continuous sensor resolve exactly at a harmonic threshold?](#d185) | Done | For R422, what is the limiting optimal gap at 2A=d−Ld^(1/3) for fixed real L, and what survives a fixed switching rate? |
 | Not yet | [D186 · Can a finite quantum reference read a relative diamond size?](#d186) | Done | Does a finite central clock with prescribed gravitational dressing preserve the two-radius cancellation of R423 and permit a positive spectral window for size? |
@@ -2049,17 +2050,18 @@ Resolve the dimensions left open in Sun et al., arXiv 2609.24074 section IV, for
 <a id="d177"></a>
 ### D177 · Can two overlapping wave measurements give a usable advantage?
 
-**Not scored yet · Next**
+**Not scored yet · Done**
 
 For the weak G21 pair at unit density, can an appreciable overlap give a certified two-threshold advantage over fresh samples for a stated finite budget, read noise and position tolerance?
 
 - **Why it matters:** Two settings suffice in the weak limit, but the proven geometry samples the flat edges of four windows. A simulator needs a usable margin before changing its sampling plan.
 - **First step:** Move the two mirrored poses inwards. Condition on the endpoints and integrate the common insertion and private score in BOUND167 together. Look for threshold pairs with a signed margin, then freeze the design and check it on independent draws against a fresh-sample bound.
 - **What would kill it:** Reject covariance at a single field, thresholds chosen on the evaluation draws or a nonzero derivative without a controlled finite-amplitude comparison. Check the total variation ceiling from NOISE167 before simulation.
+- **How it ended:** R418 and R419. At amplitude up to 0.001, even giving away all accessible point coordinates rules out both targets across the stated placements. The four-window estimate separately bounds the change from sharing for mirror poses.
 - **Grows from:** [R375](RESULTS.md#r375), [R402](RESULTS.md#r402), [R403](RESULTS.md#r403)
 - **What we saw:** At read noise of 10⁻¹² the two almost touching settings have a gain below 10⁻⁹⁸⁰ per pair despite their optimal weak-signal exponent.
-- **Closest published work:** Crossed beams localise turbulence and Poisson interpolation controls shared points, but neither calibrates two thresholds for the signed count inverse. Searched: 28 December 2026. See explorations/detector-threshold/FINAL167.md. No certified practical two-setting contrast found.
-- **Working notes:** [explorations/detector-threshold/NOISE167.md](explorations/detector-threshold/NOISE167.md)
+- **Closest published work:** Crossed beams localise turbulence and Poisson interpolation controls shared points, but neither calibrates two thresholds for the signed count inverse. Searched: 28 December 2026. See explorations/detector-threshold/PRIOR177.md and FINAL177.md.
+- **Working notes:** [explorations/detector-threshold/REACH177.md](explorations/detector-threshold/REACH177.md)
 
 <a id="d178"></a>
 ### D178 · How much phase reference can reach a coherence test in time?
@@ -2138,6 +2140,21 @@ At fixed global population bias and dimension, maximise the accessible wave scor
 - **What we saw:** The unrestricted edge has pure maximisers with known populations, including empty paths at each jump.
 - **Closest published work:** Sun et al. on unrestricted scores, Qureshi on separately opening pairs and Banerjee et al. on incomplete control. See NEXT.md. Searched: 28 December 2026. Restricted measurements, path partitions and partial control, arXiv, GitHub and Zenodo in explorations/record-survival/NEXT.md.
 - **Working notes:** [explorations/record-survival/NEXT.md](explorations/record-survival/NEXT.md)
+
+<a id="d183"></a>
+### D183 · Can a stronger pulse make sharing worthwhile before fresh sampling catches up?
+
+**Not scored yet · Next**
+
+At what admissible amplitude, if any, can two individually blind G21 settings gain five percentage points in equal-prior success over the best fresh rule at the same settings for a million pairs?
+
+- **Why it matters:** A simulator needs a range in which a shared draw pays for itself. Increasing amplitude can also make independent readings good enough.
+- **First step:** Keep the R375 pair at unit density. Recheck positivity on the proposed hulls. Compare a lower bound on joint threshold discrimination to a fresh upper bound from reversal symmetrisation at that amplitude. Require read noise 10⁻¹² and a 0.01 placement interval.
+- **What would kill it:** Discard parameters where even accessible points fail the target or a fresh rule already exceeds 95%. Freeze thresholds before validation and reject a margin lost under the positioning error.
+- **Grows from:** [R402](RESULTS.md#r402), [R418](RESULTS.md#r418), [R419](RESULTS.md#r419)
+- **What we saw:** At amplitude 0.001 even the enlarged experiment gains at most 0.47 percentage points at a million pairs. A tenfold increase may still leave too little information.
+- **Closest published work:** D90 studies larger changes of other fields. The weak limit for the R375 pair does not compare the constants at finite amplitude. Searched: 28 December 2026. See explorations/detector-threshold/FINAL177.md. No certified finite-amplitude interval found.
+- **Working notes:** [explorations/detector-threshold/REACH177.md](explorations/detector-threshold/REACH177.md)
 
 <a id="d184"></a>
 ### D184 · How much exchange time can a spin detector save near half a mirror transfer?
