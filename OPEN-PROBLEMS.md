@@ -251,15 +251,15 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D271 · Must a grainy universe with equal steps slow high-energy light down?](DIRECTIONS.md#d271) 🌱 Ours | Not linked to one yet |
 | [D272 · Is the Hamiltonian of an equal-step lattice short-ranged once particles interact?](DIRECTIONS.md#d272) 🌱 Ours | Not linked to one yet |
 | [D275 · How close can a finite arrival detector get to the watched clock limit?](DIRECTIONS.md#d275) 🌱 Ours | Not linked to one yet |
-| [D282 · Can a symmetry that protects a spin-two mode also force it to act on matter?](DIRECTIONS.md#d282) 🌱 Ours | [Q0847 · Can gravity emerge from something simpler and still treat everything equally?](explorations/open-problems/areas/quantum-gravity.md#q0847) |
 | [D290 · Where does the flag-space vibration end once it's large?](DIRECTIONS.md#d290) 🌱 Ours | Not linked to one yet |
 | [D291 · Does a dark bubble's tiny dark energy survive the brane's own gravity?](DIRECTIONS.md#d291) 🌱 Ours | Not linked to one yet |
 | [D292 · Which sets of charges allow a causal multi-centre solution at all?](DIRECTIONS.md#d292) 🌱 Ours | Not linked to one yet |
 | [D293 · What do loops put back when SO(10) hides proton decay?](DIRECTIONS.md#d293) 🌱 Ours | [Q0367 · Would the ways a proton decays tell us which unified theory is right?](explorations/open-problems/areas/unification.md#q0367) |
 | [D294 · Can small momentum transfers alone rule out a massive graviton?](DIRECTIONS.md#d294) 🌱 Ours | [Q0433 · Exactly how light can a massive graviton be before its theory fails?](explorations/open-problems/areas/quantum-gravity.md#q0433) |
 | [D295 · Does the first correction around one D-instanton on a D3-brane vanish?](DIRECTIONS.md#d295) 🌱 Ours | Not linked to one yet |
-| [D296 · Is the best-shaped gravity experiment the one that classical gravity can fake?](DIRECTIONS.md#d296) 🌱 Ours | Not linked to one yet |
 | [D297 · Can a hot early universe with extra matter magnetise itself in equilibrium?](DIRECTIONS.md#d297) 🌱 Ours | Not linked to one yet |
+| [D298 · Can a finite shielded comb switch the DP verdict without changing the gravitational coupling?](DIRECTIONS.md#d298) 🌱 Ours | [Q0941 · Do rival quantum gravity theories predict different entanglement in tabletop tests?](explorations/open-problems/areas/gravity-quantum-tests.md#q0941) |
+| [D299 · What fixes the charges of the lines that break a free gravitational current identity?](DIRECTIONS.md#d299) 🌱 Ours | [Q0847 · Can gravity emerge from something simpler and still treat everything equally?](explorations/open-problems/areas/quantum-gravity.md#q0847) |
 
 ## By area
 

@@ -234,6 +234,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N309](#n309) | A massless graviton only delays the failure of a massive one | 🔗 Conditional | 🔎 Full search | In [G48](PAPERS.md#g48) |
 | [N310](#n310) | A counterexample to a leading-power exclusion for massive spin-2 scattering | 🔢 Numerical | 🔎 Full search | In [G48](PAPERS.md#g48) |
 | [N311](#n311) | Two questions about the D3-brane multi-instanton coefficient | 🔗 Conditional | 🔎 Full search | In [G49](PAPERS.md#g49) |
+| [N312](#n312) | How much gravitational coupling can a two-branch test keep while excluding entanglement from minimal DP? | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -332,6 +333,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N300](#n300) | How accurate can a bounded bank of binding controls be? | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N304](#n304) | An expanding wall can't rescue an unstable vacuum, if the wall is healthy | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 | [N305](#n305) | A dark bubble's own gravity may upset the tuning of its dark energy | 🔢 Numerical | 🔍 Light search | Too small for a paper |
+| [N313](#n313) | A three-direction test of the source term in a spin-two current | ✅ Proved | 🔎 Full search | Too small for a paper |
 
 ## Papers worth writing next
 
@@ -4469,6 +4471,34 @@ The strongest case comes first. None of these is ready yet.
 - **Who might want to know:** The authors of 2602.21281 can check the power of k and the regulator prescription directly. The first OUTBOX test applies to those concrete questions. The full physical interpretation remains conditional.
 - **The full record:** [R739](RESULTS.md#r739), [R740](RESULTS.md#r740)
 - **Working notes:** [explorations/go-for-gold/dinstantons/README.md](explorations/go-for-gold/dinstantons/README.md)
+
+<a id="n312"></a>
+### N312 · How much gravitational coupling can a two-branch test keep while excluding entanglement from minimal DP?
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Compare the two self terms as well as the mutual stiffness. Rotating both displacements can change the model verdict at fixed absolute coupling.
+- **Closest earlier work:** Tang et al. 2411.12631 give the unrestricted optimum. Braccini et al. 2611.38148 link the factors. Layton and Panella 2612.39828 give the generator and criterion.
+- **What we add:** A constrained optimum, sharp rate interval for balanced steps and a construction with both outcomes. We found no earlier example of the combined bound and sharpness in the sources read. Al-Jiddah was inaccessible in this round.
+- **What we searched:** 30 December 2026. See explorations/shape-limit/PRIOR.md, including access limits. Rechecked shape, normalised coupling, combs and negativity-rate terms after derivation.
+- **Weak point:** Leading small-shift coefficients for resolved branches. The finite-difference extension needs disjoint swept volumes. Added noise, finite fabrication limits and shielding are outside the optimisation.
+- **Paper:** A short design note may be useful after comparison with the unread preprint and a finite apparatus calculation.
+- **The full record:** [R741](RESULTS.md#r741)
+- **Working notes:** [explorations/shape-limit/README.md](explorations/shape-limit/README.md)
+
+<a id="n313"></a>
+### N313 · A three-direction test of the source term in a spin-two current
+
+✅ Proved · 🔎 Full search · Too small for a paper
+
+- **Who could use it:** Check whether a proposed correction through matter has the directional dependence needed to preserve two free current identities.
+- **Closest earlier work:** Hinterbichler et al. 2205.12272 give the free identities. Etezad-Razavi et al. 2612.39790 explain their breaking and the soft limit. Hull et al. 2401.17361 improve projected currents.
+- **What we add:** We found no earlier example of this precise three-direction test and sharp component trade in our search. The ingredients are standard curvature and stress identities.
+- **What we searched:** 30 December 2026. See explorations/current-source/PRIOR.md. Rechecked biform charge improvements, tidal response and scalar stress form factors after derivation.
+- **Weak point:** Requires the stated leading response and a regular matrix element. Vacuum identities alone, charged lines, singular dressing and nonlinear gravity are outside the result. It derives neither the coupling nor a mass limit.
+- **Paper:** A narrow consequence of familiar identities. The origin of the coupling is still missing.
+- **The full record:** [R742](RESULTS.md#r742)
+- **Working notes:** [explorations/current-source/README.md](explorations/current-source/README.md)
 
 ## What we left out, and why
 

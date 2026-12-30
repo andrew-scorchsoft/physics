@@ -4904,3 +4904,31 @@ paper = "G49"
 paper_note = "In Gravity 49."
 notes = "explorations/go-for-gold/dinstantons/README.md"
 tell = "The authors of 2602.21281 can check the power of k and the regulator prescription directly. The first OUTBOX test applies to those concrete questions. The full physical interpretation remains conditional."
+
+[[find]]
+id = "N312"
+title = "How much gravitational coupling can a two-branch test keep while excluding entanglement from minimal DP?"
+use = "Compare the two self terms as well as the mutual stiffness. Rotating both displacements can change the model verdict at fixed absolute coupling."
+size = "useful"
+results = ["R741"]
+closest = "Tang et al. 2411.12631 give the unrestricted optimum. Braccini et al. 2611.38148 link the factors. Layton and Panella 2612.39828 give the generator and criterion."
+ours = "A constrained optimum, sharp rate interval for balanced steps and a construction with both outcomes. We found no earlier example of the combined bound and sharpness in the sources read. Al-Jiddah was inaccessible in this round."
+search = "full"
+searched = "30 December 2026. See explorations/shape-limit/PRIOR.md, including access limits. Rechecked shape, normalised coupling, combs and negativity-rate terms after derivation."
+paper = "maybe"
+paper_note = "A short design note may be useful after comparison with the unread preprint and a finite apparatus calculation."
+notes = "explorations/shape-limit/README.md"
+
+[[find]]
+id = "N313"
+title = "A three-direction test of the source term in a spin-two current"
+use = "Check whether a proposed correction through matter has the directional dependence needed to preserve two free current identities."
+size = "small"
+results = ["R742"]
+closest = "Hinterbichler et al. 2205.12272 give the free identities. Etezad-Razavi et al. 2612.39790 explain their breaking and the soft limit. Hull et al. 2401.17361 improve projected currents."
+ours = "We found no earlier example of this precise three-direction test and sharp component trade in our search. The ingredients are standard curvature and stress identities."
+search = "full"
+searched = "30 December 2026. See explorations/current-source/PRIOR.md. Rechecked biform charge improvements, tidal response and scalar stress form factors after derivation."
+paper = "no"
+paper_note = "A narrow consequence of familiar identities. The origin of the coupling is still missing."
+notes = "explorations/current-source/README.md"

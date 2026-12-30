@@ -73,6 +73,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P72](#p72) | Do two loads distinguish ground-state response errors that one load hides? | ✅ Came true | R709, R710 |
 | [P73](#p73) | Can the impulse between two rays expose a force and bending match? | ✅ Came true | R641, R654 |
 | [P74](#p74) | Do three calibrated speeds exclude a positive tower of even massive spins? | ✅ Came true | P73 |
+| [P77](#p77) | Does rotating two displacements keep the pull but change what minimal DP can do? | ✅ Came true | R741 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P37](#p37) | One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave | ❌ Wrong | R513 |
@@ -1102,3 +1103,16 @@ These need two or more of our results together, so neither gives them alone.
 - **Where to look:** Neutron decay searches at Super-Kamiokande (limit 7.8e32 years, 2506.14406), then Hyper-Kamiokande and DUNE. Today's limit reaches only about 3e14 GeV.
 - **We'd be wrong if:** On paper: flavour matrices at the exact zero with a much smaller rate. In data: gauge bosons of known mass, no two-body proton decay, and no neutron decay at this rate.
 - **Who else would predict it:** Decays through coloured scalars or supersymmetric partners can also favour kaons and antineutrinos. A positive signal alone wouldn't pick out this case.
+
+<a id="p77"></a>
+### P77 · Does rotating two displacements keep the pull but change what minimal DP can do?
+
+**✅ Came true** · written down 2026-12-30
+
+- **What we'd expect:** In two unequal periodic stripe pairs, the magnitude of the mixed stiffness is unchanged by a quarter-turn. Only the narrower pair switches from a positive to a zero initial negativity rate. The wider pair has a positive rate both ways.
+- **Why:** The two longitudinal multipliers add to one on the invariant geometry. Their cross elements cancel on disjoint shapes, but their diagonal entries complement each other.
+- **Follows from:** [R741](RESULTS.md#r741)
+- **Where to look:** explorations/shape-limit/FREEZE.md. Synthetic periodic cells, infinitesimal displacements, unconditional minimal DP.
+- **We'd be wrong if:** Any sign, magnitude, rate or convergence test in the freeze fails.
+- **Who else would predict it:** The noiseless Newtonian rate depends only on the absolute mixed term. Stray forces, non-minimal noise or different boundary conditions can change the comparison.
+- **What happened (2026-12-30):** Passed all four synthetic cases. At fixed absolute normalised coupling 0.376140 the initial negativity rate went from positive to zero on rotation. At 0.454755 both rates were positive. Direct sums, resummation and a generator check in explorations/shape-limit/P77.md. Frozen at 4821ffc8.

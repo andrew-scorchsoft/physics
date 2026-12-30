@@ -4465,7 +4465,9 @@ notes = "explorations/collective-gravity/README.md"
 id = "D282"
 helps = [{ id = "Q0847", how = "tool", why = "Tests whether a protected spin-two excitation has to couple to unlike matter at all." }]
 title = "Can a symmetry that protects a spin-two mode also force it to act on matter?"
-status = "next"
+status = "done"
+outcome = "R742. With a linear Einstein response a regular correction cannot keep both electric current identities through a massive target. Three transfers give a sharp component test."
+verdict = "PARTIAL. This blocks the regular extension. It leaves soft charges, nonlocal terms and a microscopic source law open."
 question = "Can the mixed anomaly of two Riemann-type currents survive coupling to interacting matter and force a nonzero common pole in scattering of two unlike species, a bound state and the mode itself?"
 why = "A protected particle invisible to matter would leave every D281 force test empty. An enforced mixed residue would connect carrier protection to the source law."
 first = "In one local effective theory with two interacting species, classify leading deformations of the current identities and measure the residue of the mixed amplitudes. Allow weak breaking explicitly and compare the induced mass with the coupling."
@@ -4473,8 +4475,8 @@ kill = "Only decoupled modes survive, the pole becomes massive, or the required 
 from = ["D281","R717","R721"]
 spark = "D281 found that an ordinary conserved stress can align without making a pole. A different pair of currents has a known pole theorem but a direct product can leave the pole invisible."
 closest = "Hinterbichler et al. 2205.12272 §4.4 fix a current correlator. Etezad-Razavi et al. 2612.39790 §§3–4 start from Einstein gravity. Guo 2607.21621 v6 §5 supplies additional vertex assumptions."
-searched = "30 December 2026. Paired biform, higher-form and helicity searches in START. See the primary comparisons and access limits in CARRIERS. No general matter implication located."
-notes = "explorations/collective-gravity/CARRIERS.md"
+searched = "30 December 2026. D281 carrier screen followed by a study of source corrections, soft charges and form factors in explorations/current-source/PRIOR.md."
+notes = "explorations/current-source/README.md"
 
 [[direction]]
 id = "D283"
@@ -4681,17 +4683,20 @@ notes = "papers/gravity/gravity-49/README.md"
 
 [[direction]]
 id = "D296"
+helps = [{ id = "Q0941", how = "tool", why = "Provides a classical benchmark for interpreting a two-body entanglement signal." }]
 title = "Is the best-shaped gravity experiment the one that classical gravity can fake?"
-status = "idea"
-question = "Interlocked combs give two bodies the strongest gravitational coupling for their mass. Does the standard classical model of gravity, Diósi–Penrose, always entangle them above a fixed coupling, so that seeing entanglement there proves nothing?"
-why = "Groups designing tests with oscillators are advised to use combs. A design rule would say how far to back off so that the test still tells quantum gravity from classical."
+status = "done"
+outcome = "R741. The constrained supremum is 4π(√2−1) for disjoint shapes in the small-shift two-branch model. P77 passed on two unequal periodic pairs."
+verdict = "PROVED within this model. Positive capacity does not guarantee an observed signal. Below the cutoff either verdict is possible."
+question = "At what normalised coupling must the minimal Diósi–Penrose model have entangling capacity for two disjoint bodies, and is the bound sharp for actual shapes?"
+why = "Designers need to know how much coupling they can keep while excluding entanglement from this specific minimal noise model."
 first = "Have a fresh agent prove or break the threshold Λ = 4π(√2 − 1), about 5.21, including unequal masses."
 kill = "The model's entanglement for combs is already in print, or the threshold fails for unequal masses."
 from = []
 spark = "A scout put a 2024 limit on shapes next to a December 2026 condition for classical gravity to entangle plates."
 closest = "Tang and co-authors 2411.12631 recommend combs. Layton and Panella 2612.39828 treat interleaved plates. Braccini and co-authors 2611.38148 treat bodies side by side."
-searched = "30 December 2026. A scout's search and one more arXiv query. A full search is still to do."
-notes = "explorations/go-for-gold/scouts/quantum.md"
+searched = "30 December 2026. Independent screen and follow-up in explorations/shape-limit/PRIOR.md. Al-Jiddah remained unread in this round."
+notes = "explorations/shape-limit/README.md"
 
 [[direction]]
 id = "D297"
@@ -4706,3 +4711,33 @@ spark = "A scout found two papers with different nonzero answers for the same co
 closest = "Boyarsky, Ruchayskiy and Shaposhnikov 1204.3604. The comment 2611.04304. Yamamoto 1502.01547 and Watanabe 1904.02700 on Bloch's theorem."
 searched = "30 December 2026. A scout's search and one more arXiv query. A full search is still to do."
 notes = "explorations/go-for-gold/scouts/clashes.md"
+
+[[direction]]
+id = "D298"
+helps = [{ id = "Q0941", how = "tool", why = "Tests whether a matched apparatus can separate a classical benchmark from unitary evolution." }]
+title = "Can a finite shielded comb switch the DP verdict without changing the gravitational coupling?"
+status = "idea"
+question = "Can two orientations of one finite device retain a measurable rate contrast at matched coupling once caps, clearances, electrostatic shielding and calibrated noise enter?"
+why = "A differential test could separate geometric noise from the Newtonian coupling in an actual apparatus."
+first = "Bound finite-edge errors for the P77 cells with conducting surfaces and a measured noise budget."
+kill = "The permitted gaps or added noise erase every distinguishable rate difference in the proposed device."
+from = ["D296","R741"]
+spark = "Rotation reversed the sign of the cross term but changed the rate verdict only for the narrower pair."
+closest = "Tang et al. 2411.12631 consider caps and gaps. Layton and Panella 2612.39828 discuss stray forces."
+searched = "30 December 2026. Shape-limit screen and a follow-up on shielded combs, rotation and DP noise. No matched device found."
+notes = "explorations/shape-limit/README.md"
+
+[[direction]]
+id = "D299"
+helps = [{ id = "Q0847", how = "tool", why = "Tests whether the charge of an excitation follows from its microscopic origin." }]
+title = "What fixes the charges of the lines that break a free gravitational current identity?"
+status = "idea"
+question = "Can a microscopic model fix the defect charges of unlike matter, a bound state and the carrier itself without assuming a proper-time coupling?"
+why = "A soft symmetry can coexist with charged matter. A common nonzero charge law is the missing step."
+first = "Match a concrete defect insertion to the directional forward term in R742 and check which coefficients remain free under changes of species."
+kill = "Independent charge parameters survive or the action supplies the common coupling as an input."
+from = ["D282","R742"]
+spark = "The scalar test needs a non-regular directional term. Charged lines already lie outside the excluded class."
+closest = "Etezad-Razavi et al. 2612.39790 §3 start from the Einstein coupling and recover charged lines."
+searched = "30 December 2026. Current-source screen, defect and Wilson line searches. No model settling this question identified."
+notes = "explorations/current-source/README.md"

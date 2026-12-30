@@ -759,6 +759,8 @@ None of this says whether a result matters, or whether specialists already know 
 | [R738](#r738) | For β₁ = β₃, all 625 four-massive tree amplitudes in flat bimetric gravity grow at most as s² at fixed negative t. This challenges the leading-power exclusion in JHEP 05 (2024) 139, equations (3.2)–(3.3). | 🔢 Numerical |  | [G48](PAPERS.md#g48) |
 | [R739](#r739) | In SWY’s Appendix C conventions, the centre-of-mass measure gives k^(−5/2). The leading D4F4 coefficient relative to k = 1 would be the divisor sum if the physical integral reduces to the bulk Euler integral and the geometric comparison holds for all k. | 🔗 Conditional | ✍️ Worked out again | [G49](PAPERS.md#g49) |
 | [R740](#r740) | At k = 2 the undeformed matrix simulations favour 3/2 over 2. A separate implementation gave 1.499 pooled and 1.478 with photon insertions. At k = 3 the Euler density integral gave 1.348 ± 0.020 from the scatter across three runs, close to 4/3. | 🔢 Numerical |  | [G49](PAPERS.md#g49) |
+| [R741](#r741) | For disjoint bodies moving along a common axis, the supremum of normalised Newtonian stiffness compatible with no entangling capacity in the unsmeared minimal DP two-branch model is 4π(√2−1). Either verdict occurs below it at the same positive stiffness. Balanced steps give sharp limiting rate bounds. | ✅ Proved | 👀 Read only | [notes](explorations/shape-limit/README.md) |
+| [R742](#r742) | For a massive spinless target with linear Einstein response, no correction to the four-dimensional Weyl current with a direction-independent forward limit restores both conservation and tracelessness. The sharp worst error in the specified electric trace and scaled longitudinal tests is |κM|/4. | ✅ Proved | 👀 Read only | [notes](explorations/current-source/README.md) |
 
 ## Details
 
@@ -8270,3 +8272,25 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Two codes implement the same matrix conventions. The NumPy calculation uses 4,128 paths and checks the insertion on the same paths. The curvature code gives 1.502 ± 0.003 at k = 2, where the geometric answer is exactly 3/2.
 - **Weak point:** The two NumPy batches gave 1.403 and 1.567, a larger discrepancy than nominal errors suggest. Tails and shared conventions remain concerns. Only one referee tested k = 3 curvature. Direct k = 3 matrix runs were too noisy.
 - **Source:** [G49](PAPERS.md#g49)
+
+<a id="r741"></a>
+### R741 · ✅ Proved
+
+**For disjoint bodies moving along a common axis, the supremum of normalised Newtonian stiffness compatible with no entangling capacity in the unsmeared minimal DP two-branch model is 4π(√2−1). Either verdict occurs below it at the same positive stiffness. Balanced steps give sharp limiting rate bounds.**
+
+- **Why:** An independent reader checked the positive contraction, finite comb construction, unequal normalisations and rate formula. A separate agent tested the rotation mechanism on two periodic cells in P77.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Leading small-shift coefficients for resolved branches. The finite-difference extension needs disjoint swept volumes. Added noise, finite fabrication limits and shielding are outside the optimisation.
+- **Used in:** [D298](DIRECTIONS.md#d298)
+- **Source:** [notes](explorations/shape-limit/README.md)
+
+<a id="r742"></a>
+### R742 · ✅ Proved
+
+**For a massive spinless target with linear Einstein response, no correction to the four-dimensional Weyl current with a direction-independent forward limit restores both conservation and tracelessness. The sharp worst error in the specified electric trace and scaled longitudinal tests is |κM|/4.**
+
+- **Why:** Three orthogonal transfers remove every regular correction. A blind derivation used the Bianchi identity. A fresh reader checked the sharp interpolation, scalar form factors and the finite-error estimate.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Requires the stated leading response and a regular matrix element. Vacuum identities alone, charged lines, singular dressing and nonlinear gravity are outside the result. It derives neither the coupling nor a mass limit.
+- **Used in:** [D299](DIRECTIONS.md#d299)
+- **Source:** [notes](explorations/current-source/README.md)

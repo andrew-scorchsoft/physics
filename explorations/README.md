@@ -4,6 +4,8 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 
 | Folder | What it's about | Status |
 | --- | --- | --- |
+| [Shape limit](shape-limit) | How strongly can two bodies couple without the minimal DP model entangling them? | D296. [Sharp limit and two orientations](shape-limit/README.md). [P77](shape-limit/P77.md) passed on ideal cells. |
+| [Current and source](current-source) | Can a free spin-two current retain both identities through matter? | D282. [Three transfers](current-source/README.md) rule out regular corrections with the assumed linear response. |
 | [go for gold](go-for-gold) | Can parallel agents find a breakthrough in a day? | No. Finished with [four papers in narrow fields](go-for-gold/README.md), a map of rare charges and a list of what failed. D283 to D288 |
 | [collective gravity](collective-gravity) | Can the relationships that make matter also force gravity? | D281. [Three probes](collective-gravity/EXCHANGE.md) or [three speeds](collective-gravity/SIGNS.md) can require a massless contribution under specific assumptions. [One frozen prediction failed](collective-gravity/P75.md). No mechanism derived. |
 | [protected response](protected-response) | When does one moving level reveal the whole energy law? | D280. [Two exact load scans suffice](protected-response/FIELD.md) under specified controls. [Finite precision can hide a third-load error](protected-response/LIMITS.md). |
