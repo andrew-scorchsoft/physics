@@ -1,0 +1,4 @@
+k=2 N=1200 T=200 L=5 seed=53 s2=1.00 zeta=0.0 acc=0.76 t=912s Z/ref = 1.4928 +- 0.0336  imag -0.0000  phase 0.9274 ESS 868/1200
+k=2 N=1200 T=200 L=5 seed=54 s2=1.20 zeta=0.0 acc=0.76 t=913s Z/ref = 1.4979 +- 0.0319  imag -0.0000  phase 0.9316 ESS 895/1200
+k=2 N=1200 T=200 L=5 seed=52 s2=1.20 zeta=0.0 acc=0.76 t=913s Z/ref = 1.4868 +- 0.0351  imag 0.0000  phase 0.9206 ESS 849/1200
+k=2 N=1200 T=200 L=5 seed=51 s2=1.00 zeta=0.0 acc=0.76 t=919s Z/ref = 1.4900 +- 0.0332  imag -0.0000  phase 0.9240 ESS 881/1200
