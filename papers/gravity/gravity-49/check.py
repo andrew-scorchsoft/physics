@@ -22,7 +22,7 @@ A = two**(-12*k**2)*pi**(-Q(9, 2)*k**2)*C**(-Q(7, 2)*k**2)/(4**(k**2)*VolU)     
 A *= two**(-6*k)*pi**(-2*k)                                                              # SWY (4.8)
 A *= (2*sqrt(2))**(6*k**2)                                                               # chi, SWY (4.12)
 A *= (sqrt(2)/sqrt(C))**(4*(k**2-1))*sqrt(C)**(8*(k**2-1))                               # traceless a, theta
-one = (sqrt(2)/pi)**4*(2*pi)**8                                                          # one instanton: x, theta, SWY (2.18)
+one = (sqrt(2)/pi)**4*(2*pi)**8                                                          # one instanton: x, theta, SWY (2.11)
 ours = A*one*sqrt(k)**4/sqrt(k)**8
 swy = k**(-Q(7, 2))*two**(-3*k**2-6*k+7)*pi**(-9*k**2-2*k-3)*(C/pi**3)**(-Q(3, 2)*k**2-2)/V     # SWY (4.14)
 ok('rebuilding (4.14) from (4.4), (4.8), (4.12): every factor agrees except one power of k', sp.simplify(L(ours/swy)-L(k)) == 0)
@@ -46,10 +46,11 @@ r1 = sp.factor(sp.cancel(I*t1).subs(t1, 0))
 res = sum(sp.factor(sp.cancel(r1*(t2-E)).subs(t2, E)) for E in (-e1, -e2))
 X2 = sp.factor(sp.simplify(e/(m*(m-e))*sp.diff(P(t1), t1).subs(t1, 0)/q_(0)*res))
 c = (e1-m)*(e2-m)/(e1*e2)
-s0 = sp.simplify(X2.subs(m, 0))/2                                       # overall sign convention of the contour
-ok('residues of SWY (C.24): X_2 = 2 + m(m-eps)/(2 eps1 eps2)', abs(s0) == 1 and sp.simplify(X2/s0-(2+m*(m-e)/(2*e1*e2))) == 0)
-ok('the same thing is 3/2 + c/2 with c = (eps1-m)(eps2-m)/(eps1 eps2)', sp.simplify(X2/s0-Q(3, 2)-c/2) == 0)
-Y = X2/s0
+s0 = sp.simplify(X2.subs(m, 0))/2
+ok('residues of SWY (C.24): X_2 = 2 + m(m-eps)/(2 eps1 eps2)', s0 == 1 and sp.simplify(X2-(2+m*(m-e)/(2*e1*e2))) == 0)
+ok('the same thing is 3/2 + c/2 with c = (eps1-m)(eps2-m)/(eps1 eps2)', sp.simplify(X2-Q(3, 2)-c/2) == 0)
+Y = X2
+ok('generic ray (eps1, eps2, m) proportional to (2, 5, 3) gives 7/5', sp.simplify(Y.subs({e2: 5*e1/2, m: 3*e1/2})) == Q(7, 5))
 print('  limits of X_2: m -> 0 first', Y.subs(m, 0).simplify(), '| m = eps1', Y.subs(m, e1).simplify(), '| m = 10 eps1 = 10 eps2', Y.subs({e2: e1, m: 10*e1}).simplify())
 
 head('3. Eguchi-Hanson: where the extra half lives (section 3)')
@@ -106,7 +107,7 @@ riem2, dens, V2 = EH()
 ok('Riem^2 = 384 a^8/r^12', sp.simplify(riem2-384*a**8/r**12) == 0)
 ok('undeformed: (1/32 pi^2) int Riem^2 = 3/2', sp.integrate(riem2*pi**2*r**3, (r, a, sp.oo))/(32*pi**2) == Q(3, 2))
 N = 2-sp.exp(-K*(r**2-a**4/r**2))*(Q(1, 2)+3*a**8/(2*r**8)+K*(r**4-a**4)**2*(r**4+a**4)/(2*r**10))
-ok('regulated, m = 0, eps1 = eps2: the contribution from inside radius r is eq. (8)', sp.simplify(sp.diff(N, r)*sp.exp(K*V2)-dens) == 0 and sp.simplify(N.subs(r, a)) == 0)
+ok('regulated, m = 0, eps1 = eps2: the contribution from inside radius r is eq. (6)', sp.simplify(sp.diff(N, r)*sp.exp(K*V2)-dens) == 0 and sp.simplify(N.subs(r, a)) == 0)
 ok('it tends to 2 as r -> infinity at fixed kappa, and to 3/2 - 3a^8/(2r^8) as kappa -> 0 at fixed r', sp.limit(N.subs({K: 1, a: 1}), r, sp.oo) == 2 and sp.simplify(N.subs(K, 0)-Q(3, 2)+3*a**8/(2*r**8)) == 0)
 print('  a = 1, kappa = 1e-6: inside r = 3, 10, 30, 100, 1000, 3000:', [round(float(N.subs({a: 1, K: Q(1, 10**6), r: x})), 4) for x in (3, 10, 30, 100, 1000, 3000)])
 
@@ -156,7 +157,7 @@ def pool(fs):
     W = sum(1/s**2 for _, s in v); return len(v), sum(x/s**2 for x, s in v)/W, W**-.5
 try:
     for lab, fs in (('main runs (biga.log)', ['biga.log']), ('earlier, noisier runs (big.log, bigg.log)', ['big.log', 'bigg.log'])):
-        n, x, s = pool(fs); print(f'  SAVED {lab}: {n} runs, X_2 = {x:.3f} +- {s:.3f}: {(x-1.5)/s:+.1f} sigma from 3/2, {(x-2)/s:+.1f} from 2')
+        n, x, s = pool(fs); print(f'  SAVED {lab}: {n} runs, X_2 = {x:.3f} +- {s:.3f} (nominal sampling error only)')
 except OSError: print('  logs not found (they are in explorations/go-for-gold/dinstantons/blind)')
 print('\n' + ('ALL CHECKS PASS' if not bad else 'FAILED: '+'; '.join(bad)))
 raise SystemExit(bool(bad))

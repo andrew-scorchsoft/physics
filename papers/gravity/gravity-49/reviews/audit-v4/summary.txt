@@ -1,0 +1,24 @@
+Seeds [621, 622, 623, 624, 625, 626]   N 1728
+X   pooled 1.40282   path SE 0.03597   equal-run mean 1.40282   run SE 0.02448
+X (insertion)   pooled 1.32659   path SE 0.10086   equal-run mean 1.32659   run SE 0.10501
+X (insertion, radial average)   pooled 1.40839   path SE 0.12936   equal-run mean 1.40839   run SE 0.14079
+scale residual   pooled 0.09701   path SE 0.21216   equal-run mean 0.09701   run SE 0.14739
+absolute weights   pooled 1.51260   path SE 0.03329   equal-run mean 1.51260   run SE 0.02116
+Individual X [1.4687, 1.4019, 1.4815, 1.3359, 1.3668, 1.3621]
+Sign ratio 0.9274216380887051
+Seeds [641, 642, 643, 644, 645, 646]   N 2400
+X   pooled 1.56742   path SE 0.03500   equal-run mean 1.56742   run SE 0.05438
+X (insertion)   pooled 1.58783   path SE 0.08098   equal-run mean 1.58783   run SE 0.11236
+X (insertion, radial average)   pooled 1.63088   path SE 0.08318   equal-run mean 1.63088   run SE 0.09452
+scale residual   pooled -0.31965   path SE 0.20323   equal-run mean -0.31965   run SE 0.21957
+absolute weights   pooled 1.67812   path SE 0.03279   equal-run mean 1.67812   run SE 0.04890
+Individual X [1.6186, 1.4395, 1.7969, 1.4566, 1.5024, 1.5904]
+Sign ratio 0.9340316683044612
+Seeds [621, 622, 623, 624, 625, 626, 641, 642, 643, 644, 645, 646]   N 4128
+X   pooled 1.49852   path SE 0.02534   equal-run mean 1.48512   run SE 0.03773
+X (insertion)   pooled 1.47847   path SE 0.06326   equal-run mean 1.45721   run SE 0.08322
+X (insertion, radial average)   pooled 1.53775   path SE 0.07262   equal-run mean 1.51964   run SE 0.08753
+scale residual   pooled -0.14523   path SE 0.14783   equal-run mean -0.11132   run SE 0.14085
+absolute weights   pooled 1.60884   path SE 0.02365   equal-run mean 1.59536   run SE 0.03561
+Individual X [1.4687, 1.4019, 1.4815, 1.3359, 1.3668, 1.3621, 1.6186, 1.4395, 1.7969, 1.4566, 1.5024, 1.5904]
+Sign ratio 0.9314301878771373

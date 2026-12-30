@@ -9,12 +9,13 @@
 == 2. The regulated integral at k = 2 (section 3)
   ok    residues of SWY (C.24): X_2 = 2 + m(m-eps)/(2 eps1 eps2)
   ok    the same thing is 3/2 + c/2 with c = (eps1-m)(eps2-m)/(eps1 eps2)
+  ok    generic ray (eps1, eps2, m) proportional to (2, 5, 3) gives 7/5
   limits of X_2: m -> 0 first 2 | m = eps1 3/2 | m = 10 eps1 = 10 eps2 42
 
 == 3. Eguchi-Hanson: where the extra half lives (section 3)
   ok    Riem^2 = 384 a^8/r^12
   ok    undeformed: (1/32 pi^2) int Riem^2 = 3/2
-  ok    regulated, m = 0, eps1 = eps2: the contribution from inside radius r is eq. (8)
+  ok    regulated, m = 0, eps1 = eps2: the contribution from inside radius r is eq. (6)
   ok    it tends to 2 as r -> infinity at fixed kappa, and to 3/2 - 3a^8/(2r^8) as kappa -> 0 at fixed r
   a = 1, kappa = 1e-6: inside r = 3, 10, 30, 100, 1000, 3000: [1.4998, 1.5, 1.5, 1.5, 1.6321, 1.9994]
 
@@ -38,7 +39,7 @@
   ok    SWY (5.5) follows from the tree term with prefactor -2 pi^4 h, not 4 pi^3 h as printed in (5.4)
 
 == 6. SAVED Monte Carlo of the undeformed k = 2 integral (not rerun here; quick_mc.py reruns a small one)
-  SAVED main runs (biga.log): 4 runs, X_2 = 1.492 +- 0.017: -0.5 sigma from 3/2, -30.4 from 2
-  SAVED earlier, noisier runs (big.log, bigg.log): 8 runs, X_2 = 1.409 +- 0.037: -2.4 sigma from 3/2, -15.9 from 2
+  SAVED main runs (biga.log): 4 runs, X_2 = 1.492 +- 0.017 (nominal sampling error only)
+  SAVED earlier, noisier runs (big.log, bigg.log): 8 runs, X_2 = 1.409 +- 0.037 (nominal sampling error only)
 
 ALL CHECKS PASS
