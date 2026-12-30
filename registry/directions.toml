@@ -4475,3 +4475,32 @@ spark = "D281 found that an ordinary conserved stress can align without making a
 closest = "Hinterbichler et al. 2205.12272 §4.4 fix a current correlator. Etezad-Razavi et al. 2612.39790 §§3–4 start from Einstein gravity. Guo 2607.21621 v6 §5 supplies additional vertex assumptions."
 searched = "30 December 2026. Paired biform, higher-form and helicity searches in START. See the primary comparisons and access limits in CARRIERS. No general matter implication located."
 notes = "explorations/collective-gravity/CARRIERS.md"
+
+[[direction]]
+id = "D283"
+title = "Does S-duality on a D3-brane really fail the multi-instanton test?"
+status = "active"
+question = "A 2026 string field theory calculation reports a k-instanton D4F4 coupling of p(k)/k and says it rules out Green and Gutperle's S-duality formula. Does the connected, correctly normalised calculation give their divisor sum instead, for every k?"
+why = "If it does, a claimed failure of S-duality becomes a first-principles check of it, to every instanton number, in a coupling that supersymmetry isn't known to protect. If it doesn't, the modular formula needs replacing."
+first = "Derive the power of k and the connected part without seeing our answer, and compute the unregulated integral for k = 3."
+from = []
+kill = "The published power of k is right once every factor is tracked, or the disconnected part has already been removed."
+spark = "A scout looking for papers that contradict each other found that Dorey, Hollowood and Khoze had separated the same two numbers, the full and bulk Euler number, in 2001."
+closest = "Green and Gutperle hep-th/0002011. Scheinpflug, Wang and Yin 2602.21281. Dorey, Hollowood and Khoze hep-th/0105090."
+searched = "30 December 2026. arXiv by a scout: no correction or comment found. A full search is part of the work."
+notes = "explorations/go-for-gold/README.md"
+
+[[direction]]
+id = "D284"
+helps = [{ id = "Q0523", how = "narrows", why = "Gives the sign that any healthy dark sector must have to look phantom." }]
+title = "Which dark sectors can fake phantom dark energy at all?"
+status = "active"
+question = "If dark matter never weighs less than it did at recombination, can any healthy dark sector look phantom to someone who takes the matter density from the microwave background? How much of the DESI signal is left for the best dark energy that obeys that rule, over every possible history?"
+why = "Many published explanations of the DESI signal let dark matter gain mass. A sign rule would tell model builders which half of the models to drop, and give DESI and Euclid a fairer yardstick than a cosmological constant."
+first = "Write the proof, check papers citing the closest three, and certify the best fit over all allowed histories with a second method."
+from = []
+kill = "The sign rule is already in print, or the full microwave background data undo it."
+spark = "A scout asked for the exact best fit over every non-phantom history. BAO with the microwave background gained almost nothing over a cosmological constant, while models with growing dark matter mass claim large gains."
+closest = "Lewis and Chamberlain 2412.13894. Sapone and Arratia 2611.12792. Khoury, Lin and Trodden 2503.16415."
+searched = "30 December 2026. About 20 arXiv searches by a scout. Citing papers still to check."
+notes = "explorations/go-for-gold/README.md"
