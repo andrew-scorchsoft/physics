@@ -971,9 +971,12 @@ from = ["R640","R689","R692"]
 where = "explorations/bond/FREEZE.md, synthetic real-space bound levels."
 fails_if = "Any level, closed probability, signed charge or control fails the frozen rule."
 rivals = "Common scaling gives zero throughout. A label counter gives a defect equal to the binding."
-status = "ready"
+status = "passed"
 date = "2026-12-30"
 by = "OpenAI Codex lead"
+tested_on = "2026-12-30"
+tested_by = "OpenAI Codex, separate tester who saw the public decision rule before coding"
+outcome = "Frozen at 91228e79. Nine real-space spectra gave maximum binding, closed weight and charge errors below 3e-15, 4e-15 and 3e-10. At side 24 the three excesses were 0.475513, 2.208969 and zero to tolerance. The imposed scaling control passed. Synthetic only."
 
 [[prediction]]
 id = "P65"
@@ -984,9 +987,12 @@ from = ["P64","R640"]
 where = "explorations/bond/FREEZE.md, synthetic held-out bulk mixture and source matrix."
 fails_if = "Any size, exterior field, control, exchange entry or binding subtraction misses the specified tolerance."
 rivals = "A surface contribution halves on doubling side length. Universal coupling predicts zero."
-status = "ready"
+status = "passed"
 date = "2026-12-30"
 by = "OpenAI Codex lead"
+tested_on = "2026-12-30"
+tested_by = "OpenAI Codex, separate tester who saw the public decision rule before coding"
+outcome = "Frozen at 91228e79. Both sizes gave 0.04077876 fractional excess. Largest relative error in four fields below 9.2e-8. Matrix and both binding subtractions agreed within 1.1e-8. The static kernel was assumed. Synthetic only."
 
 [[prediction]]
 id = "P66"
@@ -997,6 +1003,9 @@ from = ["R640","R689"]
 where = "explorations/bond/FREEZE-SWEEP.md, synthetic extended conversion."
 fails_if = "Either witness misses, either overlap disagrees or any frozen numerical control fails."
 rivals = "A separately fitted constant operator for each setting has zero error."
-status = "ready"
+status = "passed"
 date = "2026-12-30"
 by = "OpenAI Codex lead"
+tested_on = "2026-12-30"
+tested_by = "OpenAI Codex, separate tester who saw the public decision rule before coding"
+outcome = "Frozen at e2fb596a. Overlaps agreed within 4e-11. The lower bounds were 0.360386 and 0.360542. All individual targets were feasible and the fitted rival had zero error to tolerance. Synthetic only."

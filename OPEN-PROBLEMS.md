@@ -250,8 +250,8 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D265 · Can satellite maps of Earth's gravity limit dark energy that hides everywhere else?](DIRECTIONS.md#d265) 🌱 Ours | Not linked to one yet |
 | [D271 · Must a grainy universe with equal steps slow high-energy light down?](DIRECTIONS.md#d271) 🌱 Ours | Not linked to one yet |
 | [D272 · Is the Hamiltonian of an equal-step lattice short-ranged once particles interact?](DIRECTIONS.md#d272) 🌱 Ours | Not linked to one yet |
-| [D274 · Can a source shift every binding energy correctly after the material has already dressed itself?](DIRECTIONS.md#d274) 🌱 Ours | Not linked to one yet |
 | [D275 · How close can a finite arrival detector get to the watched clock limit?](DIRECTIONS.md#d275) 🌱 Ours | Not linked to one yet |
+| [D276 · Can a finite physical controller make a tunable bond count without destabilising its source?](DIRECTIONS.md#d276) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

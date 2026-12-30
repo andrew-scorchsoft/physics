@@ -317,6 +317,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N295](#n295) | A proper quantum lattice can speed waves up only so far, and one lattice reaches the limit exactly. | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N296](#n296) | How many sites a dressing must touch to slow all the local controls equally | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N297](#n297) | How much of an event date a complete tick history gives away | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N298](#n298) | What one tunable bound state can demand of a universal source | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Papers worth writing next
 
@@ -4255,6 +4256,19 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R691](RESULTS.md#r691)
 - **Working notes:** [explorations/relational-response/STAMP.md](explorations/relational-response/STAMP.md)
 
+<a id="n298"></a>
+### N298 · What one tunable bound state can demand of a universal source
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Builders of analogue Hamiltonians and few-body models can reject a fixed insertion with ordinary spectroscopy and an independent norm budget.
+- **Closest earlier work:** Boundary resolvent identities, Tao and Gowda on matrix maps, rank-one overlaps, quantum testing regions and standard analytic interpolation. D259 already relates static charge to gap slopes.
+- **What we add:** We found no earlier example of the complete inference from one open patch of a bound branch to the required affine interaction response, with a finite spectroscopic rejection test. The ingredients have close precedents.
+- **What we searched:** 30 December 2026. THRESHOLD-PRIOR, FIELDS-PRIOR and FINAL-SEARCH in explorations/bond. Primary papers, cited and citing work, web, arXiv and indexed Zenodo and GitHub records, with access limits. No specialist assessment.
+- **Paper:** A short inverse spectral note would need a realistic calibrated control family and useful error margins. The scalar obstruction alone is a short analytic consequence. No gravitational mechanism emerged.
+- **The full record:** [R694](RESULTS.md#r694), [R695](RESULTS.md#r695)
+- **Working notes:** [explorations/bond/SWEEP.md](explorations/bond/SWEEP.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -4370,3 +4384,6 @@ Every result that still stands is either above or here.
 | [R687](RESULTS.md#r687) | A count with no referee, and close to standard lattice knowledge. It feeds the question in D271. |
 | [R690](RESULTS.md#r690) | A deliberately engineered analogue using known physical ingredients. It fails the test it was built for. |
 | [R693](RESULTS.md#r693) | A worked numerical check of R691. |
+| [R696](RESULTS.md#r696) | A specific lattice calculation built on known threshold enhancement and dispersion-dependent matching. Kept as a control for the sweep. |
+| [R698](RESULTS.md#r698) | An engineered local realisation of the already known pre-dressed loophole. The finite-bond comparison requires a prescribed gate. |
+| [R699](RESULTS.md#r699) | Additivity, covariance summation and multipoles are standard. The frozen numerical example tests this material only. |
