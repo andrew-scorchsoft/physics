@@ -1035,3 +1035,16 @@ rivals = "Inference from single pulses alone predicts zero difference."
 status = "ready"
 date = "2026-12-30"
 by = "OpenAI Codex lead"
+
+[[prediction]]
+id = "P69"
+title = "Can a one-body probe distinguish equal-energy bonds across a longer bridge?"
+expect = "At both withheld bridge lengths the left-first charge exceeds the other by over 0.005, with identical single-pulse calibration and binding."
+because = "A switch can preserve the calibrated one-body marker but change how a bound pair occupies its site."
+from = ["D276","D277"]
+where = "explorations/bond-and-ports/BRIDGE-FREEZE.md, two synthetic attractive networks."
+fails_if = "Either contrast, visibility, binding, derivative, gap or control fails the frozen criteria."
+rivals = "Inferring the slope from the binding and full linear calibration alone predicts zero difference."
+status = "ready"
+date = "2026-12-30"
+by = "OpenAI Codex lead"
