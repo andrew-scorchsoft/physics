@@ -50,7 +50,7 @@ An independent calculation using the contracted Bianchi identity gives a useful 
 
 Indeed set $P=\mathrm{Riem}-\eta\wedge\mathrm{Ric}+(R/2)I$, with $I_{abcd}=\eta_{ac}\eta_{bd}-\eta_{ad}\eta_{bc}$ and $(\eta\wedge S)_{abcd}=\eta_{ac}S_{bd}-\eta_{ad}S_{bc}-\eta_{bc}S_{ad}+\eta_{bd}S_{ac}$. Contracting the first and third slots gives $-G^{(1)}$. Taking the divergence cancels the Ricci curl by the differential Bianchi identity and the remaining scalar gradient by $\partial^a R_{ab}=\partial_b R/2$. Thus $P-C$ is an algebraic curvature trace correction, local in the source by the equation of motion. In $(1-t)C+tP$ we have $d\to(1-t)\kappa M/3$ and $r\to-t\kappa M$. Set $t=1/4$. This example also realises each separate endpoint at $t=0,1$.
 
-For a rotationally covariant scalar target, take the linear Einstein equation exactly at this order and use mean four-momentum $p=(E_p,0)$, $E_p^2=M^2+Q^2/4$. Write the reduced total stress as
+For a scalar target and a rotationally covariant correction, take the linear Einstein equation exactly at this order and use mean four-momentum $p=(E_p,0)$, $E_p^2=M^2+Q^2/4$. Write the reduced total stress as
 
 $$
  T_{ab}=\frac{2p_a p_b A+(q_a q_b-\eta_{ab}Q^2)D/2}{2E_p}.

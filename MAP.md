@@ -549,6 +549,8 @@ Red outline: failed. Dashed outline: superseded.
 | [R736](RESULTS.md#r736) A massless graviton doesn't rescue a massive one. For ghost-free bimetric gravity in flat space the tree-level sum rules fail at leading order for every coupling and mass ratio. The massless pole adds only a logarithm. | None | [D294](DIRECTIONS.md#d294) |
 | [R737](RESULTS.md#r737) Under the same assumptions, new states must appear below about 71 graviton masses. Allowing momentum transfers up to half the cutoff squared gives about 30. | None | [D294](DIRECTIONS.md#d294) |
 | [R739](RESULTS.md#r739) In SWY’s Appendix C conventions, the centre-of-mass measure gives k^(−5/2). The leading D4F4 coefficient relative to k = 1 would be the divisor sum if the physical integral reduces to the bulk Euler integral and the geometric comparison holds for all k. | None | [D295](DIRECTIONS.md#d295) |
+| [R741](RESULTS.md#r741) For disjoint bodies moving along a common axis, the supremum of normalised Newtonian stiffness compatible with no entangling capacity in the unsmeared minimal DP two-branch model is 4π(√2−1). Either verdict occurs below it at the same positive stiffness. Balanced steps give sharp limiting rate bounds. | None | [D298](DIRECTIONS.md#d298) |
+| [R742](RESULTS.md#r742) For a massive spinless target with linear Einstein response, no correction to the four-dimensional Weyl current with a direction-independent forward limit restores both conservation and tracelessness. The sharp worst error in the specified electric trace and scaled longitudinal tests is |κM|/4. | None | [D299](DIRECTIONS.md#d299) |
 
 ## The thread running through it
 

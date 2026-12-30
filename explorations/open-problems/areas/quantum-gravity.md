@@ -1272,7 +1272,7 @@
 - **In the authors' words:** "the key problem for emergent gravity is that exact equivalence implies a general coordinate invariance that prevents gravity from having a" [0904.0453](https://arxiv.org/abs/0904.0453) (2009), Principle of equivalence.
 - **What would settle it:** A consistent emergent model that keeps the equivalence principle exact in spacetime, or a proof of how large the violation must be.
 - **Is it still open?** Searched for emergent models that keep equal falling exact. 2512.06132 gets a massless graviton from ordinary fields, but we found no statement of how large a violation must be. Looked on 2026-12-26.
-- **Our own questions that would move it:** [D282 · Can a symmetry that protects a spin-two mode also force it to act on matter?](../../../DIRECTIONS.md#d282) 🌱 Ours
+- **Our own questions that would move it:** [D299 · What fixes the charges of the lines that break a free gravitational current identity?](../../../DIRECTIONS.md#d299) 🌱 Ours
 - **Scores:** step towards unification 4, chance of real progress by ai agents 2, clear finish line 2, do physicists want it? 3, how sure are we that it's open? 3, suits ai agents 2, worth it even if we fall short 3. A sharp size for the violation would rule out emergent gravity models, but the question may be badly put and has no clear first calculation.
 - **Later papers opened:** [2512.06132](https://arxiv.org/abs/2512.06132), [2607.21621](https://arxiv.org/abs/2607.21621)
 - **Note from the check:** May be badly put: composite graviton models keep coordinate freedom by construction.

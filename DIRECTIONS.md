@@ -29,7 +29,6 @@ These questions are marked **Next** in the registry, in score order. Each link i
 - [D221 · What is the exact one-qubit limit for five possible phase comparisons?](#d221)
 - [D222 · How many events does the 50-event Weyl test actually need?](#d222)
 - [D224 · Can realistic calibration certify how fast records hide a fringe?](#d224)
-- [D282 · Can a symmetry that protects a spin-two mode also force it to act on matter?](#d282)
 - [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48)
 
 ## All candidates
@@ -246,7 +245,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D279 · Can a fixed pair contrast survive increasing port separation?](#d279) | Done | With the same data and bounded-degree constraints as D277, can a constant difference of point-to-point double occupancies occur within linear time if the port hop distance tends to infinity? |
 | Not yet | [D280 · Can one robust energy reading force all the other clocks to agree?](#d280) | Done | For a finite network with independently adjustable site and bond terms, can a single local source rule keep one stationary energy response exact on an open set without being energy scaling in a common local basis? What does the answer imply after scalar field relaxation? |
 | Not yet | [D281 · Can one collection of quantum relationships force both energy coupling and gravitational exchange?](#d281) | Done | Can infrared dynamics select one stress tensor, produce a long-range carrier and fix the geometry measured by independent matter, light and current probes? What can finite response data actually force? |
-| Not yet | [D282 · Can a symmetry that protects a spin-two mode also force it to act on matter?](#d282) | Next | Can the mixed anomaly of two Riemann-type currents survive coupling to interacting matter and force a nonzero common pole in scattering of two unlike species, a bound state and the mode itself? |
+| Not yet | [D282 · Can a symmetry that protects a spin-two mode also force it to act on matter?](#d282) | Done | Can the mixed anomaly of two Riemann-type currents survive coupling to interacting matter and force a nonzero common pole in scattering of two unlike species, a bound state and the mode itself? |
 | Not yet | [D283 · Does S-duality on a D3-brane really fail the multi-instanton test?](#d283) | Done | A 2026 string field theory calculation reports a k-instanton D4F4 coupling of p(k)/k and says it rules out Green and Gutperle's S-duality formula. Does the connected, correctly normalised calculation give their divisor sum instead, for every k? |
 | Not yet | [D284 · Which dark sectors can fake phantom dark energy at all?](#d284) | Dropped | If dark matter never weighs less than it did at recombination, can any healthy dark sector look phantom to someone who takes the matter density from the microwave background? How much of the DESI signal is left for the best dark energy that obeys that rule, over every possible history? |
 | Not yet | [D285 · Does one matrix decide whether a multi-centre solution has time loops?](#d285) | Done | A 2017 paper conjectured that a smooth five-dimensional multi-centre supergravity solution has no closed timelike curves exactly when its bubble equation matrix is positive definite. Is that true, and does the same idea cover black hole centres and full stable causality? |
@@ -260,8 +259,10 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D293 · What do loops put back when SO(10) hides proton decay?](#d293) | Idea | At the point where every two-body proton decay cancels at tree level, how large are the decays that one-loop corrections bring back, and is there a true ceiling on the lifetime? |
 | Not yet | [D294 · Can small momentum transfers alone rule out a massive graviton?](#d294) | Idea | With momentum transfers no larger than twice the graviton mass, is there any sum rule that excludes the last line of bimetric couplings, or the best case of massive gravity? |
 | Not yet | [D295 · Does the first correction around one D-instanton on a D3-brane vanish?](#d295) | Idea | Green and Gutperle’s proposed function has no power corrections around the one-instanton D4F4 term. Does a direct string calculation at next order give zero? |
-| Not yet | [D296 · Is the best-shaped gravity experiment the one that classical gravity can fake?](#d296) | Idea | Interlocked combs give two bodies the strongest gravitational coupling for their mass. Does the standard classical model of gravity, Diósi–Penrose, always entangle them above a fixed coupling, so that seeing entanglement there proves nothing? |
+| Not yet | [D296 · Is the best-shaped gravity experiment the one that classical gravity can fake?](#d296) | Done | At what normalised coupling must the minimal Diósi–Penrose model have entangling capacity for two disjoint bodies, and is the bound sharp for actual shapes? |
 | Not yet | [D297 · Can a hot early universe with extra matter magnetise itself in equilibrium?](#d297) | Idea | A 2012 paper says that a lepton or baryon excess makes the hot plasma grow large-scale magnetic fields, even in full equilibrium. Is that effect exactly zero to all orders, because a uniform shift of the field is only a change of gauge? |
+| Not yet | [D298 · Can a finite shielded comb switch the DP verdict without changing the gravitational coupling?](#d298) | Idea | Can two orientations of one finite device retain a measurable rate contrast at matched coupling once caps, clearances, electrostatic shielding and calibrated noise enter? |
+| Not yet | [D299 · What fixes the charges of the lines that break a free gravitational current identity?](#d299) | Idea | Can a microscopic model fix the defect charges of unlike matter, a bound state and the carrier itself without assuming a proper-time coupling? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -3645,18 +3646,19 @@ Can infrared dynamics select one stress tensor, produce a long-range carrier and
 <a id="d282"></a>
 ### D282 · Can a symmetry that protects a spin-two mode also force it to act on matter?
 
-**Not scored yet · Next**
+**Not scored yet · Done**
 
 Can the mixed anomaly of two Riemann-type currents survive coupling to interacting matter and force a nonzero common pole in scattering of two unlike species, a bound state and the mode itself?
 
 - **Why it matters:** A protected particle invisible to matter would leave every D281 force test empty. An enforced mixed residue would connect carrier protection to the source law.
 - **First step:** In one local effective theory with two interacting species, classify leading deformations of the current identities and measure the residue of the mixed amplitudes. Allow weak breaking explicitly and compare the induced mass with the coupling.
 - **What would kill it:** Only decoupled modes survive, the pole becomes massive, or the required matter vertex already enters the assumed current identity.
+- **How it ended:** R742. With a linear Einstein response a regular correction cannot keep both electric current identities through a massive target. Three transfers give a sharp component test.
 - **Grows from:** [D281](DIRECTIONS.md#d281), [R717](RESULTS.md#r717), [R721](RESULTS.md#r721)
 - **What we saw:** D281 found that an ordinary conserved stress can align without making a pole. A different pair of currents has a known pole theorem but a direct product can leave the pole invisible.
-- **Closest published work:** Hinterbichler et al. 2205.12272 §4.4 fix a current correlator. Etezad-Razavi et al. 2612.39790 §§3–4 start from Einstein gravity. Guo 2607.21621 v6 §5 supplies additional vertex assumptions. Searched: 30 December 2026. Paired biform, higher-form and helicity searches in START. See the primary comparisons and access limits in CARRIERS. No general matter implication located.
+- **Closest published work:** Hinterbichler et al. 2205.12272 §4.4 fix a current correlator. Etezad-Razavi et al. 2612.39790 §§3–4 start from Einstein gravity. Guo 2607.21621 v6 §5 supplies additional vertex assumptions. Searched: 30 December 2026. D281 carrier screen followed by a study of source corrections, soft charges and form factors in explorations/current-source/PRIOR.md.
 - **Published problems it would move:** [Q0847 · Can gravity emerge from something simpler and still treat everything equally?](explorations/open-problems/areas/quantum-gravity.md#q0847) (give a tool: Tests whether a protected spin-two excitation has to couple to unlike matter at all.)
-- **Working notes:** [explorations/collective-gravity/CARRIERS.md](explorations/collective-gravity/CARRIERS.md)
+- **Working notes:** [explorations/current-source/README.md](explorations/current-source/README.md)
 
 <a id="d283"></a>
 ### D283 · Does S-duality on a D3-brane really fail the multi-instanton test?
@@ -3864,16 +3866,18 @@ Green and Gutperle’s proposed function has no power corrections around the one
 <a id="d296"></a>
 ### D296 · Is the best-shaped gravity experiment the one that classical gravity can fake?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
-Interlocked combs give two bodies the strongest gravitational coupling for their mass. Does the standard classical model of gravity, Diósi–Penrose, always entangle them above a fixed coupling, so that seeing entanglement there proves nothing?
+At what normalised coupling must the minimal Diósi–Penrose model have entangling capacity for two disjoint bodies, and is the bound sharp for actual shapes?
 
-- **Why it matters:** Groups designing tests with oscillators are advised to use combs. A design rule would say how far to back off so that the test still tells quantum gravity from classical.
+- **Why it matters:** Designers need to know how much coupling they can keep while excluding entanglement from this specific minimal noise model.
 - **First step:** Have a fresh agent prove or break the threshold Λ = 4π(√2 − 1), about 5.21, including unequal masses.
 - **What would kill it:** The model's entanglement for combs is already in print, or the threshold fails for unequal masses.
+- **How it ended:** R741. The constrained supremum is 4π(√2−1) for disjoint shapes in the small-shift two-branch model. P77 passed on two unequal periodic pairs.
 - **What we saw:** A scout put a 2024 limit on shapes next to a December 2026 condition for classical gravity to entangle plates.
-- **Closest published work:** Tang and co-authors 2411.12631 recommend combs. Layton and Panella 2612.39828 treat interleaved plates. Braccini and co-authors 2611.38148 treat bodies side by side. Searched: 30 December 2026. A scout's search and one more arXiv query. A full search is still to do.
-- **Working notes:** [explorations/go-for-gold/scouts/quantum.md](explorations/go-for-gold/scouts/quantum.md)
+- **Closest published work:** Tang and co-authors 2411.12631 recommend combs. Layton and Panella 2612.39828 treat interleaved plates. Braccini and co-authors 2611.38148 treat bodies side by side. Searched: 30 December 2026. Independent screen and follow-up in explorations/shape-limit/PRIOR.md. Al-Jiddah remained unread in this round.
+- **Published problems it would move:** [Q0941 · Do rival quantum gravity theories predict different entanglement in tabletop tests?](explorations/open-problems/areas/gravity-quantum-tests.md#q0941) (give a tool: Provides a classical benchmark for interpreting a two-body entanglement signal.)
+- **Working notes:** [explorations/shape-limit/README.md](explorations/shape-limit/README.md)
 
 <a id="d297"></a>
 ### D297 · Can a hot early universe with extra matter magnetise itself in equilibrium?
@@ -3888,6 +3892,38 @@ A 2012 paper says that a lepton or baryon excess makes the hot plasma grow large
 - **What we saw:** A scout found two papers with different nonzero answers for the same coefficient, and a gauge argument that both should be zero.
 - **Closest published work:** Boyarsky, Ruchayskiy and Shaposhnikov 1204.3604. The comment 2611.04304. Yamamoto 1502.01547 and Watanabe 1904.02700 on Bloch's theorem. Searched: 30 December 2026. A scout's search and one more arXiv query. A full search is still to do.
 - **Working notes:** [explorations/go-for-gold/scouts/clashes.md](explorations/go-for-gold/scouts/clashes.md)
+
+<a id="d298"></a>
+### D298 · Can a finite shielded comb switch the DP verdict without changing the gravitational coupling?
+
+**Not scored yet · Idea**
+
+Can two orientations of one finite device retain a measurable rate contrast at matched coupling once caps, clearances, electrostatic shielding and calibrated noise enter?
+
+- **Why it matters:** A differential test could separate geometric noise from the Newtonian coupling in an actual apparatus.
+- **First step:** Bound finite-edge errors for the P77 cells with conducting surfaces and a measured noise budget.
+- **What would kill it:** The permitted gaps or added noise erase every distinguishable rate difference in the proposed device.
+- **Grows from:** [D296](DIRECTIONS.md#d296), [R741](RESULTS.md#r741)
+- **What we saw:** Rotation reversed the sign of the cross term but changed the rate verdict only for the narrower pair.
+- **Closest published work:** Tang et al. 2411.12631 consider caps and gaps. Layton and Panella 2612.39828 discuss stray forces. Searched: 30 December 2026. Shape-limit screen and a follow-up on shielded combs, rotation and DP noise. No matched device found.
+- **Published problems it would move:** [Q0941 · Do rival quantum gravity theories predict different entanglement in tabletop tests?](explorations/open-problems/areas/gravity-quantum-tests.md#q0941) (give a tool: Tests whether a matched apparatus can separate a classical benchmark from unitary evolution.)
+- **Working notes:** [explorations/shape-limit/README.md](explorations/shape-limit/README.md)
+
+<a id="d299"></a>
+### D299 · What fixes the charges of the lines that break a free gravitational current identity?
+
+**Not scored yet · Idea**
+
+Can a microscopic model fix the defect charges of unlike matter, a bound state and the carrier itself without assuming a proper-time coupling?
+
+- **Why it matters:** A soft symmetry can coexist with charged matter. A common nonzero charge law is the missing step.
+- **First step:** Match a concrete defect insertion to the directional forward term in R742 and check which coefficients remain free under changes of species.
+- **What would kill it:** Independent charge parameters survive or the action supplies the common coupling as an input.
+- **Grows from:** [D282](DIRECTIONS.md#d282), [R742](RESULTS.md#r742)
+- **What we saw:** The scalar test needs a non-regular directional term. Charged lines already lie outside the excluded class.
+- **Closest published work:** Etezad-Razavi et al. 2612.39790 §3 start from the Einstein coupling and recover charged lines. Searched: 30 December 2026. Current-source screen, defect and Wilson line searches. No model settling this question identified.
+- **Published problems it would move:** [Q0847 · Can gravity emerge from something simpler and still treat everything equally?](explorations/open-problems/areas/quantum-gravity.md#q0847) (give a tool: Tests whether the charge of an excitation follows from its microscopic origin.)
+- **Working notes:** [explorations/current-source/README.md](explorations/current-source/README.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?
