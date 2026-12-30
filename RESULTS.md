@@ -678,6 +678,11 @@ None of this says whether a result matters, or whether specialists already know 
 | [R671](#r671) | If two rows are shifted by partly known secret offsets, the gap found by messages stays below D_rec + 1 − (√(1−η−2δ) − √(NCδ))₊², where N counts translates that cover the packet, C bounds how uneven the shift law is and η is the chance of a bad shift. It holds for a pure sign under any shift law, and for any influence if the common shift is uniform and independent of the signal. | ✅ Proved | ✍️ Worked out again | [notes](explorations/shared-past/round2/PARTIAL-SHIFTS.md) |
 | [R672](#r672) | A single mass held split along the sphere outside a Schwarzschild hole loses coherence at the same rate as in uniform acceleration at the same proper acceleration. | ❌ False |  | [notes](explorations/shared-past/round2/WHY-HORIZON.md) |
 | [R673](#r673) | If an influence counts only when many observers can each check it, the relation of influence must be a partial order. | ❌ False |  | [notes](explorations/shared-past/round2/SCOUT-ORDER.md) |
+| [R674](#r674) | Three parties share a flat packet of M slots, and no clock is right. If the difference between the two keepers' offsets is known to within w slots, f = w/M and M ≥ 4w, messages find any balanced sign with a gap of at least 1 − 14f − 16f/(3J), where J = ⌊(M−w)/3w⌋, and each row misreads at most 6f of the slots on average. The signal's own clock error doesn't matter. | ✅ Proved | ✍️ Worked out again | [notes](explorations/shared-past/round3/CLOCK.md) |
+| [R675](#r675) | In that setting a sign whose runs are at least as long as both clock windows can still be found with certainty, at a record error of order the window over the packet. For almost every sign, once the windows are well above √(M log₂M) slots, no block of slots is balanced for every offset, so this kind of protocol can't be certain. | ✅ Proved | ✍️ Worked out again | [notes](explorations/shared-past/round3/CLOCK.md) |
+| [R676](#r676) | A finite clock that is briefly looked at, to stamp an event into a perfect record, keeps no trace of when the event happened, even if its hand is copied into the surroundings at every tick, when the event falls on a tick. Leaving the keepers' clocks out of a joint test is the same as giving their records random offsets. | ✅ Proved | ✍️ Worked out again | [notes](explorations/shared-past/round3/CLOCK-OBSERVER.md) |
+| [R677](#r677) | If events fall evenly between the ticks of an N-hand clock that is copied at each tick, and are timed by a plain reading of its hand, an influence that is constant on each tick can be found with a gap of only 1 − (1/3)(1 − 1/N²). | ✅ Proved | ✍️ Worked out again | [notes](explorations/shared-past/round3/CLOCK-OBSERVER.md) |
+| [R678](#r678) | A classical clock, whose reading is already copied into its surroundings, must by itself settle when an event timed with it happened. | ❌ False |  | [notes](explorations/shared-past/round3/CLOCK-OBSERVER.md) |
 
 ## Details
 
@@ -7380,3 +7385,53 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** A loop of three parties survives with any number of checkable copies.
 - **Source:** [notes](explorations/shared-past/round2/SCOUT-ORDER.md)
+
+<a id="r674"></a>
+### R674 · ✅ Proved
+
+**Three parties share a flat packet of M slots, and no clock is right. If the difference between the two keepers' offsets is known to within w slots, f = w/M and M ≥ 4w, messages find any balanced sign with a gap of at least 1 − 14f − 16f/(3J), where J = ⌊(M−w)/3w⌋, and each row misreads at most 6f of the slots on average. The signal's own clock error doesn't matter.**
+
+- **Why:** The signal's holder reads its slot in the Fourier basis, so its offset becomes an overall phase. A random partition into well-separated slots keeps every shifted sign nearly balanced.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The guarantee beats full hiding only for f below about 0.029. The partition must be drawn afresh. The first step is a direct corollary of known tests of GHZ states, and finding a sign in an unknown place is Deutsch and Jozsa's. Clocks that run at different rates are not covered.
+- **Source:** [notes](explorations/shared-past/round3/CLOCK.md)
+
+<a id="r675"></a>
+### R675 · ✅ Proved
+
+**In that setting a sign whose runs are at least as long as both clock windows can still be found with certainty, at a record error of order the window over the packet. For almost every sign, once the windows are well above √(M log₂M) slots, no block of slots is balanced for every offset, so this kind of protocol can't be certain.**
+
+- **Why:** An explicit partition for long runs, and a count of the possible blocks for random signs.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** It rules out certainty for one kind of protocol only. Some fast signs, such as the alternating one, can be certain too.
+- **Source:** [notes](explorations/shared-past/round3/CLOCK.md)
+
+<a id="r676"></a>
+### R676 · ✅ Proved
+
+**A finite clock that is briefly looked at, to stamp an event into a perfect record, keeps no trace of when the event happened, even if its hand is copied into the surroundings at every tick, when the event falls on a tick. Leaving the keepers' clocks out of a joint test is the same as giving their records random offsets.**
+
+- **Why:** The record stores the sum of slot and hand, so the clock's own state after the stamp doesn't depend on the slot. Redone by a referee with separate code.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** In essence known (Casher and Reznik). A long look at a watched sharp hand does leave a trace. Two older papers could not be read.
+- **Used in:** [D270](DIRECTIONS.md#d270)
+- **Source:** [notes](explorations/shared-past/round3/CLOCK-OBSERVER.md)
+
+<a id="r677"></a>
+### R677 · ✅ Proved
+
+**If events fall evenly between the ticks of an N-hand clock that is copied at each tick, and are timed by a plain reading of its hand, an influence that is constant on each tick can be found with a gap of only 1 − (1/3)(1 − 1/N²).**
+
+- **Why:** The reading jogs the hand, and the next tick shows it.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** It is known complementarity applied to a clock's back-action. The loss belongs to this way of reading: better stamps lose at most 3% in small cases, and a finer hand loses nothing. Seidel and others, 2611.26371, have a close two-state version.
+- **Used in:** [D270](DIRECTIONS.md#d270)
+- **Source:** [notes](explorations/shared-past/round3/CLOCK-OBSERVER.md)
+
+<a id="r678"></a>
+### R678 · ❌ False
+
+**A classical clock, whose reading is already copied into its surroundings, must by itself settle when an event timed with it happened.**
+
+- **Why:** On the clock's ticks the copies show the hand and nothing about the event. A trace of the event itself has to escape.
+- **Source:** [notes](explorations/shared-past/round3/CLOCK-OBSERVER.md)

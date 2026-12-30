@@ -4150,7 +4150,7 @@ verdict = "Between the two kill conditions. The exponent lies between 1/2 and 2/
 [[direction]]
 id = "D266"
 title = "If the signal's own clock is uncertain too, does the lock on hidden influences come back?"
-status = "idea"
+status = "done"
 question = "Two record keepers can each date an event to within a known window, but the holder of the signal knows its own time slot only to within a window as well. Can local operations and messages still find a balanced hidden sign, and at what record error?"
 why = "Our result that dating an event exposes what influenced it needs the signal's holder to know its slot exactly. Nobody has such a clock. If the result survives, a shared datable past does limit what can stay hidden. If it fails, finding hidden causes needs one perfect clock somewhere, and that would be the real missing resource."
 first = "Shift the signal's label by an unknown amount inside a window in the model of DATED.md, with the sign fixed in the event's own frame. Solve small cases for the best separable test, then look for a protocol in which the three compare offsets first."
@@ -4160,6 +4160,8 @@ spark = "The tester of P61 noticed that the announced blocks stop being balanced
 closest = "Bartlett, Rudolph and Spekkens, quant-ph/0610030, say in section VII that partly correlated reference frames have been scarcely addressed. We found no treatment of this three-party case."
 searched = "29 December 2026. SEARCH-CLOCKS.md and SEARCH-FINAL.md cover shared and partly shared frames. This exact question has had no search of its own."
 notes = "explorations/shared-past/round2/DATED.md"
+outcome = "The lock doesn't come back. The signal's holder can read its slot in the Fourier basis, and its clock error becomes an overall phase. If the keepers' offsets disagree within a fraction f of a flat packet, messages miss the influence with chance at most about 14f, at record error at most 6f, R674. Slow patterns stay exactly certain, R675. A clock that is only looked at holds the key to a time stamp and keeps no trace, R676."
+verdict = "No perfect clock is needed. Keeping both records readable needs the two records to agree with each other, not to be right. The first kill condition was met: it simplifies round two. Not a breakthrough."
 
 [[direction]]
 id = "D267"
@@ -4174,3 +4176,17 @@ spark = "The law we found for test fields uses only the horizon's share of the p
 closest = "Danielson, Satishchandran and Wald, 2205.06279, and Gralla and Wei on horizon decoherence. Teukolsky's 1973 thesis has the uncharged sums. We found no treatment of the mixed modes."
 searched = "29 December 2026. SEARCH-HORIZON.md and SEARCH-HORIZON2.md, on uncharged and spinning holes. The charged case needs its own search first."
 notes = "explorations/shared-past/round2/WHY-HORIZON.md"
+
+[[direction]]
+id = "D270"
+title = "What does it cost in energy to time an event between the ticks of a public clock and leave no trace of when?"
+status = "idea"
+question = "A clock's reading is copied into its surroundings at every tick. A record keeper times an event at an arbitrary moment to a given accuracy, with a clock of bounded energy and an interaction that doesn't depend on time. What is the least information about the moment that must reach the surroundings?"
+why = "It would say when a classical clock forces the past to become public. A positive answer gives people who build quantum clocks and time-stamping memories a limit on private timing. If the least leak is always zero, a public clock never settles the past by itself."
+first = "Start from the two extremes the referee found: a sharp hand that leaks up to two thirds halfway between ticks, and a finer hand that leaks nothing. Fix the energy range and the accuracy of the time stamp, and minimise the leak over all stamps by a semidefinite programme for few levels. Then look for the scaling."
+kill = "A stamp with no leak at fixed accuracy and no more energy than the ticks themselves need, or a published bound on clock back-action that already gives the trade-off."
+from = ["R676","R677","D266"]
+spark = "Andrew Ward, 29 December 2026 (paraphrase). The clocks we experience are classical, so many paths have converged before anyone looks. Isn't the clock itself an observer? On its ticks a public clock keeps the event private. Between them it depends on energy."
+closest = "Casher and Reznik, quant-ph/9909010, bound a clock's back-reaction by its energy. Miller and Erker, 2603.04556, define clocks whose ticks can be read freely. Seidel and others, 2611.26371, time a turning qubit. None gives this trade-off, as far as we found."
+searched = "29 December 2026. CLOCK-OBSERVER.md and REVIEW9.md in explorations/shared-past/round3, both short. Salecker and Wigner (1958) and Peres (1980) could not be read. It needs a full search first."
+notes = "explorations/shared-past/round3/CLOCK-OBSERVER.md"
