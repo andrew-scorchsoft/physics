@@ -735,6 +735,12 @@ None of this says whether a result matters, or whether specialists already know 
 | [R714](#r714) | For an analytic scalar core affine in qubit controls, one moving simple relaxed level with charge proportional to energy across an open scan at each of two harmonic loads forces quadratic scaling of the entire Hamiltonian up to one field-dependent unitary common to all controls. | ✅ Proved | ✍️ Worked out again | [notes](explorations/protected-response/FIELD.md) |
 | [R715](#r715) | One moving scan and one pinned scan can both pass exactly while a third load fails. Even two moving scans of absolute energy and charge with arbitrarily small errors permit third-load charge error tending to −1/21 for a fixed finite analytic device family. | ✅ Proved | 👀 Read only | [notes](explorations/protected-response/LIMITS.md) |
 | [R716](#r716) | For two affine perturbation coefficients in the normalised core on the two-axis network, adding the second load removes exactly 4^n invisible response directions on an open scan. Only the two sets of infinitesimal basis rotations remain. | ✅ Proved | 👀 Read only | [notes](explorations/protected-response/TANGENT.md) |
+| [R717](#r717) | In reciprocal positive linear exchange of spin two and trace scalars, with independent matter and ray vertices, force N at radius r and bending X at impact b require opposing-ray impulse Y > 4X²/(3N) without a massless tensor for X nonzero, in Einstein units. The sharp factor holds exactly for r+d ≤ 2b and d ≤ √2 b, where d is the ray pair impact. | ✅ Proved | 👥 Found twice | [notes](explorations/collective-gravity/EXCHANGE.md) |
+| [R718](#r718) | For finitely many species, positivity on diagonal supports and a sharp operator norm test after subtracting a proposed massless residue characterise feasibility. When the massive efficiency is below one, the singular values above it count the least possible residue rank, including ties at an unattained threshold. | ✅ Proved | 👥 Found twice | [notes](explorations/collective-gravity/EXCHANGE.md) |
+| [R719](#r719) | At fixed impact, three relative speeds give the sharp continuous relative error floor for imitating Einstein exchange by any positive mixture of even massive spins on a bounded boost interval. Spins two and four attain it. Any two speeds can be matched exactly. For relative error ε and floor δ the pole coefficient is at least 1−ε/δ. | ✅ Proved | 👥 Found twice | [notes](explorations/collective-gravity/SPEED.md) |
+| [R720](#r720) | With ordinary odd forces included through spin J ≥ 2, a weighted polynomial alternation gives the exact imitation error at J+1 boosts and on the interval. Unlimited spin can imitate any finite ordinary list. An independent bound on unsigned strength makes sufficiently many exact imitations impossible. | ✅ Proved | 👀 Read only | [notes](explorations/collective-gravity/SPEED.md) |
+| [R721](#r721) | In the three-speed model with odd signs varied on one leg, exactly (+++), (+−+) and (−−+) have positive sharp error floors without the massless tensor. Ordinary charges are denoted by minus. Changing only the fastest encounter suffices, even with an unlimited positive massive tower. | ✅ Proved | ✍️ Worked out again | [notes](explorations/collective-gravity/SIGNS.md) |
+| [R722](#r722) | Three encounters with one charge reversed at every speed admit an exact imitation of the Einstein readings by positive massive modes through spin 24 on each P75 grid. | ❌ False |  | [notes](explorations/collective-gravity/P75.md) |
 
 ## Details
 
@@ -8000,3 +8006,63 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** The count is for a prescribed perturbation family at first order. The finite P72 singular-value test is numerical and gives no length-independent noise estimate.
 - **Source:** [notes](explorations/protected-response/TANGENT.md)
+
+<a id="r717"></a>
+### R717 · ✅ Proved
+
+**In reciprocal positive linear exchange of spin two and trace scalars, with independent matter and ray vertices, force N at radius r and bending X at impact b require opposing-ray impulse Y > 4X²/(3N) without a massless tensor for X nonzero, in Einstein units. The sharp factor holds exactly for r+d ≤ 2b and d ≤ √2 b, where d is the ray pair impact.**
+
+- **Why:** Polarisation counting gives distinct trace coefficients. Comparing a radial force with two integrated impulses gives a sharp Bessel inequality. A blind derivation and a hostile review checked both boundaries. P73 tested calibrated mixtures and a changed-distance rival.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Conserved point sources on supplied flat spacetime. Uncontrolled repulsion, different profiles and nonlinear screening lie outside the bound. The strict boundary does not give a gap above zero mass.
+- **Used in:** [D282](DIRECTIONS.md#d282)
+- **Source:** [notes](explorations/collective-gravity/EXCHANGE.md)
+
+<a id="r718"></a>
+### R718 · ✅ Proved
+
+**For finitely many species, positivity on diagonal supports and a sharp operator norm test after subtracting a proposed massless residue characterise feasibility. When the massive efficiency is below one, the singular values above it count the least possible residue rank, including ties at an unattained threshold.**
+
+- **Why:** Each mass supplies a rescaled Gram matrix. One mass with enough efficiency and finitely many independent modes realise the residual. A kernel argument and a matching construction in singular directions give rank. Separate derivation and adversarial review included singular blocks.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Counts coupling directions in the measured subspace. The same distances and vertices are needed throughout. Free modes driven by external sources need not admit an interacting completion.
+- **Source:** [notes](explorations/collective-gravity/EXCHANGE.md)
+
+<a id="r719"></a>
+### R719 · ✅ Proved
+
+**At fixed impact, three relative speeds give the sharp continuous relative error floor for imitating Einstein exchange by any positive mixture of even massive spins on a bounded boost interval. Spins two and four attain it. Any two speeds can be matched exactly. For relative error ε and floor δ the pole coefficient is at least 1−ε/δ.**
+
+- **Why:** A signed three-point average kills the two active Legendre polynomials and has the right sign on every other even spin. Two separate proofs, P74 and exact replay of the coefficients support the result.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Take the weak-source straight-line limit with fixed, conserved velocity-power currents on the same body. Uncontrolled odd currents and recoil can invalidate the inference.
+- **Source:** [notes](explorations/collective-gravity/SPEED.md)
+
+<a id="r720"></a>
+### R720 · ✅ Proved
+
+**With ordinary odd forces included through spin J ≥ 2, a weighted polynomial alternation gives the exact imitation error at J+1 boosts and on the interval. Unlimited spin can imitate any finite ordinary list. An independent bound on unsigned strength makes sufficiently many exact imitations impossible.**
+
+- **Why:** A rational extremiser has all the required Legendre signs. Analytic continuation with a bounded norm controls its scalar mean. A separate referee checked the argument. A high precision replay checked examples up to spin eight.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Arbitrarily large cancellations and a different finite theory at each accuracy are allowed in the imitations. The unsigned strength bound is conservative and has a large noise penalty.
+- **Source:** [notes](explorations/collective-gravity/SPEED.md)
+
+<a id="r721"></a>
+### R721 · ✅ Proved
+
+**In the three-speed model with odd signs varied on one leg, exactly (+++), (+−+) and (−−+) have positive sharp error floors without the massless tensor. Ordinary charges are denoted by minus. Changing only the fastest encounter suffices, even with an unlimited positive massive tower.**
+
+- **Why:** The one-switch weights trade the spin-four constraint against spin one. The all-positive case needs spins two and three. A second derivation using the Legendre equation and a fresh check of the corrected proof covered the signs, sharp additive leakage bound and exact counterexamples.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Post-freeze correction to a failed prediction. Requires identical ordinary couplings and a verified change of the odd source without disturbing the even ones. Reversing the velocity is insufficient.
+- **Used in:** [D282](DIRECTIONS.md#d282)
+- **Source:** [notes](explorations/collective-gravity/SIGNS.md)
+
+<a id="r722"></a>
+### R722 · ❌ False
+
+**Three encounters with one charge reversed at every speed admit an exact imitation of the Einstein readings by positive massive modes through spin 24 on each P75 grid.**
+
+- **Why:** The eighth test failed after exact primal and dual verification. The proposed cubic has the wrong sign. A separating row on the first grid gives error at least 319/35045 even without a spin ceiling. The remaining 28 tests were not run.
+- **Source:** [notes](explorations/collective-gravity/P75.md)

@@ -4443,3 +4443,35 @@ spark = "After the overlap tests, Andrew Ward asked to continue. The local circu
 closest = "D259 classifies a single fixed device given every stationary reading. D274 controls an entire finite block. Cotler, Penington and Ranard 1702.06142 consider generic Hamiltonians with the same spectrum."
 searched = "30 December 2026. Paired internal searches for protected response, energy charge, commutator, isospectral deformations, local Hamiltonian spectrum and spectral rigidity. See protected-response for the separate primary screen."
 notes = "explorations/protected-response/README.md"
+
+[[direction]]
+id = "D281"
+helps = [{ id = "Q0847", how = "tool", why = "Tests which matter and light responses require a massless tensor before assuming equal charges." }]
+title = "Can one collection of quantum relationships force both energy coupling and gravitational exchange?"
+status = "done"
+outcome = "R717–722. A force and two ray impulses, or three speeds with one charge change, bound the necessary massless contribution in specified exchange classes. P73 and P74 passed. P75 failed on its eighth case. The corrected all-positive bound survives independent algebraic review."
+verdict = "PARTIAL. Sharp ways to test a proposed carrier. Aligning stress responses can leave a continuum with no gravitational pole. No microscopic gravity or emergent metric derived."
+question = "Can infrared dynamics select one stress tensor, produce a long-range carrier and fix the geometry measured by independent matter, light and current probes? What can finite response data actually force?"
+why = "A static energy rule could be manufactured. A mechanism must also pay for the carrier and predict responses outside its calibration."
+first = "Screen common-scale, renormalisation, soft consistency, composite, relational and naturalness routes. Challenge the best link with a rival that matches the calibration."
+kill = "A surviving independent coupling, missing physical pole or observationally equivalent non-gravitational response defeats the claimed implication."
+from = ["D237","D259","D260","D268","D273","D274","D276","D277","D278","D279","D280"]
+spark = "Andrew Ward asked whether exciting matter changes the same relationships that set propagation, including the energy of that change. PR 138 tests an imposed static law."
+closest = "D237 distinguishes prompt and eventual energy records. D260 connects waves and currents. D278 and PR 138 separate calibration from a reason for universality."
+searched = "30 December 2026. Paired internal searches in START. Primary comparisons in PRIOR, FLOW and CARRIERS, then FINAL-PRIOR on the precise results and the charge-switch test."
+notes = "explorations/collective-gravity/README.md"
+
+[[direction]]
+id = "D282"
+helps = [{ id = "Q0847", how = "tool", why = "Tests whether a protected spin-two excitation has to couple to unlike matter at all." }]
+title = "Can a symmetry that protects a spin-two mode also force it to act on matter?"
+status = "next"
+question = "Can the mixed anomaly of two Riemann-type currents survive coupling to interacting matter and force a nonzero common pole in scattering of two unlike species, a bound state and the mode itself?"
+why = "A protected particle invisible to matter would leave every D281 force test empty. An enforced mixed residue would connect carrier protection to the source law."
+first = "In one local effective theory with two interacting species, classify leading deformations of the current identities and measure the residue of the mixed amplitudes. Allow weak breaking explicitly and compare the induced mass with the coupling."
+kill = "Only decoupled modes survive, the pole becomes massive, or the required matter vertex already enters the assumed current identity."
+from = ["D281","R717","R721"]
+spark = "D281 found that an ordinary conserved stress can align without making a pole. A different pair of currents has a known pole theorem but a direct product can leave the pole invisible."
+closest = "Hinterbichler et al. 2205.12272 §4.4 fix a current correlator. Etezad-Razavi et al. 2612.39790 §§3–4 start from Einstein gravity. Guo 2607.21621 v6 §5 supplies additional vertex assumptions."
+searched = "30 December 2026. Paired biform, higher-form and helicity searches in START. See the primary comparisons and access limits in CARRIERS. No general matter implication located."
+notes = "explorations/collective-gravity/CARRIERS.md"

@@ -6342,3 +6342,55 @@ checked = "read"
 claim = "For two affine perturbation coefficients in the normalised core on the two-axis network, adding the second load removes exactly 4^n invisible response directions on an open scan. Only the two sets of infinitesimal basis rotations remain."
 why = "On a ray of controls the eigenvectors are fixed and the first-order residual gives a quadratic polynomial. A second load separates the two coefficients. Frozen P71 and P72 and a separate numerical replay tested the mechanisms on paths of two to four sites."
 weak = "The count is for a prescribed perturbation family at first order. The finite P72 singular-value test is numerical and gives no length-independent noise estimate."
+
+[[result]]
+id = "R717"
+exploration = "explorations/collective-gravity/EXCHANGE.md"
+status = "proved"
+checked = "blind"
+claim = "In reciprocal positive linear exchange of spin two and trace scalars, with independent matter and ray vertices, force N at radius r and bending X at impact b require opposing-ray impulse Y > 4X²/(3N) without a massless tensor for X nonzero, in Einstein units. The sharp factor holds exactly for r+d ≤ 2b and d ≤ √2 b, where d is the ray pair impact."
+why = "Polarisation counting gives distinct trace coefficients. Comparing a radial force with two integrated impulses gives a sharp Bessel inequality. A blind derivation and a hostile review checked both boundaries. P73 tested calibrated mixtures and a changed-distance rival."
+weak = "Conserved point sources on supplied flat spacetime. Uncontrolled repulsion, different profiles and nonlinear screening lie outside the bound. The strict boundary does not give a gap above zero mass."
+
+[[result]]
+id = "R718"
+exploration = "explorations/collective-gravity/EXCHANGE.md"
+status = "proved"
+checked = "blind"
+claim = "For finitely many species, positivity on diagonal supports and a sharp operator norm test after subtracting a proposed massless residue characterise feasibility. When the massive efficiency is below one, the singular values above it count the least possible residue rank, including ties at an unattained threshold."
+why = "Each mass supplies a rescaled Gram matrix. One mass with enough efficiency and finitely many independent modes realise the residual. A kernel argument and a matching construction in singular directions give rank. Separate derivation and adversarial review included singular blocks."
+weak = "Counts coupling directions in the measured subspace. The same distances and vertices are needed throughout. Free modes driven by external sources need not admit an interacting completion."
+
+[[result]]
+id = "R719"
+exploration = "explorations/collective-gravity/SPEED.md"
+status = "proved"
+checked = "blind"
+claim = "At fixed impact, three relative speeds give the sharp continuous relative error floor for imitating Einstein exchange by any positive mixture of even massive spins on a bounded boost interval. Spins two and four attain it. Any two speeds can be matched exactly. For relative error ε and floor δ the pole coefficient is at least 1−ε/δ."
+why = "A signed three-point average kills the two active Legendre polynomials and has the right sign on every other even spin. Two separate proofs, P74 and exact replay of the coefficients support the result."
+weak = "Take the weak-source straight-line limit with fixed, conserved velocity-power currents on the same body. Uncontrolled odd currents and recoil can invalidate the inference."
+
+[[result]]
+id = "R720"
+exploration = "explorations/collective-gravity/SPEED.md"
+status = "proved"
+checked = "read"
+claim = "With ordinary odd forces included through spin J ≥ 2, a weighted polynomial alternation gives the exact imitation error at J+1 boosts and on the interval. Unlimited spin can imitate any finite ordinary list. An independent bound on unsigned strength makes sufficiently many exact imitations impossible."
+why = "A rational extremiser has all the required Legendre signs. Analytic continuation with a bounded norm controls its scalar mean. A separate referee checked the argument. A high precision replay checked examples up to spin eight."
+weak = "Arbitrarily large cancellations and a different finite theory at each accuracy are allowed in the imitations. The unsigned strength bound is conservative and has a large noise penalty."
+
+[[result]]
+id = "R721"
+exploration = "explorations/collective-gravity/SIGNS.md"
+status = "proved"
+checked = "again"
+claim = "In the three-speed model with odd signs varied on one leg, exactly (+++), (+−+) and (−−+) have positive sharp error floors without the massless tensor. Ordinary charges are denoted by minus. Changing only the fastest encounter suffices, even with an unlimited positive massive tower."
+why = "The one-switch weights trade the spin-four constraint against spin one. The all-positive case needs spins two and three. A second derivation using the Legendre equation and a fresh check of the corrected proof covered the signs, sharp additive leakage bound and exact counterexamples."
+weak = "Post-freeze correction to a failed prediction. Requires identical ordinary couplings and a verified change of the odd source without disturbing the even ones. Reversing the velocity is insufficient."
+
+[[result]]
+id = "R722"
+exploration = "explorations/collective-gravity/P75.md"
+status = "false"
+claim = "Three encounters with one charge reversed at every speed admit an exact imitation of the Einstein readings by positive massive modes through spin 24 on each P75 grid."
+why = "The eighth test failed after exact primal and dual verification. The proposed cubic has the wrong sign. A separating row on the first grid gives error at least 319/35045 even without a spin ceiling. The remaining 28 tests were not run."

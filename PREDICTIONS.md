@@ -70,6 +70,8 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P70](#p70) | Does one common virtual transition nearly count overlapping bonds after field relaxation? | ✅ Came true | R705, R706 |
 | [P71](#p71) | Can a response hidden on one interaction axis survive two? | ✅ Came true | R709, R710 |
 | [P72](#p72) | Do two loads distinguish ground-state response errors that one load hides? | ✅ Came true | R709, R710 |
+| [P73](#p73) | Can the impulse between two rays expose a force and bending match? | ✅ Came true | R641, R654 |
+| [P74](#p74) | Do three calibrated speeds exclude a positive tower of even massive spins? | ✅ Came true | P73 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P37](#p37) | One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave | ❌ Wrong | R513 |
@@ -77,6 +79,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P47](#p47) | A hidden sheet and a coherent choice of detector | ❌ Wrong | R561, R564 |
 | [P51](#p51) | Will a fixed neighbourhood of packet pairs survive a late choice of cut? | ❌ Wrong | R572, R574, R575 |
 | [P60](#p60) | Does a body's tide set a floor on its slowest quadrupole ring? | ❌ Wrong | R643 |
+| [P75](#p75) | Which one of three encounters needs a changed charge? | ❌ Wrong | P74 |
 | [P16](#p16) | DESI should show that old Sloan redshifts hide part of gravity's pull on light in galaxy clusters | 🌫️ No result | A03, P05 |
 | [P34](#p34) | After-the-fact arithmetic check of the shared-cell inequality | 🕰️ Already seen | R497 |
 
@@ -126,6 +129,7 @@ These need two or more of our results together, so neither gives them alone.
 - [P70](#p70): Does one common virtual transition nearly count overlapping bonds after field relaxation?
 - [P71](#p71): Can a response hidden on one interaction axis survive two?
 - [P72](#p72): Do two loads distinguish ground-state response errors that one load hides?
+- [P73](#p73): Can the impulse between two rays expose a force and bending match?
 
 ## What the labels mean
 
@@ -1045,3 +1049,42 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** Any block nullity, singular value margin, gap or independent relaxed finite difference misses.
 - **Who else would predict it:** A finite set of ground readings may leave further hidden directions or be too ill-conditioned to distinguish them.
 - **What happened (2026-12-30):** Frozen at 8cb8f04c. All 672 block checks, 288 gaps and six probes passed. The second load removed 16, 64 and 256 invisible directions. A separate replay needed a force root to resolve a displacement accurately. Synthetic linearised inputs only.
+
+<a id="p73"></a>
+### P73 · Can the impulse between two rays expose a force and bending match?
+
+**✅ Came true** · written down 2026-12-30
+
+- **What we'd expect:** At matched distances all calibrated massive rivals give more than 4/3 on the third channel. A change of force calibration radius allows a value below 0.1. The frozen crossing and boundary tests also have to pass.
+- **Why:** The five massive polarisations and the different radial and integrated force kernels constrain the three couplings jointly.
+- **Follows from:** [R641](RESULTS.md#r641), [R654](RESULTS.md#r654)
+- **Where to look:** explorations/collective-gravity/FREEZE.md, synthetic leading exchange between conserved point sources.
+- **We'd be wrong if:** Any frozen equality, strict margin, crossing or resource check fails.
+- **Who else would predict it:** A common massless Einstein pole gives unit readings at every distance. Unmatched distances can hide a positive massive exchange.
+- **What happened (2026-12-30):** Frozen at d35bbb56. All 36 calibrated massive mixtures gave a two-ray response above 4/3. The separately calibrated changed-radius rival gave 0.08061745, then 1 at impact 0.239706061777. All boundary controls passed. Synthetic.
+
+<a id="p74"></a>
+### P74 · Do three calibrated speeds exclude a positive tower of even massive spins?
+
+**✅ Came true** · written down 2026-12-30
+
+- **What we'd expect:** The analytic minimax error survives 24 fits up to spin 24, including the uncalibrated grid. Adding odd exchanges allows four exact three-point imitations within the frozen tolerance.
+- **Why:** Even spin exchange has a fixed polynomial dependence on relative boost. Projecting out odd terms changes the admissible signs.
+- **Follows from:** [P73](#p73)
+- **Where to look:** explorations/collective-gravity/BOOST-FREEZE.md. Synthetic straight trajectories and positive free fields.
+- **We'd be wrong if:** Any frozen fit, grid, positivity, sign, accuracy or resource test misses.
+- **Who else would predict it:** A massless helicity-two pole alone gives zero error. Arbitrary signed exchanges may also imitate the three points.
+- **What happened (2026-12-30):** Frozen at 0abbd98b. All 24 even-spin fits and 6,168 grid checks passed. Four odd controls imitated the targets. Largest design discrepancy 2.96e-12. Separate symbolic replay of the bounds. Synthetic.
+
+<a id="p75"></a>
+### P75 · Which one of three encounters needs a changed charge?
+
+**❌ Wrong** · written down 2026-12-30
+
+- **What we'd expect:** With spins through 24 the ordinary middle and reversed highest encounters are exactly the binary sign patterns that obstruct a perfect imitation on the four new grids. All twelve positive optima including the neutral controls match the frozen rational values.
+- **Why:** The measured signs determine whether a positive combination of odd exchanges can cancel the even-spin discrepancy.
+- **Follows from:** [P74](#p74)
+- **Where to look:** explorations/collective-gravity/SIGN-FREEZE.md, leading synthetic impulses with one controlled source.
+- **We'd be wrong if:** Any frozen equality, sign, feasibility, maximum branch or resource test misses.
+- **Who else would predict it:** A positive finite spin budget may prevent exact imitation even in the other patterns. Changing the even response invalidates the comparison.
+- **What happened (2026-12-30):** Frozen at 5aac6d91. Seven passed, then (+++) on (5/4,3/2,2) had strictly positive certified error. Stopped at the eighth of 36 under the frozen rule. No retuning or later fits. The post-freeze correction in SIGNS uses spins 2 and 3. Synthetic.

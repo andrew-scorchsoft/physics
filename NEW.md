@@ -227,6 +227,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N299](#n299) | When every one-particle mode is visible but a collision changes the answer | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 | [N301](#n301) | How much can overlapping interactions spoil a measurement of energy? | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N302](#n302) | When do two changes of load expose a hidden coupling to energy? | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N303](#n303) | When do three probes or three speeds require massless spin-two exchange? | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -4338,6 +4339,19 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** A candidate for independent review as a mathematical inverse problem. Check the prior art and practical conditioning further before deciding on a paper. It supplies no gravitational mechanism.
 - **The full record:** [R713](RESULTS.md#r713), [R714](RESULTS.md#r714), [R715](RESULTS.md#r715), [R716](RESULTS.md#r716)
 - **Working notes:** [explorations/protected-response/README.md](explorations/protected-response/README.md)
+
+<a id="n303"></a>
+### N303 · When do three probes or three speeds require massless spin-two exchange?
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Researchers testing a proposed long-range force can select distances, velocities and a charge control that limit how other exchanges hide the missing signal.
+- **Closest earlier work:** Niedermann and Padilla on spectral exchange, Francia et al. and Haslehner et al. on spin, Charlton et al. on velocity comparisons, McPeak et al. on crossed signs, Arkani-Hamed et al. on total positivity, Kraus et al. and Eichinger et al. on minimax approximation.
+- **What we add:** No earlier complete example located combining independent vertices with the sharp three-distance region and rank test, or the optimal three-speed pole bounds with a single changed charge. The projectors, positivity, polynomial geometry and approximation methods have precedents. R721 corrects the failed P75 forecast.
+- **What we searched:** 30 December 2026. PRIOR, FLOW, CARRIERS and FINAL-PRIOR in explorations/collective-gravity. Primary texts, cited and citing work, recent arXiv and indexed repositories. Coverage and inaccessible sources recorded. No priority claim.
+- **Paper:** Worth independent review in scattering theory and approximation theory. Check finite recoil, feasible source control and prior art before considering a short methods paper. No derivation of gravity.
+- **The full record:** [R717](RESULTS.md#r717), [R718](RESULTS.md#r718), [R719](RESULTS.md#r719), [R720](RESULTS.md#r720), [R721](RESULTS.md#r721)
+- **Working notes:** [explorations/collective-gravity/README.md](explorations/collective-gravity/README.md)
 
 ## What we left out, and why
 
