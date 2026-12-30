@@ -4183,7 +4183,7 @@ notes = "explorations/shared-past/round2/WHY-HORIZON.md"
 [[direction]]
 id = "D270"
 title = "What does it cost in energy to time an event between the ticks of a public clock and leave no trace of when?"
-status = "idea"
+status = "active"
 question = "A clock's reading is copied into its surroundings at every tick. A record keeper times an event at an arbitrary moment to a given accuracy, with a clock of bounded energy and an interaction that doesn't depend on time. What is the least information about the moment that must reach the surroundings?"
 why = "It would say when a classical clock forces the past to become public. A positive answer gives people who build quantum clocks and time-stamping memories a limit on private timing. If the least leak is always zero, a public clock never settles the past by itself."
 first = "Start from the two extremes the referee found: a sharp hand that leaks up to two thirds halfway between ticks, and a finer hand that leaks nothing. Fix the energy range and the accuracy of the time stamp, and minimise the leak over all stamps by a semidefinite programme for few levels. Then look for the scaling."
@@ -4299,3 +4299,17 @@ spark = "Small interacting chains lose a factor of about six per site, as cleanl
 closest = "1709.07691, conjecture 26, poses a nearby statement as a conjecture."
 searched = "29 December 2026. Q-SEARCH.md, C-BUILD.md and D-BLIND.md. No theorem found."
 notes = "explorations/one-speed/C-BUILD.md"
+
+[[direction]]
+id = "D273"
+title = "Can a stationary excitation set one rate for clocks, motion and light?"
+status = "active"
+question = "Which microscopic responses of a closed system to a stationary source could make inequivalent clocks count at the same changed rate, with consistent signal paths and free motion? Can a constrained sector make the response universal?"
+why = "A candidate for emergent gravity has to tie changes of a clock to the same source and couplings as motion and light. A quantitative obstruction could screen models that pass only the static test."
+first = "Separate level shifts from a change of the whole evolution. Test the response on a family of controls and on moving sources. Check whether timing forces a public record separately under D270."
+kill = "A hidden choice of geometry, energy coupling or clock supplies the effect, a permitted probe disagrees, or the test is already known."
+from = ["D237","D257","D259","D260","D268","D270"]
+spark = "Andrew Ward, 30 December 2026 (paraphrase). Could a quiet finite-energy excitation change how other systems evolve without draining them, with matter and geometry emerging from the same dynamics?"
+closest = "D259 covers steady charge and gap slopes. D260 and D268 expose missing constraints. F20 and D266 separate records from actual access."
+searched = "30 December 2026. Internal searches and limits in START.md. External screening follows the claim."
+notes = "explorations/relational-response/START.md"
