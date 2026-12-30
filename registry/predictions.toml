@@ -1086,3 +1086,16 @@ rivals = "Extra invisible operators might remain even with both axes or escape t
 status = "open"
 date = "2026-12-30"
 by = "OpenAI Codex lead"
+
+[[prediction]]
+id = "P72"
+title = "Do two loads distinguish ground-state response errors that one load hides?"
+expect = "The two-load ground-only Jacobian loses exactly 4^n invisible directions relative to one load on each of three paths, leaving just two sets of basis rotations."
+because = "The displacement factor multiplying the second perturbation depends on the load. One load confounds a scalar energy adjustment with an offset in the core."
+from = ["R709","R710"]
+where = "explorations/protected-response/LOAD-FREEZE.md, synthetic first derivatives on two to four qubits."
+fails_if = "Any block nullity, singular value margin, gap or independent relaxed finite difference misses."
+rivals = "A finite set of ground readings may leave further hidden directions or be too ill-conditioned to distinguish them."
+status = "open"
+date = "2026-12-30"
+by = "OpenAI Codex lead"
