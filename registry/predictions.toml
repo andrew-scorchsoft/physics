@@ -1073,3 +1073,16 @@ by = "OpenAI Codex lead"
 tested_on = "2026-12-30"
 tested_by = "OpenAI Codex, separate tester after public freeze, followed by lead replay"
 outcome = "Frozen at 6554d33f. All 52 cases, 26 ratios and controls passed. Quadrupling the penalty reduced the relative joined error by factors 3.080–3.676. The matched four-link charge differences ran from 0.003871 to 0.011581. Synthetic tests only."
+
+[[prediction]]
+id = "P71"
+title = "Can a response hidden on one interaction axis survive two?"
+expect = "On two to four qubits the unrestricted two-axis kernel has dimension 4^n−1, and the graph kernel 3n above two sites. Removing XX hides at least n−1 extra unrestricted directions."
+because = "Two complementary interaction axes can resolve a discrepancy between rotations acting on opposite ends of a path. A single Ising axis admits a real basis separately at each setting."
+from = ["R709","R710"]
+where = "explorations/protected-response/FREEZE.md, exact modular moment test of synthetic paths."
+fails_if = "Any frozen rank bound, equality or specific partial rotation test misses."
+rivals = "Extra invisible operators might remain even with both axes or escape this finite design."
+status = "open"
+date = "2026-12-30"
+by = "OpenAI Codex lead"
