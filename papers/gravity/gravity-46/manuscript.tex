@@ -1,0 +1,401 @@
+\input{style}
+\begin{document}
+\raggedbottom\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}QUANTUM GRAVITY\hfill GRAVITY 46\quad / \quad RESEARCH DRAFT}
+\vspace{5mm}
+
+{\sffamily\bfseries\fontsize{25}{30}\selectfont\color{ink}One matrix decides which\\multi-centre black holes are causal\par}
+\vspace{3mm}
+{\sffamily\Large\color{teal}A finite test for closed timelike curves in STU supergravity, with a proof of the 2017 bubble-matrix conjecture for Abelian fields\par}
+\vspace{4mm}
+{\large Andrew Ward\par}
+{\small Version 1, 30 December 2026\enspace $\cdot$\enspace AI-assisted research, not reviewed by a specialist\par}
+\vspace{3mm}
+{\color{teal}\hrule height 1pt}
+\subsection*{Abstract}
+Four- and five-dimensional supergravity have explicit supersymmetric solutions with many black holes, or many smooth ``bubbles'', held at fixed separations. Most choices of charge give a metric with closed timelike curves, and the usual test is to evaluate the quartic invariant $I_4$ all over space. For the STU model and its relatives with duality group $\mathrm{SL}(2)\times\mathrm{SO}(2,m)$, we give a finite test. From the charges, the positions and the constants at infinity we build one real symmetric $2n\times2n$ matrix $\cM$ for $n$ centres. If Denef's equations hold and $\cM\ge0$, then $I_4>\abs\w^2$ everywhere, so $t$ is a time function. We prove the bound $\sqrt{I_4-\abs\w^2}\ge\sqrt{I_4(h)}+\sum_a\sqrt{I_4(\G_a)}/r_a^2$. Conversely, if $I_4>0$ and there are no closed timelike curves, then $\cM\ge0$, given a mild condition at centres without a horizon. The converse comes from an exact identity that writes $\cM$ as an energy integral over space. Two results follow. Causality can't be lost part-way along a connected family of solutions, so one point tests a whole component. And when centres can be brought together, their entropies add up to no more than the entropy of the total charge. For fluxed D6 centres in five dimensions, $\cM$ reduces to the bubble matrix of Avila, Ram\'irez and Ruip\'erez. That proves their conjecture for Abelian fields and non-degenerate metrics.
+
+\take{\textbf{Status.} AI agents (Claude) found the results, wrote the code and checked it. One AI referee redid the proofs with its own code and asked for fixes, which are made here. Another agent, given only the criterion and asked if it was true, proved it both ways for a slightly narrower class. Some steps were simplified or added while writing this paper, and \textbf{nobody has checked those}. Section~\ref{checked} lists them. No specialist has reviewed any of it.}
+
+\section{The question and who asked it}\label{question}
+The solutions are built from harmonic functions with poles at $n$ points of flat space~\cite{denef,bd,bw}. Denef's equations constrain the distances between the points and remove Dirac strings, but they don't guarantee a sensible metric.
+\begin{itemize}
+\item Denef and Moore~\cite{dm} (2007, \S8) don't know if all scaling solutions with the charge of a black hole are real, ``and if not, whether one can significantly simplify the rather cumbersome criterion for existence: $\mathcal D(H(\vec x))>0$ for all $\vec x\in\R^3$.''
+\item Manschot, Pioline and Sen~\cite{mps} (2011, \S1), who count bound states: ``we do not know how to determine \emph{a priori} which decompositions $\gamma=\sum\alpha_i$ lead to regular multi-centered solutions, except by checking~[this condition] numerically.'' Of regularity they say (\S2.4): ``On physical grounds, we do not expect that this condition should cut out regions of a given connected component'' of the space of solutions.
+\item Avila, Ram\'irez and Ruip\'erez~\cite{arr} (2017, \S3.2): ``\textbf{Conjecture:} Five-dimensional microstate geometries on a Gibbons-Hawking base, with or without non-Abelian fields, do not contain CTCs if and only if the coefficient matrix of the bubble equations is positive-definite.'' They proved it for two centres. Others now rely on it: ``$\mathcal M^2$ is positive-definite, thus we can have confidence that the geometry does not contain any CTCs''~\cite{rt}.
+\item Sen~\cite{sen} (2011, \S8, footnote~13): ``It has been suggested by Frederik Denef that the sum of the classical entropies of the individual centers could not possibly exceed that of the single centered black hole since this will violate the holographic bound. Although there is no direct proof of this, some special cases have been discussed in'' a 2007 thesis.
+\end{itemize}
+We answer the third for Abelian fields, with two added hypotheses, and prove versions of the others for STU-type models. Section~\ref{limits} says what stays open.
+
+\section{Setting and the matrix}
+\subsection{Charges as pairs of vectors}
+Write the eight harmonic functions of the STU model as a cubic, linear in each of $x_0,x_1,x_2$:
+\[
+H=Vx_0x_1x_2-K^2x_0x_1-K^1x_0x_2-K^0x_1x_2-L_0x_0-L_1x_1-L_2x_2-2M .
+\]
+Single out $x_2$, and collect the coefficients of $x_0x_1$, $x_0$, $x_1$ and $1$ as $(A,B,C,D)$. Then $H$ is a pair of vectors in $\R^4$, the part linear in $x_2$ and the constant part:
+\[
+H^1=(V,-K^1,-K^0,-L_2),\qquad H^2=(-K^2,-L_0,-L_1,-2M).
+\]
+Give $\R^4$ the bilinear form with $\ip uu=u_Bu_C-u_Au_D$, which has signature $(2,2)$. For two charges define the real $2\times2$ matrix
+\[
+T(\G,\G')^{ij}=\ip{\G^i}{\G'^j},\qquad T(\G',\G)=T(\G,\G')\T .
+\]
+Put $S=T(H,H)$, a symmetric matrix at each point of space. The quartic invariant and the symplectic product are
+\[
+I_4=\det S,\qquad \sy\G{\G'}=2\left(T(\G,\G')^{12}-T(\G,\G')^{21}\right).
+\]
+In five-dimensional language $I_4=Z_0Z_1Z_2V-\mu^2V^2$ and $S^{11}=Z_2V$, with the usual $Z_I$ and $\mu$~\cite{bw}. For $\zeta\in\R^2$ we write $\G\zeta=\G^1\zeta^1+\G^2\zeta^2$, a vector in $\R^4$.
+
+Only the bilinear form is used below. So everything holds as well when a charge is a pair of vectors in $\R^{2,m}$, which covers the $N=2$ models with duality group $\mathrm{SL}(2)\times\mathrm{SO}(2,m)$.
+
+\subsection{The solution}
+Take distinct points $x_a$ in $\R^3$, non-zero charges $\G_a$ and constants $h$. With $r_a=\abs{p-x_a}$ and $r_{ab}=\abs{x_a-x_b}$,
+\begin{gather*}
+H=h+\sum_a\frac{\G_a}{r_a},\qquad \D s^2=-I_4^{-1/2}(\D t+\w)^2+I_4^{1/2}\,\D\vec x^{\,2},\\
+\dd\times\w=\ip{H^1}{\dd H^2}-\ip{H^2}{\dd H^1}=:J .
+\end{gather*}
+Let $H_a=h+\sum_{b\ne a}\G_b/r_{ab}$ be the field at $x_a$ due to everything else. \textbf{Denef's equations} are $\sy{\G_a}{H_a}=0$ for every $a$. In other words, \emph{$T(\G_a,H_a)$ is a symmetric matrix}. When they hold, the rotation without Dirac strings is~\cite{denef,bw}
+\begin{equation}\label{omega}
+\w(p)=\sum_{a<b}\sy{\G_a}{\G_b}\,\frac{(p-x_a)\times(p-x_b)}{r_ar_br_{ab}\,(r_a+r_b+r_{ab})} .
+\end{equation}
+It's bounded near the centres and $O(\abs p^{-2})$ far away. The entropy of a centre is $\pi\sqrt{I_4(\G_a)}$.
+
+\subsection{Infinity and the centres}
+We allow two kinds of infinity.
+\begin{itemize}
+\item \textbf{4D:} $S_h=T(h,h)$ is positive definite. This holds for any $h$ on the BPS branch, $h=\Real\,[c\,(x_0+z_0)(x_1+z_1)(x_2+z_2)]$ with $\Imag z_I>0$.
+\item \textbf{5D flat space:} $h=c-\sum_Il_Ix_I$ with $l_I>0$, and total D6 charge $\sum_a\G_a^{1,A}=1$. Then $S_h=\operatorname{diag}(0,l_0l_1)$.
+\end{itemize}
+Each charge must have $T(\G_a,\G_a)\ge0$. That's no restriction if $S>0$ near the centre, because $r_a^2S\to T(\G_a,\G_a)$. There are two kinds.
+\begin{itemize}
+\item \textbf{Rank two:} $\G_a^1$ and $\G_a^2$ are independent. This includes every BPS black hole, and centres with a horizon in five dimensions, such as black rings.
+\item \textbf{Rank one:} $\G_a=w_a\otimes e_a$, meaning $\G_a\zeta=w_a\,(e_a\cdot\zeta)$, with $\abs{e_a}=1$ and $\ip{w_a}{w_a}\ge0$. If $w_a$ is null, these are fluxed D6s, two-charge supertubes, and single D4, D2 or D0 charges with flux.
+\end{itemize}
+
+\subsection{The matrix}
+\take{$\cM$ is the $2n\times2n$ matrix with $2\times2$ blocks
+\[
+\cM_{aa}=2\,T(\G_a,H_a),\qquad \cM_{ab}=-\frac{2\,T(\G_a,\G_b)}{r_{ab}}\quad(a\ne b).
+\]
+It is real, and Denef's equations make it symmetric.}
+
+$\cM$ always kills the trivial space $K_0=\{(\zeta_a):\G_a\zeta_a=0\text{ for all }a\}$. Off the diagonal, $\cM_{ba}\zeta_a$ has entries $-2\ip{\G_b^i}{\G_a\zeta_a}/r_{ab}=0$. On it, symmetry gives $\cM_{aa}\zeta_a=2T(H_a,\G_a)\zeta_a=0$. Rank-two centres contribute nothing to $K_0$. Each rank-one centre contributes one dimension, along the unit vector $\eh_a$ at right angles to $e_a$.
+
+\section{A positive matrix is enough}
+\thm{Lemma 1 (a positive complex kernel).} \emph{For a unit vector $e$ and non-zero $X,Y\in\R^3$ let}
+\[
+k(X,Y)=\frac{\abs X\abs Y+X\cdot Y+i\,e\cdot(X\times Y)}{\abs X+\abs Y+\abs{X-Y}} .
+\]
+\emph{Then $k$ is a positive semidefinite Hermitian kernel, $k(X,X)=\abs X$, and $\Real k(X,Y)=\half(\abs X+\abs Y-\abs{X-Y})$. The real part is strictly positive definite on distinct non-zero points.}
+
+\emph{Proof.} Let $\sigma$ be the Pauli matrices and $\chi$ the unit spinor with $\chi^\dagger\sigma\chi=e$. As $(\sigma\cdot X)(\sigma\cdot Y)=X\cdot Y+i\sigma\cdot(X\times Y)$, the numerator is
+\[
+(\abs X\chi)^\dagger(\abs Y\chi)+\left((\sigma\cdot X)\chi\right)^\dagger\left((\sigma\cdot Y)\chi\right),
+\]
+a sum of two Gram kernels, so it's positive. The other factor is
+\[
+\frac1{\abs X+\abs Y+\abs{X-Y}}=\int_0^\infty e^{-s\abs X}\,e^{-s\abs Y}\,e^{-s\abs{X-Y}}\,\D s ,
+\]
+and $e^{-s\abs{X-Y}}$ is a positive kernel on $\R^3$ because its Fourier transform, $8\pi s/(s^2+q^2)^2$, is positive. So the factor is an integral of positive kernels. By Schur's theorem the product of two positive kernels is positive.
+
+The real part follows from $(\abs X+\abs Y)^2-\abs{X-Y}^2=2(\abs X\abs Y+X\cdot Y)$. For strictness, use $\pi^2\abs X=\int\D^3q\,(1-\cos q\cdot X)/\abs q^4$. It gives
+\[
+\sum_{a,b}c_ac_b\Real k(X_a,X_b)=\frac1{2\pi^2}\int\frac{\D^3q}{\abs q^4}\Big|\sum_ac_a\left(1-e^{iq\cdot X_a}\right)\Big|^2 .
+\]
+If this vanishes, so does $\sum_ac_a(1-e^{iq\cdot X_a})$ for every $q$. Exponentials with distinct non-zero $X_a$ are independent of each other and of the constant, so every $c_a=0$.\done
+
+\thm{Theorem 1.} \emph{If Denef's equations hold and $\cM\ge0$, then at every point away from the centres $S\ge S_h$ and
+\begin{equation}\label{bound}
+\sqrt{I_4-\abs\w^2}\;\ge\;\sqrt{I_4(h)}+\sum_a\frac{\sqrt{I_4(\G_a)}}{r_a^2}.
+\end{equation}
+In the 5D case also $I_4-\abs\w^2\ge l_0l_1S^{11}>0$. So in both cases $S>0$ and $t$ is a time function.} \lab{PROVED.}
+
+\emph{Proof.} Fix $p$ and a unit vector $e$. Invert about $p$: put $X_a=(x_a-p)/r_a^2$ and $R_a=\abs{X_a}=1/r_a$. Then $R_{ab}:=\abs{X_a-X_b}=r_{ab}R_aR_b$. Let $k_{ab}=k(X_a,X_b)$, so that $k_{aa}=R_a$.
+
+\emph{The real part.} Lemma~1 gives $R_aR_b=R_{ab}/r_{ab}=(R_a+R_b-2\Real k_{ab})/r_{ab}$. Put this into the terms with $a\ne b$ of
+\[
+S=S_h+\sum_aR_a\left[T(h,\G_a)+T(\G_a,h)\right]+\sum_aR_a^2\,T(\G_a,\G_a)+\sum_{a\ne b}R_aR_b\,T(\G_a,\G_b).
+\]
+The terms in $R_a$ alone collect into $R_a[T(\G_a,H_a)+T(H_a,\G_a)]=\cM_{aa}\Real k_{aa}$, and the rest into $\cM_{ab}\Real k_{ab}$. So
+\[
+S=S_h+\sum_aR_a^2\,T(\G_a,\G_a)+\sum_{a,b}\cM_{ab}\Real k_{ab}.
+\]
+
+\emph{The imaginary part.} In the same variables the fraction in~\eqref{omega} is $X_a\times X_b/[r_{ab}(R_a+R_b+R_{ab})]$. As $\sy{\G_a}{\G_b}/r_{ab}=-(\cM_{ab}^{12}-\cM_{ab}^{21})$,
+\[
+\w\cdot e=-\sum_{a<b}\left(\cM^{12}_{ab}-\cM^{21}_{ab}\right)\Imag k_{ab}=-\sum_{a,b}\cM_{ab}^{12}\Imag k_{ab},
+\]
+where the last step uses $\cM_{ba}=\cM_{ab}\T$ and $k_{ba}=\overline{k_{ab}}$. For the same reason $\sum_{a,b}\cM_{ab}^{ii}\Imag k_{ab}=0$.
+
+\emph{Together.} The Hermitian $2\times2$ matrix
+\begin{equation}\label{S}
+\cS=S_h+\sum_aR_a^2\,T(\G_a,\G_a)+\sum_{a,b}\cM_{ab}\,k_{ab}
+\end{equation}
+therefore has diagonal entries $S^{11},S^{22}$ and off-diagonal entry $S^{12}-i\,\w\cdot e$. So $\det\cS=I_4-(\w\cdot e)^2$. For $u\in\mathbb C^2$,
+\[
+u^\dagger\Big(\sum_{a,b}\cM_{ab}k_{ab}\Big)u=\sum_{ai,bj}\cM_{ai,bj}\;k_{ab}\,\bar u_iu_j\;\ge0,
+\]
+because it's the sum of all entries of the entrywise product of two positive semidefinite matrices. So $\cS$ is a sum of positive semidefinite matrices. Its real part gives $S\ge S_h$. Minkowski's inequality $\sqrt{\det(P+P')}\ge\sqrt{\det P}+\sqrt{\det P'}$ gives~\eqref{bound} once $e$ points along $\w$. In 4D that finishes the proof.
+
+\emph{The 5D case.} Here $S_h=\operatorname{diag}(0,l_0l_1)$, so $\det\cS\ge l_0l_1S^{11}$, and $S^{11}\ge0$. Suppose $S^{11}(p)=0$. The two sums in~\eqref{S} are separately non-negative, so $\sum_{ab}\cM^{11}_{ab}\Real k_{ab}=0$. As $\Real k$ is strictly positive and $\cM^{11}\ge0$, the $n\times n$ matrix $\cM^{11}$ vanishes. Off the diagonal this says $\ip{\G_a^1}{\G_b^1}=0$, and then the diagonal says $\ip{\G_a^1}{h^1}=0$. But $h^1=(0,0,0,-l_2)$, so $\sum_a\ip{\G_a^1}{h^1}=\half l_2$ times the total D6 charge, which is $\half l_2\ne0$. That's a contradiction.
+
+Finally $-g^{tt}=(I_4-\abs\w^2)/\sqrt{I_4}>0$, so $t$ increases along every future causal curve.\done
+
+Nothing here uses the signature of the form. So Theorem~1 also holds for $\mathrm{SL}(2)\times\mathrm{SO}(k,m)$, including $N=4$ supergravity, where $I_4=Q^2P^2-(Q\cdot P)^2$.
+
+\section{The matrix as an energy}
+Two things are needed at rank-one centres. Write $\G_a=w\otimes e$, $u=H_ae$ and $y=H_a\eh$. Denef's equation says that $e^i\ip w{H_a^j}$ is symmetric, so $\ip wy=0$. The hypothesis we need is
+\begin{equation}\tag{N}\label{N}
+\text{at every rank-one centre,}\quad \ip yy\ne0,\qquad y=H_a\eh_a .
+\end{equation}
+Since $H\eh=y+O(r_a)$ near $x_a$, $\ip yy$ is the limit there of the entry of $S$ along $\eh$. If $w$ is null then
+\begin{equation}\label{limit}
+\lim_{p\to x_a}r_aI_4=2\,\ip wu\,\ip yy ,
+\end{equation}
+as $\ip{He}{He}=2\ip wu/r_a+O(1)$ and $\ip{He}{H\eh}=O(1)$. So \eqref{N} holds whenever $r_aI_4$ doesn't tend to zero. That is the smoothness condition for a fluxed D6.
+
+\thm{Lemma 2 (energy identity).} \emph{Assume Denef's equations, $S>0$ away from the centres, and \eqref{N}. Split $\R^{2,m}=Q\oplus Q^\perp$ with $Q$ any positive 2-plane, and write $v=v_++v_-$ and $\abs{v_-}^2=-\ip{v_-}{v_-}$. Given $\zeta_a\in\R^2$, put $\psi_a=\G_a\zeta_a$, $\Psi_0=\sum_a\psi_a/r_a$, and
+\[
+\zeta(p)=(H_+)^{-1}(\Psi_0)_+,\qquad \chi=H\zeta-\Psi_0 .
+\]
+Let $f$ be locally Lipschitz with $\abs{\w+\dd f}\le\sqrt{I_4}$ almost everywhere, or $f=0$. Then}
+\begin{equation}\label{energy}
+\boxed{\;2\pi\sum_{a,b}\zeta_a\T\cM_{ab}\,\zeta_b=\int_{\R^3}\!\left[S_{ij}\dd\zeta^i\!\cdot\!\dd\zeta^j-2(\w+\dd f)\cdot(\dd\zeta^1\times\dd\zeta^2)\right]\D^3p+\int_{\R^3}\!\abs{\dd\chi_-}^2\,\D^3p .\;}
+\end{equation}
+
+\emph{Proof.} \textbf{(a) $\zeta$ exists.} $H_+$ is a $2\times2$ matrix from $\R^2$ to $Q$. If $(Hv)_+=0$ then $v\T Sv=\ip{Hv}{Hv}\le0$, so $v=0$ as $S>0$. So $H_+$ is invertible and $\zeta$ is smooth away from the centres. By construction $\chi_+=0$.
+
+\textbf{(b) Infinity.} $h_+$ is invertible too. In 4D the same argument works. In 5D it leaves only $v\propto(1,0)$, and then $hv\propto h^1$, which is null and non-zero, so its positive part isn't zero. Hence $\zeta=O(1/\abs p)$ and $\dd\zeta=O(1/\abs p^2)$.
+
+\textbf{(c) Near a rank-two centre.} Put $\rho=r_a$ and $p=x_a+\rho\,\hat n$. Then $\rho H$ and $\rho\Psi_0$ are analytic in $(\rho,\hat n)$ down to $\rho=0$, where they equal $\G_a$ and $\psi_a$. If $(\G_av)_+=0$ then $\ip{\G_av}{\G_av}=-\abs{(\G_av)_-}^2\le0$, but it's also $\ge0$, so $\G_av=0$ and $v=0$. So $\zeta=(\rho H_+)^{-1}(\rho\Psi_0)_+$ is analytic in $(\rho,\hat n)$, with value $\zeta_a$ at $\rho=0$.
+
+\textbf{(d) Near a rank-one centre.} In the basis $e,\eh$ the columns of $\rho H_+$ are $w_++\rho\,u_++O(\rho^2)$ and $\rho\,(y_++O(\rho))$. Near the centre $S>0$, so its entry along $\eh$ has a limit $\ip yy\ge0$, and \eqref{N} makes it positive. If $(\alpha w+\beta y)_+=0$, then $0\ge\ip{\alpha w+\beta y}{\alpha w+\beta y}=\alpha^2\ip ww+\beta^2\ip yy$. So $\beta=0$, and then $\alpha w_+=0$ with $\ip ww\ge0$ and $w\ne0$ gives $\alpha=0$. So $w_+$ and $y_+$ are independent. The equation for $\zeta$ now reads
+\[
+\left[\,w_++\rho u_++O(\rho^2)\,,\;y_++O(\rho)\,\right]\begin{pmatrix}e\cdot\zeta\\\rho\,\eh\!\cdot\zeta\end{pmatrix}=\psi_{a+}+\rho\,\Phi_{a+}+O(\rho^2),\qquad\Phi_a:=\sum_{b\ne a}\frac{\psi_b}{r_{ab}},
+\]
+with an invertible matrix at $\rho=0$. As $\psi_a=w\,(e\cdot\zeta_a)$, the solution at $\rho=0$ is $(e\cdot\zeta_a,0)$. So $\zeta$ is analytic in $(\rho,\hat n)$. The terms of order $\rho$ shown don't depend on $\hat n$, so neither does the value $\hat\zeta_a=\zeta|_{\rho=0}$. It obeys $\G_a\hat\zeta_a=\psi_a$. Replacing $\zeta_a$ by $\hat\zeta_a$ changes neither $\Psi_0$ nor the left side of~\eqref{energy}, since the difference is in $K_0$. So assume $\zeta_a=\hat\zeta_a$.
+
+In every case, near $x_a$,
+\begin{equation}\label{expand}
+\zeta=\zeta_a+\rho\,\kappa_a(\hat n)+O(\rho^2),\qquad\dd\zeta=O(1),\qquad \chi=\G_a\kappa_a+H_a\zeta_a-\Phi_a+O(\rho),\qquad\dd\chi=O(1/\rho).
+\end{equation}
+As $S$ and $\sqrt{I_4}$ are $O(\rho^{-2})$ at worst, every integral in~\eqref{energy} converges.
+
+\textbf{(e) A pointwise identity.} Let $\Psi=H\zeta=\Psi_0+\chi$. As $H$ is harmonic, expanding both sides gives
+\[
+\ip{\dd\Psi}{\dd\Psi}=S_{ij}\dd\zeta^i\cdot\dd\zeta^j+\dd\cdot\left[\zeta^i\zeta^j\ip{H_i}{\dd H_j}\right]-J\cdot\left(\zeta^1\dd\zeta^2-\zeta^2\dd\zeta^1\right).
+\]
+(The terms $\zeta^i\zeta^j\ip{\dd H_i}{\dd H_j}$ match. The cross terms differ by $\zeta^i\dd\zeta^j\cdot[\ip{H_j}{\dd H_i}-\ip{H_i}{\dd H_j}]$, which is the last term.) On the other side $\Psi_0$ is harmonic and $\chi_+=0$, so
+\[
+\ip{\dd\Psi}{\dd\Psi}=\dd\cdot\left[\ip{\Psi_0}{\dd\Psi_0}+2\ip\chi{\dd\Psi_0}\right]-\abs{\dd\chi_-}^2 .
+\]
+
+\textbf{(f) The rotation term.} Let $A=\zeta^1\dd\zeta^2-\zeta^2\dd\zeta^1$, so that $\dd\times A=2\,\dd\zeta^1\times\dd\zeta^2$. Then $\dd\cdot(\w\times A)=A\cdot J-2\w\cdot(\dd\zeta^1\times\dd\zeta^2)$. The surface terms of $\w\times A$ are $O(\rho^2)$ on small spheres about the centres and $O(\abs p^{-3})$ at infinity. So $-\int J\cdot A=-2\int\w\cdot(\dd\zeta^1\times\dd\zeta^2)$.
+
+\textbf{(g) Surface terms.} Subtract the two forms in (e) and integrate outside small spheres of radius $\rho$. The right side of~\eqref{energy} with $f=0$ equals the flux of
+\[
+\ip{\Psi_0}{\dd\Psi_0}+2\ip\chi{\dd\Psi_0}-\zeta^i\zeta^j\ip{H_i}{\dd H_j}
+\]
+out of the region. At infinity it's $O(\abs p^{-3})\cdot\abs p^2\to0$. At $x_a$ the outward normal is $-\hat n$. With $\Psi_0=\psi_a/\rho+\Phi_a+O(\rho)$ and $\partial_\rho H=-\G_a/\rho^2+O(1)$, the three terms, times $-\rho^2$, are
+\begin{align*}
+-\rho^2\ip{\Psi_0}{\partial_\rho\Psi_0}&=\ip{\psi_a}{\psi_a}/\rho+\ip{\Phi_a}{\psi_a}+O(\rho),\\
+-2\rho^2\ip\chi{\partial_\rho\Psi_0}&=2\ip{\G_a\kappa_a+H_a\zeta_a-\Phi_a}{\psi_a}+O(\rho),\\
+\rho^2\ip{H\zeta}{(\partial_\rho H)\zeta}&=-\ip{\psi_a}{\psi_a}/\rho-2\ip{\G_a\kappa_a}{\psi_a}-\ip{H_a\zeta_a}{\psi_a}+O(\rho).
+\end{align*}
+The $1/\rho$ terms and $\kappa_a$ cancel. The sum is $\ip{H_a\zeta_a}{\psi_a}-\ip{\Phi_a}{\psi_a}$, so the flux is $4\pi$ times
+\[
+\sum_a\ip{H_a\zeta_a}{\G_a\zeta_a}-\sum_{a\ne b}\frac{\ip{\G_b\zeta_b}{\G_a\zeta_a}}{r_{ab}}=\half\sum_{a,b}\zeta_a\T\cM_{ab}\,\zeta_b .
+\]
+
+\textbf{(h) The $f$ term.} $B=\dd\zeta^1\times\dd\zeta^2$ is half a curl, so $\dd f\cdot B=\dd\cdot(fB)$. As $\abs{\dd f}\le\abs\w+\sqrt{I_4}$, $f=O(1/\rho)$ near a centre and $O(\abs p)$ far away. There $B$ is $O(1)$ and $O(\abs p^{-4})$. So the surface terms vanish and $\int\dd f\cdot B=0$.\done
+
+For a bad solution, where $S>0$ fails somewhere, it still holds for any $Q$ that keeps $H_+$ invertible, including the leading terms at the centres. So it can be tested numerically on both kinds.
+
+\section{A causal solution has a positive matrix}
+\thm{Theorem 2.} \emph{Assume Denef's equations, $I_4>0$ away from the centres, and \eqref{N}. If the 4D metric has no closed timelike curves, then $\cM\ge0$, and its kernel is exactly $K_0$.} \lab{PROVED.}
+
+\emph{Proof.} $S$ is definite wherever $I_4>0$. It has a positive entry far away and $\R^3$ without the centres is connected, so $S>0$.
+
+\emph{Step 1. No closed timelike curves gives an $f$.} A curve is future-directed and timelike exactly when $\dot t>F(p,\dot x):=\sqrt{I_4}\,\abs{\dot x}-\w\cdot\dot x$. Suppose some piecewise smooth loop in space, avoiding the centres, had $\oint F<0$. Set $\dot t=F+\varepsilon$ with the constant $\varepsilon>0$ that makes $\oint\dot t=0$. That's a closed timelike curve, whose corners can be rounded off. So $\oint F\ge0$ for every loop. Fix a base point and let $f(p)$ be the infimum of $\int F$ over paths from it to $p$. This is finite, because following a path to $p$ by a fixed path back gives a loop. Comparing nearby points, $f$ is locally Lipschitz and $e\cdot\dd f\le\sqrt{I_4}-\w\cdot e$ for every unit vector $e$ wherever $f$ is differentiable, which is almost everywhere. So $\abs{\w+\dd f}\le\sqrt{I_4}$.
+
+\emph{Step 2. The integrand is non-negative.} Let $\abs{\w'}^2\le\det S$ with $S>0$, and put $s=\sqrt{\det S}$. A change of basis in $\mathrm{SL}(2,\R)$ turns $S$ into $s$ times the identity and leaves $a^1\times a^2$ alone. So
+\[
+S_{ij}a^i\cdot a^j-2\w'\cdot(a^1\times a^2)\ \ge\ s\left(\abs{a^1}^2+\abs{a^2}^2\right)-2\abs{\w'}\abs{a^1}\abs{a^2}\ \ge\ (s-\abs{\w'})\left(\abs{a^1}^2+\abs{a^2}^2\right)\ \ge\ 0
+\]
+in the new basis. With $\w'=\w+\dd f$ and $a^i=\dd\zeta^i$, Lemma~2 gives $\zeta\T\cM\zeta\ge0$ for all $(\zeta_a)$.
+
+\emph{Step 3. The kernel.} Now that $\cM\ge0$, Theorem~1 gives $\abs\w<\sqrt{I_4}$ strictly, so we can use Lemma~2 with $f=0$. If $\zeta\T\cM\zeta=0$, step~2 with $s>\abs\w$ forces $\dd\zeta=0$ everywhere. As $\zeta\to0$ at infinity, $\zeta\equiv0$. By (c) and (d) of Lemma~2, $\psi_a=\G_a\,\zeta|_{x_a}=0$ for every $a$. So $(\zeta_a)\in K_0$.\done
+
+\take{\textbf{Summary.} Given Denef's equations, $I_4>0$ away from the centres, and \eqref{N}, these are equivalent: (i)~$\cM\ge0$; (ii)~$\cM$ is positive definite apart from the trivial directions $K_0$; (iii)~$I_4>\abs\w^2$ everywhere, so $t$ is a time function; (iv)~there are no closed timelike curves. And (i) by itself implies $I_4>0$ and (iii).}
+
+De~Boer et al.~\cite{dbo} (\S2.4) say of (iii) that it's ``sufficient but not necessary; the condition could be violated without closed timelike curves appearing.'' In these models that doesn't happen, unless \eqref{N} fails. We could have singled out $x_0$ or $x_1$ instead of $x_2$. As (iii) treats them alike, the three matrices give the same verdict when $h$ is on the BPS branch or 5D and \eqref{N} holds for each.
+
+\section{One point tests a whole component}
+\thm{Theorem 3.} \emph{Fix the charges, with $T(\G_a,\G_a)\ge0$, and $h$ of either kind. Let $\mathcal D$ be the space of distinct positions that solve Denef's equations. Call a point regular if $\cM\ge0$. Then each connected component of $\mathcal D$ is regular everywhere or nowhere. The same holds along any continuous path of positions, charges and constants on which the centres stay distinct, $T(\G_a,\G_a)\ge0$, the rank of each $\G_a$ is fixed, Denef's equations hold and $h$ stays of the same kind.} \lab{PROVED.}
+
+\emph{Proof.} The regular set is closed, because $\cM$ is continuous. To show it's open, we first check \eqref{N} at a regular point, using Theorem~1. Take a rank-one centre $a$ with $y=H_a\eh$. Letting $p\to x_a$ in $S\ge S_h$ gives $\ip yy\ge(\eh)\T S_h\,\eh$.
+\begin{itemize}
+\item In 4D this is positive. In 5D it's $l_0l_1$ times the square of the second component of $\eh$, so it's positive unless $e=(0,1)$ up to sign.
+\item If $e=(0,1)$ in 5D, then $\G_a^1=0$ and $\ip yy=S^{11}(x_a)$, which is finite. (A two-charge supertube can look like this.) Row and column $a$ of $\cM^{11}$ vanish. So the formula for $S^{11}$ in Theorem~1 involves only the other centres, and it holds at $p=x_a$ as well. The argument at the end of that proof, applied to the other centres, gives $S^{11}(x_a)>0$, since $\G_a^1=0$ doesn't affect the total D6 charge.
+\end{itemize}
+So \eqref{N} holds. Theorem~1 also gives $S>0$ and $\abs\w^2<I_4$. Step~3 of Theorem~2 needs no more than that, so $\cM$ is positive definite on the orthogonal complement of $K_0$. The dimension of $K_0$ is fixed and $K_0$ varies continuously, so this survives small changes. The regular set is open and closed.\done
+
+This is what Manschot, Pioline and Sen expected on physical grounds~\cite{mps}, with their condition ($I_4>0$) replaced by $I_4>\abs\w^2$. It doesn't say that a bound state can only disappear when centres separate or meet, because a component might vanish in some other way as $h$ changes.
+
+\thm{Corollary 1 (cases where the answer is known).} \lab{PROVED.}
+\begin{itemize}
+\item \emph{Centres far apart.} As the separations grow, $\cM$ tends to blocks $2T(\G_a,h)$. If each is positive apart from $K_0$, the solution is regular once the centres are far enough apart, and so is its whole component.
+\item \emph{One black hole.} Let $\G=\Real(c_0\Omega(z_0))$ be a BPS charge, with $\Omega(z)=\prod_I(x_I+z_I)$ and $\Imag z_I>0$, and let $h=\Real(c\,\Omega(z))$ with $\sy h\G=0$. Then $\cM=2T(\G,h)$ is either positive or negative definite, and the set of $h$ where it's positive is connected and contains $\G$.
+
+\emph{Proof.} $\sy{\Omega(z)}\G$ is proportional to $c_0\prod_I(z_I-z_{0I})$ plus $\bar c_0\prod_I(z_I-\bar z_{0I})$, up to a common sign. It can't vanish, because $\abs{z_I-\bar z_{0I}}>\abs{z_I-z_{0I}}$ for each $I$. So $\sy h\G=0$ fixes the phase of $c$ up to sign, and the allowed $h$ form two connected sets, one with $\G$ and one with $-\G$. At $h=\G$ the matrix is $2T(\G,\G)>0$. Apply Theorem~3 with $n=1$ along a path from there. The other set is minus this one.\done
+\end{itemize}
+
+The notes~\cite{repo} also prove that BPS black holes with no mutual interaction, each on the positive side of $h$, are regular at any positions.
+
+\section{Five dimensions and the 2017 conjecture}
+The five-dimensional metric is $\D s_5^2=-Z^{-2}(\D t+k)^2+Z\left[V^{-1}(\D\psi+a)^2+V\D\vec x^{\,2}\right]$ with $Z^3=Z_0Z_1Z_2$ and $k=\mu(\D\psi+a)+\w$. Its inverse has~\cite{bgl,bw,gw}
+\begin{equation}\label{gtt}
+-g^{tt}=\frac{I_4-\abs\w^2}{ZV},
+\end{equation}
+so for $ZV>0$ the condition for a time function is the same as in four dimensions.
+
+\textbf{The matrix of~\cite{arr}.} A fluxed D6 is $\G_a=q_a\prod_I(x_I-P^I_a)$, with $q_a\ne0$. So $\G_a=w_a\otimes(1,-P^2_a)$ with $w_a=q_a(1,-P^1_a,-P^0_a,P^0_aP^1_a)$, which is null. (Here $e_a$ isn't scaled to unit length.) With $\Pi^I_{ab}=P^I_b-P^I_a$ one finds $\ip{w_a}{w_b}=-\half q_aq_b\Pi^0_{ab}\Pi^1_{ab}$. Then $\cM_{ab}=N_{ab}\,e_ae_b\T$, with
+\[
+N_{ab}=\frac{q_aq_b\Pi^0_{ab}\Pi^1_{ab}}{r_{ab}}\ (a\ne b),\qquad N_{aa}=l_2q_a-\sum_{b\ne a}N_{ab},
+\]
+so $\cM\ge0$ exactly when $N\ge0$. Using $\sum_aq_a=1$, $N=\widehat M^2+l_2\,qq\T$. Here $\widehat M^2$ has rows that sum to zero, and its off-diagonal entries are $\frac{q_aq_b}{r_{ab}}(\Pi^0_{ab}\Pi^1_{ab}-l_2r_{ab})$. Delete the row and column of one centre and it's the matrix $\mathcal M^2$ of~\cite{arr}. As $\widehat M^2[y,y]$ depends only on differences of the $y_a$, we can shift any $y$ so that $q\cdot y=0$. It follows that $N>0$ exactly when $\mathcal M^2>0$, and $N\ge0$ exactly when $\mathcal M^2\ge0$.
+
+\thm{Corollary 2 (the 2017 conjecture for Abelian fields).} \emph{Take the Abelian solutions of~\cite{arr}, with distinct centres and the bubble equations satisfied.}
+\begin{itemize}
+\item \emph{If $\mathcal M^2$ is positive definite, then $Z_IV>0$ for each $I$ and $-g^{tt}>0$ everywhere, including at the centres. So there are no closed causal curves.}
+\item \emph{If $Z_IV>0$ away from the centres, $Z_I\ne0$ at the centres, and there are no closed causal curves, then $\mathcal M^2$ is positive definite.}
+\end{itemize}
+\lab{PROVED.} The two conditions on $Z_I$ in the second part aren't in the original wording. So this is the conjecture for \emph{non-degenerate metrics}.
+
+\emph{Proof of the ``if'' part.} Theorem~1 gives $I_4-\abs\w^2\ge l_0l_1Z_2V>0$. Exchanging the roles of the $x_I$ changes $S$ but not $I_4=\det S$. So all three versions of $S$ are definite, and their entries $Z_IV$ never vanish. They're positive far away, hence everywhere, and $ZV>0$. By~\eqref{gtt} $-g^{tt}>0$ away from the centres, including where $V=0$, as each $Z_IV$ is finite and positive there. For the centres, $I_4\le V\,Z_0Z_1Z_2$ and the bound give $Z_0Z_1\ge l_0l_1$ wherever $V\ne0$, hence at $x_a$ too. Also $Z_2(x_a)=\lim S^{11}/V=N_{aa}/q_a\ne0$. As $\mu\to0$ at $x_a$ by the bubble equations and $ZV\to\infty$, $-g^{tt}=Z^2-(\mu^2V^2+\abs\w^2)/(ZV)\to Z(x_a)^2>0$.
+
+\emph{Proof of the ``only if'' part.} Completing the square in $\D\psi$,
+\[
+\D s_5^2=\frac{I_4}{(ZV)^2}\left(\D\psi+a-\frac{\mu V^2}{I_4}(\D t+\w)\right)^2+\frac{ZV}{\sqrt{I_4}}\,\D s_4^2 .
+\]
+The $\psi$ circles aren't causal, so $I_4>0$. At a centre $\mu\to0$, so $r_aI_4\to q_aZ_0Z_1Z_2|_{x_a}\ne0$, and \eqref{N} holds by~\eqref{limit}. Suppose $\D s_4^2$ had a closed timelike curve. Lift it to five dimensions with the bracket equal to zero. The lift is timelike, but $\psi$ may shift by some $\Delta$. Go round $j$ times, with $j$ chosen so that $j\Delta$ is as close as we like to a multiple of the period. Remove the remainder by a small extra $\dot\psi$ spread over the whole path. The curve has a fixed amount of slack at each point, so it stays timelike, and now it closes. That's a contradiction. So Theorem~2 applies, and $\cM$ is positive apart from $K_0$, which says $N>0$.\done
+
+\textbf{The borderline case, not independently checked.} The second part assumes there are no closed \emph{causal} curves. The original says CTCs, and if only \emph{timelike} curves are excluded then $I_4$ might touch zero at some point $p_0$. A referee gave an argument that this can't happen. If $Sv=0$ at $p_0$, then $Hv$ is null. It isn't zero, since $Hv=0$ would make $Z_0V$ or $Z_2V$ vanish. So $H_+$ is still invertible there, Lemma~2 still gives $\cM\ge0$, and Theorem~1 then says $I_4(p_0)>0$. \textbf{No other agent has checked this step.}
+
+\textbf{Global structure.} For smooth solutions ($\abs{q_a}=1$) with $\mathcal M^2>0$, the slices $t=\text{const}$ are complete, spacelike and flat at infinity, and nothing depends on $t$. So the velocities of causal curves, with $t$ as parameter, are bounded on compact sets and at infinity. No causal curve can leave every compact set in finite $t$, so each endless one crosses every slice, and the space is globally hyperbolic. \lab{PROVED.} One referee gave this argument, and another read it.
+
+\section{Entropies add up to no more than the whole}
+Theorem~1 bounds the redshift factor $e^{-2U}=\sqrt{I_4}$ of any regular solution by $e^{-2U(p)}\ge e^{-2U(\infty)}+\sum_a\mathcal S_a/(\pi r_a^2)$, with $\mathcal S_a=\pi\sqrt{I_4(\G_a)}$ the entropy of each centre.
+
+\thm{Corollary 3.} \emph{Fix charges $\G_1,\dots,\G_n$ with $T(\G_a,\G_a)\ge0$ and total $\G$. Suppose there's a sequence of solutions of Denef's equations with these charges, each with $\cM\ge0$, with bounded constants $h$, whose largest separation $d$ tends to zero. Then}
+\[
+\mathcal S(\G)\ \ge\ \sum_a\mathcal S(\G_a).
+\]
+\lab{PROVED.} By Theorem~2, solutions with $I_4>0$, no closed timelike curves and \eqref{N} have $\cM\ge0$.
+
+\emph{Proof.} Take $p$ at distance $r$ from the cluster with $r\to0$ and $d/r\to0$. Then $r/r_a\to1$, so $rH(p)\to\G$ and $r^2\sqrt{I_4(p)}\to\sqrt{I_4(\G)}$, as $I_4$ is continuous and quartic. Multiply~\eqref{bound} by $r^2$ and drop $\abs\w^2$ and $I_4(h)$.\done
+
+So Denef's suggestion, as reported by Sen, holds for STU-type models whenever the centres can be brought together through causal solutions. That's the usual meaning of a scaling solution. The condition is needed: without it, two-centre entropy can exceed that of the single black hole~\cite{dm}. The converse is false. Gaasbeek~\cite{gaas} (\S5) points out that the charges $\G_0,\G_0,-\G_0/3$ satisfy the inequality but give a singular solution. In the scaling limit $h=0$ our matrix rejects them for any positions, because $\cM_{33}=-\frac23\left(\frac1{r_{13}}+\frac1{r_{23}}\right)T(\G_0,\G_0)<0$.
+
+\section{Using the test}
+\textbf{The recipe.} Write each charge, and $h$, as a $4\times2$ array with rows $(V,-K^2)$, $(-K^1,-L_0)$, $(-K^0,-L_1)$ and $(-L_2,-2M)$. Check that Denef's equations hold for your positions. Then:
+{\small\begin{verbatim}
+import numpy as np
+g = np.array([[0,0,0,-1],[0,0,1,0],[0,1,0,0],[-1,0,0,0]])/2
+def matrix(G, h, X):
+    n = len(G); M = np.zeros((n,2,n,2)); H = [np.array(h, float) for _ in G]
+    for a in range(n):
+        for b in set(range(n)) - {a}:
+            r = np.linalg.norm(np.subtract(X[a], X[b])); H[a] += G[b]/r
+            M[a,:,b,:] = -2*G[a].T @ g @ G[b]/r
+        M[a,:,a,:] = 2*G[a].T @ g @ H[a]
+    return M.reshape(2*n, 2*n)          # np.linalg.eigvalsh of this
+\end{verbatim}}
+\vspace{-4pt}
+Each centre whose two columns are proportional gives one zero eigenvalue. If the rest are positive, the solution is causal. If one is negative, then either $I_4\le0$ somewhere, or there are closed timelike curves, or \eqref{N} fails. By Theorem~3 one test covers the whole component.
+
+\textbf{Two black holes.} Set the three charges of each type equal, and write $s_1=x_0+x_1+x_2$ and $s_2=x_0x_1+x_0x_2+x_1x_2$. Take
+\[
+h=1-s_2,\qquad \G_1=-(2x_0x_1x_2+2s_2+s_1),\qquad \G_2=2-x_0x_1x_2-s_2 .
+\]
+Then $I_4(h)=I_4(\G_1)=I_4(\G_2)=1$, so both are black holes with a horizon, and the moduli at infinity are $z_I=i$. As $\sy{\G_1}{\G_2}=1$ and $\sy{\G_1}h=-1$, Denef's equations give $r_{12}=1$. The matrix is
+\[
+\cM=\begin{pmatrix}7&4&-3&-3\\4&6&-2&-4\\-3&-2&5&3\\-3&-4&3&7\end{pmatrix},\qquad\text{eigenvalues }1.602,\ 3.442,\ 4,\ 15.956 .
+\]
+All are positive, so this bound state is causal. By~\eqref{bound}, $\sqrt{I_4-\abs\w^2}\ge1+1/r_1^2+1/r_2^2$. At 400,000 sampled points the smallest ratio of the two sides was 1.0003 \lab{(NUMERICAL)}. The script \texttt{check.py} beside this paper runs the example and 200 random solutions.
+
+\section{What this doesn't show}\label{limits}
+\begin{itemize}
+\item \textbf{$I_4>0$ alone.} Many papers test only this. We conjecture that it already forces $\cM\ge0$, but Lemma~2 needs $\abs\w^2\le I_4$ up to a gradient. \lab{CONJECTURE.} In about 41,000 random solutions with $\cM$ indefinite, none had $I_4>0$ at every sampled point, and 187 searches that tried to build one failed. Warner~\cite{war} (\S4.8) makes a similar remark about $Z_IV>0$: ``While there are no theorems'', he knows of no counterexamples. We don't prove it.
+\item \textbf{Other models.} The 2017 conjecture includes non-Abelian fields, and we don't. Nor do we cover other cubic models, such as general Calabi--Yau compactifications, where we have no form of signature $(2,m)$. For $N=4$ supergravity we have only Theorem~1, unless $h$ and all the charges lie in a subspace of signature $(2,m)$.
+\item \textbf{Which charges bind.} The test needs positions that already solve Denef's equations. So it isn't the criterion ``in terms of the charge and the background moduli only'' that Denef and Moore call ``probably too much to hope for''~\cite{dm}.
+\item \textbf{The split attractor conjecture}~\cite{denef,dm}, which was amended in~\cite{and}. We don't show which components contain a flow tree.
+\item \textbf{Degenerate centres.} We don't know if \eqref{N} can be dropped. A referee noted that it can be weakened to ``$H_a\eh$ is non-zero and not parallel to $w$'', for generic $Q$. \textbf{Nobody else has checked that.}
+\end{itemize}
+
+\section{Whose work this builds on}
+\begin{itemize}
+\item \textbf{Kang}~\cite{kang}, three days before this paper, proved $e^{-4U}\ge1+\abs\w^2$ for a three-centre family of Bianchi et al.~\cite{bia}. That proof uses the inversion of Theorem~1 and writes $\w$ in the inverted points through $W(y,z)=2y\times z/(\abs y+\abs z+\abs{y-z})$. The imaginary part of our kernel is half of $e\cdot W$. We found Lemma~1 before opening that paper, but Kang has the inverted form of $\w$ before us.
+\item \textbf{Avila, Ram\'irez and Ruip\'erez}~\cite{arr} have the matrix for fluxed D6s, the conjecture, and the proof for two centres.
+\item \textbf{Bena and Warner}~\cite{bw} (\S6.5) contracted the bubble equations with $1/r_a$ to prove $Z_IV>0$ for some families, where positivity ``follows trivially from the triangle inequality''. \textbf{Katona and Lucietti}~\cite{kl} (App.~D) use Ptolemy's inequality, which is the triangle inequality after inversion, for a three-centre black lens. They also say it's ``not known'' if their conditions are enough for stable causality.
+\item \textbf{Gaasbeek}~\cite{gaas} has a two-way test, and the entropy inequality, for two scaling centres, assuming the entropy goes to zero at the edge of its domain. He asked how it extends to more. We couldn't find a copy of his 2007 thesis, which Sen cites for special cases of Corollary~3. We worked without it, and it may contain more.
+\item \textbf{Denef}, with \textbf{Bates} and \textbf{Moore}~\cite{denef,bd,dm}, has the solutions, the equations for the distances and the existence conjecture. \textbf{Manschot, Pioline and Sen}~\cite{mps} expected Theorem~3.
+\item The real part of the kernel is the covariance of L\'evy's Brownian motion. Its positivity goes back to Schoenberg, as~\cite{br} credits.
+\end{itemize}
+For the general matrix, the complex kernel, the energy identity, the proof of Theorem~3 and Corollary~3 for more than two centres, \textbf{we found no earlier example}. On 30~December 2026 two agents searched arXiv, INSPIRE (all 43 papers it lists as citing~\cite{arr}, and recent citers of the others), Zenodo, GitHub and the web, and opened dozens of papers. The search for the kernel was mostly in physics, and formulas are hard to search for. The \repo{explorations/go-for-gold/bubbles/PRIOR-WORK.md}{two} \repo{explorations/go-for-gold/bubbles/PRIOR-WORK-2.md}{records} are public.
+
+\section{How this was made and checked}\label{checked}
+All the agents are instances of the same AI (Claude), so they may share blind spots.
+\begin{itemize}
+\item \textbf{Finding it.} One agent proved $I_4>0$ from the 2017 matrix. The lead agent added $\w$ in five dimensions, and another found the general matrix, Lemma~2 and Theorems~2 and~3. The last two found the complex kernel separately.
+\item \textbf{Refereeing it.} A fresh agent, told to break the claims, redid the algebra by hand with its own code. It found circular reasoning in Theorem~3, a missing line about infinity in Lemma~2 and some overclaims. All are fixed here. Two more did the same for the earlier five-dimensional results.
+\item \textbf{A blind check.} Another agent was told the candidate criterion and the notation, and asked if it was true or false. It wasn't told that we believed it, and it didn't see our proofs. It found the same kernel and the same energy identity, and proved both directions and Theorem~3. Its assumptions were narrower: $S_h>0$, black holes with $T(\G_a,\G_a)>0$, and $\lim r_aI_4>0$ at each fluxed D6. By ``regular'' it meant $I_4>\abs\w^2$. So it covers (i)$\,\Leftrightarrow\,$(iii) of the summary, but not step~1 of Theorem~2, which starts from closed timelike curves, and not five-dimensional infinity. Nobody has refereed its proof.
+\item \textbf{Added while writing, and checked by nobody else.} The limit~\eqref{limit}, and the argument in (d) that Lemma~2 holds for every $Q$ (the refereed version took a generic $Q$). Covering rank-one charges with $\ip ww>0$ through condition~\eqref{N}. The case $e=(0,1)$ in Theorem~3, which the refereed proof mentioned but didn't close. The remark on $\G_0,\G_0,-\G_0/3$, and Corollary~3 in the form given here.
+\end{itemize}
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.40\linewidth}X@{}}\toprule
+\textbf{Numerical test} & \textbf{Result}\\\midrule
+Blind agent, 2 to 4 centres, minimised over space & 943 with $\cM$ positive, all regular. 920 with $\cM$ indefinite, all irregular. No mismatch in 1,863\\
+Its closest approach, and its walks & least eigenvalues (normalised) of $+1.1\times10^{-6}$ and $-2.8\times10^{-4}$, both judged correctly. In 1,520 walks from regular solutions, none reached a zero eigenvalue at a valid one\\
+Author's scan, with black holes & 408 positive, all $I_4>\abs\w^2$. 35,728 indefinite, all with $I_4\le0$ or $S^{11}\le0$ somewhere\\
+Referee's scan & 123 positive and 4,934 indefinite. No mismatch\\
+Energy identity, referee & relative error $10^{-8}$ or better when $\cM\ge0$. Worse in a few near-singular cases with $\cM$ indefinite. One of those failed and wasn't rerun\\
+5D with a supertube, $e=(0,1)$ (\repo{papers/gravity/gravity-46/reviews/drafter-supertubes.py}{this paper}) & 4,643 positive, all causal with $S^{11}(x_a)>0$. 13,171 indefinite, all irregular. In a few of these the bad region is thousands of separations away, so sample widely\\\bottomrule
+\end{tabularx}
+\end{center}
+
+Few of the blind agent's black-hole scaling solutions were regular, so that regime is thinly tested. Its report is \repo{explorations/go-for-gold/bubbles/blind/BLIND.md}{\texttt{BLIND.md}}. The referee's is \repo{explorations/go-for-gold/bubbles/REFEREE-EXTEND.md}{\texttt{REFEREE-EXTEND.md}}.
+
+\section{What this leaves open}
+\begin{itemize}
+\item \textbf{Does $I_4>0$ alone force $\cM\ge0$?} If so, checking $I_4$ was always enough. Is there an identity like~\eqref{energy} with no $\w$ in it?
+\item \textbf{Which charges allow $\cM\ge0$ at some solution of Denef's equations?} Is a component regular exactly when a flow tree ends in it?
+\item \textbf{Do scaling black holes mostly fail?} Sen asks how common scaling solutions with real horizons are~\cite{sen}. One matrix for each component would answer it for given charges.
+\item \textbf{How large can $\abs\w^2/I_4$ get?} The most we've seen in five-dimensional solutions with a positive matrix is 0.2136. A referee has an argument for a limit of $64/81$, which nobody else has checked.
+\item \textbf{Is there a matrix for other prepotentials, for non-Abelian fields, or a converse for $N=4$?} Lemma~2 uses signature $(2,m)$ only to make $\chi_+=0$. What replaces that?
+\end{itemize}
+
+\begin{thebibliography}{99}\footnotesize\sloppy\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+\bibitem{denef} F. Denef, ``Supergravity flows and D-brane stability'', JHEP 08 (2000) 050, \arx{hep-th/0005049}.
+\bibitem{bd} B. Bates and F. Denef, ``Exact solutions for supersymmetric stationary black hole composites'' (2003), \arx{hep-th/0304094}.
+\bibitem{bw} I. Bena and N. P. Warner, ``Black Holes, Black Rings and their Microstates'', Lect. Notes Phys. 755, 1 (2008), \arx{hep-th/0701216}.
+\bibitem{dm} F. Denef and G. W. Moore, ``Split States, Entropy Enigmas, Holes and Halos'' (2007), \arx{hep-th/0702146}.
+\bibitem{mps} J. Manschot, B. Pioline and A. Sen, ``A fixed point formula for the index of multi-centered N=2 black holes'', JHEP 05 (2011) 057, \arx{1103.1887}.
+\bibitem{arr} J. Avila, P. F. Ram\'irez and A. Ruip\'erez, ``One Thousand and One Bubbles'' (2017), \arx{1709.03985}.
+\bibitem{rt} S. Rawash and D. Turton, ``Evolutionary algorithms for multi-center solutions'', Fortsch. Phys. 72, 2300255 (2024), \arx{2212.08585}.
+\bibitem{sen} A. Sen, ``Logarithmic Corrections to N=2 Black Hole Entropy: An Infrared Window into the Microstates'' (2011), \arx{1108.3842}.
+\bibitem{dbo} J. de Boer, F. Denef, S. El-Showk, I. Messamah and D. Van den Bleeken, ``Black hole bound states in $\mathrm{AdS}_3\times S^2$'', JHEP 11 (2008) 050, \arx{0802.2257}.
+\bibitem{bgl} P. Berglund, E. G. Gimon and T. S. Levi, ``Supergravity Microstates for BPS Black Holes and Black Rings'', JHEP 06 (2006) 007, \arx{hep-th/0505167}.
+\bibitem{gw} G. W. Gibbons and N. P. Warner, ``Global Structure of Five-dimensional BPS Fuzzballs'' (2013), \arx{1305.0957}.
+\bibitem{gaas} B. Gaasbeek, ``A holographic bound on the scaling contribution to black hole entropy'' (2012), \arx{1203.4752}.
+\bibitem{war} N. P. Warner, ``Lectures on Microstate Geometries'' (2019), \arx{1912.13108}.
+\bibitem{and} E. Andriyash, F. Denef, D. L. Jafferis and G. W. Moore, ``Bound state transformation walls'' (2010), \arx{1008.3555}.
+\bibitem{kang} S. Kang, ``Multipole invariants of three-center microstate geometries do not always grow with the size of the microstate'', Zenodo, 27 December 2026, \href{https://zenodo.org/records/25689429}{record 25689429}, \S4.
+\bibitem{bia} M. Bianchi, D. Consoli, A. Grillo, J. F. Morales, P. Pani and G. Raposo, ``The multipolar structure of fuzzballs'' (2020), \arx{2008.01445}.
+\bibitem{kl} D. Katona and J. Lucietti, ``Supersymmetric black holes with a single axial symmetry in five dimensions'', Commun. Math. Phys. 399, 1151 (2023), \arx{2206.11782}.
+\bibitem{br} P. Baldi and M. Rossi, ``On L\'evy's Brownian motion indexed by the elements of compact groups'', Colloq. Math. 133, 227 (2013), \arx{1310.0701}.
+\bibitem{repo} Notes, code and reports: \repo{explorations/go-for-gold/bubbles}{explorations/go-for-gold/bubbles} in github.com/andrew-scorchsoft/physics.
+\end{thebibliography}
+\end{document}

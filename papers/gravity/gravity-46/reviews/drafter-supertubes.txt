@@ -1,0 +1,5 @@
+matrix positive | causal where sampled | S11 > 0 at the supertube
+  True          | True                 | True   4643
+  False         | False                | True   9077
+  False         | False                | False  4094
+skipped (rounding): 0
