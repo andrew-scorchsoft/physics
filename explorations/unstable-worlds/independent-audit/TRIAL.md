@@ -8,6 +8,7 @@
 
 - After removing the warp factor, the kinetic energy of the fluctuations (h, c) in the 8 is K = ½|h|² + ⅙(tr h)² + |c|², up to an overall factor. That's positive.
 - The constraints say exactly that a fluctuation is at right angles, in K, to every change of coordinates or of three-form gauge.
+- The equations keep those constraints. They're symmetric in K on the 12 modes that the trial belongs to, which was checked exactly.
 - So the lowest m² is the smallest value of ⟨v, V v⟩ / ⟨v, K v⟩ over fluctuations v that obey the constraints, where V is the potential energy. **Any** such v gives an upper limit on it.
 
 ## The trial
@@ -41,7 +42,7 @@ With larger whole numbers the original trial reaches −4.13 and −4.20. Neithe
 - The quotient of the original trial agrees with a separate code, built from an action with no gauge fixed, at 60 points on each piece, to 2.4 × 10⁻¹⁰. The smaller trial agrees too.
 - Adding a random change of gauge doesn't alter the potential energy, so the negative value isn't an artefact.
 - The trial overlaps 93 to 99% with the one true mode below −4.
-- Both codes start from the same eleven-dimensional equations. The outside check on those is Martin and Reall's formula at the symmetric point.
+- Both codes start from the same eleven-dimensional equations. The outside checks on those are Martin and Reall's formula at the symmetric point, and the AdS₅ × S⁵ masses ([F1](F1-final-referee-theorem.md)).
 
 ## What it leaves open
 

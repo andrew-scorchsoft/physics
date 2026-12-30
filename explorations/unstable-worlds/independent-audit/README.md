@@ -8,7 +8,7 @@
 
 | Claim | Verdict | Why, and where it stops |
 | --- | --- | --- |
-| **The theorem for the empty solution** | **PASS** | Two agents got the same masses with no gauge fixed, by different routes. A third got the same curve and the same determinant without seeing ours. The mode is physical and has positive kinetic energy. It's classical, two-derivative supergravity, for bosonic vibrations, with the full SU(3) symmetry. It relies on computer algebra |
+| **The theorem for the empty solution** | **PASS** | Two agents got the same masses with no gauge fixed, by different routes. A third got the same curve and the same determinant without seeing ours. A final referee's program, which uses the full nonlinear equations and none of our formulae, reproduced a known spectrum and then our masses. The mode is physical and has positive kinetic energy. It's classical, two-derivative supergravity, for bosonic vibrations, with the full SU(3) symmetry. It relies on computer algebra |
 | **The stronger −4.45 bound** | **PASS** | It holds with an exact sign check. The closest approach to the limit of −4 is −4.45275812, so 4.45 is nearly as strong as it can be |
 | **Whether it's new** | **PASS WITH QUALIFICATIONS** | We found no earlier proof for the whole family, or of the vibrations that vary over the space away from the symmetric point. That point's number was in a 1999 table, and its test in a 2008 paper. The October paper had already found that some members fail. Several older sources couldn't be opened |
 | **Survival with the bubble's wall** | **INCONCLUSIVE for the real M5-brane wall** | If the whole system is closed, has no wrong-sign fields, and is close to one of these solutions for a few AdS radii behind the wall, the vibration survives any large bubble. That's proved under those conditions. Nobody has derived them for this wall |
@@ -28,6 +28,8 @@
 | [A2](A2-action-blind.md) | The quadratic action, no gauge fixed | The same masses, and positive kinetic energy. All 15 match Martin and Reall's formula at the symmetric point to 3 × 10⁻¹⁴ |
 | [B1](B1-certificate-blind.md) | Its own proof of the curve, and its own polynomial | [The same functions as ours](checks/lead-compare-rho.py), once you use u = 4(m + 64)/(m − 2) |
 
+**The final check.** [F1](F1-final-referee-theorem.md) was told our answer and asked to break it. It put the metric and flux in coordinates and differentiated the full nonlinear equations numerically. Before running it, it wrote down ten known masses for CP² × T², whose dual is AdS₅ × S⁵, and got all ten. On the flag space it got our masses at five points, and our determinant at seven. It also showed that a wrong coefficient in the equations would break them or make no difference. The lead reran three cases and got the same numbers.
+
 | Lowest m²L² in the 8 | Gravity 36 | Audit |
 | --- | --- | --- |
 | Symmetric point (2, 2) | 30 − 6√33 | the same, exactly |
@@ -38,7 +40,7 @@
 
 **A second proof.** B1 also found [an explicit trial vibration](TRIAL.md) that stays below −4 along the whole family. A [fresh referee](T1-trial-referee.md) checked it with different code. It needs no large determinant. This was an open question in version 3.
 
-**Who saw what.** B1 had read that we claimed an instability and a "−4.45 bound". It saw no equations. The others saw neither. All of them are the same kind of AI, so they could share a blind spot. The outside check on the equations is Martin and Reall's formula, and that only covers one point of the family.
+**Who saw what.** B1 had read that we claimed an instability and a "−4.45 bound". It saw no equations. The others saw neither. All of them are the same kind of AI, so they could share a blind spot. There are two outside checks on the equations. Martin and Reall's formula covers one point of the family, and the known AdS₅ × S⁵ masses test them on CP² × T² ([F1](F1-final-referee-theorem.md)).
 
 ## Mistakes we found
 
@@ -47,6 +49,7 @@
 - One source raised the stability question without asking it. We'd said "asked".
 - The fourth uniform vibration was described as if it hardly mattered. At the symmetric point it changes the lowest uniform mass from −12 to −4.
 - With an even number of flux units, one dual space has no spin structure. We'd missed that.
+- The theorem didn't say "no branes or other sources", and the draft of the second proof skipped two steps.
 - Quantum corrections were dismissed too firmly. We've never computed them.
 - Five sources needed credit or fuller credit.
 
@@ -79,7 +82,7 @@ The full statement is in [WALL.md](WALL.md), separate from the theorem. In short
 
 ## Does it answer the October paper's question?
 
-**Yes, one of them.** Section 3.5 says that for these spaces "the answer is not currently known", and that it would be interesting to extend the 2008 calculation to the wider family. Footnote 18 asks if the members that resist brane decay "are truly stable". They aren't.
+**Yes, one of them.** Section 3.5 says that for the flag space at its symmetric point "the answer is not currently known", and that it would be interesting to extend the 2008 calculation to the wider family. Footnote 18 asks if the members that resist brane decay "are truly stable". They aren't.
 
 **Not the other.** It doesn't say if the bubble of nothing at the symmetric point exists for the rest of the family, or what happens in the full bubble.
 
@@ -94,6 +97,7 @@ The full statement is in [WALL.md](WALL.md), separate from the theorem. In short
 
 ## What's still uncertain
 
+- Only the agent who applied the final referees' changes has read the final wording.
 - No specialist has read the proof, and it isn't a hand proof.
 - We don't know the kinetic energy of the real wall, what lies far behind it, or where the growth ends.
 - We haven't computed quantum corrections. The gap of 0.45 makes it unlikely that they help when the fluxes are large.
@@ -107,4 +111,4 @@ The code is in [checks](checks), with outputs in [checks/output](checks/output).
 - `checks/b1/run_all.sh` rebuilds B1's proof. Run it first if a script asks for a `.pkl` file.
 - The other agents' scripts have a prefix such as `a1-` or `d2-` that we added when we filed them. If one imports another, take the prefix off.
 
-**Everything here:** [plan and tests, frozen first](START.md) · [A1](A1-unfixed-blind.md) · [A2](A2-action-blind.md) · [B1](B1-certificate-blind.md) · [T1](T1-trial-referee.md) · [C1 sources](C1-sources.md) · [C2 earlier work](C2-prior-work.md) · [D1](D1-background-blind.md) · [D2](D2-survival-blind.md) · [D4 hostile](D4-hostile.md) · [D5](D5-backreaction-blind.md) · [T3](T3-wall-source.md) · [wall](WALL.md) · [second proof](TRIAL.md)
+**Everything here:** [plan and tests, frozen first](START.md) · [A1](A1-unfixed-blind.md) · [A2](A2-action-blind.md) · [B1](B1-certificate-blind.md) · [T1](T1-trial-referee.md) · [C1 sources](C1-sources.md) · [C2 earlier work](C2-prior-work.md) · [D1](D1-background-blind.md) · [D2](D2-survival-blind.md) · [D4 hostile](D4-hostile.md) · [D5](D5-backreaction-blind.md) · [T3](T3-wall-source.md) · [F1 final referee, theorem](F1-final-referee-theorem.md) · [F2 final referee, wall](F2-final-referee-wall.md) · [wall](WALL.md) · [second proof](TRIAL.md)

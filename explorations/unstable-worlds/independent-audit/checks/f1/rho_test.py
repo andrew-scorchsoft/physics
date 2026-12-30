@@ -18,7 +18,6 @@ def shift(c,p,q,r,s):          # sum c_k u^k, u=(p+q y)/(r+s y), times (r+s y)^n
         for m,y in enumerate(mul(pw(p,q,k),pw(r,s,n-k))): out[m]+=x*y
     return out
 def parity(sp_,md):
-    s=np.array([1. if abs(np.real(t[0,1]) )<1e-12 and abs(np.imag(t[0,1]))>0 else -1. for t in su3()]); s[6]=s[7]=-1   # T->T* : real part of -i lambda/2 flips
     out={1:{},-1:{}}
     s=np.array([1. if np.allclose(t.imag,0) else -1. for t in su3()])
     f=sp_.f; assert np.allclose(np.einsum('abc,a,b,c->abc',f,s,s,s),f)
@@ -36,7 +35,7 @@ if sys.argv[1]=='signs':
         a=shift(c,58,1,1,0); b=shift(c,8,14,1,1); print('s=',s,len(c),'coefficients; den',den,'| u=58+y all negative:',all(x<0 for x in a),'| u=(8+14y)/(1+y) all positive:',all(x>0 for x in b),'| limit at infinity',c[0]/den)
 elif sys.argv[1]=='rho':
     u=float(sys.argv[2]); e2=(u*u-8*u+720)/4/(u*u+512); e3=(u-26)*(u*u-88*u+2800)/54/(u-48)/(u*u+512); A=np.sort(np.roots([1,-1,e2,-e3]).real)
-    flag.GUESS=A[2]/A[1]; p,cost,(met,L,G)=solve(A[2]/A[0]); bg=background(sp,met,L,G); pm=parity(sp,md)
+    flag.GUESS=A[2]/A[1]; p,cost,(met,L,G)=solve(A[2]/A[0],A[2]/A[1]); print('exact s used',A[2]/A[0],A[2]/A[1],'bg resid^2',cost); bg=background(sp,met,L,G); pm=parity(sp,md)
     for sg in (1,-1):
         w,lin=spectrum(sp,bg,pm[sg],L); print('u',u,'parity',sg,len(w),'modes',np.array2string(w.real,precision=7,max_line_width=200))
         if len(w)==12:

@@ -1,0 +1,5 @@
+{'h': 12, 'c': 16, 'V': 6, 'b': 12, 'Y': 2}
+worst no gauge fixed, 50 unknowns, x= -4.45275812 zero singular values 21 around the gap [1.63402168e+00 8.42747988e-01 2.82575775e-09 2.56773808e-09
+ 1.84967112e-09]
+worst no gauge fixed, 50 unknowns, x= -4.1527581200000006 zero singular values 20 around the gap [1.50268735e+00 6.85654618e-01 1.57755257e-01 2.27457843e-09
+ 1.46598446e-09]

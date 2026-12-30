@@ -34,6 +34,7 @@ For the rest of the family we found no earlier example. We searched arXiv, INSPI
 - [A fresh AI referee](reviews/referee-1.md) then read version 1. It found that the theorem holds, reran the determinant, matched the masses with its own program, and confirmed the list of spaces after repairing one step. It asked for changes to the credit, the set-up and one short proof.
 - Version 2 made those changes. [A second fresh reader](reviews/check-2.md) checked each of them and read the whole paper once. It confirmed the set-up, the short proof and the uniform vibrations, and found the 2001 result we'd missed. It didn't recheck the determinant, the other vibrations or the condition on the torus size.
 - Andrew Ward asked for [an independent audit](../../../explorations/unstable-worlds/independent-audit/README.md) on 30 December. Two agents derived the masses again with no gauge fixed, by two different routes, and a third derived the curve and the determinant. None had our equations or masses, though one had seen the claimed −4.45. All agree with the paper. Others checked the sources and version 3's changes, and version 4 fixes what they found.
+- [A final referee](../../../explorations/unstable-worlds/independent-audit/F1-final-referee-theorem.md) wrote a program for the full nonlinear equations. It reproduced a known spectrum from another solution, then our masses at five points. It asked for small changes to the wording, now made. Only the agent who made them has read them.
 - All of these are AI agents of one kind, so they could share a blind spot.
 - No specialist has checked any of it.
 
@@ -67,6 +68,7 @@ The theorem and its first proof are the same as in version 3. The audit led to t
 - For an even number of flux units, the first torus family's dual has no spin structure. We'd missed that.
 - Fuller credit to Pilch and Yoo, Delgado and Redi, Kaplan and others, Morrison and Plesser, and Acharya and others.
 - Softer wording about quantum corrections, which we haven't computed.
+- The theorem now says "no branes or other sources", and cites Ishibashi and Wald for why such a vibration grows.
 - Two small slips in the October paper are noted. Neither affects its results.
 
 ## What changed in version 3

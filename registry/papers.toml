@@ -774,7 +774,7 @@ leaves_open = "Is there a geometric reason why the same vibration always fails? 
 builds_on = []
 ai = "Claude, with parallel agents for the calculation, a blind check, the proof, searches and reviews"
 ai_work = ["Claude: Found the instability, wrote the proof, the code and the text, and ran the searches. Separate Claude agents did the blind calculation and the reviews. Claude also ran the independent audit behind version 4, with separate agents for each derivation, the second proof and the final reviews."]
-checks = "A blind agent got the same masses. A second referee redid the key determinant exactly, and a fresh AI referee reran it. For version 4, two agents derived the masses again with no gauge fixed, and a third derived the determinant without seeing ours. Another checked the second proof. All are AI agents of one kind. No specialist has reviewed it."
+checks = "A blind agent got the same masses. A second referee redid the key determinant exactly, and a fresh AI referee reran it. For version 4, two agents derived the masses again with no gauge fixed, and a third derived the determinant without seeing ours. Another checked the second proof. A final referee matched a known spectrum and then our masses, using the full nonlinear equations. Only the drafting agent has read the last wording changes. All are AI agents of one kind. No specialist has reviewed it."
 
 [[paper]]
 id = "G37"
