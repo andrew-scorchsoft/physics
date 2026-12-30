@@ -1,6 +1,6 @@
 # How big can the gaps get? Exact answers for two classes of string models
 
-30 December 2026. "PROVED" here means a written proof below, partly by computer, with **no referee yet**. Everything is at string tree level (weak coupling). It is a step in a narrow field, not a breakthrough.
+30 December 2026. "PROVED" here means a written proof below, partly by computer. [One AI referee](REFEREE.md) checked it on the same day and asked for fixes, which are made here. Nobody has re-read the fixed version, and no specialist has checked any of it. Everything is at string tree level (weak coupling), and covers **perturbative electric charges** and **cyclic twists** only. It is a step in a narrow field, not a breakthrough.
 
 ## Results
 
@@ -10,15 +10,17 @@ k is the coarseness: the smallest number such that k times any charge has a ligh
 |---|---|---|---|
 | Heterotic on T^4 or T^5, twisted on a circle, 16 supercharges | circle momentum only | **8**, one symmetry only | PROVED |
 | Same | supersymmetric (BPS, null) charges | **8** | NUMERICAL (exact arithmetic plus a modular check) |
-| Same | **every** charge, the textbook definition | **15**, one symmetry only | PROVED |
-| Heterotic on T^4, twisted on a circle, 8 supercharges | circle momentum only | **24** | PROVED by computer enumeration; one step rests on random sampling |
+| Same | **every** perturbative electric charge | **15**, one symmetry only | PROVED |
+| Heterotic on T^4, twisted on a circle, 8 supercharges | circle momentum only | **24** | PROVED by computer enumeration when no massless root is neutral; the general case has only a sketch |
 | Same | every charge | at least 24 | upper value OPEN |
 | Type II on T^4, 16 or more supercharges | circle momentum only | **4** | PROVED for perturbative symmetries |
 | No supersymmetry, heterotic on T^4 | circle momentum only | at least **56** | PROVED to exist at tree level; maximum OPEN |
 
-**The surprise is 15.** The scout looked only at circle momentum and guessed that 8 was the maximum. Over the whole charge lattice, plain CHL models do worse: order 5 gives k = 5, order 7 gives 7, order 11 gives 11 and order 15 gives 15. The charges that fail are not BPS, which may be why nobody listed them.
+**The surprise is 15.** The scout looked only at circle momentum and guessed that 8 was the maximum. Over the whole charge lattice, plain CHL models do worse: order 5 gives k = 5, order 7 gives 7, order 11 gives 11 and order 15 gives 15. The charges that fail are not BPS. That isn't new in kind: the k = 3 example in 1606.08437 (eqs. 3.33 to 3.35) already fails that way. (An earlier version of this page wrongly said nobody had listed such charges.)
 
-**What 15 does not mean.** Those failures are mild. For the charges in the proof, the lightest state is too heavy by a factor of at most sqrt(N/2), or 2.7 for N = 15. The k = 8 and k = 24 failures are different: at large radius the missing particle is too heavy by an unlimited factor.
+**What 15 leaves out.** In five dimensions, wrapped five-branes carry one more charge, and in four dimensions there are magnetic charges. We tested neither, nor non-cyclic twists in four dimensions. For the full charge lattice, 15 is only a lower bound.
+
+**How bad the misses are.** Those failures are mild. For the charges in the proof, the lightest state is too heavy by a factor of at most sqrt(N/2), or 2.7 for N = 15. The k = 8 and k = 24 failures are different: at large radius the missing particle is too heavy by an unlimited factor.
 
 ## 1. The general lemma
 
@@ -38,7 +40,7 @@ k is the coarseness: the smallest number such that k times any charge has a ligh
 
 ## 2. Sixteen supercharges
 
-**Which symmetries (KNOWN, short argument).** After switching on Wilson lines, g leaves no root neutral. Its moving part is then a rootless lattice of rank at most 21. It embeds in the even unimodular lattice of signature (25,1), where g preserves a chamber, so g acts as a Conway group element fixing at least 3 directions. The number of fixed directions is even, so it is at least 4. That leaves the 42 classes of 1504.07260. So T^5 (four-dimensional models) gives nothing beyond T^4.
+**Which symmetries (KNOWN, short argument).** After switching on Wilson lines, g leaves no root neutral. Its moving part is then a rootless lattice of rank at most 21. It embeds in the even unimodular lattice of signature (25,1), where g preserves a chamber, so g acts as a Conway group element fixing at least 3 directions. The number of fixed directions is even, so it is at least 4. That leaves the 42 classes of 1504.07260. So T^5 (four-dimensional models) gives no new eigenvalues beyond T^4. It does give new lattices: eight shapes have extra T^5 versions, found by the referee (`ref_leech.py`). Their orders are at most 8, or 12 when the order doubles, so they can't beat 15.
 
 **Circle momentum.** `shapes.py` applies the corollary to all 42: k = 8 once, 4 three times, 2 three times, otherwise 1. The largest failing fraction is 1/4.
 
@@ -48,7 +50,7 @@ k is the coarseness: the smallest number such that k times any charge has a ligh
 - *At most 15.* 15 Q always lies in the untwisted sector, on an invariant momentum, where states with Delta = 0 exist.
 - *At least 15.* Take winding 1/15 and momentum y. For k = 1, 3, 5, set M = 15/k. Then kQ has Q^2/2 = ky/M mod 1, and the lowest energy in that sector is -1/M. Choose y with ky = 2 mod M. Then Delta = -2/M is below the lowest energy, so it is impossible, and the next choice is 1 - 2/M > 0. QED (`check15.py`)
 
-**Nothing beats it.** k always divides N, the order of g, and N <= 15 with equality only here. When level matching needs a longer shift (lambda > 1), every g-phase still appears among massless oscillators, apart from 2^4 4^-4 8^4. There the only possible offset is half a turn, which is present.
+**Nothing beats it.** The upper bound isn't ours in spirit: 1606.08437 (section 3.1) shows that the dual charge lattice is superextremal, and 1504.07260 (eq. 4.15) gives the charge lattice. What we add is that 15 is reached. k divides the order of g acting on strings. That is N, or 2N for the shapes 2^12, 4^6, 6^4, 2^3 6^3 and 2^2 10^2. Only the last could pass 15, with a naive bound of 20. The referee found explicit massless states that bring it back to 10, and the other four also stop at N (`ref_doubling.py`). Otherwise N <= 15, with equality only here. When level matching needs a longer shift (lambda > 1), every g-phase still appears among massless oscillators, apart from 2^4 4^-4 8^4. There the only possible offset is half a turn, which is present.
 
 `kfull.py` finds explicit failing charges in the other classes. k = N also holds for 1^6 3^6, 1^4 5^4, 1^3 7^3, 1^2 11^2, 1^2 2^-2 3^2 4^2 6^-2 12^2, 2^2 10^2, 6^4 and several more. At N = 15, at least 86% of the classes of non-BPS charge have no light particle.
 
@@ -70,7 +72,8 @@ Starting from the Leech lattice, a generic choice of the right-moving plane leav
 **Theorem 4: the maximum is 24.**
 - *Leech lattice:* `conway8.py` lists all 160 eigenvalue types (random walk, stable between runs) and every M. The top value is 24, from 1^2 2^-1 3^-2 4 6 8^-2 12^-1 24^2 with M = 6. The next is 8.
 - *The 23 other lattices:* `niemeier8.py` lists every spectrum with no neutral root. It ignores some constraints, so it can only overestimate. Nothing passes 12.
-- *Weak point:* the exceptional-group elements were found by sampling. The counts of distinct spectra held steady at 106, 54 and 40.
+- *Exact lists:* we first found the exceptional-group elements by sampling. The referee replaced that with complete class lists from GAP (`ref_classes.g`, `ref_weyl.g`). They give the same 106, 54 and 40 spectra and the same maximum.
+- *Gap in the proof:* this drops models with neutral massless roots. We think they add nothing. A finite-order symmetry of a semisimple Lie algebra always fixes some direction in it, and a maximal set of commuting fixed directions has a Cartan subalgebra as its centraliser. Relative to that Cartan every root carries a fixed charge, so none is neutral. The model is then one already on the list, up to a Wilson line. This is a SKETCH, and nobody has checked it.
 
 This rederives the scout's lattice (`scouts/strings/k24_glue.py`), which was built and checked directly: determinant 1, signature (20,4), preserved by g. **That is the largest explicitly verified supersymmetric case.** Its level matching needs lambda = 3, so the circle shift has order 72. That doesn't change k along the circle.
 
@@ -107,6 +110,8 @@ The last row is our rescaling of that paper's equations 26 and 28.
 2. The maximum over all five-dimensional theories with 16 supercharges, including type II islands with discrete theta angles.
 3. Is there a better measure than k, combining how often charges fail and by how much, that stays bounded and controls the cutoff?
 
-## Next step
+4. Do five-brane and magnetic charges, or non-cyclic twists, push the 16-supercharge answer past 15?
 
-A fresh referee should attack Theorem 2 first: it is five lines, and it carries the headline. Then someone should redo Theorem 4 with exact class lists instead of sampling.
+## How to read k
+
+k alone misleads. k = 15 is common but mild: for the charges in the proof the lightest state is at most 2.7 times too heavy. k = 24 is rare but severe: 3 charges in 24 fail, by a factor that grows with the circle. In both cases collections of several particles at rest still satisfy ordinary weak gravity. Always quote the failing share and the size of the miss next to k.
