@@ -15,7 +15,7 @@ $$
 p_{\rm outside}=1-F+\max_j F_j/N\ge1-(1-1/N)F,\qquad
 I(J;\mathrm{word})\ge(1-F)\log_2 N .
 $$
-The entropy inequality uses $H(J|\mathrm{word})\le F\log_2 N$. Both equalities hold for a cyclically symmetric instrument. This is a classical public history, not D266's interference visibility. Copying that word perfectly to ten readers gives the same information to each and no gain to the coalition. A public copy of the private date is an extra channel. Correlated faults, a watcher who only sees the final hand, or coherent access to all the purifications define different problems.
+The entropy inequality uses $H(J|\mathrm{word})\le F\log_2 N$. Both equalities hold for a cyclically symmetric instrument. For the symmetric construction the offset alone has the same distribution in every bin. [The final reading alone therefore reveals zero bin information](REVIEW-STAMP.md). This is a classical public history, not D266's interference visibility. Copying that word perfectly to ten readers gives the same information to each and no gain to the coalition. A public copy of the private date is an extra channel. Correlated faults, a watcher who only sees the final hand, or coherent access to all the purifications define different problems.
 
 ## Exact trade-off
 
@@ -33,7 +33,7 @@ p_{\max}=\frac1N+\frac{2}{N^2}\sum_{d=1}^{N-1}(N-d)
 $$
 Indeed the inner products between the unit columns at fixed total energy are at most one. Taking equal columns attains it. The [sharp small-loss coefficient](STAMP-BLIND.md) gives $p-1/N\sim 2\sqrt{A(1-F)}/N$ on the frontier for fixed preparation and $A>0$. Thus arbitrarily gentle informative reads exist, but no strictly perfect return carries a date. With just one occupied battery level there is no information even if we sacrifice the hand. With an unlimited reference and N=2 the equatorial qubit frontier is already known. Do not claim priority for that or for the sinc kernel.
 
-**Precision in seconds.** The bin score controls the chance of error larger than $\pi/(N\omega)$. For a mean square criterion define $\sigma_t^2=\mathbb E[4\sin^2((\phi-2\pi j/N)/2)]/\omega^2$. This is circular chordal loss. The wrapped RMS error lies between $\sigma_t$ and $\pi\sigma_t/2$. Use the same optimisation replacing $P$ by
+**Precision in seconds.** The bin score controls the chance of wrapped timing error larger than $\pi/(N\omega)$. For a mean square criterion define $\sigma_t^2=\mathbb E[4\sin^2((\phi-2\pi j/N)/2)]/\omega^2$. This is circular chordal loss. The wrapped RMS error lies between $\sigma_t$ and $\pi\sigma_t/2$. Use the same optimisation replacing $P$ by
 $$
 C=\frac1N\sum_{b=0}^{N-2}\sum_{i,k}|r_i r_{i-1}|x_{kbi}x_{k,b+1,i-1},\qquad
 \sigma_t^2=2(1-C)/\omega^2 .
