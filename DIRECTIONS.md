@@ -252,6 +252,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D285 · Does one matrix decide whether a multi-centre solution has time loops?](#d285) | Active | A 2017 paper conjectured that a smooth five-dimensional multi-centre supergravity solution has no closed timelike curves exactly when its bubble equation matrix is positive definite. Is that true, and does the same idea cover black hole centres and full stable causality? |
 | Not yet | [D286 · How rare can the particles demanded by weak gravity be?](#d286) | Active | The sublattice weak gravity conjecture needs a light enough particle at every k-th charge. The largest k in an explicit string model that we found in print is 5. How large can k get in models that keep some supersymmetry, and what fraction of charges can fail? |
 | Not yet | [D287 · Which searches leave proton decay nowhere to hide?](#d287) | Active | If a unified theory has both kinds of force carrier, as SO(10) does, can flavour mixing switch off every two-body proton decay to a pion, kaon or eta at once? What is the smallest set of proton and neutron searches that no choice of flavour can escape? |
+| Not yet | [D288 · Do consistency rules forbid a graviton with mass?](#d288) | Active | A 2023 paper says causality and unitarity rule out the standard theory of a massive graviton above about 30 graviton masses. A 2026 review calls that inconclusive because the argument uses momentum transfers it can't justify. Who is right, and does adding a massless graviton rescue the massive one? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -3721,6 +3722,21 @@ If a unified theory has both kinds of force carrier, as SO(10) does, can flavour
 - **What we saw:** A scout looked for a guaranteed floor for Hyper-Kamiokande and found explicit mixing matrices where every proton channel vanishes.
 - **Closest published work:** Dorsner and Fileviez Perez hep-ph/0410198. Kolešová and Malinský 1612.09178 note the interference in a numerical scan. Ohlsson 2306.02401. Searched: 30 December 2026. INSPIRE citations and arXiv by a scout. Zenodo and OpenAlex still to do.
 - **Published problems it would move:** [Q0367 · Would the ways a proton decays tell us which unified theory is right?](explorations/open-problems/areas/unification.md#q0367) (narrow it: Says exactly which decays have to be searched before a boson-driven unified theory has nowhere to hide.)
+- **Working notes:** [explorations/go-for-gold/README.md](explorations/go-for-gold/README.md)
+
+<a id="d288"></a>
+### D288 · Do consistency rules forbid a graviton with mass?
+
+**Not scored yet · Active**
+
+A 2023 paper says causality and unitarity rule out the standard theory of a massive graviton above about 30 graviton masses. A 2026 review calls that inconclusive because the argument uses momentum transfers it can't justify. Who is right, and does adding a massless graviton rescue the massive one?
+
+- **Why it matters:** Massive gravity and its two-graviton version are still used to model dark energy and dark matter. A clear verdict would either remove them as local theories or restore them.
+- **First step:** Referee the claim that the high-energy form of the sum rule avoids the review's objection. Then run the same test on published two-graviton amplitudes.
+- **What would kill it:** The analyticity theorem doesn't cover spinning particles at the momentum transfers needed, or the massless pole removes the bound.
+- **What we saw:** A scout looking for two papers in conflict rebuilt the amplitude and found that the bound survives at eight times the graviton mass, but not at the review's limit of twice the mass.
+- **Closest published work:** Bellazzini, Isabella, Ricossa and Riva 2304.02550. De Rham and Tolley 2607.15507. Herber, Flinckman and Hassan 2609.10760. Searched: 30 December 2026. INSPIRE and arXiv by a scout. No reply to the review found.
+- **Published problems it would move:** [Q0433 · Exactly how light can a massive graviton be before its theory fails?](explorations/open-problems/areas/quantum-gravity.md#q0433) (narrow it: Decides whether the published bound on dRGT may use the momentum transfers it needs.)
 - **Working notes:** [explorations/go-for-gold/README.md](explorations/go-for-gold/README.md)
 
 <a id="d31"></a>

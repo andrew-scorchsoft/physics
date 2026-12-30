@@ -26,6 +26,7 @@
 - **In the authors' words:** "the allowed regions of coefficients shrinks to zero if the graviton mass is much smaller than the cutoff scale" ... "it would be interesting to improve that analysis to find sharp bounds on the allowed ratio" [2402.13327](https://arxiv.org/abs/2402.13327) (2024), Discussion.
 - **What would settle it:** The full set of consistency conditions solved numerically for a massive spin-two particle, giving the smallest allowed ratio.
 - **Is it still open?** Searched for numerical bounds on a massive graviton using all consistency conditions. No full calculation of the smallest mass ratio was found on INSPIRE or the web. Looked on 2026-12-26.
+- **Our own questions that would move it:** [D288 · Do consistency rules forbid a graviton with mass?](../../../DIRECTIONS.md#d288) 🌱 Ours
 - **Scores:** step towards unification 3.5, chance of real progress by ai agents 3.5, clear finish line 5, do physicists want it? 3, how sure are we that it's open? 4, suits ai agents 4, worth it even if we fall short 4. First calculation: a semidefinite programme with crossing and all helicities for massive spin two, giving the smallest mass ratio.
 
 <a id="q0429"></a>

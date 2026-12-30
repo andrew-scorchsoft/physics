@@ -256,6 +256,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D285 · Does one matrix decide whether a multi-centre solution has time loops?](DIRECTIONS.md#d285) 🌱 Ours | [Q0867 · Is there a simple test for whether a multi-black-hole solution is healthy?](explorations/open-problems/areas/black-holes.md#q0867) |
 | [D286 · How rare can the particles demanded by weak gravity be?](DIRECTIONS.md#d286) 🌱 Ours | [Q0996 · How rare can the particles demanded by weak gravity be?](explorations/open-problems/areas/strings.md#q0996) |
 | [D287 · Which searches leave proton decay nowhere to hide?](DIRECTIONS.md#d287) 🌱 Ours | [Q0367 · Would the ways a proton decays tell us which unified theory is right?](explorations/open-problems/areas/unification.md#q0367) |
+| [D288 · Do consistency rules forbid a graviton with mass?](DIRECTIONS.md#d288) 🌱 Ours | [Q0433 · Exactly how light can a massive graviton be before its theory fails?](explorations/open-problems/areas/quantum-gravity.md#q0433) |
 
 ## By area
 

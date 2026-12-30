@@ -4551,3 +4551,18 @@ spark = "A scout looked for a guaranteed floor for Hyper-Kamiokande and found ex
 closest = "Dorsner and Fileviez Perez hep-ph/0410198. Kolešová and Malinský 1612.09178 note the interference in a numerical scan. Ohlsson 2306.02401."
 searched = "30 December 2026. INSPIRE citations and arXiv by a scout. Zenodo and OpenAlex still to do."
 notes = "explorations/go-for-gold/README.md"
+
+[[direction]]
+id = "D288"
+helps = [{ id = "Q0433", how = "narrows", why = "Decides whether the published bound on dRGT may use the momentum transfers it needs." }]
+title = "Do consistency rules forbid a graviton with mass?"
+status = "active"
+question = "A 2023 paper says causality and unitarity rule out the standard theory of a massive graviton above about 30 graviton masses. A 2026 review calls that inconclusive because the argument uses momentum transfers it can't justify. Who is right, and does adding a massless graviton rescue the massive one?"
+why = "Massive gravity and its two-graviton version are still used to model dark energy and dark matter. A clear verdict would either remove them as local theories or restore them."
+first = "Referee the claim that the high-energy form of the sum rule avoids the review's objection. Then run the same test on published two-graviton amplitudes."
+from = []
+kill = "The analyticity theorem doesn't cover spinning particles at the momentum transfers needed, or the massless pole removes the bound."
+spark = "A scout looking for two papers in conflict rebuilt the amplitude and found that the bound survives at eight times the graviton mass, but not at the review's limit of twice the mass."
+closest = "Bellazzini, Isabella, Ricossa and Riva 2304.02550. De Rham and Tolley 2607.15507. Herber, Flinckman and Hassan 2609.10760."
+searched = "30 December 2026. INSPIRE and arXiv by a scout. No reply to the review found."
+notes = "explorations/go-for-gold/README.md"
