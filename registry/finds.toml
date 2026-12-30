@@ -4877,18 +4877,18 @@ notes = "explorations/go-for-gold/massive/BIMETRIC.md"
 
 [[find]]
 id = "N310"
-title = "A counterexample to a published growth theorem for massive spin-2 particles"
-use = "People who use the classical Regge growth conjecture should know that the published proof seems to have a sign error, and that one bimetric theory passes the test."
+title = "A counterexample to a leading-power exclusion for massive spin-2 scattering"
+use = "Researchers applying classical Regge growth can check the tuned bimetric amplitudes and the contact momentum convention separately."
 size = "useful"
 results = ["R738"]
 closest = "Quirant (2405.10100) already noted in print that the conclusion is in tension with Chowdhury and co-authors (2311.17015)."
-ours = "We found no earlier example of the explicit bimetric counterexample, or of the sign that seems to explain it."
+ours = "We found no earlier account of this explicit bimetric counterexample or the momentum mismatch in the public notebook. The cause of the unrestricted result remains open."
 search = "full"
 searched = "30 December 2026: all six papers citing 2311.00022, arXiv, Zenodo and the web."
 paper = "G48"
 paper_note = "In Gravity 48, section 5. It could stand alone as a short comment."
-notes = "papers/gravity/gravity-48/reviews/referee-A.md"
-tell = "The authors of 2311.00022. Two agents checked it separately, one starting from their paper. It passes the first test in OUTBOX.md. Nobody has been written to."
+notes = "papers/gravity/gravity-48/regge-audit/README.md"
+tell = "The authors of 2311.00022 can check the worked example in Appendix E.2 directly. Independent AI calculations agree on the sign mismatch. No specialist review is recorded."
 
 [[find]]
 id = "N311"

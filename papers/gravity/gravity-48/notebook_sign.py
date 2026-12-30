@@ -1,4 +1,8 @@
-"""Where the calculation behind arXiv:2311.00022 goes wrong, as far as we can tell from its ancillary notebook all_computations.nb.
+"""Restricted contact and growth test for arXiv:2311.00022, using all_computations.nb.
+The massive exchange in eh() uses the conserved current. The notebook's extra
+longitudinal term shifts contacts through six derivatives. See regge-audit/
+before interpreting the imaginary solution. With scales stripped the raw g's
+map to (2*g1,2*g2,g3) in Table 2.
 The notebook symmetrises its contact terms with rules (tr12, tr13, ...) that hold when all four momenta are incoming. It then evaluates
 e_i.p_4 with p4a, the physical outgoing momentum, without the minus sign. Here sg=+1 is "as coded" and sg=-1 is the corrected sign.
 This is our own port of those rules to Python. We haven't rerun the Mathematica. A full run takes about four minutes."""
@@ -64,7 +68,7 @@ def true(s,t):
     """our symmetric contact structures in the notebook's kinematics"""
     P,e=tens(s,t,np.sqrt(s*t*(4-s-t)+0j));P=[P[0],P[1],-P[2],-P[3]];return np.array([contacts([p[None] for p in P],[e[i][h[i]][None] for i in range(4)])[:,0] for h in HE])
 def basis_test(s0,t0,sg):
-    """rank of the notebook's list of structures, how badly it breaks the exchange (12)(34), and how many true <=2-derivative structures it can't reproduce"""
+    """rank of the notebook's list of structures, how badly it breaks the exchange (12)(34), and how many <=2-derivative candidates it can't reproduce"""
     M=structs(s0,t0,sg);z=abs(M).max(0);M=M[:,z>1e-12]/z[z>1e-12];sv=np.linalg.svd(M,compute_uv=False);ix={h:i for i,h in enumerate(HE)};st=true(s0,t0)
     sym=max(abs(M[ix[a,b,c,d]]-M[ix[b,a,d,c]]).max() for a,b,c,d in HE);X=np.linalg.lstsq(M,st,rcond=1e-10)[0]
     return dict(rank=int((sv>1e-9*sv[0]).sum()),asymmetry=sym,missed=int((abs(M@X-st).max(0)/abs(st).max(0)>1e-7).sum()),of=st.shape[1])

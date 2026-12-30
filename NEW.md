@@ -232,7 +232,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N307](#n307) | How rare can the particles demanded by weak gravity be? | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 | [N308](#n308) | Which searches leave proton decay nowhere to hide | 🔢 Numerical | 🔎 Full search | In [G47](PAPERS.md#g47) |
 | [N309](#n309) | A massless graviton only delays the failure of a massive one | 🔗 Conditional | 🔎 Full search | In [G48](PAPERS.md#g48) |
-| [N310](#n310) | A counterexample to a published growth theorem for massive spin-2 particles | 🔢 Numerical | 🔎 Full search | In [G48](PAPERS.md#g48) |
+| [N310](#n310) | A counterexample to a leading-power exclusion for massive spin-2 scattering | 🔢 Numerical | 🔎 Full search | In [G48](PAPERS.md#g48) |
 | [N311](#n311) | Two questions about the D3-brane multi-instanton coefficient | 🔗 Conditional | 🔎 Full search | In [G49](PAPERS.md#g49) |
 
 ## Small, but we found nobody who'd done it
@@ -4442,19 +4442,19 @@ The strongest case comes first. None of these is ready yet.
 - **Working notes:** [explorations/go-for-gold/massive/BIMETRIC.md](explorations/go-for-gold/massive/BIMETRIC.md)
 
 <a id="n310"></a>
-### N310 · A counterexample to a published growth theorem for massive spin-2 particles
+### N310 · A counterexample to a leading-power exclusion for massive spin-2 scattering
 
 🔢 Numerical · 🔎 Full search · In [G48](PAPERS.md#g48)
 
-- **Who could use it:** People who use the classical Regge growth conjecture should know that the published proof seems to have a sign error, and that one bimetric theory passes the test.
+- **Who could use it:** Researchers applying classical Regge growth can check the tuned bimetric amplitudes and the contact momentum convention separately.
 - **Closest earlier work:** Quirant (2405.10100) already noted in print that the conclusion is in tension with Chowdhury and co-authors (2311.17015).
-- **What we add:** We found no earlier example of the explicit bimetric counterexample, or of the sign that seems to explain it.
+- **What we add:** We found no earlier account of this explicit bimetric counterexample or the momentum mismatch in the public notebook. The cause of the unrestricted result remains open.
 - **What we searched:** 30 December 2026: all six papers citing 2311.00022, arXiv, Zenodo and the web.
-- **Weak point:** The original Mathematica wasn't rerun, and the general case with more derivatives wasn't redone. The authors' physical conclusion may still hold.
+- **Weak point:** The slope in (1.1) can exceed two at finite energy. The massive exchange prescription affects the restricted test. We did not run Mathematica, repeat the full classification or establish what caused its result. The Swampland conclusion remains open.
 - **Paper:** In Gravity 48, section 5. It could stand alone as a short comment.
-- **Who might want to know:** The authors of 2311.00022. Two agents checked it separately, one starting from their paper. It passes the first test in OUTBOX.md. Nobody has been written to.
+- **Who might want to know:** The authors of 2311.00022 can check the worked example in Appendix E.2 directly. Independent AI calculations agree on the sign mismatch. No specialist review is recorded.
 - **The full record:** [R738](RESULTS.md#r738)
-- **Working notes:** [papers/gravity/gravity-48/reviews/referee-A.md](papers/gravity/gravity-48/reviews/referee-A.md)
+- **Working notes:** [papers/gravity/gravity-48/regge-audit/README.md](papers/gravity/gravity-48/regge-audit/README.md)
 
 <a id="n311"></a>
 ### N311 · Two questions about the D3-brane multi-instanton coefficient

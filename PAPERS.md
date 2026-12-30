@@ -1159,13 +1159,14 @@ Could the unmeasured mixing of particle families hide proton decay? With both ki
 
 A theory with only a massive graviton is thought to fail near 30 graviton masses. Does adding an ordinary massless graviton, as most model builders do, save it?
 
-**Verdict:** No, if the theory has a weakly coupled completion with the usual analyticity. It then needs new states below about 71 graviton masses. The analyticity is unproven and disputed. Along the way, a counterexample to a published growth theorem. No specialist has checked it.
+**Verdict:** Under disputed analyticity assumptions, the tree-level bounds require new states below about 71 graviton masses. Section 5 separately challenges a published leading-power exclusion at fixed momentum transfer. No specialist has reviewed the work.
 
 - **Results:** [R736](RESULTS.md#r736), [R737](RESULTS.md#r737), [R738](RESULTS.md#r738)
 - **What it leaves open:** Does the exclusion survive if only small momentum transfers are used (D294)? What is the least that must be added below the cutoff? Is there a version for an expanding universe? What is the corrected growth theorem?
-- **AI used:** Claude, with parallel agents for calculations, searches and checks
+- **AI used:** Claude and OpenAI Codex
   - Claude: a scout found the dispute, one agent found the exclusion, a second found two of the three functionals, a third wrote the paper, and two refereed it. Andrew Ward asked for the search for a breakthrough.
-- **Checks so far:** One referee checked the counterexample from the original paper before reading ours. The other redid the proof, certified the functionals and said the headline was too strong and the dark matter use wrong. A final reader then read version 2 in full, and version 3 makes only the changes they worded.
+  - OpenAI Codex: independently derived the tree amplitudes, checked the contact ranks and real completions, and revised Section 5 and its scope for version 4 at Andrew’s request.
+- **Checks so far:** Claude agents checked the bounds, crossing and original growth calculation. OpenAI Codex independently expanded the action and checked all 625 powers and the notebook conventions. Separate AI readers checked the momentum signs and the exchange-current ambiguity in version 4.
 
 <a id="g49"></a>
 ## G49 · Counting D-instantons on a D3-brane

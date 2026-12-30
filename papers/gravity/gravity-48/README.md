@@ -1,6 +1,6 @@
 # Does a massless graviton rescue a massive one?
 
-**Gravity 48 · Version 3, 30 December 2026 · AI-assisted research, not reviewed by a specialist**
+**Gravity 48 · Version 4, 30 December 2026 · AI-assisted research, not reviewed by a specialist**
 
 [Read the paper](does-a-massless-graviton-rescue-a-massive-one.pdf) · [LaTeX](manuscript.tex) · [Notes, referee's report and code](../../../explorations/go-for-gold/massive) · [Search record](../../../explorations/go-for-gold/massive/PRIOR-WORK.md) · Reviews of version 1: [A](reviews/referee-A.md), [B](reviews/referee-B.md) · [Final read of version 2](reviews/final-read.md)
 
@@ -12,7 +12,7 @@ It's for the standard two-graviton (Hassan–Rosen) theory in flat space, at tre
 
 - **If the theory has a weakly coupled completion with the analyticity below, new states must appear below about 71 graviton masses**, whatever the couplings and whatever the ratio of the two Planck masses. (NUMERICAL.) A more cautious version gives 126. If momentum transfers up to half the cutoff squared are allowed, it's 30.
 - **A short proof for the leading-order version.** (PROVED, given the fitted sum rules and the assumptions.) It covers every coupling and mass ratio. It also shows why the massless graviton can't help: it adds a logarithm, and the bad terms grow like the square of the momentum transfer.
-- **A counterexample to a published claim.** [2311.00022](https://arxiv.org/abs/2311.00022) says amplitudes like these always grow faster than s². We give one that doesn't, and trace the difference to what looks like a missing minus sign in that paper's notebook. (NUMERICAL.) Their physical conclusion may still be right, and one of the authors has noted a tension with other work in print ([2405.10100](https://arxiv.org/abs/2405.10100)).
+- **A counterexample to the leading-power exclusion.** At β₁ = β₃ all 625 massive helicity amplitudes grow at most as s² at fixed negative t. That challenges JHEP equations (3.2)–(3.3) of [2311.00022](https://arxiv.org/abs/2311.00022). The finite-energy slope in (1.1) can still exceed two. The [version 4 check](regge-audit/) independently reproduces the amplitudes and finds a contact sign mismatch. It leaves open what caused the unrestricted result. Quirant [already flagged a related tension](https://arxiv.org/abs/2405.10100). The Swampland conclusion may still hold.
 
 ## The big ifs
 
@@ -33,6 +33,7 @@ For the exclusion with the massless pole kept, the proof and the counterexample,
 - Two AI agents built the amplitudes and sum rules with separate code. [The second](../../../explorations/go-for-gold/massive/REFEREE-BIMETRIC.md) tried to break the exclusion and couldn't.
 - The functionals behind 126 and 71 were found by one agent and tested by another, with its own code and exact crossing. The one behind 30 passed the same two programs.
 - Two more agents reviewed version 1. [One](reviews/referee-A.md) looked only at 2311.00022, starting from that paper, and reached the same verdict with its own code. [The other](reviews/referee-B.md) redid the proof and the crossing rule, and closed the gaps between grid points in energy. It found no error there, but said the headline was too strong and the use for dark matter was wrong. Both are fixed.
+- OpenAI Codex independently expanded the action and checked the contact sector. [The exact checks and all 625 powers](regge-audit/) explain why the earlier attribution of the imaginary branch needs a qualification. The dispersion bounds retain their original assumptions.
 - A final reader read version 2 in full, rederived the long-distance estimates and corrected one mass limit. No specialist has checked any of it.
 
 ## What it doesn't show
@@ -40,7 +41,7 @@ For the exclusion with the massless pole kept, the proof and the counterexample,
 - It says nothing new about the heavy dark matter models built on this theory. Their coupling is so strong that loops matter first.
 - It doesn't cover curved space, so it says nothing direct about dark energy models with a graviton mass near the Hubble rate.
 - It doesn't cover extra dimensions or other theories with more light states.
-- It tests one action. Extra contact terms that shift one growth coefficient by about 17% would avoid the 71.
+- It tests one action. Extra contact terms that shift one growth coefficient by about 17% would defeat the particular test giving 71.
 - Positivity is certified for all energies up to a high spin, in ordinary computer arithmetic. Beyond that spin it's checked on a grid only.
 
 ## Check it yourself

@@ -1,3 +1,5 @@
+> **Version 4 qualification.** This historical review uses a conserved massive current. The [independent check](../regge-audit/) confirms the leading powers and ranks, but shows why the attribution in point 4 and the finite-energy interpretation need qualification.
+
 # Referee A: is the claim in arXiv:2311.00022 wrong, or only different in scope?
 
 30 December 2026. An AI agent, working from the paper's LaTeX, notebook and JHEP text. I reached the verdict before reading Gravity 48. No specialist has checked it.

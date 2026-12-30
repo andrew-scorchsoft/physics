@@ -1,4 +1,4 @@
-"""Recomputes every number quoted in the paper. About a minute. Needs numpy, scipy and sympy. Units: graviton mass m=1."""
+"""Runs the original numerical checks. See regge-audit/ for the symbolic checks. About a minute. Needs numpy, scipy and sympy. Units: graviton mass m=1."""
 import os
 for v in("OPENBLAS_NUM_THREADS","OMP_NUM_THREADS"): os.environ.setdefault(v,"2")
 import time,itertools,numpy as np,sympy as sp;from scipy.integrate import quad;from scipy.optimize import brentq;from scipy.special import j0,jv
@@ -53,7 +53,7 @@ for T_,s0,yy in F.load():
     say("s0=%g (E=%.0f m), |t|<=%g"%(s0,s0**.5,T_),mn[0]>0 and w140[0]<0 and w75[0]<0 and phi0>0,"least eigenvalue %.1e at J=%d, s/s0=%g; largest action %.4f (log 140), %.4f (log 75); extra growth needed %.0f%%"%(*mn,w140[0],w75[0],100*w140[0]/g0))
 print("6. arXiv:2311.00022")
 r=regge.leftover();say("minimal coupling plus real <=2-derivative contact terms: no growth beyond s^2",r['after']<1e-11 and r['imaginary']<1e-11,"largest coefficient %.1f before, %.0e after"%(r['before'],r['after']))
-c1,c2=notebook_sign.basis_test(7.3,-1.9,1),notebook_sign.basis_test(7.3,-1.9,-1);say("notebook's structures as coded, then with the sign corrected",c1['rank']==197 and c2['rank']==97 and c1['missed']==27 and c2['missed']==0,"rank %d then %d; true structures missed %d then %d of %d"%(c1['rank'],c2['rank'],c1['missed'],c2['missed'],c2['of']))
+c1,c2=notebook_sign.basis_test(7.3,-1.9,1),notebook_sign.basis_test(7.3,-1.9,-1);say("notebook's structures as coded, then with the sign corrected",c1['rank']==197 and c2['rank']==97 and c1['missed']==27 and c2['missed']==0,"rank %d then %d; contact candidates missed %d then %d of %d"%(c1['rank'],c2['rank'],c1['missed'],c2['missed'],c2['of']))
 print("7. Logs. hbar c = 1.973e-7 eV m, L = c/H0 = 1.37e26 m (H0 = 67.4 km/s/Mpc)");L=299792.458/67.4*3.0857e22
 for n,m in(("1 eV",1.),("1 TeV",1e12),("100 TeV",1e14),("reduced Planck mass",2.435e27)): print("   ln(mL) for m = %s: %.0f"%(n,np.log(m*L/1.973e-7)))
 print("ALL PASS" if all(ok) else "SOMETHING FAILED",len(ok),"checks, %.0fs"%(time.time()-t0))

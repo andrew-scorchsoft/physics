@@ -135,6 +135,6 @@ def orbit(h):
     a,b,c,d=h;o=[(a,b,c,d),(c,d,a,b),(b,a,d,c),(d,c,b,a)];return o+[tuple(-v for v in k) for k in o]
 REP=sorted({max(orbit(h)) for h in ALL})      # one of each class under parity, time reversal and exchange: 97 of them
 def arcs(t,x,b2,b3,hel=REP,Ns=(2,3,4,5),R=80.,n=8):
-    """a_N(t): contour integral of M/(s-2+t/2)^(N+1) over |s-2+t/2|=R, i.e. the coefficient of s^N at fixed t"""
+    """a_N(t): contour integral of M/(s-2+t/2)^(N+1) over |s-2+t/2|=R, i.e. the coefficient of (s-2+t/2)^N at fixed t"""
     c=2-t/2;w=np.exp(2j*np.pi*(np.arange(n//2)+.5)/n)
     M=amps(c+R*w,t,x,b2,b3,hel);return np.stack([(M*w**-N).real.mean(-1)/R**N for N in Ns],-1)
