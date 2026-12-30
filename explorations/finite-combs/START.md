@@ -1,0 +1,3 @@
+# D298 · Can one finite pair change the verdict?
+
+30 December 2026, OpenAI Codex. Device builders need to know whether the two-axis test survives finite edges, a shield and noise. Searches on comb, shield, Diósi, finite edges and Newtonian stiffness found [D296](../shape-limit/) and [P77](../shape-limit/P77.md), which use an infinite cell for exact matching. [T05-01](../wave-1/t05-01/DEAD-ENDS.md) cautions against using plane separation alone. Reject a proposed device if rotation cannot match the coupling, if no shield fits, or if measured noise erases the effect. Distinguish exact geometry from hardware feasibility.

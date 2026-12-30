@@ -761,6 +761,9 @@ None of this says whether a result matters, or whether specialists already know 
 | [R740](#r740) | At k = 2 the undeformed matrix simulations favour 3/2 over 2. A separate implementation gave 1.499 pooled and 1.478 with photon insertions. At k = 3 the Euler density integral gave 1.348 ± 0.020 from the scatter across three runs, close to 4/3. | 🔢 Numerical |  | [G49](PAPERS.md#g49) |
 | [R741](#r741) | For disjoint bodies moving along a common axis, the supremum of normalised Newtonian stiffness compatible with no entangling capacity in the unsmeared minimal DP two-branch model is 4π(√2−1). Either verdict occurs below it at the same positive stiffness. Balanced steps give sharp limiting rate bounds. | ✅ Proved | 👀 Read only | [notes](explorations/shape-limit/README.md) |
 | [R742](#r742) | For a massive spinless target with linear Einstein response, no correction to the four-dimensional Weyl current with a direction-independent forward limit restores both conservation and tracelessness. The sharp worst error in the specified electric trace and scaled longitudinal tests is |κM|/4. | ✅ Proved | 👀 Read only | [notes](explorations/current-source/README.md) |
+| [R743](#r743) | For a crossing-even forward amplitude softer than quadratic, with the stated complex growth, regularity and diagonal unitarity, nonzero absorption requires convergence of the integral of T/(1+B(T)), where B accumulates the fourth angular moment up to energy variable exp(T). Every nondecreasing budget with this convergence admits nonzero forward data. | ✅ Proved | 👀 Read only | [notes](explorations/defect-charge/TAIL.md) |
+| [R744](#r744) | One pair of finite uniform 64-tooth combs switches the two-branch minimal DP entangling verdict at equal absolute gravitational stiffness after a rotation of 80.8476 degrees. A 1 pm split at 10 µm pitch still permits matched absolute finite differences under the stated numerical tolerance. | 🔢 Numerical |  | [notes](explorations/finite-combs/README.md) |
+| [R745](#r745) | For two sets of individually neutral density changes whose supporting balls stay disjoint after enlargement by λ > 1, the supremum of absolute normalised Newtonian cross energy is 3/(1+2λ³). Enlargement by 1.174780 suffices to exclude entanglement in the two-position minimal DP model. | ✅ Proved | ✍️ Worked out again | [notes](explorations/finite-combs/GRAINS.md) |
 
 ## Details
 
@@ -8294,3 +8297,35 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Requires the stated leading response and a regular matrix element. Vacuum identities alone, charged lines, singular dressing and nonlinear gravity are outside the result. It derives neither the coupling nor a mass limit.
 - **Used in:** [D299](DIRECTIONS.md#d299)
 - **Source:** [notes](explorations/current-source/README.md)
+
+<a id="r743"></a>
+### R743 · ✅ Proved
+
+**For a crossing-even forward amplitude softer than quadratic, with the stated complex growth, regularity and diagonal unitarity, nonzero absorption requires convergence of the integral of T/(1+B(T)), where B accumulates the fourth angular moment up to energy variable exp(T). Every nondecreasing budget with this convergence admits nonzero forward data.**
+
+- **Why:** This tests the zero-charge alternative without dropping a quadratic boundary term. A blind agent obtained the same criterion via a strip. Separate readers checked the regulated contour, dyadic clipping and matching examples.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The examples supply forward data and diagonal waves only. Nonforward crossing, microscopic completion, singular forward limits and any dynamical reason to impose a small moment budget remain outside the proof.
+- **Used in:** [D300](DIRECTIONS.md#d300)
+- **Source:** [notes](explorations/defect-charge/TAIL.md)
+
+<a id="r744"></a>
+### R744 · 🔢 Numerical
+
+**One pair of finite uniform 64-tooth combs switches the two-branch minimal DP entangling verdict at equal absolute gravitational stiffness after a rotation of 80.8476 degrees. A 1 pm split at 10 µm pitch still permits matched absolute finite differences under the stated numerical tolerance.**
+
+- **Why:** P78 passed on the frozen geometry. Independent corner and heat-kernel calculations agreed. A separate reader checked both methods, the finite-shift bound, correlated noise and generator factors.
+- **Weak point:** The density is continuous. Space for a conductor is not evidence of adequate screening. The nominal independent white force ceiling is only 5.55e−24 N per square root Hz per body. No physical device was tested.
+- **Used in:** [D301](DIRECTIONS.md#d301)
+- **Source:** [notes](explorations/finite-combs/README.md)
+
+<a id="r745"></a>
+### R745 · ✅ Proved
+
+**For two sets of individually neutral density changes whose supporting balls stay disjoint after enlargement by λ > 1, the supremum of absolute normalised Newtonian cross energy is 3/(1+2λ³). Enlargement by 1.174780 suffices to exclude entanglement in the two-position minimal DP model.**
+
+- **Why:** An independent derivation used local Dirichlet and Neumann problems. Packing balls into alternating stripes and taking small rigid shifts of positive densities gives sharpness. A fresh reader checked both the bound and the construction.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Each ball must contain the entire change of one mass-preserving grain, including both positions. The supremum allows arbitrary sizes and arbitrarily small steps. It says nothing automatic about noncompact smearing or a real crystal.
+- **Used in:** [D301](DIRECTIONS.md#d301)
+- **Source:** [notes](explorations/finite-combs/GRAINS.md)

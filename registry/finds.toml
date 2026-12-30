@@ -4932,3 +4932,57 @@ searched = "30 December 2026. See explorations/current-source/PRIOR.md. Rechecke
 paper = "no"
 paper_note = "A narrow consequence of familiar identities. The origin of the coupling is still missing."
 notes = "explorations/current-source/README.md"
+
+[[find]]
+id = "N314"
+title = "How much high angular momentum must a soft scattering amplitude carry?"
+use = "Test a proposed neutral interaction by bounding an integrated angular moment. No presumption that a quadratic outer contour vanishes is needed."
+size = "useful"
+results = ["R743"]
+closest = "Bai 1607.07301 treats massless softness and positivity. Singh and Roy (1970) give angular bounds at one energy. Häring and Zhiboedov 2202.08280 use large impact parameter physics."
+ours = "We found no earlier example of this precise reciprocal integral criterion with matching data for every admissible monotone envelope. The examples implement diagonal unitarity on the physical cut, not full scattering."
+search = "full"
+searched = "30 December 2026. See explorations/defect-charge/DISPERSION-SEARCH.md and PRIOR.md. Rechecked logarithmic integrals, angular moments, gapless Froissart bounds, partial-wave unitarity and absorptive derivatives. Two relevant full texts were inaccessible."
+paper = "worth writing"
+paper_note = "A short mathematical physics note about forward data, after checking historical overlap and the exact physical scope."
+notes = "explorations/defect-charge/TAIL.md"
+
+[[write]]
+title = "Angular moments of soft forward amplitudes"
+finds = ["N314"]
+why = "A necessary and sufficient growth-envelope test within a specified class, with constructive matching examples."
+needs = "Check the older angular literature and nonforward consistency. Keep the exact forward theorem distinct from any application to gravity. A fresh referee must read the paper."
+
+[[find]]
+id = "N315"
+title = "A finite pair of combs with opposite verdicts at matched coupling"
+use = "Separates a calculable geometric effect from much harder noise and shielding requirements for a two-position test."
+size = "small"
+results = ["R744"]
+closest = "Tang et al. 2411.12631 give finite combs. Layton and Panella 2612.39828 give the criterion. R741 treats limiting shapes and P77 uses two periodic cells."
+ours = "We found no earlier example in the sources checked of this matched switch using one finite connected pair, with a finite-displacement bound and a joint parasitic-force and noise budget."
+search = "full"
+searched = "30 December 2026. See explorations/finite-combs/PRIOR.md. Follow-up on switching by rotation, conductor dynamics and joint noise. The access limits of N312 still apply."
+paper = "maybe"
+paper_note = "Combine with N312 only after resolving how a real mass profile, shielding and bath affect the signal."
+notes = "explorations/finite-combs/README.md"
+
+[[find]]
+id = "N316"
+title = "A sharp geometric exclusion for mass that moves in separate grains"
+use = "Determine when local self energies rule out entanglement in a two-branch minimal DP calculation regardless of how the objects interlock."
+size = "useful"
+results = ["R745"]
+closest = "Sperzel 2611.00327 relates entangling capacity to Coulomb correlation. Layton and Panella 2612.39828 analyse two balls. Local electrostatic energy estimates and harmonic replacement have extensive prior art."
+ours = "We found no earlier example of this precise many-ball correlation bound with a matching sequence of common rigid shifts of positive grains."
+search = "full"
+searched = "30 December 2026. See explorations/finite-combs/GRAIN-PRIOR.md. Includes disjoint multipole fields, variational bracketing, electrostatic stability, granular DP and rigid sphere comparisons. Priority uncertain."
+paper = "worth writing"
+paper_note = "Combine the exclusion and matching construction with the continuum comparison. Separate the mathematical geometry from claims of feasibility."
+notes = "explorations/finite-combs/GRAINS.md"
+
+[[write]]
+title = "A sharp correlation bound for separated neutral grains"
+finds = ["N316","N312","N315"]
+why = "A microscopic exclusion and a continuum switch together show when optimising gravitational stiffness can be misleading."
+needs = "Check potential-theory overlap and the earlier inaccessible preprint. Have a fresh reader check the combined paper. Do not claim a working device."

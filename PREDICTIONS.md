@@ -74,6 +74,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P73](#p73) | Can the impulse between two rays expose a force and bending match? | ✅ Came true | R641, R654 |
 | [P74](#p74) | Do three calibrated speeds exclude a positive tower of even massive spins? | ✅ Came true | P73 |
 | [P77](#p77) | Does rotating two displacements keep the pull but change what minimal DP can do? | ✅ Came true | R741 |
+| [P78](#p78) | Can one pair of finite connected combs switch the minimal DP verdict at matched coupling? | ✅ Came true | R741, P77 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P37](#p37) | One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave | ❌ Wrong | R513 |
@@ -133,6 +134,7 @@ These need two or more of our results together, so neither gives them alone.
 - [P72](#p72): Do two loads distinguish ground-state response errors that one load hides?
 - [P73](#p73): Can the impulse between two rays expose a force and bending match?
 - [P76](#p76): If proton decay hides in SO(10), a neutron decay gives it away
+- [P78](#p78): Can one pair of finite connected combs switch the minimal DP verdict at matched coupling?
 
 ## What the labels mean
 
@@ -1116,3 +1118,16 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** Any sign, magnitude, rate or convergence test in the freeze fails.
 - **Who else would predict it:** The noiseless Newtonian rate depends only on the absolute mixed term. Stray forces, non-minimal noise or different boundary conditions can change the comparison.
 - **What happened (2026-12-30):** Passed all four synthetic cases. At fixed absolute normalised coupling 0.376140 the initial negativity rate went from positive to zero on rotation. At 0.454755 both rates were positive. Direct sums, resummation and a generator check in explorations/shape-limit/P77.md. Frozen at 4821ffc8.
+
+<a id="p78"></a>
+### P78 · Can one pair of finite connected combs switch the minimal DP verdict at matched coupling?
+
+**✅ Came true** · written down 2026-12-30
+
+- **What we'd expect:** For the 64-tooth combs with rails, b(x) lies between 0.20 and 0.32. A rotation of 65 to 90 degrees reverses it at the same magnitude. The signed margins lie above 0.03 and below −0.10 respectively.
+- **Why:** Thin teeth in a wide slab approximate complementary directional responses. The finite third direction should leave enough imbalance to tune a matching angle.
+- **Follows from:** [R741](RESULTS.md#r741), [P77](#p77)
+- **Where to look:** explorations/finite-combs/FREEZE.md. Synthetic two-position comparison at small displacement in free space.
+- **We'd be wrong if:** Any sign, angle, margin, matching or numerical stability test in the freeze fails.
+- **Who else would predict it:** End rails and edges can move the matched direction or remove the switch. Shield dynamics and added noise can change an experimental outcome.
+- **What happened (2026-12-30):** All six tests passed at two working precisions. b(x) = 0.26215035, angle 80.84761 degrees, margins +0.07012 and −0.29270. Free-space heat-kernel integration independently reproduced the entries. Frozen at 40964f4c. Synthetic only.

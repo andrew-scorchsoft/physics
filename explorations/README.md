@@ -4,6 +4,8 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 
 | Folder | What it's about | Status |
 | --- | --- | --- |
+| [Defect charge](defect-charge) | Must an interacting spin-two wave couple to energy? | D299. A neutral effective interaction survives. A [sharp angular moment test](defect-charge/TAIL.md) restricts its forward data. |
+| [Finite combs](finite-combs) | Does the switch at matched coupling survive finite edges? | D298. [Yes for the continuous model](finite-combs/P78.md). A [sharp exclusion for separated grains](finite-combs/GRAINS.md) limits this conclusion. |
 | [Shape limit](shape-limit) | How strongly can two bodies couple without the minimal DP model entangling them? | D296. [Sharp limit and two orientations](shape-limit/README.md). [P77](shape-limit/P77.md) passed on ideal cells. |
 | [Current and source](current-source) | Can a free spin-two current retain both identities through matter? | D282. [Three transfers](current-source/README.md) rule out regular corrections with the assumed linear response. |
 | [go for gold](go-for-gold) | Can parallel agents find a breakthrough in a day? | No. Finished with [four papers in narrow fields](go-for-gold/README.md), a map of rare charges and a list of what failed. D283 to D288 |
