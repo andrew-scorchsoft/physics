@@ -4321,7 +4321,7 @@ verdict = "No gravitational mechanism. Two narrower mathematical results with D2
 [[direction]]
 id = "D274"
 title = "Can a source shift every binding energy correctly after the material has already dressed itself?"
-status = "idea"
+status = "done"
 question = "Take a local interacting material with two inequivalent low-energy excitations and a stable composite. Without prescribing a stress coupling, can a stationary defect induce a leading long-range vertex proportional to total rest energy for all three under an open set of symmetry-preserving changes of their binding interaction? Does the same vertex respond correctly to a slow current?"
 why = "A positive answer would address the step missing from D259 and D273. A stable failure under changes of binding would exclude a class of apparent universal clock laws that match a single calibration."
 first = "At fixed independently measured source, isolate the residue at zero momentum. Vary a local interaction, compensate the one-particle gaps and compare the source derivative of the bound-state energy with that of the two separated particles. Price support stresses separately. Check the part odd under source rotation before claiming gravity."
@@ -4330,7 +4330,9 @@ from = ["D259","D273","R689","R692"]
 spark = "The positive-map bound in D273 can be evaded between two already dressed settings. The soft dimer permits a charge-preserving interaction that changes the shift almost twofold at the same gap."
 closest = "D259 CHARGE relates static charge to level slopes. D273 tests bare controls and shows why relative positivity need not hold. T10-21 asks about strain at a critical point, without a self-sourced pole."
 searched = "30 December 2026. Paired searches on binding, strain and dressed controls. D273 RESPONSE-SEARCH, CONSTRAINT-SEARCH, OUTSIDER and FINAL-SEARCH. Searches on local strain, emergent stress at interacting fixed points and source-dependent projection did not settle the combined question."
-notes = "explorations/relational-response/README.md"
+notes = "explorations/bond/README.md"
+outcome = "A fixed bounded source fails even on one open sweep of a local level. With complete affine controls, the local insertion must contain the interaction itself at the calibrated slope up to one rotation. The model can miss a bond even with a stationary threshold. Repeated defects persist at large distances. One matched bond still fails motion and current reversal. See R694–R699 and synthetic P64–P66."
+verdict = "A conditional exclusion and a spectroscopy test. No stable microscopic origin of universal gravity. D276 asks what happens when the tuning apparatus also participates."
 
 [[direction]]
 id = "D275"
@@ -4345,3 +4347,17 @@ spark = "A final reading and a complete transcript of the same optimal stamp giv
 closest = "Navascues and Popescu 1211.2101 treat energy conservation in measurements. D270 solves the single encounter with stipulated public reads. F20 implements a different finite processor."
 searched = "30 December 2026. CLOCK-SEARCH and FINAL-SEARCH, plus paired trigger, conserving arrival and public clock searches. No matching complete protocol found. Dedicated scattering search needed."
 notes = "explorations/relational-response/STAMP.md"
+
+[[direction]]
+id = "D276"
+title = "Can a finite physical controller make a tunable bond count without destabilising its source?"
+status = "idea"
+question = "Replace a prescribed molecular detuning by a local dynamical control. Can virtual control excitations force the matched derivative on an open family of both conversion and contact terms at finite response, while keeping the same soft mode stable and the actual source strength per cell bounded?"
+why = "A setting-dependent effective insertion is the main physical way around the fixed-source exclusion. Its cost could distinguish actual protection from a choice of how to wire each dial."
+first = "For a finite-gap flag as in D274, calculate the joint static susceptibility matrix for displacement, control and bound pole at fixed control preparation. Include the empty material, the displaced threshold and the source of the controller. Ask whether the effective slope and an unscreened positive stiffness survive at fixed source norm without a compensating mass term."
+kill = "A gap limit costs an unbounded microscopic vertex, screens or destabilises the pole, an allowed second binding term breaks the slope, or the gate multiplying each interaction was put in by hand."
+from = ["D274","R689","R692"]
+spark = "The local flag in D274 can approximately count a real bond. Its source grows with the penalty. Eliminating physical actuators also need not leave a fixed insertion on the pair."
+closest = "D259 separates the pole from its charge. D273 compares bare and dressed dials. D274 fixes the necessary slope for affine controls. External resonances and Ward identities concern specified couplings."
+searched = "30 December 2026. Paired actuator, quantum dial and susceptibility searches, D274 THRESHOLD-PRIOR, FIELDS-PRIOR, and follow-up on dynamical detuning, Feshbach feedback and dilaton protection. No matching solution identified. This is our question."
+notes = "explorations/bond/DRESSING.md"

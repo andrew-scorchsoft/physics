@@ -710,6 +710,12 @@ None of this says whether a result matters, or whether specialists already know 
 | [R691](#r691) | For an N-level sharp phase clock with an incoming finite pure battery and a stable private pointer, the exact attainable correct-bin versus return frontier under energy conservation is a concave optimisation in transition probabilities. At optimal return F the minimum public bin information in the complete dephased boundary history is (1−F) log2 N bits. The final hand reading alone can reveal zero. | ✅ Proved | ✍️ Worked out again | [notes](explorations/relational-response/STAMP.md) |
 | [R692](#r692) | In two coupled Hubbard dimers a common penalty for double occupation enforces a common fractional response to a stationary excitation even under all local occupation-preserving changes of the clock. | ❌ False |  | [notes](explorations/relational-response/OUTSIDER.md) |
 | [R693](#r693) | For three hand levels and four equally occupied battery levels, a supporting point with equal reward for date and survival gives 0.601566 correct, 0.906832 on time and 0.147668 bits in the complete public transcript. | 🔢 Numerical |  | [notes](explorations/relational-response/FRONTIER.md) |
+| [R694](#r694) | In a bounded relative Hamiltonian with a nonnegative complement, a single simple bound level tracking a nonzero common slope over an open set of local Hermitian interactions forces the affine source on that block to contain the interaction with that slope, up to one fixed commutator. Even one tunable local level excludes a fixed bounded insertion on an open interval. | ✅ Proved | 👥 Found twice | [notes](explorations/bond/SWEEP.md) |
+| [R695](#r695) | For a rank-one detuning with a finite source norm cap, finitely many bound energies and slopes in any open interval can exclude exact tracking by a fixed insertion. A quantitative interpolation bound also detects an incorrect affine detuning slope. | ✅ Proved | 👀 Read only | [notes](explorations/bond/BLIND.md) |
+| [R696](#r696) | In the two-channel lattice the binding defect changes sign at a tunable dissociation threshold. At zero first-order threshold drift it can still miss about 51 percent of the binding. A quartic kinetic insertion can give a square-root error. Subtracting the threshold shift leaves order B to the three halves without a background contact but order B with one. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/bond/FLOW.md) |
+| [R697](#r697) | Correct static binding at one setting and reciprocal exchange suffice for the same particles to fall and drag a frame as in gravity. | ❌ False |  | [notes](explorations/bond/MOTION.md) |
+| [R698](#r698) | One local uniformly gapped flag path with a fixed source gives identical log slopes for all projected one-site and edge controls on a cubic qubit lattice even though the relative increment is not completely positive. | 🔗 Conditional | 👀 Read only | [notes](explorations/bond/DRESSING.md) |
+| [R699](#r699) | A copyable defect in a neutral cell survives in charge per energy when both quantities add to bulk order. The specified synthetic mixture has a 4.077876 percent excess at both tested sizes, even with matched rest energies. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/bond/BULK.md) |
 
 ## Details
 
@@ -7678,7 +7684,7 @@ None of this says whether a result matters, or whether specialists already know 
 **If two separately dressed qubit samples differ by a common small contraction of every site and bond coefficient, at least one sample must contain terms of weight four or higher.**
 
 - **Why:** Change the mixture of single and pair terms in the interior of the probability simplex. Both maps have weight at most two. Their relative change need not be a completely positive map on all controls.
-- **Used in:** [D274](DIRECTIONS.md#d274)
+- **Used in:** [D274](DIRECTIONS.md#d274), [D276](DIRECTIONS.md#d276)
 - **Source:** [notes](explorations/relational-response/SUPPORT.md)
 
 <a id="r690"></a>
@@ -7707,7 +7713,7 @@ None of this says whether a result matters, or whether specialists already know 
 **In two coupled Hubbard dimers a common penalty for double occupation enforces a common fractional response to a stationary excitation even under all local occupation-preserving changes of the clock.**
 
 - **Why:** A triplet energy shifts both readings equally. At matched isolated gap it can nearly halve the response. Increasing the penalty also suppresses the useful signal.
-- **Used in:** [D274](DIRECTIONS.md#d274)
+- **Used in:** [D274](DIRECTIONS.md#d274), [D276](DIRECTIONS.md#d276)
 - **Source:** [notes](explorations/relational-response/OUTSIDER.md)
 
 <a id="r693"></a>
@@ -7718,3 +7724,61 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** A feasible conserving isometry, a dual eigenvalue bound and direct propagation agree. P63 separately tests a different, five-level hand.
 - **Weak point:** Floating-point checks, no interval rounding or laboratory measurement. These are exploratory values, not a blind forecast.
 - **Source:** [notes](explorations/relational-response/FRONTIER.md)
+
+<a id="r694"></a>
+### R694 · ✅ Proved
+
+**In a bounded relative Hamiltonian with a nonnegative complement, a single simple bound level tracking a nonzero common slope over an open set of local Hermitian interactions forces the affine source on that block to contain the interaction with that slope, up to one fixed commutator. Even one tunable local level excludes a fixed bounded insertion on an open interval.**
+
+- **Why:** Eliminate the other channels. Vary the null vector at a fixed pole and the interaction on its orthogonal complement. Continue the resulting compressed identity in the energy. The local map left over is a known infinitesimal rotation. A separate derivation and a hostile review agree.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** The full classification needs all Hermitian controls and source variation supported on their block. Invisible terms can still affect scattering or motion. This tests a static insertion. It does not derive a force.
+- **Source:** [notes](explorations/bond/SWEEP.md)
+
+<a id="r695"></a>
+### R695 · ✅ Proved
+
+**For a rank-one detuning with a finite source norm cap, finitely many bound energies and slopes in any open interval can exclude exact tracking by a fixed insertion. A quantitative interpolation bound also detects an incorrect affine detuning slope.**
+
+- **Why:** Divided differences recover overlaps. Compactness gives a finite witness and a finite Blaschke product gives a constructive error bound. P66 tests the simpler two-point inequality with different virtual conversion paths.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The cap is independent information. With an infinite cyclic space and no cap one can fit any finite sample. The guaranteed precision may be impractical.
+- **Source:** [notes](explorations/bond/BLIND.md)
+
+<a id="r696"></a>
+### R696 · 🔗 Conditional
+
+**In the two-channel lattice the binding defect changes sign at a tunable dissociation threshold. At zero first-order threshold drift it can still miss about 51 percent of the binding. A quartic kinetic insertion can give a square-root error. Subtracting the threshold shift leaves order B to the three halves without a background contact but order B with one.**
+
+- **Why:** The exact pole derivative includes conversion and contact. Independent elliptic and heat kernel calculations agree. The leading response of a shallow bound state to detuning is known.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Short-range, zero-density threshold after the weak-exchange limit. This is an example of matching, not a gravitational prediction or a relativistic fixed point.
+- **Source:** [notes](explorations/bond/FLOW.md)
+
+<a id="r697"></a>
+### R697 · ❌ False
+
+**Correct static binding at one setting and reciprocal exchange suffice for the same particles to fall and drag a frame as in gravity.**
+
+- **Why:** At the aligned setting a free molecular packet has charge equal to its rest energy but acceleration about 0.9397 of the constituent value. Reversing a stationary current leaves the scalar field unchanged. An independent local scalar term also defeats inference from ordinary matter data.
+- **Source:** [notes](explorations/bond/MOTION.md)
+
+<a id="r698"></a>
+### R698 · 🔗 Conditional
+
+**One local uniformly gapped flag path with a fixed source gives identical log slopes for all projected one-site and edge controls on a cubic qubit lattice even though the relative increment is not completely positive.**
+
+- **Why:** A site probability falls while an edge probability rises in two already dressed settings. The fixed controlled circuit realises both maps. A separate high-penalty flag model approximates common scaling of a finite bond when every interaction shares a gate.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The first claim is about control derivatives. The second construction pays a source strength growing with the penalty and permits ungated perturbations. Neither protects a massless field.
+- **Source:** [notes](explorations/bond/DRESSING.md)
+
+<a id="r699"></a>
+### R699 · 🔗 Conditional
+
+**A copyable defect in a neutral cell survives in charge per energy when both quantities add to bulk order. The specified synthetic mixture has a 4.077876 percent excess at both tested sizes, even with matched rest energies.**
+
+- **Why:** The mean repeats. Short-range centred fluctuations and a regular surface can have different powers. Direct summation in P65 agrees with the monopole and with an analytic symmetry check.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Weak unscreened exchange, controlled assembly energy and derivative, and a calibration for stores. No fixed-coupling limit of arbitrarily large self-gravitating bodies follows.
+- **Source:** [notes](explorations/bond/BULK.md)

@@ -4663,3 +4663,29 @@ why = "A deliberately engineered analogue using known physical ingredients. It f
 [[skip]]
 result = "R693"
 why = "A worked numerical check of R691."
+
+[[find]]
+id = "N298"
+title = "What one tunable bound state can demand of a universal source"
+use = "Builders of analogue Hamiltonians and few-body models can reject a fixed insertion with ordinary spectroscopy and an independent norm budget."
+size = "small"
+results = ["R694","R695"]
+closest = "Boundary resolvent identities, Tao and Gowda on matrix maps, rank-one overlaps, quantum testing regions and standard analytic interpolation. D259 already relates static charge to gap slopes."
+ours = "We found no earlier example of the complete inference from one open patch of a bound branch to the required affine interaction response, with a finite spectroscopic rejection test. The ingredients have close precedents."
+search = "full"
+searched = "30 December 2026. THRESHOLD-PRIOR, FIELDS-PRIOR and FINAL-SEARCH in explorations/bond. Primary papers, cited and citing work, web, arXiv and indexed Zenodo and GitHub records, with access limits. No specialist assessment."
+paper = "maybe"
+paper_note = "A short inverse spectral note would need a realistic calibrated control family and useful error margins. The scalar obstruction alone is a short analytic consequence. No gravitational mechanism emerged."
+notes = "explorations/bond/SWEEP.md"
+
+[[skip]]
+result = "R696"
+why = "A specific lattice calculation built on known threshold enhancement and dispersion-dependent matching. Kept as a control for the sweep."
+
+[[skip]]
+result = "R698"
+why = "An engineered local realisation of the already known pre-dressed loophole. The finite-bond comparison requires a prescribed gate."
+
+[[skip]]
+result = "R699"
+why = "Additivity, covariance summation and multipoles are standard. The frozen numerical example tests this material only."

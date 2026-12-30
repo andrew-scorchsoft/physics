@@ -236,8 +236,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D271 · Must a grainy universe with equal steps slow high-energy light down?](#d271) | Idea | On a gauge lattice with equal steps in space and imaginary time and a positive one-step operator, is high-energy light always slower than the shared top speed? |
 | Not yet | [D272 · Is the Hamiltonian of an equal-step lattice short-ranged once particles interact?](#d272) | Idea | For an interacting lattice theory with a positive one-step operator that stays clear of zero, do the terms in its logarithm fall exponentially with distance, right up to the continuum? |
 | Not yet | [D273 · Can a stationary excitation set one rate for clocks, motion and light?](#d273) | Done | Which microscopic responses of a closed system to a stationary source could make inequivalent clocks count at the same changed rate, with consistent signal paths and free motion? Can a constrained sector make the response universal? |
-| Not yet | [D274 · Can a source shift every binding energy correctly after the material has already dressed itself?](#d274) | Idea | Take a local interacting material with two inequivalent low-energy excitations and a stable composite. Without prescribing a stress coupling, can a stationary defect induce a leading long-range vertex proportional to total rest energy for all three under an open set of symmetry-preserving changes of their binding interaction? Does the same vertex respond correctly to a slow current? |
+| Not yet | [D274 · Can a source shift every binding energy correctly after the material has already dressed itself?](#d274) | Done | Take a local interacting material with two inequivalent low-energy excitations and a stable composite. Without prescribing a stress coupling, can a stationary defect induce a leading long-range vertex proportional to total rest energy for all three under an open set of symmetry-preserving changes of their binding interaction? Does the same vertex respond correctly to a slow current? |
 | Not yet | [D275 · How close can a finite arrival detector get to the watched clock limit?](#d275) | Idea | For D270 can an autonomous incoming signal and finite recorders approximate the public history frontier at a specified bandwidth, with no switching clock outside the budget? Require release before the next tick except for a priced tail of arrivals. |
+| Not yet | [D276 · Can a finite physical controller make a tunable bond count without destabilising its source?](#d276) | Idea | Replace a prescribed molecular detuning by a local dynamical control. Can virtual control excitations force the matched derivative on an open family of both conversion and contact terms at finite response, while keeping the same soft mode stable and the actual source strength per cell bounded? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -3477,17 +3478,18 @@ Which microscopic responses of a closed system to a stationary source could make
 <a id="d274"></a>
 ### D274 · Can a source shift every binding energy correctly after the material has already dressed itself?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Take a local interacting material with two inequivalent low-energy excitations and a stable composite. Without prescribing a stress coupling, can a stationary defect induce a leading long-range vertex proportional to total rest energy for all three under an open set of symmetry-preserving changes of their binding interaction? Does the same vertex respond correctly to a slow current?
 
 - **Why it matters:** A positive answer would address the step missing from D259 and D273. A stable failure under changes of binding would exclude a class of apparent universal clock laws that match a single calibration.
 - **First step:** At fixed independently measured source, isolate the residue at zero momentum. Vary a local interaction, compensate the one-particle gaps and compare the source derivative of the bound-state energy with that of the two separated particles. Price support stresses separately. Check the part odd under source rotation before claiming gravity.
 - **What would kill it:** A symmetry-allowed term contributes to an observed gap but not to the response in the same proportion, or the derivation assumes the metric vertex.
+- **How it ended:** A fixed bounded source fails even on one open sweep of a local level. With complete affine controls, the local insertion must contain the interaction itself at the calibrated slope up to one rotation. The model can miss a bond even with a stationary threshold. Repeated defects persist at large distances. One matched bond still fails motion and current reversal. See R694–R699 and synthetic P64–P66.
 - **Grows from:** [D259](DIRECTIONS.md#d259), [D273](DIRECTIONS.md#d273), [R689](RESULTS.md#r689), [R692](RESULTS.md#r692)
 - **What we saw:** The positive-map bound in D273 can be evaded between two already dressed settings. The soft dimer permits a charge-preserving interaction that changes the shift almost twofold at the same gap.
 - **Closest published work:** D259 CHARGE relates static charge to level slopes. D273 tests bare controls and shows why relative positivity need not hold. T10-21 asks about strain at a critical point, without a self-sourced pole. Searched: 30 December 2026. Paired searches on binding, strain and dressed controls. D273 RESPONSE-SEARCH, CONSTRAINT-SEARCH, OUTSIDER and FINAL-SEARCH. Searches on local strain, emergent stress at interacting fixed points and source-dependent projection did not settle the combined question.
-- **Working notes:** [explorations/relational-response/README.md](explorations/relational-response/README.md)
+- **Working notes:** [explorations/bond/README.md](explorations/bond/README.md)
 
 <a id="d275"></a>
 ### D275 · How close can a finite arrival detector get to the watched clock limit?
@@ -3503,6 +3505,21 @@ For D270 can an autonomous incoming signal and finite recorders approximate the 
 - **What we saw:** A final reading and a complete transcript of the same optimal stamp give different information. A block logarithm implements a single gate but cannot ensure its release.
 - **Closest published work:** Navascues and Popescu 1211.2101 treat energy conservation in measurements. D270 solves the single encounter with stipulated public reads. F20 implements a different finite processor. Searched: 30 December 2026. CLOCK-SEARCH and FINAL-SEARCH, plus paired trigger, conserving arrival and public clock searches. No matching complete protocol found. Dedicated scattering search needed.
 - **Working notes:** [explorations/relational-response/STAMP.md](explorations/relational-response/STAMP.md)
+
+<a id="d276"></a>
+### D276 · Can a finite physical controller make a tunable bond count without destabilising its source?
+
+**Not scored yet · Idea**
+
+Replace a prescribed molecular detuning by a local dynamical control. Can virtual control excitations force the matched derivative on an open family of both conversion and contact terms at finite response, while keeping the same soft mode stable and the actual source strength per cell bounded?
+
+- **Why it matters:** A setting-dependent effective insertion is the main physical way around the fixed-source exclusion. Its cost could distinguish actual protection from a choice of how to wire each dial.
+- **First step:** For a finite-gap flag as in D274, calculate the joint static susceptibility matrix for displacement, control and bound pole at fixed control preparation. Include the empty material, the displaced threshold and the source of the controller. Ask whether the effective slope and an unscreened positive stiffness survive at fixed source norm without a compensating mass term.
+- **What would kill it:** A gap limit costs an unbounded microscopic vertex, screens or destabilises the pole, an allowed second binding term breaks the slope, or the gate multiplying each interaction was put in by hand.
+- **Grows from:** [D274](DIRECTIONS.md#d274), [R689](RESULTS.md#r689), [R692](RESULTS.md#r692)
+- **What we saw:** The local flag in D274 can approximately count a real bond. Its source grows with the penalty. Eliminating physical actuators also need not leave a fixed insertion on the pair.
+- **Closest published work:** D259 separates the pole from its charge. D273 compares bare and dressed dials. D274 fixes the necessary slope for affine controls. External resonances and Ward identities concern specified couplings. Searched: 30 December 2026. Paired actuator, quantum dial and susceptibility searches, D274 THRESHOLD-PRIOR, FIELDS-PRIOR, and follow-up on dynamical detuning, Feshbach feedback and dilaton protection. No matching solution identified. This is our question.
+- **Working notes:** [explorations/bond/DRESSING.md](explorations/bond/DRESSING.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

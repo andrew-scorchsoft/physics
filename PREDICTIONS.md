@@ -61,6 +61,9 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P61](#p61) | Can two observers who can date an event always find a hidden influence on it? | ✅ Came true | R645, R646 |
 | [P62](#p62) | Can the same dressed spins give different slowdowns for single and exchange clocks? | ✅ Came true | R688, R690 |
 | [P63](#p63) | Will a finite battery change the date without changing how often the hand jumps? | ✅ Came true | R677, R691 |
+| [P64](#p64) | Does a fixed vertex follow a second binding interaction? | ✅ Came true | R640, R689, R692 |
+| [P65](#p65) | Does the binding defect survive a change of composition, size and distance? | ✅ Came true | P64, R640 |
+| [P66](#p66) | Can two molecular spectra exclude a whole ball of fixed sources? | ✅ Came true | R640, R689 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P37](#p37) | One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave | ❌ Wrong | R513 |
@@ -108,6 +111,9 @@ These need two or more of our results together, so neither gives them alone.
 - [P61](#p61): Can two observers who can date an event always find a hidden influence on it?
 - [P62](#p62): Can the same dressed spins give different slowdowns for single and exchange clocks?
 - [P63](#p63): Will a finite battery change the date without changing how often the hand jumps?
+- [P64](#p64): Does a fixed vertex follow a second binding interaction?
+- [P65](#p65): Does the binding defect survive a change of composition, size and distance?
+- [P66](#p66): Can two molecular spectra exclude a whole ball of fixed sources?
 
 ## What the labels mean
 
@@ -910,3 +916,42 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** Any pass or date probability differs by over 1e-7 or either operator check misses 1e-10.
 - **Who else would predict it:** Ignoring energy conservation gives the unlimited-reference date even with one battery level.
 - **What happened (2026-12-30):** Frozen at dfde189d. Survival 0.68 throughout. Correct bin 0.2, 0.460117185499, 0.657975818697. Isometry error below 4e-16 with exact energy labels. The stamp maximises dating but another attains higher survival at the same dates. Synthetic only.
+
+<a id="p64"></a>
+### P64 · Does a fixed vertex follow a second binding interaction?
+
+**✅ Came true** · written down 2026-12-30
+
+- **What we'd expect:** In each of three periodic boxes the excess charge exceeds 0.02 with the added attraction and with deep detuning, and vanishes at the matched setting. The pole and closed occupation predict the signed shift.
+- **Why:** The source weights the closed component and the virtual conversion. A separate contact changes the same state.
+- **Follows from:** [R640](RESULTS.md#r640), [R689](RESULTS.md#r689), [R692](RESULTS.md#r692)
+- **Where to look:** explorations/bond/FREEZE.md, synthetic real-space bound levels.
+- **We'd be wrong if:** Any level, closed probability, signed charge or control fails the frozen rule.
+- **Who else would predict it:** Common scaling gives zero throughout. A label counter gives a defect equal to the binding.
+- **What happened (2026-12-30):** Frozen at 91228e79. Nine real-space spectra gave maximum binding, closed weight and charge errors below 3e-15, 4e-15 and 3e-10. At side 24 the three excesses were 0.475513, 2.208969 and zero to tolerance. The imposed scaling control passed. Synthetic only.
+
+<a id="p65"></a>
+### P65 · Does the binding defect survive a change of composition, size and distance?
+
+**✅ Came true** · written down 2026-12-30
+
+- **What we'd expect:** The positive fractional excess is the same at 12 and 24 cells per side. Each of four remote potential differences tracks it to 0.5 percent.
+- **Why:** The unscreened static propagator adds one monopole per independent unit, even when the unit contains a virtual channel.
+- **Follows from:** [P64](#p64), [R640](RESULTS.md#r640)
+- **Where to look:** explorations/bond/FREEZE.md, synthetic held-out bulk mixture and source matrix.
+- **We'd be wrong if:** Any size, exterior field, control, exchange entry or binding subtraction misses the specified tolerance.
+- **Who else would predict it:** A surface contribution halves on doubling side length. Universal coupling predicts zero.
+- **What happened (2026-12-30):** Frozen at 91228e79. Both sizes gave 0.04077876 fractional excess. Largest relative error in four fields below 9.2e-8. Matrix and both binding subtractions agreed within 1.1e-8. The static kernel was assumed. Synthetic only.
+
+<a id="p66"></a>
+### P66 · Can two molecular spectra exclude a whole ball of fixed sources?
+
+**✅ Came true** · written down 2026-12-30
+
+- **What we'd expect:** For the six-neighbour conversion each target is individually inside the norm budget 3, but the spectral witness for the worst mismatch exceeds 0.20 in each box.
+- **Why:** The two eigenvectors must be close if the measured level slopes and divided difference give a large overlap. A bounded operator cannot separate them enough.
+- **Follows from:** [R640](RESULTS.md#r640), [R689](RESULTS.md#r689)
+- **Where to look:** explorations/bond/FREEZE-SWEEP.md, synthetic extended conversion.
+- **We'd be wrong if:** Either witness misses, either overlap disagrees or any frozen numerical control fails.
+- **Who else would predict it:** A separately fitted constant operator for each setting has zero error.
+- **What happened (2026-12-30):** Frozen at e2fb596a. Overlaps agreed within 4e-11. The lower bounds were 0.360386 and 0.360542. All individual targets were feasible and the fitted rival had zero error to tolerance. Synthetic only.
