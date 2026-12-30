@@ -546,7 +546,7 @@ outcome = "Dropped on 27 December 2026 by a separate scorer. It mostly repairs o
 [[direction]]
 id = "D29"
 title = "Can a hidden state of rest hide by jittering at the network's own spacing?"
-status = "idea"
+status = "done"
 importance = 3
 tractable = 2
 checkable = 3
@@ -566,6 +566,8 @@ was = "T04-106"   # its number on the retired list
 helps = [
   { id = "Q0027", how = "tool", why = "Lattice models of spacetime with a preferred time need to know whether it leaks into matter. This gives a test calculation, not an answer for those models." },
 ]
+outcome = "It stays. In a solvable one-loop model, frames that jitter at the network's own spacing cut the mismatch by less than a factor of two, where at least 10^13 is needed. The one-loop model has no referee."
+verdict = "Dead as a hiding place. The search turned up a different question, D269: whether equal steps in space and imaginary time protect relativity in a finite quantum system."
 
 [[direction]]
 id = "D30"
@@ -4103,7 +4105,7 @@ verdict = "No mechanism, and not a breakthrough. The main arguments were already
 [[direction]]
 id = "D260"
 title = "Do lattice models with emergent gravitons drag frames Einstein's way?"
-status = "idea"
+status = "done"
 question = "In a local lattice model whose low-energy waves are gravitons, let the matter be the model's own excitations. Does a pair of spinning lumps show Einstein's frame dragging, a true 1/r pull and one speed of light, without any of these being put in?"
 why = "Frame dragging rules out an ordinary medium that merely settles around matter. The live route is matter that carries the charge of a momentum constraint. A yes would be a working example of gravity from ordinary quantum parts. A no would tell people building these models what is still missing."
 first = "Take one published model with a momentum constraint and work out which of its excitations carry momentum charge. Compute the energy of two of them, moving the same way and opposite ways, before asking about universality."
@@ -4112,8 +4114,9 @@ from = ["D259","R637"]
 spark = "The sign of frame dragging comes from a constraint in Einstein's theory, and a hostile review confirmed that an ordinary settling medium gets it backwards."
 closest = "Gu and Wen 0907.1203 have the helicity-2 waves. Pretko 1702.07613 couples immobile excitations to such a field and finds attraction, usually short-ranged. Neither abstract mentions frame dragging or a shared light cone."
 searched = "29 December 2026. Seven short arXiv abstract searches, and what our prior-art files had already opened. Pretko was read as an abstract only. This is not a full search."
-notes = "explorations/same-mass-clocks/README.md"
-
+notes = "explorations/one-stuff/README.md"
+outcome = "The signs were already in print: like masses attract only in Gu and Wen's less reliable model, and momentum charges behave as Einstein says. We add that a moving body's real momentum can't be an exact charge on a lattice with finitely many states per site."
+verdict = "Answered. No lattice model derives equal coupling or one light speed. Gravity that emerges only at long wavelength isn't excluded."
 
 [[direction]]
 id = "D261"
@@ -4190,3 +4193,109 @@ spark = "Andrew Ward, 29 December 2026 (paraphrase). The clocks we experience ar
 closest = "Casher and Reznik, quant-ph/9909010, bound a clock's back-reaction by its energy. Miller and Erker, 2603.04556, define clocks whose ticks can be read freely. Seidel and others, 2611.26371, time a turning qubit. None gives this trade-off, as far as we found."
 searched = "29 December 2026. CLOCK-OBSERVER.md and REVIEW9.md in explorations/shared-past/round3, both short. Salecker and Wigner (1958) and Peres (1980) could not be read. It needs a full search first."
 notes = "explorations/shared-past/round3/CLOCK-OBSERVER.md"
+
+[[direction]]
+id = "D263"
+title = "Which routes from matter's own dynamics to gravity survive a first hard test?"
+status = "done"
+question = "Of the published and home-made ideas in which matter, its quantum state or the vacuum makes the field that sets the rate of time, which can give attraction, light bending and Einstein's frame dragging at once without putting them in by hand?"
+why = "D259 closed the simplest route. People working on emergent gravity compare these ideas one at a time. The same tests applied to all of them would show which one deserves a long effort, or a shared reason why they fail."
+first = "One agent per route. Search first, try the kill condition second, then do a single deciding calculation."
+kill = "Each route has its own kill condition in the starting note. The round ends if none leaves a calculation that specialists would want."
+from = ["D259","D260"]
+spark = "Andrew Ward, 29 December 2026 (paraphrase). Asked whether gravity could still be explained by a related idea once inner frequencies had dropped out, and asked for several routes to be tried in parallel."
+closest = "Carlip 1207.2504 reviews the challenges for emergent gravity. D259 LIGHT has a shorter table for the ideas closest to vibration."
+searched = "29 December 2026. Repository search only at the time of the claim. Each route begins with its own literature search."
+notes = "explorations/one-stuff/README.md"
+outcome = "None of nine routes gives a mechanism. Each needs a geometry or an exact rule for energy and momentum put in by hand. Two small theorems came out: waves are at least as strong as frame dragging, and finitely many states per site rule out exact boosts."
+verdict = "No breakthrough. The two theorems are small and sound. What's left is why an exact shared rule should arise at all."
+
+[[direction]]
+id = "D264"
+title = "How hot can matter get before relativity must fail on a lattice?"
+status = "done"
+question = "For a lattice with a given number of states per site and a given strength of interaction, what is the highest temperature at which matter can still behave as a relativistic fluid?"
+why = "Exact relativity is impossible with finitely many states per site, but the failure is unseen at low energy. A proved ceiling would tell people simulating field theories on qubits how many states they need, and give proposals for a finite-state universe something to be tested against."
+first = "A relativistic fluid at rest has momentum fluctuations of temperature squared times entropy density. Bound both sides for a finite-range lattice model, starting with free fermions in one dimension."
+kill = "The ceiling is just the temperature at which the lattice spacing is resolved, with no use for the number of states, or someone has already proved one."
+from = ["D260","R655"]
+spark = "The blind proof showed that the algebra fails by at least the size of the energy itself once every state counts, though it can hold at low energy. Something must give in between."
+closest = "Shao and Sopenko 2611.05329 need infinitely many states per site for exact symmetry. We found no temperature limit there."
+searched = "29 December 2026. T-BLIND.md's search on lattice relativity. No separate search for a temperature ceiling yet, so start with one."
+notes = "explorations/one-stuff/T-BLIND.md"
+outcome = "For the simplest matter the limit is just the lattice spacing. The number of states per site can lower it, by an elementary bound that is far from tight. Hot matter limits grain size nearly 10^11 times less well than cosmic rays do."
+verdict = "Known in substance. A remark for people simulating hot matter on qubits, not a paper. It says where a grainy model stops imitating relativity, not that relativity fails in nature."
+
+[[direction]]
+id = "D265"
+title = "Can satellite maps of Earth's gravity limit dark energy that hides everywhere else?"
+status = "idea"
+question = "In dark-energy theories whose extra force is screened in the Solar System, how tightly do Earth's gravity harmonics, measured at several heights, limit the couplings that leave a body's uneven shape unscreened?"
+why = "These theories pass light bending and planetary tests by design. If Earth's bulge isn't screened, satellite data already in hand could test them, with no new mission."
+first = "Take the published unscreened quadrupole and work out how Earth's J2 would seem to change between low orbit, LAGEOS height and the Moon."
+kill = "The effect has the same dependence on height as an ordinary quadrupole, so it only rescales J2, or gravitational-wave limits on these couplings are already tighter."
+from = ["D263","R654"]
+spark = "We tried to use frame dragging to limit these theories, found it 35 times too weak, and noticed a 2026 paper saying their quadrupoles aren't screened."
+closest = "2607.09098 finds the unscreened quadrupole. We found no use of satellite gravity harmonics."
+searched = "29 December 2026. X-SEARCH.md, a search on frame dragging in these theories. The harmonics question itself hasn't had a full search."
+notes = "explorations/one-stuff/X-SEARCH.md"
+
+[[direction]]
+id = "D268"
+title = "Does gravity force everything to share one top speed?"
+status = "done"
+question = "Couple two kinds of matter with slightly different top speeds to a field that enforces gravity's shared rule for energy and momentum, exactly or nearly. At long distances, must their speeds become equal, and how fast?"
+why = "Theories that build space from finite pieces break relativity at the smallest scale, and quantum effects usually carry that break up to everyday energies. If gravity's own consistency removes it, such theories get their missing protection. If not, they need fine tuning."
+first = "Search for both halves: whether massless gravitons can couple to matter with two speeds, and whether a phase with massless gravitons survives small breaks. Then find the simplest model in which the mismatch can be followed to long distances."
+kill = "Both halves are already answered in print, or a simple consistent model has two matter speeds and only the two graviton modes."
+from = ["D263","D29","R98","R655"]
+spark = "Andrew Ward, 29 December 2026 (paraphrase). Asked whether anything else in the repo lined up with the open question from D263. The blurry-network and finite-states results turned out to be two halves of it."
+closest = "Collins and others, gr-qc/0403053, show how loops carry a preferred frame to low energies. Without gravity's rule, blurry-network's prior-work page found no theorem or model for matter with finite states."
+searched = "29 December 2026. Repository search only at the time of the claim. The round begins with two literature searches."
+notes = "explorations/one-speed/README.md"
+outcome = "Not by itself. Gravity's rules force one speed only if nothing acts instantly, which was published in 2017. A 2020 theory has two matter speeds. Weak gravity doesn't pull speeds together."
+verdict = "Dead as worded, and mostly known. It led to D269."
+
+[[direction]]
+id = "D269"
+title = "Can space made of finite bits have one top speed without tuning?"
+status = "done"
+question = "Take a lattice model with finitely many states per site, equal steps in space and imaginary time, and a positive one-step operator. Is it an ordinary quantum system with short-range forces in which every kind of particle shares one top speed at long distances, with nothing tuned?"
+why = "A widely used argument says a smallest length with a preferred frame clashes with experiment unless the theory is tuned or supersymmetric. A plain counterexample would tell people building discrete spacetime which models escape it, and a failure would close the gap."
+first = "Search replies to Polchinski 1106.6346. Then test in small coupled models how fast the terms of the Hamiltonian fall with distance, and whether the speeds agree."
+kill = "The Hamiltonian isn't short-range once species interact, equal steps count as tuning in any fair sense, or it's already in print."
+from = ["D29","D268","R655"]
+spark = "Polchinski says an equal-step lattice can't be unitary, yet Luscher built a positive one-step operator for Wilson's lattice in 1977."
+closest = "Gambini, Rastgoo and Pullin 1106.1417 use equal-step lattices. Polchinski 1106.6346 replies that they don't describe a unitary Lorentzian theory."
+searched = "29 December 2026. J-JITTER.md's search, which wasn't aimed at this. A dedicated search starts with the round."
+notes = "explorations/one-speed/README.md"
+outcome = "Yes, for light particles and under three conditions beyond equal steps. Kulkarni published the argument on 21 December 2026. We add a counterexample without the conditions and a limit on how fast waves can go on such a lattice (R686)."
+verdict = "Known in its main claim, and not a breakthrough. What's open is locality with interactions (D272) and the sign for light (D271)."
+
+[[direction]]
+id = "D271"
+title = "Must a grainy universe with equal steps slow high-energy light down?"
+status = "idea"
+question = "On a gauge lattice with equal steps in space and imaginary time and a positive one-step operator, is high-energy light always slower than the shared top speed?"
+why = "The limits on faster and slower light differ a lot in strength, so a fixed sign would tell astronomers which ones apply to this kind of lattice. A counterexample would warn that they must quote both."
+first = "Take the general positive action linking neighbouring time slices, not only the four-number family, and test the polarisation at momentum (pi, pi, 0) that forced the sign there."
+kill = "A positive equal-step gauge action whose leading correction speeds light up."
+from = ["D269","R685","R687"]
+spark = "Positivity failed to fix the sign for scalars. But every positive gauge action we could build still slowed light, so gauge symmetry seems to demand more."
+closest = "Beane, Davoudi and Savage 1210.1847 have the sign for the standard action. We found no general statement."
+searched = "29 December 2026. G-SIGN.md and G-REFEREE.md. Positive improved gauge actions, as in hep-lat/9610015, need checking first."
+notes = "explorations/one-speed/G-SIGN.md"
+
+[[direction]]
+id = "D272"
+title = "Is the Hamiltonian of an equal-step lattice short-ranged once particles interact?"
+status = "idea"
+question = "For an interacting lattice theory with a positive one-step operator that stays clear of zero, do the terms in its logarithm fall exponentially with distance, right up to the continuum?"
+why = "Quantum simulations tune the speed of light by hand. A short-ranged Hamiltonian with equal steps built in would remove that step, and would settle whether the known protection of one top speed works in an ordinary local quantum system."
+first = "In one space dimension, remove the single logarithm that spoils the flow argument in C-BUILD.md, using the light-cone bounds for spin chains."
+kill = "An interacting model whose one-step operator stays clear of zero but whose Hamiltonian has terms with slowly falling tails, or a published proof."
+from = ["D269","R684"]
+spark = "Small interacting chains lose a factor of about six per site, as cleanly as free ones, yet the proof fails by one logarithm."
+closest = "1709.07691, conjecture 26, poses a nearby statement as a conjecture."
+searched = "29 December 2026. Q-SEARCH.md, C-BUILD.md and D-BLIND.md. No theorem found."
+notes = "explorations/one-speed/C-BUILD.md"

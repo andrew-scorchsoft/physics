@@ -4,7 +4,33 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 
 | Folder | What it's about | Status |
 | --- | --- | --- |
+| [one-speed](one-speed) | Does gravity force everything to share one top speed? | D268, D269, with D29 and D264. No, gravity is too weak. A grid with equal steps in space and imaginary time can do it, which is [KNOWN](one-speed/README.md). One small limit on wave speeds is ours |
+| [one-stuff](one-stuff) | Can matter and the field that slows clocks come from one stuff? | D260, D263. [No mechanism found](one-stuff/README.md). Two small results: a [floor on gravitational waves](one-stuff/WAVE-DRAG.md) set by frame dragging, and [no exact relativity](one-stuff/FINITE-STATES.md) with finitely many states per site |
 | [same-mass-clocks](same-mass-clocks) | Can matter's inner motion make the field that slows clocks around it? | D259. No. At fixed energy the inner frequencies drop out, and a medium that settles around matter [drags frames backwards](same-mass-clocks/README.md) |
+| [bound-energy](bound-energy) | Whether ordinary matter can make a lasting dark halo | D249. No source we tested does it. [G43](../explorations/bound-energy) |
+| [clock-mode-transfer](clock-mode-transfer) | Whether a clock could share its oscillation with gravity | D245. Hidden modes can't hide a slowing shared by every clock |
+| [common-modes](common-modes) | Whether one interaction can slow clocks, attract matter and leave a halo | D246, D247. The readings can be told apart only with an energy budget |
+| [oscillating-phase](oscillating-phase) | Whether vibration can account for gravity slowing time | D257. No, and the simple model doesn't bend light |
+| [preferred-frame-glow](preferred-frame-glow) | Whether empty space shines in a published classical gravity with a preferred frame | D243. Yes, without limit at lowest order |
+| [unerasable-energy](unerasable-energy) | Whether a record of energy nobody can erase forces gravity | D237. No. It led to D241 and D242 |
+| [entangling-without-parts](entangling-without-parts) | Whether entangling through gravity proves less if matter and field aren't separate | D241. Parked. Harmless for experiments |
+| [exact-agreement](exact-agreement) | Whether exact agreement on a network stops signals | D242, D244. Yes for strictly local, smooth rules. Fast-falling tails are a way out |
+| [finite-modular-dilation](finite-modular-dilation) | How well a finite quantum device can imitate a relativistic boost | D230. The states needed grow exponentially with the boost |
+| [finite-gravitating-clocks](finite-gravitating-clocks) | How well a clock can read a signal and still keep its neighbours on time | Done for a finite model. D234 is open |
+| [histories-select-geometry](histories-select-geometry) | What a shared history says about the shape of spacetime | D210, D213, D215. Bounds on curvature don't limit it enough |
+| [records-select-locality](records-select-locality) | Whether long-lived records tell us which systems are neighbours | D211. Not in general |
+| [records-and-access](records-and-access) | Whether keeping records can enforce locality | D235, D236. Partly, in specified models |
+| [records-complexity-spacetime-synthesis](records-complexity-spacetime-synthesis) | What reliable records say about spacetime | D223. A conditional test. It doesn't force spacetime |
+| [requirements-for-complexity](requirements-for-complexity) | Which laws sustained learning needs | D212, D216. Limits in specified models |
+| [joint-witness-cones](joint-witness-cones) | How many independent witnesses a network can guarantee | D229. Partial. Led to F13 |
+| [joint-network-limit](joint-network-limit) | Whether one finite network can make records, select locality and keep an interval | D231, D232. Partial |
+| [physical-observer](physical-observer) | Whether the cost of observing can enforce a causal interval | D238, D254. Solved for a restricted model |
+| [shared-past](shared-past) | Whether a shared, checkable past forces agreement about causes | No, if observers can read their own records. D261 follows it up |
+| [causal-classicality](causal-classicality) | Whether a record can survive a later test of interference | D220. Yes in a finite model |
+| [record-access-and-interference](record-access-and-interference) | Whether an unobserved history waits to become definite | D218, D219. Bringing records back together can restore interference |
+| [diamond-observers](diamond-observers) | How soon an observer can detect interference | D178. Solved in the models. Led to D184 and D185 |
+| [observer-limits](observer-limits) | How much sooner a detector can see interference | D184. Both first guesses failed. D191 to D193 are next |
+| [kaneko-tube](kaneko-tube) | Why a falling signed field on random points can recover | D252. Partial answer |
 | [finite-ads](finite-ads) | What finite boundary measurements can tell us about stress, geometry and extra dimensions | [Two working papers and the limits of the comparison](finite-ads/README.md) |
 | [typical-smearing](typical-smearing) | Whether a few rare samples account for the growing error | Done. The result is in [G21](../papers/gravity/gravity-21) |
 | [smearing-limit](smearing-limit) | When a single random spacetime recovers an ordinary wave | Working proofs. [Probability extension](typical-smearing) |

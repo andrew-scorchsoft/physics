@@ -175,7 +175,6 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D23 · How much of the entanglement can a fair Bell test turn into evidence?](DIRECTIONS.md#d23) 🌱 Ours | Not linked to one yet |
 | [D26 · Can 'nothing beats light' limit new gravity without a hand-picked setting?](DIRECTIONS.md#d26) 🌱 Ours | Not linked to one yet |
 | [D27 · With less supersymmetry, do six-particle rules still leave only string theory?](DIRECTIONS.md#d27) 🌱 Ours | [Q0148 · Can string scattering formulas be altered without breaking multi-particle consistency?](explorations/open-problems/areas/amplitudes.md#q0148) |
-| [D29 · Can a hidden state of rest hide by jittering at the network's own spacing?](DIRECTIONS.md#d29) 🌱 Ours | [Q0027 · Do lattice models of quantum spacetime recover Einstein's full symmetry?](explorations/open-problems/areas/quantum-gravity.md#q0027) |
 | [D30 · Is there a simple push-and-watch test that no clockwork machine can pass?](DIRECTIONS.md#d30) 🌱 Ours | Not linked to one yet |
 | [D31 · Does noise break up a bound state on a typical random spacetime?](DIRECTIONS.md#d31) 🌱 Ours | Not linked to one yet |
 | [D33 · Put a time budget on shear measurements](DIRECTIONS.md#d33) 🌱 Ours | Not linked to one yet |
@@ -247,9 +246,11 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D255 · Can a finite release excite a resolved, extended bound line before it dephases?](DIRECTIONS.md#d255) 🌱 Ours | Not linked to one yet |
 | [D256 · How late must Kaneko’s signed tube recover at a fixed noise level?](DIRECTIONS.md#d256) 🌱 Ours | Not linked to one yet |
 | [D258 · Can a clock network distinguish a spherical pulse from motion of its supports?](DIRECTIONS.md#d258) 🌱 Ours | Not linked to one yet |
-| [D260 · Do lattice models with emergent gravitons drag frames Einstein's way?](DIRECTIONS.md#d260) 🌱 Ours | Not linked to one yet |
 | [D267 · Does a charged black hole look like uniform acceleration to the waves that mix light and gravity?](DIRECTIONS.md#d267) 🌱 Ours | Not linked to one yet |
 | [D270 · What does it cost in energy to time an event between the ticks of a public clock and leave no trace of when?](DIRECTIONS.md#d270) 🌱 Ours | Not linked to one yet |
+| [D265 · Can satellite maps of Earth's gravity limit dark energy that hides everywhere else?](DIRECTIONS.md#d265) 🌱 Ours | Not linked to one yet |
+| [D271 · Must a grainy universe with equal steps slow high-energy light down?](DIRECTIONS.md#d271) 🌱 Ours | Not linked to one yet |
+| [D272 · Is the Hamiltonian of an equal-step lattice short-ranged once particles interact?](DIRECTIONS.md#d272) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

@@ -220,6 +220,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N277](#n277) | How strongly can a clock constrain energy that stays in bound vibrations? | ✅ Proved | 🔎 Full search | In [G43](PAPERS.md#g43) |
 | [N278](#n278) | An early signed fall, delayed return and conditional recovery in the same clamped experiment | 🔗 Conditional | 🔎 Full search | In [G44](PAPERS.md#g44) |
 | [N279](#n279) | Two growing modes in the rounded volume control | ✅ Proved | 🔎 Full search | In [G44](PAPERS.md#g44) |
+| [N287](#n287) | A lattice with finitely many states per site can't have exact boosts or exact momentum charges for gravity, however its matter interacts. | ✅ Proved | 🔍 Light search | Maybe a paper |
 | [N291](#n291) | Does being able to date an event also expose what influenced it? | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N292](#n292) | When can a split charge not tell a black hole from a rocket? | ✅ Proved | 🔎 Full search | Worth a paper |
 
@@ -307,9 +308,13 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N283](#n283) | How could a settling medium still drag a small gyroscope Einstein's way? | 🔢 Numerical | 🔍 Light search | Too small for a paper |
 | [N284](#n284) | How much can two observers learn about a hidden influence if their records are locked? | ✅ Proved | 🔎 Full search | Too small for a paper |
 | [N285](#n285) | Can phone calls alone expose a hidden influence and leave the records readable? | ✅ Proved | 🔎 Full search | Too small for a paper |
+| [N286](#n286) | If space is dragged by moving matter, gravitational waves must be at least as strong, each measured against Einstein's theory, in any causal theory of a broad class. | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N288](#n288) | If gravity is a medium that merely settles around mass, the speed of the waves carrying its pull sets a least amount of extra radiation, and for simple couplings a least preferred-frame effect. | ✅ Proved | 🔍 Light search | Too small for a paper |
+| [N289](#n289) | A self-adjusting-vacuum model of dark energy with no free shape is excluded by DESI and the CMB. | 🔢 Numerical | 🔍 Light search | Too small for a paper |
 | [N290](#n290) | How badly must phone calls alone disturb two records? | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N293](#n293) | What does a small shared phase reference cost a readable record? | ✅ Proved | 🔎 Full search | Too small for a paper |
 | [N294](#n294) | Can records that agree with each other, but not with the true time, still expose a hidden influence? | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N295](#n295) | A proper quantum lattice can speed waves up only so far, and one lattice reaches the limit exactly. | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Papers worth writing next
 
@@ -930,7 +935,7 @@ The strongest case comes first. None of these is ready yet.
 - **Closest earlier work:** Collins et al. (arXiv:gr-qc/0403053) worked out the leak from a hidden frame. Corichi and Sudarsky (arXiv:gr-qc/0503078) suggested that superposing moving states could avoid the limits.
 - **What we add:** The exact factor by which averaging multiplies the leak, which is never below one. It holds at the simplest loop level, for regions much bigger than the cut-off and much smaller than the particle's wavelength. The most natural case, frames that vary at the network's own spacing, isn't covered.
 - **What we searched:** 26 December 2026: web and arXiv searches by the author, an agent searching for earlier work, and the referee. Our notes say the factor is simple and may be known.
-- **Weak point:** It holds to first order, for regions much bigger than the cut-off and much smaller than the particle's wavelength. Frames that vary at the cut-off scale aren't covered. The maths is just a boosted tensor.
+- **Weak point:** It holds to first order, for regions much bigger than the cut-off and much smaller than the particle's wavelength. Frames that vary at the cut-off scale aren't covered. The maths is just a boosted tensor. Each region runs on its own clock. If all share one clock and only the cut-off tilts, averaging lowers the split instead, though never to zero (D29, no referee).
 - **Paper:** The maths is one boosted tensor, and the natural case is still open.
 - **The full record:** [R98](RESULTS.md#r98)
 
@@ -4085,6 +4090,60 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R646](RESULTS.md#r646)
 - **Working notes:** [explorations/shared-past/MESSAGES.md](explorations/shared-past/MESSAGES.md)
 
+<a id="n286"></a>
+### N286 · If space is dragged by moving matter, gravitational waves must be at least as strong, each measured against Einstein's theory, in any causal theory of a broad class.
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** People who build or test alternatives to general relativity. A theory with ordinary frame dragging and weaker tensor waves must break a named assumption.
+- **Closest earlier work:** Saito, Yao and Kobayashi, 2402.10459, whose equations combine to the equality case. Creminelli and others, 2405.09614, use the method for light in media.
+- **What we add:** The inequality for any light bending, its proof from causality and positive energy, and the list of ways out. We found no earlier example.
+- **What we searched:** 29 December 2026. W-SEARCH.md and L-REFEREE.md: arXiv, INSPIRE, Zenodo and the web, with the closest papers opened. Will 1977 was read as an abstract only.
+- **Weak point:** Fails for bigravity in a window of ranges, for instantaneous vector responses, and in its simple form for neutron stars with charges of their own. In common scalar-tensor theories it is an equality, implicit in Saito, Yao and Kobayashi 2024.
+- **Paper:** A short note at most. Existing limits on γ and α₁ already say more in practice.
+- **The full record:** [R654](RESULTS.md#r654)
+- **Working notes:** [explorations/one-stuff/WAVE-DRAG.md](explorations/one-stuff/WAVE-DRAG.md)
+
+<a id="n287"></a>
+### N287 · A lattice with finitely many states per site can't have exact boosts or exact momentum charges for gravity, however its matter interacts.
+
+✅ Proved · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** People building relativity or gravity from qubits and spin lattices, who can stop looking for exact rules with finite sites.
+- **Closest earlier work:** Wightman's inequality, in Lledó and Martínez 1809.05151, already gives the broad conclusion for regions of fixed flat spacetime. Ranard, Walter and Witteveen, 2012.00741, Corollary 6.1, treat local momentum densities that generate the lattice shift. Shao and Sopenko, 2611.05329, show that infinitely many states per site escape.
+- **What we add:** A two-line argument from averaging over all states, covering interacting matter in any dimension, and what it means for gravity's rules. We found no earlier example.
+- **What we searched:** 29 December 2026. T-BLIND.md, A3-REFEREE.md and N-REFEREE.md: about 80 arXiv, web and Zenodo queries. Several papers were read in part, and citations weren't followed.
+- **Paper:** A short theorem note. It first needs the citation lists read, Thacker 1986 and Verstraete-Cirac opened, and a fresh referee for the gravity step.
+- **The full record:** [R655](RESULTS.md#r655), [R656](RESULTS.md#r656)
+- **Working notes:** [explorations/one-stuff/FINITE-STATES.md](explorations/one-stuff/FINITE-STATES.md)
+
+<a id="n288"></a>
+### N288 · If gravity is a medium that merely settles around mass, the speed of the waves carrying its pull sets a least amount of extra radiation, and for simple couplings a least preferred-frame effect.
+
+✅ Proved · 🔍 Light search · Too small for a paper
+
+- **Who could use it:** People building gravity from condensed-matter models without an exact mass constraint.
+- **Closest earlier work:** Baryshev, gr-qc/9911081, has a formula of the same shape for one theory. Blas and Sanctuary, 1105.5149, limit wave speeds in Hořava gravity.
+- **What we add:** The two inequalities, from stability alone. We found no earlier example.
+- **What we searched:** 29 December 2026. R-FLOOR.md, R-REFEREE.md and W-SEARCH.md. Will 1977, Deser and Laurent weren't opened.
+- **Paper:** The pulsar limits lean on extra assumptions, and tuned media avoid both.
+- **The full record:** [R658](RESULTS.md#r658), [R659](RESULTS.md#r659)
+- **Working notes:** [explorations/one-stuff/R-FLOOR.md](explorations/one-stuff/R-FLOOR.md)
+
+<a id="n289"></a>
+### N289 · A self-adjusting-vacuum model of dark energy with no free shape is excluded by DESI and the CMB.
+
+🔢 Numerical · 🔍 Light search · Too small for a paper
+
+- **Who could use it:** The few people using that q-theory model.
+- **Closest earlier work:** Alavirad's 2014 thesis fits the model to earlier data without comparing it with ΛCDM.
+- **What we add:** The DESI DR2 test. We found no earlier example.
+- **What we searched:** 29 December 2026. D-REFEREE.md: the model's citing papers and a search of DESI fits to modified gravity.
+- **Weak point:** The paper's own extension, at ζ = 1, is worse by 55. The large gap leans on the CMB prior.
+- **Paper:** One narrow model.
+- **The full record:** [R664](RESULTS.md#r664)
+- **Working notes:** [explorations/one-stuff/D-VACUUM.md](explorations/one-stuff/D-VACUUM.md)
+
 <a id="n290"></a>
 ### N290 · How badly must phone calls alone disturb two records?
 
@@ -4151,6 +4210,20 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Belongs with N291 in one paper on dated records.
 - **The full record:** [R674](RESULTS.md#r674), [R675](RESULTS.md#r675)
 - **Working notes:** [explorations/shared-past/round3/CLOCK.md](explorations/shared-past/round3/CLOCK.md)
+
+<a id="n295"></a>
+### N295 · A proper quantum lattice can speed waves up only so far, and one lattice reaches the limit exactly.
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** People designing improved lattice actions. An energy above the curve shows at once that the action has lost positivity.
+- **Closest earlier work:** Heller and others 2212.07434 and Creminelli and others 2611.17407 bound real dispersion laws from a light cone. Caracciolo and others hep-lat/9610015 have positive improved actions but no bound.
+- **What we add:** The bound, the action that reaches it, and the weaker version when only one kind of reflection is positive. We found no earlier example.
+- **What we searched:** 29 December 2026. G-SIGN.md and G-REFEREE.md: arXiv, INSPIRE both ways, Zenodo and the web. Luscher and Weisz 1984 was read as an abstract only.
+- **Weak point:** Free fields. The versions with interactions have had less checking. A positive action with no leading error was already known (Caracciolo and others 1996).
+- **Paper:** A four-page note at most. It first needs Luscher and Weisz read in full and a fresh referee for the interacting version.
+- **The full record:** [R686](RESULTS.md#r686)
+- **Working notes:** [explorations/one-speed/README.md](explorations/one-speed/README.md)
 
 ## What we left out, and why
 
@@ -4255,5 +4328,13 @@ Every result that still stands is either above or here.
 | [R649](RESULTS.md#r649) | The functional is Regula and others'. The evaluations are elementary. |
 | [R650](RESULTS.md#r650) | Elementary bounds and a hidden recorder. Useful as a limit on what we may claim. |
 | [R651](RESULTS.md#r651) | A limit on the lemma with no separate referee. Its main use is as a warning. |
+| [R661](RESULTS.md#r661) | The core lemma is Kirzhnits's and the ground-state case is Suassuna's. Our repaired wording has no fresh referee. |
+| [R662](RESULTS.md#r662) | One evaluation with no referee. Useful as a warning about that model's vacuum. |
+| [R663](RESULTS.md#r663) | Largely implied by earlier work, and it doesn't cover the authors' final model. |
 | [R676](RESULTS.md#r676) | Mostly known from Casher and Reznik. Useful for saying when a clock counts as an observer. |
 | [R677](RESULTS.md#r677) | Known complementarity with a number that belongs to one way of reading a clock. A paper from November 2026 has a close version. |
+| [R680](RESULTS.md#r680) | A model calculation with no referee, for a route that fails anyway. |
+| [R681](RESULTS.md#r681) | Elementary, and experts would probably call it obvious. |
+| [R683](RESULTS.md#r683) | Known. Kulkarni published the argument on 21 December 2026, and lattice theorists have had the parts since 1977 to 1984. |
+| [R684](RESULTS.md#r684) | A short calculation with no referee. The useful case, with interactions near the continuum, is still open. |
+| [R687](RESULTS.md#r687) | A count with no referee, and close to standard lattice knowledge. It feeds the question in D271. |

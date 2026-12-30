@@ -22,7 +22,7 @@ The reason behind the first two results isn't ours. [Bombelli, Henson and Sorkin
 
 - **Gorard's fix fails for link directions.** He argues that zooming out until events have very many links restores Lorentz symmetry. At every finite stage the mismatch is just as big.
 - **It could still work for distances.** The hand-built network shows that nothing forbids it.
-- **A hidden frame should leak.** [Collins and others](https://arxiv.org/abs/gr-qc/0403053) expect it to split particles' top speeds by 0.1% to 10%. Electrons and light agree at least 10^15 times better than that. So any such model needs a reason why the leak doesn't happen.
+- **A hidden frame should leak.** [Collins and others](https://arxiv.org/abs/gr-qc/0403053) expect it to split particles' top speeds by 0.1% to 10%. Electrons and light agree at least 10^15 times better than that. So any such model needs a reason why the leak doesn't happen. One published reason works for [grids with equal steps in space and imaginary time](../one-speed/EQUAL-STEPS.md).
 - **The ruliad doesn't settle it.** "All rules at once" has every symmetry, including ones our universe lacks.
 
 ## What next

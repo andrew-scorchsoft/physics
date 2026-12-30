@@ -838,7 +838,7 @@ status = "proved"
 checked = "again"
 claim = "At one loop, averaging a preferred-frame cut-off over regions with different frames multiplies the split in particles' top speeds by 1 + (4/3) times the average of sinh squared of the frames' rapidity. That's never below 1, so averaging can't hide the frame."
 why = "The leak is a traceless tensor, and boosting it can only make its time part bigger. A referee rebuilt it, and a separate simulation agrees."
-weak = "It holds to first order, for regions much bigger than the cut-off and much smaller than the particle's wavelength. Frames that vary at the cut-off scale aren't covered. The maths is just a boosted tensor."
+weak = "It holds to first order, for regions much bigger than the cut-off and much smaller than the particle's wavelength. Frames that vary at the cut-off scale aren't covered. The maths is just a boosted tensor. Each region runs on its own clock. If all share one clock and only the cut-off tilts, averaging lowers the split instead, though never to zero (D29, no referee)."
 
 [[result]]
 id = "R99"
@@ -5780,6 +5780,106 @@ claim = "Observers who can read independent, lasting and checkable records of an
 why = "Every incomplete group sees nothing and agrees, while the signal and all rows together carry the full influence. Messages find it at a record cost that vanishes as the number of alternatives grows."
 
 [[result]]
+id = "R654"
+exploration = "explorations/one-stuff/WAVE-DRAG.md"
+status = "proved"
+checked = "again"
+claim = "If gravity is a causal, linear response that is the same in all directions, treats all matter alike, has no built-in scale and carries positive-energy waves, then a slow binary's tensor-wave power is at least μ/c_T³ of Einstein's for the same motion. Here μ is the frame-dragging strength and c_T the tensor waves' speed."
+why = "At zero wave number a uniform stress picks out no direction, so one number fixes both the tensor and the sideways response. Momentum conservation turns the sideways one into dragging, and real spin-1 waves can only weaken it. A fresh referee rederived it and tested it on Einstein-aether theory and others."
+weak = "Fails for bigravity in a window of ranges, for instantaneous vector responses, and in its simple form for neutron stars with charges of their own. In common scalar-tensor theories it is an equality, implicit in Saito, Yao and Kobayashi 2024."
+
+[[result]]
+id = "R655"
+exploration = "explorations/one-stuff/FINITE-STATES.md"
+status = "proved"
+checked = "blind"
+claim = "With finitely many states per site and short-range interactions, a regular lattice can't have energy, momentum and boosts, built as sums and first moments of local densities, that obey the Poincaré algebra exactly."
+why = "Averaged over all states, the boosted momentum overlaps energy with the wrong sign: minus two times the size of the momentum squared, where the algebra needs plus the size of the energy squared."
+weak = "Continuous time and regular lattices. Infinitely many states per site escape (Shao and Sopenko 2026). It doesn't rule out relativity that emerges at low energy. For regions of fixed flat spacetime the broad conclusion was already known in substance (Wightman's inequality, 1809.05151)."
+
+[[result]]
+id = "R656"
+exploration = "explorations/one-stuff/A3-REFEREE.md"
+status = "proved"
+checked = "again"
+claim = "On a regular lattice with finitely many states per site and finite-range rules, matter's momentum can't be the charge of an exact Gauss law that has the continuum's brackets."
+why = "A steady field pays out momentum without end, but a lattice particle returns to where it started after each cycle. The same average over all states covers interacting matter."
+weak = "For interacting matter, the step from the gravity rules to the momentum bracket has no fresh referee. General field-dependent brackets aren't covered. Rules that close only at long wavelength aren't excluded."
+
+[[result]]
+id = "R657"
+exploration = "explorations/one-stuff/R-FLOOR.md"
+status = "false"
+claim = "Any stable medium that passes the static tests of gravity must over-radiate by a fixed minimum amount."
+why = "An explicit tuned medium with faster-than-light waves brings the excess as low as you like."
+
+[[result]]
+id = "R658"
+exploration = "explorations/one-stuff/R-FLOOR.md"
+status = "proved"
+checked = "again"
+claim = "In a stable, scale-free linear medium where mass and stress are ordinary settled sources, with light bending right, active mass equal to total energy and Einstein-strength tensor waves, a binary radiates at least 1 + K(e)/u of Einstein's power. Here u is the mean speed of the waves carrying the pull, in units of c."
+why = "A stable medium's static answers form a positive matrix, so light bending forces stress to attract stress. The same couplings set the radiation."
+weak = "K is minimised numerically: 5.2e-4 for the Double Pulsar and 1.3e-2 for Hulse-Taylor. The Double Pulsar limit u > 4 assumes its orbit obeys Einstein's equations to 5e-5. Baryshev 1999 has a formula of the same shape."
+
+[[result]]
+id = "R659"
+exploration = "explorations/one-stuff/S-BLIND.md"
+status = "proved"
+checked = "blind"
+claim = "If mass is a settled source of scalar waves with speeds u, stress couples only through its trace, and momentum is the charge of one symmetric positive field, then the preferred-frame number α₂ is at least the average of c²/u², weighted by each wave's share of the static force."
+why = "A settled field has inertia, so a moving mass drags it along and shows the medium's rest frame."
+weak = "A narrow class whose assumptions clash at long range. Longitudinal stress, a non-symmetric momentum field or an extra vector avoids it with one tuning. The pulsar limit u > 25,000 applies a weak-field formula to neutron stars."
+
+[[result]]
+id = "R660"
+exploration = "explorations/one-stuff/L-BLIND.md"
+status = "false"
+claim = "A medium with only a momentum law and no wave faster than light gives off too many gravitational waves, and pulsars rule it out."
+why = "Remove the energy law from Einstein's action and the missing law survives as a starting condition. The waves are then exactly Einstein's."
+
+[[result]]
+id = "R661"
+exploration = "explorations/one-stuff/P-REFEREE.md"
+status = "proved"
+checked = "author"
+claim = "If no on-and-off cycle of any source can take work out of a medium, as judged in the body's own frame, then the medium drags frames the wrong way, unless it has an instantaneous part at least as strong as Einstein's."
+why = "Switching a source on, holding it and switching it off costs exactly the source times the change in the field. That holds for non-linear media too."
+weak = "Written by the referee who broke our first version, and not refereed since. The core lemma is Kirzhnits's (1987), and Suassuna has the ground-state case."
+
+[[result]]
+id = "R662"
+exploration = "explorations/one-stuff/A-PRIOR.md"
+status = "numerical"
+claim = "In the lattice Hamiltonian of Gu and Wen's 2009 N-type model, a uniform trace state meets both constraints and lies about 0.098 n_G J per site below the vacuum the linear waves are expanded around."
+why = "Direct evaluation at the point π/6, where the trace weight becomes zero."
+weak = "No referee. Classical, large n_G. Gu and Wen themselves call the linear waves unreliable."
+
+[[result]]
+id = "R663"
+exploration = "explorations/one-stuff/D-VACUUM.md"
+status = "proved"
+checked = "again"
+claim = "In the Emelyanov-Klinkhamer class of growing vector fields that cancel any cosmological constant, keeping the late shift in Newton's constant bounded makes a short-wavelength vector wave a ghost."
+why = "The kinetic signs and the shift in Newton's constant come from the same coefficients."
+weak = "Largely implied by earlier work, including the authors' own warning about the one-vector version. It doesn't cover their final model."
+
+[[result]]
+id = "R664"
+exploration = "explorations/one-stuff/D-VACUUM.md"
+status = "numerical"
+claim = "The q-theory dark-energy model with a square-root-of-curvature term fits DESI DR2 with a CMB prior worse than ΛCDM by a chi-squared of about 380 in its simplest form."
+why = "Two separate codes give 378 and 380. With DESI's distances alone the gap is about 15.5."
+weak = "The paper's own extension, at ζ = 1, is worse by 55. The large gap leans on the CMB prior."
+
+[[result]]
+id = "R665"
+exploration = "explorations/one-stuff/F-BEAT.md"
+status = "false"
+claim = "If one species has a slightly different top speed, Einstein's local energy rule makes time stop wherever it flows."
+why = "The rule stops the flow instead: wherever time runs, a single real scalar with another speed is static or uniform. Similar results were already published."
+
+[[result]]
 id = "R666"
 exploration = "explorations/shared-past/round2/LOWER.md"
 status = "proved"
@@ -5900,3 +6000,76 @@ exploration = "explorations/shared-past/round3/CLOCK-OBSERVER.md"
 status = "false"
 claim = "A classical clock, whose reading is already copied into its surroundings, must by itself settle when an event timed with it happened."
 why = "On the clock's ticks the copies show the hand and nothing about the event. A trace of the event itself has to escape."
+
+[[result]]
+id = "R679"
+exploration = "explorations/one-speed/K-KILL.md"
+status = "false"
+claim = "If gravity's waves have only two polarisations, every kind of matter must share one top speed."
+why = "A theory published in 2020 has two graviton polarisations and two matter speeds. It has a built-in slicing of time and a field that acts instantly. Ban instant action and the claim is true, which was published in 2017."
+
+[[result]]
+id = "R680"
+exploration = "explorations/one-speed/J-JITTER.md"
+status = "proved"
+checked = "author"
+claim = "In a one-loop model of a scalar and a fermion, a cut-off that only falls and whose rest frame is random in space leaves at least half of the scalar's speed shift, for jitter much finer or much coarser than the cut-off."
+why = "Every term in the averaged sum is positive once the cut-off only falls, and the first is half the original."
+weak = "One loop, one model, no referee. In between those limits it's numerical. The half refers to a Gaussian cut-off."
+
+[[result]]
+id = "R681"
+exploration = "explorations/one-speed/T-CEILING.md"
+status = "proved"
+checked = "author"
+claim = "On a lattice with q states per site, matter whose sound never outruns light can't be a relativistic fluid above a temperature of 2W/ln q. W is the average energy per site over all states, measured from the ground state."
+why = "Averaging over all states gives a least pressure, and a fluid's entropy can't pass ln q per site."
+weak = "Three lines, elementary and no referee. It assumes no conserved charge that is kept in balance, and sound no faster than light at every temperature. For simple hopping matter it's about nine times looser than where relativity really fails."
+
+[[result]]
+id = "R682"
+exploration = "explorations/one-speed/F-BREAK.md"
+status = "false"
+claim = "Equal steps in space and imaginary time, with a positive one-step operator, are enough to give every kind of particle one top speed."
+why = "With two Ising spins per site, a quarter-turn can swap the species. At one coupling their speeds are 0.525 and 1.904."
+
+[[result]]
+id = "R683"
+exploration = "explorations/one-speed/D-BLIND.md"
+status = "conditional"
+claim = "A lattice with equal steps in space and imaginary time and a positive one-step operator is an ordinary quantum system. If the quarter-turn acts on each species separately and isn't broken, and the long-distance theory is rotation-symmetric, light particles share one top speed with nothing tuned."
+why = "The symmetry leaves one kinetic term per species, and the logarithm of the one-step operator is a proper Hamiltonian. A blind solver found the same construction."
+weak = "Known: Kulkarni, December 2026, and lattice work since 1977. A small generic change to the Hamiltonian brings the split back. Gravity isn't included."
+
+[[result]]
+id = "R684"
+exploration = "explorations/one-speed/C-BUILD.md"
+status = "proved"
+checked = "author"
+claim = "For a free scalar or Wilson fermion on an equal-step lattice, the Hamiltonian from the one-step operator has couplings that fall exponentially with distance, even with no mass. With diagonal links that make the operator touch zero, they can fall only as 2/x."
+why = "The logarithm stays analytic while the one-step operator is clear of zero."
+weak = "No referee, though a blind solver found the scalar case too. With interactions it's proved only for weak links in space."
+
+[[result]]
+id = "R685"
+exploration = "explorations/one-speed/G-SIGN.md"
+status = "false"
+claim = "On an equal-step lattice with a positive one-step operator, high-energy particles can only be slower than the shared top speed."
+why = "A free action with diagonal links is positive and speeds waves up."
+
+[[result]]
+id = "R686"
+exploration = "explorations/one-speed/G-REFEREE.md"
+status = "proved"
+checked = "again"
+claim = "In a free finite-range lattice theory whose one-step operator is positive along time and along x, a wave with long-distance speed c obeys tanh(E/4) ≤ c tan(k/4), in units of the lattice step."
+why = "Positivity along both axes traps the level curve between two harmonic functions. One action reaches the bound exactly. A referee derived it separately and tested 204,184 random levels."
+weak = "Free fields. The versions with interactions have had less checking. A positive action with no leading error was already known (Caracciolo and others 1996)."
+
+[[result]]
+id = "R687"
+exploration = "explorations/one-speed/G-SIGN.md"
+status = "numerical"
+claim = "On an equal-step lattice one number fixes the leading change in light's speed in every direction. It is 3:2 between a lattice axis and a body diagonal, and doesn't split the polarisations."
+why = "A computer count of every gauge-invariant term the lattice symmetry allows finds one."
+weak = "No referee. For the standard action, published gamma-ray timing needs a step below about 8e-28 m."

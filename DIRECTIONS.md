@@ -59,7 +59,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | 21 | [D16 · What does a strongly driven charged star turn into when smooth solutions run out?](#d16) | Idea | As the edge field is slowly turned up past the last smooth solution, does a hidden black hole form, or does curvature keep growing in plain view? |
 | 21 | [D17 · Can matter on a discrete spacetime cope when the field that gives it mass changes?](#d17) | Done | If spacetime is a random web of points, is there a rule for how a field moves on it, using only the order of cause and effect, that stays stable when the particle's mass changes from place to place or over time? |
 | 21 | [D21 · How badly must non-quantum gravity break relativity to drag space around a planet?](#d21) | Done | A classical gravity that treats all observers alike and leaves pairs of matter states some coherence can't produce frame dragging. If it has a slightly preferred state of rest instead, how large must that preference be to give the frame dragging we see, and how much of it leaks into ordinary matter? |
-| 21 | [D29 · Can a hidden state of rest hide by jittering at the network's own spacing?](#d29) | Idea | Networks with finite links pick out a hidden state of rest. That should give different particles slightly different top speeds, far more than experiments allow. If the hidden frame changes at random from one link to the next, does the mismatch shrink, or does it stay? |
+| 21 | [D29 · Can a hidden state of rest hide by jittering at the network's own spacing?](#d29) | Done | Networks with finite links pick out a hidden state of rest. That should give different particles slightly different top speeds, far more than experiments allow. If the hidden frame changes at random from one link to the next, does the mismatch shrink, or does it stay? |
 | 20 | [D08 · Get direction from entanglement alone](#d08) | Idea | Can a quantum state supply the directional information that G01 needs, without assuming any geometry? |
 | 20 | [D09 · A laboratory test for the entangled fluid](#d09) | Idea | Could a cold-atom or optical experiment run the v12 energy test? |
 | 20 | [D14 · Can heavy electron-like particles hide a singularity when the edge field fades fast?](#d14) | Idea | In a box-like universe with a strong electric field at its edge, do particles with spin one half need a minimum total weight, as well as enough charge, when the edge field fades quickly with distance? This is the case where the published match with 'gravity is the weakest force' was found. |
@@ -222,12 +222,19 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D257 · Can field oscillations made by matter explain the phase counts of distant clocks?](#d257) | Done | At fixed exterior mass, can a time-dependent field yield universal additive redshift over several radii, with the same free fall and light transfer? |
 | Not yet | [D258 · Can a clock network distinguish a spherical pulse from motion of its supports?](#d258) | Idea | Do calibrated proper accelerations and finite two-way optical links at three radii identify the second-order count residual of G45 without assuming scalar calibration or exact station keeping? |
 | Not yet | [D259 · At fixed total energy, does a body's inner motion change the passage of time around it?](#d259) | Done | Can the dynamics that binds matter generate a persistent equilibrium field that sets the rate of other clocks, and does any prediction then depend on the internal frequencies once total rest energy, centre and shape are fixed? |
-| Not yet | [D260 · Do lattice models with emergent gravitons drag frames Einstein's way?](#d260) | Idea | In a local lattice model whose low-energy waves are gravitons, let the matter be the model's own excitations. Does a pair of spinning lumps show Einstein's frame dragging, a true 1/r pull and one speed of light, without any of these being put in? |
+| Not yet | [D260 · Do lattice models with emergent gravitons drag frames Einstein's way?](#d260) | Done | In a local lattice model whose low-energy waves are gravitons, let the matter be the model's own excitations. Does a pair of spinning lumps show Einstein's frame dragging, a true 1/r pull and one speed of light, without any of these being put in? |
 | Not yet | [D261 · Does lacking a common clock lock observers' records?](#d261) | Done | Two laboratories record the same event in time slots, each with its own unknown clock origin. Does their real recording medium produce near-uniform independent shifts of the labels, and what is the smallest shared time or phase reference that lets messages expose a hidden influence at gap G while each record keeps error at most δ? |
 | Not yet | [D262 · What does a perfect message-only test cost two readable records?](#d262) | Done | With two holders who can read their own labels and messages only, what is the smallest worst-case address error for a perfect test between two flat packets that differ by a balanced sign on M slots? |
+| Not yet | [D263 · Which routes from matter's own dynamics to gravity survive a first hard test?](#d263) | Done | Of the published and home-made ideas in which matter, its quantum state or the vacuum makes the field that sets the rate of time, which can give attraction, light bending and Einstein's frame dragging at once without putting them in by hand? |
+| Not yet | [D264 · How hot can matter get before relativity must fail on a lattice?](#d264) | Done | For a lattice with a given number of states per site and a given strength of interaction, what is the highest temperature at which matter can still behave as a relativistic fluid? |
+| Not yet | [D265 · Can satellite maps of Earth's gravity limit dark energy that hides everywhere else?](#d265) | Idea | In dark-energy theories whose extra force is screened in the Solar System, how tightly do Earth's gravity harmonics, measured at several heights, limit the couplings that leave a body's uneven shape unscreened? |
 | Not yet | [D266 · If the signal's own clock is uncertain too, does the lock on hidden influences come back?](#d266) | Done | Two record keepers can each date an event to within a known window, but the holder of the signal knows its own time slot only to within a window as well. Can local operations and messages still find a balanced hidden sign, and at what record error? |
 | Not yet | [D267 · Does a charged black hole look like uniform acceleration to the waves that mix light and gravity?](#d267) | Idea | Outside a charged, non-spinning hole, light and gravity mix. For the true mixed waves, is the slow noise along the sphere set by the pull of the horizon alone, as it is for each field on its own outside an uncharged hole? |
+| Not yet | [D268 · Does gravity force everything to share one top speed?](#d268) | Done | Couple two kinds of matter with slightly different top speeds to a field that enforces gravity's shared rule for energy and momentum, exactly or nearly. At long distances, must their speeds become equal, and how fast? |
+| Not yet | [D269 · Can space made of finite bits have one top speed without tuning?](#d269) | Done | Take a lattice model with finitely many states per site, equal steps in space and imaginary time, and a positive one-step operator. Is it an ordinary quantum system with short-range forces in which every kind of particle shares one top speed at long distances, with nothing tuned? |
 | Not yet | [D270 · What does it cost in energy to time an event between the ticks of a public clock and leave no trace of when?](#d270) | Idea | A clock's reading is copied into its surroundings at every tick. A record keeper times an event at an arbitrary moment to a given accuracy, with a clock of bounded energy and an interaction that doesn't depend on time. What is the least information about the moment that must reach the surroundings? |
+| Not yet | [D271 · Must a grainy universe with equal steps slow high-energy light down?](#d271) | Idea | On a gauge lattice with equal steps in space and imaginary time and a positive one-step operator, is high-energy light always slower than the shared top speed? |
+| Not yet | [D272 · Is the Hamiltonian of an equal-step lattice short-ranged once particles interact?](#d272) | Idea | For an interacting lattice theory with a positive one-step operator that stays clear of zero, do the terms in its logarithm fall exponentially with distance, right up to the continuum? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -707,13 +714,14 @@ A classical gravity that treats all observers alike and leaves pairs of matter s
 <a id="d29"></a>
 ### D29 · Can a hidden state of rest hide by jittering at the network's own spacing?
 
-**21 out of 35 · Idea**
+**21 out of 35 · Done**
 
 Networks with finite links pick out a hidden state of rest. That should give different particles slightly different top speeds, far more than experiments allow. If the hidden frame changes at random from one link to the next, does the mismatch shrink, or does it stay?
 
 - **Why it matters:** Many discrete models of spacetime hope that such effects average away. We showed that averaging over large regions makes it worse, but the most natural case, jitter at the smallest scale, isn't covered. A clear 'no' would tell model builders to stop relying on it. A 'yes' would reopen a whole class of models.
 - **First step:** Put two kinds of particle that interact on a lattice whose rest frame is random at each point, and compute the difference in their top speeds to first order. Compare with the uniform-frame value and vary only the jitter length.
 - **What would kill it:** At this scale the frame can't be told apart from an ordinary random medium with a known answer, or the result depends entirely on how the lattice is drawn.
+- **How it ended:** It stays. In a solvable one-loop model, frames that jitter at the network's own spacing cut the mismatch by less than a factor of two, where at least 10^13 is needed. The one-loop model has no referee.
 - **Grows from:** [R98](RESULTS.md#r98), [R99](RESULTS.md#r99)
 - **What we saw:** explorations/blurry-network/README.md, 'What next', item 1, and R98's weak point: the proof covers only regions much bigger than the cut-off. The README calls jitter at the network's own spacing 'the natural blurry network' and says it isn't settled.
 - **Closest published work:** arXiv gr-qc/0403053 (abstract only) finds that a hidden frame leaks at the per cent level unless the theory is finely tuned. arXiv 1106.1417 (abstract) argues that some discrete models may escape, and 1106.6346 (parts read) replies. None takes a frame that varies at random from point to point. Searched: 27 December 2026, a light search. The web and arXiv for random or fluctuating preferred frames, foam averaging and top-speed differences. No calculation of this case found.
@@ -3246,17 +3254,18 @@ Can the dynamics that binds matter generate a persistent equilibrium field that 
 <a id="d260"></a>
 ### D260 · Do lattice models with emergent gravitons drag frames Einstein's way?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 In a local lattice model whose low-energy waves are gravitons, let the matter be the model's own excitations. Does a pair of spinning lumps show Einstein's frame dragging, a true 1/r pull and one speed of light, without any of these being put in?
 
 - **Why it matters:** Frame dragging rules out an ordinary medium that merely settles around matter. The live route is matter that carries the charge of a momentum constraint. A yes would be a working example of gravity from ordinary quantum parts. A no would tell people building these models what is still missing.
 - **First step:** Take one published model with a momentum constraint and work out which of its excitations carry momentum charge. Compute the energy of two of them, moving the same way and opposite ways, before asking about universality.
 - **What would kill it:** The model's matter can't move or carries no momentum charge, the pull isn't 1/r, or someone has already computed the sign.
+- **How it ended:** The signs were already in print: like masses attract only in Gu and Wen's less reliable model, and momentum charges behave as Einstein says. We add that a moving body's real momentum can't be an exact charge on a lattice with finitely many states per site.
 - **Grows from:** [D259](DIRECTIONS.md#d259), [R637](RESULTS.md#r637)
 - **What we saw:** The sign of frame dragging comes from a constraint in Einstein's theory, and a hostile review confirmed that an ordinary settling medium gets it backwards.
 - **Closest published work:** Gu and Wen 0907.1203 have the helicity-2 waves. Pretko 1702.07613 couples immobile excitations to such a field and finds attraction, usually short-ranged. Neither abstract mentions frame dragging or a shared light cone. Searched: 29 December 2026. Seven short arXiv abstract searches, and what our prior-art files had already opened. Pretko was read as an abstract only. This is not a full search.
-- **Working notes:** [explorations/same-mass-clocks/README.md](explorations/same-mass-clocks/README.md)
+- **Working notes:** [explorations/one-stuff/README.md](explorations/one-stuff/README.md)
 
 <a id="d261"></a>
 ### D261 · Does lacking a common clock lock observers' records?
@@ -3290,6 +3299,53 @@ With two holders who can read their own labels and messages only, what is the sm
 - **Closest published work:** Lim, Hhan and Kwon, 2308.16032, and Das and others, 2610.10143, treat tests that must return the whole state. Searched: 29 December 2026. FINAL-SEARCH.md on local non-destructive discrimination and nonlocal parity tests. No answer found.
 - **Working notes:** [explorations/shared-past/MESSAGES.md](explorations/shared-past/MESSAGES.md)
 
+<a id="d263"></a>
+### D263 · Which routes from matter's own dynamics to gravity survive a first hard test?
+
+**Not scored yet · Done**
+
+Of the published and home-made ideas in which matter, its quantum state or the vacuum makes the field that sets the rate of time, which can give attraction, light bending and Einstein's frame dragging at once without putting them in by hand?
+
+- **Why it matters:** D259 closed the simplest route. People working on emergent gravity compare these ideas one at a time. The same tests applied to all of them would show which one deserves a long effort, or a shared reason why they fail.
+- **First step:** One agent per route. Search first, try the kill condition second, then do a single deciding calculation.
+- **What would kill it:** Each route has its own kill condition in the starting note. The round ends if none leaves a calculation that specialists would want.
+- **How it ended:** None of nine routes gives a mechanism. Each needs a geometry or an exact rule for energy and momentum put in by hand. Two small theorems came out: waves are at least as strong as frame dragging, and finitely many states per site rule out exact boosts.
+- **Grows from:** [D259](DIRECTIONS.md#d259), [D260](DIRECTIONS.md#d260)
+- **What we saw:** Andrew Ward, 29 December 2026 (paraphrase). Asked whether gravity could still be explained by a related idea once inner frequencies had dropped out, and asked for several routes to be tried in parallel.
+- **Closest published work:** Carlip 1207.2504 reviews the challenges for emergent gravity. D259 LIGHT has a shorter table for the ideas closest to vibration. Searched: 29 December 2026. Repository search only at the time of the claim. Each route begins with its own literature search.
+- **Working notes:** [explorations/one-stuff/README.md](explorations/one-stuff/README.md)
+
+<a id="d264"></a>
+### D264 · How hot can matter get before relativity must fail on a lattice?
+
+**Not scored yet · Done**
+
+For a lattice with a given number of states per site and a given strength of interaction, what is the highest temperature at which matter can still behave as a relativistic fluid?
+
+- **Why it matters:** Exact relativity is impossible with finitely many states per site, but the failure is unseen at low energy. A proved ceiling would tell people simulating field theories on qubits how many states they need, and give proposals for a finite-state universe something to be tested against.
+- **First step:** A relativistic fluid at rest has momentum fluctuations of temperature squared times entropy density. Bound both sides for a finite-range lattice model, starting with free fermions in one dimension.
+- **What would kill it:** The ceiling is just the temperature at which the lattice spacing is resolved, with no use for the number of states, or someone has already proved one.
+- **How it ended:** For the simplest matter the limit is just the lattice spacing. The number of states per site can lower it, by an elementary bound that is far from tight. Hot matter limits grain size nearly 10^11 times less well than cosmic rays do.
+- **Grows from:** [D260](DIRECTIONS.md#d260), [R655](RESULTS.md#r655)
+- **What we saw:** The blind proof showed that the algebra fails by at least the size of the energy itself once every state counts, though it can hold at low energy. Something must give in between.
+- **Closest published work:** Shao and Sopenko 2611.05329 need infinitely many states per site for exact symmetry. We found no temperature limit there. Searched: 29 December 2026. T-BLIND.md's search on lattice relativity. No separate search for a temperature ceiling yet, so start with one.
+- **Working notes:** [explorations/one-stuff/T-BLIND.md](explorations/one-stuff/T-BLIND.md)
+
+<a id="d265"></a>
+### D265 · Can satellite maps of Earth's gravity limit dark energy that hides everywhere else?
+
+**Not scored yet · Idea**
+
+In dark-energy theories whose extra force is screened in the Solar System, how tightly do Earth's gravity harmonics, measured at several heights, limit the couplings that leave a body's uneven shape unscreened?
+
+- **Why it matters:** These theories pass light bending and planetary tests by design. If Earth's bulge isn't screened, satellite data already in hand could test them, with no new mission.
+- **First step:** Take the published unscreened quadrupole and work out how Earth's J2 would seem to change between low orbit, LAGEOS height and the Moon.
+- **What would kill it:** The effect has the same dependence on height as an ordinary quadrupole, so it only rescales J2, or gravitational-wave limits on these couplings are already tighter.
+- **Grows from:** [D263](DIRECTIONS.md#d263), [R654](RESULTS.md#r654)
+- **What we saw:** We tried to use frame dragging to limit these theories, found it 35 times too weak, and noticed a 2026 paper saying their quadrupoles aren't screened.
+- **Closest published work:** 2607.09098 finds the unscreened quadrupole. We found no use of satellite gravity harmonics. Searched: 29 December 2026. X-SEARCH.md, a search on frame dragging in these theories. The harmonics question itself hasn't had a full search.
+- **Working notes:** [explorations/one-stuff/X-SEARCH.md](explorations/one-stuff/X-SEARCH.md)
+
 <a id="d266"></a>
 ### D266 · If the signal's own clock is uncertain too, does the lock on hidden influences come back?
 
@@ -3321,6 +3377,38 @@ Outside a charged, non-spinning hole, light and gravity mix. For the true mixed 
 - **Closest published work:** Danielson, Satishchandran and Wald, 2205.06279, and Gralla and Wei on horizon decoherence. Teukolsky's 1973 thesis has the uncharged sums. We found no treatment of the mixed modes. Searched: 29 December 2026. SEARCH-HORIZON.md and SEARCH-HORIZON2.md, on uncharged and spinning holes. The charged case needs its own search first.
 - **Working notes:** [explorations/shared-past/round2/WHY-HORIZON.md](explorations/shared-past/round2/WHY-HORIZON.md)
 
+<a id="d268"></a>
+### D268 · Does gravity force everything to share one top speed?
+
+**Not scored yet · Done**
+
+Couple two kinds of matter with slightly different top speeds to a field that enforces gravity's shared rule for energy and momentum, exactly or nearly. At long distances, must their speeds become equal, and how fast?
+
+- **Why it matters:** Theories that build space from finite pieces break relativity at the smallest scale, and quantum effects usually carry that break up to everyday energies. If gravity's own consistency removes it, such theories get their missing protection. If not, they need fine tuning.
+- **First step:** Search for both halves: whether massless gravitons can couple to matter with two speeds, and whether a phase with massless gravitons survives small breaks. Then find the simplest model in which the mismatch can be followed to long distances.
+- **What would kill it:** Both halves are already answered in print, or a simple consistent model has two matter speeds and only the two graviton modes.
+- **How it ended:** Not by itself. Gravity's rules force one speed only if nothing acts instantly, which was published in 2017. A 2020 theory has two matter speeds. Weak gravity doesn't pull speeds together.
+- **Grows from:** [D263](DIRECTIONS.md#d263), [D29](DIRECTIONS.md#d29), [R98](RESULTS.md#r98), [R655](RESULTS.md#r655)
+- **What we saw:** Andrew Ward, 29 December 2026 (paraphrase). Asked whether anything else in the repo lined up with the open question from D263. The blurry-network and finite-states results turned out to be two halves of it.
+- **Closest published work:** Collins and others, gr-qc/0403053, show how loops carry a preferred frame to low energies. Without gravity's rule, blurry-network's prior-work page found no theorem or model for matter with finite states. Searched: 29 December 2026. Repository search only at the time of the claim. The round begins with two literature searches.
+- **Working notes:** [explorations/one-speed/README.md](explorations/one-speed/README.md)
+
+<a id="d269"></a>
+### D269 · Can space made of finite bits have one top speed without tuning?
+
+**Not scored yet · Done**
+
+Take a lattice model with finitely many states per site, equal steps in space and imaginary time, and a positive one-step operator. Is it an ordinary quantum system with short-range forces in which every kind of particle shares one top speed at long distances, with nothing tuned?
+
+- **Why it matters:** A widely used argument says a smallest length with a preferred frame clashes with experiment unless the theory is tuned or supersymmetric. A plain counterexample would tell people building discrete spacetime which models escape it, and a failure would close the gap.
+- **First step:** Search replies to Polchinski 1106.6346. Then test in small coupled models how fast the terms of the Hamiltonian fall with distance, and whether the speeds agree.
+- **What would kill it:** The Hamiltonian isn't short-range once species interact, equal steps count as tuning in any fair sense, or it's already in print.
+- **How it ended:** Yes, for light particles and under three conditions beyond equal steps. Kulkarni published the argument on 21 December 2026. We add a counterexample without the conditions and a limit on how fast waves can go on such a lattice (R686).
+- **Grows from:** [D29](DIRECTIONS.md#d29), [D268](DIRECTIONS.md#d268), [R655](RESULTS.md#r655)
+- **What we saw:** Polchinski says an equal-step lattice can't be unitary, yet Luscher built a positive one-step operator for Wilson's lattice in 1977.
+- **Closest published work:** Gambini, Rastgoo and Pullin 1106.1417 use equal-step lattices. Polchinski 1106.6346 replies that they don't describe a unitary Lorentzian theory. Searched: 29 December 2026. J-JITTER.md's search, which wasn't aimed at this. A dedicated search starts with the round.
+- **Working notes:** [explorations/one-speed/README.md](explorations/one-speed/README.md)
+
 <a id="d270"></a>
 ### D270 · What does it cost in energy to time an event between the ticks of a public clock and leave no trace of when?
 
@@ -3335,6 +3423,36 @@ A clock's reading is copied into its surroundings at every tick. A record keeper
 - **What we saw:** Andrew Ward, 29 December 2026 (paraphrase). The clocks we experience are classical, so many paths have converged before anyone looks. Isn't the clock itself an observer? On its ticks a public clock keeps the event private. Between them it depends on energy.
 - **Closest published work:** Casher and Reznik, quant-ph/9909010, bound a clock's back-reaction by its energy. Miller and Erker, 2603.04556, define clocks whose ticks can be read freely. Seidel and others, 2611.26371, time a turning qubit. None gives this trade-off, as far as we found. Searched: 29 December 2026. CLOCK-OBSERVER.md and REVIEW9.md in explorations/shared-past/round3, both short. Salecker and Wigner (1958) and Peres (1980) could not be read. It needs a full search first.
 - **Working notes:** [explorations/shared-past/round3/CLOCK-OBSERVER.md](explorations/shared-past/round3/CLOCK-OBSERVER.md)
+
+<a id="d271"></a>
+### D271 · Must a grainy universe with equal steps slow high-energy light down?
+
+**Not scored yet · Idea**
+
+On a gauge lattice with equal steps in space and imaginary time and a positive one-step operator, is high-energy light always slower than the shared top speed?
+
+- **Why it matters:** The limits on faster and slower light differ a lot in strength, so a fixed sign would tell astronomers which ones apply to this kind of lattice. A counterexample would warn that they must quote both.
+- **First step:** Take the general positive action linking neighbouring time slices, not only the four-number family, and test the polarisation at momentum (pi, pi, 0) that forced the sign there.
+- **What would kill it:** A positive equal-step gauge action whose leading correction speeds light up.
+- **Grows from:** [D269](DIRECTIONS.md#d269), [R685](RESULTS.md#r685), [R687](RESULTS.md#r687)
+- **What we saw:** Positivity failed to fix the sign for scalars. But every positive gauge action we could build still slowed light, so gauge symmetry seems to demand more.
+- **Closest published work:** Beane, Davoudi and Savage 1210.1847 have the sign for the standard action. We found no general statement. Searched: 29 December 2026. G-SIGN.md and G-REFEREE.md. Positive improved gauge actions, as in hep-lat/9610015, need checking first.
+- **Working notes:** [explorations/one-speed/G-SIGN.md](explorations/one-speed/G-SIGN.md)
+
+<a id="d272"></a>
+### D272 · Is the Hamiltonian of an equal-step lattice short-ranged once particles interact?
+
+**Not scored yet · Idea**
+
+For an interacting lattice theory with a positive one-step operator that stays clear of zero, do the terms in its logarithm fall exponentially with distance, right up to the continuum?
+
+- **Why it matters:** Quantum simulations tune the speed of light by hand. A short-ranged Hamiltonian with equal steps built in would remove that step, and would settle whether the known protection of one top speed works in an ordinary local quantum system.
+- **First step:** In one space dimension, remove the single logarithm that spoils the flow argument in C-BUILD.md, using the light-cone bounds for spin chains.
+- **What would kill it:** An interacting model whose one-step operator stays clear of zero but whose Hamiltonian has terms with slowly falling tails, or a published proof.
+- **Grows from:** [D269](DIRECTIONS.md#d269), [R684](RESULTS.md#r684)
+- **What we saw:** Small interacting chains lose a factor of about six per site, as cleanly as free ones, yet the proof fails by one logarithm.
+- **Closest published work:** 1709.07691, conjecture 26, poses a nearby statement as a conjecture. Searched: 29 December 2026. Q-SEARCH.md, C-BUILD.md and D-BLIND.md. No theorem found.
+- **Working notes:** [explorations/one-speed/C-BUILD.md](explorations/one-speed/C-BUILD.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

@@ -30,7 +30,9 @@ You can work out the layout from `README.md`. This file only holds what you can'
 - Give out result, claim or prediction numbers last. `tools/active.py` shows the next free ones. If `main` has used yours by the time you merge, renumber yours.
 
 **Before you start**
-- Read the `DEAD-ENDS.md` for your topic, and search `registry/` for the idea. Don't repeat failed work.
+- Look in our own repo first, before you claim work or search outside it. Run `python tools/related.py` with a few words for the idea, then once more using other names for it. That costs about 2,000 tokens. Open the two or three closest pages and any `DEAD-ENDS.md` beside them, and no more. Ask what fits, what clashes and what already failed. Put one line on it in your starting note, and pass it to any agents you brief.
+- Do that again when an idea changes shape. On 29 December 2026 an agent missed three projects of ours on grainy space until Andrew asked.
+- Never read `RESULTS.md`, `DIRECTIONS.md` or `NEW.md` whole. They're huge, and the tool searches the same results and directions.
 - Finish a full search before you try to prove anything. A separate agent does it, opens the closest papers and writes down what they cover. A few quick searches don't count: that's how we spent a round proving a 1997 theorem. Before a new round, one agent searches the top 20 or so candidates and drops the published ones. Three of our first ten headline results were already out there.
 - Write down what would kill the idea, then try that first.
 
