@@ -228,10 +228,11 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D263 · Which routes from matter's own dynamics to gravity survive a first hard test?](#d263) | Done | Of the published and home-made ideas in which matter, its quantum state or the vacuum makes the field that sets the rate of time, which can give attraction, light bending and Einstein's frame dragging at once without putting them in by hand? |
 | Not yet | [D264 · How hot can matter get before relativity must fail on a lattice?](#d264) | Done | For a lattice with a given number of states per site and a given strength of interaction, what is the highest temperature at which matter can still behave as a relativistic fluid? |
 | Not yet | [D265 · Can satellite maps of Earth's gravity limit dark energy that hides everywhere else?](#d265) | Idea | In dark-energy theories whose extra force is screened in the Solar System, how tightly do Earth's gravity harmonics, measured at several heights, limit the couplings that leave a body's uneven shape unscreened? |
-| Not yet | [D266 · If the signal's own clock is uncertain too, does the lock on hidden influences come back?](#d266) | Idea | Two record keepers can each date an event to within a known window, but the holder of the signal knows its own time slot only to within a window as well. Can local operations and messages still find a balanced hidden sign, and at what record error? |
+| Not yet | [D266 · If the signal's own clock is uncertain too, does the lock on hidden influences come back?](#d266) | Done | Two record keepers can each date an event to within a known window, but the holder of the signal knows its own time slot only to within a window as well. Can local operations and messages still find a balanced hidden sign, and at what record error? |
 | Not yet | [D267 · Does a charged black hole look like uniform acceleration to the waves that mix light and gravity?](#d267) | Idea | Outside a charged, non-spinning hole, light and gravity mix. For the true mixed waves, is the slow noise along the sphere set by the pull of the horizon alone, as it is for each field on its own outside an uncharged hole? |
 | Not yet | [D268 · Does gravity force everything to share one top speed?](#d268) | Done | Couple two kinds of matter with slightly different top speeds to a field that enforces gravity's shared rule for energy and momentum, exactly or nearly. At long distances, must their speeds become equal, and how fast? |
 | Not yet | [D269 · Can space made of finite bits have one top speed without tuning?](#d269) | Done | Take a lattice model with finitely many states per site, equal steps in space and imaginary time, and a positive one-step operator. Is it an ordinary quantum system with short-range forces in which every kind of particle shares one top speed at long distances, with nothing tuned? |
+| Not yet | [D270 · What does it cost in energy to time an event between the ticks of a public clock and leave no trace of when?](#d270) | Idea | A clock's reading is copied into its surroundings at every tick. A record keeper times an event at an arbitrary moment to a given accuracy, with a clock of bounded energy and an interaction that doesn't depend on time. What is the least information about the moment that must reach the surroundings? |
 | Not yet | [D271 · Must a grainy universe with equal steps slow high-energy light down?](#d271) | Idea | On a gauge lattice with equal steps in space and imaginary time and a positive one-step operator, is high-energy light always slower than the shared top speed? |
 | Not yet | [D272 · Is the Hamiltonian of an equal-step lattice short-ranged once particles interact?](#d272) | Idea | For an interacting lattice theory with a positive one-step operator that stays clear of zero, do the terms in its logarithm fall exponentially with distance, right up to the continuum? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
@@ -3348,13 +3349,14 @@ In dark-energy theories whose extra force is screened in the Solar System, how t
 <a id="d266"></a>
 ### D266 · If the signal's own clock is uncertain too, does the lock on hidden influences come back?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Two record keepers can each date an event to within a known window, but the holder of the signal knows its own time slot only to within a window as well. Can local operations and messages still find a balanced hidden sign, and at what record error?
 
 - **Why it matters:** Our result that dating an event exposes what influenced it needs the signal's holder to know its slot exactly. Nobody has such a clock. If the result survives, a shared datable past does limit what can stay hidden. If it fails, finding hidden causes needs one perfect clock somewhere, and that would be the real missing resource.
 - **First step:** Shift the signal's label by an unknown amount inside a window in the model of DATED.md, with the sign fixed in the event's own frame. Solve small cases for the best separable test, then look for a protocol in which the three compare offsets first.
 - **What would kill it:** The offset of the signal can be read from the keepers' rows at no cost, which makes the change trivial, or any uncertainty at all gives back the full lock by a one-line argument.
+- **How it ended:** The lock doesn't come back. The signal's holder can read its slot in the Fourier basis, and its clock error becomes an overall phase. If the keepers' offsets disagree within a fraction f of a flat packet, messages miss the influence with chance at most about 14f, at record error at most 6f, R674. Slow patterns stay exactly certain, R675. A clock that is only looked at holds the key to a time stamp and keeps no trace, R676.
 - **Grows from:** [R667](RESULTS.md#r667), [R645](RESULTS.md#r645), [D261](DIRECTIONS.md#d261)
 - **What we saw:** The tester of P61 noticed that the announced blocks stop being balanced as soon as the signal's clock is uncertain. All the proof's certainty rests on that one clock.
 - **Closest published work:** Bartlett, Rudolph and Spekkens, quant-ph/0610030, say in section VII that partly correlated reference frames have been scarcely addressed. We found no treatment of this three-party case. Searched: 29 December 2026. SEARCH-CLOCKS.md and SEARCH-FINAL.md cover shared and partly shared frames. This exact question has had no search of its own.
@@ -3406,6 +3408,21 @@ Take a lattice model with finitely many states per site, equal steps in space an
 - **What we saw:** Polchinski says an equal-step lattice can't be unitary, yet Luscher built a positive one-step operator for Wilson's lattice in 1977.
 - **Closest published work:** Gambini, Rastgoo and Pullin 1106.1417 use equal-step lattices. Polchinski 1106.6346 replies that they don't describe a unitary Lorentzian theory. Searched: 29 December 2026. J-JITTER.md's search, which wasn't aimed at this. A dedicated search starts with the round.
 - **Working notes:** [explorations/one-speed/README.md](explorations/one-speed/README.md)
+
+<a id="d270"></a>
+### D270 · What does it cost in energy to time an event between the ticks of a public clock and leave no trace of when?
+
+**Not scored yet · Idea**
+
+A clock's reading is copied into its surroundings at every tick. A record keeper times an event at an arbitrary moment to a given accuracy, with a clock of bounded energy and an interaction that doesn't depend on time. What is the least information about the moment that must reach the surroundings?
+
+- **Why it matters:** It would say when a classical clock forces the past to become public. A positive answer gives people who build quantum clocks and time-stamping memories a limit on private timing. If the least leak is always zero, a public clock never settles the past by itself.
+- **First step:** Start from the two extremes the referee found: a sharp hand that leaks up to two thirds halfway between ticks, and a finer hand that leaks nothing. Fix the energy range and the accuracy of the time stamp, and minimise the leak over all stamps by a semidefinite programme for few levels. Then look for the scaling.
+- **What would kill it:** A stamp with no leak at fixed accuracy and no more energy than the ticks themselves need, or a published bound on clock back-action that already gives the trade-off.
+- **Grows from:** [R676](RESULTS.md#r676), [R677](RESULTS.md#r677), [D266](DIRECTIONS.md#d266)
+- **What we saw:** Andrew Ward, 29 December 2026 (paraphrase). The clocks we experience are classical, so many paths have converged before anyone looks. Isn't the clock itself an observer? On its ticks a public clock keeps the event private. Between them it depends on energy.
+- **Closest published work:** Casher and Reznik, quant-ph/9909010, bound a clock's back-reaction by its energy. Miller and Erker, 2603.04556, define clocks whose ticks can be read freely. Seidel and others, 2611.26371, time a turning qubit. None gives this trade-off, as far as we found. Searched: 29 December 2026. CLOCK-OBSERVER.md and REVIEW9.md in explorations/shared-past/round3, both short. Salecker and Wigner (1958) and Peres (1980) could not be read. It needs a full search first.
+- **Working notes:** [explorations/shared-past/round3/CLOCK-OBSERVER.md](explorations/shared-past/round3/CLOCK-OBSERVER.md)
 
 <a id="d271"></a>
 ### D271 · Must a grainy universe with equal steps slow high-energy light down?

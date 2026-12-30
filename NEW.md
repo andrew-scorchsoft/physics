@@ -313,6 +313,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N289](#n289) | A self-adjusting-vacuum model of dark energy with no free shape is excluded by DESI and the CMB. | 🔢 Numerical | 🔍 Light search | Too small for a paper |
 | [N290](#n290) | How badly must phone calls alone disturb two records? | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N293](#n293) | What does a small shared phase reference cost a readable record? | ✅ Proved | 🔎 Full search | Too small for a paper |
+| [N294](#n294) | Can records that agree with each other, but not with the true time, still expose a hidden influence? | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N295](#n295) | A proper quantum lattice can speed waves up only so far, and one lattice reaches the limit exactly. | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Papers worth writing next
@@ -4165,7 +4166,7 @@ The strongest case comes first. None of these is ready yet.
 - **Closest earlier work:** Verstraete and Cirac, quant-ph/0302039, have the hiding. Bartlett, Rudolph and Spekkens, quant-ph/0610030, say that better alignment lifts it. Gottesman, Kitaev and Preskill have codes that read a shift without the label.
 - **What we add:** The price in record error of a certain test, from both sides, when each keeper knows its clock offset to a given window. We found no earlier example.
 - **What we searched:** 29 December 2026. SEARCH-CLOCKS.md and SEARCH-FINAL.md on partly shared frames, time bins, synchronisable codes and which-time records.
-- **Paper:** It is the direct answer to the shared-past question. D266, on the signal's own clock, should be tried first.
+- **Paper:** It is the direct answer to the shared-past question. D266 has since removed the need for a perfect clock, so N294 belongs in the same paper.
 - **The full record:** [R667](RESULTS.md#r667), [R671](RESULTS.md#r671)
 - **Working notes:** [explorations/shared-past/round2/DATED.md](explorations/shared-past/round2/DATED.md)
 
@@ -4196,6 +4197,19 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** A short lemma. It could be a section in a paper on N291.
 - **The full record:** [R669](RESULTS.md#r669)
 - **Working notes:** [explorations/shared-past/round2/REFERENCE.md](explorations/shared-past/round2/REFERENCE.md)
+
+<a id="n294"></a>
+### N294 · Can records that agree with each other, but not with the true time, still expose a hidden influence?
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** People who study partly shared reference frames. It separates the clock errors that cost something from those that don't.
+- **Closest earlier work:** Li, Han and Zhu, 1909.08979, have tests that shifts can't affect, but they destroy the labels. Deutsch and Jozsa have detection at an unknown place. Kuhlmann, Oertel and Wengiel, 2611.14140, treat splitting random sign vectors into balanced sets.
+- **What we add:** The price in record error when no party's clock is right, and a split between slow patterns, which stay certain, and most others, which don't in this kind of protocol. We found no earlier example.
+- **What we searched:** 29 December 2026. SEARCH-CLOCK.md, before the final proofs, covering unknown phase patterns, GHZ tests, shared frames, time bins and balanced partitions. Deutsch and Jozsa (1992) seen only through later papers.
+- **Paper:** Belongs with N291 in one paper on dated records.
+- **The full record:** [R674](RESULTS.md#r674), [R675](RESULTS.md#r675)
+- **Working notes:** [explorations/shared-past/round3/CLOCK.md](explorations/shared-past/round3/CLOCK.md)
 
 <a id="n295"></a>
 ### N295 · A proper quantum lattice can speed waves up only so far, and one lattice reaches the limit exactly.
@@ -4317,6 +4331,8 @@ Every result that still stands is either above or here.
 | [R661](RESULTS.md#r661) | The core lemma is Kirzhnits's and the ground-state case is Suassuna's. Our repaired wording has no fresh referee. |
 | [R662](RESULTS.md#r662) | One evaluation with no referee. Useful as a warning about that model's vacuum. |
 | [R663](RESULTS.md#r663) | Largely implied by earlier work, and it doesn't cover the authors' final model. |
+| [R676](RESULTS.md#r676) | Mostly known from Casher and Reznik. Useful for saying when a clock counts as an observer. |
+| [R677](RESULTS.md#r677) | Known complementarity with a number that belongs to one way of reading a clock. A paper from November 2026 has a close version. |
 | [R680](RESULTS.md#r680) | A model calculation with no referee, for a route that fails anyway. |
 | [R681](RESULTS.md#r681) | Elementary, and experts would probably call it obvious. |
 | [R683](RESULTS.md#r683) | Known. Kulkarni published the argument on 21 December 2026, and lattice theorists have had the parts since 1977 to 1984. |

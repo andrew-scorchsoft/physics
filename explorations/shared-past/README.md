@@ -4,7 +4,7 @@
 
 **Decision · 29 December 2026.** **Not a past the observers can read.** If observers can read their own records, comparing notes can uncover an influence every one of them had missed, and with many alternatives the records barely change. Protection returns when each record is locked with a secret its keeper doesn't hold, and then it is exact: $G\le D_{\rm rec}+4\delta(1-\delta)$, however many alternatives there are. It needs no quantum link between the parties. None of this meets the programme's bar, and no metric, dimension or gravity follows from it.
 
-[Theorem and proof](THEOREM.md) · [Message protocols that break the conjecture](MESSAGES.md) · [Device and prices](DEVICE.md) · [Causal order](ORDER.md) · [Key leakage, D254](LEAKAGE.md) · [Tests](TESTS.md), [second test](TESTS2.md) · [Prior work](PRIOR.md), [final search](FINAL-SEARCH.md) · [Reviews](REVIEW.md), [second](REVIEW2.md) · [Reproduce or continue](RESTART.md) · [Round two](ROUND2.md)
+[Theorem and proof](THEOREM.md) · [Message protocols that break the conjecture](MESSAGES.md) · [Device and prices](DEVICE.md) · [Causal order](ORDER.md) · [Key leakage, D254](LEAKAGE.md) · [Tests](TESTS.md), [second test](TESTS2.md) · [Prior work](PRIOR.md), [final search](FINAL-SEARCH.md) · [Reviews](REVIEW.md), [second](REVIEW2.md) · [Reproduce or continue](RESTART.md) · [Round two](ROUND2.md) · [Round three](round3/PLAN.md)
 
 Andrew Ward asked whether the physical conditions for a durable, checkable past also force independent observers to agree about which events could have influenced which. He asked for the decisive test at the moment they meet. Claude agents did the derivations, attacks, tests, searches and writing. No specialist has checked any of it.
 
@@ -18,6 +18,15 @@ Andrew asked for the open questions, and anything else promising, to be pursued 
 4. **A side result about black holes.** A charge held split along the sphere outside a non-spinning, uncharged hole loses coherence at the rate it would in uniform acceleration at the same proper acceleration, at every radius. The same holds for a bar turned between two directions, but not for a single split mass. [Reason and proof](round2/WHY-HORIZON.md), [referee](round2/REVIEW4.md). The electric sum has been implicit since [Teukolsky's 1973 thesis](round2/SEARCH-HORIZON2.md).
 
 **So the answer has shifted.** Readable records don't force agreement about causes at first sight. But the ability that makes a past shared, being able to say when things happened, is also what makes its hidden influences cheap to find. That holds in this model, with the signal's holder helping.
+
+## What round three added
+
+Item 1 assumed that the holder of the signal has a perfect clock. Andrew asked us to test that, and then asked: isn't the clock itself an observer?
+
+1. **Nobody needs a perfect clock.** The signal's holder can read its slot as a wave, and its clock error drops out. If the two keepers' clocks *disagree* by an unknown amount within a fraction $f$ of a flat packet, messages miss the influence with chance of at most about $14f$ and each record misreads at most $6f$, for every balanced influence. They needn't be right about the time, only about each other. Finding the influence needs no clock at all if the records may be destroyed, which is known. The guarantee is weak: it beats full hiding only for $f$ below about 0.03. [Proofs](round3/CLOCK.md), [referee](round3/REVIEW8.md).
+2. **A clock is half of an observer.** A record says "my clock read 4", and the clock says what 4 means. Together they know the time, and neither does alone. The clock becomes a witness in its own right only if the event changes it differently depending on when it happened. A public, classical clock doesn't by itself settle when an event happened. A trace of the event must get out. Mostly known parts, put together. [Note](round3/CLOCK-OBSERVER.md), [referee](round3/REVIEW9.md).
+
+**In one line:** finding a hidden cause and keeping your records takes a past that observers agree on, not one they have right.
 
 ## One example
 
@@ -77,7 +86,8 @@ For large $M$ the readable-label costs of $G=1$ fall as about $0.71/\sqrt M$ by 
 
 ## What it leaves open
 
-* **D266.** Item 1 of round two assumes that the holder of the signal knows its time exactly. If that clock is uncertain too, can messages still find the influence, or is the lock back? This is the one most likely to change the decision.
+* **D270.** Timing an event between the ticks of a public clock can give away when it happened, unless the clock has a finer hidden hand. What is the least energy that keeps the moment secret? This is the one most likely to turn the clock question into a law.
+* **Clocks that run at different rates.** Everything here treats a clock as set wrong, not as running fast or slow. Not started.
 * **D267.** Near a charged black hole, light and gravity mix. Does the match with uniform acceleration have a version for the true mixed waves?
 * **The message price.** Its exponent is between 1/2 and 2/3. We think 1/2. [What blocks a proof](round2/LOWER2.md) is written down. Parked, because only specialists would use the answer.
 * D261 and D262 are answered, as far as we took them, in [round two](ROUND2.md).

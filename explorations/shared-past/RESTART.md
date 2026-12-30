@@ -19,7 +19,9 @@ for f in order device leakage tradeoff_blind messages stability holdout holdout2
 
 **Round two** answered D261 and D262 as far as we took them. Its scripts are in `round2/`. Most take under a minute; `partial_shifts.py` and `holdout3.py` take about five or six.
 
-**Continue with** D266: give the signal's holder an uncertain clock in [DATED](round2/DATED.md) and look for a protocol or a lock. Read [UNREAD](round2/UNREAD.md) before any claim about earlier work.
+**Round three** answered D266 and is in [round3](round3/PLAN.md). `clock.py` takes a part name: `sim`, `blocks`, `exact`, `bell`, `balance`, `sdp3`, or `sdp2 0`.
+
+**Continue with** D270, the energy needed to time an event between public ticks without a trace. Read [UNREAD](round2/UNREAD.md) before any claim about earlier work.
 
 **Not opened:** Zenodo 25174983, which cites the closest paper. Read it before any claim of priority.
 

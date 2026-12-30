@@ -4534,7 +4534,7 @@ ours = "The price in record error of a certain test, from both sides, when each 
 search = "full"
 searched = "29 December 2026. SEARCH-CLOCKS.md and SEARCH-FINAL.md on partly shared frames, time bins, synchronisable codes and which-time records."
 paper = "maybe"
-paper_note = "It is the direct answer to the shared-past question. D266, on the signal's own clock, should be tried first."
+paper_note = "It is the direct answer to the shared-past question. D266 has since removed the need for a perfect clock, so N294 belongs in the same paper."
 notes = "explorations/shared-past/round2/DATED.md"
 
 [[find]]
@@ -4571,6 +4571,28 @@ title = "When a black hole and a uniform acceleration cost a split charge the sa
 finds = ["N292"]
 why = "One reason covers scalar fields, light and trace-free tides at every radius, and says where the match ends. A blind calculation and a hostile referee agree with it."
 needs = "Credit Teukolsky's 1973 thesis first. Say openly that Gal'tsov (1982) and Hartle (1973) could not be read. Use a turned bar and not a split mass for gravity. A fresh read of the complete manuscript."
+
+[[find]]
+id = "N294"
+title = "Can records that agree with each other, but not with the true time, still expose a hidden influence?"
+size = "small"
+results = ["R674","R675"]
+use = "People who study partly shared reference frames. It separates the clock errors that cost something from those that don't."
+closest = "Li, Han and Zhu, 1909.08979, have tests that shifts can't affect, but they destroy the labels. Deutsch and Jozsa have detection at an unknown place. Kuhlmann, Oertel and Wengiel, 2611.14140, treat splitting random sign vectors into balanced sets."
+ours = "The price in record error when no party's clock is right, and a split between slow patterns, which stay certain, and most others, which don't in this kind of protocol. We found no earlier example."
+search = "full"
+searched = "29 December 2026. SEARCH-CLOCK.md, before the final proofs, covering unknown phase patterns, GHZ tests, shared frames, time bins and balanced partitions. Deutsch and Jozsa (1992) seen only through later papers."
+paper = "maybe"
+paper_note = "Belongs with N291 in one paper on dated records."
+notes = "explorations/shared-past/round3/CLOCK.md"
+
+[[skip]]
+result = "R676"
+why = "Mostly known from Casher and Reznik. Useful for saying when a clock counts as an observer."
+
+[[skip]]
+result = "R677"
+why = "Known complementarity with a number that belongs to one way of reading a clock. A paper from November 2026 has a close version."
 
 [[find]]
 id = "N295"
