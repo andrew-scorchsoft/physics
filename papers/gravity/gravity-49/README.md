@@ -1,8 +1,8 @@
 # Counting D-instantons on a D3-brane
 
-**Gravity 49 · Version 2, 30 December 2026 · AI-assisted research, not reviewed by a specialist**
+**Gravity 49 · Version 3, 30 December 2026 · AI-assisted research, not reviewed by a specialist**
 
-[Read the paper](counting-d-instantons-on-a-d3-brane.pdf) · [LaTeX](manuscript.tex) · [Notes, second derivation and code](../../../explorations/go-for-gold/dinstantons) · [Referee report on version 1](reviews/referee-1.md)
+[Read the paper](counting-d-instantons-on-a-d3-brane.pdf) · [LaTeX](manuscript.tex) · [Notes, second derivation and code](../../../explorations/go-for-gold/dinstantons) · [Referee report on version 1](reviews/referee-1.md) · [Final read of version 2](reviews/final-read.md)
 
 String theory says that forces between light on a D3-brane get tiny corrections from D-instantons, events at a single point in space and time. In 2000 Green and Gutperle used S-duality, a symmetry between strong and weak coupling, to guess the size of the correction from k instantons together: the sum of 1/d over the divisors d of k. In February 2026 Scheinpflug, Wang and Yin calculated it directly ([2602.21281](https://arxiv.org/abs/2602.21281)). Their answer matches for one instanton. For more, they report p(k)/k, where p(k) counts the partitions of k, and conclude that the formula is ruled out.
 
@@ -13,8 +13,8 @@ We follow their calculation and get the divisor sum. So it supports the formula.
 - **One power of k.** The centre of mass has 4 bosonic and 8 fermionic directions on the brane. That gives k^(−5/2), where the paper has k^(−7/2). The other power is right in empty space, with 10 and 16. We also answer the natural objection, that other modes might have been rescaled too.
 - **What p(k) counts.** It's the value of a regulated integral that still includes instantons far apart. For two instantons the regulated answer is 2 and the real one is 3/2. We give an exact formula that shows the extra 1/2 moving off to infinity as the regulator is removed.
 - **All k.** The connected part is the divisor sum for every value of the regulator (known mathematics). We also get it without a regulator, from the Euler number of a compact space.
-- **A direct check.** A Monte Carlo of the original 44-dimensional integral for two instantons, with no regulator, gave 1.492 ± 0.017. A rewritten sampler gave 1.52 ± 0.04 over nine short runs. Single runs scatter by more than their quoted errors, and one came out at 1.31. A referee's seven new runs gave 1.55 ± 0.03. The value 2 is excluded.
-- **A check at three.** The referee integrated the curvature of the exact space of three instantons. It gave 1.348, with a scatter of 0.02 between runs. We predict 4/3, and p(k) is 3.
+- **A direct check.** A Monte Carlo of the original 44-dimensional integral for two instantons, with no regulator, gave 1.492 ± 0.017. A rewritten sampler gave 1.52 ± 0.04 over nine short runs. Single runs scatter by more than their quoted errors, and one came out at 1.31. A referee's seven new runs gave 1.55 ± 0.03. The value 2 is excluded. All of these runs share one code for the integrand, so they don't test it separately.
+- **A check at three.** The referee integrated the curvature of the exact space of three instantons. It gave 1.348 ± 0.02, judging by the scatter between three runs. We predict 4/3, and p(k) is 3.
 - **A related coupling points the same way.** The R² coupling on the same brane is protected by supersymmetry. Counting powers of k, it depends on the same integral, and it's known to have the divisor sum.
 
 So string field theory agrees with S-duality at leading order, in a coupling with no known protection. That's exact for one instanton. For two it rests on a standard argument and a numerical check, and for three or more on further argued steps. If it holds for every k, it also rules out adding any finite sum of cusp forms to the formula.
@@ -31,7 +31,7 @@ For the comparison with 2602.21281 we found no earlier example, searching on 30 
 
 - A second agent was given the question and the papers, not our answer, and got the same result. Its brief did tell it to watch for separated clusters, the order of limits and cluster factorisation, so it wasn't fully blind.
 - The lead agent checked the formula for all k up to k = 8 in a different way.
-- A referee, another agent, was told to defend p(k)/k and couldn't. It checked the exact formula for where the 1/2 goes, the argument from the compact space and the cusp-form argument, and found them right. The lead agent checked its point about the R² coupling. Nobody has refereed the text changed since.
+- A referee, another agent, was told to defend p(k)/k and couldn't. It checked the exact formula for where the 1/2 goes, the argument from the compact space and the cusp-form argument, and found them right. The lead agent checked its point about the R² coupling. A final reader then read version 2 in full and asked for six changes of wording, made here.
 - All of these agents are the same AI, so they may share blind spots. No specialist has checked any of it.
 
 ## What it doesn't show

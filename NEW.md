@@ -4437,7 +4437,7 @@ The strongest case comes first. None of these is ready yet.
 - **Closest earlier work:** Bellazzini and co-authors (2304.02550) for massive gravity alone. Bonifacio and co-authors (1712.10020) limit the bimetric theory with time delays. Caron-Huot and co-authors (2102.08951) tame the massless pole.
 - **What we add:** We found no earlier example of dispersion relations applied to bimetric gravity with the massless pole kept.
 - **What we searched:** 30 December 2026: titles of papers citing nine close ones, 31 arXiv queries, Zenodo, GitHub and the web. Mostly by title and abstract. See explorations/go-for-gold/massive/PRIOR-WORK.md.
-- **Paper:** In Gravity 48. Version 2 needs one fresh read. The assumptions decide its value.
+- **Paper:** In Gravity 48. The assumptions decide its value.
 - **The full record:** [R736](RESULTS.md#r736), [R737](RESULTS.md#r737)
 - **Working notes:** [explorations/go-for-gold/massive/BIMETRIC.md](explorations/go-for-gold/massive/BIMETRIC.md)
 
@@ -4465,7 +4465,7 @@ The strongest case comes first. None of these is ready yet.
 - **Closest earlier work:** Dorey, Hollowood and Khoze (hep-th/0105090) have both numbers and which integral gives which. Bachas, Bain and Green (hep-th/9903210) linked the divisor sum to the same bulk term.
 - **What we add:** We found no earlier comment on 2602.21281. The power of k, the plateau formula, the argument from a compact space and the three-instanton number are ours, as far as we found.
 - **What we searched:** 30 December 2026: all four papers citing 2602.21281, arXiv, INSPIRE, Zenodo, GitHub and the web. Thinner for generalised Kummer varieties. See explorations/go-for-gold/dinstantons/PRIOR-WORK.md.
-- **Paper:** In Gravity 49. Version 2 needs one fresh read.
+- **Paper:** In Gravity 49.
 - **Who might want to know:** The authors of 2602.21281. Two later papers repeat the claim (2612.27028 and 2612.31208). A referee told to defend it couldn't. It passes the first test in OUTBOX.md. Nobody has been written to.
 - **The full record:** [R739](RESULTS.md#r739), [R740](RESULTS.md#r740)
 - **Working notes:** [explorations/go-for-gold/dinstantons/README.md](explorations/go-for-gold/dinstantons/README.md)

@@ -1165,7 +1165,7 @@ A theory with only a massive graviton is thought to fail near 30 graviton masses
 - **What it leaves open:** Does the exclusion survive if only small momentum transfers are used (D294)? What is the least that must be added below the cutoff? Is there a version for an expanding universe? What is the corrected growth theorem?
 - **AI used:** Claude, with parallel agents for calculations, searches and checks
   - Claude: a scout found the dispute, one agent found the exclusion, a second found two of the three functionals, a third wrote the paper, and two refereed it. Andrew Ward asked for the search for a breakthrough.
-- **Checks so far:** One referee checked the counterexample from the original paper before reading ours. The other redid the proof, certified the functionals and said the headline was too strong and the dark matter use wrong. Both are fixed in version 2, which nobody has refereed.
+- **Checks so far:** One referee checked the counterexample from the original paper before reading ours. The other redid the proof, certified the functionals and said the headline was too strong and the dark matter use wrong. A final reader then read version 2 in full, and version 3 makes only the changes they worded.
 
 <a id="g49"></a>
 ## G49 · Counting D-instantons on a D3-brane
@@ -1180,4 +1180,4 @@ A 2026 string calculation said that an S-duality formula from 2000 fails when se
 - **What it leaves open:** Does the first string-coupling correction around one D-instanton vanish, as the formula says (D295)? Is there a hidden reason for agreement beyond leading order? Can the argued steps be proved?
 - **AI used:** Claude, with parallel agents for derivations, searches and checks
   - Claude: a scout found the clash, a second agent rederived the answer from the papers, a third wrote the paper, and a fourth refereed it. The lead agent checked the count for up to eight instantons and the power counting for the protected coupling. Andrew Ward asked for the search for a breakthrough.
-- **Checks so far:** A referee told to defend the published answer couldn't, and tested three instantons directly. They found missing credit and an overclaim at two instantons, fixed in version 2, which nobody has refereed.
+- **Checks so far:** A referee told to defend the published answer couldn't, and tested three instantons directly. They found missing credit and an overclaim at two instantons, fixed in version 2. A final reader then read that in full, and version 3 makes only the changes they worded.

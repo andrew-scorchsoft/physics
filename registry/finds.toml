@@ -4872,7 +4872,7 @@ ours = "We found no earlier example of dispersion relations applied to bimetric 
 search = "full"
 searched = "30 December 2026: titles of papers citing nine close ones, 31 arXiv queries, Zenodo, GitHub and the web. Mostly by title and abstract. See explorations/go-for-gold/massive/PRIOR-WORK.md."
 paper = "G48"
-paper_note = "In Gravity 48. Version 2 needs one fresh read. The assumptions decide its value."
+paper_note = "In Gravity 48. The assumptions decide its value."
 notes = "explorations/go-for-gold/massive/BIMETRIC.md"
 
 [[find]]
@@ -4901,6 +4901,6 @@ ours = "We found no earlier comment on 2602.21281. The power of k, the plateau f
 search = "full"
 searched = "30 December 2026: all four papers citing 2602.21281, arXiv, INSPIRE, Zenodo, GitHub and the web. Thinner for generalised Kummer varieties. See explorations/go-for-gold/dinstantons/PRIOR-WORK.md."
 paper = "G49"
-paper_note = "In Gravity 49. Version 2 needs one fresh read."
+paper_note = "In Gravity 49."
 notes = "explorations/go-for-gold/dinstantons/README.md"
 tell = "The authors of 2602.21281. Two later papers repeat the claim (2612.27028 and 2612.31208). A referee told to defend it couldn't. It passes the first test in OUTBOX.md. Nobody has been written to."

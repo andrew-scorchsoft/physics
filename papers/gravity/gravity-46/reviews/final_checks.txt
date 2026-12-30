@@ -1,0 +1,12 @@
+A. lifted metric minus the printed formula: 0
+   closed timelike circles on I4=0 with every Z_I V>0: 15 two-centre, 15 three-centre; largest ds^2/(ZV R^2) = -1.00e+00 (all must be <0)
+B. energy identity with (y,y)=0 and w, y independent
+   (w,w)=0.00 (y,y)=-1e-16 rank 2 | left 31.181730565 right 31.180495330, rel. error 4e-05 (half the grid: 2e-04, extrapolated: 4e-07)
+   (w,w)=-0.00 (y,y)=-2e-16 rank 2 | left -5.725421502 right -5.726471300, rel. error 2e-04 (half the grid: 7e-04, extrapolated: 2e-06)
+   (w,w)=0.00 (y,y)=-4e-17 rank 2 | left -6.446871232 right -6.446896702, rel. error 4e-06 (half the grid: 2e-05, extrapolated: 4e-08)
+   (w,w)=0.00 (y,y)=-1e-16 rank 2 | left 109.434142872 right 109.434006848, rel. error 1e-06 (half the grid: 5e-06, extrapolated: 1e-08)
+   (w,w)=1.00 (y,y)=-1e-16 rank 2 | left 27.558883369 right 27.557670575, rel. error 4e-05 (half the grid: 2e-04, extrapolated: 5e-07)
+   (w,w)=1.00 (y,y)=-3e-16 rank 2 | left 16.172636296 right 16.169707861, rel. error 2e-04 (half the grid: 7e-04, extrapolated: 2e-06)
+   (w,w)=1.00 (y,y)=-7e-17 rank 2 | left 1.842989318 right 1.842866575, rel. error 7e-05 (half the grid: 3e-04, extrapolated: 7e-07)
+   (w,w)=1.00 (y,y)=6e-17 rank 2 | left 1.903326300 right 1.902507278, rel. error 4e-04 (half the grid: 2e-03, extrapolated: 5e-06)
+C. 5D with horizons: {'pos': 278, 'pos_bad': 0, 'neg': 429, 'neg_missed': 0} | closest negative eigenvalue tested -4.0e-02 | least eigenvalues of missed cases []

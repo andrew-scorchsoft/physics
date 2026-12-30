@@ -6516,7 +6516,7 @@ paper = "G48"
 status = "conditional"
 checked = "read"
 claim = "A massless graviton doesn't rescue a massive one. For ghost-free bimetric gravity in flat space the tree-level sum rules fail at leading order for every coupling and mass ratio. The massless pole adds only a logarithm."
-why = "A closed-form positive average of the sum rules cancels the pole's growth. A referee redid it line by line."
+why = "A closed-form positive average of the sum rules makes the fastest-growing terms negative for every coupling, and the pole adds only a logarithm. A referee redid it line by line."
 weak = "Needs a tree-level completion, analyticity at large momentum transfer (unproven and disputed), two subtractions and a long-distance cutoff."
 
 [[result]]
@@ -6532,7 +6532,7 @@ id = "R738"
 paper = "G48"
 status = "numerical"
 claim = "Bimetric gravity at β1 = β3 keeps all 625 tree-level helicity amplitudes within s² at fixed t. That contradicts the published statement (2311.00022) that any theory of one massive spin-2 particle with gravity grows strictly faster."
-why = "Three separate codes agree on the growth, the last by expanding the action directly. The difference appears to come from the sign of an outgoing momentum in the paper's notebook: correcting it changes a rank from 197 to 97, the number the paper gives."
+why = "Two separate codes agree on all 625, one by expanding the action directly, and a third agrees on the ten it tested. The difference appears to come from the sign of an outgoing momentum in the paper's notebook: correcting it changes a rank from 197 to 97, the number the paper gives."
 weak = "The original Mathematica wasn't rerun, and the general case with more derivatives wasn't redone. The authors' physical conclusion may still hold."
 
 [[result]]
@@ -6548,6 +6548,6 @@ weak = "That the matrix integral equals a curvature integral is a standard argum
 id = "R740"
 paper = "G49"
 status = "numerical"
-claim = "Integrated over the exact space of three instantons, the Euler density gives 1.348, with a scatter of 0.020 between runs, against 4/3 predicted and p(3) = 3. For two instantons the original matrix integral gives about 1.5, which excludes 2."
-why = "Monte Carlo with no regulator, by two agents with separate codes for the matrix integral. The curvature code gives 1.502 ± 0.003 at two instantons, where the exact answer is 3/2."
+claim = "Integrated over the exact space of three instantons, the Euler density gives 1.348 ± 0.020, against 4/3 predicted and p(3) = 3. For two instantons the original matrix integral gives about 1.5, which excludes 2."
+why = "Monte Carlo with no regulator. The matrix integral has two samplers but one shared code for the integrand. The curvature code gives 1.502 ± 0.003 at two instantons, where the exact answer is 3/2."
 weak = "Only the referee ran the three-instanton integral. Errors on the matrix integral are rough: run to run scatter is larger than quoted in one set. The matrix integral at three instantons was too noisy."

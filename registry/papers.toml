@@ -1213,8 +1213,8 @@ leaves_open = "Does the exclusion survive if only small momentum transfers are u
 builds_on = []
 ai = "Claude, with parallel agents for calculations, searches and checks"
 ai_work = ["Claude: a scout found the dispute, one agent found the exclusion, a second found two of the three functionals, a third wrote the paper, and two refereed it. Andrew Ward asked for the search for a breakthrough."]
-read = "changed"
-checks = "One referee checked the counterexample from the original paper before reading ours. The other redid the proof, certified the functionals and said the headline was too strong and the dark matter use wrong. Both are fixed in version 2, which nobody has refereed."
+read = "final"
+checks = "One referee checked the counterexample from the original paper before reading ours. The other redid the proof, certified the functionals and said the headline was too strong and the dark matter use wrong. A final reader then read version 2 in full, and version 3 makes only the changes they worded."
 
 [[paper]]
 id = "G49"
@@ -1230,5 +1230,5 @@ leaves_open = "Does the first string-coupling correction around one D-instanton 
 builds_on = []
 ai = "Claude, with parallel agents for derivations, searches and checks"
 ai_work = ["Claude: a scout found the clash, a second agent rederived the answer from the papers, a third wrote the paper, and a fourth refereed it. The lead agent checked the count for up to eight instantons and the power counting for the protected coupling. Andrew Ward asked for the search for a breakthrough."]
-read = "changed"
-checks = "A referee told to defend the published answer couldn't, and tested three instantons directly. They found missing credit and an overclaim at two instantons, fixed in version 2, which nobody has refereed."
+read = "final"
+checks = "A referee told to defend the published answer couldn't, and tested three instantons directly. They found missing credit and an overclaim at two instantons, fixed in version 2. A final reader then read that in full, and version 3 makes only the changes they worded."

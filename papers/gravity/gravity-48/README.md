@@ -1,8 +1,8 @@
 # Does a massless graviton rescue a massive one?
 
-**Gravity 48 · Version 2, 30 December 2026 · AI-assisted research, not reviewed by a specialist**
+**Gravity 48 · Version 3, 30 December 2026 · AI-assisted research, not reviewed by a specialist**
 
-[Read the paper](does-a-massless-graviton-rescue-a-massive-one.pdf) · [LaTeX](manuscript.tex) · [Notes, referee's report and code](../../../explorations/go-for-gold/massive) · [Search record](../../../explorations/go-for-gold/massive/PRIOR-WORK.md) · Reviews of version 1: [A](reviews/referee-A.md), [B](reviews/referee-B.md)
+[Read the paper](does-a-massless-graviton-rescue-a-massive-one.pdf) · [LaTeX](manuscript.tex) · [Notes, referee's report and code](../../../explorations/go-for-gold/massive) · [Search record](../../../explorations/go-for-gold/massive/PRIOR-WORK.md) · Reviews of version 1: [A](reviews/referee-A.md), [B](reviews/referee-B.md) · [Final read of version 2](reviews/final-read.md)
 
 A theory with only a massive graviton is thought to fail at energies near 30 graviton masses, because no sensible high-energy theory could sit above it. Most people who use massive gravitons add an ordinary massless one too. That changes the sums a lot, so it might have been a rescue. We find that it isn't: it only delays the failure.
 
@@ -33,7 +33,7 @@ For the exclusion with the massless pole kept, the proof and the counterexample,
 - Two AI agents built the amplitudes and sum rules with separate code. [The second](../../../explorations/go-for-gold/massive/REFEREE-BIMETRIC.md) tried to break the exclusion and couldn't.
 - The functionals behind 126 and 71 were found by one agent and tested by another, with its own code and exact crossing. The one behind 30 passed the same two programs.
 - Two more agents reviewed version 1. [One](reviews/referee-A.md) looked only at 2311.00022, starting from that paper, and reached the same verdict with its own code. [The other](reviews/referee-B.md) redid the proof and the crossing rule, and closed the gaps between grid points in energy. It found no error there, but said the headline was too strong and the use for dark matter was wrong. Both are fixed.
-- Nobody has refereed the changes in version 2. No specialist has checked any of it.
+- A final reader read version 2 in full, rederived the long-distance estimates and corrected one mass limit. No specialist has checked any of it.
 
 ## What it doesn't show
 
