@@ -1,0 +1,6 @@
+-4.45 nu 0.67082 pi/nu 4.6832 rho* 5.564 max H L_- 0.0076669 x1 0.012044 growth time/L 83.027
+8 KE nu 0.68365 pi/nu 4.5953 rho* 5.4725 max H L_- 0.0084019 x1 0.013213 growth time/L 75.683
+p1 8 nu 1.3983 pi/nu 2.2467 rho* 2.9242 max H L_- 0.10773 x1 0.18317 growth time/L 5.4594
+p1 27 nu 1.5004 pi/nu 2.0938 rho* 2.7463 max H L_- 0.12885 x1 0.22195 growth time/L 4.5056
+p2 8 nu 1.6654 pi/nu 1.8864 rho* 2.5013 max H L_- 0.16507 x1 0.29042 growth time/L 3.4433
+p2 27 nu 1.7888 pi/nu 1.7563 rho* 2.3451 max H L_- 0.19346 x1 0.34584 growth time/L 2.8915

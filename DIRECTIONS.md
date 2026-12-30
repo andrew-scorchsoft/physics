@@ -247,6 +247,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D280 · Can one robust energy reading force all the other clocks to agree?](#d280) | Done | For a finite network with independently adjustable site and bond terms, can a single local source rule keep one stationary energy response exact on an open set without being energy scaling in a common local basis? What does the answer imply after scalar field relaxation? |
 | Not yet | [D281 · Can one collection of quantum relationships force both energy coupling and gravitational exchange?](#d281) | Done | Can infrared dynamics select one stress tensor, produce a long-range carrier and fix the geometry measured by independent matter, light and current probes? What can finite response data actually force? |
 | Not yet | [D282 · Can a symmetry that protects a spin-two mode also force it to act on matter?](#d282) | Next | Can the mixed anomaly of two Riemann-type currents survive coupling to interacting matter and force a nonzero common pole in scattering of two unlike species, a bound state and the mode itself? |
+| Not yet | [D289 · Does the flag-space instability survive a dark bubble's wall?](#d289) | Active | With the expanding M5-brane wall in place, does the growing mode of the parent and interior AdS5 vacua still grow, and does it grow faster than the bubble forms or the wall expands? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -3642,6 +3643,21 @@ Can the mixed anomaly of two Riemann-type currents survive coupling to interacti
 - **Closest published work:** Hinterbichler et al. 2205.12272 §4.4 fix a current correlator. Etezad-Razavi et al. 2612.39790 §§3–4 start from Einstein gravity. Guo 2607.21621 v6 §5 supplies additional vertex assumptions. Searched: 30 December 2026. Paired biform, higher-form and helicity searches in START. See the primary comparisons and access limits in CARRIERS. No general matter implication located.
 - **Published problems it would move:** [Q0847 · Can gravity emerge from something simpler and still treat everything equally?](explorations/open-problems/areas/quantum-gravity.md#q0847) (give a tool: Tests whether a protected spin-two excitation has to couple to unlike matter at all.)
 - **Working notes:** [explorations/collective-gravity/CARRIERS.md](explorations/collective-gravity/CARRIERS.md)
+
+<a id="d289"></a>
+### D289 · Does the flag-space instability survive a dark bubble's wall?
+
+**Not scored yet · Active**
+
+With the expanding M5-brane wall in place, does the growing mode of the parent and interior AdS5 vacua still grow, and does it grow faster than the bubble forms or the wall expands?
+
+- **Why it matters:** It decides whether the M-theory dark bubble of October 2026 has a parent that lasts. The authors of 2610.08939 and others who work on dark bubbles could use the answer.
+- **First step:** Solve the scalar mode in de Sitter slices on both sides of a thin wall. Look for a growing trial mode that vanishes at the wall, so the wall's details don't matter.
+- **What would kill it:** A wall with positive kinetic energy removes every growing mode, or the solution isn't close to the vacuum away from the wall.
+- **Grows from:** [R366](RESULTS.md#r366)
+- **What we saw:** Gravity 36 lists the wall as its main gap. Andrew Ward asked for an independent audit of the paper and a direct answer about the wall.
+- **Closest published work:** 2610.08939 section 3.5 checks three uniform modes and leaves the full spectrum open. G36 only estimates the room the mode needs in empty AdS5. Searched: 30 December 2026. Our own repo with tools/related.py. The full literature search is part of the audit.
+- **Working notes:** [explorations/unstable-worlds/independent-audit/START.md](explorations/unstable-worlds/independent-audit/START.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

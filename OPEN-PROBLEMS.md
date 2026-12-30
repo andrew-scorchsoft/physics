@@ -252,6 +252,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D272 · Is the Hamiltonian of an equal-step lattice short-ranged once particles interact?](DIRECTIONS.md#d272) 🌱 Ours | Not linked to one yet |
 | [D275 · How close can a finite arrival detector get to the watched clock limit?](DIRECTIONS.md#d275) 🌱 Ours | Not linked to one yet |
 | [D282 · Can a symmetry that protects a spin-two mode also force it to act on matter?](DIRECTIONS.md#d282) 🌱 Ours | [Q0847 · Can gravity emerge from something simpler and still treat everything equally?](explorations/open-problems/areas/quantum-gravity.md#q0847) |
+| [D289 · Does the flag-space instability survive a dark bubble's wall?](DIRECTIONS.md#d289) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

@@ -4475,3 +4475,17 @@ spark = "D281 found that an ordinary conserved stress can align without making a
 closest = "Hinterbichler et al. 2205.12272 §4.4 fix a current correlator. Etezad-Razavi et al. 2612.39790 §§3–4 start from Einstein gravity. Guo 2607.21621 v6 §5 supplies additional vertex assumptions."
 searched = "30 December 2026. Paired biform, higher-form and helicity searches in START. See the primary comparisons and access limits in CARRIERS. No general matter implication located."
 notes = "explorations/collective-gravity/CARRIERS.md"
+
+[[direction]]
+id = "D289"
+title = "Does the flag-space instability survive a dark bubble's wall?"
+status = "active"
+question = "With the expanding M5-brane wall in place, does the growing mode of the parent and interior AdS5 vacua still grow, and does it grow faster than the bubble forms or the wall expands?"
+why = "It decides whether the M-theory dark bubble of October 2026 has a parent that lasts. The authors of 2610.08939 and others who work on dark bubbles could use the answer."
+first = "Solve the scalar mode in de Sitter slices on both sides of a thin wall. Look for a growing trial mode that vanishes at the wall, so the wall's details don't matter."
+kill = "A wall with positive kinetic energy removes every growing mode, or the solution isn't close to the vacuum away from the wall."
+from = ["R366"]
+spark = "Gravity 36 lists the wall as its main gap. Andrew Ward asked for an independent audit of the paper and a direct answer about the wall."
+closest = "2610.08939 section 3.5 checks three uniform modes and leaves the full spectrum open. G36 only estimates the room the mode needs in empty AdS5."
+searched = "30 December 2026. Our own repo with tools/related.py. The full literature search is part of the audit."
+notes = "explorations/unstable-worlds/independent-audit/START.md"

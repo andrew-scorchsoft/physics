@@ -4413,6 +4413,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** The solutions form a rational curve, and an exact 12 x 12 determinant is negative all along it. A blind agent got the same masses with its own equations. A second agent redid the determinant with no fitting, and the paper's referee reran it.
 - **How it was checked:** ♻️ Rerunnable, meaning an exact calculation, or one with every rounding error bounded, decides it, and anyone can run it
 - **Weak point:** Not a hand proof. The agents share one way of simplifying the equations. The bubble's wall isn't included. One solution was already known to decay by a bubble, and some others were already known to be unstable.
+- **Used in:** [D289](DIRECTIONS.md#d289)
 - **Source:** [G36](PAPERS.md#g36)
 
 <a id="r367"></a>
