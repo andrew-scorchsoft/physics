@@ -247,15 +247,21 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D280 · Can one robust energy reading force all the other clocks to agree?](#d280) | Done | For a finite network with independently adjustable site and bond terms, can a single local source rule keep one stationary energy response exact on an open set without being energy scaling in a common local basis? What does the answer imply after scalar field relaxation? |
 | Not yet | [D281 · Can one collection of quantum relationships force both energy coupling and gravitational exchange?](#d281) | Done | Can infrared dynamics select one stress tensor, produce a long-range carrier and fix the geometry measured by independent matter, light and current probes? What can finite response data actually force? |
 | Not yet | [D282 · Can a symmetry that protects a spin-two mode also force it to act on matter?](#d282) | Next | Can the mixed anomaly of two Riemann-type currents survive coupling to interacting matter and force a nonzero common pole in scattering of two unlike species, a bound state and the mode itself? |
-| Not yet | [D283 · Does S-duality on a D3-brane really fail the multi-instanton test?](#d283) | Active | A 2026 string field theory calculation reports a k-instanton D4F4 coupling of p(k)/k and says it rules out Green and Gutperle's S-duality formula. Does the connected, correctly normalised calculation give their divisor sum instead, for every k? |
+| Not yet | [D283 · Does S-duality on a D3-brane really fail the multi-instanton test?](#d283) | Done | A 2026 string field theory calculation reports a k-instanton D4F4 coupling of p(k)/k and says it rules out Green and Gutperle's S-duality formula. Does the connected, correctly normalised calculation give their divisor sum instead, for every k? |
 | Not yet | [D284 · Which dark sectors can fake phantom dark energy at all?](#d284) | Dropped | If dark matter never weighs less than it did at recombination, can any healthy dark sector look phantom to someone who takes the matter density from the microwave background? How much of the DESI signal is left for the best dark energy that obeys that rule, over every possible history? |
-| Not yet | [D285 · Does one matrix decide whether a multi-centre solution has time loops?](#d285) | Active | A 2017 paper conjectured that a smooth five-dimensional multi-centre supergravity solution has no closed timelike curves exactly when its bubble equation matrix is positive definite. Is that true, and does the same idea cover black hole centres and full stable causality? |
-| Not yet | [D286 · How rare can the particles demanded by weak gravity be?](#d286) | Active | The sublattice weak gravity conjecture needs a light enough particle at every k-th charge. The largest k in an explicit string model that we found in print is 5. How large can k get in models that keep some supersymmetry, and what fraction of charges can fail? |
-| Not yet | [D287 · Which searches leave proton decay nowhere to hide?](#d287) | Active | If a unified theory has both kinds of force carrier, as SO(10) does, can flavour mixing switch off every two-body proton decay to a pion, kaon or eta at once? What is the smallest set of proton and neutron searches that no choice of flavour can escape? |
-| Not yet | [D288 · Do consistency rules forbid a graviton with mass?](#d288) | Active | A 2023 paper says causality and unitarity rule out the standard theory of a massive graviton above about 30 graviton masses. A 2026 review calls that inconclusive because the argument uses momentum transfers it can't justify. Who is right, and does adding a massless graviton rescue the massive one? |
+| Not yet | [D285 · Does one matrix decide whether a multi-centre solution has time loops?](#d285) | Done | A 2017 paper conjectured that a smooth five-dimensional multi-centre supergravity solution has no closed timelike curves exactly when its bubble equation matrix is positive definite. Is that true, and does the same idea cover black hole centres and full stable causality? |
+| Not yet | [D286 · How rare can the particles demanded by weak gravity be?](#d286) | Done | The sublattice weak gravity conjecture needs a light enough particle at every k-th charge. The largest k in an explicit string model that we found in print is 5. How large can k get in models that keep some supersymmetry, and what fraction of charges can fail? |
+| Not yet | [D287 · Which searches leave proton decay nowhere to hide?](#d287) | Done | If a unified theory has both kinds of force carrier, as SO(10) does, can flavour mixing switch off every two-body proton decay to a pion, kaon or eta at once? What is the smallest set of proton and neutron searches that no choice of flavour can escape? |
+| Not yet | [D288 · Do consistency rules forbid a graviton with mass?](#d288) | Done | A 2023 paper says causality and unitarity rule out the standard theory of a massive graviton above about 30 graviton masses. A 2026 review calls that inconclusive because the argument uses momentum transfers it can't justify. Who is right, and does adding a massless graviton rescue the massive one? |
 | Not yet | [D289 · Does the flag-space instability survive a dark bubble's wall?](#d289) | Done | With the expanding M5-brane wall in place, does the growing mode of the parent and interior AdS5 vacua still grow, and does it grow faster than the bubble forms or the wall expands? |
 | Not yet | [D290 · Where does the flag-space vibration end once it's large?](#d290) | Idea | When the growing vibration of the flag-space vacua is no longer small, does the hidden space settle into another solution, and would an M5-brane there still be nearly balanced? |
 | Not yet | [D291 · Does a dark bubble's tiny dark energy survive the brane's own gravity?](#d291) | Idea | With the M5-brane placed at one point of the hidden space and its gravity included, what is the full shift of order 1/N in the balance that sets the dark energy, and does it cancel? |
+| Not yet | [D292 · Which sets of charges allow a causal multi-centre solution at all?](#d292) | Idea | The matrix test needs positions that already solve Denef's equations. For which charges is there any solution with no negative eigenvalue, and is a connected family causal exactly when a flow tree ends in it? |
+| Not yet | [D293 · What do loops put back when SO(10) hides proton decay?](#d293) | Idea | At the point where every two-body proton decay cancels at tree level, how large are the decays that one-loop corrections bring back, and is there a true ceiling on the lifetime? |
+| Not yet | [D294 · Can small momentum transfers alone rule out a massive graviton?](#d294) | Idea | With momentum transfers no larger than twice the graviton mass, is there any sum rule that excludes the last line of bimetric couplings, or the best case of massive gravity? |
+| Not yet | [D295 · Does the first correction around one D-instanton on a D3-brane vanish?](#d295) | Idea | S-duality says that the leading term around one D-instanton in the D4F4 coupling has no corrections in the string coupling. Does a direct string calculation at next order give zero? |
+| Not yet | [D296 · Is the best-shaped gravity experiment the one that classical gravity can fake?](#d296) | Idea | Interlocked combs give two bodies the strongest gravitational coupling for their mass. Does the standard classical model of gravity, Diósi–Penrose, always entangle them above a fixed coupling, so that seeing entanglement there proves nothing? |
+| Not yet | [D297 · Can a hot early universe with extra matter magnetise itself in equilibrium?](#d297) | Idea | A 2012 paper says that a lepton or baryon excess makes the hot plasma grow large-scale magnetic fields, even in full equilibrium. Is that effect exactly zero to all orders, because a uniform shift of the field is only a change of gauge? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -3655,13 +3661,14 @@ Can the mixed anomaly of two Riemann-type currents survive coupling to interacti
 <a id="d283"></a>
 ### D283 · Does S-duality on a D3-brane really fail the multi-instanton test?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 A 2026 string field theory calculation reports a k-instanton D4F4 coupling of p(k)/k and says it rules out Green and Gutperle's S-duality formula. Does the connected, correctly normalised calculation give their divisor sum instead, for every k?
 
 - **Why it matters:** If it does, a claimed failure of S-duality becomes a first-principles check of it, to every instanton number, in a coupling that supersymmetry isn't known to protect. If it doesn't, the modular formula needs replacing.
 - **First step:** Derive the power of k and the connected part without seeing our answer, and compute the unregulated integral for k = 3.
 - **What would kill it:** The published power of k is right once every factor is tracked, or the disconnected part has already been removed.
+- **How it ended:** R739, R740. At leading order the calculation gives the divisor sum, as S-duality predicts. A referee told to defend the published p(k)/k couldn't, and a direct integral for three instantons gave 1.348 against 4/3. Written up as Gravity 49.
 - **What we saw:** A scout looking for papers that contradict each other found that Dorey, Hollowood and Khoze had separated the same two numbers, the full and bulk Euler number, in 2001.
 - **Closest published work:** Green and Gutperle hep-th/0002011. Scheinpflug, Wang and Yin 2602.21281. Dorey, Hollowood and Khoze hep-th/0105090. Searched: 30 December 2026. arXiv by a scout: no correction or comment found. A full search is part of the work.
 - **Working notes:** [explorations/go-for-gold/README.md](explorations/go-for-gold/README.md)
@@ -3685,13 +3692,14 @@ If dark matter never weighs less than it did at recombination, can any healthy d
 <a id="d285"></a>
 ### D285 · Does one matrix decide whether a multi-centre solution has time loops?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 A 2017 paper conjectured that a smooth five-dimensional multi-centre supergravity solution has no closed timelike curves exactly when its bubble equation matrix is positive definite. Is that true, and does the same idea cover black hole centres and full stable causality?
 
 - **Why it matters:** People who build smooth stand-ins for black holes either test every point numerically or trust the conjecture. A proof would replace both, and an extension to black hole centres would reach people who count bound states of black holes.
 - **First step:** Referee the one-page proof of the useful direction, search the bound-state literature for it, then attack the converse, the rotation term and horizons.
 - **What would kill it:** The identity fails for some allowed charges, or the result is already in the literature on bound states of black holes.
+- **How it ended:** R727 to R730. One matrix decides causality in both directions for the STU family, with or without horizons. The 2017 conjecture follows for Abelian fields, with a stated meaning of no closed timelike curves. Written up as Gravity 46.
 - **What we saw:** A scout tried to break the conjecture and found that inverting space about any point turns the quartic invariant into the matrix applied to real vectors.
 - **Closest published work:** Avila, Ramirez and Ruiperez 1709.03985 state the conjecture and prove two centres. 2212.08585 relies on it. Searched: 30 December 2026. INSPIRE citations of 1709.03985, arXiv, Zenodo and the web by a scout. No proof found. A full search is part of the work.
 - **Published problems it would move:** [Q0867 · Is there a simple test for whether a multi-black-hole solution is healthy?](explorations/open-problems/areas/black-holes.md#q0867) (narrow it: Would replace a check at every point of space with one finite matrix for smooth multi-centre solutions.)
@@ -3700,13 +3708,14 @@ A 2017 paper conjectured that a smooth five-dimensional multi-centre supergravit
 <a id="d286"></a>
 ### D286 · How rare can the particles demanded by weak gravity be?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 The sublattice weak gravity conjecture needs a light enough particle at every k-th charge. The largest k in an explicit string model that we found in print is 5. How large can k get in models that keep some supersymmetry, and what fraction of charges can fail?
 
 - **Why it matters:** Limits on axions, dark photons and cut-offs drawn from this rule weaken as k grows. A 2022 review guessed that k stays small. A much larger k, or a proved maximum, would say how far to trust those limits.
 - **First step:** Derive the light particle list of the k = 8 model without seeing our answer, search papers citing the closest four, then maximise k over symmetries that keep eight supercharges.
 - **What would kill it:** Particles that the counting missed fill the gaps, or larger explicit gaps are already in print.
+- **How it ended:** R731, R732. The spacing reaches 15 for perturbative electric charges with 16 supercharges (8 for circle momentum alone), and at least 24 with 8 supercharges.
 - **What we saw:** A scan in this project found no gaps among geometric symmetries. A scout tried symmetries of string theory that have no geometric meaning and found gaps at once.
 - **Closest published work:** Harlow, Heidenreich, Reece and Rudelius 2201.08380. Heidenreich et al. 2502.14951. 2502.19468. 2511.09613. Searched: 30 December 2026. arXiv and web by a scout. Citing papers still to check.
 - **Published problems it would move:** [Q0996 · How rare can the particles demanded by weak gravity be?](explorations/open-problems/areas/strings.md#q0996) (narrow it: Explicit models put a floor under how rare the light charged particles can be.)
@@ -3715,13 +3724,14 @@ The sublattice weak gravity conjecture needs a light enough particle at every k-
 <a id="d287"></a>
 ### D287 · Which searches leave proton decay nowhere to hide?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 If a unified theory has both kinds of force carrier, as SO(10) does, can flavour mixing switch off every two-body proton decay to a pion, kaon or eta at once? What is the smallest set of proton and neutron searches that no choice of flavour can escape?
 
 - **Why it matters:** A 2004 lifetime ceiling said to hold for any unified theory is still quoted in a 2023 review. If it fails when both carriers interfere, proton searches alone can't close the question, and a neutron channel becomes essential for Hyper-Kamiokande, DUNE and JUNO.
 - **First step:** Derive the rates and the list of channels without seeing our answer, then try to find a hiding place the list misses.
 - **What would kill it:** The relative sign of the two carriers' terms forbids the cancellation, or real SO(10) models can't reach it.
+- **How it ended:** R733 to R735. All two-body proton decays can vanish exactly, but not together with the neutron's. Six two-body channels, or five proton channels with one three-body decay, close every exact zero. Written up as Gravity 47.
 - **What we saw:** A scout looked for a guaranteed floor for Hyper-Kamiokande and found explicit mixing matrices where every proton channel vanishes.
 - **Closest published work:** Dorsner and Fileviez Perez hep-ph/0410198. Kolešová and Malinský 1612.09178 note the interference in a numerical scan. Ohlsson 2306.02401. Searched: 30 December 2026. INSPIRE citations and arXiv by a scout. Zenodo and OpenAlex still to do.
 - **Published problems it would move:** [Q0367 · Would the ways a proton decays tell us which unified theory is right?](explorations/open-problems/areas/unification.md#q0367) (narrow it: Says exactly which decays have to be searched before a boson-driven unified theory has nowhere to hide.)
@@ -3730,13 +3740,14 @@ If a unified theory has both kinds of force carrier, as SO(10) does, can flavour
 <a id="d288"></a>
 ### D288 · Do consistency rules forbid a graviton with mass?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 A 2023 paper says causality and unitarity rule out the standard theory of a massive graviton above about 30 graviton masses. A 2026 review calls that inconclusive because the argument uses momentum transfers it can't justify. Who is right, and does adding a massless graviton rescue the massive one?
 
 - **Why it matters:** Massive gravity and its two-graviton version are still used to model dark energy and dark matter. A clear verdict would either remove them as local theories or restore them.
 - **First step:** Referee the claim that the high-energy form of the sum rule avoids the review's objection. Then run the same test on published two-graviton amplitudes.
 - **What would kill it:** The analyticity theorem doesn't cover spinning particles at the momentum transfers needed, or the massless pole removes the bound.
+- **How it ended:** R736 to R738. The bound on massive gravity stands only for a tree-level completion, as de Rham says. Under that condition a massless graviton doesn't help: new states are needed below about 71 graviton masses. Written up as Gravity 48.
 - **What we saw:** A scout looking for two papers in conflict rebuilt the amplitude and found that the bound survives at eight times the graviton mass, but not at the review's limit of twice the mass.
 - **Closest published work:** Bellazzini, Isabella, Ricossa and Riva 2304.02550. De Rham and Tolley 2607.15507. Herber, Flinckman and Hassan 2609.10760. Searched: 30 December 2026. INSPIRE and arXiv by a scout. No reply to the review found.
 - **Published problems it would move:** [Q0433 · Exactly how light can a massive graviton be before its theory fails?](explorations/open-problems/areas/quantum-gravity.md#q0433) (narrow it: Decides whether the published bound on dRGT may use the momentum transfers it needs.)
@@ -3787,6 +3798,96 @@ With the M5-brane placed at one point of the hidden space and its gravity includ
 - **What we saw:** Two agents checking the wall for the Gravity 36 audit both found the averaged shift, and it was much larger than the tuning.
 - **Closest published work:** 2211.10191 and 2311.14589 get dark energy from 1/N quantum and string corrections in string dark bubbles. 2612.31519, section 8, says the size of corrections to the averaged picture isn't known. Searched: 30 December 2026. A light search of INSPIRE, arXiv and the web, and the text of ten dark bubble papers.
 - **Working notes:** [explorations/unstable-worlds/independent-audit/D5-backreaction-blind.md](explorations/unstable-worlds/independent-audit/D5-backreaction-blind.md)
+
+<a id="d292"></a>
+### D292 · Which sets of charges allow a causal multi-centre solution at all?
+
+**Not scored yet · Idea**
+
+The matrix test needs positions that already solve Denef's equations. For which charges is there any solution with no negative eigenvalue, and is a connected family causal exactly when a flow tree ends in it?
+
+- **Why it matters:** People who count bound states of black holes need to know which charges bind, not only whether one solution is healthy. It would test the split attractor conjecture.
+- **First step:** For three centres, scan charges and positions with the matrix, and compare the causal families with the list of flow trees.
+- **What would kill it:** One family that is causal but has no flow tree, or the reverse. That would answer it.
+- **Grows from:** [R727](RESULTS.md#r727), [R728](RESULTS.md#r728), [R729](RESULTS.md#r729)
+- **What we saw:** Causality turned out to be constant along a connected family, so the question moved from positions to charges.
+- **Closest published work:** Denef and Moore hep-th/0702146 call a criterion in terms of charges alone probably too much to hope for. Manschot, Pioline and Sen 1103.1887. Searched: 30 December 2026. The two searches for Gravity 46, plus one arXiv query.
+- **Working notes:** [papers/gravity/gravity-46/README.md](papers/gravity/gravity-46/README.md)
+
+<a id="d293"></a>
+### D293 · What do loops put back when SO(10) hides proton decay?
+
+**Not scored yet · Idea**
+
+At the point where every two-body proton decay cancels at tree level, how large are the decays that one-loop corrections bring back, and is there a true ceiling on the lifetime?
+
+- **Why it matters:** It decides if the hiding place is real or only an artefact of the simplest calculation. Hyper-Kamiokande, DUNE and JUNO teams could use a ceiling that holds for complete models.
+- **First step:** List the loops that don't just shift the flavour matrices, starting with W exchange between quarks and leptons, and estimate the largest.
+- **What would kill it:** Every loop can be absorbed into the free flavour matrices, so the zero only moves.
+- **Grows from:** [R733](RESULTS.md#r733), [R735](RESULTS.md#r735)
+- **What we saw:** A referee pointed out that what is left at our best point is smaller than a typical loop correction.
+- **Closest published work:** Kolešová and Malinský 1612.09178 scan SO(10) at tree level. Doršner and Fileviez Pérez hep-ph/0410198. Searched: 30 December 2026. The search for Gravity 47, plus one arXiv query on loops, flavour and SO(10) proton decay.
+- **Published problems it would move:** [Q0367 · Would the ways a proton decays tell us which unified theory is right?](explorations/open-problems/areas/unification.md#q0367) (give a tool: Turns a tree-level list of decays into one that a complete unified theory can be held to.)
+- **Working notes:** [papers/gravity/gravity-47/README.md](papers/gravity/gravity-47/README.md)
+
+<a id="d294"></a>
+### D294 · Can small momentum transfers alone rule out a massive graviton?
+
+**Not scored yet · Idea**
+
+With momentum transfers no larger than twice the graviton mass, is there any sum rule that excludes the last line of bimetric couplings, or the best case of massive gravity?
+
+- **Why it matters:** It's the step that divides the experts. An exclusion inside that range would settle a dispute between published papers. Showing that none is possible would restore the theories.
+- **First step:** Work out how large the failure can be inside the safe range, then see if nonlinear unitarity can detect something that small.
+- **What would kill it:** A consistent-looking amplitude that agrees with the theory in the safe range, with no light new states.
+- **Grows from:** [R736](RESULTS.md#r736), [R737](RESULTS.md#r737)
+- **What we saw:** Our exclusion, like the published one, needs hundreds of graviton masses squared. A scout found that violations inside the safe range can be below one part in a billion.
+- **Closest published work:** De Rham 2607.15507, section 6. Bellazzini and co-authors 2304.02550. Searched: 30 December 2026. The search for Gravity 48.
+- **Published problems it would move:** [Q0433 · Exactly how light can a massive graviton be before its theory fails?](explorations/open-problems/areas/quantum-gravity.md#q0433) (narrow it: Uses only the region where analyticity is on firm ground, so the answer would hold without a tree-level assumption.)
+- **Working notes:** [papers/gravity/gravity-48/README.md](papers/gravity/gravity-48/README.md)
+
+<a id="d295"></a>
+### D295 · Does the first correction around one D-instanton on a D3-brane vanish?
+
+**Not scored yet · Idea**
+
+S-duality says that the leading term around one D-instanton in the D4F4 coupling has no corrections in the string coupling. Does a direct string calculation at next order give zero?
+
+- **Why it matters:** If it's zero, something unknown protects a coupling that supersymmetry doesn't. If it isn't, the 2000 formula is wrong after all and S-duality needs a different function. Either answer would interest people who test string dualities.
+- **First step:** Set up the next-order diagrams with the string field theory method of 2602.21281, and count which ones can contribute.
+- **What would kill it:** The next-order calculation needs terms that nobody can fix yet, or the answer is already in print.
+- **Grows from:** [R739](RESULTS.md#r739)
+- **What we saw:** The leading terms agree with S-duality for every number of instantons, so the first real chance of failure is the next order.
+- **Closest published work:** Scheinpflug, Wang and Yin 2602.21281 have the leading order and the method. Green and Gutperle hep-th/0002011. Searched: 30 December 2026. The search for Gravity 49, plus two arXiv queries.
+- **Working notes:** [papers/gravity/gravity-49/README.md](papers/gravity/gravity-49/README.md)
+
+<a id="d296"></a>
+### D296 · Is the best-shaped gravity experiment the one that classical gravity can fake?
+
+**Not scored yet · Idea**
+
+Interlocked combs give two bodies the strongest gravitational coupling for their mass. Does the standard classical model of gravity, Diósi–Penrose, always entangle them above a fixed coupling, so that seeing entanglement there proves nothing?
+
+- **Why it matters:** Groups designing tests with oscillators are advised to use combs. A design rule would say how far to back off so that the test still tells quantum gravity from classical.
+- **First step:** Have a fresh agent prove or break the threshold Λ = 4π(√2 − 1), about 5.21, including unequal masses.
+- **What would kill it:** The model's entanglement for combs is already in print, or the threshold fails for unequal masses.
+- **What we saw:** A scout put a 2024 limit on shapes next to a December 2026 condition for classical gravity to entangle plates.
+- **Closest published work:** Tang and co-authors 2411.12631 recommend combs. Layton and Panella 2612.39828 treat interleaved plates. Braccini and co-authors 2611.38148 treat bodies side by side. Searched: 30 December 2026. A scout's search and one more arXiv query. A full search is still to do.
+- **Working notes:** [explorations/go-for-gold/scouts/quantum.md](explorations/go-for-gold/scouts/quantum.md)
+
+<a id="d297"></a>
+### D297 · Can a hot early universe with extra matter magnetise itself in equilibrium?
+
+**Not scored yet · Idea**
+
+A 2012 paper says that a lepton or baryon excess makes the hot plasma grow large-scale magnetic fields, even in full equilibrium. Is that effect exactly zero to all orders, because a uniform shift of the field is only a change of gauge?
+
+- **Why it matters:** The paper is still cited as a source of the first magnetic fields. An exact zero would close that route, and tell the authors of a 2026 comment which diagrams must cancel.
+- **First step:** Write the lattice proof for photons with the weak contact interaction, then find which two-loop pieces cancel.
+- **What would kill it:** A referee shows that the argument misses a surface term, or that it's a known case of Bloch's theorem.
+- **What we saw:** A scout found two papers with different nonzero answers for the same coefficient, and a gauge argument that both should be zero.
+- **Closest published work:** Boyarsky, Ruchayskiy and Shaposhnikov 1204.3604. The comment 2611.04304. Yamamoto 1502.01547 and Watanabe 1904.02700 on Bloch's theorem. Searched: 30 December 2026. A scout's search and one more arXiv query. A full search is still to do.
+- **Working notes:** [explorations/go-for-gold/scouts/clashes.md](explorations/go-for-gold/scouts/clashes.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

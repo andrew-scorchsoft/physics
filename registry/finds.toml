@@ -4817,3 +4817,90 @@ searched = "30 December 2026: INSPIRE, arXiv and the web, then the source text o
 paper = "no"
 paper_note = "It needs the full calculation in D291 first."
 notes = "explorations/unstable-worlds/independent-audit/D5-backreaction-blind.md"
+
+[[find]]
+id = "N306"
+title = "One matrix decides which multi-centre black holes are causal"
+use = "People who build smooth stand-ins for black holes, or count bound states of black holes, can test one small matrix instead of every point in space."
+size = "useful"
+results = ["R727", "R728", "R729", "R730"]
+closest = "Avila, Ramírez and Ruipérez (1709.03985) conjectured the five-dimensional version and proved two centres. Gaasbeek (1203.4752) has a two-way test for two scaling centres. S. Kang (Zenodo 25689429) has a one-way bound for one three-centre family."
+ours = "We found no earlier example of the general matrix, the complex kernel, the energy identity, or the proof that causality is constant along connected families."
+search = "full"
+searched = "30 December 2026: arXiv, INSPIRE citation lists, Zenodo and the web, by two agents. We couldn't find a copy of Gaasbeek's 2007 thesis. See PRIOR-WORK.md and PRIOR-WORK-2.md in explorations/go-for-gold/bubbles."
+paper = "G46"
+paper_note = "In Gravity 46. It needs one fresh read of the late changes, then a specialist."
+notes = "explorations/go-for-gold/bubbles/EXTEND.md"
+tell = "It answers questions asked in print by the authors of 1709.03985, 1712.07092 and 1103.1887. Nobody has been written to. It would be better to have a last fresh read of the changed proofs first."
+
+[[find]]
+id = "N307"
+title = "How rare can the particles demanded by weak gravity be?"
+use = "People who use the sublattice weak gravity rule can see how large the gaps get in explicit string models, and that the failing share matters more than the spacing."
+size = "useful"
+results = ["R731", "R732"]
+closest = "2502.14951 has the mechanism, and argues for 21 or more in a supergravity model with no known string version. 1606.08437 has a k = 3 example that already fails off the supersymmetric charges. The largest explicit string value we found in print was 5."
+ours = "We found no earlier example of an explicit string model with a spacing above 5, or of an exact maximum over a class."
+search = "full"
+searched = "30 December 2026: 583 citing papers filtered by title and abstract, INSPIRE full text, OpenAlex and arXiv. See explorations/go-for-gold/gaps/PRIOR-WORK.md."
+paper = "maybe"
+paper_note = "Needs the sketch for neutral massless roots turned into a proof, and a fresh read of the fixes."
+notes = "explorations/go-for-gold/gaps/MAX.md"
+
+[[find]]
+id = "N308"
+title = "Which searches leave proton decay nowhere to hide"
+use = "Groups planning nucleon decay searches can see which channels close every exact hiding place, and why a neutron channel matters. Theorists can stop quoting one lifetime ceiling as true for any unified theory."
+size = "useful"
+results = ["R733", "R734", "R735"]
+closest = "Kolešová and Malinský (1612.09178) saw the interference and lifetimes about 1,000 times longer. Doršner and Fileviez Pérez (hep-ph/0410198) have the ceiling. Fan, Liao and Ma have the three-body rates."
+ours = "We found no earlier example of the exact two-body zero, its condition, the six-channel and five-channel sets, or the limit set by three-body decays."
+search = "full"
+searched = "30 December 2026: INSPIRE citation lists, arXiv, Zenodo and the web. Nandi, Stern and Sudarshan (1982) treats an arbitrary gauge group and we could only read the abstract."
+paper = "G47"
+paper_note = "In Gravity 47. Version 3 needs one fresh read."
+notes = "explorations/go-for-gold/scouts/unification.md"
+
+[[find]]
+id = "N309"
+title = "A massless graviton only delays the failure of a massive one"
+use = "Specialists in dispersive bounds can test the published functionals, or reuse the exact crossing code for other massive particles with spin."
+size = "useful"
+results = ["R736", "R737"]
+closest = "Bellazzini and co-authors (2304.02550) for massive gravity alone. Bonifacio and co-authors (1712.10020) limit the bimetric theory with time delays. Caron-Huot and co-authors (2102.08951) tame the massless pole."
+ours = "We found no earlier example of dispersion relations applied to bimetric gravity with the massless pole kept."
+search = "full"
+searched = "30 December 2026: titles of papers citing nine close ones, 31 arXiv queries, Zenodo, GitHub and the web. Mostly by title and abstract. See explorations/go-for-gold/massive/PRIOR-WORK.md."
+paper = "G48"
+paper_note = "In Gravity 48. Version 2 needs one fresh read. The assumptions decide its value."
+notes = "explorations/go-for-gold/massive/BIMETRIC.md"
+
+[[find]]
+id = "N310"
+title = "A counterexample to a published growth theorem for massive spin-2 particles"
+use = "People who use the classical Regge growth conjecture should know that the published proof seems to have a sign error, and that one bimetric theory passes the test."
+size = "useful"
+results = ["R738"]
+closest = "Quirant (2405.10100) already noted in print that the conclusion is in tension with Chowdhury and co-authors (2311.17015)."
+ours = "We found no earlier example of the explicit bimetric counterexample, or of the sign that seems to explain it."
+search = "full"
+searched = "30 December 2026: all six papers citing 2311.00022, arXiv, Zenodo and the web."
+paper = "G48"
+paper_note = "In Gravity 48, section 5. It could stand alone as a short comment."
+notes = "papers/gravity/gravity-48/reviews/referee-A.md"
+tell = "The authors of 2311.00022. Two agents checked it separately, one starting from their paper. It passes the first test in OUTBOX.md. Nobody has been written to."
+
+[[find]]
+id = "N311"
+title = "String theory passes the D3-brane test it was said to fail"
+use = "People who study D-instantons or higher-derivative terms on branes should use the divisor sum, and shouldn't treat Green and Gutperle's formula as ruled out by this calculation."
+size = "useful"
+results = ["R739", "R740"]
+closest = "Dorey, Hollowood and Khoze (hep-th/0105090) have both numbers and which integral gives which. Bachas, Bain and Green (hep-th/9903210) linked the divisor sum to the same bulk term."
+ours = "We found no earlier comment on 2602.21281. The power of k, the plateau formula, the argument from a compact space and the three-instanton number are ours, as far as we found."
+search = "full"
+searched = "30 December 2026: all four papers citing 2602.21281, arXiv, INSPIRE, Zenodo, GitHub and the web. Thinner for generalised Kummer varieties. See explorations/go-for-gold/dinstantons/PRIOR-WORK.md."
+paper = "G49"
+paper_note = "In Gravity 49. Version 2 needs one fresh read."
+notes = "explorations/go-for-gold/dinstantons/README.md"
+tell = "The authors of 2602.21281. Two later papers repeat the claim (2612.27028 and 2612.31208). A referee told to defend it couldn't. It passes the first test in OUTBOX.md. Nobody has been written to."

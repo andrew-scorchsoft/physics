@@ -156,6 +156,10 @@ def page_map():
     short.update({"G42": "Clock shifts and slow radiation", "F19": "A second tuned mode"})
     short["G44"] = "The signed causal-set signal"
     short["G45"] = "Three clocks and a reversed pulse"
+    short["G46"] = "Matrix test for time loops"
+    short["G47"] = "Hidden proton decay"
+    short["G48"] = "Two gravitons"
+    short["G49"] = "D-instantons on a D3-brane"
     short["G43"] = "Bound modes of a plucked sphere"
     short.update({"G39": "Two interval lengths", "G40": "Finite boundary balls"})
     o = [NOTE.format("papers, results, claims and directions") .replace(".toml", "") + "# How it all fits together\n", "It began with one question in 2024 and split into two lines of work: the dark universe, and what gravity's mathematics can prove.\n", "## Papers\n",

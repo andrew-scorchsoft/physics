@@ -1121,3 +1121,63 @@ Can a resolved two-clock waveform predict the mean phase measured with a third c
 - **AI used:** OpenAI Codex
   - OpenAI Codex: literature searches, mathematical derivations, simulations, writing and internal reviews. Andrew Ward proposed the phase and geometry questions and specified the experimental comparison.
 - **Checks so far:** Independent derivation of the large-radius comparison, second fixed-radius derivation with the forecast disclosed, two independent numerical methods and manuscript review. Internal AI checks only.
+
+<a id="g46"></a>
+## G46 · One matrix decides which multi-centre black holes are causal
+
+🟢 Current · 2026-12-30 · [PDF](papers/gravity/gravity-46/one-matrix-decides-causality.pdf) · [Source and files](papers/gravity/gravity-46)
+
+Can you tell if a space full of black holes lets you visit your own past without checking every point? For a wide class of supergravity solutions, one small matrix decides.
+
+**Verdict:** A test in both directions, with proofs. It settles most of a 2017 conjecture and explains why entropies add up as Denef suggested. It covers classical solutions with Abelian fields. No specialist has checked it.
+
+- **Results:** [R727](RESULTS.md#r727), [R728](RESULTS.md#r728), [R729](RESULTS.md#r729), [R730](RESULTS.md#r730)
+- **What it leaves open:** Does a positive quartic invariant alone force the matrix to be positive? Which charges allow a causal solution at all (D292)? Is there a matrix for other models or non-Abelian fields?
+- **AI used:** Claude, with parallel agents for proofs, searches and checks
+  - Claude: a scout found the matrix identity, and other agents extended it, searched, refereed and wrote it up. The lead agent checked the late steps by hand. Andrew Ward asked for the search for a breakthrough and chose the parallel approach.
+- **Checks so far:** Two agents refereed it in turn with their own code. Another proved both directions knowing only the criterion. They found circular reasoning, a hole in the recipe and overclaims, all fixed. The last fixes were checked only by the referee who wrote them and the lead agent.
+
+<a id="g47"></a>
+## G47 · Two-body proton decay can vanish at tree level in SO(10), but not together with neutron decay
+
+🟢 Current · 2026-12-30 · [PDF](papers/gravity/gravity-47/two-body-proton-decay.pdf) · [Source and files](papers/gravity/gravity-47)
+
+Could the unmeasured mixing of particle families hide proton decay? With both kinds of SO(10) force carrier, all of the proton's two-body decays can cancel. Three-body decays and neutrons then give it away.
+
+**Verdict:** Exact at tree level, but finely tuned. It gives the sets of searches that close every exact hiding place, and shows that a widely quoted lifetime ceiling isn't general. Interference was already seen in 2016. No specialist has checked it.
+
+- **Results:** [R733](RESULTS.md#r733), [R734](RESULTS.md#r734), [R735](RESULTS.md#r735)
+- **What it leaves open:** What do loops put back at the zero (D293)? How fast is the decay to an antineutrino, a kaon and a pion? Could a flavour symmetry make the zero natural? Does a complete SO(10) model survive there?
+- **AI used:** Claude, with parallel agents for derivations, searches and checks
+  - Claude: a scout found the zero, a blind agent rederived the rates, a third wrote the paper, and two refereed it. The lead agent made the version 3 changes. Andrew Ward asked for the search for a breakthrough and gave permission for the edits.
+- **Checks so far:** The first referee showed that version 1's main claim about the lifetime ceiling was wrong, because a three-body decay was missing. The second recomputed the lifetimes in version 2 with separate code and agreed to about 2%. Version 3 makes its fixes. Nobody has read version 3 in full.
+
+<a id="g48"></a>
+## G48 · Does a massless graviton rescue a massive one?
+
+🟢 Current · 2026-12-30 · [PDF](papers/gravity/gravity-48/does-a-massless-graviton-rescue-a-massive-one.pdf) · [Source and files](papers/gravity/gravity-48)
+
+A theory with only a massive graviton is thought to fail near 30 graviton masses. Does adding an ordinary massless graviton, as most model builders do, save it?
+
+**Verdict:** No, if the theory has a weakly coupled completion with the usual analyticity. It then needs new states below about 71 graviton masses. The analyticity is unproven and disputed. Along the way, a counterexample to a published growth theorem. No specialist has checked it.
+
+- **Results:** [R736](RESULTS.md#r736), [R737](RESULTS.md#r737), [R738](RESULTS.md#r738)
+- **What it leaves open:** Does the exclusion survive if only small momentum transfers are used (D294)? What is the least that must be added below the cutoff? Is there a version for an expanding universe? What is the corrected growth theorem?
+- **AI used:** Claude, with parallel agents for calculations, searches and checks
+  - Claude: a scout found the dispute, one agent found the exclusion, a second found two of the three functionals, a third wrote the paper, and two refereed it. Andrew Ward asked for the search for a breakthrough.
+- **Checks so far:** One referee checked the counterexample from the original paper before reading ours. The other redid the proof, certified the functionals and said the headline was too strong and the dark matter use wrong. Both are fixed in version 2, which nobody has refereed.
+
+<a id="g49"></a>
+## G49 · Counting D-instantons on a D3-brane
+
+🟢 Current · 2026-12-30 · [PDF](papers/gravity/gravity-49/counting-d-instantons-on-a-d3-brane.pdf) · [Source and files](papers/gravity/gravity-49)
+
+A 2026 string calculation said that an S-duality formula from 2000 fails when several D-instantons act together. We follow the calculation and find that the formula passes.
+
+**Verdict:** The published count includes instantons that sit far apart, and has one power of k too many. Corrected, it gives the divisor sum S-duality predicts, at leading order. The key fact dates from 2001. For two or more instantons some steps are argued, not proved. No specialist has checked it.
+
+- **Results:** [R739](RESULTS.md#r739), [R740](RESULTS.md#r740)
+- **What it leaves open:** Does the first string-coupling correction around one D-instanton vanish, as the formula says (D295)? Is there a hidden reason for agreement beyond leading order? Can the argued steps be proved?
+- **AI used:** Claude, with parallel agents for derivations, searches and checks
+  - Claude: a scout found the clash, a second agent rederived the answer from the papers, a third wrote the paper, and a fourth refereed it. The lead agent checked the count for up to eight instantons and the power counting for the protected coupling. Andrew Ward asked for the search for a breakthrough.
+- **Checks so far:** A referee told to defend the published answer couldn't, and tested three instantons directly. They found missing credit and an overclaim at two instantons, fixed in version 2, which nobody has refereed.

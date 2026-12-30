@@ -84,9 +84,11 @@ Named models at x = 0.5 and log 75, leading order (`models.py`):
 
 **Second method.** `primal.py` searches directly for positive weights instead of a contradiction. It finds the same switch from possible to impossible as `dual.py` in all six cases tried. The referee's separate dRGT code puts the switch at |t| ≈ 37m² over all couplings, and ours peaks at 34m² on a coarse grid.
 
+**The later figures are in [Gravity 48](../../../papers/gravity/gravity-48/README.md).** With exact crossing they are 126, 71 and 30 graviton masses, and its referee made the headline conditional on a tree-level completion. Where the two differ, use the paper.
+
 ## What about weak massive coupling?
 
-There is no such regime. The dangerous growth has strength 1/M_eff², which is at least four times gravity's 1/M_Pl², because x(1−x) ≤ 1/4 (PROVED). Spin-2 dark matter that barely touches ordinary matter has very unequal Planck masses. That puts it close to the dRGT column, the most excluded one. How it couples to matter doesn't enter.
+There is no regime where the dangerous growth is weaker than gravity. (That is about self-scattering only. The coupling to ordinary matter can be tiny, and some helicities can have no massive exchange at all.) The growth has strength 1/M_eff², which is at least four times gravity's 1/M_Pl², because x(1−x) ≤ 1/4 (PROVED). Spin-2 dark matter that barely touches ordinary matter has very unequal Planck masses. That puts it close to the dRGT column, the most excluded one. How it couples to matter doesn't enter.
 
 For massive strength g² and massless strength G, exclusion at |t| = T needs roughly g²(T/m²)² ≳ 2,000 G ln(mL), read off the table.
 

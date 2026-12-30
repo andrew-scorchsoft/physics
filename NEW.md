@@ -228,6 +228,12 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N301](#n301) | How much can overlapping interactions spoil a measurement of energy? | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N302](#n302) | When do two changes of load expose a hidden coupling to energy? | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N303](#n303) | When do three probes or three speeds require massless spin-two exchange? | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N306](#n306) | One matrix decides which multi-centre black holes are causal | ✅ Proved | 🔎 Full search | In [G46](PAPERS.md#g46) |
+| [N307](#n307) | How rare can the particles demanded by weak gravity be? | 🔗 Conditional | 🔎 Full search | Maybe a paper |
+| [N308](#n308) | Which searches leave proton decay nowhere to hide | 🔢 Numerical | 🔎 Full search | In [G47](PAPERS.md#g47) |
+| [N309](#n309) | A massless graviton only delays the failure of a massive one | 🔗 Conditional | 🔎 Full search | In [G48](PAPERS.md#g48) |
+| [N310](#n310) | A counterexample to a published growth theorem for massive spin-2 particles | 🔢 Numerical | 🔎 Full search | In [G48](PAPERS.md#g48) |
+| [N311](#n311) | String theory passes the D3-brane test it was said to fail | 🔗 Conditional | 🔎 Full search | In [G49](PAPERS.md#g49) |
 
 ## Small, but we found nobody who'd done it
 
@@ -4381,6 +4387,88 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** It needs the full calculation in D291 first.
 - **The full record:** [R726](RESULTS.md#r726)
 - **Working notes:** [explorations/unstable-worlds/independent-audit/D5-backreaction-blind.md](explorations/unstable-worlds/independent-audit/D5-backreaction-blind.md)
+
+<a id="n306"></a>
+### N306 · One matrix decides which multi-centre black holes are causal
+
+✅ Proved · 🔎 Full search · In [G46](PAPERS.md#g46)
+
+- **Who could use it:** People who build smooth stand-ins for black holes, or count bound states of black holes, can test one small matrix instead of every point in space.
+- **Closest earlier work:** Avila, Ramírez and Ruipérez (1709.03985) conjectured the five-dimensional version and proved two centres. Gaasbeek (1203.4752) has a two-way test for two scaling centres. S. Kang (Zenodo 25689429) has a one-way bound for one three-centre family.
+- **What we add:** We found no earlier example of the general matrix, the complex kernel, the energy identity, or the proof that causality is constant along connected families.
+- **What we searched:** 30 December 2026: arXiv, INSPIRE citation lists, Zenodo and the web, by two agents. We couldn't find a copy of Gaasbeek's 2007 thesis. See PRIOR-WORK.md and PRIOR-WORK-2.md in explorations/go-for-gold/bubbles.
+- **Paper:** In Gravity 46. It needs one fresh read of the late changes, then a specialist.
+- **Who might want to know:** It answers questions asked in print by the authors of 1709.03985, 1712.07092 and 1103.1887. Nobody has been written to. It would be better to have a last fresh read of the changed proofs first.
+- **The full record:** [R727](RESULTS.md#r727), [R728](RESULTS.md#r728), [R729](RESULTS.md#r729), [R730](RESULTS.md#r730)
+- **Working notes:** [explorations/go-for-gold/bubbles/EXTEND.md](explorations/go-for-gold/bubbles/EXTEND.md)
+
+<a id="n307"></a>
+### N307 · How rare can the particles demanded by weak gravity be?
+
+🔗 Conditional · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** People who use the sublattice weak gravity rule can see how large the gaps get in explicit string models, and that the failing share matters more than the spacing.
+- **Closest earlier work:** 2502.14951 has the mechanism, and argues for 21 or more in a supergravity model with no known string version. 1606.08437 has a k = 3 example that already fails off the supersymmetric charges. The largest explicit string value we found in print was 5.
+- **What we add:** We found no earlier example of an explicit string model with a spacing above 5, or of an exact maximum over a class.
+- **What we searched:** 30 December 2026: 583 citing papers filtered by title and abstract, INSPIRE full text, OpenAlex and arXiv. See explorations/go-for-gold/gaps/PRIOR-WORK.md.
+- **Paper:** Needs the sketch for neutral massless roots turned into a proof, and a fresh read of the fixes.
+- **The full record:** [R731](RESULTS.md#r731), [R732](RESULTS.md#r732)
+- **Working notes:** [explorations/go-for-gold/gaps/MAX.md](explorations/go-for-gold/gaps/MAX.md)
+
+<a id="n308"></a>
+### N308 · Which searches leave proton decay nowhere to hide
+
+🔢 Numerical · 🔎 Full search · In [G47](PAPERS.md#g47)
+
+- **Who could use it:** Groups planning nucleon decay searches can see which channels close every exact hiding place, and why a neutron channel matters. Theorists can stop quoting one lifetime ceiling as true for any unified theory.
+- **Closest earlier work:** Kolešová and Malinský (1612.09178) saw the interference and lifetimes about 1,000 times longer. Doršner and Fileviez Pérez (hep-ph/0410198) have the ceiling. Fan, Liao and Ma have the three-body rates.
+- **What we add:** We found no earlier example of the exact two-body zero, its condition, the six-channel and five-channel sets, or the limit set by three-body decays.
+- **What we searched:** 30 December 2026: INSPIRE citation lists, arXiv, Zenodo and the web. Nandi, Stern and Sudarshan (1982) treats an arbitrary gauge group and we could only read the abstract.
+- **Paper:** In Gravity 47. Version 3 needs one fresh read.
+- **The full record:** [R733](RESULTS.md#r733), [R734](RESULTS.md#r734), [R735](RESULTS.md#r735)
+- **Working notes:** [explorations/go-for-gold/scouts/unification.md](explorations/go-for-gold/scouts/unification.md)
+
+<a id="n309"></a>
+### N309 · A massless graviton only delays the failure of a massive one
+
+🔗 Conditional · 🔎 Full search · In [G48](PAPERS.md#g48)
+
+- **Who could use it:** Specialists in dispersive bounds can test the published functionals, or reuse the exact crossing code for other massive particles with spin.
+- **Closest earlier work:** Bellazzini and co-authors (2304.02550) for massive gravity alone. Bonifacio and co-authors (1712.10020) limit the bimetric theory with time delays. Caron-Huot and co-authors (2102.08951) tame the massless pole.
+- **What we add:** We found no earlier example of dispersion relations applied to bimetric gravity with the massless pole kept.
+- **What we searched:** 30 December 2026: titles of papers citing nine close ones, 31 arXiv queries, Zenodo, GitHub and the web. Mostly by title and abstract. See explorations/go-for-gold/massive/PRIOR-WORK.md.
+- **Paper:** In Gravity 48. Version 2 needs one fresh read. The assumptions decide its value.
+- **The full record:** [R736](RESULTS.md#r736), [R737](RESULTS.md#r737)
+- **Working notes:** [explorations/go-for-gold/massive/BIMETRIC.md](explorations/go-for-gold/massive/BIMETRIC.md)
+
+<a id="n310"></a>
+### N310 · A counterexample to a published growth theorem for massive spin-2 particles
+
+🔢 Numerical · 🔎 Full search · In [G48](PAPERS.md#g48)
+
+- **Who could use it:** People who use the classical Regge growth conjecture should know that the published proof seems to have a sign error, and that one bimetric theory passes the test.
+- **Closest earlier work:** Quirant (2405.10100) already noted in print that the conclusion is in tension with Chowdhury and co-authors (2311.17015).
+- **What we add:** We found no earlier example of the explicit bimetric counterexample, or of the sign that seems to explain it.
+- **What we searched:** 30 December 2026: all six papers citing 2311.00022, arXiv, Zenodo and the web.
+- **Weak point:** The original Mathematica wasn't rerun, and the general case with more derivatives wasn't redone. The authors' physical conclusion may still hold.
+- **Paper:** In Gravity 48, section 5. It could stand alone as a short comment.
+- **Who might want to know:** The authors of 2311.00022. Two agents checked it separately, one starting from their paper. It passes the first test in OUTBOX.md. Nobody has been written to.
+- **The full record:** [R738](RESULTS.md#r738)
+- **Working notes:** [papers/gravity/gravity-48/reviews/referee-A.md](papers/gravity/gravity-48/reviews/referee-A.md)
+
+<a id="n311"></a>
+### N311 · String theory passes the D3-brane test it was said to fail
+
+🔗 Conditional · 🔎 Full search · In [G49](PAPERS.md#g49)
+
+- **Who could use it:** People who study D-instantons or higher-derivative terms on branes should use the divisor sum, and shouldn't treat Green and Gutperle's formula as ruled out by this calculation.
+- **Closest earlier work:** Dorey, Hollowood and Khoze (hep-th/0105090) have both numbers and which integral gives which. Bachas, Bain and Green (hep-th/9903210) linked the divisor sum to the same bulk term.
+- **What we add:** We found no earlier comment on 2602.21281. The power of k, the plateau formula, the argument from a compact space and the three-instanton number are ours, as far as we found.
+- **What we searched:** 30 December 2026: all four papers citing 2602.21281, arXiv, INSPIRE, Zenodo, GitHub and the web. Thinner for generalised Kummer varieties. See explorations/go-for-gold/dinstantons/PRIOR-WORK.md.
+- **Paper:** In Gravity 49. Version 2 needs one fresh read.
+- **Who might want to know:** The authors of 2602.21281. Two later papers repeat the claim (2612.27028 and 2612.31208). A referee told to defend it couldn't. It passes the first test in OUTBOX.md. Nobody has been written to.
+- **The full record:** [R739](RESULTS.md#r739), [R740](RESULTS.md#r740)
+- **Working notes:** [explorations/go-for-gold/dinstantons/README.md](explorations/go-for-gold/dinstantons/README.md)
 
 ## What we left out, and why
 

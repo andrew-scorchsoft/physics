@@ -17,7 +17,7 @@ This shows what we've recorded for each paper, and what it still needs before it
 | --- | --- |
 | 🟢 A person has checked it | 0 |
 | 🔵 AI checks done | 27 |
-| 🟠 AI checks incomplete | 39 |
+| 🟠 AI checks incomplete | 43 |
 | ⚫ Not for sharing | 6 |
 
 ## The papers
@@ -90,6 +90,10 @@ This shows what we've recorded for each paper, and what it still needs before it
 | **[G36](PAPERS.md#g36)** The flag-space solutions behind M-theory dark bubbles are unstable | 🟠 AI checks incomplete | ✅ Full | 🟠 2 of 3 | ⚪ Not recorded | No | No |
 | **[G37](PAPERS.md#g37)** Is the vacuum the most entangled state of a ball once gravitons count? | 🟠 AI checks incomplete | ✅ Full | ✅ All 5 | 🟠 Changed since | No | No |
 | **[G44](PAPERS.md#g44)** From a prescribed layer to a signed signal | 🟠 AI checks incomplete | ✅ Full | 🟠 6 of 8 | ✅ Final text | No | No |
+| **[G46](PAPERS.md#g46)** One matrix decides which multi-centre black holes are causal | 🟠 AI checks incomplete | ✅ Full | ✅ All 4 | 🟠 Changed since | No | No |
+| **[G47](PAPERS.md#g47)** Two-body proton decay can vanish at tree level in SO(10), but not together with neutron decay | 🟠 AI checks incomplete | ✅ Full | 🟠 2 of 3 | 🟠 Changed since | No | No |
+| **[G48](PAPERS.md#g48)** Does a massless graviton rescue a massive one? | 🟠 AI checks incomplete | ✅ Full | 🟠 1 of 3 | 🟠 Changed since | No | No |
+| **[G49](PAPERS.md#g49)** Counting D-instantons on a D3-brane | 🟠 AI checks incomplete | ✅ Full | 🟠 1 of 2 | 🟠 Changed since | No | No |
 
 ## What's on Zenodo, and why
 
@@ -140,5 +144,9 @@ Every other paper has no entry of its own. Checked, but Andrew hasn't said yes t
 - **G36:** a separate check of R367; a fresh agent to read the finished paper.
 - **G37:** a fresh read of the changes made since the last read.
 - **G44:** a separate check of R627, R628.
+- **G46:** a fresh read of the changes made since the last read.
+- **G47:** a separate check of R735; a fresh read of the changes made since the last read.
+- **G48:** a separate check of R737, R738; a fresh read of the changes made since the last read.
+- **G49:** a separate check of R740; a fresh read of the changes made since the last read.
 
 Not for sharing: ORIGINAL, DS09, DS10, DS11, G25, G28.

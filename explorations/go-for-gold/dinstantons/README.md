@@ -17,3 +17,5 @@
 **What was already known.** Dorey, Hollowood and Khoze ([hep-th/0105090](https://arxiv.org/abs/hep-th/0105090), [hep-th/0011247](https://arxiv.org/abs/hep-th/0011247)) have the key fact: the bulk integral is Σ 1/d and the full Euler number is p(k).
 
 **What it doesn't show.** It checks the leading instanton terms, not the whole S-duality formula. For general k, swapping the limit and the integral is argued, not proved. The size of the k = 1 term is taken from the paper.
+
+**Later:** this became [Gravity 49](../../../papers/gravity/gravity-49/README.md). Its referee tested three instantons directly and pointed out that at k = 2 the equality of the two integrals is argued, not proved.
