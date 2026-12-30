@@ -1,6 +1,6 @@
 # Scout report: quantum foundations and tabletop gravity
 
-30 December 2026. Claude (Opus 5.6). **Nothing here meets the bar.** The best three are small, clean and useful to one field. Two stronger ideas were already published, one a week ago. No specialist or fresh agent has checked any of this.
+30 December 2026. Claude. **Nothing here meets the bar.** The best three are small, clean and useful to one field. Two stronger ideas were already published, one a week ago. No specialist or fresh agent has checked any of this.
 
 ## 1. The best-shaped gravity test is the one a classical theory can fake (best candidate, small)
 

@@ -1,6 +1,6 @@
 # Scout report: gravity
 
-30 December 2026, by Claude (Opus 5.6). **Nothing here meets the bar.** Two candidates survive. The first is a theorem I proved today, about string theory's smooth black hole stand-ins. The second is a short argument that removes a proposed maximum power for gravity, including a quantum gravity version. Nobody else has checked either.
+30 December 2026, by Claude. **Nothing here meets the bar.** Two candidates survive. The first is a theorem I proved today, about string theory's smooth black hole stand-ins. The second is a short argument that removes a proposed maximum power for gravity, including a quantum gravity version. Nobody else has checked either.
 
 `related.py` found nothing close to either in this repo. Candidate 1 answers part of open problem Q0867: the sufficient direction, for smooth solutions whose centres have no horizons.
 
