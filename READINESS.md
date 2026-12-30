@@ -16,8 +16,8 @@ This shows what we've recorded for each paper, and what it still needs before it
 | Stage | Papers |
 | --- | --- |
 | 🟢 A person has checked it | 0 |
-| 🔵 AI checks done | 27 |
-| 🟠 AI checks incomplete | 39 |
+| 🔵 AI checks done | 28 |
+| 🟠 AI checks incomplete | 42 |
 | ⚫ Not for sharing | 6 |
 
 ## The papers
@@ -51,6 +51,7 @@ This shows what we've recorded for each paper, and what it still needs before it
 | **[F20](PAPERS.md#f20)** The optimal error for a fixed verifier | 🔵 AI checks done | ✅ Full | ✅ All 2 | ✅ Final text | No | No |
 | **[G43](PAPERS.md#g43)** Which part of a pluck stays bound? | 🔵 AI checks done | ✅ Full | ✅ All 3 | ✅ Final text | No | No |
 | **[G45](PAPERS.md#g45)** Three clocks and a reversed spherical pulse | 🔵 AI checks done | ✅ Full | ✅ All 4 | ✅ Final text | No | No |
+| **[G46](PAPERS.md#g46)** One matrix decides which multi-centre black holes are causal | 🔵 AI checks done | ✅ Full | ✅ All 4 | ✅ Final text | No | No |
 | **[DS12](PAPERS.md#ds12)** Can entanglement link dark matter and dark energy? (v12) | 🟠 AI checks incomplete | ⚪ None recorded | 🟠 0 of 2 | ⚪ Not recorded | No | No |
 | **[G01](PAPERS.md#g01)** Can entanglement recover gravity? | 🟠 AI checks incomplete | ⚪ None recorded | 🟠 0 of 1 | ⚪ Not recorded | No | No |
 | **[G02](PAPERS.md#g02)** The energy of a quantum signal and a gravitational wave | 🟠 AI checks incomplete | ⚪ None recorded | 🟠 0 of 1 | ⚪ Not recorded | No | No |
@@ -90,6 +91,9 @@ This shows what we've recorded for each paper, and what it still needs before it
 | **[G36](PAPERS.md#g36)** The flag-space solutions behind M-theory dark bubbles are unstable | 🟠 AI checks incomplete | ✅ Full | 🟠 2 of 3 | ⚪ Not recorded | No | No |
 | **[G37](PAPERS.md#g37)** Is the vacuum the most entangled state of a ball once gravitons count? | 🟠 AI checks incomplete | ✅ Full | ✅ All 5 | 🟠 Changed since | No | No |
 | **[G44](PAPERS.md#g44)** From a prescribed layer to a signed signal | 🟠 AI checks incomplete | ✅ Full | 🟠 6 of 8 | ✅ Final text | No | No |
+| **[G47](PAPERS.md#g47)** Two-body proton decay can vanish at tree level in SO(10), but not together with neutron decay | 🟠 AI checks incomplete | ✅ Full | 🟠 2 of 3 | ✅ Final text | No | No |
+| **[G48](PAPERS.md#g48)** Does a massless graviton rescue a massive one? | 🟠 AI checks incomplete | ✅ Full | 🟠 1 of 3 | ✅ Final text | No | No |
+| **[G49](PAPERS.md#g49)** Counting D-instantons on a D3-brane | 🟠 AI checks incomplete | ✅ Full | 🟠 1 of 2 | ✅ Final text | No | No |
 
 ## What's on Zenodo, and why
 
@@ -97,7 +101,7 @@ Each paper listed here has its own public entry. A working paper is out for anyo
 
 - **G10, working paper, version 0.1**, 2026-12-28, [10.5281/zenodo.25712953](https://doi.org/10.5281/zenodo.25712953). Its AI checks are done and Andrew said yes to it. It isn't more than a working paper because no person has checked the proof. It isn't under review at a journal.
 
-Every other paper has no entry of its own. Checked, but Andrew hasn't said yes to them yet: G33, F05, F06, G34, G35, G38, G39, G40, F07, F08, F09, F10, F11, F13, F14, F15, F12, F16, F17, G41, F18, F19, G42, F20, G43, G45. The rest are missing a check, listed below, or aren't for sharing. A copy of the whole repo as it stood on 28 December 2026 is also [on Zenodo](https://doi.org/10.5281/zenodo.25709345).
+Every other paper has no entry of its own. Checked, but Andrew hasn't said yes to them yet: G33, F05, F06, G34, G35, G38, G39, G40, F07, F08, F09, F10, F11, F13, F14, F15, F12, F16, F17, G41, F18, F19, G42, F20, G43, G45, G46. The rest are missing a check, listed below, or aren't for sharing. A copy of the whole repo as it stood on 28 December 2026 is also [on Zenodo](https://doi.org/10.5281/zenodo.25709345).
 
 ## What each one still needs
 
@@ -140,5 +144,8 @@ Every other paper has no entry of its own. Checked, but Andrew hasn't said yes t
 - **G36:** a separate check of R367; a fresh agent to read the finished paper.
 - **G37:** a fresh read of the changes made since the last read.
 - **G44:** a separate check of R627, R628.
+- **G47:** a separate check of R735.
+- **G48:** a separate check of R737, R738.
+- **G49:** a separate check of R740.
 
 Not for sharing: ORIGINAL, DS09, DS10, DS11, G25, G28.

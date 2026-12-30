@@ -254,6 +254,12 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D282 · Can a symmetry that protects a spin-two mode also force it to act on matter?](DIRECTIONS.md#d282) 🌱 Ours | [Q0847 · Can gravity emerge from something simpler and still treat everything equally?](explorations/open-problems/areas/quantum-gravity.md#q0847) |
 | [D290 · Where does the flag-space vibration end once it's large?](DIRECTIONS.md#d290) 🌱 Ours | Not linked to one yet |
 | [D291 · Does a dark bubble's tiny dark energy survive the brane's own gravity?](DIRECTIONS.md#d291) 🌱 Ours | Not linked to one yet |
+| [D292 · Which sets of charges allow a causal multi-centre solution at all?](DIRECTIONS.md#d292) 🌱 Ours | Not linked to one yet |
+| [D293 · What do loops put back when SO(10) hides proton decay?](DIRECTIONS.md#d293) 🌱 Ours | [Q0367 · Would the ways a proton decays tell us which unified theory is right?](explorations/open-problems/areas/unification.md#q0367) |
+| [D294 · Can small momentum transfers alone rule out a massive graviton?](DIRECTIONS.md#d294) 🌱 Ours | [Q0433 · Exactly how light can a massive graviton be before its theory fails?](explorations/open-problems/areas/quantum-gravity.md#q0433) |
+| [D295 · Does the first correction around one D-instanton on a D3-brane vanish?](DIRECTIONS.md#d295) 🌱 Ours | Not linked to one yet |
+| [D296 · Is the best-shaped gravity experiment the one that classical gravity can fake?](DIRECTIONS.md#d296) 🌱 Ours | Not linked to one yet |
+| [D297 · Can a hot early universe with extra matter magnetise itself in equilibrium?](DIRECTIONS.md#d297) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

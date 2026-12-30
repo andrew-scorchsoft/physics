@@ -745,6 +745,20 @@ None of this says whether a result matters, or whether specialists already know 
 | [R724](#r724) | An expanding wall can't remove a vibration below the stability bound if the bubble is large, the space just behind the wall is close to the unstable solution for more than π/ν AdS radii, and the whole system is closed with no wrong-sign fields. Here ν² = -4 - m²L². | 🔗 Conditional | 👥 Found twice | [notes](explorations/unstable-worlds/independent-audit/WALL.md) |
 | [R725](#r725) | The M5-brane in the M-theory dark bubble pushes on the unstable vibration by itself, by about 1.1/N at p1 and 0.86/N at p2 on at least one side, for N units of flux. | 🔢 Numerical |  | [notes](explorations/unstable-worlds/independent-audit/T3-wall-source.md) |
 | [R726](#r726) | With the brane averaged over the hidden space, its own gravity shifts the near-balance behind the dark bubble's small dark energy by +0.163/N at p1 and +0.171/N at p2. At the October 2026 paper's flux choice that swamps the tuning. | 🔢 Numerical |  | [notes](explorations/unstable-worlds/independent-audit/D5-backreaction-blind.md) |
+| [R727](#r727) | In the STU model and its close relatives, a multi-centre solution of Denef's equations is causal if one finite matrix, built from the charges, positions and constants at infinity, has no negative eigenvalue and each charge passes a simple sign test. | ✅ Proved | ✍️ Worked out again | [G46](PAPERS.md#g46) |
+| [R728](#r728) | The reverse holds too: with no closed timelike curves and a positive quartic invariant, the matrix has no negative eigenvalue, given a mild condition at centres without a horizon. | ✅ Proved | 👀 Read only | [G46](PAPERS.md#g46) |
+| [R729](#r729) | Causality can't be lost part-way along a connected family of these solutions. When centres can be brought together through causal solutions, their entropies add up to no more than the combined black hole's. | ✅ Proved | ✍️ Worked out again | [G46](PAPERS.md#g46) |
+| [R730](#r730) | The 2017 conjecture of Avila, Ramírez and Ruipérez, that a smooth five-dimensional solution is causal exactly when its bubble matrix is positive, holds for Abelian fields and non-degenerate metrics, if no closed timelike curves is meant literally. | ✅ Proved | ✍️ Worked out again | [G46](PAPERS.md#g46) |
+| [R731](#r731) | In heterotic strings on a four or five-dimensional torus twisted on a circle, with 16 supercharges and cyclic twists, one model guarantees a light enough particle only for every 15th multiple of a perturbative electric charge, and no model in the class does worse. For charges that are circle momentum only, the most is every 8th. | ✅ Proved | 👀 Read only | [notes](explorations/go-for-gold/gaps/MAX.md) |
+| [R732](#r732) | With 8 supercharges, one heterotic string model on a twisted circle guarantees a light enough particle only for every 24th multiple of a circle charge. No model without neutral massless roots does worse. | 🔗 Conditional | 👀 Read only | [notes](explorations/go-for-gold/gaps/MAX.md) |
+| [R733](#r733) | With both kinds of SO(10) gauge boson, flavour matrices consistent with the measured quark mixing make every two-body proton decay to a pion, kaon or eta vanish exactly at tree level, if the second boson is at most 4.6(6) times heavier than the first. | ✅ Proved | ✍️ Worked out again | [G47](PAPERS.md#g47) |
+| [R734](#r734) | Two-body decays of protons and neutrons can't all vanish. Within that mass range one set of six channels excludes every exact zero, and it includes a neutron decaying to a neutral kaon and an antineutrino. If one three-body decay is counted, five proton channels are enough. | ✅ Proved | 👀 Read only | [G47](PAPERS.md#g47) |
+| [R735](#r735) | Counting three-body decays, the longest tree-level proton lifetime we find for equal boson masses of 1e16 GeV is 5 to 7e44 years, about 1,500 times longer than one boson alone allows. A published ceiling said to hold for any unified theory fails near the zero. | 🔢 Numerical |  | [G47](PAPERS.md#g47) |
+| [R736](#r736) | A massless graviton doesn't rescue a massive one. For ghost-free bimetric gravity in flat space the tree-level sum rules fail at leading order for every coupling and mass ratio. The massless pole adds only a logarithm. | 🔗 Conditional | 👀 Read only | [G48](PAPERS.md#g48) |
+| [R737](#r737) | Under the same assumptions, new states must appear below about 71 graviton masses. Allowing momentum transfers up to half the cutoff squared gives about 30. | 🔢 Numerical |  | [G48](PAPERS.md#g48) |
+| [R738](#r738) | Bimetric gravity at β1 = β3 keeps all 625 tree-level helicity amplitudes within s² at fixed t. That contradicts the published statement (2311.00022) that any theory of one massive spin-2 particle with gravity grows strictly faster. | 🔢 Numerical |  | [G48](PAPERS.md#g48) |
+| [R739](#r739) | At leading order, k D-instantons on a D3-brane contribute the sum of 1/d over the divisors of k to the D4F4 coupling, as S-duality predicts, and not p(k)/k as a 2026 string field theory paper reports (2602.21281). | 🔗 Conditional | ✍️ Worked out again | [G49](PAPERS.md#g49) |
+| [R740](#r740) | Integrated over the exact space of three instantons, the Euler density gives 1.348 ± 0.020, against 4/3 predicted and p(3) = 3. For two instantons the original matrix integral gives about 1.5, which excludes 2. | 🔢 Numerical |  | [G49](PAPERS.md#g49) |
 
 ## Details
 
@@ -8112,3 +8126,147 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Vibrations that vary over the hidden space enter at the same size and were left out, so even the sign of the true shift isn't known. Another flux choice might restore the tuning. Only a quick search, and no referee of its own.
 - **Used in:** [D291](DIRECTIONS.md#d291)
 - **Source:** [notes](explorations/unstable-worlds/independent-audit/D5-backreaction-blind.md)
+
+<a id="r727"></a>
+### R727 · ✅ Proved
+
+**In the STU model and its close relatives, a multi-centre solution of Denef's equations is causal if one finite matrix, built from the charges, positions and constants at infinity, has no negative eigenvalue and each charge passes a simple sign test.**
+
+- **Why:** A complex positive kernel turns the quartic invariant minus the square of the rotation into a sum of squares, with a margin set by the entropies. Another agent, told only the criterion, proved it both ways for a slightly narrower class. A referee redid every proof.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Classical, Abelian fields only. It needs positions that already solve Denef's equations. S. Kang had a one-way bound for one three-centre family days earlier.
+- **Used in:** [D292](DIRECTIONS.md#d292)
+- **Source:** [G46](PAPERS.md#g46)
+
+<a id="r728"></a>
+### R728 · ✅ Proved
+
+**The reverse holds too: with no closed timelike curves and a positive quartic invariant, the matrix has no negative eigenvalue, given a mild condition at centres without a horizon.**
+
+- **Why:** An exact identity writes the matrix as an energy integral over space.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** The case where the invariant touches zero, and the weaker condition at horizonless centres, were written by the last referee, then rederived by the lead agent and a final reader. Whether a positive invariant alone is enough stays open.
+- **Used in:** [D292](DIRECTIONS.md#d292)
+- **Source:** [G46](PAPERS.md#g46)
+
+<a id="r729"></a>
+### R729 · ✅ Proved
+
+**Causality can't be lost part-way along a connected family of these solutions. When centres can be brought together through causal solutions, their entropies add up to no more than the combined black hole's.**
+
+- **Why:** Both follow from the two directions of the matrix test and its explicit margin. Manschot, Pioline and Sen expected the first, and Denef suggested the second.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Gaasbeek had the entropy result for two scaling centres in 2012. It doesn't say which charges can bind.
+- **Used in:** [D292](DIRECTIONS.md#d292)
+- **Source:** [G46](PAPERS.md#g46)
+
+<a id="r730"></a>
+### R730 · ✅ Proved
+
+**The 2017 conjecture of Avila, Ramírez and Ruipérez, that a smooth five-dimensional solution is causal exactly when its bubble matrix is positive, holds for Abelian fields and non-degenerate metrics, if no closed timelike curves is meant literally.**
+
+- **Why:** For fluxed centres the general matrix becomes theirs.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** They test for loops with the quartic invariant alone. For that reading, one direction is still open with three or more centres. Non-Abelian fields aren't covered.
+- **Source:** [G46](PAPERS.md#g46)
+
+<a id="r731"></a>
+### R731 · ✅ Proved
+
+**In heterotic strings on a four or five-dimensional torus twisted on a circle, with 16 supercharges and cyclic twists, one model guarantees a light enough particle only for every 15th multiple of a perturbative electric charge, and no model in the class does worse. For charges that are circle momentum only, the most is every 8th.**
+
+- **Why:** A short lemma gives the spacing from the phases of the massless particles. Going through all 42 symmetry classes gives the two maxima, 15 and 8.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Five-brane and magnetic charges and non-cyclic twists aren't tested, so 15 is only a lower bound for the full charge lattice. The misses at 15 are mild. The fixes made after the referee were read by nobody else.
+- **Source:** [notes](explorations/go-for-gold/gaps/MAX.md)
+
+<a id="r732"></a>
+### R732 · 🔗 Conditional
+
+**With 8 supercharges, one heterotic string model on a twisted circle guarantees a light enough particle only for every 24th multiple of a circle charge. No model without neutral massless roots does worse.**
+
+- **Why:** The model's lattice was built and checked exactly. A computer went through every eigenvalue type of the Leech lattice and the 23 others.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Tree level and circle momentum only. The case with neutral massless roots has only a sketch. Just 3 charges in 24 fail.
+- **Source:** [notes](explorations/go-for-gold/gaps/MAX.md)
+
+<a id="r733"></a>
+### R733 · ✅ Proved
+
+**With both kinds of SO(10) gauge boson, flavour matrices consistent with the measured quark mixing make every two-body proton decay to a pion, kaon or eta vanish exactly at tree level, if the second boson is at most 4.6(6) times heavier than the first.**
+
+- **Why:** Explicit matrices, with a condition for when they exist. A blind agent and the first referee each rebuilt the operators and confirmed the zero.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Finely tuned. The proton still decays into three particles, and faster there than the published ceiling. One zero depends on a ratio from lattice calculations. Loops aren't included.
+- **Used in:** [D293](DIRECTIONS.md#d293)
+- **Source:** [G47](PAPERS.md#g47)
+
+<a id="r734"></a>
+### R734 · ✅ Proved
+
+**Two-body decays of protons and neutrons can't all vanish. Within that mass range one set of six channels excludes every exact zero, and it includes a neutron decaying to a neutral kaon and an antineutrino. If one three-body decay is counted, five proton channels are enough.**
+
+- **Why:** A short argument from unitary flavour matrices and a nonzero mixing between the first and third families.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Gauge bosons at tree level, three families and Majorana neutrinos only. The five-channel version came from the last referee and was checked by the lead agent and a final reader. It covers exact zeros only.
+- **Source:** [G47](PAPERS.md#g47)
+
+<a id="r735"></a>
+### R735 · 🔢 Numerical
+
+**Counting three-body decays, the longest tree-level proton lifetime we find for equal boson masses of 1e16 GeV is 5 to 7e44 years, about 1,500 times longer than one boson alone allows. A published ceiling said to hold for any unified theory fails near the zero.**
+
+- **Why:** Two search methods agree to about 4%, and a referee's separate code to about 2%.
+- **Weak point:** Three-body widths are leading-order estimates from Fan, Liao and Ma. What is left is smaller than a typical loop correction. Kolešová and Malinský's 2016 plot already showed lifetimes about 1,000 times longer.
+- **Used in:** [D293](DIRECTIONS.md#d293)
+- **Source:** [G47](PAPERS.md#g47)
+
+<a id="r736"></a>
+### R736 · 🔗 Conditional
+
+**A massless graviton doesn't rescue a massive one. For ghost-free bimetric gravity in flat space the tree-level sum rules fail at leading order for every coupling and mass ratio. The massless pole adds only a logarithm.**
+
+- **Why:** A closed-form positive average of the sum rules makes the fastest-growing terms negative for every coupling, and the pole adds only a logarithm. A referee redid it line by line.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Needs a tree-level completion, analyticity at large momentum transfer (unproven and disputed), two subtractions and a long-distance cutoff.
+- **Used in:** [D294](DIRECTIONS.md#d294)
+- **Source:** [G48](PAPERS.md#g48)
+
+<a id="r737"></a>
+### R737 · 🔢 Numerical
+
+**Under the same assumptions, new states must appear below about 71 graviton masses. Allowing momentum transfers up to half the cutoff squared gives about 30.**
+
+- **Why:** One functional tests every coupling and mass ratio at once. A referee certified its positivity for all energies up to spin 200 or 300, with separate code.
+- **Weak point:** Changing one contact coefficient by about 17% avoids it. Higher spins are tested on a grid only. It says nothing new about published heavy dark matter models, where loops matter first.
+- **Used in:** [D294](DIRECTIONS.md#d294)
+- **Source:** [G48](PAPERS.md#g48)
+
+<a id="r738"></a>
+### R738 · 🔢 Numerical
+
+**Bimetric gravity at β1 = β3 keeps all 625 tree-level helicity amplitudes within s² at fixed t. That contradicts the published statement (2311.00022) that any theory of one massive spin-2 particle with gravity grows strictly faster.**
+
+- **Why:** Two separate codes agree on all 625, one by expanding the action directly, and a third agrees on the ten it tested. The difference appears to come from the sign of an outgoing momentum in the paper's notebook: correcting it changes a rank from 197 to 97, the number the paper gives.
+- **Weak point:** The original Mathematica wasn't rerun, and the general case with more derivatives wasn't redone. The authors' physical conclusion may still hold.
+- **Source:** [G48](PAPERS.md#g48)
+
+<a id="r739"></a>
+### R739 · 🔗 Conditional
+
+**At leading order, k D-instantons on a D3-brane contribute the sum of 1/d over the divisors of k to the D4F4 coupling, as S-duality predicts, and not p(k)/k as a 2026 string field theory paper reports (2602.21281).**
+
+- **Why:** The centre of mass gives k^(-5/2), and separated instantons drop out once the regulator is removed. A second agent derived it from the papers, and a referee told to defend the published answer couldn't.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** That the matrix integral equals a curvature integral is a standard argument, not a proof. For three or more instantons the metric's far region is only power counting. Dorey, Hollowood and Khoze had the key fact in 2001.
+- **Used in:** [D295](DIRECTIONS.md#d295)
+- **Source:** [G49](PAPERS.md#g49)
+
+<a id="r740"></a>
+### R740 · 🔢 Numerical
+
+**Integrated over the exact space of three instantons, the Euler density gives 1.348 ± 0.020, against 4/3 predicted and p(3) = 3. For two instantons the original matrix integral gives about 1.5, which excludes 2.**
+
+- **Why:** Monte Carlo with no regulator. The matrix integral has two samplers but one shared code for the integrand. The curvature code gives 1.502 ± 0.003 at two instantons, where the exact answer is 3/2.
+- **Weak point:** Only the referee ran the three-instanton integral. Errors on the matrix integral are rough: run to run scatter is larger than quoted in one set. The matrix integral at three instantons was too noisy.
+- **Source:** [G49](PAPERS.md#g49)

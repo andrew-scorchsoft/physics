@@ -1,0 +1,6 @@
+r1 missing [] required zero: ['Pe', 'Pmu', 'Se', 'Smu', 'Npi', 'K+', 'K0'] min=9.51e-06
+r1 missing ['Npi'] required zero: ['Pe', 'Pmu', 'Se', 'Smu', 'K+', 'K0'] min=9.41e-06
+r1 missing ['Npi', 'K0'] required zero: ['Pe', 'Pmu', 'Se', 'Smu', 'K+'] min=5.52e-07
+r1 missing ['Npi', 'K+'] required zero: ['Pe', 'Pmu', 'Se', 'Smu', 'K0'] min=9.66e-14
+r1 missing ['K+', 'K0'] required zero: ['Pe', 'Pmu', 'Se', 'Smu', 'Npi'] min=6.08e-17
+r1 missing ['K0'] required zero: ['Pe', 'Pmu', 'Se', 'Smu', 'Npi', 'K+'] min=1.38e-06

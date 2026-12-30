@@ -1,0 +1,13 @@
+k2^2/k1^2=0 dropped=None  least remaining rate / typical = 1.5e-07
+k2^2/k1^2=0 dropped=pe    least remaining rate / typical = 1.3e-15
+k2^2/k1^2=0 dropped=pm    least remaining rate / typical = 3.4e-12
+k2^2/k1^2=0 dropped=ke    least remaining rate / typical = 3.8e-20
+k2^2/k1^2=0 dropped=km    least remaining rate / typical = 3.7e-17
+k2^2/k1^2=0 dropped=kpnu  least remaining rate / typical = 5.4e-20
+k2^2/k1^2=1 dropped=None  least remaining rate / typical = 2.0e-10
+k2^2/k1^2=1 dropped=pe    least remaining rate / typical = 4.8e-10
+k2^2/k1^2=1 dropped=pm    least remaining rate / typical = 1.6e-09
+k2^2/k1^2=1 dropped=ke    least remaining rate / typical = 2.7e-09
+k2^2/k1^2=1 dropped=km    least remaining rate / typical = 2.5e-09
+k2^2/k1^2=1 dropped=kpnu  least remaining rate / typical = 1.1e-09
+NOTE: for k2^2/k1^2=1 the dropped-channel runs did not converge below the full-set run (12 starts), so they show nothing either way. The full-set value shows only that no exact zero was found.

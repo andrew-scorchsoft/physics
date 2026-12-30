@@ -1,0 +1,21 @@
+A. phase space open: m_p - m_K+ - m_pi0 = 310 MeV, m_p - m_K0 - m_pi+ = 301 MeV
+   pi+K0 (B.2)   smallest eigenvalue 0.0360, largest 0.2360
+   pi0K+ (B.2)   smallest eigenvalue 0.0134, largest 0.0806
+   pi+K0 (C.10)  smallest eigenvalue 0.0710, largest 0.3420
+   pi0K+ (C.10)  smallest eigenvalue 0.0130, largest 0.1590
+B. five proton channels only (nu K pi, no nu K+ or nu pi+): least rate in units K1^2 (0.1 GeV)^5, never zero
+   M_X'/M_X = 0.1   least rate found 3.16e-11, with |N11| = 1.0e+02 K1
+   M_X'/M_X = 1     least rate found 1.24e-10, with |N11| = 1.0e+00 K1
+   M_X'/M_X = 4.58  least rate found 1.46e-08, with |N11| = 4.8e-02 K1
+   M_X'/M_X = 20    least rate found 9.84e-07, with |N11| = 5.0e-03 K1
+C. X' alone: explicit matrices a=e3, dc1=d3, dc2=d2 give every operator zero
+   largest coefficient 3e-17 K2
+D. total rate, all channels: longest lifetime at fixed M_X, and in units of the lighter mass
+   chiral  M_X'/M_X = 1     4.82e+44 yr at M_X = 1e16 GeV; 4.8e+44 yr if the lighter one is at 1e16
+   chiral  M_X'/M_X = 0.5   1.13e+45 yr at M_X = 1e16 GeV; 1.8e+46 yr if the lighter one is at 1e16
+   chiral  M_X'/M_X = 0.1   1.65e+45 yr at M_X = 1e16 GeV; 1.6e+49 yr if the lighter one is at 1e16
+   chiral  M_X'/M_X = 0.01  1.66e+45 yr at M_X = 1e16 GeV; 1.7e+53 yr if the lighter one is at 1e16
+   lattice M_X'/M_X = 1     7.36e+44 yr at M_X = 1e16 GeV; 7.4e+44 yr if the lighter one is at 1e16
+   lattice M_X'/M_X = 0.5   1.73e+45 yr at M_X = 1e16 GeV; 2.8e+46 yr if the lighter one is at 1e16
+   lattice M_X'/M_X = 0.1   2.54e+45 yr at M_X = 1e16 GeV; 2.5e+49 yr if the lighter one is at 1e16
+   lattice M_X'/M_X = 0.01  2.56e+45 yr at M_X = 1e16 GeV; 2.6e+53 yr if the lighter one is at 1e16

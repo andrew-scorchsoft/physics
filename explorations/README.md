@@ -4,6 +4,7 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 
 | Folder | What it's about | Status |
 | --- | --- | --- |
+| [go for gold](go-for-gold) | Can parallel agents find a breakthrough in a day? | No. Finished with [four papers in narrow fields](go-for-gold/README.md), a map of rare charges and a list of what failed. D283 to D288 |
 | [collective gravity](collective-gravity) | Can the relationships that make matter also force gravity? | D281. [Three probes](collective-gravity/EXCHANGE.md) or [three speeds](collective-gravity/SIGNS.md) can require a massless contribution under specific assumptions. [One frozen prediction failed](collective-gravity/P75.md). No mechanism derived. |
 | [protected response](protected-response) | When does one moving level reveal the whole energy law? | D280. [Two exact load scans suffice](protected-response/FIELD.md) under specified controls. [Finite precision can hide a third-load error](protected-response/LIMITS.md). |
 | [overlapping bonds](overlap) | Can one local rule count overlapping interactions? | D278. [Relative errors stay bounded](overlap/MAIN.md) with chain length. [Exact local wiring](overlap/COUNTER.md) supplies the law. D279. [A uniform lead loses the pair signal](overlap/DISTANCE.md). |

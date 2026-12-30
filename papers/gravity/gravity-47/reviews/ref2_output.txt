@@ -1,0 +1,44 @@
+two-body widths, chiral (2605.17525) against lattice (2111.01608, own kinematics):
+  pi     [[19.7, -0.0013], [19.4, -0.26]] [[11.3143, 0.0005], [11.1303, 0.0876]]
+  K      [[6.7, 0.0078], [6.5, 1.56]] [[3.5162, -0.0042], [3.444, -0.8448]]
+  nupi   39.24 22.5625
+  nuK    [0.73, 11.3, -5.76, 0.0] [0.7732, 5.799, -4.2348, 0.0]
+  n_nuK  [3.03, 11.24, 11.67, 0.0] [0.9495, 5.7484, 4.6725, 0.0]
+  nu K pi form B on (dsu, sud), eigenvalues [0.0971 0.2689]
+  nu K pi form C on (dsu, sud), eigenvalues [0.1318 0.4532]
+chiral  3-body C x1.0 V_ub x1.0  M'/M=inf  least 1.048e-04 (8 of 8 starts within 5%)  tau 2.77e+41 yr  x alpha^2 1.73e+38 | nuKpi share 0.00, n>nuK0/total 0.1, N12 6.7e-04 N21 9.5e-04
+chiral  3-body C x1.0 V_ub x1.0  M'/M=1    least 6.037e-08 (7 of 8 starts within 5%)  tau 4.80e+44 yr  x alpha^2 3.00e+41 | nuKpi share 0.42, n>nuK0/total 13.0, N12 3.2e-04 N21 9.7e-05
+chiral  3-body C x1.0 V_ub x1.0  M'/M=2    least 3.352e-07 (7 of 8 starts within 5%)  tau 8.65e+43 yr  x alpha^2 5.41e+40 | nuKpi share 0.24, n>nuK0/total 7.5, N12 5.7e-04 N21 1.8e-04
+chiral  3-body C x1.0 V_ub x1.0  M'/M=3    least 1.249e-06 (7 of 8 starts within 5%)  tau 2.32e+43 yr  x alpha^2 1.45e+40 | nuKpi share 0.14, n>nuK0/total 4.3, N12 8.2e-04 N21 2.7e-04
+chiral  3-body C x1.0 V_ub x1.0  M'/M=4    least 3.108e-06 (8 of 8 starts within 5%)  tau 9.33e+42 yr  x alpha^2 5.83e+39 | nuKpi share 0.12, n>nuK0/total 3.6, N12 1.2e-03 N21 3.9e-04
+lattice 3-body C x1.0 V_ub x1.0  M'/M=inf  least 5.817e-05 (8 of 8 starts within 5%)  tau 4.98e+41 yr  x alpha^2 3.11e+38 | nuKpi share 0.01, n>nuK0/total 0.1, N12 5.7e-04 N21 9.6e-04
+lattice 3-body C x1.0 V_ub x1.0  M'/M=1    least 3.940e-08 (7 of 8 starts within 5%)  tau 7.36e+44 yr  x alpha^2 4.60e+41 | nuKpi share 0.47, n>nuK0/total 6.2, N12 2.4e-04 N21 1.1e-04
+lattice 3-body C x1.0 V_ub x1.0  M'/M=2    least 2.151e-07 (7 of 8 starts within 5%)  tau 1.35e+44 yr  x alpha^2 8.42e+40 | nuKpi share 0.31, n>nuK0/total 4.1, N12 4.7e-04 N21 2.0e-04
+lattice 3-body C x1.0 V_ub x1.0  M'/M=3    least 7.796e-07 (6 of 8 starts within 5%)  tau 3.72e+43 yr  x alpha^2 2.32e+40 | nuKpi share 0.20, n>nuK0/total 2.6, N12 6.9e-04 N21 3.1e-04
+lattice 3-body C x1.0 V_ub x1.0  M'/M=4    least 1.926e-06 (7 of 8 starts within 5%)  tau 1.51e+43 yr  x alpha^2 9.41e+39 | nuKpi share 0.15, n>nuK0/total 1.9, N12 9.4e-04 N21 4.3e-04
+chiral  3-body B x1.0 V_ub x1.0  M'/M=inf  least 1.036e-04 (8 of 8 starts within 5%)  tau 2.80e+41 yr  x alpha^2 1.75e+38 | nuKpi share 0.00, n>nuK0/total 0.1, N12 6.9e-04 N21 9.6e-04
+chiral  3-body B x1.0 V_ub x1.0  M'/M=1    least 5.719e-08 (6 of 8 starts within 5%)  tau 5.07e+44 yr  x alpha^2 3.17e+41 | nuKpi share 0.40, n>nuK0/total 13.6, N12 3.2e-04 N21 9.7e-05
+chiral  3-body C x0.3 V_ub x1.0  M'/M=1    least 3.852e-08 (7 of 8 starts within 5%)  tau 7.53e+44 yr  x alpha^2 4.70e+41 | nuKpi share 0.22, n>nuK0/total 21.8, N12 3.4e-04 N21 9.5e-05
+chiral  3-body C x3.0 V_ub x1.0  M'/M=1    least 1.144e-07 (7 of 8 starts within 5%)  tau 2.53e+44 yr  x alpha^2 1.58e+41 | nuKpi share 0.53, n>nuK0/total 5.7, N12 2.7e-04 N21 1.0e-04
+chiral  3-body C x1.0 V_ub x0.5  M'/M=inf  least 2.621e-05 (8 of 8 starts within 5%)  tau 1.11e+42 yr  x alpha^2 6.91e+38 | nuKpi share 0.00, n>nuK0/total 0.1, N12 3.3e-04 N21 4.7e-04
+chiral  3-body C x1.0 V_ub x0.5  M'/M=1    least 4.178e-09 (5 of 8 starts within 5%)  tau 6.94e+45 yr  x alpha^2 4.34e+42 | nuKpi share 0.52, n>nuK0/total 15.9, N12 9.3e-05 N21 2.9e-05
+53 s
+app B pi+K0 det of form 0.0085 (positive = definite)
+app B pi0K+ det of form 0.0011 (positive = definite)
+app C pi+K0 det of form 0.0243 (positive = definite)
+app C pi0K+ det of form 0.0021 (positive = definite)
+2005 inputs, X alone: case (c) / least rate = 1.679 (eta included)
+6.0e39 -> 9.59e+37 with alpha .01257 and factor 2.7
+top loop on doublets, k = 0.05: least rate 6.03e-08; same matrices with the loop 2.34e-04; re-minimised with the loop 4.95e-08
+chiral  M'/M=inf  least 1.048e-04 tau(M_X=1e16) 2.77e+41 yr; if the LIGHTER boson is at 1e16: 2.77e+41 | largest c(e,dc) 2.9e-03 c(ec,d) 2.4e-03 N11 5.9e-04 N12 6.7e-04 N21 9.5e-04
+chiral  M'/M=1.00 least 6.032e-08 tau(M_X=1e16) 4.81e+44 yr; if the LIGHTER boson is at 1e16: 4.81e+44 | largest c(e,dc) 3.6e-05 c(ec,d) 5.1e-06 N11 4.5e-06 N12 3.2e-04 N21 9.7e-05
+chiral  M'/M=0.71 least 3.579e-08 tau(M_X=1e16) 8.10e+44 yr; if the LIGHTER boson is at 1e16: 3.24e+45 | largest c(e,dc) 2.6e-05 c(ec,d) 4.6e-06 N11 2.8e-06 N12 2.6e-04 N21 7.8e-05
+chiral  M'/M=0.50 least 2.584e-08 tau(M_X=1e16) 1.12e+45 yr; if the LIGHTER boson is at 1e16: 1.80e+46 | largest c(e,dc) 2.2e-05 c(ec,d) 4.7e-06 N11 2.1e-06 N12 2.2e-04 N21 6.8e-05
+chiral  M'/M=0.25 least 1.937e-08 tau(M_X=1e16) 1.50e+45 yr; if the LIGHTER boson is at 1e16: 3.83e+47 | largest c(e,dc) 1.8e-05 c(ec,d) 5.0e-06 N11 1.6e-06 N12 2.0e-04 N21 6.0e-05
+chiral  M'/M=0.10 least 1.844e-08 tau(M_X=1e16) 1.57e+45 yr; if the LIGHTER boson is at 1e16: 1.57e+49 | largest c(e,dc) 1.4e-05 c(ec,d) 5.8e-06 N11 1.5e-06 N12 1.9e-04 N21 6.0e-05
+lattice M'/M=inf  least 5.817e-05 tau(M_X=1e16) 4.98e+41 yr; if the LIGHTER boson is at 1e16: 4.98e+41 | largest c(e,dc) 3.0e-03 c(ec,d) 2.6e-03 N11 4.5e-04 N12 5.7e-04 N21 9.6e-04
+lattice M'/M=1.00 least 3.939e-08 tau(M_X=1e16) 7.36e+44 yr; if the LIGHTER boson is at 1e16: 7.36e+44 | largest c(e,dc) 3.5e-05 c(ec,d) 6.3e-06 N11 3.6e-06 N12 2.4e-04 N21 1.1e-04
+lattice M'/M=0.71 least 2.338e-08 tau(M_X=1e16) 1.24e+45 yr; if the LIGHTER boson is at 1e16: 4.96e+45 | largest c(e,dc) 2.6e-05 c(ec,d) 5.0e-06 N11 2.2e-06 N12 1.9e-04 N21 8.5e-05
+lattice M'/M=0.50 least 1.684e-08 tau(M_X=1e16) 1.72e+45 yr; if the LIGHTER boson is at 1e16: 2.75e+46 | largest c(e,dc) 1.6e-05 c(ec,d) 6.0e-06 N11 1.6e-06 N12 1.7e-04 N21 7.3e-05
+lattice M'/M=0.25 least 1.270e-08 tau(M_X=1e16) 2.28e+45 yr; if the LIGHTER boson is at 1e16: 5.85e+47 | largest c(e,dc) 1.4e-05 c(ec,d) 4.4e-06 N11 1.2e-06 N12 1.4e-04 N21 6.4e-05
+lattice M'/M=0.10 least 1.187e-08 tau(M_X=1e16) 2.44e+45 yr; if the LIGHTER boson is at 1e16: 2.44e+49 | largest c(e,dc) 1.5e-05 c(ec,d) 6.5e-06 N11 1.1e-06 N12 1.4e-04 N21 6.2e-05

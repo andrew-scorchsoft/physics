@@ -1,0 +1,9 @@
+dRGT window, beta_- -0.03 s0*beta_-^2 < 34.7
+dRGT window, beta_- 0.03 s0*beta_-^2 < 35.3
+dRGT window, beta_- -0.1 s0*beta_-^2 < 34.0
+dRGT window, beta_- 0.1 s0*beta_-^2 < 35.9
+beta1 only max s0/m^2 for 1/Mg^2 share x=1,.99,.5,.01 (log 75): [27, 93, 384, 81]
+beta2 only (beta1=beta3=0) max s0/m^2 for 1/Mg^2 share x=1,.99,.5,.01 (log 75): [88, 406, 1323, 406]
+beta1=beta3, beta2=0 max s0/m^2 for 1/Mg^2 share x=1,.99,.5,.01 (log 75): [8, 280, 1348, 280]
+beta+=3/8 max s0/m^2 for 1/Mg^2 share x=1,.99,.5,.01 (log 75): [152, 545, 1714, 545]
+beta3 only max s0/m^2 for 1/Mg^2 share x=1,.99,.5,.01 (log 75): [5, 81, 384, 93]

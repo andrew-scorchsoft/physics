@@ -1,0 +1,4 @@
+k=2 N=300 T=400 L=5 seed=23 s2=0.40 zeta=0.0 acc=0.73 t=951s Z/ref = 1.3700 +- 0.1118  imag 0.0000  phase 0.8506 ESS 139/300
+k=2 N=300 T=400 L=5 seed=21 s2=0.30 zeta=0.0 acc=0.72 t=956s Z/ref = 1.5546 +- 0.1333  imag -0.0000  phase 0.9044 ESS 115/300
+k=2 N=300 T=400 L=5 seed=24 s2=0.70 zeta=0.0 acc=0.72 t=957s Z/ref = 1.3503 +- 0.1509  imag 0.0000  phase 0.8760 ESS 83/300
+k=2 N=300 T=400 L=5 seed=22 s2=0.50 zeta=0.0 acc=0.73 t=958s Z/ref = 1.4096 +- 0.1110  imag 0.0000  phase 0.9239 ESS 123/300

@@ -1,0 +1,9 @@
+s0=16000 |t|<=400: largest action over all couplings and mass ratios, at x, beta_-: -0.1195 0.50 0.00 | s->infinity, b q1 up to 1500: least 1.4e-11
+   least eigenvalue for 140<b q1<500 at four values of s: 5.4e-03
+   least eigenvalue 1.53e-03 at s/s0=61.00, J=2   (25s)
+s0=5000 |t|<=350: largest action over all couplings and mass ratios, at x, beta_-: -0.0527 0.50 0.00 | s->infinity, b q1 up to 1500: least 1.5e-11
+   least eigenvalue for 140<b q1<500 at four values of s: 5.3e-03
+   least eigenvalue 1.52e-03 at s/s0=61.00, J=2   (22s)
+s0=900 |t|<=450: largest action over all couplings and mass ratios, at x, beta_-: -0.0501 0.50 0.00 | s->infinity, b q1 up to 1500: least 3.1e-11
+   least eigenvalue for 140<b q1<500 at four values of s: 4.4e-02
+   least eigenvalue 3.89e-03 at s/s0=61.00, J=2   (18s)

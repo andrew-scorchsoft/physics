@@ -23,6 +23,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P18](#p18) | If gravitational waves travel by the plain causal-set link rule, their sources should look further away than they are, by an amount fixed by the expansion | ⏳ Waiting | R312 |
 | [P21](#p21) | Three logical records can pass an endpoint test that rules out a comparably reliable sealed witness | ⏳ Waiting | R413, R414 |
 | [P24](#p24) | An eight-qubit record stays about 90% readable at a hidden moment while a phase test sees the superposition of all its words | ⏳ Waiting | R444, R445 |
+| [P76](#p76) | If proton decay hides in SO(10), a neutron decay gives it away | ⏳ Waiting | R733, R734 |
 | [P05](#p05) | If older Sloan redshifts read low for old galaxies, DESI should show the same gap | ✅ Came true | A03 |
 | [P17](#p17) | The first claimed gravity signal in galaxy clustering isn't a redshift fault | ✅ Came true | A03 |
 | [P19](#p19) | A large outer speed excess survives even an optimally chosen local average in SPARC | ✅ Came true | R50, A08 |
@@ -130,6 +131,7 @@ These need two or more of our results together, so neither gives them alone.
 - [P71](#p71): Can a response hidden on one interaction axis survive two?
 - [P72](#p72): Do two loads distinguish ground-state response errors that one load hides?
 - [P73](#p73): Can the impulse between two rays expose a force and bending match?
+- [P76](#p76): If proton decay hides in SO(10), a neutron decay gives it away
 
 ## What the labels mean
 
@@ -1088,3 +1090,15 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** Any frozen equality, sign, feasibility, maximum branch or resource test misses.
 - **Who else would predict it:** A positive finite spin budget may prevent exact imitation even in the other patterns. Changing the even response invalidates the comparison.
 - **What happened (2026-12-30):** Frozen at 5aac6d91. Seven passed, then (+++) on (5/4,3/2,2) had strictly positive certified error. Stopped at the eighth of 36 under the frozen rule. No retuning or later fits. The post-freeze correction in SIGNS uses spins 2 and 3. Synthetic.
+
+<a id="p76"></a>
+### P76 · If proton decay hides in SO(10), a neutron decay gives it away
+
+**⏳ Waiting** · written down 2026-12-30
+
+- **What we'd expect:** With equal boson masses and every two-body proton decay exactly zero, a neutron decays to a neutral kaon and an antineutrino with a partial lifetime of 1.0e39 years times (M_X / 1e16 GeV)^4. That is about 1e35 years at 1e15 GeV. Lattice errors move it by tens of per cent.
+- **Why:** At the exact zero the flavour matrices are fixed up to choices that don't change this rate, and one neutron amplitude survives (R733, R734). It assumes tree-level gauge boson exchange, three families, Majorana neutrinos and today's lattice amplitudes.
+- **Follows from:** [R733](RESULTS.md#r733), [R734](RESULTS.md#r734)
+- **Where to look:** Neutron decay searches at Super-Kamiokande (limit 7.8e32 years, 2506.14406), then Hyper-Kamiokande and DUNE. Today's limit reaches only about 3e14 GeV.
+- **We'd be wrong if:** On paper: flavour matrices at the exact zero with a much smaller rate. In data: gauge bosons of known mass, no two-body proton decay, and no neutron decay at this rate.
+- **Who else would predict it:** Decays through coloured scalars or supersymmetric partners can also favour kaons and antineutrinos. A positive signal alone wouldn't pick out this case.

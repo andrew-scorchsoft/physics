@@ -1,0 +1,159 @@
+\input{style}
+\begin{document}
+\raggedbottom\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}QUANTUM GRAVITY\hfill GRAVITY 49\quad / \quad RESEARCH DRAFT}
+\vspace{5mm}
+
+{\sffamily\bfseries\fontsize{25}{30}\selectfont\color{ink}Counting D-instantons\\on a D3-brane\par}
+\vspace{3mm}
+{\sffamily\Large\color{teal}A comment on ``D-instanton Effects on a D3-brane'' (arXiv:2602.21281), and on why its calculation supports the Green--Gutperle formula\par}
+\vspace{4mm}
+{\large Andrew Ward\par}
+{\small Version 3, 30 December 2026\enspace $\cdot$\enspace AI-assisted research, not reviewed by a specialist\par}
+\vspace{3mm}
+{\color{teal}\hrule height 1pt}
+\subsection*{Abstract}
+Scheinpflug, Wang and Yin recently computed the leading $k$-D-instanton contribution to the $D^4F^4$ coupling on a D3-brane from string field theory. At $k=1$ they find exactly what Green and Gutperle's S-duality formula predicts. For $k>1$ they report $p(k)/k$, where $p(k)$ is the number of partitions of $k$. The formula needs $\sum_{d|k}1/d$, so they conclude that it is ruled out. We follow their calculation and find $\sum_{d|k}1/d$. Two steps change. The centre-of-mass measure has four bosons and eight fermions, which gives $k^{-5/2}$ where the paper has $k^{-7/2}$. And $p(k)$ is the value of a regulated matrix integral that still includes instantons far apart from each other. Without the regulator they drop out, and what is left is $\sum_{d|k}1/d$. The key fact, that the bulk integral is $\sum_{d|k}1/d$ while the full Euler number is $p(k)$, is due to Dorey, Hollowood and Khoze in 2001, and Bachas, Bain and Green had linked $\sum_{d|k}1/d$ to the same bulk term in 1999. We add the powers of $k$, an exact account of the $k=2$ curvature integral, and an argument for all $k$ from the Euler number of a compact space, which assumes neither S-duality nor a count of bound states. So at leading order in each instanton sector the string calculation agrees with S-duality, in a coupling with no known supersymmetric protection. A protected coupling, $R^2$ on the same brane, points the same way. For $k\ge2$ some steps are argued, not proved, and this doesn't prove the full formula.
+
+\take{\textbf{Status.} AI agents (Claude) found this, wrote the code and checked it. The $k$-powers are exact, and so is the curvature integral at $k=2$. That the matrix integral equals the curvature integral is \textbf{argued, not proved}, for every $k\ge2$, and tested numerically at $k=2$. Another AI agent, told to defend SWY's result, refereed the paper and couldn't. No specialist has reviewed any of this. It is a comment on one calculation, not a breakthrough.}
+
+\section{The two formulas}
+Green and Gutperle~\cite{gg} argued that S-duality requires the $D^4F^4$ coupling to be multiplied by a modular function, and that what is known in perturbation theory is consistent with (their eqs.~(1.1), (1.2))
+\begin{equation}\label{h}
+h=\ln|\tau_2\eta(\tau)^4|=-\frac\pi3\tau_2+\ln\tau_2-2\sum_{k\ge1}\sum_{d|k}\frac1d\left(e^{2\pi ik\tau}+e^{-2\pi ik\bar\tau}\right).
+\end{equation}
+Scheinpflug, Wang and Yin~\cite{swy}, whom we call SWY, compute the leading term in each instanton sector directly (their eq.~(4.24)):
+\begin{equation}\label{swyres}
+\hat{\mathcal A}_{k\text{-inst}}=4\pi^4(\alpha')^4\tau_2^{-2}e^{2\pi ik\tau}\,\frac{p(k)}k\,K(\{e_i,k_i\})(s^2+t^2+u^2).
+\end{equation}
+They compare it with what \eqref{h} implies, their eq.~(5.5), which has $\sum_{d|k}1/d$ in place of $p(k)/k$: ``Notably, the conjecture agrees with our $k=1$ result [\dots] but it disagrees with our result (4.24) for $k>1$. Our calculation has thus ruled out the conjecture.'' Two later papers repeat this~\cite{c1,c2}.
+
+\take{\textbf{What we find.} With SWY's set-up, conventions and $k=1$ normalisation, the coefficient in \eqref{swyres} is $\sum_{d|k}1/d$ instead of $p(k)/k$.
+\begin{center}\small\begin{tabular}{@{}lcccccc@{}}
+$k$&1&2&3&4&5&6\\
+$p(k)/k$&$1$&$1$&$1$&$5/4$&$7/5$&$11/6$\\
+$\sum_{d|k}1/d$&$1$&$3/2$&$4/3$&$7/4$&$6/5$&$2$
+\end{tabular}\end{center}}
+
+Most of what follows rests on SWY's work: the normalisation of the measure, the $k=1$ result, the action, the photon insertions and the prefactor of the matrix integral. We rebuilt the measure (4.14) and agree with every factor except one power of $k$. Write $C=\pi^3\tau_2$ for their $C_{D^2}$ and $V=\Vol(SU(k)/\mathbb Z_k)$.
+
+\section{The power of \texorpdfstring{$k$}{k}}\label{kpow}
+\textbf{The conventions.} SWY expand every $U(k)$ matrix as $M=M^{\mathtt a}t^{\mathtt a}$ with $\tr(t^{\mathtt a}t^{\mathtt b})=\delta^{\mathtt{ab}}$, so the $U(1)$ generator is $k^{-1/2}\mathbf 1$. A matrix $m\mathbf 1$ has $U(1)$ component $\sqrt k\,m$. They have $\Vol U(k)=2\pi\sqrt k\,V$.
+
+\textbf{The centre of mass.} The insertions depend on $x_\cm$ and $\theta_\cm$, defined by $X=x_\cm\mathbf 1+\dots$ and $\theta=\theta_\cm\mathbf 1+\dots$, because that is how $e^{ik\cdot x}$ and the supersymmetry contour see the boundary. On the D3-brane these are 4 bosons and 8 fermions. The other $U(1)$ modes, $\chi^a$ (6) and $\lambda$ (8), are lifted by the strings stretched to the brane. They stay inside $\mathsf Z_k$. So
+\begin{equation}\label{budget}
+\underbrace{k^{4/2}}_{\D^4x_\cm}\;\underbrace{k^{-8/2}}_{\D^8\theta_\cm}\;\underbrace{k^{-1/2}}_{1/\Vol U(k)}=k^{-5/2}.
+\end{equation}
+SWY's eq.~(4.14), a combination of their (4.4), (4.8) and (4.10), has $k^{-7/2}$. The exponent $-7/2$ is right for D-instantons in empty space, with 10 bosons and 16 fermions: $5-8-\frac12$. It's what Sen's calculation has~\cite{sen}, if the $k^{-8}$ of his eq.~(10) is put with the measure of his eq.~(9).
+
+\textbf{The rest.} Each photon disk gives $\tr(\bar w\bar\sigma w)$ with no explicit $k$, and SWY's source argument, eqs.~(4.18)--(4.20), turns four of them into $2^6k^2C^2$. Their $\mathsf Z_k$ is $\sqrt k\,V$ times $c_0^{\,k^2}c_1^{\,k}c_2$, with constants $c_i$, times a pure number that we call $X_k$ and they set to $p(k)$ (eq.~(4.23)). The constants cancel those in the measure, and
+\begin{equation}\label{ck}
+\frac{c_k}{c_1}=k^{-5/2}\cdot k^{2}\cdot k^{1/2}\cdot X_k=X_k .
+\end{equation}
+
+\textbf{Were $\chi$ and $\lambda$ rescaled too?} This is the natural objection. If their $U(1)$ parts are also written as $\chi_\cm\mathbf 1$ and $\lambda_\cm\mathbf 1$, the outside factor gains $k^{6/2-8/2}=k^{-1}$ and becomes $k^{-7/2}$. But then the integral inside is over $\chi_\cm$ and $\lambda_\cm$, and it equals $k\,\mathsf Z_k$. The product doesn't move. SWY's appendix~C keeps the orthonormal basis for $\chi$ and $\lambda$: ``all the integrals over $U(k)$ adjoint matrices are defined via $d^{k^2}M=\prod_{\mathtt a=1}^{k^2}dM^{\mathtt a}$''. The $\sqrt k$ in their (4.23) depends on that. So $k^{-7/2}$ and (4.23) can't be used together. Nor does it help to leave $x$ and $\theta$ in the orthonormal basis: the $k^{-2}$ then comes from the momentum delta function and the eight $\theta$'s in the vertices.
+
+\textbf{A check with separate instantons.} Put the $k$ instantons far apart. For each pair at distance $R$ the $U(k)$ orbit gives $R^2$, the 18 transverse off-diagonal bosons give $(16\pi/CR^2)^9$ and the 32 off-diagonal fermions give $(CR/\sqrt2)^{16}$. The powers of $R$ cancel, the coset volume supplies $\Vol U(k)/(2\pi)^k$, and SWY's full $U(k)$ measure becomes exactly $\frac1{k!}\prod_i(\text{one-instanton measure})$. So their measure before the split is right and has no spare $k$. Splitting off the centre of mass as in \eqref{budget} keeps this. With $k^{-7/2}$ it would be $1/k$ times too small. \lab{Exact: \texttt{check.py}, section 1.}
+
+\section{What the regulated integral counts: \texorpdfstring{$k=2$}{k=2}}\label{two}
+\textbf{The direction of the limit.} SWY define $\mathsf Z_k$ as an ordinary integral with no regulator (4.22). To evaluate it they add rotation parameters $\e_1,\e_2$ and a mass $m$, find a sum over Young diagrams, and send $m\to0$ with $\e_1,\e_2$ fixed. They say ``the $(\e_1,\e_2,m)$ dependence will vanish when we take the limit $m\to0$ in the end.'' It's true that the result no longer depends on $\e_1$ and $\e_2$. But that doesn't make it the unregulated integral. At $k=2$ the residues of their eq.~(C.24) give, with $\e=\e_1+\e_2$,
+\begin{equation}\label{x2}
+X_2(\e_1,\e_2,m)=2+\frac{m(m-\e)}{2\e_1\e_2}=\frac32+\frac c2,\qquad c=\frac{(\e_1-m)(\e_2-m)}{\e_1\e_2}.
+\end{equation}
+This depends only on ratios. So as all three parameters go to zero, the limit depends on the direction: $2$ if $m$ goes first, $\frac32$ along $m=\e_1$, and as large as you like if $m\gg\e$.
+
+\textbf{Where the $c/2$ comes from.} Here $c$ is the regulated integral over one free centre-of-mass multiplet. Two separated instantons are free relative to each other, so they give $c/2$, with $\frac12$ for exchange. We can watch this happen. After the constraints are solved, the relative moduli space of two instantons is Eguchi--Hanson space, $\D s^2=\D r^2/f+\frac{r^2}4(\sigma_1^2+\sigma_2^2+f\sigma_3^2)$ with $f=1-a^4/r^4$, and the integrand is its Euler density~\cite{dhk2}. Take $m=0$ and $\e_1=\e_2$, which rotates the $\sigma_3$ circle, let $\kappa\propto\e_1^2$, and use the standard localising term, the square of the rotation vector. Another choice moves the radius where the last half appears, but not the plateau or the total. The regulated contribution from inside radius $r$ is then
+\begin{equation}\label{N}
+N(r)=2-e^{-\kappa(r^2-a^4/r^2)}\left[\frac12+\frac{3a^8}{2r^8}+\frac{\kappa\,(r^4-a^4)^2(r^4+a^4)}{2r^{10}}\right].
+\end{equation}
+As $r\to\infty$ at fixed $\kappa$ it gives 2. But for $a\ll r\ll\kappa^{-1/2}$ it sits on a plateau at $\frac32$. The last half comes from $r\sim\kappa^{-1/2}$, which runs off to infinity as the regulator is removed. With $\kappa=0$ from the start,
+\begin{equation}\label{eh}
+X_2=\frac1{32\pi^2}\int\text{Riem}^2=\frac1{32\pi^2}\int_a^\infty\frac{384\,a^8}{r^{12}}\,\pi^2r^3\,\D r=\frac32 .
+\end{equation}
+This is the classic bulk term of Eguchi--Hanson space, whose Euler number is $2=\frac32+\frac12$. \lab{\eqref{x2}--\eqref{eh} are exact.}
+
+\textbf{Why separated instantons don't contribute.} Count fermion zero modes. The $D^4F^4$ amplitude with helicities $++--$ has two vertices $\mathcal V_-$. Each carries at most four $\theta$'s, and $\mathcal V_+$ carries none. So four photons soak up at most 8 of them. Two separate groups of instantons have $8+8$ exact zero modes, and the integral vanishes. All 8 go to $\theta_\cm$, so the relative $\theta$'s must be soaked up by the action, which needs the instantons close together. The regulator breaks the supersymmetries behind these modes and lifts them. That's why it lets the separated part in.
+
+\textbf{A direct check.} At $k=2$ the undeformed $\mathsf Z_2$ is a 44-dimensional integral with a $72\times72$ Pfaffian. Monte Carlo with no localisation, no regulator and no fitted constant gave $X_2=1.492\pm0.017$ \lab{(NUMERICAL, saved runs)}. Eight earlier runs from a poorer starting distribution averaged $1.41\pm0.04$, which is $2.4\sigma$ low. For this paper we rewrote the sampler. Our first run was also low, at $1.31\pm0.07$, so we fixed eight more seeds in advance. All nine average $1.52\pm0.04$, using the scatter between runs, which is nearly twice the errors the single runs quote. One longer run gave $1.53\pm0.03$ by its own estimate. The four main runs agree better than their errors predict and the nine agree worse, so we don't trust either error closely. The referee ran seven more seeds, some started much wider, and got $1.55\pm0.03$. All these runs share one code for the action and Pfaffian, so they aren't independent tests of it. They all exclude 2, and $\frac32$ fits.
+
+\section{All \texorpdfstring{$k$}{k}}\label{allk}
+\textbf{The regulated answer.} With the centre of mass put back, the regulated integral is $Z_k=c\,X_k$. For every $\e_1,\e_2,m$,
+\begin{equation}\label{log}
+1+\sum_{k\ge1}Z_kq^k=\prod_{n\ge1}(1-q^n)^{-c}=\exp\Big(c\sum_{k\ge1}q^k\sm\Big).
+\end{equation}
+This is Corollary~1 of Carlsson and Okounkov~\cite{co} for $\C^2$. (Their exponent $(\mathcal L,\mathcal K-\mathcal L)-e(S)$ is $-c$. Nekrasov and Okounkov~\cite{no} have the case $\e_1+\e_2=0$.) We checked it exactly for $k\le8$. So the connected part is $\sum_{d|k}1/d$ for \emph{all} values of the regulator, and
+\[
+X_k=\sm+\frac c2\sum_{i+j=k}\sigma_{-1}(i)\,\sigma_{-1}(j)+O(c^2),\qquad \sigma_{-1}(k)=\sm,
+\]
+where the power of $c$ counts the extra separate groups. SWY's limit is $c=1$, where the product in \eqref{log} is $\sum p(k)q^k$. So $p(k)$ and $\sum_{d|k}1/d$ are a partition function and its logarithm, and an effective coupling belongs with the logarithm.
+
+\textbf{Without a regulator.} Is the undeformed integral the connected part? Dorey, Hollowood and Khoze argue that $X_k$ is the integral of the Euler density $e(R)$ over the centred moduli space $\M_k$, which is the Hilbert scheme of $k$ points on $\C^2$ with the centre fixed and Nakajima's metric~\cite{dhk1,dhk2}. For that integral here is a derivation with no regulator and no limit to exchange.
+
+\emph{Step 1: a compact space made of $k^4$ copies.} Take $k$ points on a large flat four-torus $T$ with their sum fixed at zero, and resolve coincident points as in $\M_k$. This is the generalised Kummer variety $K_{k-1}(T)$. For $k=2$ it's K3. Give it a metric connection built up from the local pieces, one cluster size at a time, so that whenever the points form two or more well-separated groups it is a product with a flat factor. There the Euler density is zero. What remains is where all $k$ points sit together at $x$ with $kx=0$. There are $k^4$ such $x$, and each has a copy of $\M_k$. So, by the Chern--Gauss--Bonnet theorem,
+\begin{equation}\label{kummer}
+k^4\int_{\M_k}e=\chi\big(K_{k-1}(T)\big)=k^3\sigma_1(k),\qquad\text{hence}\quad \int_{\M_k}e=\frac{\sigma_1(k)}k=\sm .
+\end{equation}
+For $k=2$ this is $24=16\cdot\frac32$. For $k=3$ it is $108=81\cdot\frac43$.
+
+\emph{The Euler number} is known (\cite{deb} and references there), but it takes three lines. Split $K_{k-1}(T)$ by the sizes $\lambda_1,\dots,\lambda_n$ of the coincident groups. A group of size $\lambda$ carries a fibre of Euler number $p(\lambda)$. The positions with $\sum\lambda_ix_i=0$, coincidences allowed, form a union of tori, with Euler number 0 unless $n=1$, when it's $k^4$. Inclusion--exclusion over coincidences then gives $(-1)^{n-1}(n-1)!\,k^4$ for distinct points. Summing $\prod p(\lambda_i)$ with these weights gives $k^4$ times the $q^k$ term of $\ln\sum_jp(j)q^j$. So the logarithm in \eqref{log} appears by itself, from geometry.
+
+\emph{Step 2: the actual metric.} Step~1 used a connection that is exactly a product far out. Nakajima's metric is only close to one. Carron~\cite{car} shows that it differs by terms whose $l$-th derivatives are $O(\sigma^{-2-l}\rho^{-2})$, where $\rho$ is the overall size and $\sigma-1$ the smallest separation. The two integrals then differ by a boundary term at $\rho=R$. If the groups have $f$ relative flat directions, every term has at least $f/2$ factors of order $R^{-2}$, on a boundary that grows as $R^{f-1}$. So it falls as $1/R$, up to logarithms. \textbf{This is power counting, not a full proof}. We haven't bounded the integrals inside the groups uniformly.
+
+\textbf{A test at $k=3$.} The referee integrated the Euler density of the exact metric directly, with no regulator and no gluing. At $k=2$ this gave $1.502\pm0.003$. At $k=3$ it gave $1.348\pm0.011$ (three runs; $\pm0.020$ from the scatter between them), against $\frac43$ here and 3 in SWY. Almost nothing came from large sizes. \lab{NUMERICAL.} This tests step~2, but not that the matrix integral equals the curvature integral.
+
+\textbf{What is proved.} At $k=2$, \eqref{eh} is exact. These are argued and not proved, the first two for $k=2$ as well: that the matrix integral equals the curvature integral (standard, by $Q$-exactness, but the space isn't compact), that switching off the resolution of $\M_k$ changes nothing, and both steps above in full detail. Equivalently, we haven't proved that the $c\to0$ limit of \eqref{log} commutes with the integral. A direct Monte Carlo of the matrix integral at $k=3$ was too noisy to help: two runs gave $1.4\pm0.4$ and $2.2\pm0.9$, against $\frac43$ here and 3 in SWY.
+
+\section{What Dorey, Hollowood and Khoze already had}\label{dhk}
+The main point here is theirs. SWY cite both papers, for the method. Bachas, Bain and Green~\cite{bbg} had already linked $\sum_{d|k}1/d$ with this bulk term in 1999, for the $R^2$ coupling.
+\begin{itemize}
+\item \cite{dhk1}, \S4 has bulk contribution $\sum_{d|k}1/d$ (4.8), boundary contribution $1-\sum_{d|k}1/d$ (4.9), and full Euler number equal to the number of partitions, so that $\delta\chi_k=p(k)-\sum_{d|k}1/d$ (4.10; they write $\sigma(k)$ for our $p(k)$). They check $k=2$ with Eguchi--Hanson space.
+\item Their appendix derives the four-point amplitude on the D3-brane as a constant ``independent of $k$'' times the \emph{bulk} integral (A.24). The powers of $k$ aren't shown. The normalisation is ``suppressed'' and (A.18) omits a $\tr\mathbf 1=k$.
+\item \textbf{Which routes assumed the formula?} Equation (4.8) did: they matched the amplitude to Green and Gutperle's. Used that way it can't test the formula. A second route didn't: in~\cite{dhk2}, eq.~(1.12), they compute the boundary term from free asymptotic states and use the fact that D0-branes on a D4-brane have exactly one bound state for each $k$, which comes from M-theory. Section~\ref{allk} is a third route, and needs neither.
+\end{itemize}
+What we add is the $k$-by-$k$ comparison with SWY, eqs.~\eqref{budget}--\eqref{ck}, the formula \eqref{N}, the Kummer argument \eqref{kummer}, and the undeformed numerical check. For the comparison with SWY \textbf{we found no earlier example}. On 30~December 2026 we searched arXiv, INSPIRE (all four papers citing SWY, and recent papers citing the others), Zenodo, GitHub and the web. SWY's paper has only version~1. Of the citing papers, \cite{c1} says ``modular completion by itself is not sufficient for generic unprotected couplings'', and \cite{c2} leaves the completion of this coupling ``undetermined''. The other two just cite it. For the use of generalised Kummer varieties our search was thinner. The \repo{explorations/go-for-gold/dinstantons/PRIOR-WORK.md}{record} is public.
+
+\section{What follows, and what doesn't}
+\begin{itemize}
+\item \textbf{S-duality passes this test.} At leading order in each sector, string field theory gives what \eqref{h} says: exactly at $k=1$, at $k=2$ given that the matrix integral equals the curvature integral, and for $k\ge3$ given all the steps argued in section~\ref{allk}. SWY's method and $k=1$ normalisation are what make this a real test, because nothing in it assumes S-duality. The coupling has no known non-renormalisation theorem.
+\item \textbf{A protected coupling agrees.} The $R^2$ coupling on the same brane uses the same measure and the same $\mathsf Z_k$, with two graviton disks of $k$ each. At leading order each disk is $\tr\mathbf 1=k$ times four $\theta_\cm$'s. The other zero modes enter with extra powers of $g_s$. So its leading term at $k$ is also $k^{-5/2}\cdot k^2\cdot k^{1/2}\cdot X_k=X_k$ times the one at $k=1$. Bachas, Bain and Green conjectured that this ratio is $\sum_{d|k}1/d$~\cite{bbg}, and supersymmetry with S-duality fixes it~\cite{lin}. So $p(k)/k$ would also contradict a protected coupling, and the $k$-dependence we find for $D^4F^4$ at this order isn't a surprise. This is a count of powers of $k$, not a full calculation of the $R^2$ term. The referee found it and the lead agent checked it.
+\item \textbf{It doesn't prove \eqref{h}.} SWY's general point stands: with no differential equation, S-duality and perturbation theory don't fix the function. We've only compared the first term in each sector.
+\item \textbf{Finite sums of cusp forms would be excluded.} SWY note that one could add Maass cusp forms. Suppose the true function is $h+\sum_jb_ju_j$, a finite sum over Hecke--Maass forms $u_j=\sqrt{\tau_2}\sum_{n\ne0}a_j(n)K_{ir_j}(2\pi|n|\tau_2)e^{2\pi in\tau_1}$ of $SL(2,\mathbb Z)$. At large $\tau_2$ the $k$-th term is $\frac{a_j(k)}{2\sqrt k}e^{2\pi ik\tau}(1+O(1/\tau_2))$, the same order as the term we matched. So $\sum_jb_ja_j(k)=0$ for all $k\ge1$. Different $u_j$ have different sets of Hecke eigenvalues (strong multiplicity one), so their coefficient sequences are linearly independent, and every $b_j=0$. This needs the match at \emph{every} $k$, so it rests on section~\ref{allk} too. It says nothing about infinite sums, the continuous spectrum, or functions whose instanton terms start at a higher order in $1/\tau_2$.
+\item \textbf{A small point.} The prefactor $4\pi^3$ in SWY's (5.4) should be $-2\pi^4$ to match their tree amplitude (5.3). Their (5.5) is right as printed.
+\end{itemize}
+
+\section{How this was made and checked}
+All the agents are instances of the same AI (Claude), so they may share blind spots.
+\begin{itemize}
+\item \textbf{Finding it.} An agent looking for papers that disagree compared SWY with Green and Gutperle, and found both changes.
+\item \textbf{A second derivation.} Another agent was given the question and the papers, not our answer. It rebuilt the measure and got the same result. It wasn't fully blind: its brief told it to watch for separated clusters, the order of limits and cluster factorisation, so it was pointed at the right places. It also wrote the Monte Carlo. One sign in that code was wrong at first and gave about 0.3. It found the sign because the number disagreed with its own analysis, then confirmed the fix with a test that doesn't use the answer.
+\item \textbf{The lead agent} checked \eqref{log} for $k\le8$ with a different formula.
+\item \textbf{The agent that wrote this paper} read the sources, rebuilt every step, and added \eqref{N}, \eqref{kummer} and the cusp-form argument. It also looked for a reading that makes $p(k)/k$ right, and found none: with the regulator kept, the consistent answer is $p(k)$.
+\item \textbf{A referee}, another agent, read SWY and rebuilt the measure before reading our notes. It was told to defend $p(k)/k$, and couldn't. It checked \eqref{N}, \eqref{kummer} and the cusp-form argument and found them right, and supplied the numbers quoted as the referee's. The \repo{papers/gravity/gravity-49/reviews/referee-1.md}{report} and code are public. \item \textbf{A final reader}, another agent, read version~2 in full, rechecked the $R^2$ count and asked for \repo{papers/gravity/gravity-49/reviews/final-read.md}{six changes of wording}, made in version~3.
+\item \textbf{We rely on SWY} for the size of the $k=1$ term, the vertices and the form of the action.
+\end{itemize}
+\texttt{check.py} recomputes the exact statements in a few seconds. \texttt{quick\_mc.py} reruns a small Monte Carlo.
+
+\section{What this leaves open}
+\begin{itemize}
+\item \textbf{The first string-coupling correction around one D-instanton.} In \eqref{h} each instanton term is a pure exponential, so all corrections in $1/\tau_2$ vanish. Does the order-$g_s$ correction at $k=1$ vanish? If so, something unknown protects this coupling. If not, S-duality needs a different function. SWY's set-up looks like the place to compute it.
+\item \textbf{Is there a hidden reason for agreement beyond leading order?} The function $h$ obeys $4\tau_2^2\partial_\tau\partial_{\bar\tau}h=-1$. SWY give a reason why supersymmetry doesn't force such an equation. Does something else?
+\item \textbf{A proof} that the undeformed matrix integral is $\sum_{d|k}1/d$. That needs its equality with the curvature integral, for every $k\ge2$, and uniform bounds in step~2 of section~\ref{allk}. A good value of the matrix integral itself at $k=3$ would already help.
+\end{itemize}
+
+\begin{thebibliography}{99}\footnotesize\sloppy\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+\bibitem{swy} J. Scheinpflug, Y. Wang and X. Yin, ``D-instanton Effects on a D3-brane'' (2026), \arx{2602.21281}, version 1.
+\bibitem{gg} M. B. Green and M. Gutperle, ``D-instanton induced interactions on a D3-brane'', JHEP 02 (2000) 014, \arx{hep-th/0002011}.
+\bibitem{dhk1} N. Dorey, T. J. Hollowood and V. V. Khoze, ``Notes on soliton bound-state problems in gauge theory and string theory'' (2001), \arx{hep-th/0105090}.
+\bibitem{dhk2} N. Dorey, T. J. Hollowood and V. V. Khoze, ``The D-Instanton Partition Function'', JHEP 03 (2001) 040, \arx{hep-th/0011247}.
+\bibitem{bbg} C. P. Bachas, P. Bain and M. B. Green, ``Curvature terms in D-brane actions and their M-theory origin'', JHEP 05 (1999) 011, \arx{hep-th/9903210}, \S4.
+\bibitem{lin} Y.-H. Lin, S.-H. Shao, Y. Wang and X. Yin, ``On Higher Derivative Couplings in Theories with Sixteen Supersymmetries'', Phys. Rev. D 92, 125017 (2015), \arx{1503.02077}, \S3.3.
+\bibitem{sen} A. Sen, ``Muti-instanton amplitudes in type IIB string theory'', JHEP 12 (2021) 065, \arx{2104.15110}.
+\bibitem{co} E. Carlsson and A. Okounkov, ``Exts and Vertex Operators'' (2008), \arx{0801.2565}.
+\bibitem{no} N. Nekrasov and A. Okounkov, ``Seiberg-Witten theory and random partitions'', Prog. Math. 244, 525 (2006), \arx{hep-th/0306238}, eq.~(6.12).
+\bibitem{deb} O. Debarre, ``On the Euler characteristic of generalized Kummer varieties'' (1997), \arx{alg-geom/9711035}.
+\bibitem{car} G. Carron, ``On the QALE geometry of Nakajima's metric'' (2008), \arx{0811.3870}, eq.~(3.3).
+\bibitem{c1} F. Compagnin, M. Kim, A. Schachner and S. Schreyer, ``D-brane actions at order $(\alpha')^2$ from M-theory'' (2026), \arx{2612.27028}, \S1.
+\bibitem{c2} F. Compagnin and A. Schachner, ``Complete D3-brane actions at order $(\alpha')^2$'' (2026), \arx{2612.31208}, \S5.
+\bibitem{repo} Notes, code and reports: \repo{explorations/go-for-gold/dinstantons}{explorations/go-for-gold/dinstantons} in github.com/andrew-scorchsoft/physics.
+\end{thebibliography}
+\end{document}

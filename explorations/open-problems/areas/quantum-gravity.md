@@ -25,7 +25,8 @@
 - **The question:** If gravitons had a small mass, the theory would only be valid up to some energy. Consistency rules say that the mass cannot be far below that energy, but the first estimate used only some of the rules. What is the exact limit?
 - **In the authors' words:** "the allowed regions of coefficients shrinks to zero if the graviton mass is much smaller than the cutoff scale" ... "it would be interesting to improve that analysis to find sharp bounds on the allowed ratio" [2402.13327](https://arxiv.org/abs/2402.13327) (2024), Discussion.
 - **What would settle it:** The full set of consistency conditions solved numerically for a massive spin-two particle, giving the smallest allowed ratio.
-- **Is it still open?** Searched for numerical bounds on a massive graviton using all consistency conditions. No full calculation of the smallest mass ratio was found on INSPIRE or the web. Looked on 2026-12-26.
+- **Is it still open?** No full calculation of the smallest mass ratio was found on INSPIRE or the web. 2607.15507 disputes the first estimate (2304.02550) unless the theory has a tree-level completion. Under that condition, our own Gravity 48 (checked only by AI) finds that adding a massless graviton doesn't remove the limit. Looked on 2026-12-30.
+- **Our own questions that would move it:** [D294 · Can small momentum transfers alone rule out a massive graviton?](../../../DIRECTIONS.md#d294) 🌱 Ours
 - **Scores:** step towards unification 3.5, chance of real progress by ai agents 3.5, clear finish line 5, do physicists want it? 3, how sure are we that it's open? 4, suits ai agents 4, worth it even if we fall short 4. First calculation: a semidefinite programme with crossing and all helicities for massive spin two, giving the smallest mass ratio.
 
 <a id="q0429"></a>
@@ -83,12 +84,12 @@
 <a id="q1027"></a>
 ### Q1027 · Does 'gravity must not let you beat light' guarantee tame high-energy collisions?
 
-**72 out of 100 · rank 21 · Still open · Not started**
+**72 out of 100 · rank 21 · Partly solved · Not started**
 
 - **The question:** One rule says a signal passing a source of gravity should never arrive early. Another says that the strength of collisions should not grow exponentially with energy, which is a mark of a local theory. Does either rule follow from the other?
 - **In the authors' words:** "which demands a positive time delay" ... "whether locality and asymptotic causality imply each other" [2412.08634](https://arxiv.org/abs/2412.08634) (2024), Abstract or front matter.
 - **What would settle it:** A proof in either direction, or an explicit collision formula that obeys one rule and breaks the other.
-- **Is it still open?** Searched asymptotic causality with polynomial boundedness, Shapiro delay and nonlocal amplitudes. 2512.17828 says boundedness is ultimately tied to causality but proves no implication from time delay. No counterexample found. Looked on 2026-12-26.
+- **Is it still open?** The source paper gives a proof-of-concept against one direction: 2412.08634 builds an exponentially growing amplitude that it says obeys both unitarity and the causality rule. So this kind of causality doesn't seem to guarantee tame growth. We found nothing on the reverse. 2512.17828 says boundedness is ultimately tied to causality but proves no implication from time delay. Looked on 2026-12-30.
 - **Scores:** step towards unification 3.5, chance of real progress by ai agents 3.5, clear finish line 4, do physicists want it? 2.5, how sure are we that it's open? 4, suits ai agents 4, worth it even if we fall short 4. First calculation: build trial amplitudes with exponential growth and compute their time delays. One explicit counterexample would settle a direction.
 - **Later papers opened:** [2512.17828](https://arxiv.org/abs/2512.17828)
 

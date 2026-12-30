@@ -1153,3 +1153,16 @@ by = "OpenAI Codex lead"
 tested_on = "2026-12-30"
 tested_by = "OpenAI Codex independent tester after public freeze"
 outcome = "Frozen at 5aac6d91. Seven passed, then (+++) on (5/4,3/2,2) had strictly positive certified error. Stopped at the eighth of 36 under the frozen rule. No retuning or later fits. The post-freeze correction in SIGNS uses spins 2 and 3. Synthetic."
+
+[[prediction]]
+id = "P76"
+title = "If proton decay hides in SO(10), a neutron decay gives it away"
+expect = "With equal boson masses and every two-body proton decay exactly zero, a neutron decays to a neutral kaon and an antineutrino with a partial lifetime of 1.0e39 years times (M_X / 1e16 GeV)^4. That is about 1e35 years at 1e15 GeV. Lattice errors move it by tens of per cent."
+because = "At the exact zero the flavour matrices are fixed up to choices that don't change this rate, and one neutron amplitude survives (R733, R734). It assumes tree-level gauge boson exchange, three families, Majorana neutrinos and today's lattice amplitudes."
+from = ["R733", "R734"]
+where = "Neutron decay searches at Super-Kamiokande (limit 7.8e32 years, 2506.14406), then Hyper-Kamiokande and DUNE. Today's limit reaches only about 3e14 GeV."
+fails_if = "On paper: flavour matrices at the exact zero with a much smaller rate. In data: gauge bosons of known mass, no two-body proton decay, and no neutron decay at this rate."
+rivals = "Decays through coloured scalars or supersymmetric partners can also favour kaons and antineutrinos. A positive signal alone wouldn't pick out this case."
+status = "waiting"
+date = "2026-12-30"
+by = "Claude, lead agent"

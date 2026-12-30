@@ -1,0 +1,106 @@
+
+== 1. Size and sign of the two boson terms, from explicit SO(10) generators
+bosons: 12 12 | vector-vector coefficient in units g^2/2M^2: {np.float64(1.0)} | X' term / X term, all colours: {np.complex128(1+0j)}
+Fierz doubles it, so the two-spinor coefficient is g^2/M^2. Using g^2/M^2 before the Fierz step makes rates 4 times too big.
+
+== 2. Exact zero of every two-body proton channel
+|<a,d2>| = |Vub|/sqrt(|Vus|^2+|Vub|^2) = 0.01671 (formula 0.01671)
+w2/w1 = 2.74, relative error 0.24; r_max = 20.9, M_X'/M_X <= 4.57 +- 0.57
+leading-order chiral perturbation theory instead: w2/w1 = 3.68, M_X'/M_X <= 3.91
+r=0.05  |<dc2,d1>|=0.0481  largest proton amplitude 3e-17, n>nu K0 amplitude 0.0808 K1 GeV^2, unitarity error 4e-16
+r=1     |<dc2,d1>|=0.0915  largest proton amplitude 3e-18, n>nu K0 amplitude 0.0077 K1 GeV^2, unitarity error 7e-16
+r=5     |<dc2,d1>|=0.2746  largest proton amplitude 1e-18, n>nu K0 amplitude 0.0046 K1 GeV^2, unitarity error 4e-16
+r=20    |<dc2,d1>|=0.9610  largest proton amplitude 8e-19, n>nu K0 amplitude 0.0040 K1 GeV^2, unitarity error 3e-16
+|U_C^+ U|
+[[0.    0.038 0.999]
+ [0.962 0.273 0.01 ]
+ [0.273 0.961 0.037]]
+|U_C^+ D|
+[[0.    0.017 1.   ]
+ [0.898 0.441 0.007]
+ [0.441 0.897 0.015]]
+|D_C^+ D|
+[[0.    0.017 1.   ]
+ [0.092 0.996 0.017]
+ [0.996 0.092 0.002]]
+|E_C^+ U|
+[[0.    0.68  0.733]
+ [0.    0.733 0.68 ]
+ [1.    0.    0.   ]]
+|U_C^+ E|
+[[0.    0.    1.   ]
+ [0.565 0.825 0.   ]
+ [0.825 0.565 0.   ]]
+200 random complex values of w1, w2: largest proton amplitude left 1e-16
+muon mass: |W0|^2 - (m_mu/m_N)^2 |W1|^2 = 0.0249 (pion), 0.0073 (kaon) GeV^4, not zero
+Dirac neutrinos: the extra decays need |<dc2,d1>| = 0.225 and also 0.0061, so no exact zero
+a correction Z on every quark-doublet leg moves the zero but keeps it: top-loop shape, largest proton amplitude 6e-18; 200 random Z inside the window, 3e-16
+
+== 3. The six channels, and what opens when one is dropped
+X alone  dropping any one charged channel leaves at most 6e-20 in all the rest
+r=1      dropping any one charged channel leaves at most 6e-19 in all the rest
+r=10     dropping any one charged channel leaves at most 1e-19 in all the rest
+X alone, both nu K channels dropped: rest at most 4e-20
+r=1, n>nu K0 dropped: 2e-18; p>nu K+ dropped: 2e-18
+r=20, n>nu K0 dropped: 1e-18; p>nu K+ dropped: 1e-18
+window when p>nu K+ is the one dropped: r <= 23.3
+
+== 4. How close to zero all channels can get
+analytic near-zero, r=1: |eps| = 0.01671, surviving coefficient (1+r)|eps|^2 = 5.58e-04 K1 (actual 5.58e-04); amplitudes p>nu K+ 6.1e-05, n>nu K0 6.1e-05, rest 4e-18
+smallest combined amplitude found (units K1 GeV^2): both bosons r=1 1.9e-05, X alone 3.3e-04, median of random matrices at r=1 0.27
+the batch amplitudes used in the searches agree with those of section 2 to 6e-17
+the six channels alone, r=1: combined amplitude down to 1.1e-06 with p>nu pi+ at 0.16; mass reach there: six 6.9e+12 GeV, p>nu pi+ 1.3e+15 GeV
+
+== 5. Masses and lifetimes. alpha_G = 1/40, running factor 2.7. Masses scale as sqrt(alpha_G x factor).
+one-loop running factor, Standard Model fields only: M=5e+13: 2.61/2.75, M=1e+15: 2.76/2.92, M=1e+16: 2.87/3.06
+no extra mixing, M_X'=M_X: strongest limit p>e+pi0 gives M_X > 5.2e+15 GeV; tau(1e16 GeV) = 3.4e+35 yr
+hidden point, r=1: amplitude 7.70e-03 K1 GeV^2, tau(n>nu K0) = 1.0e+39 yr x (M/1e16)^4, limit gives M_X > 3.0e+14 GeV, ratio to above 17; ten times the limit: 5.3e+14
+   at M = 1e15 GeV: 1.0e+35 yr; at 5e15: 6.3e+37 yr
+X alone - search 1, lowest M_X found that passes all ten limits: 5.2e+13 GeV; rate/limit {'p>e+pi0': 0.97, 'p>mu+pi0': 1.0, 'n>e+pi-': 0.43, 'n>mu+pi-': 0.44, 'p>e+K0': 0.98, 'p>mu+K0': 1.0, 'p>nu pi+': 0.7, 'n>nu pi0': 0.99, 'p>nu K+': 1.0, 'n>nu K0': 0.14}
+X alone - search 2, lowest M_X found that passes all ten limits: 5.2e+13 GeV; rate/limit {'p>e+pi0': 0.99, 'p>mu+pi0': 1.0, 'n>e+pi-': 0.44, 'n>mu+pi-': 0.44, 'p>e+K0': 0.99, 'p>mu+K0': 1.0, 'p>nu pi+': 0.7, 'n>nu pi0': 0.99, 'p>nu K+': 1.0, 'n>nu K0': 0.14}
+both, M_X'=M_X - search 1, lowest M_X found that passes all ten limits: 1.4e+13 GeV; rate/limit {'p>e+pi0': 0.98, 'p>mu+pi0': 1.0, 'n>e+pi-': 0.43, 'n>mu+pi-': 0.44, 'p>e+K0': 1.0, 'p>mu+K0': 1.0, 'p>nu pi+': 0.7, 'n>nu pi0': 0.99, 'p>nu K+': 1.0, 'n>nu K0': 1.0}
+both, M_X'=M_X - search 2, lowest M_X found that passes all ten limits: 1.4e+13 GeV; rate/limit {'p>e+pi0': 0.99, 'p>mu+pi0': 1.0, 'n>e+pi-': 0.44, 'n>mu+pi-': 0.44, 'p>e+K0': 1.0, 'p>mu+K0': 1.0, 'p>nu pi+': 0.7, 'n>nu pi0': 0.99, 'p>nu K+': 1.0, 'n>nu K0': 1.0}
+
+== 6. Symmetric Yukawas (10 + 126bar)
+r=1e+00: |c(nu,d,dc)|^2 = 3.848 K1^2 (formula 3.848), G(p>nuK+)/G(p>nupi+) = 0.012, G(n>nuK0)/G(p>nupi+) = 0.014
+r=1e+09: |c(nu,d,dc)|^2 = 0.949 K1^2 (formula 0.949), G(p>nuK+)/G(p>nupi+) = 0.048, G(n>nuK0)/G(p>nupi+) = 0.056
+largest M reach from p>nu pi+ alone, r=1: 1.8e+15 GeV
+
+== 7. One tuned fit with 10 + 126bar + 120, M_X' = M_X (GUT-scale masses are round numbers)
+largest miss 0.2 per cent, chi^2 = 0.0015 for 17 numbers; |<a,u>| = 0.0026, |<dc1,a>| = 0.9272
+proton two-body rate / rate with no extra mixing = 8.7e-06; n>nu K0 amplitude 0.081 K1 GeV^2
+mass reach at this point: {'n>nu K0': '9.6e+14', 'p>e+pi0': '1.9e+14', 'p>mu+K0': '1.7e+14'}
+tuning: largest d ln(mass)/d ln(parameter) = 25548
+1 per cent random changes to the parameters: median rate ratio becomes 4.0e-01
+
+== 8. What survives, and how rigid the zero is
+surviving coefficients (K1 units): c(nu,d,sc) 0.0915, c(nu,s,dc) 0.0334; share of nu_tau 1.000000
+crude contact estimate G(nu K pi)/G(nu K) at equal amplitude, NOT used in the paper: 0.012
+real conditions 28, independent to first order at the hidden point 18 (smallest kept 1.2e-04, largest dropped 5.1e-18)
+rough size of a top-loop correction, (y_t^2/16 pi^2) ln(M/M_Z) |V_td| with y_t=0.5, M=1e15: 4e-04
+two-body phase space nu K*(892) / nu K: 0.018
+
+== 9. Least total proton rate over all flavour matrices, units K1^2 (0.1 GeV)^5; lifetimes at M_X = 1e16 GeV scale as M_X^4
+chiral   vectors    X alone      least rate A 1.048e-04 B 1.044e-04 -> longest total lifetime 2.8e+41 yr (1.7e+38 in the 1/alpha^2 form)
+chiral   vectors    M'/M=1.00    least rate A 6.020e-08 B 5.989e-08 -> longest total lifetime 4.8e+44 yr (3.0e+41 in the 1/alpha^2 form); at the exact two-body zero 7.4e+39 yr
+chiral   vectors    M'/M=2.00    least rate A 3.350e-07 B 3.315e-07 -> longest total lifetime 8.7e+43 yr (5.4e+40 in the 1/alpha^2 form); at the exact two-body zero 1.9e+40 yr
+chiral   vectors    M'/M=3.00    least rate A 1.249e-06 B 1.226e-06 -> longest total lifetime 2.3e+43 yr (1.5e+40 in the 1/alpha^2 form); at the exact two-body zero 2.4e+40 yr
+chiral   vectors    M'/M=4.00    least rate A 3.108e-06 B 3.008e-06 -> longest total lifetime 9.3e+42 yr (5.8e+39 in the 1/alpha^2 form)
+lattice  vectors    X alone      least rate A 5.744e-05 B 5.728e-05 -> longest total lifetime 5.0e+41 yr (3.2e+38 in the 1/alpha^2 form)
+lattice  vectors    M'/M=1.00    least rate A 3.941e-08 B 3.903e-08 -> longest total lifetime 7.4e+44 yr (4.6e+41 in the 1/alpha^2 form); at the exact two-body zero 1.3e+40 yr
+lattice  vectors    M'/M=2.00    least rate A 2.148e-07 B 2.109e-07 -> longest total lifetime 1.3e+44 yr (8.4e+40 in the 1/alpha^2 form); at the exact two-body zero 3.2e+40 yr
+lattice  vectors    M'/M=3.00    least rate A 7.729e-07 B 7.526e-07 -> longest total lifetime 3.8e+43 yr (2.3e+40 in the 1/alpha^2 form); at the exact two-body zero 4.1e+40 yr
+lattice  vectors    M'/M=4.00    least rate A 1.896e-06 B 1.819e-06 -> longest total lifetime 1.5e+43 yr (9.6e+39 in the 1/alpha^2 form); at the exact two-body zero 4.5e+40 yr
+chiral   no vectors X alone      least rate A 1.036e-04 -> longest total lifetime 2.8e+41 yr (1.7e+38 in the 1/alpha^2 form)
+chiral   no vectors M'/M=1.00    least rate A 5.698e-08 -> longest total lifetime 5.1e+44 yr (3.2e+41 in the 1/alpha^2 form); at the exact two-body zero 7.9e+39 yr
+X alone with the 2005 paper's own hadronic inputs: least two-body rate is 1.68 times below its case (c)
+updating its alpha = 0.003 GeV^3 and factor 1.43 to 0.01257 and 2.7 multiplies rates by 63, so 6.0e39 becomes 9.6e+37
+best point, chiral, r=1: share of nu K pi 0.42; n>nu K0 rate / total proton rate 13; |N12| 3.2e-04, |N21| 9.7e-05 K1
+best point, lattice, r=1: share of nu K pi 0.47; n>nu K0 rate / total proton rate 6; |N12| 2.4e-04, |N21| 1.1e-04 K1
+three-body widths times 0.3, r=1: longest total lifetime 7.5e+44 yr
+three-body widths times 3.0, r=1: longest total lifetime 2.5e+44 yr
+halving V_ub divides the least rate by 4.0 (X alone) and 14.5 (r=1); |V_ub|^2 and |V_ub/V_us|^4 would give 4 and 16
+chiral   vectors    M'/M=0.50    least rate A 2.572e-08 B 2.563e-08 -> longest total lifetime 1.1e+45 yr (7.0e+41 in the 1/alpha^2 form); at the exact two-body zero 1.2e+39 yr
+chiral   vectors    M'/M=0.10    least rate A 1.767e-08 B 1.755e-08 -> longest total lifetime 1.6e+45 yr (1.0e+42 in the 1/alpha^2 form); at the exact two-body zero 2.9e+36 yr
+lattice  vectors    M'/M=0.50    least rate A 1.673e-08 B 1.661e-08 -> longest total lifetime 1.7e+45 yr (1.1e+42 in the 1/alpha^2 form); at the exact two-body zero 2.0e+39 yr
+lattice  vectors    M'/M=0.10    least rate A 1.139e-08 B 1.132e-08 -> longest total lifetime 2.5e+45 yr (1.6e+42 in the 1/alpha^2 form); at the exact two-body zero 4.9e+36 yr

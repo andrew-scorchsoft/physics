@@ -1,0 +1,29 @@
+SAVED output of quick_mc.py, 30 December 2026. Every completed run of this script with these settings or longer is listed.
+"Z/ref" is X_k. Expected: 3/2 at k = 2 and 4/3 at k = 3. The paper has p(k): 2 and 3.
+The +- on each line is too small, because the weights have long tails. Trust the scatter between runs instead.
+
+-- k = 2, default settings (N=400 T=100). Seed 49 ran first and came out 2.9 sigma low.
+-- So seeds 101 to 108 were fixed in advance and all of them are reported.
+k=2 dims=44 N=400 T=100 L=5 seed=49 acc=0.76 t=195s Z/ref = 1.3124 +- 0.0652  imag -0.0000  phase 0.8977 ESS 250/400
+k=2 dims=44 N=400 T=100 L=5 seed=101 acc=0.77 t=116s Z/ref = 1.5011 +- 0.0688  imag -0.0000  phase 0.9376 ESS 248/400
+k=2 dims=44 N=400 T=100 L=5 seed=102 acc=0.77 t=103s Z/ref = 1.5558 +- 0.0795  imag 0.0000  phase 0.9462 ESS 219/400
+k=2 dims=44 N=400 T=100 L=5 seed=103 acc=0.77 t=102s Z/ref = 1.6104 +- 0.0747  imag 0.0000  phase 0.9520 ESS 237/400
+k=2 dims=44 N=400 T=100 L=5 seed=104 acc=0.77 t=98s Z/ref = 1.3151 +- 0.0643  imag -0.0000  phase 0.9040 ESS 251/400
+k=2 dims=44 N=400 T=100 L=5 seed=105 acc=0.77 t=92s Z/ref = 1.6422 +- 0.0789  imag -0.0000  phase 0.9369 ESS 237/400
+k=2 dims=44 N=400 T=100 L=5 seed=106 acc=0.77 t=91s Z/ref = 1.6968 +- 0.0776  imag 0.0000  phase 0.9366 ESS 249/400
+k=2 dims=44 N=400 T=100 L=5 seed=107 acc=0.77 t=91s Z/ref = 1.5389 +- 0.0710  imag -0.0000  phase 0.9360 ESS 247/400
+k=2 dims=44 N=400 T=100 L=5 seed=108 acc=0.77 t=93s Z/ref = 1.5461 +- 0.0701  imag -0.0000  phase 0.9538 ESS 242/400
+   mean of these nine: 1.524, scatter 0.133, so 1.52 +- 0.04. The scatter is nearly twice the quoted errors.
+
+-- k = 2, one longer run
+k=2 dims=44 N=1200 T=200 L=5 seed=21 acc=0.76 t=789s Z/ref = 1.5313 +- 0.0336  imag 0.0000  phase 0.9295 ESS 881/1200
+
+-- k = 3. INCONCLUSIVE: very few effective samples (ESS). A longer third run was stopped to free the computer, with no output seen.
+k=3 dims=98 N=300 T=200 L=5 seed=31 acc=0.74 t=1359s Z/ref = 1.4314 +- 0.3901  imag -0.0234  phase 0.5014 ESS 51/300
+k=3 dims=98 N=300 T=200 L=5 seed=32 acc=0.74 t=1170s Z/ref = 2.2028 +- 0.9125  imag -0.0584  phase 0.5759 ESS 17/300
+
+-- Trial runs while the script was being written (shorter, or with the start widths set differently)
+k=2 N=300 T=100 seed=4901: 1.512 +- 0.070      k=2 N=300 T=100 seed=4902: 1.519 +- 0.084
+k=2 N=100 T=20  seed=7:    1.03 +- 0.18        (far too short: 31 effective samples)
+k=2 N=300 with one start width for all modes: 3.0 +- 1.8   (3 effective samples)
+k=1 N=1000 seed=901: 0.989 +- 0.024            k=1 N=2000 seed=903: 0.994 +- 0.018   (exact: 1)

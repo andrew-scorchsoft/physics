@@ -64,6 +64,10 @@ flowchart TD
     G43["G43<br/>Bound modes of a plucked sphere"]
     G44["G44<br/>The signed causal-set signal"]
     G45["G45<br/>Three clocks and a reversed pulse"]
+    G46["G46<br/>Matrix test for time loops"]
+    G47["G47<br/>Hidden proton decay"]
+    G48["G48<br/>Two gravitons"]
+    G49["G49<br/>D-instantons on a D3-brane"]
   end
   subgraph foundations["Quantum foundations"]
     F01["F01<br/>Price of a conspiracy"]
@@ -537,6 +541,14 @@ Red outline: failed. Dashed outline: superseded.
 | [R724](RESULTS.md#r724) An expanding wall can't remove a vibration below the stability bound if the bubble is large, the space just behind the wall is close to the unstable solution for more than π/ν AdS radii, and the whole system is closed with no wrong-sign fields. Here ν² = -4 - m²L². | None | [D290](DIRECTIONS.md#d290) |
 | [R725](RESULTS.md#r725) The M5-brane in the M-theory dark bubble pushes on the unstable vibration by itself, by about 1.1/N at p1 and 0.86/N at p2 on at least one side, for N units of flux. | None | [D290](DIRECTIONS.md#d290) |
 | [R726](RESULTS.md#r726) With the brane averaged over the hidden space, its own gravity shifts the near-balance behind the dark bubble's small dark energy by +0.163/N at p1 and +0.171/N at p2. At the October 2026 paper's flux choice that swamps the tuning. | None | [D291](DIRECTIONS.md#d291) |
+| [R727](RESULTS.md#r727) In the STU model and its close relatives, a multi-centre solution of Denef's equations is causal if one finite matrix, built from the charges, positions and constants at infinity, has no negative eigenvalue and each charge passes a simple sign test. | None | [D292](DIRECTIONS.md#d292) |
+| [R728](RESULTS.md#r728) The reverse holds too: with no closed timelike curves and a positive quartic invariant, the matrix has no negative eigenvalue, given a mild condition at centres without a horizon. | None | [D292](DIRECTIONS.md#d292) |
+| [R729](RESULTS.md#r729) Causality can't be lost part-way along a connected family of these solutions. When centres can be brought together through causal solutions, their entropies add up to no more than the combined black hole's. | None | [D292](DIRECTIONS.md#d292) |
+| [R733](RESULTS.md#r733) With both kinds of SO(10) gauge boson, flavour matrices consistent with the measured quark mixing make every two-body proton decay to a pion, kaon or eta vanish exactly at tree level, if the second boson is at most 4.6(6) times heavier than the first. | None | [D293](DIRECTIONS.md#d293) |
+| [R735](RESULTS.md#r735) Counting three-body decays, the longest tree-level proton lifetime we find for equal boson masses of 1e16 GeV is 5 to 7e44 years, about 1,500 times longer than one boson alone allows. A published ceiling said to hold for any unified theory fails near the zero. | None | [D293](DIRECTIONS.md#d293) |
+| [R736](RESULTS.md#r736) A massless graviton doesn't rescue a massive one. For ghost-free bimetric gravity in flat space the tree-level sum rules fail at leading order for every coupling and mass ratio. The massless pole adds only a logarithm. | None | [D294](DIRECTIONS.md#d294) |
+| [R737](RESULTS.md#r737) Under the same assumptions, new states must appear below about 71 graviton masses. Allowing momentum transfers up to half the cutoff squared gives about 30. | None | [D294](DIRECTIONS.md#d294) |
+| [R739](RESULTS.md#r739) At leading order, k D-instantons on a D3-brane contribute the sum of 1/d over the divisors of k to the D4F4 coupling, as S-duality predicts, and not p(k)/k as a 2026 string field theory paper reports (2602.21281). | None | [D295](DIRECTIONS.md#d295) |
 
 ## The thread running through it
 
