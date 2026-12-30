@@ -57,3 +57,5 @@ This is a reading list for the next investigation. Each paper addresses part of 
 | [Bothwell et al., Nature 602, 420–424 (2022)](https://doi.org/10.1038/s41586-021-04349-7) | A millimetre-scale measurement of gravitational redshift gives a benchmark for the conventional effect. Sensitivity to the two-preparation difference requires a separate estimate. |
 
 **Open question.** Can one set of microscopic laws predict the source motion, field, clock comparison, free fall and propagation of light without inserting the desired gravitational clock law? If it cannot, identify the first failed step and the assumptions responsible. That would still answer part of Andrew’s question.
+
+**30 December follow-up.** [D273](../relational-response/) tests a stationary source in a model with separate spin and exchange clocks. The leading signal and falling packet agree with the spin clock. The exchange clock fails, as does the rotation test. The common origin remains open.

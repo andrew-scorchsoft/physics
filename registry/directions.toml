@@ -4183,7 +4183,7 @@ notes = "explorations/shared-past/round2/WHY-HORIZON.md"
 [[direction]]
 id = "D270"
 title = "What does it cost in energy to time an event between the ticks of a public clock and leave no trace of when?"
-status = "idea"
+status = "done"
 question = "A clock's reading is copied into its surroundings at every tick. A record keeper times an event at an arbitrary moment to a given accuracy, with a clock of bounded energy and an interaction that doesn't depend on time. What is the least information about the moment that must reach the surroundings?"
 why = "It would say when a classical clock forces the past to become public. A positive answer gives people who build quantum clocks and time-stamping memories a limit on private timing. If the least leak is always zero, a public clock never settles the past by itself."
 first = "Start from the two extremes the referee found: a sharp hand that leaks up to two thirds halfway between ticks, and a finer hand that leaks nothing. Fix the energy range and the accuracy of the time stamp, and minimise the leak over all stamps by a semidefinite programme for few levels. Then look for the scaling."
@@ -4192,7 +4192,9 @@ from = ["R676","R677","D266"]
 spark = "Andrew Ward, 29 December 2026 (paraphrase). The clocks we experience are classical, so many paths have converged before anyone looks. Isn't the clock itself an observer? On its ticks a public clock keeps the event private. Between them it depends on energy."
 closest = "Casher and Reznik, quant-ph/9909010, bound a clock's back-reaction by its energy. Miller and Erker, 2603.04556, define clocks whose ticks can be read freely. Seidel and others, 2611.26371, time a turning qubit. None gives this trade-off, as far as we found."
 searched = "29 December 2026. CLOCK-OBSERVER.md and REVIEW9.md in explorations/shared-past/round3, both short. Salecker and Wigner (1958) and Peres (1980) could not be read. It needs a full search first."
-notes = "explorations/shared-past/round3/CLOCK-OBSERVER.md"
+notes = "explorations/relational-response/STAMP.md"
+outcome = "Partial answer. R691 gives an exact attainable trade-off for a single conserving encounter and a complete ideal boundary history. The final reading alone can hide the bin perfectly. P63 passed. The minimum is zero if a separate private clock is allowed and paid for."
+verdict = "The all-in autonomous arrival and release problem stays open as D275. No forced gravitational record."
 
 [[direction]]
 id = "D263"
@@ -4299,3 +4301,47 @@ spark = "Small interacting chains lose a factor of about six per site, as cleanl
 closest = "1709.07691, conjecture 26, poses a nearby statement as a conjecture."
 searched = "29 December 2026. Q-SEARCH.md, C-BUILD.md and D-BLIND.md. No theorem found."
 notes = "explorations/one-speed/C-BUILD.md"
+
+[[direction]]
+id = "D273"
+title = "Can a stationary excitation set one rate for clocks, motion and light?"
+status = "done"
+question = "Which microscopic responses of a closed system to a stationary source could make inequivalent clocks count at the same changed rate, with consistent signal paths and free motion? Can a constrained sector make the response universal?"
+why = "A candidate for emergent gravity has to tie changes of a clock to the same source and couplings as motion and light. A quantitative obstruction could screen models that pass only the static test."
+first = "Separate level shifts from a change of the whole evolution. Test the response on a family of controls and on moving sources. Check whether timing forces a public record separately under D270."
+kill = "A hidden choice of geometry, energy coupling or clock supplies the effect, a permitted probe disagrees, or the test is already known."
+from = ["D237","D257","D259","D260","D268","D270"]
+spark = "Andrew Ward, 30 December 2026 (paraphrase). Could a quiet finite-energy excitation change how other systems evolve without draining them, with matter and geometry emerging from the same dynamics?"
+closest = "D259 covers steady charge and gap slopes. D260 and D268 expose missing constraints. F20 and D266 separate records from actual access."
+searched = "30 December 2026. Internal searches and limits in START.md. External screening follows the claim."
+notes = "explorations/relational-response/README.md"
+outcome = "A stationary source can change a splitting without draining a clock. The selected signal, fall and site clock agree in one approximation but an internal exchange shifts twice as much and rotation gives no dragging. R688 limits the controls a dressing can rescale. Two already dressed settings evade the naive conclusion."
+verdict = "No gravitational mechanism. Two narrower mathematical results with D270. Test the binding energy of a composite in a pre-dressed material next (D274)."
+
+[[direction]]
+id = "D274"
+title = "Can a source shift every binding energy correctly after the material has already dressed itself?"
+status = "idea"
+question = "Take a local interacting material with two inequivalent low-energy excitations and a stable composite. Without prescribing a stress coupling, can a stationary defect induce a leading long-range vertex proportional to total rest energy for all three under an open set of symmetry-preserving changes of their binding interaction? Does the same vertex respond correctly to a slow current?"
+why = "A positive answer would address the step missing from D259 and D273. A stable failure under changes of binding would exclude a class of apparent universal clock laws that match a single calibration."
+first = "At fixed independently measured source, isolate the residue at zero momentum. Vary a local interaction, compensate the one-particle gaps and compare the source derivative of the bound-state energy with that of the two separated particles. Price support stresses separately. Check the part odd under source rotation before claiming gravity."
+kill = "A symmetry-allowed term contributes to an observed gap but not to the response in the same proportion, or the derivation assumes the metric vertex."
+from = ["D259","D273","R689","R692"]
+spark = "The positive-map bound in D273 can be evaded between two already dressed settings. The soft dimer permits a charge-preserving interaction that changes the shift almost twofold at the same gap."
+closest = "D259 CHARGE relates static charge to level slopes. D273 tests bare controls and shows why relative positivity need not hold. T10-21 asks about strain at a critical point, without a self-sourced pole."
+searched = "30 December 2026. Paired searches on binding, strain and dressed controls. D273 RESPONSE-SEARCH, CONSTRAINT-SEARCH, OUTSIDER and FINAL-SEARCH. Searches on local strain, emergent stress at interacting fixed points and source-dependent projection did not settle the combined question."
+notes = "explorations/relational-response/README.md"
+
+[[direction]]
+id = "D275"
+title = "How close can a finite arrival detector get to the watched clock limit?"
+status = "idea"
+question = "For D270 can an autonomous incoming signal and finite recorders approximate the public history frontier at a specified bandwidth, with no switching clock outside the budget? Require release before the next tick except for a priced tail of arrivals."
+why = "The sharp instrument bound uses a phase reference at encounter. A physical trigger can itself tell the time or leak it, which changes the experiment."
+first = "Use the N=2, L=2 solution as a target. Prepare an incoming packet at a common epoch, keep its energy and coherence in the budget, implement repeatable public reads and calculate the full word at a fixed deadline."
+kill = "The trigger or the timing reference already identifies the unknown bin on its own, or a published autonomous protocol covers the same readout and budget."
+from = ["D270","D238","R691"]
+spark = "A final reading and a complete transcript of the same optimal stamp give different information. A block logarithm implements a single gate but cannot ensure its release."
+closest = "Navascues and Popescu 1211.2101 treat energy conservation in measurements. D270 solves the single encounter with stipulated public reads. F20 implements a different finite processor."
+searched = "30 December 2026. CLOCK-SEARCH and FINAL-SEARCH, plus paired trigger, conserving arrival and public clock searches. No matching complete protocol found. Dedicated scattering search needed."
+notes = "explorations/relational-response/STAMP.md"

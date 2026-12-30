@@ -4627,3 +4627,39 @@ why = "A short calculation with no referee. The useful case, with interactions n
 [[skip]]
 result = "R687"
 why = "A count with no referee, and close to standard lattice knowledge. It feeds the question in D271."
+
+[[find]]
+id = "N296"
+title = "How many sites a dressing must touch to slow all the local controls equally"
+use = "People designing analogue Hamiltonians or testing a positive Pauli noise model with single-site and bond measurements."
+size = "small"
+results = ["R688"]
+closest = "Flammia and Wallman for the Pauli probabilities, van den Berg and Wocjan for log fidelities, and lattice edge isoperimetry for the geometric ingredient."
+ours = "The sharp graph criterion and cubic weight threshold from the two averages, with a bound on the tail and an escape between two initially dressed settings. We found no earlier example of this combination."
+search = "full"
+searched = "30 December 2026. RESPONSE-SEARCH, REVIEW-SUPPORT and FINAL-SEARCH cover arXiv, citation leads, web, GitHub and Zenodo. Some recent texts were unavailable in full."
+paper = "maybe"
+paper_note = "First check whether realistic experiments identify the two averages and whether the result goes beyond a convenient test for an existing noise fit."
+notes = "explorations/relational-response/SUPPORT.md"
+
+[[find]]
+id = "N297"
+title = "How much of an event date a complete tick history gives away"
+use = "Quantum clock designers comparing a private time stamp with a record of every public tick."
+size = "small"
+results = ["R691"]
+closest = "Equatorial estimation versus disturbance, finite quantum references, and Navascues and Popescu on measurements under energy conservation."
+ours = "We found no earlier example of the simultaneous finite-battery bin and hand-return optimum with its exact public history cost. The unrestricted binary score and several ingredients are known."
+search = "full"
+searched = "30 December 2026. CLOCK-SEARCH and FINAL-SEARCH cover arXiv, citation leads, web, GitHub and Zenodo. No exhaustive priority claim."
+paper = "maybe"
+paper_note = "A possible measurement theory note after comparing the finite arrival and release costs with the ideal frontier. It is not evidence for gravitational dynamics."
+notes = "explorations/relational-response/STAMP.md"
+
+[[skip]]
+result = "R690"
+why = "A deliberately engineered analogue using known physical ingredients. It fails the test it was built for."
+
+[[skip]]
+result = "R693"
+why = "A worked numerical check of R691."

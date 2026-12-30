@@ -174,3 +174,5 @@ Everything here is ordinary quantum mechanics, so a mismatch would mean an error
 
 1. Watch a clock continuously and stamp events at arbitrary moments, with a time-independent interaction and a lowest energy. Is there then a least amount of which-time information that must reach the watchers, set by the clock's energy? Section 5 shows it is zero with waiting and up to ⅓ without. A bound over *all* stamps that don't wait would be a real result.
 2. The price in record error when only the event's tick is public and the keepers know the tick's edges imperfectly (order $w/T$, conjectured).
+
+**30 December follow-up.** [D270](../../relational-response/STAMP.md) gives the optimal instrument for one sharp hand and a finite battery with ideal public reads, including what the final reading alone misses. The arrival and release problem remains open as D275.

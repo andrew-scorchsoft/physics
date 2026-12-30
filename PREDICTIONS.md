@@ -59,6 +59,8 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P58](#p58) | Do secret shifts on every run stop message-only comparisons from finding a hidden influence, however many alternatives there are? | ✅ Came true | R645, R646 |
 | [P59](#p59) | Must a medium that slows clocks by settling around matter drag frames the wrong way? | ✅ Came true | R637, R638 |
 | [P61](#p61) | Can two observers who can date an event always find a hidden influence on it? | ✅ Came true | R645, R646 |
+| [P62](#p62) | Can the same dressed spins give different slowdowns for single and exchange clocks? | ✅ Came true | R688, R690 |
+| [P63](#p63) | Will a finite battery change the date without changing how often the hand jumps? | ✅ Came true | R677, R691 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P37](#p37) | One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave | ❌ Wrong | R513 |
@@ -104,6 +106,8 @@ These need two or more of our results together, so neither gives them alone.
 - [P58](#p58): Do secret shifts on every run stop message-only comparisons from finding a hidden influence, however many alternatives there are?
 - [P59](#p59): Must a medium that slows clocks by settling around matter drag frames the wrong way?
 - [P61](#p61): Can two observers who can date an event always find a hidden influence on it?
+- [P62](#p62): Can the same dressed spins give different slowdowns for single and exchange clocks?
+- [P63](#p63): Will a finite battery change the date without changing how often the hand jumps?
 
 ## What the labels mean
 
@@ -880,3 +884,29 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** The gap is below 1, an error exceeds its limit, a balanced sign has no partition into 8 blocks, or doubling the packet cuts the error by less than 1.7.
 - **Who else would predict it:** Unknown offsets always protect the influence, which caps the gap at 0.63 for that error. Or dating is irrelevant, and wrong windows do no harm.
 - **What happened (2026-12-29):** Pushed at 7c194d4d before testing. All four items pass. With offsets known to 3 slots the gap is 1 and the error 0.141; with 6 slots, 0.291. Doubling the packet cuts the error by 1.97 and 1.99 for the hardest sign tried. The freeze did not name the sign for that item, and comparing different signs can give 1.33. The control shows only that wrong windows break this protocol. See TESTS3.md. Synthetic only.
+
+<a id="p62"></a>
+### P62 · Can the same dressed spins give different slowdowns for single and exchange clocks?
+
+**✅ Came true** · written down 2026-12-30
+
+- **What we'd expect:** The two normalised spans follow 1 minus sine and its square within 0.0003. Minimum square-grid ratios are 4/3, 10/9 and 1.
+- **Why:** Partial swap projects each spin once. The edge count constrains a general positive Pauli distribution.
+- **Follows from:** [R688](RESULTS.md#r688), [R690](RESULTS.md#r690)
+- **Where to look:** explorations/relational-response/FREEZE.md, full spin spectra and exhaustive synthetic support test.
+- **We'd be wrong if:** Any of the six spans or four shape checks misses the stated tolerance.
+- **Who else would predict it:** One common rate for every probe predicts equal normalised spans.
+- **What happened (2026-12-30):** Frozen at dfde189d. All six span ratios within 2.5e-11. All 65,535 nonempty masks give the predicted four constrained minima including the singleton control. Synthetic only.
+
+<a id="p63"></a>
+### P63 · Will a finite battery change the date without changing how often the hand jumps?
+
+**✅ Came true** · written down 2026-12-30
+
+- **What we'd expect:** A five-level hand passes with probability 0.68 for L=1,3,8. The bin success follows the finite sum in the freeze, starting at 0.2.
+- **Why:** Shifts of the battery are distinguishable between columns of a row but identical on each diagonal.
+- **Follows from:** [R677](RESULTS.md#r677), [R691](RESULTS.md#r691)
+- **Where to look:** explorations/relational-response/FREEZE.md, synthetic energy-conserving isometry.
+- **We'd be wrong if:** Any pass or date probability differs by over 1e-7 or either operator check misses 1e-10.
+- **Who else would predict it:** Ignoring energy conservation gives the unlimited-reference date even with one battery level.
+- **What happened (2026-12-30):** Frozen at dfde189d. Survival 0.68 throughout. Correct bin 0.2, 0.460117185499, 0.657975818697. Isometry error below 4e-16 with exact energy labels. The stamp maximises dating but another attains higher survival at the same dates. Synthetic only.
