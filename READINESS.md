@@ -87,7 +87,7 @@ This shows what we've recorded for each paper, and what it still needs before it
 | **[F04](PAPERS.md#f04)** When a larger Bell experiment tells us less | 🟠 AI checks incomplete | ✅ Full | ✅ All 3 | ⚪ Not recorded | No | No |
 | **[G31](PAPERS.md#g31)** Measuring the second null expansion from causal order | 🟠 AI checks incomplete | ✅ Full | ✅ All 1 | ⚪ Not recorded | No | No |
 | **[G32](PAPERS.md#g32)** How much charge keeps a driven universe smooth? | 🟠 AI checks incomplete | ✅ Full | 🟠 7 of 11 | 🟠 Changed since | No | No |
-| **[G36](PAPERS.md#g36)** The flag-space solutions behind M-theory dark bubbles are unstable | 🟠 AI checks incomplete | ✅ Full | 🟠 1 of 2 | ⚪ Not recorded | No | No |
+| **[G36](PAPERS.md#g36)** The flag-space solutions behind M-theory dark bubbles are unstable | 🟠 AI checks incomplete | ✅ Full | 🟠 2 of 3 | ⚪ Not recorded | No | No |
 | **[G37](PAPERS.md#g37)** Is the vacuum the most entangled state of a ball once gravitons count? | 🟠 AI checks incomplete | ✅ Full | ✅ All 5 | 🟠 Changed since | No | No |
 | **[G44](PAPERS.md#g44)** From a prescribed layer to a signed signal | 🟠 AI checks incomplete | ✅ Full | 🟠 6 of 8 | ✅ Final text | No | No |
 

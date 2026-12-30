@@ -1,0 +1,4 @@
+m2=-7.2 rho_w=4.0 N=200: PDE slope 7.9431  separated 7.8804
+m2=-7.2 rho_w=4.0 N=400: PDE slope 7.9443  separated 7.8804
+m2=-4.45 rho_w=7.0 N=150: PDE slope 4.7345  separated 5.0865
+m2=-4.45 rho_w=7.0 N=300: PDE slope 5.0299  separated 5.0865

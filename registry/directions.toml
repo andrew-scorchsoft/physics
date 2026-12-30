@@ -4566,3 +4566,46 @@ spark = "A scout looking for two papers in conflict rebuilt the amplitude and fo
 closest = "Bellazzini, Isabella, Ricossa and Riva 2304.02550. De Rham and Tolley 2607.15507. Herber, Flinckman and Hassan 2609.10760."
 searched = "30 December 2026. INSPIRE and arXiv by a scout. No reply to the review found."
 notes = "explorations/go-for-gold/README.md"
+
+id = "D289"
+title = "Does the flag-space instability survive a dark bubble's wall?"
+status = "done"
+outcome = "R723–726. The audit confirmed Gravity 36 and gave a second proof. The vibration survives any large bubble if the system is closed, has no wrong-sign fields and is close to the unstable solution just behind the wall. Those conditions aren't derived for the real M5-brane. The brane also pushes on the vibration by itself."
+verdict = "PARTIAL. It removes one escape for the model, and doesn't rule it out. Come back if someone derives the wall's own quadratic action, or a likely end state."
+question = "With the expanding M5-brane wall in place, does the growing mode of the parent and interior AdS5 vacua still grow, and does it grow faster than the bubble forms or the wall expands?"
+why = "It decides whether the M-theory dark bubble of October 2026 has a parent that lasts. The authors of 2610.08939 and others who work on dark bubbles could use the answer."
+first = "Solve the scalar mode in de Sitter slices on both sides of a thin wall. Look for a growing trial mode that vanishes at the wall, so the wall's details don't matter."
+kill = "A wall with positive kinetic energy removes every growing mode, or the solution isn't close to the vacuum away from the wall."
+from = ["R366"]
+spark = "Gravity 36 lists the wall as its main gap. Andrew Ward asked for an independent audit of the paper and a direct answer about the wall."
+closest = "2610.08939 section 3.5 checks three uniform modes and leaves the full spectrum open. G36 only estimates the room the mode needs in empty AdS5."
+searched = "30 December 2026. Our own repo with tools/related.py. The full literature search is part of the audit."
+notes = "explorations/unstable-worlds/independent-audit/README.md"
+
+[[direction]]
+id = "D290"
+title = "Where does the flag-space vibration end once it's large?"
+status = "idea"
+question = "When the growing vibration of the flag-space vacua is no longer small, does the hidden space settle into another solution, and would an M5-brane there still be nearly balanced?"
+why = "The M-theory dark bubble survives only if the growth ends somewhere harmless. This decides more about the model than any further work on the wall."
+first = "Take the 8 at the symmetric point, where the vibration is known exactly. Work out its cubic and quartic terms, then look for less symmetric solutions with the same fluxes and lower energy."
+kill = "The leading nonlinear terms make the growth run away, so there's no nearby end state to find."
+from = ["R366", "R724", "R725"]
+spark = "The audit of Gravity 36 found that the wall probably can't stop the growth, so the end state is what's left."
+closest = "2612.07967 (Menet) follows walls with an unstable field that includes their own gravity, and finds that the answer depends on what's fixed at the edge. It doesn't treat the flag space."
+searched = "30 December 2026. Our own repo, and the audit's search of arXiv, INSPIRE and the web for the flag-space family."
+notes = "explorations/unstable-worlds/independent-audit/README.md"
+
+[[direction]]
+id = "D291"
+title = "Does a dark bubble's tiny dark energy survive the brane's own gravity?"
+status = "idea"
+question = "With the M5-brane placed at one point of the hidden space and its gravity included, what is the full shift of order 1/N in the balance that sets the dark energy, and does it cancel?"
+why = "The dark energy in the October 2026 model comes from a balance tuned to about 1 part in 10⁶². A shift of order 1/N is far bigger than that."
+first = "Add the lowest vibrations that vary over the two-sphere's surroundings, one by one, and see if their sum converges and which sign it has."
+kill = "The sum cancels exactly, or the unstable vibration makes the shift meaningless."
+from = ["R726"]
+spark = "Two agents checking the wall for the Gravity 36 audit both found the averaged shift, and it was much larger than the tuning."
+closest = "2211.10191 and 2311.14589 get dark energy from 1/N quantum and string corrections in string dark bubbles. 2612.31519, section 8, says the size of corrections to the averaged picture isn't known."
+searched = "30 December 2026. A light search of INSPIRE, arXiv and the web, and the text of ten dark bubble papers."
+notes = "explorations/unstable-worlds/independent-audit/D5-backreaction-blind.md"

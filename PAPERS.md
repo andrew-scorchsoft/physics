@@ -749,13 +749,13 @@ How fast must a pair of particles move to carry a qubit through a weak interacti
 
 Some models put our universe on the wall of a bubble in a larger space with no supersymmetry. Is the space behind one family of them stable enough to use?
 
-**Verdict:** No. Every solution in the family has a vibration that grows, with m²L² below -4.45, where the limit is -4. The proof uses computer algebra. The bubble calculations in the original papers aren't affected, and we haven't included the bubble's wall.
+**Verdict:** No, not by itself. Every solution in the family has a vibration that grows, with m²L² below -4.45, where the limit is -4. Two proofs, both with computer algebra. The bubble calculations in the original papers aren't affected. Whether the vibration survives the bubble's wall is only settled under conditions that nobody has derived for the real wall.
 
-- **Results:** [R366](RESULTS.md#r366), [R367](RESULTS.md#r367)
-- **What it leaves open:** Why does the same vibration always fail? Does it still grow, and outrun the bubble, with the wall in place? Can the one torus solution with a spin structure decay? Is there an M-theory dark bubble whose parent space has no growing vibration?
+- **Results:** [R366](RESULTS.md#r366), [R367](RESULTS.md#r367), [R723](RESULTS.md#r723)
+- **What it leaves open:** Is there a geometric reason why the same vibration always fails? What does it do in a real dark bubble, and where does it end? Does the bubble of nothing at the symmetric point exist for the rest of the family? Can the one torus solution with a spin structure decay? Is there an M-theory dark bubble whose parent space has no growing vibration?
 - **AI used:** Claude, with parallel agents for the calculation, a blind check, the proof, searches and reviews
-  - Claude: Found the instability, wrote the proof, the code and the text, and ran the searches. Separate Claude agents did the blind calculation and the reviews.
-- **Checks so far:** A blind agent got the same masses. A second referee redid the key determinant exactly. A fresh AI referee read version 1, reran the proof and found no mathematical error. A second reader checked the changes in version 2. Nobody has checked the wording added in version 3. No specialist has reviewed it.
+  - Claude: Found the instability, wrote the proof, the code and the text, and ran the searches. Separate Claude agents did the blind calculation and the reviews. Claude also ran the independent audit behind version 4, with separate agents for each derivation, the second proof and the final reviews.
+- **Checks so far:** A blind agent got the same masses. A second referee redid the key determinant exactly, and a fresh AI referee reran it. For version 4, two agents derived the masses again with no gauge fixed, and a third derived the determinant without seeing ours. Another checked the second proof. A final referee matched a known spectrum and then our masses, using the full nonlinear equations. Only the drafting agent has read the last wording changes. All are AI agents of one kind. No specialist has reviewed it.
 
 <a id="g37"></a>
 ## G37 · Is the vacuum the most entangled state of a ball once gravitons count?

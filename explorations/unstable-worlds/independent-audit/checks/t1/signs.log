@@ -1,0 +1,7 @@
+triangle ['2913/100', '68'] [('N+41/10 D', 'sign', -1, 'pieces', 1, 'Sturm roots', 0), ('D', 'sign', 1, 'pieces', 1, 'Sturm roots', 0)]
+triangle ['2913/100', '68'] [('N+413/100 D', 'sign', -1, 'pieces', 2, 'Sturm roots', 0), ('D', 'sign', 1, 'pieces', 1, 'Sturm roots', 0)]
+triangle ['2913/100', '68'] [('N+4133/1000 D', 'sign', -1, 'pieces', 5, 'Sturm roots', 0), ('D', 'sign', 1, 'pieces', 1, 'Sturm roots', 0)]
+triangle ['2913/100', '68'] [('N+2067/500 D', 'sign', 0, 'pieces', 21, 'Sturm roots', 2), ('D', 'sign', 1, 'pieces', 1, 'Sturm roots', 0)]
+boomerang ['2', '13729/2000'] [('N+21/5 D', 'sign', -1, 'pieces', 2, 'Sturm roots', 0), ('D', 'sign', 1, 'pieces', 1, 'Sturm roots', 0)]
+boomerang ['2', '13729/2000'] [('N+526/125 D', 'sign', -1, 'pieces', 2, 'Sturm roots', 0), ('D', 'sign', 1, 'pieces', 1, 'Sturm roots', 0)]
+boomerang ['2', '13729/2000'] [('N+421/100 D', 'sign', 0, 'pieces', 13, 'Sturm roots', 1), ('D', 'sign', 1, 'pieces', 1, 'Sturm roots', 0)]

@@ -1,0 +1,9 @@
+core change: Neumann at z=40  wall gradient ratio to pure vacuum at t= [ 10.  20.  30.  40.  50.  60.  70.  80.  90. 100. 110. 120. 130. 140.
+ 150.] [1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+core change: potential step +5 for z>30  wall gradient ratio to pure vacuum at t= [ 10.  20.  30.  40.  50.  60.  70.  80.  90. 100. 110. 120. 130. 140.
+ 150.] [1.       1.       1.       1.       1.       1.       1.       1.
+ 0.999999 0.999999 0.999999 0.999999 0.999999 0.999999 0.999999]
+core change: Dirichlet at z=31  wall gradient ratio to pure vacuum at t= [ 10.  20.  30.  40.  50.  60.  70.  80.  90. 100. 110. 120. 130. 140.
+ 150.] [1.       1.       1.       1.       1.       1.       1.       1.
+ 1.       1.       0.999999 0.999999 0.999999 0.999999 0.999999]
+growth rate at wall (x L): 0.34590271289529134  K_inu zero 0.34588

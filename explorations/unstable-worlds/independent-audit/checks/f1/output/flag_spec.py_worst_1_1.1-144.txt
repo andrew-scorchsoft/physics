@@ -1,0 +1,3 @@
+{'h': 12, 'c': 16, 'V': 6, 'b': 12, 'Y': 2}
+worst CS coefficient 1.0 b*144= 1.1 s=(3.2017,1.4118320828) flux x L^2..: bg resid^2 3e-30; linearity in m^2 1e-09; 3 modes, max|Im| 8e-15
+[-2.74163989 26.89141205 41.04896989]

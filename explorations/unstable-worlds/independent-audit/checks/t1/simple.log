@@ -1,0 +1,8 @@
+triangle deg 16 16 max on 3000-pt grid -4.07421
+   [('N+4 D', 'sign', -1, 'pieces', 1, 'Sturm roots', 0), ('D', 'sign', 1, 'pieces', 1, 'Sturm roots', 0)]
+   [('N+81/20 D', 'sign', -1, 'pieces', 1, 'Sturm roots', 0), ('D', 'sign', 1, 'pieces', 1, 'Sturm roots', 0)]
+   [('N+407/100 D', 'sign', -1, 'pieces', 1, 'Sturm roots', 0), ('D', 'sign', 1, 'pieces', 1, 'Sturm roots', 0)]
+boomerang deg 18 18 max on 3000-pt grid -4.07917
+   [('N+4 D', 'sign', -1, 'pieces', 2, 'Sturm roots', 0), ('D', 'sign', 1, 'pieces', 1, 'Sturm roots', 0)]
+   [('N+81/20 D', 'sign', -1, 'pieces', 3, 'Sturm roots', 0), ('D', 'sign', 1, 'pieces', 1, 'Sturm roots', 0)]
+   [('N+407/100 D', 'sign', -1, 'pieces', 3, 'Sturm roots', 0), ('D', 'sign', 1, 'pieces', 1, 'Sturm roots', 0)]

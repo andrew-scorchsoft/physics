@@ -1,0 +1,4 @@
+b1/trialq.json triangle 60 points, worst rel diff 2.4e-10 median 8.0e-15
+b1/trialq.json boomerang 60 points, worst rel diff 1.6e-11 median 4.0e-14
+simpleq.json triangle 60 points, worst rel diff 2.3e-10 median 9.5e-15
+simpleq.json boomerang 60 points, worst rel diff 1.8e-11 median 4.8e-14

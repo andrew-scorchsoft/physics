@@ -1,0 +1,4 @@
+{'h': 9, 'c': 8, 'V': 4, 'b': 7, 'Y': 1}
+invariant 4-forms 2
+CP2xT2, CS 1.0, torus ratio 2.7: L=2.000000 resid^2=5e-30 linearity 3e-11 max|Im| 2e-11, 10 modes
+[-4. -0. -0. 12. 12. 12. 32. 32. 32. 60.]

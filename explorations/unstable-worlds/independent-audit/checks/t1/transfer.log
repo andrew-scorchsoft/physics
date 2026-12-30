@@ -1,0 +1,35 @@
+isomorphisms found 192 planes (0, 1, 2)
+triangle 30259/997 -4.343388723304 -4.343388723300 rel 9.7e-13 horiz 9.9e-13 gaugeW 2.6e+01 Kmin 0.500 E2 1.6e-11 lowest -4.740910 einst 2e-11
+triangle 2819/86 -4.394606354161 -4.394606354162 rel 3.4e-14 horiz 6.5e-14 gaugeW 2.0e+02 Kmin 0.500 E2 1.6e-12 lowest -4.601343 einst 7e-13
+triangle 19118/543 -4.347978696666 -4.347978696665 rel 9.0e-14 horiz 2.3e-13 gaugeW 1.0e+01 Kmin 0.500 E2 7.4e-12 lowest -4.530379 einst 2e-12
+triangle 8920/237 -4.283765849397 -4.283765849397 rel 4.1e-14 horiz 1.4e-13 gaugeW 5.8e+01 Kmin 0.500 E2 4.8e-12 lowest -4.492574 einst 1e-12
+triangle 36941/922 -4.227482340480 -4.227482340480 rel 1.6e-14 horiz 6.9e-14 gaugeW 9.8e+01 Kmin 0.500 E2 2.4e-12 lowest -4.472040 einst 5e-13
+triangle 8839/208 -4.185399281481 -4.185399281481 rel 1.9e-14 horiz 1.2e-13 gaugeW 3.6e+02 Kmin 0.500 E2 3.6e-12 lowest -4.461023 einst 7e-13
+triangle 30234/673 -4.157267409306 -4.157267409306 rel 3.0e-15 horiz 2.2e-14 gaugeW 6.4e+01 Kmin 0.500 E2 7.9e-13 lowest -4.455476 einst 1e-13
+triangle 45175/954 -4.140916938960 -4.140916938960 rel 7.5e-15 horiz 6.6e-14 gaugeW 4.5e+01 Kmin 0.500 E2 1.6e-12 lowest -4.453164 einst 3e-13
+triangle 19664/395 -4.133897984262 -4.133897984262 rel 1.1e-15 horiz 5.3e-15 gaugeW 9.7e+01 Kmin 0.500 E2 1.6e-13 lowest -4.452802 einst 5e-15
+triangle 17543/336 -4.134020392900 -4.134020392900 rel 3.2e-15 horiz 2.3e-14 gaugeW 8.5e+01 Kmin 0.500 E2 5.1e-13 lowest -4.453622 einst 1e-13
+triangle 38740/709 -4.139485333640 -4.139485333640 rel 9.9e-15 horiz 5.8e-14 gaugeW 1.7e+02 Kmin 0.500 E2 1.2e-12 lowest -4.455155 einst 3e-13
+triangle 53474/937 -4.148872023122 -4.148872023122 rel 1.9e-15 horiz 1.7e-14 gaugeW 2.5e+02 Kmin 0.500 E2 1.3e-13 lowest -4.457107 einst 7e-14
+triangle 37127/624 -4.161080630432 -4.161080630432 rel 4.2e-15 horiz 3.7e-14 gaugeW 2.0e+01 Kmin 0.500 E2 7.7e-13 lowest -4.459291 einst 2e-13
+triangle 58026/937 -4.175269382330 -4.175269382330 rel 3.8e-15 horiz 3.5e-14 gaugeW 2.8e+02 Kmin 0.500 E2 5.3e-13 lowest -4.461587 einst 1e-13
+triangle 60302/937 -4.190798309091 -4.190798309091 rel 6.3e-15 horiz 3.7e-14 gaugeW 3.5e+01 Kmin 0.500 E2 5.5e-13 lowest -4.463917 einst 1e-13
+triangle 62578/937 -4.207183295356 -4.207183295356 rel 3.8e-15 horiz 2.8e-14 gaugeW 2.7e+02 Kmin 0.500 E2 2.6e-13 lowest -4.466234 einst 1e-13
+worst rel 9.738876372011873e-13
+boomerang 1175/546 -4.244164917134 -4.244164917134 rel 6.7e-16 horiz 8.4e-14 gaugeW 2.3e+02 Kmin 0.500 E2 3.5e-12 lowest -5.951590 einst 5e-13
+boomerang 447/182 -4.336789819612 -4.336789819612 rel 5.9e-15 horiz 1.2e-13 gaugeW 2.2e+02 Kmin 0.500 E2 5.8e-12 lowest -5.948187 einst 9e-13
+boomerang 1507/546 -4.438761179660 -4.438761179660 rel 7.8e-16 horiz 3.1e-14 gaugeW 1.9e+01 Kmin 0.500 E2 1.7e-12 lowest -5.959385 einst 3e-13
+boomerang 239/78 -4.526339606922 -4.526339606922 rel 1.9e-14 horiz 1.3e-13 gaugeW 7.0e+01 Kmin 0.500 E2 8.8e-12 lowest -5.993425 einst 1e-12
+boomerang 613/182 -4.576917276718 -4.576917276718 rel 2.0e-14 horiz 8.5e-14 gaugeW 4.6e+00 Kmin 0.500 E2 5.1e-12 lowest -6.058870 einst 1e-12
+boomerang 2005/546 -4.575273653673 -4.575273653673 rel 1.2e-14 horiz 2.4e-14 gaugeW 7.0e+02 Kmin 0.500 E2 1.7e-12 lowest -6.162683 einst 4e-13
+boomerang 167/42 -4.521091138708 -4.521091138708 rel 4.4e-14 horiz 7.0e-14 gaugeW 1.1e+03 Kmin 0.500 E2 3.8e-12 lowest -6.306771 einst 1e-12
+boomerang 779/182 -4.434422614178 -4.434422614177 rel 2.4e-13 horiz 2.9e-13 gaugeW 1.0e+03 Kmin 0.500 E2 1.5e-11 lowest -6.483242 einst 6e-12
+boomerang 2503/546 -4.355089694479 -4.355089694478 rel 1.5e-13 horiz 1.4e-13 gaugeW 6.5e+02 Kmin 0.500 E2 6.1e-12 lowest -6.670300 einst 3e-12
+boomerang 4463/913 -4.333789041070 -4.333789041075 rel 1.1e-12 horiz 1.0e-12 gaugeW 2.3e+02 Kmin 0.500 E2 3.7e-11 lowest -6.832337 einst 2e-11
+boomerang 135/26 -4.415477611340 -4.415477611495 rel 3.5e-11 horiz 3.2e-11 gaugeW 8.2e+02 Kmin 0.500 E2 1.1e-09 lowest -6.927357 einst 8e-10
+boomerang 3754/683 -4.616406874762 -4.616406874764 rel 5.7e-13 horiz 6.1e-13 gaugeW 2.8e+02 Kmin 0.500 E2 2.2e-11 lowest -6.922318 einst 1e-11
+boomerang 3138/541 -4.895835235125 -4.895835235124 rel 1.6e-13 horiz 2.3e-13 gaugeW 2.9e+02 Kmin 0.500 E2 9.2e-12 lowest -6.815117 einst 5e-12
+boomerang 1111/182 -5.130568440471 -5.130568440470 rel 8.5e-14 horiz 2.1e-13 gaugeW 6.3e+03 Kmin 0.500 E2 9.7e-12 lowest -6.658382 einst 3e-12
+boomerang 3954/617 -5.122133484108 -5.122133484108 rel 4.5e-14 horiz 2.1e-13 gaugeW 2.1e+01 Kmin 0.500 E2 1.0e-11 lowest -6.568410 einst 2e-12
+boomerang 5766/859 -4.667189039934 -4.667189039934 rel 2.0e-14 horiz 9.7e-14 gaugeW 1.2e+01 Kmin 0.500 E2 3.2e-12 lowest -6.702531 einst 7e-13
+worst rel 3.5109914975350875e-11

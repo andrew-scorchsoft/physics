@@ -1,0 +1,16 @@
+off-shell no-force identity V_nn-|ds|^2+4/3 s^2 = 0
+--- BPS control: D3 / AdS5xS5 breathing mode (sympy)
+V,V_b= -6 0 Delta= 8 rho= 1  s-t= 0  N2= 0
+--- other coefficients
+p1 C_naive5D (1-sigma(phi+)/(3 dk)) = 3.05130307 ; C with z slaved (paper 3 scalars)= 0.1815543619  m2L2 (3 scalars)= ['1.958633', '14.34914', '31.54515']
+p2 C_naive5D (1-sigma(phi+)/(3 dk)) = 2.890985637 ; C with z slaved (paper 3 scalars)= 0.1854775249  m2L2 (3 scalars)= ['2.387516', '18.92908', '41.1502']
+--- does inner vacuum exist? n12 along the branch through p1
+fold (min n1/n2) ~ 0.786948469494271  => p1 inner vacuum on this branch needs n2 > 111.85682326622266
+--- benchmark near p2
+l4^4 rho = A eps/N^2, A= 3332.0317   L/l4 = B N, B= 0.042434693  R/L= 1.83712
+N from L=37um: 1.0761e+31  probe eps= 3.0233e-62  eps N^2= 3.5007
+eps_true (smeared)~C/N= 1.5885e-32  l4^4 rho= 4.5713e-91  ratio to probe value= 5.254e+29
+N for observed rho if untuned eps=C/N: 8.6831e+40  L= 2.9857e+5 m R= 5.485e+5 m
+retuned eps N^2= 0.1  -> L,R (um)= ['15.21', '27.94']
+retuned eps N^2= 1  -> L,R (um)= ['27.05', '49.69']
+retuned eps N^2= 10  -> L,R (um)= ['48.1', '88.37']
