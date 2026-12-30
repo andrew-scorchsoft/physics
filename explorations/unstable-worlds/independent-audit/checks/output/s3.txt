@@ -1,0 +1,8 @@
+nu=1.7889 rho_w=3.0 (rho*=2.345): interior Dirichlet M2_D=-8.7360
+largest ten lowest-M2 values: [-8.744 -8.742 -8.738 -8.738 -8.738 -8.737 -8.736 -8.736 -8.736 -8.736]
+60 random passive mixing walls: max over walls of lowest M2 = -8.7360 (theorem: <= M2_D=-8.7360) -> OK
+rho_w=2.0<rho*: critical wall mass term A_c: FE 799.291, formula -D_int(0) 797.996  (interior only); A>A_c removes the mode
+ghost walls (Z<0): scan for complete removal of growing modes
+  rho_w=2.4: 366 of 2542 grid points have NO growing mode [(np.float64(-10.0), np.float64(-199.52623149688787), array([0.78611254, 1.63519531, 3.19941519]), np.float64(8.016298015160407)), (np.float64(-10.0), np.float64(-281.8382931264452), array([0.78612004, 1.70737849, 3.27182267]), np.float64(5.840346394043725))]
+  rho_w=2.6: 181 of 2542 grid points have NO growing mode [(np.float64(-10.0), np.float64(-398.1071705534969), array([0.77845434, 0.88468388, 3.03032015]), np.float64(9.196790120522843)), (np.float64(-10.0), np.float64(-562.341325190349), array([0.77905222, 0.94153922, 3.07652127]), np.float64(6.6883068962340975))]
+  rho_w=3.0: 0 of 2542 grid points have NO growing mode []

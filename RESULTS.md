@@ -378,7 +378,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R362](#r362) | At exp(y)=C√log Λ for fixed positive C, every fixed normalisable boosted source pair has strictly positive limiting lower error for probe-only recovery under G35's fixed laboratory bounds, with sharp or R360 smooth legs. | 🔗 Conditional | 👀 Read only | [G38](PAPERS.md#g38) |
 | [R363](#r363) | For each R362 pair the large-cutoff error has liminf at least c exp(−KC) for C≥1. One fixed four-field design and fixed pair attain limsup at most c′ exp(−kC) for large C. Thus the least sufficient C for that example has order log(1/target error). | 🔗 Conditional | 👀 Read only | [G38](PAPERS.md#g38) |
 | [R364](#r364) | Let p be the probability that both rays of the limiting boosted pair intersect the laboratory's allowed spacetime support. For every fixed C>0 in R362 the limiting lower half diamond error is at least (1−√p)/2. If both legs always miss, the optimum tends to 3/4. | 🔗 Conditional | 👀 Read only | [G38](PAPERS.md#g38) |
-| [R366](#r366) | Every AdS5 x SU(3)/U(1)^2 solution of eleven-dimensional supergravity whose metric and flux keep the full SU(3) symmetry has a growing vibration, with m²L² below -4.45, including the ones behind M-theory dark bubbles. | ✅ Proved | ♻️ Rerunnable | [G36](PAPERS.md#g36) |
+| [R366](#r366) | Every AdS5 x SU(3)/U(1)^2 solution of eleven-dimensional supergravity whose metric and flux keep the full SU(3) symmetry has a growing vibration at the classical level, with m²L² below -4.45, including the ones behind M-theory dark bubbles. The theorem is about the empty solution. | ✅ Proved | ♻️ Rerunnable | [G36](PAPERS.md#g36) |
 | [R367](#r367) | The stretched CP3 solution has a vibration with m²L² = -16/3, below the stability limit of -4. | 🔢 Numerical |  | [G36](PAPERS.md#g36) |
 | [R368](#r368) | Ordinary CP3 is the only symmetric space of this kind that passes the vibration test. | ❌ False |  | [notes](explorations/unstable-worlds) |
 | [R369](#r369) | In four dimensions, hold a ball's spacetime volume fixed and a gravitational wave shrinks its edge by exactly 4G times the vacuum's measure of the wave's entanglement. It holds for every wave and size of ball, whatever the cosmological constant. | ✅ Proved | ✍️ Worked out again | [G37](PAPERS.md#g37) |
@@ -741,6 +741,10 @@ None of this says whether a result matters, or whether specialists already know 
 | [R720](#r720) | With ordinary odd forces included through spin J ≥ 2, a weighted polynomial alternation gives the exact imitation error at J+1 boosts and on the interval. Unlimited spin can imitate any finite ordinary list. An independent bound on unsigned strength makes sufficiently many exact imitations impossible. | ✅ Proved | 👀 Read only | [notes](explorations/collective-gravity/SPEED.md) |
 | [R721](#r721) | In the three-speed model with odd signs varied on one leg, exactly (+++), (+−+) and (−−+) have positive sharp error floors without the massless tensor. Ordinary charges are denoted by minus. Changing only the fastest encounter suffices, even with an unlimited positive massive tower. | ✅ Proved | ✍️ Worked out again | [notes](explorations/collective-gravity/SIGNS.md) |
 | [R722](#r722) | Three encounters with one charge reversed at every speed admit an exact imitation of the Einstein readings by positive massive modes through spin 24 on each P75 grid. | ❌ False |  | [notes](explorations/collective-gravity/P75.md) |
+| [R723](#r723) | One explicit trial vibration on each piece of the flag-space family keeps m²L² below -4.07 along the whole piece. That proves the instability again, without the large determinant. | ✅ Proved | ♻️ Rerunnable | [G36](PAPERS.md#g36) |
+| [R724](#r724) | An expanding wall can't remove a vibration below the stability bound if the bubble is large, the space just behind the wall is close to the unstable solution for more than π/ν AdS radii, and the whole system is closed with no wrong-sign fields. Here ν² = -4 - m²L². | 🔗 Conditional | 👥 Found twice | [notes](explorations/unstable-worlds/independent-audit/WALL.md) |
+| [R725](#r725) | The M5-brane in the M-theory dark bubble pushes on the unstable vibration by itself, by about 1.1/N at p1 and 0.86/N at p2 on at least one side, for N units of flux. | 🔢 Numerical |  | [notes](explorations/unstable-worlds/independent-audit/T3-wall-source.md) |
+| [R726](#r726) | With the brane averaged over the hidden space, its own gravity shifts the near-balance behind the dark bubble's small dark energy by +0.163/N at p1 and +0.171/N at p2. At the October 2026 paper's flux choice that swamps the tuning. | 🔢 Numerical |  | [notes](explorations/unstable-worlds/independent-audit/D5-backreaction-blind.md) |
 
 ## Details
 
@@ -4408,11 +4412,12 @@ None of this says whether a result matters, or whether specialists already know 
 <a id="r366"></a>
 ### R366 · ✅ Proved
 
-**Every AdS5 x SU(3)/U(1)^2 solution of eleven-dimensional supergravity whose metric and flux keep the full SU(3) symmetry has a growing vibration, with m²L² below -4.45, including the ones behind M-theory dark bubbles.**
+**Every AdS5 x SU(3)/U(1)^2 solution of eleven-dimensional supergravity whose metric and flux keep the full SU(3) symmetry has a growing vibration at the classical level, with m²L² below -4.45, including the ones behind M-theory dark bubbles. The theorem is about the empty solution.**
 
-- **Why:** The solutions form a rational curve, and an exact 12 x 12 determinant is negative all along it. A blind agent got the same masses with its own equations. A second agent redid the determinant with no fitting, and the paper's referee reran it.
+- **Why:** The solutions form a rational curve, and an exact 12 x 12 determinant is negative all along it. A blind agent got the same masses with its own equations. A second agent redid the determinant with no fitting, and the paper's referee reran it. An audit then got the masses twice with no gauge fixed, and derived the same determinant without seeing ours. The closest approach to -4 is -4.45275812.
 - **How it was checked:** ♻️ Rerunnable, meaning an exact calculation, or one with every rounding error bounded, decides it, and anyone can run it
-- **Weak point:** Not a hand proof. The agents share one way of simplifying the equations. The bubble's wall isn't included. One solution was already known to decay by a bubble, and some others were already known to be unstable.
+- **Weak point:** Not a hand proof. All the checkers are AI agents of one kind. The bubble's wall isn't included (see R724). One solution was already known to decay by a bubble, and some others were already known to be unstable.
+- **Used in:** [D289](DIRECTIONS.md#d289), [D290](DIRECTIONS.md#d290)
 - **Source:** [G36](PAPERS.md#g36)
 
 <a id="r367"></a>
@@ -8066,3 +8071,44 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** The eighth test failed after exact primal and dual verification. The proposed cubic has the wrong sign. A separating row on the first grid gives error at least 319/35045 even without a spin ceiling. The remaining 28 tests were not run.
 - **Source:** [notes](explorations/collective-gravity/P75.md)
+
+<a id="r723"></a>
+### R723 · ✅ Proved
+
+**One explicit trial vibration on each piece of the flag-space family keeps m²L² below -4.07 along the whole piece. That proves the instability again, without the large determinant.**
+
+- **Why:** The constraints say a vibration is at right angles to every change of gauge, so any allowed trial limits the lowest mass from above. The ratio is one polynomial over another, and whole-number arithmetic fixes its sign. A second code agrees at 60 points on each piece.
+- **How it was checked:** ♻️ Rerunnable, meaning an exact calculation, or one with every rounding error bounded, decides it, and anyone can run it
+- **Weak point:** The coefficients came from a fit, with no geometric reason. It needs a computer, and doesn't reach -4.45.
+- **Source:** [G36](PAPERS.md#g36)
+
+<a id="r724"></a>
+### R724 · 🔗 Conditional
+
+**An expanding wall can't remove a vibration below the stability bound if the bubble is large, the space just behind the wall is close to the unstable solution for more than π/ν AdS radii, and the whole system is closed with no wrong-sign fields. Here ν² = -4 - m²L².**
+
+- **Why:** A trial vibration that's zero at the wall can't feel anything the wall does. Two agents who weren't told our prediction found the same limit and growth rate, and a final referee rederived them.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** None of the conditions has been fully derived for the real M5-brane wall. Much of it is known for flat walls (Delgado and Redi 2003). It doesn't say where the growth ends.
+- **Used in:** [D290](DIRECTIONS.md#d290)
+- **Source:** [notes](explorations/unstable-worlds/independent-audit/WALL.md)
+
+<a id="r725"></a>
+### R725 · 🔢 Numerical
+
+**The M5-brane in the M-theory dark bubble pushes on the unstable vibration by itself, by about 1.1/N at p1 and 0.86/N at p2 on at least one side, for N units of flux.**
+
+- **Why:** One agent derived the source formula, and another evaluated it with two independent codes for the vibration. A final referee reran it.
+- **Weak point:** Treats the brane as a probe. The formula was derived by one agent only. How large the vibration is when the bubble forms is a guess.
+- **Used in:** [D290](DIRECTIONS.md#d290)
+- **Source:** [notes](explorations/unstable-worlds/independent-audit/T3-wall-source.md)
+
+<a id="r726"></a>
+### R726 · 🔢 Numerical
+
+**With the brane averaged over the hidden space, its own gravity shifts the near-balance behind the dark bubble's small dark energy by +0.163/N at p1 and +0.171/N at p2. At the October 2026 paper's flux choice that swamps the tuning.**
+
+- **Why:** A formula and full nonlinear walls agree, and a second agent found the same shifts separately.
+- **Weak point:** Vibrations that vary over the hidden space enter at the same size and were left out, so even the sign of the true shift isn't known. Another flux choice might restore the tuning. Only a quick search, and no referee of its own.
+- **Used in:** [D291](DIRECTIONS.md#d291)
+- **Source:** [notes](explorations/unstable-worlds/independent-audit/D5-backreaction-blind.md)

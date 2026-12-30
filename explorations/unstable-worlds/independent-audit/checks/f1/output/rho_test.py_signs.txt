@@ -1,0 +1,3 @@
+{'h': 12, 'c': 16, 'V': 6, 'b': 12, 'Y': 2}
+s= 4 32 coefficients; den 1 | u=58+y all negative: True | u=(8+14y)/(1+y) all positive: True | limit at infinity -6722448425.0
+s= 4.45 32 coefficients; den 68719476736000000000000 | u=58+y all negative: True | u=(8+14y)/(1+y) all positive: True | limit at infinity -6199619971.646271

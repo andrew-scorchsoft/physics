@@ -324,6 +324,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N297](#n297) | How much of an event date a complete tick history gives away | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N298](#n298) | What one tunable bound state can demand of a universal source | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N300](#n300) | How accurate can a bounded bank of binding controls be? | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N304](#n304) | An expanding wall can't rescue an unstable vacuum, if the wall is healthy | 🔗 Conditional | 🔎 Full search | Maybe a paper |
+| [N305](#n305) | A dark bubble's own gravity may upset the tuning of its dark energy | 🔢 Numerical | 🔍 Light search | Too small for a paper |
 
 ## Papers worth writing next
 
@@ -2924,13 +2926,13 @@ The strongest case comes first. None of these is ready yet.
 
 🔢 Numerical · 🔎 Full search · In [G36](PAPERS.md#g36)
 
-- **Who could use it:** People building dark bubble models, or testing the conjecture that anti-de Sitter solutions without supersymmetry always decay, can rule out this whole family.
+- **Who could use it:** People building dark bubble models, or testing the conjecture that anti-de Sitter solutions without supersymmetry always decay, can rule out this whole family as stable starting points, at the classical level. Whether the vibrations survive a real bubble's wall is still open.
 - **Closest earlier work:** 2610.08939 found the family, checked three uniform vibrations and asked for the full check. 0810.2707 has the test for the symmetric point, and a 1999 spectrum contains its number. 1703.03105 found a bubble that destroys that point.
 - **What we add:** We found no earlier example of a proof that covers the whole family, or of the unstable vibrations that vary over the space away from the symmetric point.
-- **What we searched:** 28 December 2026: arXiv, INSPIRE citation lists, the web, GitHub and Zenodo. Some Zenodo searches failed, and some 1980s papers couldn't be opened. See explorations/unstable-worlds/PRIOR-WORK.md.
-- **Paper:** Version 3. The theorem is in section 3, and section 7 says what was already known.
+- **What we searched:** 28 December 2026: arXiv, INSPIRE citation lists, the web, GitHub and Zenodo. Some Zenodo searches failed, and some 1980s papers couldn't be opened. See explorations/unstable-worlds/PRIOR-WORK.md. A second agent searched again on 30 December 2026, in independent-audit/C2-prior-work.md.
+- **Paper:** Version 4. The theorem and its second proof are in section 3, and section 7 says what was already known.
 - **Who might want to know:** Answers a question asked in 2610.08939 (Menet, Tomasiello and Van Hemelryck) and noted as unchecked in 2612.31519. Nobody has written to them.
-- **The full record:** [R366](RESULTS.md#r366), [R367](RESULTS.md#r367)
+- **The full record:** [R366](RESULTS.md#r366), [R367](RESULTS.md#r367), [R723](RESULTS.md#r723)
 
 <a id="n202"></a>
 ### N202 · Empty space is the most entangled state once gravitons count, if you fix spacetime volume
@@ -4352,6 +4354,33 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Worth independent review in scattering theory and approximation theory. Check finite recoil, feasible source control and prior art before considering a short methods paper. No derivation of gravity.
 - **The full record:** [R717](RESULTS.md#r717), [R718](RESULTS.md#r718), [R719](RESULTS.md#r719), [R720](RESULTS.md#r720), [R721](RESULTS.md#r721)
 - **Working notes:** [explorations/collective-gravity/README.md](explorations/collective-gravity/README.md)
+
+<a id="n304"></a>
+### N304 · An expanding wall can't rescue an unstable vacuum, if the wall is healthy
+
+🔗 Conditional · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** People who build dark bubbles or other universes on a brane can check in one line if their wall could hide a vibration below the stability bound.
+- **Closest earlier work:** Delgado and Redi (hep-th/0301151) have the core for flat walls. Kaplan and others (0905.4752) have the room needed between two walls. Ghoroku and Yahiro (hep-th/0211112) treat a de Sitter wall, but stop at the bound.
+- **What we add:** We found no earlier example of the explicit limit for an expanding wall below the bound, or of its use on the M-theory dark bubble. A specialist may call it a simple extension.
+- **What we searched:** 30 December 2026: arXiv, INSPIRE, the web, GitHub and Zenodo. See explorations/unstable-worlds/independent-audit/C2-prior-work.md, with its gaps.
+- **Paper:** Too small on its own. It would need the real wall's action to be derived first.
+- **The full record:** [R724](RESULTS.md#r724), [R725](RESULTS.md#r725)
+- **Working notes:** [explorations/unstable-worlds/independent-audit/WALL.md](explorations/unstable-worlds/independent-audit/WALL.md)
+
+<a id="n305"></a>
+### N305 · A dark bubble's own gravity may upset the tuning of its dark energy
+
+🔢 Numerical · 🔍 Light search · Too small for a paper
+
+- **Who could use it:** The dark bubble authors could check if their small dark energy survives once the brane's gravity is counted.
+- **Closest earlier work:** 2610.08939 treats the brane as a probe and says so. 2211.10191 and 2311.14589 get dark energy from 1/N quantum and string corrections to the brane in string dark bubbles.
+- **What we add:** We found no earlier calculation of the classical shift. Ours is a partial one.
+- **What we searched:** 30 December 2026: INSPIRE, arXiv and the web, then the source text of ten dark bubble papers. See F2-final-referee-wall.md in explorations/unstable-worlds/independent-audit.
+- **Weak point:** Vibrations that vary over the hidden space enter at the same size and were left out, so even the sign of the true shift isn't known. Another flux choice might restore the tuning. Only a quick search, and no referee of its own.
+- **Paper:** It needs the full calculation in D291 first.
+- **The full record:** [R726](RESULTS.md#r726)
+- **Working notes:** [explorations/unstable-worlds/independent-audit/D5-backreaction-blind.md](explorations/unstable-worlds/independent-audit/D5-backreaction-blind.md)
 
 ## What we left out, and why
 

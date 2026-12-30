@@ -1,0 +1,6 @@
+m2=-4.45: parent unstable for any passive cutoff at r_c > 5.2709  (sinh r_c = 97.29; pi/nu=4.6832)
+m2=-5.955: parent unstable for any passive cutoff at r_c > 2.6663  (sinh r_c = 7.16; pi/nu=2.2469)
+m2=-6.25: parent unstable for any passive cutoff at r_c > 2.4946  (sinh r_c = 6.02; pi/nu=2.0944)
+m2=-6.77: parent unstable for any passive cutoff at r_c > 2.2592  (sinh r_c = 4.74; pi/nu=1.8876)
+m2=-7.2: parent unstable for any passive cutoff at r_c > 2.1082  (sinh r_c = 4.06; pi/nu=1.7562)
+ghost-count lemma, kappa<=2 ghosts vs N=3 trapped negative modes: violations 0 of 2000

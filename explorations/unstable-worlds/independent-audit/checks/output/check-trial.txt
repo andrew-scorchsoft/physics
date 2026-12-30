@@ -1,0 +1,2 @@
+triangle m from 2913/100 to 68 : pieces 1 | q < -4.07 everywhere: True
+boomerang m from 2 to 13729/2000 : pieces 3 | q < -4.07 everywhere: True
