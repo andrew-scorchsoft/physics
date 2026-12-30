@@ -704,6 +704,12 @@ None of this says whether a result matters, or whether specialists already know 
 | [R685](#r685) | On an equal-step lattice with a positive one-step operator, high-energy particles can only be slower than the shared top speed. | ❌ False |  | [notes](explorations/one-speed/G-SIGN.md) |
 | [R686](#r686) | In a free finite-range lattice theory whose one-step operator is positive along time and along x, a wave with long-distance speed c obeys tanh(E/4) ≤ c tan(k/4), in units of the lattice step. | ✅ Proved | ✍️ Worked out again | [notes](explorations/one-speed/G-REFEREE.md) |
 | [R687](#r687) | On an equal-step lattice one number fixes the leading change in light's speed in every direction. It is 3:2 between a lattice axis and a body diagonal, and doesn't split the polarisations. | 🔢 Numerical |  | [notes](explorations/one-speed/G-SIGN.md) |
+| [R688](#r688) | For a common arbitrarily weak contraction of every bare site and nearest-neighbour product control by a unital completely positive map, the minimum maximum Weyl weight on each sufficiently large fixed cubic torus of q-level sites in d dimensions is q^(2d). For qubits in three dimensions this is 64. Testing X and Z only gives 8. | ✅ Proved | ✍️ Worked out again | [notes](explorations/relational-response/SUPPORT.md) |
+| [R689](#r689) | If two separately dressed qubit samples differ by a common small contraction of every site and bond coefficient, at least one sample must contain terms of weight four or higher. | ❌ False |  | [notes](explorations/relational-response/SUPPORT.md) |
+| [R690](#r690) | A spring displacement changing the partial swap angle gives a single-spin rate f and exchange rate f squared in the projected model. An engineered massive band and a massless ray agree with the first clock at leading order, despite the second clock and the source swap failing universality. | 🔗 Conditional |  | [notes](explorations/relational-response/MODEL.md) |
+| [R691](#r691) | For an N-level sharp phase clock with an incoming finite pure battery and a stable private pointer, the exact attainable correct-bin versus return frontier under energy conservation is a concave optimisation in transition probabilities. At optimal return F the minimum public bin information in the complete dephased boundary history is (1−F) log2 N bits. The final hand reading alone can reveal zero. | ✅ Proved | ✍️ Worked out again | [notes](explorations/relational-response/STAMP.md) |
+| [R692](#r692) | In two coupled Hubbard dimers a common penalty for double occupation enforces a common fractional response to a stationary excitation even under all local occupation-preserving changes of the clock. | ❌ False |  | [notes](explorations/relational-response/OUTSIDER.md) |
+| [R693](#r693) | For three hand levels and four equally occupied battery levels, a supporting point with equal reward for date and survival gives 0.601566 correct, 0.906832 on time and 0.147668 bits in the complete public transcript. | 🔢 Numerical |  | [notes](explorations/relational-response/FRONTIER.md) |
 
 ## Details
 
@@ -7655,3 +7661,60 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** No referee. For the standard action, published gamma-ray timing needs a step below about 8e-28 m.
 - **Used in:** [D271](DIRECTIONS.md#d271)
 - **Source:** [notes](explorations/one-speed/G-SIGN.md)
+
+<a id="r688"></a>
+### R688 · ✅ Proved
+
+**For a common arbitrarily weak contraction of every bare site and nearest-neighbour product control by a unital completely positive map, the minimum maximum Weyl weight on each sufficiently large fixed cubic torus of q-level sites in d dimensions is q^(2d). For qubits in three dimensions this is 64. Testing X and Z only gives 8.**
+
+- **Why:** The diagonal transfer coefficients count occupied sites and internal edges in a positive distribution of strings. The lattice projection inequality forces a minimum size and translated cubes attain it. There are robust tail and two-setting calibration bounds.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The qubit threshold was derived blind, then an independent reader checked the extensions. Weight is neither circuit depth nor a count of particles needed by gravity. The baseline, complete controls and fixed identification of the band matter.
+- **Source:** [notes](explorations/relational-response/SUPPORT.md)
+
+<a id="r689"></a>
+### R689 · ❌ False
+
+**If two separately dressed qubit samples differ by a common small contraction of every site and bond coefficient, at least one sample must contain terms of weight four or higher.**
+
+- **Why:** Change the mixture of single and pair terms in the interior of the probability simplex. Both maps have weight at most two. Their relative change need not be a completely positive map on all controls.
+- **Used in:** [D274](DIRECTIONS.md#d274)
+- **Source:** [notes](explorations/relational-response/SUPPORT.md)
+
+<a id="r690"></a>
+### R690 · 🔗 Conditional
+
+**A spring displacement changing the partial swap angle gives a single-spin rate f and exchange rate f squared in the projected model. An engineered massive band and a massless ray agree with the first clock at leading order, despite the second clock and the source swap failing universality.**
+
+- **Why:** Each traceless factor projects once. The inverse stiffness fixes the static field, while the endpoint product sets the hopping. P62 and independent radial and ray checks agree.
+- **Weak point:** Assumes a soft spring mode, common material parameter and chosen band. No relativistic stress law, universal rods or dragging. Only a finite stationary commuting sector has an exact oscillator solution.
+- **Source:** [notes](explorations/relational-response/MODEL.md)
+
+<a id="r691"></a>
+### R691 · ✅ Proved
+
+**For an N-level sharp phase clock with an incoming finite pure battery and a stable private pointer, the exact attainable correct-bin versus return frontier under energy conservation is a concave optimisation in transition probabilities. At optimal return F the minimum public bin information in the complete dephased boundary history is (1−F) log2 N bits. The final hand reading alone can reveal zero.**
+
+- **Why:** One energy-block isometry aligns the bin and survival sums simultaneously. A first discrepancy identifies the bin. The aligned instrument makes the no-discrepancy probability independent of the bin. The result also gives the sharp small-loss coefficient.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Uniform arrival, fixed state at encounter, no other timing input, immediate stamp, battery headroom and perfect boundary reads. The blind derivation corrected an output phase after reading P63. The independent check includes a two-level solution. A complete autonomous trigger and release have not been derived.
+- **Used in:** [D275](DIRECTIONS.md#d275)
+- **Source:** [notes](explorations/relational-response/STAMP.md)
+
+<a id="r692"></a>
+### R692 · ❌ False
+
+**In two coupled Hubbard dimers a common penalty for double occupation enforces a common fractional response to a stationary excitation even under all local occupation-preserving changes of the clock.**
+
+- **Why:** A triplet energy shifts both readings equally. At matched isolated gap it can nearly halve the response. Increasing the penalty also suppresses the useful signal.
+- **Used in:** [D274](DIRECTIONS.md#d274)
+- **Source:** [notes](explorations/relational-response/OUTSIDER.md)
+
+<a id="r693"></a>
+### R693 · 🔢 Numerical
+
+**For three hand levels and four equally occupied battery levels, a supporting point with equal reward for date and survival gives 0.601566 correct, 0.906832 on time and 0.147668 bits in the complete public transcript.**
+
+- **Why:** A feasible conserving isometry, a dual eigenvalue bound and direct propagation agree. P63 separately tests a different, five-level hand.
+- **Weak point:** Floating-point checks, no interval rounding or laboratory measurement. These are exploratory values, not a blind forecast.
+- **Source:** [notes](explorations/relational-response/FRONTIER.md)

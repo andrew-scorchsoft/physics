@@ -315,6 +315,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N293](#n293) | What does a small shared phase reference cost a readable record? | ✅ Proved | 🔎 Full search | Too small for a paper |
 | [N294](#n294) | Can records that agree with each other, but not with the true time, still expose a hidden influence? | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N295](#n295) | A proper quantum lattice can speed waves up only so far, and one lattice reaches the limit exactly. | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N296](#n296) | How many sites a dressing must touch to slow all the local controls equally | ✅ Proved | 🔎 Full search | Maybe a paper |
+| [N297](#n297) | How much of an event date a complete tick history gives away | ✅ Proved | 🔎 Full search | Maybe a paper |
 
 ## Papers worth writing next
 
@@ -4225,6 +4227,34 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R686](RESULTS.md#r686)
 - **Working notes:** [explorations/one-speed/README.md](explorations/one-speed/README.md)
 
+<a id="n296"></a>
+### N296 · How many sites a dressing must touch to slow all the local controls equally
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** People designing analogue Hamiltonians or testing a positive Pauli noise model with single-site and bond measurements.
+- **Closest earlier work:** Flammia and Wallman for the Pauli probabilities, van den Berg and Wocjan for log fidelities, and lattice edge isoperimetry for the geometric ingredient.
+- **What we add:** The sharp graph criterion and cubic weight threshold from the two averages, with a bound on the tail and an escape between two initially dressed settings. We found no earlier example of this combination.
+- **What we searched:** 30 December 2026. RESPONSE-SEARCH, REVIEW-SUPPORT and FINAL-SEARCH cover arXiv, citation leads, web, GitHub and Zenodo. Some recent texts were unavailable in full.
+- **Weak point:** The qubit threshold was derived blind, then an independent reader checked the extensions. Weight is neither circuit depth nor a count of particles needed by gravity. The baseline, complete controls and fixed identification of the band matter.
+- **Paper:** First check whether realistic experiments identify the two averages and whether the result goes beyond a convenient test for an existing noise fit.
+- **The full record:** [R688](RESULTS.md#r688)
+- **Working notes:** [explorations/relational-response/SUPPORT.md](explorations/relational-response/SUPPORT.md)
+
+<a id="n297"></a>
+### N297 · How much of an event date a complete tick history gives away
+
+✅ Proved · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Quantum clock designers comparing a private time stamp with a record of every public tick.
+- **Closest earlier work:** Equatorial estimation versus disturbance, finite quantum references, and Navascues and Popescu on measurements under energy conservation.
+- **What we add:** We found no earlier example of the simultaneous finite-battery bin and hand-return optimum with its exact public history cost. The unrestricted binary score and several ingredients are known.
+- **What we searched:** 30 December 2026. CLOCK-SEARCH and FINAL-SEARCH cover arXiv, citation leads, web, GitHub and Zenodo. No exhaustive priority claim.
+- **Weak point:** Uniform arrival, fixed state at encounter, no other timing input, immediate stamp, battery headroom and perfect boundary reads. The blind derivation corrected an output phase after reading P63. The independent check includes a two-level solution. A complete autonomous trigger and release have not been derived.
+- **Paper:** A possible measurement theory note after comparing the finite arrival and release costs with the ideal frontier. It is not evidence for gravitational dynamics.
+- **The full record:** [R691](RESULTS.md#r691)
+- **Working notes:** [explorations/relational-response/STAMP.md](explorations/relational-response/STAMP.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -4338,3 +4368,5 @@ Every result that still stands is either above or here.
 | [R683](RESULTS.md#r683) | Known. Kulkarni published the argument on 21 December 2026, and lattice theorists have had the parts since 1977 to 1984. |
 | [R684](RESULTS.md#r684) | A short calculation with no referee. The useful case, with interactions near the continuum, is still open. |
 | [R687](RESULTS.md#r687) | A count with no referee, and close to standard lattice knowledge. It feeds the question in D271. |
+| [R690](RESULTS.md#r690) | A deliberately engineered analogue using known physical ingredients. It fails the test it was built for. |
+| [R693](RESULTS.md#r693) | A worked numerical check of R691. |

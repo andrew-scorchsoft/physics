@@ -232,9 +232,12 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D267 · Does a charged black hole look like uniform acceleration to the waves that mix light and gravity?](#d267) | Idea | Outside a charged, non-spinning hole, light and gravity mix. For the true mixed waves, is the slow noise along the sphere set by the pull of the horizon alone, as it is for each field on its own outside an uncharged hole? |
 | Not yet | [D268 · Does gravity force everything to share one top speed?](#d268) | Done | Couple two kinds of matter with slightly different top speeds to a field that enforces gravity's shared rule for energy and momentum, exactly or nearly. At long distances, must their speeds become equal, and how fast? |
 | Not yet | [D269 · Can space made of finite bits have one top speed without tuning?](#d269) | Done | Take a lattice model with finitely many states per site, equal steps in space and imaginary time, and a positive one-step operator. Is it an ordinary quantum system with short-range forces in which every kind of particle shares one top speed at long distances, with nothing tuned? |
-| Not yet | [D270 · What does it cost in energy to time an event between the ticks of a public clock and leave no trace of when?](#d270) | Idea | A clock's reading is copied into its surroundings at every tick. A record keeper times an event at an arbitrary moment to a given accuracy, with a clock of bounded energy and an interaction that doesn't depend on time. What is the least information about the moment that must reach the surroundings? |
+| Not yet | [D270 · What does it cost in energy to time an event between the ticks of a public clock and leave no trace of when?](#d270) | Done | A clock's reading is copied into its surroundings at every tick. A record keeper times an event at an arbitrary moment to a given accuracy, with a clock of bounded energy and an interaction that doesn't depend on time. What is the least information about the moment that must reach the surroundings? |
 | Not yet | [D271 · Must a grainy universe with equal steps slow high-energy light down?](#d271) | Idea | On a gauge lattice with equal steps in space and imaginary time and a positive one-step operator, is high-energy light always slower than the shared top speed? |
 | Not yet | [D272 · Is the Hamiltonian of an equal-step lattice short-ranged once particles interact?](#d272) | Idea | For an interacting lattice theory with a positive one-step operator that stays clear of zero, do the terms in its logarithm fall exponentially with distance, right up to the continuum? |
+| Not yet | [D273 · Can a stationary excitation set one rate for clocks, motion and light?](#d273) | Done | Which microscopic responses of a closed system to a stationary source could make inequivalent clocks count at the same changed rate, with consistent signal paths and free motion? Can a constrained sector make the response universal? |
+| Not yet | [D274 · Can a source shift every binding energy correctly after the material has already dressed itself?](#d274) | Idea | Take a local interacting material with two inequivalent low-energy excitations and a stable composite. Without prescribing a stress coupling, can a stationary defect induce a leading long-range vertex proportional to total rest energy for all three under an open set of symmetry-preserving changes of their binding interaction? Does the same vertex respond correctly to a slow current? |
+| Not yet | [D275 · How close can a finite arrival detector get to the watched clock limit?](#d275) | Idea | For D270 can an autonomous incoming signal and finite recorders approximate the public history frontier at a specified bandwidth, with no switching clock outside the budget? Require release before the next tick except for a priced tail of arrivals. |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -3412,17 +3415,18 @@ Take a lattice model with finitely many states per site, equal steps in space an
 <a id="d270"></a>
 ### D270 · What does it cost in energy to time an event between the ticks of a public clock and leave no trace of when?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 A clock's reading is copied into its surroundings at every tick. A record keeper times an event at an arbitrary moment to a given accuracy, with a clock of bounded energy and an interaction that doesn't depend on time. What is the least information about the moment that must reach the surroundings?
 
 - **Why it matters:** It would say when a classical clock forces the past to become public. A positive answer gives people who build quantum clocks and time-stamping memories a limit on private timing. If the least leak is always zero, a public clock never settles the past by itself.
 - **First step:** Start from the two extremes the referee found: a sharp hand that leaks up to two thirds halfway between ticks, and a finer hand that leaks nothing. Fix the energy range and the accuracy of the time stamp, and minimise the leak over all stamps by a semidefinite programme for few levels. Then look for the scaling.
 - **What would kill it:** A stamp with no leak at fixed accuracy and no more energy than the ticks themselves need, or a published bound on clock back-action that already gives the trade-off.
+- **How it ended:** Partial answer. R691 gives an exact attainable trade-off for a single conserving encounter and a complete ideal boundary history. The final reading alone can hide the bin perfectly. P63 passed. The minimum is zero if a separate private clock is allowed and paid for.
 - **Grows from:** [R676](RESULTS.md#r676), [R677](RESULTS.md#r677), [D266](DIRECTIONS.md#d266)
 - **What we saw:** Andrew Ward, 29 December 2026 (paraphrase). The clocks we experience are classical, so many paths have converged before anyone looks. Isn't the clock itself an observer? On its ticks a public clock keeps the event private. Between them it depends on energy.
 - **Closest published work:** Casher and Reznik, quant-ph/9909010, bound a clock's back-reaction by its energy. Miller and Erker, 2603.04556, define clocks whose ticks can be read freely. Seidel and others, 2611.26371, time a turning qubit. None gives this trade-off, as far as we found. Searched: 29 December 2026. CLOCK-OBSERVER.md and REVIEW9.md in explorations/shared-past/round3, both short. Salecker and Wigner (1958) and Peres (1980) could not be read. It needs a full search first.
-- **Working notes:** [explorations/shared-past/round3/CLOCK-OBSERVER.md](explorations/shared-past/round3/CLOCK-OBSERVER.md)
+- **Working notes:** [explorations/relational-response/STAMP.md](explorations/relational-response/STAMP.md)
 
 <a id="d271"></a>
 ### D271 · Must a grainy universe with equal steps slow high-energy light down?
@@ -3453,6 +3457,52 @@ For an interacting lattice theory with a positive one-step operator that stays c
 - **What we saw:** Small interacting chains lose a factor of about six per site, as cleanly as free ones, yet the proof fails by one logarithm.
 - **Closest published work:** 1709.07691, conjecture 26, poses a nearby statement as a conjecture. Searched: 29 December 2026. Q-SEARCH.md, C-BUILD.md and D-BLIND.md. No theorem found.
 - **Working notes:** [explorations/one-speed/C-BUILD.md](explorations/one-speed/C-BUILD.md)
+
+<a id="d273"></a>
+### D273 · Can a stationary excitation set one rate for clocks, motion and light?
+
+**Not scored yet · Done**
+
+Which microscopic responses of a closed system to a stationary source could make inequivalent clocks count at the same changed rate, with consistent signal paths and free motion? Can a constrained sector make the response universal?
+
+- **Why it matters:** A candidate for emergent gravity has to tie changes of a clock to the same source and couplings as motion and light. A quantitative obstruction could screen models that pass only the static test.
+- **First step:** Separate level shifts from a change of the whole evolution. Test the response on a family of controls and on moving sources. Check whether timing forces a public record separately under D270.
+- **What would kill it:** A hidden choice of geometry, energy coupling or clock supplies the effect, a permitted probe disagrees, or the test is already known.
+- **How it ended:** A stationary source can change a splitting without draining a clock. The selected signal, fall and site clock agree in one approximation but an internal exchange shifts twice as much and rotation gives no dragging. R688 limits the controls a dressing can rescale. Two already dressed settings evade the naive conclusion.
+- **Grows from:** [D237](DIRECTIONS.md#d237), [D257](DIRECTIONS.md#d257), [D259](DIRECTIONS.md#d259), [D260](DIRECTIONS.md#d260), [D268](DIRECTIONS.md#d268), [D270](DIRECTIONS.md#d270)
+- **What we saw:** Andrew Ward, 30 December 2026 (paraphrase). Could a quiet finite-energy excitation change how other systems evolve without draining them, with matter and geometry emerging from the same dynamics?
+- **Closest published work:** D259 covers steady charge and gap slopes. D260 and D268 expose missing constraints. F20 and D266 separate records from actual access. Searched: 30 December 2026. Internal searches and limits in START.md. External screening follows the claim.
+- **Working notes:** [explorations/relational-response/README.md](explorations/relational-response/README.md)
+
+<a id="d274"></a>
+### D274 · Can a source shift every binding energy correctly after the material has already dressed itself?
+
+**Not scored yet · Idea**
+
+Take a local interacting material with two inequivalent low-energy excitations and a stable composite. Without prescribing a stress coupling, can a stationary defect induce a leading long-range vertex proportional to total rest energy for all three under an open set of symmetry-preserving changes of their binding interaction? Does the same vertex respond correctly to a slow current?
+
+- **Why it matters:** A positive answer would address the step missing from D259 and D273. A stable failure under changes of binding would exclude a class of apparent universal clock laws that match a single calibration.
+- **First step:** At fixed independently measured source, isolate the residue at zero momentum. Vary a local interaction, compensate the one-particle gaps and compare the source derivative of the bound-state energy with that of the two separated particles. Price support stresses separately. Check the part odd under source rotation before claiming gravity.
+- **What would kill it:** A symmetry-allowed term contributes to an observed gap but not to the response in the same proportion, or the derivation assumes the metric vertex.
+- **Grows from:** [D259](DIRECTIONS.md#d259), [D273](DIRECTIONS.md#d273), [R689](RESULTS.md#r689), [R692](RESULTS.md#r692)
+- **What we saw:** The positive-map bound in D273 can be evaded between two already dressed settings. The soft dimer permits a charge-preserving interaction that changes the shift almost twofold at the same gap.
+- **Closest published work:** D259 CHARGE relates static charge to level slopes. D273 tests bare controls and shows why relative positivity need not hold. T10-21 asks about strain at a critical point, without a self-sourced pole. Searched: 30 December 2026. Paired searches on binding, strain and dressed controls. D273 RESPONSE-SEARCH, CONSTRAINT-SEARCH, OUTSIDER and FINAL-SEARCH. Searches on local strain, emergent stress at interacting fixed points and source-dependent projection did not settle the combined question.
+- **Working notes:** [explorations/relational-response/README.md](explorations/relational-response/README.md)
+
+<a id="d275"></a>
+### D275 · How close can a finite arrival detector get to the watched clock limit?
+
+**Not scored yet · Idea**
+
+For D270 can an autonomous incoming signal and finite recorders approximate the public history frontier at a specified bandwidth, with no switching clock outside the budget? Require release before the next tick except for a priced tail of arrivals.
+
+- **Why it matters:** The sharp instrument bound uses a phase reference at encounter. A physical trigger can itself tell the time or leak it, which changes the experiment.
+- **First step:** Use the N=2, L=2 solution as a target. Prepare an incoming packet at a common epoch, keep its energy and coherence in the budget, implement repeatable public reads and calculate the full word at a fixed deadline.
+- **What would kill it:** The trigger or the timing reference already identifies the unknown bin on its own, or a published autonomous protocol covers the same readout and budget.
+- **Grows from:** [D270](DIRECTIONS.md#d270), [D238](DIRECTIONS.md#d238), [R691](RESULTS.md#r691)
+- **What we saw:** A final reading and a complete transcript of the same optimal stamp give different information. A block logarithm implements a single gate but cannot ensure its release.
+- **Closest published work:** Navascues and Popescu 1211.2101 treat energy conservation in measurements. D270 solves the single encounter with stipulated public reads. F20 implements a different finite processor. Searched: 30 December 2026. CLOCK-SEARCH and FINAL-SEARCH, plus paired trigger, conserving arrival and public clock searches. No matching complete protocol found. Dedicated scattering search needed.
+- **Working notes:** [explorations/relational-response/STAMP.md](explorations/relational-response/STAMP.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

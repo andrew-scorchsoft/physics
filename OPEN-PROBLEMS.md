@@ -247,10 +247,11 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D256 · How late must Kaneko’s signed tube recover at a fixed noise level?](DIRECTIONS.md#d256) 🌱 Ours | Not linked to one yet |
 | [D258 · Can a clock network distinguish a spherical pulse from motion of its supports?](DIRECTIONS.md#d258) 🌱 Ours | Not linked to one yet |
 | [D267 · Does a charged black hole look like uniform acceleration to the waves that mix light and gravity?](DIRECTIONS.md#d267) 🌱 Ours | Not linked to one yet |
-| [D270 · What does it cost in energy to time an event between the ticks of a public clock and leave no trace of when?](DIRECTIONS.md#d270) 🌱 Ours | Not linked to one yet |
 | [D265 · Can satellite maps of Earth's gravity limit dark energy that hides everywhere else?](DIRECTIONS.md#d265) 🌱 Ours | Not linked to one yet |
 | [D271 · Must a grainy universe with equal steps slow high-energy light down?](DIRECTIONS.md#d271) 🌱 Ours | Not linked to one yet |
 | [D272 · Is the Hamiltonian of an equal-step lattice short-ranged once particles interact?](DIRECTIONS.md#d272) 🌱 Ours | Not linked to one yet |
+| [D274 · Can a source shift every binding energy correctly after the material has already dressed itself?](DIRECTIONS.md#d274) 🌱 Ours | Not linked to one yet |
+| [D275 · How close can a finite arrival detector get to the watched clock limit?](DIRECTIONS.md#d275) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

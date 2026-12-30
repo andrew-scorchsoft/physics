@@ -4,6 +4,7 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 
 | Folder | What it's about | Status |
 | --- | --- | --- |
+| [relational-response](relational-response) | Can a stationary source slow clocks, matter and light consistently? | D273 and D270. [The second clock fails](relational-response/MODEL.md). Sharp conditional limits for [dressed controls](relational-response/SUPPORT.md) and [public timing](relational-response/STAMP.md) |
 | [one-speed](one-speed) | Does gravity force everything to share one top speed? | D268, D269, with D29 and D264. No, gravity is too weak. A grid with equal steps in space and imaginary time can do it, which is [KNOWN](one-speed/README.md). One small limit on wave speeds is ours |
 | [one-stuff](one-stuff) | Can matter and the field that slows clocks come from one stuff? | D260, D263. [No mechanism found](one-stuff/README.md). Two small results: a [floor on gravitational waves](one-stuff/WAVE-DRAG.md) set by frame dragging, and [no exact relativity](one-stuff/FINITE-STATES.md) with finitely many states per site |
 | [same-mass-clocks](same-mass-clocks) | Can matter's inner motion make the field that slows clocks around it? | D259. No. At fixed energy the inner frequencies drop out, and a medium that settles around matter [drags frames backwards](same-mass-clocks/README.md) |
