@@ -24,7 +24,7 @@ Code: `final_checks.py`. Output: `final_checks.txt`.
 
 4. **"How this was made".** Old: "which the lead agent checked by hand." New: "which the lead agent and a final reader checked (\repo{papers/gravity/gravity-47/reviews/final-read.md}{\texttt{final-read.md}})."
 
-5. **README.** Old: "which the lead agent checked by hand." New: "which the lead agent and a [final reader](reviews/final-read.md) checked."
+5. **README.** Old: "which the lead agent checked by hand." New: "which the lead agent and a [final reader](final-read.md) checked."
 
 6. **R733, `why`.** The second referee didn't rebuild the operators. Old: "A blind agent and two referees rebuilt the operators and found the same zero." New: "A blind agent and the first referee each rebuilt the operators and confirmed the zero."
 

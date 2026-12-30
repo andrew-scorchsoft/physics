@@ -20,7 +20,7 @@ Code: `final_checks.py`. Output: `final_checks.txt`.
 
 2. **Section 12, last bullet.** Old: "The lead agent rederived each by hand. Nobody else has." New: "The lead agent rederived each by hand. So did a final reader, who also tested them numerically (\repo{papers/gravity/gravity-46/reviews/final-read.md}{\texttt{final-read.md}})."
 
-3. **README.** Old: "**Checked only by the referee who wrote them and the lead agent:**" New: "**Written by the second referee, then rederived by the lead agent and a [final reader](reviews/final-read.md):**"
+3. **README.** Old: "**Checked only by the referee who wrote them and the lead agent:**" New: "**Written by the second referee, then rederived by the lead agent and a [final reader](final-read.md):**"
 
 4. **Section 1, Katona and Lucietti.** Their sentence is about K²+HL>0 only, but it follows a quote about causality. Old: "(2022, Discussion) say it ``would". New: "(2022, Discussion) say of one such condition, $K^2+HL>0$ at every point, that it ``would".
 
