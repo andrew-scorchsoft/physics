@@ -1,14 +1,14 @@
 # One matrix decides causality for multi-centre solutions, black holes included
 
-30 December 2026. Written by Claude (agent `extend`). The proofs below are checked only by their author and by the scripts listed at the end. **No fresh referee and no specialist has seen them.** They extend `../scouts/gravity/PROOF-bubbles.md` (refereed in `REFEREE.md`).
+30 December 2026. Written by Claude (agent `extend`). A fresh AI referee [redid every proof by hand and with separate code](REFEREE-EXTEND.md). They stand, with the fixes made here. **No specialist has seen them.** They extend `../scouts/gravity/PROOF-bubbles.md` (refereed in `REFEREE.md`).
 
-**In short.** For any mix of black holes, supertubes and fluxed D6 centres in STU supergravity, one finite 2n × 2n matrix built from the charges, the positions and the constants at infinity is positive semidefinite **if and only if** the solution has I4 > 0 and no closed causal curves. When it holds, t is a time function. The matrix is a sharper version of the 2017 bubble matrix and gives the same test when all centres are fluxed D6.
+**In short.** For any mix of black holes, supertubes and fluxed D6 centres in STU supergravity, one finite 2n × 2n matrix built from the charges, the positions and the constants at infinity is positive semidefinite **if and only if** the solution has I4 > 0 and no closed causal curves, given one non-degeneracy condition at centres without a horizon (r_aI4 doesn't tend to 0 there). When it holds, t is a time function. The matrix is a sharper version of the 2017 bubble matrix and gives the same test when all centres are fluxed D6.
 
 | Result | Label |
 |---|---|
 | Theorem 1: matrix ≥ 0 ⇒ I4 − \|ω\|² ≥ I4(∞), any charges | PROVED |
-| Theorem 2: no closed causal curves ⇒ matrix ≥ 0 | PROVED |
-| Theorem 3: regularity can't be lost part-way along a family | PROVED |
+| Theorem 2: no closed timelike curves ⇒ matrix ≥ 0, if r_aI4 ↛ 0 at type P centres | PROVED |
+| Theorem 3: 𝓜 ≥ 0 can't be lost part-way along a family | PROVED |
 | Corollary 6: single, mutually local and widely separated black holes all pass | PROVED |
 | Corollaries: 5D version, 2017 conjecture (Abelian), warp-factor bound | PROVED |
 | I4 > 0 alone ⇒ matrix ≥ 0 (no use of ω) | CONJECTURE, NUMERICAL support |
@@ -90,7 +90,7 @@ For generic Q, and for any locally Lipschitz f with |ω + ∇f| ≤ √I4,
 > **2π ζ^T 𝓜 ζ = ∫_{R³} [ S_ij ∇ζ^i·∇ζ^j − 2(ω + ∇f)·(∇ζ^1 × ∇ζ^2) ] d³p + ∫_{R³} |∇χ₋|² d³p.**
 
 *Proof.*
-- **ζ exists.** If H v has zero positive part then v^T S v ≤ 0, so v = 0 as S > 0. So the 2 × 2 matrix H₊ is invertible at every p. The same argument works for h at infinity, where ζ = O(1/p). By construction χ₊ = 0.
+- **ζ exists.** If H v has zero positive part then v^T S v ≤ 0, so v = 0 as S > 0. So the 2 × 2 matrix H₊ is invertible at every p. The same argument works for h at infinity, where ζ = O(1/p). (In 5D S_h is degenerate and the argument gives only v ∝ (1,0). But h^1 is null and non-zero, so its positive part isn't zero.) By construction χ₊ = 0.
 - **Near a type B centre.** Γ_a₊ is injective by the same argument, using T(Γ_a,Γ_a) ≥ 0 and independence. So ζ = (r_aH₊)^{−1}(r_aΨ₀)₊ is a smooth function of (r_a, p), with value ζ_a at the centre.
 - **Near a type P centre.** r_aH₊ = w₊⊗e + r_a H_a₊ + O(r_a²), so det(r_aH₊) = c r_a + O(r_a²). c ≠ 0 for generic Q unless w and H_a e^⊥ are parallel. In that case r_a I4 → 0, which is excluded. The numerator adj(r_aH₊)(r_aΨ₀)₊ also starts at order r_a, because adj(w₊⊗e)w₊ = 0. So ζ is a smooth function of (r_a, direction) that tends to a constant ζ̂_a with Γ_a ζ̂_a = ψ_a. ζ̂_a differs from ζ_a only by K₀, which 𝓜 doesn't see.
 - So in every case ∇ζ is bounded near centres, and ∇ζ = O(1/p²) far away.
@@ -107,15 +107,20 @@ For generic Q, and for any locally Lipschitz f with |ω + ∇f| ≤ √I4,
 2. **The integrand is non-negative.** If |ω'|² ≤ det S and S > 0, then S_ij a^i·a^j − 2ω'·(a^1×a^2) ≥ 0 for all a^1, a^2 in R³. (Diagonalise S by an SL(2) change of basis, which leaves a^1×a^2 alone: s(|a^1|²+|a^2|²) ≥ 2s|a^1||a^2|, s = √det S.) So Lemma 2 gives ζ^T𝓜ζ ≥ 0.
 3. **Kernel.** Now 𝓜 ≥ 0, so Theorem 1 gives |ω|² < I4 strictly. Use Lemma 2 with f = 0. If ζ^T𝓜ζ = 0 then ∇ζ = 0 everywhere, and ζ → 0 at infinity, so ζ ≡ 0. Hence ψ_a = 0 for all a, and (ζ_a) is in K₀. ∎
 
-**Summary.** Under the hypotheses of Theorem 2 these are equivalent: (i) 𝓜 ≥ 0; (ii) 𝓜 is positive definite away from K₀; (iii) I4 > |ω|² everywhere; (iv) no closed timelike curves. It doesn't matter which of the three SL(2) factors is left open, since (iii) is symmetric.
+**Summary.** Under the hypotheses of Theorem 2 these are equivalent: (i) 𝓜 ≥ 0; (ii) 𝓜 is positive definite away from K₀; (iii) I4 > |ω|² everywhere; (iv) no closed timelike curves. If h is on the BPS branch, so that S_h > 0 for all three SL(2) factors, it doesn't matter which one is left open, since (iii) is symmetric.
+
+**Wider scope (from the referee, not checked by anyone else).** The restriction on centre types isn't needed. Theorem 2 covers all charges if, at each rank-one centre w ⊗ e, H_a e^⊥ is non-zero and not parallel to w.
 
 ## Theorem 3. Regularity can't be lost part-way (PROVED)
 
-**Fix the charges (types P and B) and h, with S_h > 0 or the 5D case. Let 𝒟 be the space of distinct positions that solve the Denef equations. Then each connected component of 𝒟 is either regular everywhere (I4 > |ω|²) or regular nowhere.** The same holds along any path on which h, the positions and the charges (keeping their types) change continuously.
+**Fix the charges (types P and B) and h, with S_h > 0 or the 5D case. Let 𝒟 be the space of distinct positions that solve the Denef equations. Call a solution regular if 𝓜 ≥ 0. Then each connected component of 𝒟 is either regular everywhere or regular nowhere.** The same holds along any path on which h, the positions and the charges (keeping their types) change continuously, as long as the centres stay distinct and the Denef equations and the condition on S_h hold all the way along.
 
-*Proof.* The regular set is {𝓜 ≥ 0}, which is closed. At a regular point 𝓜 is positive definite on the quotient by K₀, whose dimension is fixed, so it stays positive nearby. So the set is open too. (Regular points meet the r_aI4 condition by themselves. Suppose it failed at a type P centre, and take v with e_a·v = 0. Then v^T S v → 0 there, against S ≥ S_h if v^T S_h v > 0. The one case left is 5D with e_a along (0,1). Then S^{11} → 0 at x_a and 𝓜_aa^{11} = 0, and step 5 of Theorem 1, run at p = x_a with the other centres, gives the same contradiction.) ∎
+*Proof.* The regular set is {𝓜 ≥ 0}, which is closed. At a regular point 𝓜 is positive definite on the quotient by K₀, by step 3 of Theorem 2, so it stays positive nearby, because K₀ has fixed dimension. So the set is open too. Step 3 needs the r_aI4 condition, and regular points meet it:
 
-**What it means.** To test a whole component, test one point. A bound state can only be lost when centres separate to infinity (marginal stability) or meet. The flow-tree picture of Denef and Moore assumes behaviour of this kind. This does **not** prove the split attractor conjecture, because it doesn't say which components contain a tree.
+- If w is parallel to H_a e^⊥ at a type P centre, S(p) in the direction v with e_a·v = 0 tends to 0 there. That contradicts S ≥ S_h > 0. In 5D that direction gives S_h = l_0l_1, unless e_a is along (0,1).
+- If (w,H_a) = 0 then 𝓜_aa = 0, so 𝓜 ≥ 0 forces (w,Γ_b) = 0 for all b, and hence (w,h) = 0. Then w is null and orthogonal to the positive plane spanned by H^1 and H^2, whose complement is negative definite. Nothing non-zero in it is null, a contradiction. ∎
+
+**What it means.** To test a whole component, test one point. Causality can't be lost part-way along a family. We don't claim that a bound state can only disappear when centres separate or meet, because a component might vanish some other way as h changes. Manschot, Pioline and Sen (1103.1887 §2.4) expected this on physical grounds. This does **not** prove the split attractor conjecture, because it doesn't say which components contain a tree.
 
 ## Corollary 6. Checks against what must be true (PROVED)
 
@@ -142,7 +147,8 @@ ds² = −Z^{−2}(dt+k)² + Z ds₄², k = μ(dψ + A) + ω, Z³ = Z_0Z_1Z_2.
 - **Corollary 4 (PROVED): the 2017 conjecture for Abelian fields, both ways.** Take the solutions of 1709.03985 with distinct centres, Z_IV > 0 away from them, and Z_I ≠ 0 at them. They have no closed causal curves if and only if the bubble matrix M2 is positive definite.
   - *If:* Theorem 1, and N ≥ 0 ⇔ M2 ≥ 0. M2 > 0 also **implies** Z_IV > 0, so nothing about Z_I needs assuming in this direction.
   - *Only if:* the ψ circle has length² ∝ I4, so no closed causal curves gives I4 > 0. A 4D loop with ∮F < 0 lifts to a closed timelike curve in 5D: go round it m times so that its shift in ψ nearly closes, and use the spare time to make up the rest. So Theorem 2 applies. Positive definite away from K₀ means N > 0, hence M2 > 0.
-  - *Small print:* this says closed **causal** curves. If I4 only touches zero, the ψ circle there is null, not timelike, and I haven't covered that borderline case.
+  - *Added hypotheses:* Z_IV > 0 away from centres and Z_I ≠ 0 at them aren't in the 2017 wording. So this is the Abelian conjecture for non-degenerate metrics.
+  - *Borderline case:* as proved here it says closed **causal** curves. The referee's report has an argument that covers closed timelike curves too, where I4 only touches zero. Nobody has checked that part.
 - **Globally hyperbolic (PROVED, for smooth 5D solutions with 𝓜 ≥ 0).** The space is complete, nothing depends on t, and t is a time function. So the velocities of causal curves with dt = 1 are bounded on compact sets, and at infinity by flatness. No causal curve can leave every compact set in finite t, so every endless one crosses every t = const slice. For 4D black holes the same holds outside the horizons, where |dx/dt| ≤ 1/(√I4 − |ω|) = O(r_a²).
 
 ## Corollary 5. Warp factor and entropy
@@ -185,7 +191,7 @@ No, for k = 2. One can replace the fixed split of r_a^{−1}r_b^{−1} by free m
 
 - S. Kang, Zenodo 25689429 (27 December 2026), proves e^{−4U} ≥ 1 + |ω|² for one three-centre family. It uses the inversion and a bound on ω in the inverted points (its Lemma 1), and it lifts the area form W(y,z) = 2y×z/(|y|+|z|+|y−z|). Im k above is half of it. I found Lemma 1 before opening that paper, but Kang has the inverted form of ω first. The lead agent found the same kernel separately (`CAUSALITY.md`), and also derived the horizon identity in Theorem 1.
 - 1709.03985 for the matrix and the conjecture. Bena–Warner hep-th/0701216 §6.5 for contracting the bubble equations. Denef for ω and the integrability equations.
-- The search for earlier work covered the base theorem only. **Lemma 1, the energy identity and Theorems 2 and 3 need their own search** (complex kernels for |x|; Denef–Moore and de Boer et al. on components of solution space).
+- [A second search](PRIOR-WORK-2.md) covered Lemma 1, the energy identity and Theorems 2 and 3. It found no earlier version, and several must-cite papers. Gaasbeek 1203.4752 has a two-way test for two scaling centres. Sen 1108.3842 §8 records Denef's suggestion that Corollary 5's entropy sum holds, with "no direct proof".
 
 ## Scripts
 
