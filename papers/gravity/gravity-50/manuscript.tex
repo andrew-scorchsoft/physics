@@ -1,0 +1,246 @@
+\input{style}
+\newcommand{\im}{\operatorname{Im}}
+\newcommand{\ind}{\mathbf 1}
+\begin{document}
+\raggedbottom\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}SCATTERING THEORY\hfill GRAVITY 50\quad / \quad RESEARCH DRAFT}
+\vspace{5mm}
+
+{\sffamily\bfseries\fontsize{26}{30}\selectfont\color{ink}Angular moments of soft\\forward amplitudes\par}
+\vspace{3mm}
+{\sffamily\Large\color{teal}A sharp integral criterion with a high-energy boundary term\par}
+\vspace{4mm}
+{\large Andrew Ward\par}
+{\small Version 1, 30 December 2026\enspace $\cdot$\enspace AI-assisted research awaiting specialist review\par}
+\vspace{3mm}
+{\color{teal}\hrule height 1pt}
+\subsection*{Abstract}
+Consider a forward amplitude that vanishes faster than the square of the energy at threshold. If its imaginary part is positive at any physical energy, how much weight must its absorptive part carry at high angular momentum? We assume crossing on the real axis, a polynomial bound in the upper half-plane and the diagonal partial-wave unitarity inequalities. We allow a nonzero contribution from the large semicircle in the dispersion relation for the quadratic coefficient.
+
+Let $M(x)$ weight the absorptive partial waves by $(j+1)^4$ in addition to their multiplicity, and let $B(T)$ integrate $M(x)\,\D x/x^7$ from $1$ to $e^T$. We prove that absorption requires
+\[
+  \int_1^\infty\frac{T\,\D T}{1+B(T)}<\infty .
+\]
+For every nondecreasing upper bound that passes this test we construct nonzero forward data obeying the bound up to a constant. Whether such data admit a consistent amplitude at nonzero scattering angle remains open.
+
+\section{What can balance the absorption?}
+For a crossing-even forward amplitude $F$, the straight edges in the upper half-plane contour integral of $F(z)/z^3$ contribute
+\[
+ \int_{-R}^{-r}\frac{F(x)}{x^3}\,\D x+\int_r^R\frac{F(x)}{x^3}\,\D x
+ =2i\int_r^R\frac{\im F(x)}{x^3}\,\D x .
+\]
+If $F$ vanishes as $O(|z|^{2+\delta})$ at the origin with $\delta>0$, the small semicircle contributes nothing in the limit. Where can the positive spectral integral go? A large semicircle can cancel it. Even $F=O(|z|^2)$ permits this cancellation.
+
+The positivity obstruction when the large arc vanishes is familiar. Bellazzini~\cite{bell} treats crossing and positivity for spin. Bai~\cite{bai} relates softness to high-energy growth in massless channels and discusses a spin-two amplitude of fourth order in the Mandelstam variable. For identical massless scalars, Bocchia et al.~\cite{boc} explicitly assume $F(z)/z^2\to0$ in their high-energy condition. Here we leave the polynomial degree free.
+
+\take{A real quadratic contribution can be invisible to the absorptive part at a given energy. The partial-wave inequalities still constrain it. Spreading it over many waves reduces the absorption it needs, but increases the angular moment. We quantify this trade-off across energies.}
+
+\newpage
+\section{The criterion}
+Use a dimensionless energy $x>0$. By absorption we mean a positive imaginary part at some $x>0$, including any elastic contribution. The following hypotheses define the class of data throughout the theorem.
+
+\paragraph{Forward amplitude.}
+$F$ is holomorphic in the open upper half-plane and continuous on its closure. Uniformly in that closed half-plane it is $O(|z|^{2+\delta})$ at zero for some $\delta>0$ and $O(|z|^N)$ at infinity for some finite $N$. For $x>0$,
+\[
+ F(-x)=\overline{F(x)},\qquad \im F(x)\ge0 .
+\]
+In particular there are no separate prescriptions for real-axis poles.
+
+\paragraph{Partial waves.}
+For almost every $x\ge1$ we require measurable data with
+\begin{equation}\label{waves}
+ F(x)=C(x)\sum_{j=2}^\infty w_j a_j(x),\quad
+ w_j=2j+1,\quad |a_j|^2\le \im a_j,\quad 0<c_-\le C(x)\le c_+<\infty .
+\end{equation}
+Here $C$ is real. The disk inequality follows from $|1+2ia_j|\le1$ and survives convex averaging. The lower limit $j=2$ suits a helicity-two wave on a scalar target. Assume $M$ is finite almost everywhere and locally integrable on $[1,\infty)$, where
+\begin{equation}\label{moment}
+ M(x)=\sum_{j=2}^\infty w_j(j+1)^4\im a_j(x),\qquad
+ B(T)=\int_1^{e^T}M(x)\,\frac{\D x}{x^7}\quad(T\ge0).
+\end{equation}
+
+\thm{Theorem.} If $F\ne0$ then
+\begin{equation}\label{test}
+ \int_1^\infty\frac{T\,\D T}{1+B(T)}<\infty .
+\end{equation}
+Conversely, fix any allowed $C$ and any finite nondecreasing $D\colon[1,\infty)\to[1,\infty)$. Nonzero data satisfying $B(T)=O(D(T))$ exist if and only if
+\begin{equation}\label{major}
+ \int_1^\infty\frac{T\,\D T}{D(T)}<\infty .
+\end{equation}
+Indeed, the necessity in the second assertion follows directly from \eqref{test}. The converse concerns upper bounds. It prescribes neither the value of $B$ nor where the absorption occurs.
+
+\subsection*{A borderline example}
+If $M(x)=O(x^6\log x\log\log x)$ at large $x$, then $B(T)=O(T^2\log T)$. Equation~\eqref{test} fails by divergence of $\int^\infty\D T/(T\log T)$, so $F=0$. Yet for each $\epsilon>0$ the theorem allows nonzero data with $B(T)=O(T^2(\log T)^{1+\epsilon})$.
+
+The integral tests an angular distribution over a range of energies. It gives no pointwise lower bound on $M$. The total absorptive weight omits the factor $(j+1)^4$. Finiteness of that lower moment alone does not give the required control of $M$.
+
+\newpage
+\section{From one energy to an interval}
+In estimates $X\lesssim Y$ means $X\le K Y$ with $K$ independent of the varying energies and cutoffs. We first prove necessity. If $\im F$ vanishes on the positive axis, \eqref{waves} forces every wave to vanish almost everywhere. Continuity then gives $F=0$ on $(1,\infty)$, and Schwarz reflection and the identity theorem give $F=0$ throughout. Henceforth assume positive absorption somewhere. Continuity makes it positive on an interval.
+
+\subsection*{The cost at one energy}
+Write $U=\sum_j w_j\im a_j$. For $J\ge2$, Cauchy--Schwarz and \eqref{waves} give
+\[
+ \sum_j w_j|a_j|\le
+ \left(\sum_{j\le J}w_j\right)^{1/2}\!\sqrt U+
+ \left(\sum_{j>J}\frac{w_j}{(j+1)^4}\right)^{1/2}\!\sqrt M
+ \lesssim J\sqrt U+J^{-1}\sqrt M .
+\]
+This also proves absolute convergence. For $U>0$ take $J$ within a factor two of $(M/U)^{1/4}\ge3$. It follows that $|F|^4\lesssim U M\lesssim (\im F)M$, also true when $U=0$. In logarithmic energy put
+\[
+ g(t)=e^{-2t}F(e^t),\qquad v(t)=\im g(t),\qquad b(t)=e^{-6t}M(e^t).
+\]
+Only $b$ is restricted to $t\ge0$. On that range
+\begin{equation}\label{cost}
+ B(T)=\int_0^T b(t)\,\D t,\qquad |g|^4\lesssim v b,\qquad |g|^3\lesssim b.
+\end{equation}
+The last inequality uses $v\le |g|$. The preceding one retains the factor $v$ that will let us sum across scales.
+
+\subsection*{A contour that retains the high-energy contribution}
+Let $I(s)=\int_{-\infty}^s v(t)\,\D t$. This is finite for finite $s$, since $g(t)=O(e^{\delta t})$ at $-\infty$. Take $L\ge0$ with $|g(t)|\lesssim e^{Lt}$ for $t\ge0$, for instance $L=\max(0,N-2)$. Fix an integer $k>4(L+1)$. For each real $s$ integrate
+\[
+ \frac{F(z)}{z^3}(1-i z e^{-s})^{-k}
+\]
+around an upper half-annulus. The extra pole lies below the axis. The small arc is $O(r^\delta)$ and the large arc is $O_s(R^{N-2-k})$. Continuity suffices on the straight edges by approximation from the interior. The negative edge gives minus the conjugate of the positive one, so
+\[
+ 0=\int_\R\im\!\left[g(t)(1-i e^{t-s})^{-k}\right]\D t .
+\]
+Subtracting $\ind_{t<s}$ from the kernel makes its absolute value $O_k(e^{t-s})$ below $s$ and $O(e^{-k(t-s)})$ above. For $0\le s\le 3T/4$, $T\ge1$, this yields
+\begin{equation}\label{contour}
+ I(s)\lesssim\int_0^T e^{-|t-s|}|g(t)|\,\D t + e^{-s}+e^{-T}.
+\end{equation}
+The first error uses $t<0$. For $t>T$ the integral is $O(e^{LT-k(T-s)})$. Thus no moment beyond $T$ enters this estimate.
+
+\newpage
+\section{Summing the reciprocal bounds}
+Since $B$ is nondecreasing, \eqref{test} is equivalent to convergence of
+\[
+ \sum_{T=1,2,4,\ldots}\frac{T^2}{1+B(T)}.
+\]
+On $[T,2T]$ the integral lies between $3T^2/2$ divided by the two endpoint denominators. We may skip $T$ with $B(T)>T^3$ since their summands are at most $1/T$.
+
+\subsection*{Smoothing the accumulated absorption}
+Define $W(u)=e^{-|u|/2}$ and use convolution on $\R$. Put
+\[
+ I_T(s)=I(\min(s,T)),\qquad A_T=W*I_T,\qquad H_T=W*(b\,\ind_{[0,T]}),
+\]
+extending the truncated $b$ by zero. Then $A_T(y)$ is nondecreasing in both $T$ and $y$, and
+\[
+ A_T'= W*(v\,\ind_{(-\infty,T)}).
+\]
+This follows by absolute continuity of $I_T$ with integrable derivative. On $E_T=[T/4,T/2]$, $A_T\ge m>0$ for all large $T$. Indeed $I$ is bounded below by a positive constant after any fixed interval of positive absorption, and one can integrate over $s\in[y-1,y]$.
+
+For the retained $T$, H\"older and \eqref{cost} give
+$I(T)\le I(0)+O(T^{2/3} B(T)^{1/3})$. Thus for $y\in E_T$ the portion of $A_T(y)$ from $s>3T/4$ is $O((1+T^{5/3})e^{-T/8})$. The portion from $s<0$ is at most $2I(0)e^{-T/8}$. On the remaining interval convolve \eqref{contour} with $W$. The errors give $O(e^{-T/8})$, and $W*e^{-|\cdot|}\le4W$ by the triangle inequality. Absorb the vanishing errors using $A_T\ge m$. This gives
+\begin{equation}\label{holder}
+ A_T(y)^4\lesssim\left(\int_0^T W(y-t)|g(t)|\,\D t\right)^4
+ \lesssim A_T'(y)\,H_T(y).
+\end{equation}
+For the second step use $|g|\lesssim v^{1/4}b^{1/4}$ and H\"older with exponents $4,4,2$ in the weighted measure $W(y-t)\,\D t$, of mass at most four.
+
+\subsection*{A finite sum of decreases}
+Equation~\eqref{holder} forces $H_T>0$ on $E_T$. Since $\int_\R H_T=4B(T)$, Cauchy--Schwarz gives
+\begin{equation}\label{tel}
+ \frac{T^2}{1+B(T)}
+ \lesssim \int_{E_T}\frac{\D y}{H_T(y)}
+ \lesssim \int_{E_T}\frac{A_T'(y)}{A_T(y)^2}\,\D y
+ = \frac1{A_T(T/4)}-\frac1{A_T(T/2)} .
+\end{equation}
+Here $1/H_T\lesssim A_T'/A_T^4\le m^{-2} A_T'/A_T^2$. For the next retained scale $T'\ge2T$, monotonicity gives $A_{T'}(T'/4)\ge A_T(T/2)$. The differences in \eqref{tel} therefore sum to at most the first reciprocal, even with skipped scales. This proves \eqref{test}. \done
+
+\newpage
+\section{Matching every admissible upper bound}
+Suppose $D$ satisfies \eqref{major}. We construct a bounded $g$ whose imaginary part stays large enough on each interval to limit the angular moment. The intervals share one analytic function.
+
+\subsection*{Allowing for jumps in the bound}
+Let $T_n=2^n$ and $D_n=D(T_n)$ for $n\ge0$. Integrating over the preceding intervals gives $\sum_n 4^n/D_n<\infty$. Using $D_n$ as the allowance on each block could overspend when $D$ is nearly constant on several blocks. Instead use
+\[
+ d_n=\inf_{k\ge n}2^{n-k}D_k .
+\]
+These numbers are positive since $D_k/4^k\to\infty$. For $n\le N$ we have $d_n\le2^{n-N}D_N$. Bounding a supremum by a sum gives the other estimate in
+\[
+ \sum_{n=0}^N d_n\le 2D_N,\qquad
+ \sum_{n\ge0}\frac{4^n}{d_n}\le\sum_{k\ge0}\frac{4^k}{D_k}\sum_{n=0}^k2^{n-k}<\infty.
+\]
+For each integer $\ell\in[T_n,2T_n)$ set $p_\ell=T_n/d_n$. Then $P=\sum_{\ell\ge1}p_\ell=\sum_n 4^n/d_n<\infty$.
+
+\subsection*{An analytic amplitude}
+Take
+\begin{equation}\label{family}
+ F(z)=\sum_{\ell\ge1}p_\ell\,\frac{z^4}{(e^\ell-i z)^2}.
+\end{equation}
+For $\im z\ge0$, $|e^\ell-i z|^2\ge e^{2\ell}+|z|^2$. The series converges uniformly on compact sets there, is holomorphic inside, satisfies crossing, is $O(|z|^4)$ at zero and obeys $|F(z)|\le P|z|^2$. With $r_\ell=e^{t-\ell}$,
+\[
+ v(t)=\sum_{\ell\ge1}\frac{2p_\ell r_\ell^3}{(1+r_\ell^2)^2}>0 .
+\]
+For $T_n\le t<2T_n$ the term $\ell=\lfloor t\rfloor$ alone gives $v(t)\gtrsim T_n/d_n$ since $1\le r_\ell<e$.
+
+\subsection*{Distributing the forward value}
+At each $x\ge1$ choose the least $J\ge2$ such that
+\[
+ S_J=\sum_{j=2}^J w_j=(J+1)^2-4\ge Q(x),\qquad Q(x)=\frac{|F(x)|^2}{C(x)\im F(x)} .
+\]
+Set $a_j=F/(C S_J)$ for $2\le j\le J$ and zero otherwise. These are measurable. The threshold $S_J\ge Q$ is exactly the disk inequality on the occupied waves. By minimality $(J+1)^2\lesssim1+Q$, including $J=2$. Thus $M\le (J+1)^4\im F/C$, or
+\begin{equation}\label{allocation}
+ b(t)\lesssim e^{-4t}v(t)+|g(t)|^4/v(t).
+\end{equation}
+The first term is integrable and the second is bounded on $[0,1]$. Since $|g|\le P$, the second term integrates to $O(d_n)$ on block $n$. For $T_N\le T<2T_N$ we obtain $B(T)\lesssim 1+\sum_{n\le N}d_n\lesssim D(T)$. This proves the converse. \done
+
+\newpage
+\section{Two checks on the high-energy hypothesis}
+\paragraph{The boundary term in the examples.}
+In \eqref{family}, $F(z)/z^2\to-P$ uniformly on the large upper semicircle. Each fixed summand after division tends uniformly to $-p_\ell$, and its modulus is at most $p_\ell$. The oriented arc from $R$ to $-R$ in the integral of $F(z)/z^3$ therefore tends to $-i\pi P$. The real-axis integral tends to $+i\pi P$, as one can also check directly from
+\[
+ \int_\R v(t)\,\D t=P\int_0^\infty\frac{2r^2}{(1+r^2)^2}\,\D r
+ =\frac{\pi P}{2}.
+\]
+The regulator in section~3 allows exactly this cancellation.
+
+\paragraph{A bound on the real axis alone.}
+Consider instead
+\[
+ F(z)=\frac{z^4}{(1-iz)^2}+z^2(1-e^{-z^2}).
+\]
+Crossing and softness hold. For $x>0$ the extra term is real, $\im F(x)=2x^5/(1+x^2)^2$ and $F(x)=2ix+O(1)$ at infinity. The same assignment gives $J^2=O(x)$, hence $M=O(x^3)$ and bounded $B$. But $F(iy)$ grows as $y^2e^{y^2}$. This example violates the uniform polynomial bound, and shows why it matters.
+
+\section{What this says about a neutral spin-two wave}
+For forward scattering on a massive scalar at rest one can take $x=(s_{\rm M}-m^2)/m^2=2\omega/m$, with $s_{\rm M}$ the Mandelstam invariant. A helicity average can supply the crossing relation if crossing interchanges the two helicities. The usual soft-pole argument~\cite{bbs} requires $\sum_i\eta_i g_i p_i=0$ for the leading charges, with signs $\eta_i$ for incoming and outgoing legs. In two-species elastic scattering this gives $(g_a-g_b)\Delta p=0$. Momentum exchange enforces equality. Zero is a common solution.
+
+For example, impose an unbroken $h\mapsto-h$ symmetry on a free helicity-two field perturbed by the effective interaction
+\[
+ \lambda(\partial^\mu\partial^\nu\phi)(\partial^\rho\partial^\sigma\phi)
+ C^{(1)}_{\mu\alpha\nu\beta}(h)\,C^{(1)}_{\rho}{}^\alpha{}_{\sigma}{}^\beta(h),
+\]
+where $C^{(1)}$ is the linearised Weyl tensor and $\phi$ is even. The symmetry forbids a single $h$ insertion between even states. At forward kinematics the two scalar derivative pairs select the tidal components $C^{(1)}_{0i0j}=\omega^2\epsilon_{ij}/2$ in the usual transverse traceless convention. Equal physical polarisations give a nonzero tree contact proportional to $\lambda m^4\omega^4$ for $\lambda\ne0$.
+
+This contact illustrates the soft limit. It cannot alone satisfy the exact disk inequality. A completion with scattering in the channel must have absorption by unitarity. If it also meets section~2, its angular distribution must pass \eqref{test}. Zero charge by itself guarantees neither regularity at zero angle nor the assumed power of softness. Subtracting an Einstein pole would require a new justification of \eqref{waves} for the remainder~\cite{pole}.
+
+\newpage
+\section{Relation to earlier bounds and open questions}
+Singh and Roy~\cite{sr} used unitarity to bound spinless absorptive parts and their forward derivatives at fixed energy. Singh~\cite{singh} also studied higher derivatives. Dymarsky~\cite{dym} splits partial-wave sums in a gapless limit using suppression of the crossed discontinuity. We claim no priority for a fixed-energy angular estimate. The point here is the summable reciprocal bound \eqref{tel} and its converse for arbitrary upper bounds.
+
+The weight in \eqref{moment} has the large-$j$ order of a second derivative in the cosine of the scattering angle. For example, for scalar Legendre waves $P_j''(1)=(j-1)j(j+1)(j+2)/8$. We define the moment by its positive series. We need no exchange of derivatives with an infinite series or identification with a particular helicity derivative. Bellazzini et al.~\cite{moments} discuss infrared difficulties with second transfer derivatives in massless limits. If the moment diverges on an interval the theorem does not apply.
+
+\paragraph{Scope of the search.}
+We found no earlier example of this integral criterion with matching forward data in the sources searched through 30 December 2026. We knew of Singh's 1975 paper but could access only its abstract and bibliographic record. We worked without its full text, using the 1970 precursor and Vengurlekar's account of derivative bounds (\emph{Ann. Phys.} 109 (1977), 143). Singh may already cover the relevant angular extremisation. For the soft theorem we used the review~\cite{bbs}. The search establishes no priority.
+
+\paragraph{Research record.}
+Andrew Ward directed the project. OpenAI Codex agents developed and checked the argument and prepared this draft. The \repo{explorations/defect-charge}{proof and literature notes} document the search. The work awaits independent specialist review.
+
+\paragraph{What remains open.}
+The occupied block in section~5 may jump with energy. Can crossing at nonzero momentum transfer and analyticity in energy exclude \emph{every} angular distribution with the required growth? Can a curvature-only theory maintain a finite forward limit and causal large-impact-parameter scattering while producing such a tail? The construction supplies no full unitary scattering theory and leaves the existence of a nonzero leading charge undecided.
+
+\begingroup\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{1pt}
+\bibitem{bell} B. Bellazzini, \emph{Softness and Amplitudes' Positivity for Spinning Particles}, \arx{1605.06111}, sections 3--4.
+\bibitem{bai} D. Bai, \emph{Softness, Polynomial Boundedness and Amplitudes' Positivity}, \arx{1607.07301}, eqs.~(4), (15) and p.~5.
+\bibitem{boc} S. Bocchia, A. Guerrieri, K. H\"aring and D. Karateev, \emph{Scattering of Massless Scalar Particles: from weak to finite coupling}, \arx{2612.25308}, Appendix B, eq.~(117).
+\bibitem{bbs} X. Bekaert, N. Boulanger and P. Sundell, \emph{How higher-spin gravity surpasses the spin two barrier: no-go theorems versus yes-go examples}, \arx{1007.0435}, section 2.2.2.
+\bibitem{pole} L. Alberte, C. de Rham, S. Jaitly and A. J. Tolley, \emph{Positivity Bounds and the Massless Spin-2 Pole}, \arx{2007.12667}, introduction.
+\bibitem{sr} V. Singh and S. M. Roy, \emph{Unitarity Upper and Lower Bounds on the Absorptive Parts of Elastic Scattering Amplitudes}, \href{https://doi.org/10.1103/PhysRevD.1.2638}{Phys. Rev. D 1 (1970), 2638}, section II.C.
+\bibitem{singh} V. Singh, \emph{Bounds on elastic absorptive parts}, \href{https://doi.org/10.1016/0003-4916(75)90109-8}{Ann. Phys. 92 (1975), 377--394}.
+\bibitem{dym} A. Dymarsky, \emph{Can Froissart Bound Explain Hadron Cross-Sections at High Energies?}, \arx{1412.8642}, section 2.1.
+\bibitem{moments} B. Bellazzini, J. Elias Mir\'o, R. Rattazzi, M. Riembau and F. Riva, \emph{Positive Moments for Scattering Amplitudes}, \arx{2011.00037}, section III and p.~15.
+\end{thebibliography}
+\endgroup
+\end{document}
