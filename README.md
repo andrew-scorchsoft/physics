@@ -2,7 +2,7 @@
 
 **What happens when a curious non-physicist points AI at the hardest questions in physics, then tries to prove it wrong?**
 
-I'm [Andrew Lee Ward](https://www.andrewleeward.com). In 2024 I asked an AI to unify quantum mechanics and gravity. It gave me 54 confident pages, and [they don't work](RESULTS.md#r01). I kept going, but with a different rule: check everything, and keep the failures.
+I'm [Andrew Lee Ward](https://www.andrewleeward.com) ([ORCID iD 0009-0003-6382-2204](https://orcid.org/0009-0003-6382-2204)). In 2024 I asked an AI to unify quantum mechanics and gravity. It gave me 54 confident pages, and [they don't work](RESULTS.md#r01). I kept going, but with a different rule: check everything, and keep the failures.
 
 This repo holds all of it: the papers, code, data sources, working notes, dead ends and what we might try next. "We" means me and the AI systems I work with.
 
@@ -254,7 +254,7 @@ python tools/check.py
 - **Maths, code, writing and checking:** AI systems, named for each paper in [PAPERS.md](PAPERS.md)
 - **Data and earlier results:** the scientists listed in [DATA.md](DATA.md), and in each paper's references. [Thank you](ACKNOWLEDGEMENTS.md)
 
-To cite this work, use [CITATION.cff](CITATION.cff) and name the paper you used. Please cite the original scientists for their data and results.
+To cite this work, use [CITATION.cff](CITATION.cff) and name the paper you used. The author is Andrew Lee Ward ([ORCID iD 0009-0003-6382-2204](https://orcid.org/0009-0003-6382-2204)). Please cite the original scientists for their data and results.
 
 ## Reuse
 
