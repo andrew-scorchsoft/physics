@@ -20,7 +20,7 @@
 - It is **stronger** than ours for its cases, because it includes the rotation term ω, which we only have numerically.
 - It has three centres, one charge family, no matrix, no conjecture, and doesn't cite 1709.03985.
 - Its family meets our theorem's conditions (S_h = 1 + x2²). I checked six charge sets along the allowed sizes: the matrix was always positive (NUMERICAL). One, κ = (3,2,5,3), is outside Theorem 2.
-- The author used Claude Opus 5.6 and has posted many records this week. A generalisation could appear soon.
+- The author worked with an AI model and has posted many records this week. A generalisation could appear soon.
 
 Its Lemma 1 bounds the ω sum by the same Heron-type form. That's the best lead for I4 > |ω|².
 
