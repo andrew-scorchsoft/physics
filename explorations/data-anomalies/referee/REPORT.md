@@ -114,7 +114,7 @@ I fitted bumps to the open half only, then compared the hidden half. Two bumps g
 
 ## The Particle Data Group slip
 
-Confirmed. The 2026 database stores ADACHI 2025Z for B0 to K*(892)0 gamma as 0.00414 and uses it in the average. The [Belle II abstract](https://arxiv.org/abs/2411.10127) says 4.14 x 10^-5, and so does PDG's own footnote. A person should decide whether to report it.
+Confirmed. The 2026 database stores ADACHI 2025Z for B0 to K*(892)0 gamma as 0.00414 and uses it in the average. The [Belle II abstract](https://arxiv.org/abs/2411.10127) says 4.14 x 10^-5, and so does PDG's own footnote. Andrew reported it on 26 December 2026. On 30 December PDG confirmed the error and cause and reported correcting the database entry, average and fit. See [M01](../../../OUTBOX.md#m01) and the [data note](../precision-numbers/README.md).
 
 ## Did one cause explain two unrelated things?
 

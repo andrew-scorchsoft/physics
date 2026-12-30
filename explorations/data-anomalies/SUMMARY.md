@@ -31,7 +31,7 @@ No. We tried 38 explanations and tested two. The Cosmicflows-4 one failed. The S
 
 1. Get the original Cosmicflows-4 table and check the sign. Don't publicise it before then.
 2. Refit some old Sloan spectra with different template spectra.
-3. **Done on 26 December 2026 ([M01](../../OUTBOX.md#m01)).** Tell the Particle Data Group about a slip. One 2026 entry (S042R16, Belle II) is 100 times too large. We confirmed it against the paper.
+3. **Confirmed by PDG on 30 December 2026 ([M01](../../OUTBOX.md#m01)).** Andrew reported the S042R16 Belle II entry error on 26 December; PDG confirmed the factor of 100 and reported updating the database entry, average and fit. [Details](precision-numbers/README.md#a-confirmed-correction-to-the-2026-particle-tables). The corrected public release still needs readback.
 4. Next time, push each locked claim before opening the hidden half. This time the order rests on file dates and the teams' word.
 
 Details are in the [referee's report](referee/REPORT.md).

@@ -2,7 +2,7 @@
 
 Andrew Lee Ward · Research history · 30 December 2026
 
-This is a short record of the questions Andrew brought to the project, the decisions that changed its direction, and the ways the AI systems investigated and challenged them. It is reconstructed from the available physics conversations and the public Git history. It is not a complete transcript or a claim that Andrew derived the mathematics. The detailed proofs, experiments, corrections and credits live alongside the research. No outside specialist has validated the findings.
+This is a short record of the questions Andrew brought to the project, the decisions that changed its direction, and the ways the AI systems investigated and challenged them. It is reconstructed from the available physics conversations and the public Git history. It is not a complete transcript or a claim that Andrew derived the mathematics. The detailed proofs, experiments, corrections and credits live alongside the research. The mathematical findings have not been independently validated by outside specialists; PDG has confirmed one specific data correction.
 
 ## From a tempting theory to a way of testing ideas
 
@@ -115,6 +115,8 @@ Several parallel findings now meet at a common boundary.
 **30 December 2026, checking Gravity 48 (paraphrase).** Andrew asked OpenAI to challenge Claude’s proposed correction from the original paper and notebook before contacting the authors. [The independent calculation](papers/gravity/gravity-48/regge-audit/) reproduced the ranks and tree-level powers. It also found that a finite-energy slope can exceed two and that a change of massive exchange current shifts higher-derivative contacts. Version 4 narrows the claim accordingly. No specialist has reviewed it.
 
 **30 December 2026, from the comb sketch to a test.** Claude’s [scout](explorations/go-for-gold/scouts/quantum.md) suggested a cutoff for interlocking combs. OpenAI Codex agents corrected the projection assumption and [showed why reducing the coupling alone is insufficient](explorations/shape-limit/). A [prediction recorded before calculation](explorations/shape-limit/P77.md) passed on two ideal geometries. Separately, following Andrew’s question about how gravity counts a bond, a [three-direction check](explorations/current-source/) found an obstruction to extending a vacuum symmetry through matter. It assumes the gravitational response whose origin we still need to explain.
+
+**30 December 2026, a real-world data correction.** The Boxing Day AI-assisted search across public measurements spotted a Belle II branching fraction in the 2026 Particle Data Group compilation which was 100 times too high. Agents checked the source paper and traced the missing percentage conversion; Andrew reported the specific discrepancy to PDG on 26 December. On 30 December PDG confirmed the error and reported correcting the database entry and recalculating its average and fit. [The original finding and the follow-up](explorations/data-anomalies/precision-numbers/README.md#a-confirmed-correction-to-the-2026-particle-tables) preserve both the evidence and the limits: no new physical law, no known affected downstream paper, and updated public numerical values still to be independently checked. Andrew asked that this outcome be recorded as a concrete example of a useful scientific contribution from careful data checking.
 
 ## Who contributed what?
 
