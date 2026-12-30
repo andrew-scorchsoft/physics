@@ -1,0 +1,6 @@
+p1 homogeneous  n1,|n2|= 191 240  eps_probe=9.925e-05  N^2*eps_probe=5.717  | eps_true=7.787e-04 N*eps_true=0.1869 N^2*eps_true=44.853 ok True
+p1 shifted X=0.33 n1,|n2|= 211 265  eps_probe=-6.035e-04  N^2*eps_probe=-42.380  | eps_true=1.355e-05 N*eps_true=0.0036 N^2*eps_true=0.952 ok True
+p1 shifted X=0.59 n1,|n2|= 172 216  eps_probe=-7.273e-04  N^2*eps_probe=-33.932  | eps_true=2.996e-05 N*eps_true=0.0065 N^2*eps_true=1.398 ok True
+p2 homogeneous  n1,|n2|= 206 231  eps_probe=1.208e-04  N^2*eps_probe=6.448  | eps_true=8.591e-04 N*eps_true=0.1984 N^2*eps_true=45.841 ok True
+p2 shifted X=4.15 n1,|n2|= 207 232  eps_probe=-6.136e-04  N^2*eps_probe=-33.024  | eps_true=1.243e-04 N*eps_true=0.0288 N^2*eps_true=6.692 ok True
+p2 shifted X=4.41 n1,|n2|= 240 269  eps_probe=-5.381e-04  N^2*eps_probe=-38.937  | eps_true=9.822e-05 N*eps_true=0.0264 N^2*eps_true=7.107 ok True

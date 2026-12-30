@@ -1,0 +1,12 @@
+p1 100 flat ok False dn1=-0.00100269 -N*eps_probe(flat)=-0.00180318 N*(1-sig(+)/sig_crit5D)=4.494942 | dS ok False N*eps_true=29413.50335651 0.8s
+p1 200 flat ok True dn1=0.09184252 -N*eps_probe(flat)=0.16361639 N*(1-sig(+)/sig_crit5D)=3.007324 | dS ok True N*eps_true=0.16307369 15.9s
+p1 400 flat ok True dn1=0.09132208 -N*eps_probe(flat)=0.16343674 N*(1-sig(+)/sig_crit5D)=2.939898 | dS ok True N*eps_true=0.16316813 36.0s
+p1 800 flat ok True dn1=0.09106170 -N*eps_probe(flat)=0.16334751 N*(1-sig(+)/sig_crit5D)=2.912465 | dS ok True N*eps_true=0.16321384 17.6s
+  Richardson flat [np.float64(0.3290359565722656), np.float64(0.16325709545914613), np.float64(0.16325827735563792)] [np.float64(0.10799747508810631), np.float64(0.16325867132113517)]
+  Richardson dS (1/N) [np.float64(-29413.177209116173), np.float64(0.163262573353422), np.float64(0.16325955224758631)]
+p2 100 flat ok True dn1=0.10973087 -N*eps_probe(flat)=0.17187990 N*(1-sig(+)/sig_crit5D)=2.794241 | dS ok True N*eps_true=0.17017859 10.7s
+p2 200 flat ok True dn1=0.10904353 -N*eps_probe(flat)=0.17140634 N*(1-sig(+)/sig_crit5D)=2.751403 | dS ok True N*eps_true=0.17056444 15.0s
+p2 400 flat ok True dn1=0.10869919 -N*eps_probe(flat)=0.17117108 N*(1-sig(+)/sig_crit5D)=2.734607 | dS ok True N*eps_true=0.17075218 14.3s
+p2 800 flat ok True dn1=0.10852685 -N*eps_probe(flat)=0.17105383 N*(1-sig(+)/sig_crit5D)=2.727077 | dS ok False N*eps_true=0.17084488 64.5s
+  Richardson flat [np.float64(0.1709327768069313), np.float64(0.17093582223175474), np.float64(0.1709365773163718)] [np.float64(0.17093683737336254), np.float64(0.17093682901124416)]
+  Richardson dS (1/N) [np.float64(0.1709502882487043), np.float64(0.17093991603993952), np.float64(0.17093757239105606)]
