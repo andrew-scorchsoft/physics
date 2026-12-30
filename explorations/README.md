@@ -4,6 +4,7 @@ Working notes, half-finished ideas and dead ends. Nothing here is a finished pap
 
 | Folder | What it's about | Status |
 | --- | --- | --- |
+| [Five research checks](five-track-audit) | Which parts of G49, G48, F11, G44 and G10 survive independent calculation? | A missing noise assumption, an auxiliary sign discrepancy and a corrected small-core estimate. |
 | [Defect charge](defect-charge) | Must an interacting spin-two wave couple to energy? | D299. A neutral effective interaction survives. A [sharp angular moment test](defect-charge/TAIL.md) restricts its forward data. D300 adds [two angular width tests](defect-charge/ANGLE.md). |
 | [Finite combs](finite-combs) | Does the switch at matched coupling survive finite edges? | D298. [Yes for the continuous model](finite-combs/P78.md). A [sharp exclusion for separated grains](finite-combs/GRAINS.md) limits this conclusion. D301 bounds [the finite crystal error](finite-combs/MATERIAL.md). |
 | [Shape limit](shape-limit) | How strongly can two bodies couple without the minimal DP model entangling them? | D296. [Sharp limit and two orientations](shape-limit/README.md). [P77](shape-limit/P77.md) passed on ideal cells. |
