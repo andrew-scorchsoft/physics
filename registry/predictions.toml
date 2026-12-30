@@ -1131,3 +1131,16 @@ rivals = "A massless helicity-two pole alone gives zero error. Arbitrary signed 
 status = "ready"
 date = "2026-12-30"
 by = "OpenAI Codex lead"
+
+[[prediction]]
+id = "P75"
+title = "Which one of three encounters needs a changed charge?"
+expect = "With spins through 24 the ordinary middle and reversed highest encounters are exactly the binary sign patterns that obstruct a perfect imitation on the four new grids. All twelve positive optima including the neutral controls match the frozen rational values."
+because = "The measured signs determine whether a positive combination of odd exchanges can cancel the even-spin discrepancy."
+from = ["D281","P74"]
+where = "explorations/collective-gravity/SIGN-FREEZE.md, leading synthetic impulses with one controlled source."
+fails_if = "Any frozen equality, sign, feasibility, maximum branch or resource test misses."
+rivals = "A positive finite spin budget may prevent exact imitation even in the other patterns. Changing the even response invalidates the comparison."
+status = "ready"
+date = "2026-12-30"
+by = "OpenAI Codex lead"
