@@ -6288,3 +6288,39 @@ checked = "read"
 claim = "On any fixed finite core with one uniform semi-infinite lead and on-site repulsion four throughout, double occupancy at a receding point has vanishing transfer amplitude into any fixed state uniformly over time. The visible switched family with a long buffer loses the contrast within linear time in actual port distance."
 why = "Resolve the point launch into continuum and dimer waves. Choose a time direction for each packet, match the slower reflection, integrate the boundary residual and bound the Gram sum over distant translates. A cyclotomic check preserves joint visibility."
 weak = "The finite version excludes distant-end returns on the observation budget. It gives no general exclusion for reflecting endpoints or other growing networks. Limited prior screen and internal reading only."
+
+[[result]]
+id = "R713"
+exploration = "explorations/protected-response/TWO-AXES.md"
+status = "proved"
+checked = "read"
+claim = "One simple level with zero affine response on an open set forces the whole response to be a fixed commutator on a qubit network with independent site fields and XX and ZZ controls on a spanning tree. Graph outputs require only site rotations for three or more sites."
+why = "A resultant extends the zero to every simple level. Sign projection and a resonant path force the generator coefficients at both ends to agree. Independent full-edge derivations and a hostile read checked the argument at different scopes."
+weak = "Ising edges alone can hide partial rotations. No uniform precision bound on thin control patches. Assumes the same finite Hilbert space and full site controls."
+
+[[result]]
+id = "R714"
+exploration = "explorations/protected-response/FIELD.md"
+status = "proved"
+checked = "again"
+claim = "For an analytic scalar core affine in qubit controls, one moving simple relaxed level with charge proportional to energy across an open scan at each of two harmonic loads forces quadratic scaling of the entire Hamiltonian up to one field-dependent unitary common to all controls."
+why = "The two loads give two vanishing sections of a determinant derivative. The first possible Taylor correction would have a double zero and too high an order at the scalar control origin. Independent derivations and a separate hostile reading checked the spectral and unitary steps."
+weak = "Requires independent site fields, a nonzero scalar control origin, a fixed dimension including any controller, a flat empty sector and regular moving equilibria. Only exact identities. Supplies no dynamical reason for universality."
+
+[[result]]
+id = "R715"
+exploration = "explorations/protected-response/LIMITS.md"
+status = "proved"
+checked = "read"
+claim = "One moving scan and one pinned scan can both pass exactly while a third load fails. Even two moving scans of absolute energy and charge with arbitrarily small errors permit third-load charge error tending to −1/21 for a fixed finite analytic device family."
+why = "A singlet pins one load. For finite accuracy a positive smoothed window leaves both measured displacement bands exponentially close to the ideal law but changes a third global minimum. A separate reader checked the minima and margins."
+weak = "Engineered examples with a separate occupied sector. The finite-accuracy family has unrestricted analytic field dependence and the third displacement band lies outside both tested bands."
+
+[[result]]
+id = "R716"
+exploration = "explorations/protected-response/TANGENT.md"
+status = "proved"
+checked = "read"
+claim = "For two affine perturbation coefficients in the normalised core on the two-axis network, adding the second load removes exactly 4^n invisible response directions on an open scan. Only the two sets of infinitesimal basis rotations remain."
+why = "On a ray of controls the eigenvectors are fixed and the first-order residual gives a quadratic polynomial. A second load separates the two coefficients. Frozen P71 and P72 and a separate numerical replay tested the mechanisms on paths of two to four sites."
+weak = "The count is for a prescribed perturbation family at first order. The finite P72 singular-value test is numerical and gives no length-independent noise estimate."

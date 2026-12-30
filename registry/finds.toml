@@ -4747,3 +4747,17 @@ why = "A synthetic illustration and control on R707–708, with no independent e
 [[skip]]
 result = "R712"
 why = "One controlled negative test of the growing-lead proposal. The general refocusing question and a full specialist priority check remain open."
+
+[[find]]
+id = "N302"
+title = "When do two changes of load expose a hidden coupling to energy?"
+use = "Analogue quantum simulators could check a whole candidate static response law using fewer measured levels, and identify what one calibration leaves ambiguous."
+size = "useful"
+results = ["R713","R714","R715","R716"]
+closest = "Nie, Parrilo and Sturmfels on determinant irreducibility, Van Voorhis on eigenvalue continuation, Cubitt et al. on spectral encodings, Chagouel et al. on commutation, Su and Wang on static equivalence, and Giulini on scalar field energy."
+ours = "We found no earlier example in the inspected passages of inferring the entire energy law from the two moving relaxed derivative identities. The commutator test and finite-accuracy counterexamples specify how much can be hidden. The component spectral methods and the quadratic coupling have precedents."
+search = "full"
+searched = "30 December 2026. PRIOR, PHYSICAL-PRIOR and FINAL-PRIOR in explorations/protected-response, including primary mathematical and physical texts, cited and citing work, December arXiv, GitHub and Zenodo index searches, with unread sources and access limits recorded."
+paper = "maybe"
+paper_note = "A candidate for independent review as a mathematical inverse problem. Check the prior art and practical conditioning further before deciding on a paper. It supplies no gravitational mechanism."
+notes = "explorations/protected-response/README.md"

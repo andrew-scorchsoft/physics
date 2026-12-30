@@ -242,6 +242,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D277 · Can two networks agree on every single pulse but disagree when two pulses meet?](#d277) | Done | On connected networks with two named access points, the same hopping strength and the same local repulsion, can every one-particle mode be visible and every complex one-particle response agree, yet the probability of receiving a pair at the far end differ by a fixed amount as the networks grow? |
 | Not yet | [D278 · Can one protected response survive overlapping bonds?](#d278) | Done | Can bounded local controls on a chain keep exact common energy slopes for two noncommuting overlapping bond terms while the same empty and occupied static field remains stable, without a function of the whole chain Hamiltonian? |
 | Not yet | [D279 · Can a fixed pair contrast survive increasing port separation?](#d279) | Done | With the same data and bounded-degree constraints as D277, can a constant difference of point-to-point double occupancies occur within linear time if the port hop distance tends to infinity? |
+| Not yet | [D280 · Can one robust energy reading force all the other clocks to agree?](#d280) | Done | For a finite network with independently adjustable site and bond terms, can a single local source rule keep one stationary energy response exact on an open set without being energy scaling in a common local basis? What does the answer imply after scalar field relaxation? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -3572,6 +3573,22 @@ With the same data and bounded-degree constraints as D277, can a constant differ
 - **What we saw:** Every route in R700 visits the switch but the growing side path leaves two-hop separation. A factorial bound excludes fixed observation time at growing separation.
 - **Closest published work:** Childs, Gosset and Webb use prepared packets in 1205.3782. Pair state transfer in 1906.01591 concerns a difference vector, a different preparation. Searched: 30 December 2026. Paired repository and web searches on growing distance and focusing of interacting walks plus GRAPH-PRIOR and FINAL-GRAPH. No answer identified for these joint constraints.
 - **Working notes:** [explorations/overlap/DISTANCE.md](explorations/overlap/DISTANCE.md)
+
+<a id="d280"></a>
+### D280 · Can one robust energy reading force all the other clocks to agree?
+
+**Not scored yet · Done**
+
+For a finite network with independently adjustable site and bond terms, can a single local source rule keep one stationary energy response exact on an open set without being energy scaling in a common local basis? What does the answer imply after scalar field relaxation?
+
+- **Why it matters:** Universal coupling has to withstand changes in the device, including an extra symmetry-allowed contact. An inverse theorem could distinguish a hidden energy coupling from a genuine protection mechanism.
+- **First step:** Classify affine responses on the space of graph Hamiltonians, test one extra support and a symmetry restriction, then couple to a harmonic exterior and compare to an independent clock.
+- **What would kill it:** The relevant classification is already published, a permitted rival evades it or it assumes every measured energy scales at the outset.
+- **How it ended:** R713–716, P71 and P72. Two exact moving scans determine the whole static energy law. A singlet can hide a pinned level. Even two arbitrarily precise moving scans can leave a finite error elsewhere.
+- **Grows from:** [D278](DIRECTIONS.md#d278), [R707](RESULTS.md#r707), [R709](RESULTS.md#r709), [R710](RESULTS.md#r710)
+- **What we saw:** After the overlap tests, Andrew Ward asked to continue. The local circuit in R709 hides its quadratic energy rule in two rotations. Can the scaling be detected from much less information?
+- **Closest published work:** D259 classifies a single fixed device given every stationary reading. D274 controls an entire finite block. Cotler, Penington and Ranard 1702.06142 consider generic Hamiltonians with the same spectrum. Searched: 30 December 2026. Paired internal searches for protected response, energy charge, commutator, isospectral deformations, local Hamiltonian spectrum and spectral rigidity. See protected-response for the separate primary screen.
+- **Working notes:** [explorations/protected-response/README.md](explorations/protected-response/README.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

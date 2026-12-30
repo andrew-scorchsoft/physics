@@ -526,6 +526,9 @@ Red outline: failed. Dashed outline: superseded.
 | [R704](RESULTS.md#r704) On the fixed two-control binding rectangle the minimum worst relative error for the stated independent positive spin banks is 32.8761 percent with a stable linear empty medium and 3.3833 percent with rigid empty rotations, rounded. A full single rotating gate gives 5.8676 percent. | None | [D278](DIRECTIONS.md#d278) |
 | [R705](RESULTS.md#r705) A deliberately nonlinear spin completion counts the full local binding exactly with finite source and an unscreened classical static field. Its local contact can undo this and its own clock need not agree. | None | [D278](DIRECTIONS.md#d278) |
 | [R706](RESULTS.md#r706) Applying the exact single-spin law independently to contact and conversion always preserves the binding response. | None | [D278](DIRECTIONS.md#d278) |
+| [R707](RESULTS.md#r707) With one positive two-state flag per local projector and a pinned harmonic scalar, the absolute charge error is at most 9dβ times the total relaxed ground energy, independent of length. Here d counts noncommuting neighbours and β is maximum link strength divided by flag penalty, at most one half. | None | [D280](DIRECTIONS.md#d280) |
+| [R709](RESULTS.md#r709) Two layers of local rotations on the same flags can make the relaxed static energy derivative exact for arbitrary overlapping chain projectors. No matter-only energy term is visible by tracing out each link flag. | None | [D280](DIRECTIONS.md#d280) |
+| [R710](RESULTS.md#r710) For a concave one-port device with positive charges, two harmonic compliances g1 below g2 force worst absolute error at least λ(g2−g1)q1²/4, sharply. Exact response across a displacement interval requires a quadratic interior energy. A finite matrix with a fixed quadratic coefficient also obeys a spectral exclusion with a Chebyshev error bound. | None | [D280](DIRECTIONS.md#d280) |
 
 ## The thread running through it
 
