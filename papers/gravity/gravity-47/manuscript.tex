@@ -4,23 +4,27 @@
 {\sffamily\small\bfseries\color{teal}UNIFICATION\hfill GRAVITY 47\quad / \quad RESEARCH DRAFT}
 \vspace{8mm}
 
-{\sffamily\bfseries\fontsize{25}{30}\selectfont\color{ink}Proton decay can hide in SO(10),\\but neutron decay can't hide with it\par}
+{\sffamily\bfseries\fontsize{22}{27}\selectfont\color{ink}Two-body proton decay can vanish at tree level in SO(10), but not together with neutron decay\par}
 \vspace{3mm}
-{\sffamily\Large\color{teal}Exact zeros of gauge-boson nucleon decay, and the six searches that leave none\par}
+{\sffamily\large\color{teal}Exact zeros of gauge-boson exchange, the six channels that exclude them, and how long a proton could live\par}
 \vspace{4mm}
 {\large Andrew Ward\par}
-{\small Version 1, 30 December 2026\enspace $\cdot$\enspace AI-assisted research, not reviewed by a specialist\par}
+{\small Version 2, 30 December 2026\enspace $\cdot$\enspace AI-assisted research, not reviewed by a specialist\par}
 \vspace{3mm}
 {\color{teal}\hrule height 1pt}
 \subsection*{Abstract}
-Unified theories such as SO(10) have two kinds of heavy gauge boson, $X$ and $X'$, that make nucleons decay. How fast depends on flavour matrices that nobody has measured. We ask when the two-body decays to a pion, kaon or eta can all vanish, at tree level and with Majorana neutrinos. With $X$ alone they can't, which is known. With both, and $M_{X'}\le4.6(6)\,M_X$, we give explicit matrices, consistent with the CKM matrix, for which every such decay of the \emph{proton} vanishes exactly. One of them, $p\to\nub K^+$, vanishes because two amplitudes cancel. That needs a ratio of hadronic matrix elements, taken here from the lattice. The zero exists for any ratio in a wide range, but its position moves. So a published ceiling on the proton lifetime, described as ``applicable to any GUT'', doesn't hold when both bosons act. The decays of protons \emph{and} neutrons can't all vanish. Inside this mass window exactly one minimal set of searches leaves no exact hiding place: $p\to e^+\pi^0$, $\mu^+\pi^0$, $e^+K^0$, $\mu^+K^0$ and $\nub K^+$, with $n\to\nub K^0$. The hiding places are finely tuned, and other decays survive in them, so none of this makes the proton stable. At the boson masses most models prefer, the surviving neutron decay would itself be over a hundred times rarer than today's limit.
+Unified theories such as SO(10) have two kinds of heavy gauge boson, $X$ and $X'$, that make nucleons decay. How fast depends on flavour matrices that nobody has measured. We ask when the two-body decays to a pion, kaon or eta can all vanish, at tree level and with Majorana neutrinos. With $X$ alone they can't, which is known. With both, and $M_{X'}\le4.6(6)\,M_X$, we give explicit matrices, consistent with the CKM matrix, for which every such decay of the \emph{proton} vanishes exactly. One of them, $p\to\nub K^+$, vanishes because two amplitudes cancel, so the position of the zero depends on a ratio taken from the lattice. The decays of protons \emph{and} neutrons can't all vanish. Inside this mass window exactly one minimal set of two-body channels excludes every exact zero: $p\to e^+\pi^0$, $\mu^+\pi^0$, $e^+K^0$, $\mu^+K^0$ and $\nub K^+$, with $n\to\nub K^0$.
 
-\take{\textbf{Status.} The theorems have short proofs, given in full. One AI agent found the matrices and a second got the same results without seeing them. The agent that wrote this paper redid the proofs and recomputed every number with one script, \texttt{check.py}. Nobody has refereed this text, and no specialist has reviewed any of it. Everything is tree level, dimension six and gauge-boson exchange only. It doesn't cover coloured scalars, supersymmetric partners, extra fermions or loops.}
+The proton still decays at the zero, through $p\to\nub K\pi$. Counting published three-body widths, we minimise its total rate over all flavour matrices. The longest lifetime we find for $M_{X'}=M_X$ is $5$ to $7\times10^{44}$ years at $M_X=10^{16}\GeV$. That's about 1,500 times longer than $X$ alone allows. So a published ceiling on the total lifetime, described as ``applicable to any GUT'', doesn't hold when both bosons act. The longest-lived points lie near the exact zero but not on it. At the zero itself the proton lives about 40 times \emph{less} long than $X$ alone allows. All of these points are finely tuned, and loops could change the numbers there.
+
+\take{\textbf{Status.} The theorems have short proofs, given in full, and an AI referee checked them. The lifetimes in section~6 are \lab{NUMERICAL}. They use leading-order chiral widths, and nobody but their author has checked them. No specialist has reviewed any of this. Everything is tree level, dimension six and gauge-boson exchange only. It doesn't cover coloured scalars, supersymmetric partners, extra fermions or loops.}
 
 \section{The question and who asked it}
 Can the unknown mixing between families switch proton decay off? Jarlskog~\cite{ja} and Mohapatra~\cite{mo} raised flavour mixing in proton decay in 1979. In 1982 Nandi, Stern and Sudarshan~\cite{nss} asked it in their title, ``Can proton decay be rotated away?'' Their abstract says that for SU(5) with three generations the answer is yes ``only if $s_3=0$'', where $s_3$ is the sine of the third mixing angle. That angle isn't zero, so the SU(5) boson $X$ can't hide. The other boson, $X'$, is different. Alles~\cite{al} (1983) and Dor\v sner and Fileviez P\'erez~\cite{dfr} (2004) found that $X'$ on its own can be rotated away completely.
 
-SO(10) has both. In 2005 Dor\v sner and Fileviez P\'erez~\cite{dfp} looked for the longest possible proton lifetime. They wrote that the two contributions ``are suppressed (minimized) independently'', switched $X'$ off, and minimised what $X$ does. The result was a ceiling of about $1.5\times10^{39}(M_X/10^{16}\GeV)^4/\alpha_{\rm GUT}^2$ years, and they wrote: ``These bounds are applicable to any GUT regardless whether the scenario is supersymmetric or not.'' A 2007 review~\cite{np} repeats that sentence, with $6.0$ in place of $1.5$. A 2023 review~\cite{oh} gives the same $6.0\times10^{39}$ as ``an upper bound on the proton lifetime for any GUT with or without SUSY''. Switching $X'$ off is one choice, though, and it leaves out interference. Kole\v sov\'a and Malinsk\'y~\cite{km} saw in 2016 that this matters: with both bosons, ``destructive interference effects may sometimes occur in all the coefficients'', which would make the total width smaller than SU(5) allows. Their figure~1 shows it numerically for equal masses. They don't say whether the width can reach zero, or what neutrons do. That's what we work out.
+SO(10) has both. In 2005 Dor\v sner and Fileviez P\'erez~\cite{dfp} looked for the longest possible proton lifetime. They wrote that the two contributions ``are suppressed (minimized) independently'', and gave a reason: ``in general the associated gauge bosons and couplings have different values''. They set the $X'$ part to zero with two conditions on the flavour matrices, then minimised what $X$ does. The result was a ceiling of about $1.5\times10^{39}(M_X/10^{16}\GeV)^4\alpha_{\rm GUT}^{-2}(0.003\GeV^3/\alpha)^2$ years, where $\alpha$ is a hadronic constant. They wrote: ``These bounds are applicable to any GUT regardless whether the scenario is supersymmetric or not.'' A 2007 review~\cite{np} repeats that sentence, with $6.0$ in place of $1.5$. A 2023 review~\cite{oh} gives $6.0\times10^{39}$ as ``an upper bound on the proton lifetime for any GUT with or without SUSY''. It assumes decay ``by superheavy gauge bosons $X$ with mass $M_X$'', which can be read as one kind of boson.
+
+Suppressing the two parts separately leaves out interference. It doesn't need equal masses or couplings, as we'll see. Kole\v sov\'a and Malinsk\'y~\cite{km} saw in 2016 that it matters: with both bosons, ``destructive interference effects may sometimes occur in all the coefficients'', which would make the total width smaller than SU(5) allows. Their figure~1, for equal masses and two-body decays, already shows SO(10) lifetimes about a thousand times above the SU(5) maximum. \textbf{So the ceiling's failure was already visible there.} They don't say whether the two-body width can reach zero, what then limits the lifetime, or what neutrons do. That's what we work out.
 
 \section{Set-up}
 Let $u$, $d_i$, $e_i$, $\nu_i$ be the unit vectors in family space of the light doublet states, and $a$, $d^c_i$, $e^c_i$ those of the singlets, with $a$ for the up antiquark. Index~1 is the lightest, so $e_1=e$ and $e_2=\mu$. Each set is an orthonormal basis, and $\ip{u}{d_i}=V_{ui}$ is the CKM matrix. Nothing else is measured about these vectors, except that $\ip{e_i}{\nu_j}$ is the lepton mixing matrix. Write $K_1=g^2/M_X^2$, $K_2=g^2/M_{X'}^2$ and $r=K_1/K_2=(M_{X'}/M_X)^2$. The coefficients of the three kinds of operator are~\cite{fp,dfp,km}
@@ -48,9 +52,9 @@ The lattice~\cite{la} gives $w_1=0.040$, $w_2=0.109$ and $w_1'=0.044\GeV^2$, wit
 
 To see that nothing can be left out, suppose first that neither $\nub K$ channel is searched. Take $a\perp u,d_1$ and $e^c_3=u$, and all the rest vanish. If instead the channel with lepton $\alpha$ and quark $\beta$ is missing, take $a=d_3$. Choose $e^c$ so that the $2\times2$ block $\ip{e^c_i}{d_j}$ has a single non-zero entry, at $(\alpha,\beta)$, and do the same with $\ip{d^c_j}{e_i}$.\done
 
-Here and in Theorem~3, $p\to\ell^+\pi^0$ can be swapped for $p\to\ell^+\eta$ or $n\to\ell^+\pi^-$, which test the same two coefficients. The pion--antineutrino channels are never needed.
+Here and in Theorem~3, $p\to\ell^+\pi^0$ can be swapped for $p\to\ell^+\eta$ or $n\to\ell^+\pi^-$, which test the same two coefficients. The pion--antineutrino channels aren't needed to exclude exact zeros.
 
-\section{Two bosons: the proton can hide}
+\section{Two bosons: the proton's two-body decays can vanish}
 \thm{Theorem 2.} \emph{Let both bosons act. Every two-body decay of the proton to a pion, kaon or eta vanishes if, and only if, up to phases,
 \[
 a=\frac{V_{ub}\,d_2-V_{us}\,d_3}{\sqrt{|V_{us}|^2+|V_{ub}|^2}},\qquad d^c_1=a,\qquad e^c_3=u,\qquad e_3=a\ \text{ or }\ d^c_3=u,
@@ -83,7 +87,7 @@ The other columns are free, and so is the lepton mixing matrix. At $M_{X'}=M_X$,
 \[
 \begin{pmatrix}0&0.017&1.000\\0.092&0.996&0.017\\0.996&0.092&0.002\end{pmatrix}.
 \]
-\texttt{check.py} builds these for four mass ratios. Every proton amplitude comes out below $10^{-16}\,K_1\GeV^2$, which is rounding error. In words, the light antiquarks $\bar u$ and $\bar d$ both sit in the family of the tau, whose quarks are nearly all top and bottom.
+\texttt{check.py} builds these for four mass ratios. Every proton amplitude comes out below $10^{-16}\,K_1\GeV^2$, which is rounding error. In words, $\bar u$ and $\bar d$ both sit in the tau's family, whose quarks are nearly all top and bottom.
 
 \subsection{What the zero leans on}
 \emph{One channel is a cancellation, not a symmetry.} All the others vanish because their coefficients do. In $p\to\nub K^+$, two amplitudes that aren't zero cancel each other. Their relative weight $w_2/w_1$ is a fact about QCD. With the lattice errors added in quadrature,
@@ -94,11 +98,11 @@ Leading-order chiral perturbation theory gives $w_2/w_1=3.7$, and a mass ratio o
 
 \emph{Better hadronic physics moves the zero but can't remove it.} Isospin breaking, decuplet baryons, electromagnetism and higher chiral orders all change $w_1$ and $w_2$. The antineutrino has one helicity, so each operator still contributes one number, and both terms point along the same neutrino direction $\langle a|$. So there's one complex condition, and one free complex number $\ip{d^c_2}{d_1}$ to meet it. We checked this with 200 random complex choices of $w_1$ and $w_2$. The other channels vanish whatever their matrix elements are. Gauge running multiplies all the coefficients in~(\ref{c1}) by one factor, and likewise for~(\ref{c2}) and~(\ref{c3}), so it doesn't matter either.
 
-\emph{Flavour corrections are different.} The proton channels impose 28 real conditions. At the hidden point only 18 are independent to first order in the matrices \lab{(NUMERICAL)}. The zero exists because the tree amplitudes factorise. A loop that breaks that pattern will in general leave a small remainder that no small retuning removes.
+\emph{Loops on the quark doublets only move it too.} Suppose a loop acts on the quark doublets alone, as the leading top-quark loop does. It replaces $u$ by $Zu$ and each $d_i$ by $Zd_i$, with one matrix $Z$. The proof uses only that these vectors are independent, not that they're orthonormal. So the zero survives at a shifted place, as long as (\ref{win}), with the shifted vectors, still has a solution. We checked this with 200 random $Z$. Other corrections needn't keep the form of (\ref{c1})--(\ref{c3}). The proton channels impose 28 real conditions, but at the zero only 18 are independent to first order in the matrices \lab{(NUMERICAL)}. Because of that, a correction of no special form will in general leave a remainder that no small retuning removes.
 
 \emph{Majorana neutrinos are assumed.} With three light right-handed neutrinos there are extra decays~\cite{dfp}, and with the lattice numbers the exact zero is lost.\footnote{Their $\nub K^+$ amplitude, from eq.~(3d) of~\cite{dfp}, vanishes at our point only if $\ip{d^c_2}u=0$, which forces $|\ip{d^c_2}{d_1}|=0.23$, and if $|\ip{d^c_2}{d_1}|=(w_1/w_2)\,y=0.006$ as well.}
 
-\section{Two bosons: nucleons can't hide}
+\section{Two bosons: protons and neutrons together}
 \thm{Theorem 3.} \emph{With both bosons, at any finite masses and $V_{ub}\ne0$, these six channels can't all vanish:}
 \[
 p\to e^+\pi^0,\quad p\to\mu^+\pi^0,\quad p\to e^+K^0,\quad p\to\mu^+K^0,\quad p\to\nub K^+,\quad n\to\nub K^0.
@@ -109,7 +113,34 @@ p\to e^+\pi^0,\quad p\to\mu^+\pi^0,\quad p\to e^+K^0,\quad p\to\mu^+K^0,\quad p\
 
 \emph{Dropping one.} Without $n\to\nub K^0$, use Theorem~2. Without $p\to\nub K^+$, use the same matrices with $z=+(w_2/w_1')(1+r)\ip a{d_2}$, which works for $r\le23$. Without the charged channel $(\alpha,\beta)$, take $a=d^c_1=d_3$ and $d^c_2=d_2$, so that every $N$ vanishes. Choose $e^c$ as in Theorem~1. Then (\ref{c1}) asks for $e_1$ and $e_2$ to satisfy three orthogonality conditions. The one lepton with two conditions is fixed by them. The other is orthogonal to it and to one more vector, so it exists too.\done
 
-\emph{How close to zero?} Let $a=d_3+\varepsilon d_2$ and $d^c_1=d_3-r\varepsilon d_2$, up to normalisation, with $|\varepsilon|=y$, $d^c_2\perp d_1$, $e^c_3=u$ and $e_3=a$. Now the $X$ and $X'$ terms in $N_{21}$ cancel to leading order. Everything vanishes except $|N_{21}|=(1+r)y^2K_1$, which is $5.6\times10^{-4}K_1$ for equal masses. A numerical search over all matrices gets the combined amplitude down to $1.9\times10^{-5}K_1\GeV^2$. The figures are $3.3\times10^{-4}$ for $X$ alone and about $0.26$ for random matrices \lab{(NUMERICAL)}.
+\emph{Practical searches need more than six.} The theorem is about exact zeros. The pion--antineutrino channels aren't needed for those, but they matter in practice. For equal masses, the six amplitudes together can fall to $1.1\times10^{-6}K_1\GeV^2$ while $p\to\nub\pi^+$ is unsuppressed, at $0.16$. Once $p\to\nub\pi^+$ is included, the seven can fall only to $1.9\times10^{-5}$. The figures for the seven are $3.3\times10^{-4}$ with $X$ alone, and about $0.27$ for random matrices \lab{(NUMERICAL)}.
+
+\section{How long could a proton live?}
+At the exact zero of Theorem~2 the operators $N_{12}$ and $N_{21}$ survive, with sizes $0.09K_1$ and $0.03K_1$ for equal masses. They still cause $p\to\nub K\pi$, where their relative weight is different. In 2026 Fan, Liao and Ma~\cite{flm} pointed out exactly this kind of gap: for these operators there are ``flat directions'', ``allowing the three-body modes to be enhanced while suppressing the corresponding two-body modes''. Bas i Beneito et al.~\cite{bas} had noted flat directions among the strangeness-changing operators in 2023. Fan, Liao and Ma leave matching to particular unified models for later work. The zero of Theorem~2 is a case where gauge-boson exchange lands in the gap.
+
+\thm{Corollary.} \emph{The proton's total tree-level rate can't vanish either.} In the widths of~\cite{flm}, the rate for $p\to\nub K\pi$ is a positive-definite form in $N_{12}$ and $N_{21}$. So it vanishes only if both do, and the proof of Theorem~3 then applies. \lab{PROVED, given those widths.} In Theorem~3, $p\to\nub K\pi$ can stand in for $n\to\nub K^0$.\done
+
+So there is a ceiling. To find it we minimised the total rate over all the flavour matrices. We counted the five two-body decays in section~2, $p\to\ell^+\eta$, and every $\ell^+\pi\pi$, $\ell^+\pi\eta$, $\ell^+\pi K$, $\nub\pi\pi$, $\nub\pi\eta$ and $\nub\pi K$ mode, with the widths in appendices~B to~D of~\cite{flm}. These include the $\rho$ and $K^*$ mesons. We used two sets of two-body strengths, the chiral ones in~\cite{flm} and the lattice ones in~\cite{la}, and the ranges below run between them.
+\begin{center}\small
+\begin{tabular}{@{}lccccc@{}}\toprule
+ & $X$ alone & \multicolumn{4}{c}{Both bosons, $M_{X'}/M_X=$}\\
+Lifetime in years, at $M_X=10^{16}\GeV$ & & 1 & 2 & 3 & 4\\\midrule
+Longest found, in units of $10^{42}$ & 0.28--0.50 & 480--740 & 87--130 & 23--38 & 9--15\\
+The same $\times\,\alpha_{\rm GUT}^2$, in units of $10^{38}$ & 1.7--3.2 & 3000--4600 & 540--840 & 150--230 & 58--96\\
+At the exact two-body zero, in units of $10^{42}$ & --- & 0.007--0.013 & 0.02--0.03 & 0.02--0.04 & 0.04\\\bottomrule
+\end{tabular}
+\end{center}
+All scale as $M_X^4$. At $M_{X'}=4M_X$ only the lattice set has an exact zero. The rates use $\alpha_{\rm GUT}=1/40$ and a running factor of $2.7$. \lab{NUMERICAL.} Three things stand out.
+
+\emph{The exact zero isn't where the proton lives longest.} There, $p\to\nub K\pi$ makes it decay about 40 times \emph{faster} than the $X$-alone ceiling allows, for equal masses. The best point is near $a=d_3+\varepsilon d_2$, $d^c_1=d_3-r\varepsilon d_2$, $d^c_2\approx d_2$, with $\varepsilon$ about $0.007$ for $r=1$. The $X$ and $X'$ terms in $N_{21}$ then cancel to leading order, and every decay is small at once. About half of what's left is $p\to\nub K\pi$. The neutron decays 6 to 13 times faster than that, through $n\to\nub K^0$.
+
+\emph{Interference changes the scaling.} The least rate goes roughly as $|V_{ub}/V_{us}|^4$ when both bosons act, and as $|V_{ub}|^2$ for $X$ alone. Halving $V_{ub}$ in the search cuts them by 14.5 and 4.0.
+
+\emph{The published ceiling fails with both bosons, and isn't the true minimum for one.} At equal masses the proton can live about 1,500 to 1,700 times longer than with $X$ alone, and still about 30 times longer at $M_{X'}=4M_X$. That's close to the factor of about a thousand in figure~1 of~\cite{km}. By Theorem~2 the two-body decays it counts have no ceiling there, so the top of their bar must show how far the scan got. For $X$ alone a ceiling does exist, but the 2005 paper compared special cases. With that paper's own hadronic inputs we find a rate 1.7 times lower. Today's inputs matter more. Taking $|\alpha|=0.0126\GeV^3$~\cite{la} and our running factor in place of its $0.003$ and $1.43$ brings $6.0\times10^{39}$ down to about $1\times10^{38}$, and the lower minimum then gives the $1.7\times10^{38}$ in the table. In the units of the published $6.0\times10^{39}$, the equal-mass ceiling would be about $2\times10^{43}$.
+
+\emph{How far to trust this.} Two searches agree to about 4 per cent. One was least squares over 42 real parameters from 30 random starts. The other solved for the leptons exactly and searched only the quark vectors, from 20 starts. By construction it comes out slightly lower. The physics is less certain. The widths are leading-order chiral estimates. Their authors found shifts of up to 50 per cent in some kaon modes from one set of higher-order terms, and warn that this isn't a full error. Making every three-body width three times bigger or smaller moves the equal-mass ceiling to $2.5$ or $7.5\times10^{44}$ years, on the chiral set. We left out decays with an $\omega$, a photon or more than two mesons. They can only shorten the lifetime.
+
+\emph{Loops matter here.} At fixed matrices a top loop puts back light operators at very roughly $4\times10^{-4}$ of an unsuppressed one. At the best point the charged-lepton coefficients are about ten times smaller than that. The part on the quark doublets mostly just moves the point. What can spoil it is a correction that doesn't factorise, such as Yukawa loops at the unification scale. We haven't calculated those. So these are ceilings for tree-level exchange, not for a complete theory.
 
 \section{What it means for masses and searches}
 \begin{center}\small
@@ -117,28 +148,19 @@ p\to e^+\pi^0,\quad p\to\mu^+\pi^0,\quad p\to e^+K^0,\quad p\to\mu^+K^0,\quad p\
 Flavour assumption & $M_X$ must exceed & Set by\\\midrule
 No mixing beyond CKM, $M_{X'}=M_X$ & $5.2\times10^{15}\GeV$ & $p\to e^+\pi^0>2.4\times10^{34}$ yr\\
 Exact proton zero, $M_{X'}=M_X$ & $3.0\times10^{14}\GeV$ & $n\to\nub K^0>7.8\times10^{32}$ yr\\
-Worst case, $X$ alone & $5.3\times10^{13}\GeV$ & all ten limits together\\
+Worst case, $X$ alone & $5.2\times10^{13}\GeV$ & all ten limits together\\
 Worst case, $M_{X'}=M_X$ & $1.4\times10^{13}\GeV$ & all ten limits together\\\bottomrule
 \end{tabularx}
 \end{center}
-These use $\alpha_{\rm GUT}=1/40$, a running factor of 2.7 (our one-loop Standard Model value is 2.6 to 3.1), the matrix elements of~\cite{la} and the limits in~\cite{pdg}. Masses scale as the square root of $\alpha_{\rm GUT}$ times that factor. The last two rows are \lab{NUMERICAL}. They're the lowest masses our search found, so the true floors could be lower. A 2026 study~\cite{sa} also quotes $5\times10^{13}\GeV$ for SU(5). The second and fourth rows differ because the exact proton zero leaves the neutron exposed, while the worst case shares a little decay among every channel.
+These use $\alpha_{\rm GUT}=1/40$, a running factor of 2.7 (our one-loop Standard Model value is 2.6 to 3.1), the matrix elements of~\cite{la} and the two-body limits in~\cite{pdg}. The ten are $e^+$ and $\mu^+$ with $\pi^0$, $\pi^-$ and $K^0$, and $\nub$ with $\pi^+$, $\pi^0$, $K^+$ and $K^0$. We left out the eta channels, whose matrix element is small. The last two rows are \lab{NUMERICAL} and loops could shift them, as in section~6. A 2026 study~\cite{sa} also quotes $5\times10^{13}\GeV$ for SU(5).
 
-\textbf{What to look for.} At the hidden point the neutron decays as
+\textbf{What to look for.} At the exact zero the neutron decays as
 \[
 \tau(n\to\nub K^0)=1.0\times10^{39}\left(\frac{M_X}{10^{16}\GeV}\right)^4\text{ years},\qquad M_{X'}=M_X,
 \]
-and in the $e_3=a$ branch the antineutrino is purely $\nub_\tau$. The current limit is $7.8\times10^{32}$ years, from Super-Kamiokande in 2025~\cite{sk}. It cuts the reach in $M_X$ by a factor of 17 compared with $p\to e^+\pi^0$. A limit ten times better would reach $5\times10^{14}\GeV$. \textbf{That's still well below} the masses above $10^{15}\GeV$ that most unified models prefer, where the hidden lifetime is $10^{35}$ years or more. So a neutron search closes the list in principle. It doesn't make unification testable with certainty.
+and in the $e_3=a$ branch the antineutrino is purely $\nub_\tau$. The current limit is $7.8\times10^{32}$ years, from Super-Kamiokande in 2025~\cite{sk}. It cuts the reach in $M_X$ by a factor of 17 compared with $p\to e^+\pi^0$. A limit ten times better would reach $5\times10^{14}\GeV$. \textbf{That's still well below} the masses above $10^{15}\GeV$ that most unified models prefer, where the hidden lifetime is $10^{35}$ years or more. So a neutron search completes the list in principle. It doesn't make unification testable with certainty.
 
-The channel still gets less attention than its place in the list would suggest. Hyper-Kamiokande's design report~\cite{hk} tabulates its sensitivity to 11 decays that conserve $B-L$, and $n\to\nub K^0$ isn't among them. DUNE's says: ``Analysis of other modes of nucleon decay into kaons is underway''~\cite{du}. The 2026 PDG tables~\cite{pdg} still show $86\times10^{30}$ years for $n\to\nu K$. The 2025 result sits on the next line, doubled, as a limit on $n\to\nu K^0_S$.
-
-\subsection{What still decays}
-At the exact proton zero, every operator with a light charged lepton vanishes, and so does $N_{11}$. That removes $\ell^+\rho$, $\ell^+\omega$, $\ell^+K^*$, $\ell^+\pi\pi$ and $\ell^+\gamma$ at tree level as well. The strange antineutrino operators remain, with sizes $0.09K_1$ and $0.03K_1$ at equal masses. They feed channels where $w_2/w_1$ is different:
-\begin{itemize}
-\item \textbf{Vector kaons.} $p\to\nub K^{*+}$ has 2\% of the phase space of $\nub K^+$. We don't know its matrix elements.
-\item \textbf{Three bodies.} $p\to\nub K\pi$ comes out at about 1\% of a similar two-body rate, if we treat the interaction as a point. That's an estimate.
-\item \textbf{Loops.} A top-quark loop could regenerate light operators at about $4\times10^{-4}$ of an unsuppressed one. That's an estimate too, and it's as big as the near-zero in section~5. So below that level the tree-level numbers, including the $1.4\times10^{13}\GeV$, can't be trusted.
-\end{itemize}
-\textbf{So the proton isn't stable at the hidden point.} It only loses the decays that people mainly search for.
+The channel still gets less attention than its place in the list would suggest. Hyper-Kamiokande's design report~\cite{hk} tabulates its sensitivity to 11 decays that conserve $B-L$, and $n\to\nub K^0$ isn't among them. DUNE's says: ``Analysis of other modes of nucleon decay into kaons is underway''~\cite{du}. The 2026 PDG tables~\cite{pdg} still show $86\times10^{30}$ years for $n\to\nu K$, with the 2025 result, doubled, on the next line as $n\to\nu K^0_S$.
 
 \section{Can a real SO(10) model get there?}
 \emph{With only $\mathbf{10}$ and $\overline{\mathbf{126}}$ Higgs fields, no.} \lab{(PROVED.)} The mass matrices are symmetric, so $a=u$ up to a phase and $\ip a{d_1}=V_{ud}^*\ne0$. By step~1, $p\to\nub\pi^+$ can't vanish. Its strength is fixed: $|N_{11}|^2=(K_1^2+2K_1K_2)|V_{ud}|^2+K_2^2$. That symmetric models make firm predictions for antineutrino channels is \lab{KNOWN}~\cite{fp}.
@@ -149,24 +171,29 @@ At the exact proton zero, every operator with a light charged lepton vanishes, a
 
 \section{What was already known, and what we couldn't read}
 \begin{itemize}
-\item \textbf{The published ceiling stands for $X$ alone.} We dispute only the step to ``any GUT''. With both bosons it can fail for $M_{X'}\lesssim4.6M_X$. The two-body width can then be zero, so there's no ceiling of that kind.
-\item \textbf{Interference in SO(10) is Kole\v sov\'a and Malinsk\'y's}~\cite{km}. We add the exact zero, the condition for it, and the neutron.
-\item \textbf{Barr}~\cite{ba} says that once flipped SU(5) sits inside SO(10), ``it is no longer possible to rotate away all the dimension-6 proton-decay operators''. We agree. Two operators always survive here, and one of the proton decays they cause vanishes only by cancellation.
+\item \textbf{Interference in SO(10), and lifetimes far above the SU(5) ceiling, are Kole\v sov\'a and Malinsk\'y's}~\cite{km}. In a footnote they expect decays to heavier mesons not to change the picture. We add the exact two-body zero, its condition, the limit that three-body decays set, and the neutron.
+\item \textbf{The gap between two-body and three-body decays, and all the three-body widths, are Fan, Liao and Ma's}~\cite{flm}. We found no gauge-boson model or flavour matrices there.
+\item \textbf{Barr}~\cite{ba} says that once flipped SU(5) sits inside SO(10), ``it is no longer possible to rotate away all the dimension-6 proton-decay operators''. The example there has extra $\mathbf5+\overline{\mathbf5}$ fermions. We agree. Two operators always survive here, and one of the proton decays they cause vanishes only by cancellation.
 \item \textbf{We couldn't read Nandi, Stern and Sudarshan}~\cite{nss} in full, nor Alles~\cite{al}, Jarlskog~\cite{ja} or Mohapatra~\cite{mo}. We describe them only from their abstracts or from later papers that cite them. Our derivations were made without them. The abstract of~\cite{nss} says that ``an arbitrary number of families and an arbitrary gauge group will be considered'', so it may well treat both bosons. The later papers we opened cite it only for the SU(5) result. If any of these papers already contains one of our results, the credit belongs there.
 \end{itemize}
-For Theorems~2 and~3 we found no earlier example. On 30~December 2026 we went through the titles of every paper that INSPIRE and OpenAlex list as citing~\cite{nss} and~\cite{dfp}, and those INSPIRE lists for~\cite{km}, and opened the closest. We also searched abstracts on INSPIRE, and Zenodo and GitHub by keyword.
+For Theorems~2 and~3, and for the ceilings with both bosons, we found no earlier example. On 30~December 2026 we went through the titles of every paper that INSPIRE and OpenAlex list as citing~\cite{nss} and~\cite{dfp}, and those INSPIRE lists for~\cite{km}, and opened the closest. We also searched abstracts on INSPIRE, and Zenodo and GitHub by keyword. Our first search missed~\cite{flm} and~\cite{bas}, which the referee found, so it could have missed others.
 
 \section{What this leaves open}
 \begin{itemize}
-\item \textbf{How big is the loop floor?} A one-loop calculation at the hidden point would say how much light-quark decay the top quark puts back. That would replace the ceiling that fails here with one that holds.
-\item \textbf{What is $p\to\nub K^{*+}$ worth?} A lattice value for its matrix elements would show how well a proton-only search can cover the hidden point.
-\item \textbf{Can a flavour symmetry put both light antiquarks in the third family?} The hidden point needs that to about a per cent. A symmetry would turn fine tuning into a prediction. Without one, most physicists will reasonably shrug.
+\item \textbf{What do loops that don't factorise put back?} A one-loop calculation at the unification scale, near the best point of section~6, would turn a tree-level ceiling into one for a complete model.
+\item \textbf{How fast is $p\to\nub K\pi$?} It sets the longest lifetime near the zero, and we know it only from leading-order chiral theory. A lattice value, including the $K^*$, would firm that up.
+\item \textbf{Can a flavour symmetry put both light antiquarks in the third family?} The exact zero needs that to about a per cent. A symmetry would turn fine tuning into a prediction. Without one, most physicists will reasonably shrug.
 \item \textbf{Does a complete $\mathbf{10}+\overline{\mathbf{126}}+\mathbf{120}$ model survive there,} with its seesaw scale and coloured scalars included?
+\item \textbf{How well can a detector see $p\to\nub K\pi$?} At the exact zero it's the proton's main decay.
 \item \textbf{How far can Hyper-Kamiokande and DUNE push $n\to\nub K^0$?}
 \end{itemize}
 
 \section*{How this was made and checked}
-Several AI agents (Claude) had different jobs. One scouted the problem, found the exact zero and the channel lists, and ran a first search. A second was given only the question. It derived the amplitudes from SO(10), found the same zero and the same six channels, and proved that nucleons can't all hide. A third wrote this paper. It redid each proof, extended the search, and wrote \repo{papers/gravity/gravity-47/check.py}{\texttt{check.py}}, which recomputes every number here in about a minute. The first two reports quoted different mass limits because they answered different questions. With one set of inputs they agree. The third agent knew the answers, so its check isn't independent. The reports are \repo{explorations/go-for-gold/scouts/unification.md}{\texttt{unification.md}} and \repo{explorations/go-for-gold/proton/blind/BLIND.md}{\texttt{BLIND.md}}. No specialist has checked any of it. Andrew Ward directed the work and is responsible for it.
+Several AI agents (Claude) had different jobs. One found the exact zero and the channel lists. A second was given only the question, and derived the same zero and the same six channels from SO(10). A third wrote this paper and \repo{papers/gravity/gravity-47/check.py}{\texttt{check.py}}, which recomputes every number here in about a minute. It knew the answers, so its check isn't independent. A fourth refereed version~1, and rebuilt the operators and searches with its own code.
+
+\textbf{What the referee confirmed:} the operators and their signs, Theorems~1 to~3, the mass limits, the factor of four, the neutron limit and most of the quotations. \textbf{What it found wrong:} version~1 said the exact zero breaks the lifetime ceiling. It doesn't, because $p\to\nub K\pi$ was missing. It also corrected our claims about loops, about $X$ alone and about the six-channel list, and found~\cite{flm} and~\cite{bas}. It estimated a lifetime about 30 times the $X$-alone ceiling at one nearby point. Our search goes further.
+
+\textbf{What changed in this version, and nobody else has checked:} all of section~6, with its corollary, table and scaling, and the paragraph on loops in section~4. The referee's \repo{papers/gravity/gravity-47/reviews/referee-1.md}{report} and scripts are in the repository, with the first two agents' reports, \repo{explorations/go-for-gold/scouts/unification.md}{\texttt{unification.md}} and \repo{explorations/go-for-gold/proton/blind/BLIND.md}{\texttt{BLIND.md}}. No specialist has checked any of it. Andrew Ward directed the work and is responsible for it.
 
 \begin{thebibliography}{99}\footnotesize\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
 \bibitem{ja} C. Jarlskog, Phys. Lett. B 82, 401 (1979). Not opened. Cited as in~\cite{ba,dfr}.
@@ -179,6 +206,8 @@ Several AI agents (Claude) had different jobs. One scouted the problem, found th
 \bibitem{np} P. Nath and P. Fileviez P\'erez, ``Proton stability in grand unified theories, in strings and in branes'', Phys. Rept. 441, 191 (2007), \arx{hep-ph/0601023}, eq.~(188) and appendix~H.
 \bibitem{ba} S. M. Barr, ``Rotating away proton decay in flipped unification'', Phys. Rev. D 88, 057702 (2013), \arx{1307.5770}.
 \bibitem{km} H. Kole\v sov\'a and M. Malinsk\'y, ``Flavor structure of GUTs and uncertainties in proton lifetime estimates'', Phys. Rev. D 99, 035005 (2019), \arx{1612.09178}, section II.B and figure~1.
+\bibitem{flm} W.-Q. Fan, Y. Liao and X.-D. Ma, ``Investigation of nucleon decays into one lepton plus two mesons'' (2026), \arx{2605.17525} (v2, 1 December 2026), section~4.2 and appendices~B to~D.
+\bibitem{bas} A. Bas i Beneito, J. Gargalionis, J. Herrero-Garc\'ia, A. Santamaria and M. A. Schmidt, ``An EFT approach to baryon number violation: lower limits on the new physics scale and correlations between nucleon decay modes'', JHEP 07 (2024) 004, \arx{2312.13361}, section~3.2.
 \bibitem{la} J.-S. Yoo, Y. Aoki, P. Boyle, T. Izubuchi, A. Soni and S. Syritsyn, ``Proton decay matrix elements on the lattice at physical pion mass'', Phys. Rev. D 105, 074501 (2022), \arx{2111.01608}, eq.~(15) and table~VIII.
 \bibitem{oh} T. Ohlsson, ``Proton decay'', Nucl. Phys. B 993, 116268 (2023), \arx{2306.02401}, eq.~(10).
 \bibitem{sa} S. Saad, ``A tool-grounded AI agent for gauge coupling unification and proton decay'' (2026), \arx{2610.33593}.
