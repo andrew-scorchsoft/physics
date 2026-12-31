@@ -4659,6 +4659,14 @@ Every result that still stands is either above or here.
 | [R1012](RESULTS.md#r1012) | D372 restricted extension or calibration using published ingredients; no settled priority or complete physical coefficient. |
 | [R1013](RESULTS.md#r1013) | D372 restricted extension or calibration using published ingredients; no settled priority or complete physical coefficient. |
 | [R1014](RESULTS.md#r1014) | D372 restricted extension or calibration using published ingredients; no settled priority or complete physical coefficient. |
+| [R1015](RESULTS.md#r1015) | D373 restricted worldsheet or source calculation and calibration; primary BCC literature overlaps and no settled priority or complete physical correction. |
+| [R1016](RESULTS.md#r1016) | D373 restricted worldsheet or source calculation and calibration; primary BCC literature overlaps and no settled priority or complete physical correction. |
+| [R1017](RESULTS.md#r1017) | D373 restricted worldsheet or source calculation and calibration; primary BCC literature overlaps and no settled priority or complete physical correction. |
+| [R1018](RESULTS.md#r1018) | D373 restricted worldsheet or source calculation and calibration; primary BCC literature overlaps and no settled priority or complete physical correction. |
+| [R1019](RESULTS.md#r1019) | D373 restricted worldsheet or source calculation and calibration; primary BCC literature overlaps and no settled priority or complete physical correction. |
+| [R1020](RESULTS.md#r1020) | D373 restricted worldsheet or source calculation and calibration; primary BCC literature overlaps and no settled priority or complete physical correction. |
+| [R1021](RESULTS.md#r1021) | D373 restricted worldsheet or source calculation and calibration; primary BCC literature overlaps and no settled priority or complete physical correction. |
+| [R1022](RESULTS.md#r1022) | D373 restricted worldsheet or source calculation and calibration; primary BCC literature overlaps and no settled priority or complete physical correction. |
 | [R11](RESULTS.md#r11) | The maths has a very close precedent (Makarov and Poltoratski), Mohsenvand gets the same integral another way, and our review couldn't show the formula was unpublished. |
 | [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |

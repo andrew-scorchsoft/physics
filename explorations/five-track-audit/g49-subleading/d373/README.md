@@ -1,0 +1,29 @@
+# D373 — compact two-boundary-changing annulus: actual bosonic response and horizontal spin cancellation
+
+31 December 2026 · Andrew Ward asked for another native Dot swarm while D371's charge-two D⁶F⁴ calculation runs independently. Six OpenAI native agents, coordinator and fresh independent checks. **Partial.** We calculate genuine compact interior factors that D372 did not know. The complete physical charge-one relative √g_B D⁴F⁴ coefficient is still undetermined. No specialist verification.
+
+## Decision
+
+There is a concrete mechanism of cancellation in the ordinary horizontal NS two-BCC annulus: the excited-twist bosonic Green function is nonzero, its normalised partition amplitude is calculable, and the common pure-reference spin sum of the internal raised pair is exactly proportional to θ₁(z/2)²θ₁(Jz)². Its zero and first magnetic-angle derivative vanish at J=0, pointwise in the compact modulus. This is not a cancellation guessed from the separated vacuum annulus or an on-shell mass alone. The result concerns a specified horizontal matter/ghost chart, not the full off-shell BV chain. In particular a genuine projected marked vertical face with the inverse-picture half unattached is nonzero; the compensating terms must be included.
+
+## What the agents computed
+
+| Ingredient | Result |
+|---|---|
+| [TWIST](TWIST.md) | Actual noncompact real ND4 scalar kernel via support-restricted Dirichlet-to-Neumann quadratic form, both spectator types and cyclic arc assignments. The normalized excited-twist covariance differs from the line and uniform-cylinder values. Independent Fourier/Bessel audit agrees with the smooth kernel; collapsed arc and nontrivial conformal infinite-strip benchmark pass. |
+| [DET-RATIO](DET-RATIO.md) | Actual four-real-scalar relative BCC partition factor from a trace-class Fredholm determinant, relative to a common line reference. Positive and finite on strict compact arcs, numerical values and collapsed-arc / exact infinite-strip checks; absolute full annulus normalization not fixed. |
+| [SEPARATION](SEPARATION.md) | Exact six-DD displacement harmonic action and normal-ordered theta-product formula, orientation difference and correct physical long mixed-strip length. Entire dependence on h on a compact cell in the same chart. Coordinate choice and raised/marked derivative insertions still matter. |
+| [SPIN](SPIN.md), [FLUX-INTERIOR](FLUX-INTERIOR.md) | Independently derived pointwise horizontal excited-pair spin cancellation at J=0 and exact quadratic-angle zero in common pure-reference flat chart, cross-plane H-charge selection; ordinary normal-displacement spin branch separately tested. Piecewise boundary gluing gives exact evenness and a finite-mode resolvent bound for the bosonic magnetic variation; cutoff determinant coefficients at J² not renormalized. |
+| [SPECTRAL](SPECTRAL.md) | Genuine nonzero positive **matter subtrace** of massive NS Fock state disk transitions on a two-sewn face, with hypergeometric/elliptic weighted generating function and exact positive-stub integral. This is not the complete signed GSO/BV sum; its regular unmarked body is radial. |
+| [HARD-MATCH](HARD-MATCH.md) | The Coudarchet–Partouche compactification/orbifold has a nonzero external kinetic spin coefficient despite the vanishing internal mass sum. Its physical mass cancellation cannot fix the flat off-shell displaced PCO term: SWY's BRST defect is proportional to h. Do not identify independent spin labels in that compact model with the flat common pure-reference spin sum. |
+| [MARKED](MARKED.md) | Actual one-ghost χ–λ marked NS/R ordinary ground projection in a different finite patch, keeping inverse-picture Y unattached. Both dual placements and chiral images, exact η–ξ derivative primitive and a nonzero finite vertical-box fixture. These are not the section-independent physical sum, and cannot be discarded just by using the simpler attached-Y chart. |
+
+## What this means for the half-order
+
+On fixed regular compact cells, the bosonic DD factor is entire in h with uniform bounds and the zero-flux relative ND determinant/Green are finite. The horizontal internal spin factor has a quadratic zero, so the zero-flux one-pair body and its first active mark in that block do not provide a new half-order curvature. Any regular extra h or J multiplying the overall g w̄w raises the grade. The earlier D372 ground pole/cap calculations and matched leading relative ordinary scalar/photon block give complementary controls at specified degeneration faces. These facts narrow the open physical task to matching the completed quantum source, ghost/vertical and remaining compact boundary/contact terms. A positive unsigned massive subtrace or a nonzero finite projected vertical box does not refute the horizontal spin cancellation; they are different projections. Nor does that cancellation prove the full amplitude vanishes.
+
+**Next test:** close the actual marked BV chain using these compact scalar kernels, physical CP/orientation phases, complete conjugate and exceptional NS/R projectors, all PCO walls and the D372 common subtraction. Derive the invariant even χλ and four-photon source combination, including the effective neutral slope and physical source transport, not a raw vertical box. No further repetition of the zero-source vacuum character or assuming compact supersymmetric on-shell mass equals the off-shell density.
+
+Related searches identified D310, D368 and D372. Primary sources: SWY 2602.21281v1, Coudarchet–Partouche 2011.13725, Abel–Goodsell hep-th/0512072 and Abel–Schofield hep-th/0412206. Each note identifies the relevant equations and scopes. D371 is a separate running claim and no edits were made to its branch.
+
+Run all `check*.py` scripts in this folder with `python -B`. The tests check actual restricted kernels, normalizations, identities and projected contacts, not the complete physical string coefficient.

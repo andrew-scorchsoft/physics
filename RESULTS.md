@@ -29,7 +29,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0401-0600](RESULTS-0401-0600.md) (198 records)
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
-- [R1001-1200](RESULTS-1001-1200.md) (14 records)
+- [R1001-1200](RESULTS-1001-1200.md) (22 records)
 
 ## Index
 
@@ -988,6 +988,14 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1012"></a> [R1012](RESULTS-1001-1200.md#r1012) | In the actual leading radial measure, mixed-log density multipliers R L and H L have calibrated two-row curvatures −1/6 and +1/6; the matched scalar… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d372/MIXED-LOG.md) |
 | <a id="r1013"></a> [R1013](RESULTS-1001-1200.md#r1013) | The finite Q homotopy can include a simple mixed logarithm log(h/(g r)) times polynomial coefficients without changing the subtracted source-dependent… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d372/MIXED-LOG.md) |
 | <a id="r1014"></a> [R1014](RESULTS-1001-1200.md#r1014) | The actual retained SWY mixed Hessian would generate a mixed-ratio logarithm if improperly Gaussian-eliminated; fixed-stub projected mixed and ordinary… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d372/NONUNIFORM.md) |
+| <a id="r1015"></a> [R1015](RESULTS-1001-1200.md#r1015) | The actual noncompact zero-flux ND scalar excited two-BCC annulus factor at fixed compact moduli is the endpoint covariance of the inverse… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d373/TWIST.md) |
+| <a id="r1016"></a> [R1016](RESULTS-1001-1200.md#r1016) | At fixed strict zero-flux arc the four-real-scalar relative two-BCC partition factor is the inverse-square trace-class Fredholm determinant of the… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d373/DET-RATIO.md) |
+| <a id="r1017"></a> [R1017](RESULTS-1001-1200.md#r1017) | The physical six transverse DD displacement factor in a fixed angular two-BCC cylinder chart is exp(−h A), with A an explicit theta-prime ratio and… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d373/SEPARATION.md) |
+| <a id="r1018"></a> [R1018](RESULTS-1001-1200.md#r1018) | In the flat spectator-matched horizontal two-X0 two-BCC NS section the internal excited-pair spin numerator is exactly 2θ₁(z/2)²θ₁(Jz)², vanishing… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d373/SPIN.md) |
+| <a id="r1019"></a> [R1019](RESULTS-1001-1200.md#r1019) | The actual piecewise boundary gluing yields an even bosonic magnetic determinant and fixed-mode resolvent bound |b|<1, with a nontrivial interior angle… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d373/FLUX-INTERIOR.md) |
+| <a id="r1020"></a> [R1020](RESULTS-1001-1200.md#r1020) | A specified massive NS Fock matter subtrace of actual three-string mixed-state transitions has generating function q f′(q)f(q), f=2K(q)/π, and an exact… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d373/SPECTRAL.md) |
+| <a id="r1021"></a> [R1021](RESULTS-1001-1200.md#r1021) | The compact Coudarchet–Partouche supersymmetric mass spin cancellation coexists with a nonzero kinetic coefficient; its external branch is not the flat… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d373/HARD-MATCH.md) |
+| <a id="r1022"></a> [R1022](RESULTS-1001-1200.md#r1022) | An explicit compact vertical ghost-only face of the actual ordinary NS/R χλ marked ground projection has nonzero finite primitive with the… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d373/MARKED.md) |
 
 ## Details
 

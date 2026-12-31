@@ -5859,3 +5859,35 @@ why = "D372 restricted extension or calibration using published ingredients; no 
 [[skip]]
 result = "R1014"
 why = "D372 restricted extension or calibration using published ingredients; no settled priority or complete physical coefficient."
+
+[[skip]]
+result = "R1015"
+why = "D373 restricted worldsheet or source calculation and calibration; primary BCC literature overlaps and no settled priority or complete physical correction."
+
+[[skip]]
+result = "R1016"
+why = "D373 restricted worldsheet or source calculation and calibration; primary BCC literature overlaps and no settled priority or complete physical correction."
+
+[[skip]]
+result = "R1017"
+why = "D373 restricted worldsheet or source calculation and calibration; primary BCC literature overlaps and no settled priority or complete physical correction."
+
+[[skip]]
+result = "R1018"
+why = "D373 restricted worldsheet or source calculation and calibration; primary BCC literature overlaps and no settled priority or complete physical correction."
+
+[[skip]]
+result = "R1019"
+why = "D373 restricted worldsheet or source calculation and calibration; primary BCC literature overlaps and no settled priority or complete physical correction."
+
+[[skip]]
+result = "R1020"
+why = "D373 restricted worldsheet or source calculation and calibration; primary BCC literature overlaps and no settled priority or complete physical correction."
+
+[[skip]]
+result = "R1021"
+why = "D373 restricted worldsheet or source calculation and calibration; primary BCC literature overlaps and no settled priority or complete physical correction."
+
+[[skip]]
+result = "R1022"
+why = "D373 restricted worldsheet or source calculation and calibration; primary BCC literature overlaps and no settled priority or complete physical correction."

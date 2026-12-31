@@ -5492,7 +5492,7 @@ verdict = "partial"
 [[direction]]
 id = "D373"
 title = "Can the compact two-boundary-changing D(-1)–D3 annulus and its marked completion determine the remaining half-order density?"
-status = "active"
+status = "done"
 question = "Evaluate the finite two-BCC annulus with the stretched pair retained, using actual ND4 fluxed BCFT, spin structures, excited twists and canonical ghost/PCO sewing, and test the matched radial and hard-source projection."
 why = "D372 excluded specific long/cap logarithms and identified the compact finite kernel that could decide whether remaining even quantum density modifies the physical charge-one D4F4 coefficient."
 first = "Read the Coudarchet–Partouche two-BCC primary construction and related monodromy kernels; adapt actual noncompact ND4 data, check zero and small active flux, calculate projected finite interior or exact cancellation and the missing quantum source companion with independent tests."
@@ -5502,3 +5502,6 @@ spark = "Andrew asked for another Dot swarm while D371 proceeds; D372 discovers 
 closest = "D372 PRIOR-DENSITY, WORLDSHEET, EVEN-BV; D310 annulus; D368 six-twist; Coudarchet–Partouche 2011.13725, Abel–Goodsell hep-th/0512072."
 searched = "31 December 2026: related annulus and twist searches; primary two-BCC papers identified in D372, live D371 distinct."
 notes = "explorations/five-track-audit/g49-subleading/d373/README.md"
+
+outcome = "Actual noncompact zero-flux compact ND excited-pair Green and trace-class relative determinant, exact DD displacement, pointwise horizontal internal spin zero and quadratic-angle cancellation, and genuine nonzero massive matter/marked vertical subprojections with distinct scopes. The full covariant source and BV chain remain open; no complete physical coefficient."
+verdict = "partial"
