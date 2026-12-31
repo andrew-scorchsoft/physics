@@ -5605,3 +5605,17 @@ spark = "Andrew drew attention to D376. D375 finds no exceptional polynomial out
 closest = "D375 FLAG and SOURCE-TEST, D365 SOFT-CUTS, D376 WARD and LSWY 1503.02077."
 searched = "31 December 2026. Repository, arXiv Ward, broken supersymmetry, DBI and instanton primary searches in D375 SOURCES. D377 treats the ordinary sector. D378 targets the lower four-point source."
 notes = "explorations/five-track-audit/g49-subleading/d375/SOURCE-TEST.md"
+
+[[direction]]
+id = "D381"
+title = "Does a common physical cycle give both the unmarked and marked D3 instanton integrals?"
+status = "active"
+question = "What does the physical relative OSFT contour and its removal prescription do to the two leading four-photon moments at fixed positive charge?"
+why = "The authors of arXiv:2602.21281 could use a direct discriminator between a physical coefficient and an equivariant matrix integral."
+first = "Compare the actual sourced prescription to the reduced measure, testing charge two, odd regulators, cluster limits and source transport together."
+kill = "A different finite term on a physically prescribed contour, or an unbounded surviving face of the proposed identification. A formal second cycle or a fixed-level residue is insufficient."
+from = ["R749", "R752", "R1024", "R1026"]
+spark = "Andrew Ward asked for an independent all-charge test of the leading and marked coefficients, outside the enhanced charge-one current and ordinary two-loop projects."
+closest = "SWY 2602.21281v1 §§2–4, G49, D307–308, D371 CENTRE and D375 MATCH."
+searched = "31 December 2026. Internal related searches on ADHM, relative cycles, marked moments, Hilbert schemes, D0/D4 and wrapped M5. D307 branch matches main on the contour audit. D379 and D380 active and excluded."
+notes = "explorations/five-track-audit/g49-subleading/d381/README.md"
