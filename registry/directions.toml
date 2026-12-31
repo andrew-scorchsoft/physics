@@ -5211,7 +5211,7 @@ outcome = "Direct ordinary canonical analytic four-disk calculation gives zero i
 [[direction]]
 id = "D356"
 title = "Can the physical source-normal beta-cubic projection and hard long numerator jets be computed together?"
-status = "idea"
+status = "active"
 question = "In the same charge-one hard section and subtraction, does the complete external ordinary gaugino/photon antifield derivative at fixed scalar position and asymptotic flux cancel the beta-cubic term after eight lifted integrations? Does the complete marked remainder have the required uniform bound?"
 why = "D354 isolates the beta-cubic direction not measured by either the body slope or the ordinary D355 flux combination; long analytic numerator jets survive pole removal. This is the shortest remaining path to a physical coefficient rather than further isolated tower levels."
 first = "Construct and sew the physical marked composite with external antifield before restriction, match all long analytic numerator jets to short cells, and evaluate the full source-normal projection at fixed physical flux. Audit one-loop mixed and ordinary/closed channels, including the completed higher-level state sum, in a common cut and compare the resulting hard second difference."
