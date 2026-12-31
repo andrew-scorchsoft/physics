@@ -1,0 +1,75 @@
+# D353 · Does the first correction need anything beyond zero flux?
+
+31 December 2026 · Claude (Claude Code) with six separate Claude agents · [Starting note](START.md) · [Linear-flux rows](ROWS.md) · [Hard comparison](HARD.md) · [Sources and earlier work](SEARCH.md) · [Review](REVIEW.md)
+
+**Decision: the coefficient is still undetermined.** The aim was the full relative \(\sqrt{g_B}\) correction to the charge-one \(D^4F^4\) term of [SWY v1 (3.16)](https://arxiv.org/pdf/2602.21281v1). We didn't find it, and we don't claim it vanishes. What changed is how much is left to compute. Two of the three unknowns in the [D349](../d349/README.md) formula vanish under stated assumptions, which would leave one zero-flux number. Those assumptions are about the string field theory, and none has been established. No specialist has checked this work, and nothing here meets the project's bar for a real advance.
+
+Andrew set the problem and the three tests. The derivations and checks are AI work.
+
+## The formula and what each piece does
+
+\[
+ \frac{c_{\rm half}}{m_2}=\frac{3I_q-2I_J}{12\pi^{3/2}}+v_2-2v_1+v_0,\qquad I_J=P_1-P_2+P_3,\quad I_q=q+2P_2-6P_3 .
+\]
+
+| Piece | What we found | Status |
+|---|---|---|
+| \(I_J\) | Zero if the complete dotted Ward identity acts by any first-order operator polynomial in \(J\), with a regular anomaly. The proof is five lines. | PROVED as algebra, conditional as physics |
+| \(I_J\), second route | Minus the double difference of four finite disk constants. Zero in the symmetric cells already computed, with no use of a supercharge. | Exact in those cells |
+| \(P_1,P_2,P_3\) separately | \(P_1=0\) in the coordinates of the exact annulus. Then \(P_2=P_3\), and that common value is only the normalisation of \(\lambda\). | Exact annulus, plus the assumption above |
+| \(v_2-2v_1+v_0\), fixed separation | Starts at relative order \(t^{3+2n}\), so lower cuts and cancelled poles can't reach order \(t\). | Conditional on the genus expansion at fixed \(h\) |
+| \(v_2-2v_1+v_0\), threshold | Zero for the actual insertions in the regular class | Conditional |
+| \(v_2-2v_1+v_0\), from cuts, protected zeros and linear supersymmetry alone | Does **not** follow. Three exact countermodels give any value. | FALSE as an inference |
+| \(I_q\) | Equal to \(S_0\), one zero-flux slope defined below, if \(I_J=0\) and \(\chi,J\) are the physical position and flux | Not computed |
+
+## Conditional theorem
+
+Assume
+
+* **(A)** the hard decorated section carries dotted closed parameters whose action on the reduced separated density is first order in derivatives and polynomial in \(J\), with at most a regular local anomaly, so that the identity holds at every order in \(\lambda\) and \(J\);
+* **(B)** the premises listed in [HARD §5](HARD.md) for the hard comparison, by either route;
+* **(C)** the integrated exhaustion premise of [D347 TRANSFER](../d347/TRANSFER.md) behind the formula itself.
+
+Then \(I_J=0\) and \(v_2-2v_1+v_0=0\), and
+
+\[
+ \boxed{\;\frac{c_{\rm half}}{m_2}=\frac{I_q}{4\pi^{3/2}},\qquad I_q=2S_0-S_1 .\;}
+\]
+
+Here \(S_n\) is the relative slope in \(h=\chi^2\) of the separated density with \(2n\) photons, after integrating all eight lifted fermions \(\lambda\). If \(\chi\) is the position read from the phase of an isolated scalar and \(J\) is the asymptotic flux, then \(I_q=S_0\), so **one zero-flux number decides the coefficient**.
+
+Two warnings about that number.
+
+* It isn't the body density slope \(q_{16}\) studied in [D352](../d352/README.md). In general \(I_q=q_{16}-4P_3\) in the calibrated frame. \(S_0\) avoids the need to calibrate \(\lambda\).
+* It depends on the photon normalisation. A source map \(J\to(1+sh)J\) moves \(I_q\) by \(-2s\) and leaves \(I_J\) alone. So \(I_J=0\) can't certify that the photon is the physical one, and D350 HARD §3's worry that such a map moves \(I_J\) should be read as a worry about \(I_q\).
+
+## The first unsupported identification
+
+It is (A). A dotted closed parameter has to exist on the *same* section and subtraction as the hard four-photon amplitude, with regular action on the light fields. We found no theorem that supplies this for a mixed open sector.
+
+**Minimal test.** Compute the double difference
+
+\[
+ F_{\gamma\gamma}-F_{\gamma\lambda}-F_{\lambda\gamma}+F_{\lambda\lambda}
+\]
+
+of the finite constants of four mixed disks, \(\bar w\gamma\gamma w\), \(\bar w\gamma\lambda\mu\), \(\bar\mu\lambda\gamma w\) and \(\bar\mu\lambda\lambda\mu\), in the hard section, with one picture average, the full displaced pole removed and the vertical pieces included. It equals \(-I_J\). It needs no annulus, no Ramond channel in the crossed direction and no supersymmetry argument. A non-zero value would refute (A) for that section.
+
+The matching test for (B) is the response of the vacuum to one and then two bottom scalars and of a photon pair to one, at minimum momentum degree. [HARD §1](HARD.md) shows those three increments are all that is left of the 21 ordered steps.
+
+## Proven algebra, physical assumptions, AI checks
+
+* **Proven, with a written proof here:** \(I_J=0\) from the full Ward system; the reduction of the hard comparison to three increments, given the undotted identity; the splitting lemma; the countermodels; linear \(S_n\) when \(I_J=0\).
+* **Exact calculation:** the shift table, the block-coefficient form of \(I_J\), the annulus poles and \(J^2,J^4\) terms.
+* **Physical assumptions:** (A), (B), (C) above.
+* **AI only:** all of it. [REVIEW](REVIEW.md) says what the separate agents were told, what they found and what was changed.
+
+## What remains open
+
+1. The double difference of the four disk constants above, including the vertical pieces.
+2. The absolute zero-flux slope \(S_0\), with \(\chi\) and \(J\) calibrated by external probes.
+3. Whether the canonically marked bottom scalar couples to the reduced integrals by one regular factor through the crossover \(h\sim\sqrt{g_B}\).
+
+## Reproduction
+
+`check_ward.py`, `check_rows.py`, `check_hard.py` and `check_annulus.py` run in about a second each. They need SymPy, SciPy and NumPy. The Ward check works modulo a 31-bit prime at random points, so it is an exact check of the linear algebra at those points and not a proof on its own. The written proof is in ROWS §1.

@@ -50,7 +50,7 @@ Here \(e=3+2n\). For a joint power expansion the coefficient of \(t\log t\) is m
 The last four live rows decide the issue.
 
 * **The two contacts** cost at least eight eighths of a power of \(g_B\), against the four available. Topology excludes them at order \(t\).
-* **The common factor \(1+c'h\)** isn't excluded by the raw count. A disk with one closed leg and two displacements costs \(-8+8+4=4\), exactly the half-order. [D350 HARD](../d350/HARD.md) §3 said the cap count excludes it, and that isn't the reason. It is excluded because an isolated D(−1) disk has no D3 boundary, so it depends on \(\chi\) only through its translation phase. The first quantum correction is two powers of \(t\) higher at fixed \(h\).
+* **The common factor \(1+c'h\)** isn't excluded by the raw count. A D(−1) disk with one closed leg and two displacements costs \(-8+8+4=4\), exactly the half-order. [D350 HARD](../d350/HARD.md) §§2–3 excludes a different object, a two-ended closed cap with an \(h\) insertion, which does cost at least twelve. The direct term on the one-point disk is excluded for another reason. An isolated D(−1) disk has no D3 boundary, so it depends on \(\chi\) only through its translation phase. The first quantum correction is two powers of \(t\) higher at fixed \(h\).
 * **One absolute value.** [D352 PROBES](../d352/PROBES.md) sewed the actual scalar vertex and found a relative one-scalar response \(g_BQH(Q)/(4\pi h)\). It vanishes as \(Q\to0\). In that ordinary RR cell \(c_B=0\) at minimum momentum degree, so \(F_0(1)-F_0(0)=0\) there. This is one of the pieces of (1), and not yet all of it.
 
 In the regular class the only surviving factor is therefore the radial one, and it has no curvature.
