@@ -5593,3 +5593,23 @@ searched = "31 December 2026. Separate initial and final searches for rational m
 paper = "maybe"
 paper_note = "Consider a technical note only after independent quantum matching and review. No physical IIB half-order claim."
 notes = "explorations/five-track-audit/g49-subleading/d360/README.md"
+
+[[skip]]
+result = "R939"
+why = "Restricted derivation or exact mathematical diagnostic based on published ingredients; priority not established and no physical IIB amplitude claimed."
+
+[[skip]]
+result = "R940"
+why = "Restricted derivation or exact mathematical diagnostic based on published ingredients; priority not established and no physical IIB amplitude claimed."
+
+[[skip]]
+result = "R941"
+why = "Restricted derivation or exact mathematical diagnostic based on published ingredients; priority not established and no physical IIB amplitude claimed."
+
+[[skip]]
+result = "R942"
+why = "Restricted derivation or exact mathematical diagnostic based on published ingredients; priority not established and no physical IIB amplitude claimed."
+
+[[skip]]
+result = "R943"
+why = "Restricted derivation or exact mathematical diagnostic based on published ingredients; priority not established and no physical IIB amplitude claimed."

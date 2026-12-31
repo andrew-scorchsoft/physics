@@ -70,7 +70,7 @@ def page_results():
     o.append("\n## Details\n")
     for r in results:
         o += [anchor(r["id"]), f'### {r["id"]} · {RES[r["status"]]}\n', f'**{r["claim"]}**\n', f'- **Why:** {r["why"]}']
-        if "checked" in r: o.append(f'- **How it was checked:** {CHK.get(r["checked"], ("Unknown label", "it needs fixing"))[0]}, meaning {CHK.get(r["checked"], ("Unknown label", "it needs fixing"))[1]}')
+        if "checked" in r: o.append(f'- **How it was checked:** {CHK.get(r["checked"], ("Unknown label", "it needs fixing"))[0]} (see check legend above)')
         if "weak" in r: o.append(f'- **Weak point:** {r["weak"]}')
         used = [c["id"] for c in claims if r["id"] in c.get("evidence", [])] + [d["id"] for d in dirs if r["id"] in d.get("from", [])]
         if used: o.append(f"- **Used in:** {refs(used)}")
