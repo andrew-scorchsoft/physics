@@ -282,7 +282,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D315 · Can one symmetry-adapted projected soft cell close the charge-one physical D3 matching?](#d315) | Idea | Does a common open–closed BV prescription give the same finite chiral soft insertion, projected Hessian and true Goldstino density after all ξ, Ramond, PCO, and retained pole partners are included? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
-| Not yet | [D330 · Can a defect-retaining, level-uniform BV normal form fix the leading D3 integration class?](#d330) | Idea | For the full physical D(-1)/D3 integration prescription, can one retain the rank-defect modes and control the effective odd row weights and normalised heavy superdeterminant uniformly at every separation and field level, then certify the rapid-decay class and multiplicity? |
+| Not yet | [D330 · Can a defect-retaining, level-uniform BV normal form fix the leading D3 integration class?](#d330) | Done | For the full physical D(-1)/D3 integration prescription, can one retain the rank-defect modes and control the effective odd row weights and normalised heavy superdeterminant uniformly at every separation and field level, then certify the rapid-decay class and multiplicity? |
+| Not yet | [D331 · Can the stabilized rectangular tachyon core be treated with its full supersymmetric boundary evolution?](#d331) | Idea | Can the exact rectangular-to-square finite-profile homotopy be implemented with all light Chan–Paton channels and derivative/fermion insertions in the worldsheet and matched quantum BV measure, producing a uniform physical leading contour argument? |
 | Not yet | [D34 · Keep the gravity law fixed as precision improves](#d34) | Done | Can one fixed analytic action realise the noisy shear lower bounds at arbitrarily many error scales with the same measured mass, charge and chemical potential? |
 | Not yet | [D35 · Can scalar stability alone force finitely many areas?](#d35) | Done | In a fixed analytic theory with the boundary conditions of G14, does nonnegativity of the homogeneous scalar form suffice for finite area sets at fixed mass, charge and chemical potential without the pointwise radial inequality? |
 | Not yet | [D36 · Test the charged sequence at nonzero momentum](#d36) | Done | Can a fixed analytic theory still have infinitely many areas at the same three inputs if the states are required to have no growing modes at any spatial momentum? |
@@ -4250,17 +4251,33 @@ How accurately can a finite set of strain ramps recover the area with a fixed to
 <a id="d330"></a>
 ### D330 · Can a defect-retaining, level-uniform BV normal form fix the leading D3 integration class?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 For the full physical D(-1)/D3 integration prescription, can one retain the rank-defect modes and control the effective odd row weights and normalised heavy superdeterminant uniformly at every separation and field level, then certify the rapid-decay class and multiplicity?
 
 - **Why it matters:** This is the remaining global input needed to identify the earlier real-cycle result with the complete nonperturbative leading coefficient; D308 excludes several otherwise tempting shortcuts.
 - **First step:** Specify a regulated patched tachyon/BV slice that keeps the defect modes, prove its common weighted B1 envelope and level-uniform determinant bounds, and derive or disprove the global relative-homology prescription. Separate this leading all-charge question from the D315 subleading charge-one matching.
 - **What would kill it:** An independently derived additional leading period or a full explicit pushforward with tightness and degree one; compact local matching is not enough.
+- **How it ended:** Exact signed RR half-core and exterior split, coalesced Bloch-dependent radial formula, positive heat weights and nonuniform collision, smooth retained spectral block, stable-homotopy endpoint layer and conditional determinant control. Actual NS ordered disk and full BV integration class remain open.
 - **Grows from:** [R820](RESULTS.md#r820), [R821](RESULTS.md#r821), [R822](RESULTS.md#r822), [R823](RESULTS.md#r823), [R824](RESULTS.md#r824), [R826](RESULTS.md#r826)
 - **What we saw:** D308 finds rank-changing core layers in the finite AMO chart and exact finite-model failures of real/compact/positive-gap reasoning.
 - **Closest published work:** SWY 2602.21281v1; Sen 2104.11109; AMO hep-th/0604104; Maccaferri et al. 2403.10471; Sen–Zwiebach 2405.19421v2; Alexandrov–Kaushik 2509.03293v2 (different theory). Searched: 31 December 2026: D308 primary-source study of finite tachyon charts, open–closed BV transfer and contour multipliers; no full physical D3 global pushforward located.
-- **Working notes:** [explorations/five-track-audit/g49-physical-action/d308/README.md](explorations/five-track-audit/g49-physical-action/d308/README.md)
+- **Working notes:** [explorations/five-track-audit/g49-physical-action/d330/README.md](explorations/five-track-audit/g49-physical-action/d330/README.md)
+
+<a id="d331"></a>
+### D331 · Can the stabilized rectangular tachyon core be treated with its full supersymmetric boundary evolution?
+
+**Not scored yet · Idea**
+
+Can the exact rectangular-to-square finite-profile homotopy be implemented with all light Chan–Paton channels and derivative/fermion insertions in the worldsheet and matched quantum BV measure, producing a uniform physical leading contour argument?
+
+- **Why it matters:** D330 fixes the conserved RR charge redistribution but proves nonuniformity of positive weights and the need to retain the extra endpoint mode; an actual NS/BV calculation would bridge that remaining gap.
+- **First step:** Compute the complete ordered boundary operator for the explicit stabilized local family in STRING-DISK.md, retaining both channels when u cosθ is bounded; compare to the exact protected RR check and derive the matched normalised determinant, without identifying the heat trace with physical tension.
+- **What would kill it:** A rigorously matched physical transfer with level and separation control or an explicit physical obstruction; scalarizing the matrix or using RR total charge alone fails.
+- **Grows from:** [R827](RESULTS.md#r827), [R828](RESULTS.md#r828), [R829](RESULTS.md#r829), [R831](RESULTS.md#r831), [R832](RESULTS.md#r832), [R833](RESULTS.md#r833), [R834](RESULTS.md#r834)
+- **What we saw:** The exact finite superconnection half-core/outer split and continuous coalescence redistribution coexist with a nonuniform positive heat endpoint layer.
+- **Closest published work:** AMO hep-th/0604104; Hashimoto–Terashima hep-th/0511297; Jones–Leblond–Tye hep-th/0307086 §§3.2,3.5,5; Takayanagi–Terashima–Uesugi hep-th/0012210. Searched: 31 December 2026: D330 primary studies of unequal-rank RR superconnection, rectangular BSFT boundary mixing, and level-uniform BV determinant criteria. No full physical ordered core transfer located.
+- **Working notes:** [explorations/five-track-audit/g49-physical-action/d330/README.md](explorations/five-track-audit/g49-physical-action/d330/README.md)
 
 <a id="d34"></a>
 ### D34 · Keep the gravity law fixed as precision improves

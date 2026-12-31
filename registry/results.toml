@@ -7039,3 +7039,75 @@ checked = "software"
 claim = "Even uniformly positive heavy Gaussian Hessians do not alone permit interchanging the level limit and weak-coupling limit: a field-dependent determinant gives different finite scaled limits when the number of heavy modes grows like g^(-1/2)."
 why = "Exact determinant formula and fixed versus joint limit, independently executed numerical quadrature."
 weak = "Finite-level counterexample only; supersymmetric matter and ghost determinant cancellations in physical OSFT may avoid it."
+
+[[result]]
+id = "R827"
+exploration = "explorations/five-track-audit/g49-physical-action/d330/RR-TRANSFER.md"
+status = "proved"
+checked = "blind"
+claim = "For the specified one-D3 finite RR superconnection representative, a simple rank defect contributes minus half its signed degree to the weak core, and the surviving line curvature supplies the other half. The full integrated charge k is fixed."
+why = "Independent graded Duhamel/exterior calculations with ABS calibration, local spectral splitting and dominated transgression; topological boundary flux and primary WZ source check."
+weak = "Representative-dependent RR charge partition, not fractional physical instantons, NS tension or the global physical OSFT contour."
+
+[[result]]
+id = "R828"
+exploration = "explorations/five-track-audit/g49-physical-action/d330/COALESCED-RADIAL.md"
+status = "proved"
+checked = "again"
+claim = "For k coincident centers with nonzero H, the retained homogeneous core Chern character has exact radial density and total k−|p|²/2; the exterior rank-one line contributes |p|²/2, with p the reduced spin Bloch vector."
+why = "Two independent transgression derivations; exact symbolic graded projector traces and independent 17-point Gaussian-integer polynomial certification; finite exterior-algebra and Berry checks."
+weak = "Specific finite coalesced profile and classical RR representative. No quantum measure or physical amplitude determined."
+
+[[result]]
+id = "R829"
+exploration = "explorations/five-track-audit/g49-physical-action/d330/HEAT-DEFECT.md"
+status = "proved"
+checked = "again"
+claim = "At a simple finite tachyon rank defect the positive heat core has weight π²/(a²|det_R A|), with the corresponding right-kernel and left-cokernel matrix weights. A fixed charge-two off-shell affine family has total normalized weight 4+2/|t|²."
+why = "Independent local Schur complement and Gaussian integration, exact rank/normal derivative computations, eigenvalue tests and hostile independent recomputation."
+weak = "Positive heat trace is not the full NS action, RR charge, or quantum BV measure; estimates are only uniform on compact regular profiles."
+
+[[result]]
+id = "R830"
+exploration = "explorations/five-track-audit/g49-physical-action/d330/HEAT-SLICE.md"
+status = "proved"
+checked = "again"
+claim = "For the specified restricted complex coefficient slice of the charge-two finite tachyon family, scaled positive heat integration has a logarithmic lower bound in u and no uniform integrable domination by a flat positive coefficient density."
+why = "Exact defect weights, Fatou, and a trial vector with uniform heavy-block inverse bounding the heat on a coefficient-dependent box; fresh independent review."
+weak = "Restricted coefficient slice, not a claim of physical BV divergence or an exact growth exponent."
+
+[[result]]
+id = "R831"
+exploration = "explorations/five-track-audit/g49-physical-action/d330/PATCH.md"
+status = "proved"
+checked = "again"
+claim = "A smooth local retained spectral block has sizes (r+1)×r at nullity r. In an explicit two-center family with free coefficient gauge action the scaled bare heat mass crosses from 2 to 3 as separation shrinks, following 2+exp(−a c²/4) when ud→c."
+why = "Exact spectral projectors and derivative estimates, independent commuting matrix eigenvalues and convergent rescaled Gaussian integral."
+weak = "Finite tachyon heat trace only, not complete string-field heavy Hessian or NS tension."
+
+[[result]]
+id = "R832"
+exploration = "explorations/five-track-audit/g49-physical-action/d330/STRING-DISK.md"
+status = "proved"
+checked = "software"
+claim = "In the finite rectangular rapid-rotation model the moving-basis off-diagonal connection stays order one on a scaled defect core. An explicit stabilized rectangular-to-square homotopy acquires a second light channel whose integrated positive heat has a Gaussian joint-endpoint factor."
+why = "Primary BSFT rectangular ordering obstruction, exact rectangular gauge norm and ordered two-segment matrix path, manifestly orthogonal stable homotopy columns and Gaussian integral."
+weak = "Actual full NS supersymmetric worldsheet and quantum equivalence of stabilized configurations are not established."
+
+[[result]]
+id = "R833"
+exploration = "explorations/five-track-audit/g49-physical-action/d330/BV-DETERMINANT.md"
+status = "conditional"
+checked = "software"
+claim = "A fixed-stub paired heavy determinant admits a uniform trace-norm mismatch bound; the sharp oscillator estimate controls certain shrinking-stub rates. A critical shrinking-stub toy keeps a finite multiplier exp(1/√2) despite operator-small mismatch and uniform gap."
+why = "Trace-log identity, trace-class sandwich, oscillator Riemann sums/Euler–Maclaurin, exact toy and finite numerical checks."
+weak = "No actual paired physical oscillator kernel or level-uniform interacting BV pushforward proved."
+
+[[result]]
+id = "R834"
+exploration = "explorations/five-track-audit/g49-physical-action/d330/BV-DETERMINANT.md"
+status = "proved"
+checked = "software"
+claim = "An oriented Q-exact Gaussian quartet with mass parameter a has normalized factor a/√(a²+h), exhibiting a sign change across rank failure despite equal squared spectra."
+why = "Exact Gaussian and Berezin integral with positive regulator; checks of complex trace-log and signed Schur matching."
+weak = "Finite Gaussian diagnostic, not a demonstration of physical OSFT contour change."
