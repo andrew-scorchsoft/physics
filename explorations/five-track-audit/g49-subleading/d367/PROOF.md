@@ -52,17 +52,21 @@ A constant term in φ would need a term in log 𝓕 of order √g f⁰. (2) has 
 
 This replaces §§3–4 where it applies. It works order by order in the string correction, with the triplet D kept as an integration variable (Hubbard–Stratonovich variable of the quartic). Give χ weight 1, D and F weight 2, w weight −1, λ weight 3/2, μ weight 1/2, and g weight 4. The leading action has weight zero. A string correction of order α'^n has weight 2n and coefficients that are polynomial in D, F and the light fields (or at worst contain logarithms of the light fields from massless exchange), times integer powers of g. By weight, α'^n is relative order g^(n/2).
 
-Let G(D,F;g) be the density after integrating everything except D. Let the exact charge act on the lifted modes as U'λ = (D−F) + α'N₁ + α'²N₂ + … . The Ward identity with no surface term says that the insertion of U'λ vanishes. At leading order (D−F)G₀=0, so G₀ = C₀(F,g)δ³(D−F). At each later order
+**An earlier version of this step was FALSE.** It wrote U'λ=(D−F)+α'N₁+… and argued by induction that the insertion of N₁ in the leading density is supported at D=F. An insertion that depends on χ need not be: with h=χ², [D347](../d347/README.md) has ∫d⁶χ hF proportional to 1/tanh²(πs), a function spread over all sources. Correcting the charge by adding insertions therefore proves nothing.
 
-    (D−F)^c G_n = −Σ_{m≥1} (insertion of N_m^c in the order n−m density).            (4)
+Use one charge and change variables instead. Pick a single component Q of U'. Its square is a gauge rotation with parameter φ, one complex combination of χ. The lifted modes split as 8=4+1+3: four partners of the other χ components, one partner of φ̄, and a triplet ζ^c with Qζ^c=D^c−F^c. Assume the charged modes also come in pairs (x,Qx), adding an auxiliary partner for half of μ if needed. Then every variable except φ sits in a pair.
 
-By induction the right side is supported at D=F, so G_n is a finite sum of derivatives of δ³(D−F) with coefficients depending on F and g. F enters the vertices polynomially and through D−F, so G_n, smeared in D, is smooth in the vector F. These coefficients are therefore smooth homogeneous rotation-covariant tensors in **one** vector F.
+Let Q_* = Q+O(α') be the exact charge, with Q_*² still a gauge rotation. Define new second members by ψ_*=Q_*x for each first member x. This is an invertible change of variables order by order in α', because Q_*x=Qx+O(α'). In the new variables Q_* has exactly its leading form. **No assumption about the size or form of the corrections is needed.** In particular D_*^c−F^c := Q_*ζ^c. The Jacobian goes into the density, which is Q_*-invariant with respect to the flat measure in the new variables.
 
-Integrate over D. The result C_n(F,g) is a smooth rotation-invariant function of F, so it is a polynomial in F·F at each power of g. F·F and g both have weight 4. C_n has relative weight 2n. Hence **C_n=0 for every odd n**. All half-integer relative powers of g vanish, with or without logarithms, from the light sector.
+Integrate out everything except D_* and call the result G(D_*,F;g). Pairing the exact identity ∫Q_*(ζ^c × density × test function of D_*)=0 gives, with no surface term,
 
-Without supersymmetry G_n is not supported at D=F. It is a homogeneous function such as |D−F|^(−2), whose Gaussian average has any weight. That is how a bare mass shift gives a half-order. The parity used here is not a symmetry assumed for the string: it is the fact that a rotation-invariant polynomial in one vector is even.
+    (D_*−F)^c G(D_*,F;g) = 0   ⇒   G = C(F,g) δ³(D_*−F)                              (4)
 
-The odd-n densities have even homogeneous degree in D, while an invariant derivative of δ³ has odd degree −3−2j. So no resonance can generate a logarithm in the extension at D=F.
+to all orders in α'. F enters the vertices, the charge and the change of variables polynomially, so G smeared in D_* is smooth in the vector F, and so is C(F,g) at each order in α' and each power of g. The single charge Q breaks the rotations of the triplet, but the full integral does not depend on that choice, so C is rotation invariant.
+
+Integrate over D_*. The order-n part C_n(F,g) is a smooth rotation-invariant function of F, so it is a polynomial in F·F at each power of g. F·F and g both have weight 4. C_n has relative weight 2n. Hence **C_n=0 for every odd n**. All half-integer relative powers of g vanish, with or without logarithms, from the light sector.
+
+Without supersymmetry the density is not supported at D=F. It is a homogeneous function such as |D−F|^(−2), whose Gaussian average has any weight. That is how a bare mass shift gives a half-order. The parity used here is not a symmetry assumed for the string: it is the fact that a rotation-invariant polynomial in one vector is even.
 
 ## 5. What this says about the D4 response
 
@@ -71,7 +75,7 @@ T-duality turns 𝓕 into the charge-one signed trace of the D4 with constant fl
 ## 6. Inputs that carry the weight
 
 * **I1.** Four-point on-shell supersymmetry with reducible graphs subtracted, and commuting small momentum with small g.
-* **I2.** U' is an exact, measure-preserving symmetry of the full one-instanton integral, including massive strings, ghosts and D3 and bulk fluctuations.
+* **I2.** U' (for §4b, one component of it, squaring to a gauge rotation off shell) is an exact, measure-preserving symmetry of the full one-instanton integral, including massive strings, ghosts and D3 and bulk fluctuations.
 * **I3.** No boundary flux at large separation for the complete closed-string exchange.
 * **I4.** For §4: smoothness in F at fixed g and a uniform scaling expansion. For §4b: vertices polynomial in F, D and light fields up to logarithms of light fields, and convergence of the light integral as a distribution in D.
 * **I5.** Every contribution outside the light sector (reducible exchange, D3 and bulk loops, field redefinitions) enters at integer relative powers of g, up to integer-order logarithms.
