@@ -7381,3 +7381,39 @@ checked = "software"
 claim = "In the regular common one-triplet graded model the sole ordinary D3 open tree capable of the two-hard-photon curvature channel couples a leading mixed photon current to an abelian pure cubic. Its reflected three-puncture transverse numerator cancels between the two oriented U(1) orderings even with virtual edge momentum. Other ordinary open trees/loops and the allowed conjugate-representation Ramond sewing contribute only affine normalized moments in that class."
 why = "Explicit reflected disk correlator, enumeration of regular weights, exact Pauli/Hopf and propagator trace checks."
 weak = "One symmetric representative and assumed regular grading; general hard source projection and matched contacts, compact mixed two-photon disk and bulk continuum remain open."
+
+[[result]]
+id = "R880"
+exploration = "explorations/five-track-audit/g49-subleading/d349/DISK.md"
+status = "conditional"
+checked = "again"
+claim = "In a reflected cyclic disk family the singlet two-photon contact after displaced pole subtraction is the cubic anticommutator times 2 log α + 2ψ(1/2) − 2ψ((1+s)/2). Independent cubic averages cancel opposite finite D3 endpoint terms. The pure abelian vector cubic cancels on this section even with both sewn vector legs off shell."
+why = "Two finite cut tests including vertical terms, a separate pure translation check, explicit displaced bounds and independent reflection and radii checks. The digamma piece replicates D313. A separate blind scalar derivation reproduces R878."
+weak = "This is a selected tree representative. Other source, ghost and antifield contacts still require joint transport."
+
+[[result]]
+id = "R881"
+exploration = "explorations/five-track-audit/g49-subleading/d349/STRIP.md"
+status = "proved"
+checked = "again"
+claim = "At fixed physical labels the finite Gaussian split of the retained mixed propagator in the leading real charge-one integral preserves every source moment, with absolute O(t²) first-variation error for all nine rotational kernels at bounded strip lengths. The first variation per scaled length has coefficients (−16,4,−4,5,1,8)."
+why = "Exact odd recombination, Gaussian invariance, two-generator integrability, independent Wick and weighted endpoint proof and a weaker-saturation failure test."
+weak = "Only the internal split. It does not measure an absolute quantum change of external states, the full collective integration cycle or a complementary hard vertex."
+
+[[result]]
+id = "R882"
+exploration = "explorations/five-track-audit/g49-subleading/d349/NEUTRAL.md"
+status = "conditional"
+checked = "again"
+claim = "Two one-photon singular Ward rows give d_a=P₂−3P₃ and d_b=−P₂+2P₃ in the specified separated log. Two regular neutral rescalings imitate both. With a fixed photon mark the curvature is controlled by 3(q+2d_a)−2(P₁+d_a+2d_b). Sixteen phase-stripped isolated dilatino disk probes give a determinant calibration of the separated neutral frames."
+why = "Independent alternating-form calculation, both Jacobians and an independent ten-dimensional Clifford rank test. A source change gives a nonzero control before compensation."
+weak = "Physical symmetry on the reduced chart, the χλ row of the annulus identity and the external-antifield and finite hard comparison remain open."
+
+[[result]]
+id = "R883"
+exploration = "explorations/five-track-audit/g49-subleading/d349/README.md"
+status = "conditional"
+checked = "again"
+claim = "The saturated monomial collar index is at least 3+2n after adding its scaled cost under the ordinary sewing hypotheses. Compact localised vector-pair kernels with the stated stubs admit a trace-norm bound, also after a six-transverse-dimensional free exchange. A fourth momentum derivative of the latter need not be bounded."
+why = "Independent integration orders, negative-grade and nine-kernel checks, exact compact radii, Fourier rank-one bound, transverse integral and independent review."
+weak = "The actual uniform physical remainder, projected collars, noncompact exterior and common hard local subtraction are unproved. The stationary and curvature tests both leave physical inputs undetermined."

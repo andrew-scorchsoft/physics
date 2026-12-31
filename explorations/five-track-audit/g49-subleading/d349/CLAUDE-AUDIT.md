@@ -1,0 +1,9 @@
+# Blind audit request for Claude
+
+Work read-only from main through #172 or commit c5cb9716. Before looking at D349, its PR, or the corresponding registry entries, record and hash your own derivation. No outreach, merge or release. Use SWY 2602.21281v1, MSV 1907.10632v2, LSWY 1503.02077v3, Sen 1609.00459v1 and 2407.06278v2, Agmon et al. 2205.00609v1. Read the actual papers.
+
+1. At charge one, split the full mixed NS and R ground propagators at a fixed proper time with a common real cubic and external states held fixed. Compute the connected two-photon singlet on the mixed disk for general on-shell parallel waves, including the vertical walls and displaced subtraction. Test a second finite cut. Determine the integrated effect of changing the split on the leading interaction including quartic and Yukawas. Bound or disprove a uniform second-order remainder separately on the nine D348 kernels.
+2. At positive separation derive independent tests for the two spin-dependent coefficients of the charged logarithm using a dotted variation through linear photon flux. Vary the neutral and physical source coordinates and carry the antifields. Can phase-normalised isolated dilatino probes of both transverse signs calibrate the required Jacobian? Identify which term of the quantum master equation would still require evaluation.
+3. Assess whether these results fix the relative square-root coefficient of SWY (3.16) after the same hard subtraction on both protected components and the four-photon component. Try to find a surviving physical term or a genuine closure, including the stationary alternative.
+
+Freeze signs, weights, scope and first unsupported implication before comparison. Then inspect D349 and report the first failed equation, a reproducible independent calculation, or a scoped pass. Distinguish agreement in the projected light calculation from a proof about the physical amplitude.

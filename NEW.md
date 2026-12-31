@@ -4807,3 +4807,7 @@ Every result that still stands is either above or here.
 | [R877](RESULTS.md#r877) | Explicit mathematical negative control only; not an identified physical interaction. |
 | [R878](RESULTS.md#r878) | Independently derived local source benchmark for the open D313 comparison; no priority claim or full-amplitude result. See D348 SEARCH. |
 | [R879](RESULTS.md#r879) | Restricted continuum and reflected abelian disk check; full hard matching not established. |
+| [R880](RESULTS.md#r880) | Finite-section test of the D313 disk and D348 vector cancellation. No full amplitude or priority claim. |
+| [R881](RESULTS.md#r881) | Restricted Gaussian transport and endpoint theorem in a previously studied leading integral. No external physical matching. |
+| [R882](RESULTS.md#r882) | Calibrated diagnostic in a specified source block. The actual annulus contraction remains to be computed. |
+| [R883](RESULTS.md#r883) | Sufficient weighted and trace estimates with explicit regularity assumptions. No identified full physical hard remainder. |

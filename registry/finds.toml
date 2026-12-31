@@ -5351,3 +5351,19 @@ why = "Independently derived local source benchmark for the open D313 comparison
 [[skip]]
 result = "R879"
 why = "Restricted continuum and reflected abelian disk check; full hard matching not established."
+
+[[skip]]
+result = "R880"
+why = "Finite-section test of the D313 disk and D348 vector cancellation. No full amplitude or priority claim."
+
+[[skip]]
+result = "R881"
+why = "Restricted Gaussian transport and endpoint theorem in a previously studied leading integral. No external physical matching."
+
+[[skip]]
+result = "R882"
+why = "Calibrated diagnostic in a specified source block. The actual annulus contraction remains to be computed."
+
+[[skip]]
+result = "R883"
+why = "Sufficient weighted and trace estimates with explicit regularity assumptions. No identified full physical hard remainder."

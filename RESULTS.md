@@ -851,6 +851,10 @@ None of this says whether a result matters, or whether specialists already know 
 | [R877](#r877) | A bounded rational light-profile control with v=rho/(rho+κh) can preserve the two protected moments and exact stationary envelope while changing the… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d348/HOSTILE.md) |
 | [R878](#r878) | The coincident ordinary mixed RR scalar field-strength disk gives g_B Q H(Q)/(8π) per unscaled mixed NS pair relative to its pure RR one-point;… | 🔗 Conditional | 👥 Found twice | [notes](explorations/five-track-audit/g49-subleading/d348/RR-DISK.md) |
 | [R879](#r879) | In the regular common one-triplet graded model the sole ordinary D3 open tree capable of the two-hard-photon curvature channel couples a leading mixed… | 🔗 Conditional | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-subleading/d348/OPEN-CONTINUUM.md) |
+| [R880](#r880) | In a reflected cyclic disk family the singlet two-photon contact after displaced pole subtraction is the cubic anticommutator times 2 log α + 2ψ(1/2) −… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d349/DISK.md) |
+| [R881](#r881) | At fixed physical labels the finite Gaussian split of the retained mixed propagator in the leading real charge-one integral preserves every source… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d349/STRIP.md) |
+| [R882](#r882) | Two one-photon singular Ward rows give d_a=P₂−3P₃ and d_b=−P₂+2P₃ in the specified separated log. Two regular neutral rescalings imitate both. With a… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d349/NEUTRAL.md) |
+| [R883](#r883) | The saturated monomial collar index is at least 3+2n after adding its scaled cost under the ordinary sewing hypotheses. Compact localised vector-pair… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d349/README.md) |
 
 ## Details
 
@@ -9359,3 +9363,47 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** One symmetric representative and assumed regular grading; general hard source projection and matched contacts, compact mixed two-photon disk and bulk continuum remain open.
 - **Used in:** [D349](DIRECTIONS.md#d349)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d348/OPEN-CONTINUUM.md)
+
+<a id="r880"></a>
+### R880 · 🔗 Conditional
+
+**In a reflected cyclic disk family the singlet two-photon contact after displaced pole subtraction is the cubic anticommutator times 2 log α + 2ψ(1/2) − 2ψ((1+s)/2). Independent cubic averages cancel opposite finite D3 endpoint terms. The pure abelian vector cubic cancels on this section even with both sewn vector legs off shell.**
+
+- **Why:** Two finite cut tests including vertical terms, a separate pure translation check, explicit displaced bounds and independent reflection and radii checks. The digamma piece replicates D313. A separate blind scalar derivation reproduces R878.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** This is a selected tree representative. Other source, ghost and antifield contacts still require joint transport.
+- **Used in:** [D350](DIRECTIONS.md#d350)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d349/DISK.md)
+
+<a id="r881"></a>
+### R881 · ✅ Proved
+
+**At fixed physical labels the finite Gaussian split of the retained mixed propagator in the leading real charge-one integral preserves every source moment, with absolute O(t²) first-variation error for all nine rotational kernels at bounded strip lengths. The first variation per scaled length has coefficients (−16,4,−4,5,1,8).**
+
+- **Why:** Exact odd recombination, Gaussian invariance, two-generator integrability, independent Wick and weighted endpoint proof and a weaker-saturation failure test.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Only the internal split. It does not measure an absolute quantum change of external states, the full collective integration cycle or a complementary hard vertex.
+- **Used in:** [D350](DIRECTIONS.md#d350)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d349/STRIP.md)
+
+<a id="r882"></a>
+### R882 · 🔗 Conditional
+
+**Two one-photon singular Ward rows give d_a=P₂−3P₃ and d_b=−P₂+2P₃ in the specified separated log. Two regular neutral rescalings imitate both. With a fixed photon mark the curvature is controlled by 3(q+2d_a)−2(P₁+d_a+2d_b). Sixteen phase-stripped isolated dilatino disk probes give a determinant calibration of the separated neutral frames.**
+
+- **Why:** Independent alternating-form calculation, both Jacobians and an independent ten-dimensional Clifford rank test. A source change gives a nonzero control before compensation.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Physical symmetry on the reduced chart, the χλ row of the annulus identity and the external-antifield and finite hard comparison remain open.
+- **Used in:** [D350](DIRECTIONS.md#d350)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d349/NEUTRAL.md)
+
+<a id="r883"></a>
+### R883 · 🔗 Conditional
+
+**The saturated monomial collar index is at least 3+2n after adding its scaled cost under the ordinary sewing hypotheses. Compact localised vector-pair kernels with the stated stubs admit a trace-norm bound, also after a six-transverse-dimensional free exchange. A fourth momentum derivative of the latter need not be bounded.**
+
+- **Why:** Independent integration orders, negative-grade and nine-kernel checks, exact compact radii, Fourier rank-one bound, transverse integral and independent review.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The actual uniform physical remainder, projected collars, noncompact exterior and common hard local subtraction are unproved. The stationary and curvature tests both leave physical inputs undetermined.
+- **Used in:** [D350](DIRECTIONS.md#d350)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d349/README.md)
