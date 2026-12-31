@@ -314,9 +314,10 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D369 · Does the actual IIB equivariant supercharge and its BV measure eliminate the first half-order polynomial sector?](#d369) | Done | Can the unpaired-modulus cohomology and transverse phase symmetry proposed in D368 be established in the real D(-1)/D3 charged complex through first relative square-root order, including the necessary ghost and noncompact Ward identities? |
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Done | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
 | Not yet | [D370 · Can the first actual quantum rigid-supercharge BV trace and physical marked-source companion be evaluated?](#d370) | Done | Can one compute or exclude the charge-one weight-seven effective disk two-rigid-ghost/neutral-scalar-antifield/field-antifield trace and its matched source and annulus companions, rather than assume the exact reduced charge? |
-| Not yet | [D371 · Does the two-instanton D⁶F⁴ coefficient on a D3-brane follow E₃/₂?](#d371) | Idea | Is the charge-two D⁶F⁴ coefficient 32π⁴·√2·5/4 in the normalisation where charge one gives 32π⁴? |
+| Not yet | [D371 · Does the two-instanton D⁶F⁴ coefficient on a D3-brane follow E₃/₂?](#d371) | Done | Is the charge-two D⁶F⁴ coefficient 32π⁴·√2·5/4 in the normalisation where charge one gives 32π⁴? |
 | Not yet | [D372 · Does the one-pair D(−1)–D3 annulus in constant flux contain a non-polynomial term?](#d372) | Done | With one stretched pair kept, does the order-√g density contain a function of χ²/(g w̄w), and are its χ² slope and |F|³ coefficient zero in the four-photon subtraction? |
 | Not yet | [D373 · Can the compact two-boundary-changing D(-1)–D3 annulus and its marked completion determine the remaining half-order density?](#d373) | Done | Evaluate the finite two-BCC annulus with the stretched pair retained, using actual ND4 fluxed BCFT, spin structures, excited twists and canonical ghost/PCO sewing, and test the matched radial and hard-source projection. |
+| Not yet | [D375 · Does the complete hard D⁶F⁴ source reduce uniformly to the two D371 trees?](#d375) | Idea | At k=2, does transporting the common broken supersymmetry through the retained and exceptional-state subtractions leave a finite stu contact or a contribution at large relative separation? |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
@@ -4791,17 +4792,18 @@ Can one compute or exclude the charge-one weight-seven effective disk two-rigid-
 <a id="d371"></a>
 ### D371 · Does the two-instanton D⁶F⁴ coefficient on a D3-brane follow E₃/₂?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Is the charge-two D⁶F⁴ coefficient 32π⁴·√2·5/4 in the normalisation where charge one gives 32π⁴?
 
 - **Why it matters:** The charge-one value agrees with the completion Garousi conjectured in 2011. For D⁴F⁴ the higher charges are disputed: SWY report a failure and G49 argues for a miscounted power of k. The same measure enters here, so D⁶F⁴ tests both the conjecture and that count.
 - **First step:** Extend the two-photon, one-pair disk to U(2) matrices with both colour orderings (N320 warns about cutoffs), insert it in the published charge-two matrix integral, and compare with the D⁴F⁴ charge-two calculation as a control.
 - **What would kill it:** A charge-two value different from 32π⁴·√2·5/4, or an ordering contact term that makes the disk slope ambiguous.
+- **How it ended:** The inserted H1 integral is calculable for every fixed k by a width Ward identity and a weighted Euler integral. It gives 40√2 π⁴ at two and the conjectured leading charge factors with G49 normalisation. The full string interpretation requires cycle, hard matching and uniformity assumptions. R1023–R1027.
 - **Grows from:** [R1001](RESULTS.md#r1001), [R752](RESULTS.md#r752), [R766](RESULTS.md#r766)
 - **What we saw:** The D367 scattering agent noticed that the same disk slope that enters the half-order problem gives exactly the charge-one term of E₃/₂.
 - **Closest published work:** Garousi 1108.4782 (32); Scheinpflug, Wang and Yin 2602.21281 §4 for D⁴F⁴ at higher charge. Searched: 31 December 2026: arXiv, INSPIRE and web searches, and the four papers citing 2602.21281. No charge-two D⁶F⁴ found. Zenodo only partly searched.
-- **Working notes:** [explorations/five-track-audit/g49-subleading/d367-d6f4/D6F4.md](explorations/five-track-audit/g49-subleading/d367-d6f4/D6F4.md)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d371/README.md](explorations/five-track-audit/g49-subleading/d371/README.md)
 
 <a id="d372"></a>
 ### D372 · Does the one-pair D(−1)–D3 annulus in constant flux contain a non-polynomial term?
@@ -4834,6 +4836,21 @@ Evaluate the finite two-BCC annulus with the stretched pair retained, using actu
 - **What we saw:** Andrew asked for another Dot swarm while D371 proceeds; D372 discovers the actual two-BCC correlator.
 - **Closest published work:** D372 PRIOR-DENSITY, WORLDSHEET, EVEN-BV; D310 annulus; D368 six-twist; Coudarchet–Partouche 2011.13725, Abel–Goodsell hep-th/0512072. Searched: 31 December 2026: related annulus and twist searches; primary two-BCC papers identified in D372, live D371 distinct.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d373/README.md](explorations/five-track-audit/g49-subleading/d373/README.md)
+
+<a id="d375"></a>
+### D375 · Does the complete hard D⁶F⁴ source reduce uniformly to the two D371 trees?
+
+**Not scored yet · Idea**
+
+At k=2, does transporting the common broken supersymmetry through the retained and exceptional-state subtractions leave a finite stu contact or a contribution at large relative separation?
+
+- **Why it matters:** The marked H1 integral is now available. A surviving contact or boundary would shift its physical interpretation without changing the unmarked count.
+- **First step:** Compare the two-photon disk with one retained mixed pair at orders zero, four and eight in the common odd coordinates in one factorising string-field section. Subtract the whole ground exchanges before shrinking collars and bound the complementary large-separation region with the same cutoff.
+- **What would kill it:** A nonzero matched projected contact, or a remainder that vanishes uniformly through the first momentum slope. An arbitrary change of an isolated stub constant cannot decide it.
+- **Grows from:** [R1023](RESULTS.md#r1023), [R1026](RESULTS.md#r1026)
+- **What we saw:** The D371 contour works on a complete tree. Universal caps pass the elementary spin tests, while SWY distinguish the deformed on-shell boundary from an off-shell vertex.
+- **Closest published work:** SWY 2602.21281v1 (2.12), (3.6), D368 WORLD-SHEET, D372 WORLDSHEET, D373 MARKED and D371 CENTRE. Searched: 31 December 2026. Repository searches for mixed disk and Goldstino, D3 ADHM and worldsheet primary searches in D371 COMPARISONS. No full matched multi-instanton slope found.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d371/CENTRE.md](explorations/five-track-audit/g49-subleading/d371/CENTRE.md)
 
 <a id="d38"></a>
 ### D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?

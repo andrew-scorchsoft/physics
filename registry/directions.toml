@@ -5461,7 +5461,7 @@ verdict = "partial"
 [[direction]]
 id = "D371"
 title = "Does the two-instanton D⁶F⁴ coefficient on a D3-brane follow E₃/₂?"
-status = "idea"
+status = "done"
 question = "Is the charge-two D⁶F⁴ coefficient 32π⁴·√2·5/4 in the normalisation where charge one gives 32π⁴?"
 why = "The charge-one value agrees with the completion Garousi conjectured in 2011. For D⁴F⁴ the higher charges are disputed: SWY report a failure and G49 argues for a miscounted power of k. The same measure enters here, so D⁶F⁴ tests both the conjecture and that count."
 first = "Extend the two-photon, one-pair disk to U(2) matrices with both colour orderings (N320 warns about cutoffs), insert it in the published charge-two matrix integral, and compare with the D⁴F⁴ charge-two calculation as a control."
@@ -5470,7 +5470,9 @@ from = ["R1001", "R752", "R766"]
 spark = "The D367 scattering agent noticed that the same disk slope that enters the half-order problem gives exactly the charge-one term of E₃/₂."
 closest = "Garousi 1108.4782 (32); Scheinpflug, Wang and Yin 2602.21281 §4 for D⁴F⁴ at higher charge."
 searched = "31 December 2026: arXiv, INSPIRE and web searches, and the four papers citing 2602.21281. No charge-two D⁶F⁴ found. Zenodo only partly searched."
-notes = "explorations/five-track-audit/g49-subleading/d367-d6f4/D6F4.md"
+notes = "explorations/five-track-audit/g49-subleading/d371/README.md"
+outcome = "The inserted H1 integral is calculable for every fixed k by a width Ward identity and a weighted Euler integral. It gives 40√2 π⁴ at two and the conjectured leading charge factors with G49 normalisation. The full string interpretation requires cycle, hard matching and uniformity assumptions. R1023–R1027."
+verdict = "partial"
 
 [[direction]]
 id = "D372"
@@ -5505,3 +5507,17 @@ notes = "explorations/five-track-audit/g49-subleading/d373/README.md"
 
 outcome = "Actual noncompact zero-flux compact ND excited-pair Green and trace-class relative determinant, exact DD displacement, pointwise horizontal internal spin zero and quadratic-angle cancellation, and genuine nonzero massive matter/marked vertical subprojections with distinct scopes. The full covariant source and BV chain remain open; no complete physical coefficient."
 verdict = "partial"
+
+[[direction]]
+id = "D375"
+title = "Does the complete hard D⁶F⁴ source reduce uniformly to the two D371 trees?"
+status = "idea"
+question = "At k=2, does transporting the common broken supersymmetry through the retained and exceptional-state subtractions leave a finite stu contact or a contribution at large relative separation?"
+why = "The marked H1 integral is now available. A surviving contact or boundary would shift its physical interpretation without changing the unmarked count."
+first = "Compare the two-photon disk with one retained mixed pair at orders zero, four and eight in the common odd coordinates in one factorising string-field section. Subtract the whole ground exchanges before shrinking collars and bound the complementary large-separation region with the same cutoff."
+kill = "A nonzero matched projected contact, or a remainder that vanishes uniformly through the first momentum slope. An arbitrary change of an isolated stub constant cannot decide it."
+from = ["R1023", "R1026"]
+spark = "The D371 contour works on a complete tree. Universal caps pass the elementary spin tests, while SWY distinguish the deformed on-shell boundary from an off-shell vertex."
+closest = "SWY 2602.21281v1 (2.12), (3.6), D368 WORLD-SHEET, D372 WORLDSHEET, D373 MARKED and D371 CENTRE."
+searched = "31 December 2026. Repository searches for mixed disk and Goldstino, D3 ADHM and worldsheet primary searches in D371 COMPARISONS. No full matched multi-instanton slope found."
+notes = "explorations/five-track-audit/g49-subleading/d371/CENTRE.md"

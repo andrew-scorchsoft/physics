@@ -29,7 +29,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0401-0600](RESULTS-0401-0600.md) (198 records)
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
-- [R1001-1200](RESULTS-1001-1200.md) (22 records)
+- [R1001-1200](RESULTS-1001-1200.md) (27 records)
 
 ## Index
 
@@ -996,6 +996,11 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1020"></a> [R1020](RESULTS-1001-1200.md#r1020) | A specified massive NS Fock matter subtrace of actual three-string mixed-state transitions has generating function q f′(q)f(q), f=2K(q)/π, and an exact… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d373/SPECTRAL.md) |
 | <a id="r1021"></a> [R1021](RESULTS-1001-1200.md#r1021) | The compact Coudarchet–Partouche supersymmetric mass spin cancellation coexists with a nonzero kinetic coefficient; its external branch is not the flat… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d373/HARD-MATCH.md) |
 | <a id="r1022"></a> [R1022](RESULTS-1001-1200.md#r1022) | An explicit compact vertical ghost-only face of the actual ordinary NS/R χλ marked ground projection has nonzero finite primitive with the… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d373/MARKED.md) |
+| <a id="r1023"></a> [R1023](RESULTS-1001-1200.md#r1023) | At leading p¹⁰ on a single D3 in the specified tree prescription the two-photon disk and two linear relative displacements project onto r²[U+(|JXI|²+|JYI|²)/(4C)] at every fixed instanton charge. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d371/REDUCTION.md) |
+| <a id="r1024"></a> [R1024](RESULTS-1001-1200.md#r1024) | In the H1 real integral at fixed positive trace width and any central FI shift, the normalised mean of U+(|JXI|²+|JYI|²)/(4g) is independent of the… | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d371/DESCENT.md) |
+| <a id="r1025"></a> [R1025](RESULTS-1001-1200.md#r1025) | For the centred rank-one Hilbert scheme at positive real level ζ with flat quotient metric, the integral of Tr(XX†+YY†) against its Euler form is ζ… | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d371/GEOMETRY.md) |
+| <a id="r1026"></a> [R1026](RESULTS-1001-1200.md#r1026) | With G49's H1 cycle and measure, the stated complete tree matching and uniform expansion, the leading charge-k D⁶F⁴ amplitude on one D3 is 32π⁴ α′⁵… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d371/README.md) |
+| <a id="r1027"></a> [R1027](RESULTS-1001-1200.md#r1027) | A local p¹⁰ D-term with four brane and two bulk legs passes the 16 preserved supersymmetries and has a nonzero double-soft mixed-scalar projection… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d371/COMPARISONS.md) |
 
 ## Details
 
