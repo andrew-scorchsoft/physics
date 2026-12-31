@@ -324,8 +324,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D378 · Can the physical two-open/two-bulk p8 source decide the broken-Ward curvature row?](#d378) | Done | What is the canonically matched ordinary Euler-minus-one two-open/two-bulk lower source in the precise bulk spectator and photon projections of D377, including the broken-charge action and nonlocal pole companions? |
 | Not yet | [D379 · Does the projected Goldstino current at enhanced one-instanton order equal the covariant mixed scalar response?](#d379) | Done | Evaluate the source-labelled, amputated broken-supercurrent identity in the two noncollinear D375 soft directions, including the finite mixed scalar contact and parallel external conversion. |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
-| Not yet | [D383 · Can the ordered axiodilaton variation be derived on the complete instanton integration cycle?](#d383) | Idea | Does the mixed soft wave minus the covariant background derivative have a Q₁√y term in a direct D(−1)/D3 calculation with one finite subtraction? |
+| Not yet | [D383 · Can the ordered axiodilaton variation be derived on the complete instanton integration cycle?](#d383) | Done | Does the mixed soft wave minus the covariant background derivative have a Q₁√y term in a direct D(−1)/D3 calculation with one finite subtraction? |
 | Not yet | [D384 · Test the D⁶F⁴ source against the mixed two-open amplitude](#d384) | Idea | Does Δf=96π³g hold for the same physical component and subtraction at degree ten, and is the mixed 4/0 coefficient g proportional to f beyond disk order? |
+| Not yet | [D385 · Can the actual open-closed superstring ghost-dilaton sewing establish the projected D3 background identity?](#d385) | Idea | Does the NSNS ghost-dilaton horizontal, PCO and vertical completion on the D(−1)/D3 marked BCC disk/annulus, together with the RR potential and retained translation conversion, supply the ordered physical source identity E=0 or a genuine nonzero term? |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
@@ -4959,13 +4960,14 @@ Can rare sprinklings alone explain the growth of the mean square in G13? Check S
 <a id="d383"></a>
 ### D383 · Can the ordered axiodilaton variation be derived on the complete instanton integration cycle?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Does the mixed soft wave minus the covariant background derivative have a Q₁√y term in a direct D(−1)/D3 calculation with one finite subtraction?
 
 - **Why it matters:** This tests the background premise of the D379 comparison independently of fitting any four-photon coefficient or imposing inversion symmetry.
 - **First step:** Differentiate a source-labelled regulated action twice, including the constant RR potential, ghost dilaton, instanton weight and moving cycle. Compare with U soft first at fixed generic V, then V soft. Test E in D379 COMPARISON §6.
 - **What would kill it:** An actual nonzero defect or a complete common-action identity. Rescaling sectors by a numerical fugacity at each vacuum shows why factorisation alone cannot settle this.
+- **How it ended:** Exact conditional background semidensity and cutoff calibrations, actual mixed RR relative form factor, chiral isolated U source cancellation, marked regular radial/compact collar/heat bounds and no-go tests for universal multiplier and distant ordinary exchange. Fresh superstring dilaton literature identifies unresolved PCO/vertical completion. Physical E not determined.
 - **Grows from:** [R1095](RESULTS.md#r1095), [R1097](RESULTS.md#r1097)
 - **What we saw:** The transverse scalar closes the projected polynomial Ward test, but a fixed-vacuum family can evade the differential conclusion.
 - **Closest published work:** D346 AXION, D365 SOFT-CUTS, D379 COMPARISON, 1907.10632 §1, 2205.00609 §§2–3 and 2407.06278 §§3–4. Searched: 31 December 2026. Mixed brane open-closed background independence and soft instanton literature in D379 PRIOR and COMPARISON. No direct calculation of this defect found.
@@ -4985,6 +4987,21 @@ Does Δf=96π³g hold for the same physical component and subtraction at degree 
 - **What we saw:** The two leading displacement rows have a one-dimensional contact kernel at p¹⁰. The tilt detects it and correlates three residue coefficients.
 - **Closest published work:** D378 TREE-DISK-AUDIT and WARD-SOURCE, D379 TILT and BOUNDARY §6, 1503.02077 §2. Searched: 31 December 2026. G49 mixed soft and threshold literature in D378 and D379 PRIOR. No general full-amplitude tilt relation at this order established here.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d379/TILT.md](explorations/five-track-audit/g49-subleading/d379/TILT.md)
+
+<a id="d385"></a>
+### D385 · Can the actual open-closed superstring ghost-dilaton sewing establish the projected D3 background identity?
+
+**Not scored yet · Idea**
+
+Does the NSNS ghost-dilaton horizontal, PCO and vertical completion on the D(−1)/D3 marked BCC disk/annulus, together with the RR potential and retained translation conversion, supply the ordered physical source identity E=0 or a genuine nonzero term?
+
+- **Why it matters:** D379 reduced the full physical half-order to E. D383 excludes a universal hard fugacity and the regular marked escaping regions, leaving actual ghost-dilaton/source sewing. Recent Dec 23 papers make the missing completion specific.
+- **First step:** Read Fırat 2612.39791 eq21 and Mamade 2612.39804 §4, check scope. Compute actual BCC disk/annulus ghost-dilaton PCO collision and common vertical companions at the target grade, including potential conversion and complete regulated source.
+- **What would kill it:** A complete matched physical projected identity or a demonstrable surviving physical contact. A formal bosonic Euler count or hypothetical nonanalytic scalar factor does not decide.
+- **Grows from:** [R1095](RESULTS.md#r1095), [R1097](RESULTS.md#r1097)
+- **What we saw:** D383 identified recent explicit ghost-dilaton horizontal primitive and incomplete PCO/vertical completion during Andrew's autonomous sprint.
+- **Closest published work:** D379 COMPARISON and SEWING; D383 BV-BACKGROUND, DILATON-BACKGROUND, RR-ORDERED, MARKED-UNIFORM; Fırat and Mamade Dec 23 2026. Searched: 31 December 2026: recent arXiv dilaton theorem, D383 source readback and repo related searches. No complete mixed superstring projected proof found.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d383/README.md](explorations/five-track-audit/g49-subleading/d383/README.md)
 
 <a id="d39"></a>
 ### D39 · How fast does a typical signed point response grow?

@@ -4781,6 +4781,22 @@ Every result that still stands is either above or here.
 | [R1097](RESULTS.md#r1097) | A retained-sector transport check for the same comparison, with no independent priority claim. |
 | [R1098](RESULTS.md#r1098) | Higher-derivative test of N326 in a restricted pole class. The physical scope and priority of the mixed source relation need separate checks. |
 | [R11](RESULTS.md#r11) | The maths has a very close precedent (Makarov and Poltoratski), Mohsenvand gets the same integral another way, and our review couldn't show the formula was unpublished. |
+| [R1110](RESULTS.md#r1110) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1111](RESULTS.md#r1111) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1112](RESULTS.md#r1112) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1113](RESULTS.md#r1113) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1114](RESULTS.md#r1114) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1115](RESULTS.md#r1115) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1116](RESULTS.md#r1116) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1117](RESULTS.md#r1117) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1118](RESULTS.md#r1118) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1119](RESULTS.md#r1119) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1120](RESULTS.md#r1120) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1121](RESULTS.md#r1121) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1122](RESULTS.md#r1122) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1123](RESULTS.md#r1123) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1124](RESULTS.md#r1124) | Restricted ghost-dilaton source or topology diagnostic. No priority or complete physical claim. |
+| [R1125](RESULTS.md#r1125) | Restricted ghost-dilaton source or topology diagnostic. No priority or complete physical claim. |
 | [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |

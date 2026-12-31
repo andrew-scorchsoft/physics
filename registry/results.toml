@@ -9164,3 +9164,147 @@ checked = "read"
 claim = "With just the specified p¹⁰ poles, the displacement and tilt tests have rank five on three contact and three rational columns. The mixed residue fixes both chiral residues and the ordered scalar response. In the stated physical conventions this would give Δf=96π³g."
 why = "Construct the pole completions, cancel the spurious double pole, evaluate the rational kernel exactly and calibrate the nested residue against both Maxwell currents."
 weak = "The rational class, physical tilt, ordered background transport at p¹⁰ and nonzero-charge mixed coefficient g have not been established together. No homogeneous equation follows from the disk."
+
+[[result]]
+id = "R1110"
+exploration = "explorations/five-track-audit/g49-subleading/d383/BV-BACKGROUND.md"
+status = "proved"
+checked = "again"
+claim = "Fixed-background BV gauge consistency and flatness of the transport connection do not identify the common dynamical source: a central gradient mismatch yields E=−2πβ for a frozen relative coefficient β."
+why = "Exact BV Stokes decomposition, finite-dimensional central semidensity obstruction, independently derived commutator and Hessian."
+weak = "A mathematical fixed-vacuum countermodel, not an ordinary physical IIB coupling."
+
+[[result]]
+id = "R1111"
+exploration = "explorations/five-track-audit/g49-subleading/d383/BV-BACKGROUND.md"
+status = "conditional"
+checked = "again"
+claim = "At fixed gapped separation the unpunctured hard topology powers are integral; in the relative half-order regular reduced light vacuum class the remaining radial moment is an odd Laurent polynomial that cannot be a nonzero universal scalar on every sufficiently high moment."
+why = "Actual separated annulus normalization, gamma factorisation, Laplace moment uniqueness and independent review."
+weak = "Excluded universal class only; separate marked sources and nonanalytic or nonuniform profiles may evade it."
+
+[[result]]
+id = "R1112"
+exploration = "explorations/five-track-audit/g49-subleading/d383/BV-BACKGROUND.md"
+status = "proved"
+checked = "again"
+claim = "An incomplete fixed versus transported SWY radial cutoff variation generates spurious E=4πβ x^s exp(−x)/Γ(s), or 2πβ/(3e) in the stated four-photon test."
+why = "Exact incomplete gamma derivative and independent symbolic check; complementary cutoff cancels."
+weak = "Diagnostic of unmatched source windows, not a physical value for E."
+
+[[result]]
+id = "R1113"
+exploration = "explorations/five-track-audit/g49-subleading/d383/RR-ORDERED.md"
+status = "conditional"
+checked = "again"
+claim = "The actual mixed Ramond axion field-strength disk has only the normal Clifford bilinear and a retained DD translation pole; its relative finite angular form factor after the common subtraction begins O(q³)."
+why = "Primary twisted Ramond spin formula and independent cocycle/parity, residue and digamma check."
+weak = "Absolute finite contact can shift by O(q) under chart change and survive inverse-momentum potential extraction; exceptional coordinate map leading only."
+
+[[result]]
+id = "R1114"
+exploration = "explorations/five-track-audit/g49-subleading/d383/DILATON-BACKGROUND.md"
+status = "conditional"
+checked = "again"
+claim = "At fixed Planck scale the source operator is A²+D²−D with D=y∂y and A=y∂x; a scalar relative one-soft mismatch d=b/√y changes the enhanced charged Laplace source by −4πkb Q_k√y."
+why = "Direct coordinate connection, independently checked conjugation and exact derivative of charged exponential."
+weak = "Source mismatch is not computed microscopically by this relation."
+
+[[result]]
+id = "R1115"
+exploration = "explorations/five-track-audit/g49-subleading/d383/DILATON-BACKGROUND.md"
+status = "conditional"
+checked = "again"
+claim = "The retained core and exterior RR profiles in the specified representative have uniform finite-q error bounds and two logarithmic scale derivative bounds."
+why = "Exact Fourier integral, direct derivative and independent partial-fraction/radial quadrature."
+weak = "Actual source density map and decompactification remain separate; charge quantisation alone insufficient."
+
+[[result]]
+id = "R1116"
+exploration = "explorations/five-track-audit/g49-subleading/d383/DILATON-BACKGROUND.md"
+status = "conditional"
+checked = "again"
+claim = "The normalized regular SWY radial integral has exact first and second constant-dilaton source derivatives, including transformed Einstein-frame Jacobian and seagull."
+why = "Gamma moment calculation in independent scalar variables with source marked checks."
+weak = "Regular retained integral only; not physical open-closed quantum background transport."
+
+[[result]]
+id = "R1117"
+exploration = "explorations/five-track-audit/g49-subleading/d383/DILATON-BACKGROUND.md"
+status = "conditional"
+checked = "again"
+claim = "The actual isolated positive-charge pure scalar disk has the Agmon RR=i NS relation and zero conjugate anti-chiral one-point source at nonzero on-shell momentum. Two disconnected bare mixed U,V pure disks cannot produce the double y² enhancement."
+why = "Primary finite-wave disk amplitudes, common translation factor and independent sign check."
+weak = "Does not bound arbitrary interacting, nonregular mixed or inverse-momentum potential source marks."
+
+[[result]]
+id = "R1118"
+exploration = "explorations/five-track-audit/g49-subleading/d383/MARKED-UNIFORM.md"
+status = "conditional"
+checked = "again"
+claim = "For the stated regular marked SWY class the physical-radius tail and first two moving cutoff derivatives have weakest κ≥2; the chiral disk exclusion makes the bound sufficient if residual wave enhancement b_ext≤2."
+why = "Exact gamma moment and alternative Berezin saturation identities with independent raw-grade conversion review."
+weak = "Raw g exponents can be negative; actual nonregular marked source and exceptional overlap not covered."
+
+[[result]]
+id = "R1119"
+exploration = "explorations/five-track-audit/g49-subleading/d383/MARKED-UNIFORM.md"
+status = "conditional"
+checked = "again"
+claim = "The actual retained broadened Gaussian, compact BCC normal-sector common-stub bound and restricted identity OPE collar support uniform logarithmic background derivatives in their stated domains."
+why = "Exact SWY Gaussian and primary BCC form factor, independent collar and heat-kernel checks."
+weak = "Two additive six-dimensional mass marks are logarithmic; compact negative A and multi-collar transport need common source."
+
+[[result]]
+id = "R1120"
+exploration = "explorations/five-track-audit/g49-subleading/d383/HOSTILE-BACKGROUND.md"
+status = "proved"
+checked = "again"
+claim = "All local five-point B(1,4) p8 candidates of the two allowed preserved-charge grades vanish in the hard rank-two open scalar soft test."
+why = "Independent exterior algebra joint kernel in four active hard legs."
+weak = "No single-soft Goldstone shortcut to the physical independent scalar source; nonlocal amplitudes/source not classified."
+
+[[result]]
+id = "R1121"
+exploration = "explorations/five-track-audit/g49-subleading/d383/HOSTILE-BACKGROUND.md"
+status = "conditional"
+checked = "again"
+claim = "An isolated ordinary bulk instanton R4-or-higher vertex feeding the brane by standard matched massless factorisation starts at p14 for one/two external bulk leaves and p18 for four open only."
+why = "Independent incidence graph and momentum degree census with source readback."
+weak = "Actual uniform relative-cycle separation and finite hard source contact not proved."
+
+[[result]]
+id = "R1122"
+exploration = "explorations/five-track-audit/g49-subleading/d383/HOSTILE-BACKGROUND.md"
+status = "conditional"
+checked = "again"
+claim = "A universal relative √g_B instanton multiplier would introduce a forbidden half-power into the protected ordinary IIB R4 charge-one Bessel expansion, so a viable mismatch must depend on mixed-brane sector or source structure."
+why = "Primary protected R4 coefficient and exact large-y Bessel order; independent check of ordinary closed sector."
+weak = "A local model with extra topological boundary parameter illustrates the logical gap but is not ordinary IIB."
+
+[[result]]
+id = "R1123"
+exploration = "explorations/five-track-audit/g49-subleading/d383/PRIOR-DILATON-2026.md"
+status = "conditional"
+checked = "read"
+claim = "The December 2026 bosonic open-closed dilaton Euler theorem and NSNS super ghost-dilaton primitive sharpen the known regular topology and local horizontal identity; neither proves exceptional low-point, PCO collision, vertical, mixed BCC or RR-marked transport."
+why = "Both v1 primary sources read independently, scope and stability/zero-mode limitations checked."
+weak = "Literature scope finding, not new theorem or microscopic E evaluation."
+
+[[result]]
+id = "R1124"
+exploration = "explorations/five-track-audit/g49-subleading/d383/BV-DILATON-SEWING.md"
+status = "conditional"
+checked = "again"
+claim = "The bosonic open-closed Euler insertion weight excludes unstable underlying cells, and the NSR sign-repair primitive's one-b descent has a nonzero local PCO OPE. The stated missing Euler-weight term would shift the enhanced background defect by 4π δe β."
+why = "Exact doubling and gluing arithmetic, source-readback, explicit superghost OPE and projected cutoff diagnostic."
+weak = "The complete horizontal/vertical/exceptional source must be matched; no assertion of a physical net contact."
+
+[[result]]
+id = "R1125"
+exploration = "explorations/five-track-audit/g49-subleading/d383/DILATON-PCO-SCOUT.md"
+status = "conditional"
+checked = "read"
+claim = "A specific stable mixed three-open D(−1)/D3 disk with two boundary-changing waves and neutral DD displacement has a nonzero local marked PCO-transport residue although its hard matter-ghost amplitude is PCO-independent."
+why = "Explicit stretched-pair matter contraction, superghost and bc factors, one-PCO decomposition and exact contour-residue difference."
+weak = "Bare local component only; full vertical compensation and the physical two-BCC annulus/exceptional source are not computed."

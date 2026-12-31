@@ -261,8 +261,8 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D303 · Can a measured structure factor constrain the two combs and their force noise?](DIRECTIONS.md#d303) 🌱 Ours | [Q0941 · Do rival quantum gravity theories predict different entanglement in tabletop tests?](explorations/open-problems/areas/gravity-quantum-tests.md#q0941) |
 | [D304 · How strong is the exclusion for identical spherical grains?](DIRECTIONS.md#d304) 🌱 Ours | [Q0941 · Do rival quantum gravity theories predict different entanglement in tabletop tests?](explorations/open-problems/areas/gravity-quantum-tests.md#q0941) |
 | [D331 · Can the stabilized rectangular tachyon core be treated with its full supersymmetric boundary evolution?](DIRECTIONS.md#d331) 🌱 Ours | Not linked to one yet |
-| [D383 · Can the ordered axiodilaton variation be derived on the complete instanton integration cycle?](DIRECTIONS.md#d383) 🌱 Ours | Not linked to one yet |
 | [D384 · Test the D⁶F⁴ source against the mixed two-open amplitude](DIRECTIONS.md#d384) 🌱 Ours | Not linked to one yet |
+| [D385 · Can the actual open-closed superstring ghost-dilaton sewing establish the projected D3 background identity?](DIRECTIONS.md#d385) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

@@ -6175,3 +6175,67 @@ why = "A retained-sector transport check for the same comparison, with no indepe
 [[skip]]
 result = "R1098"
 why = "Higher-derivative test of N326 in a restricted pole class. The physical scope and priority of the mixed source relation need separate checks."
+
+[[skip]]
+result = "R1110"
+why = "D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim."
+
+[[skip]]
+result = "R1111"
+why = "D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim."
+
+[[skip]]
+result = "R1112"
+why = "D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim."
+
+[[skip]]
+result = "R1113"
+why = "D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim."
+
+[[skip]]
+result = "R1114"
+why = "D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim."
+
+[[skip]]
+result = "R1115"
+why = "D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim."
+
+[[skip]]
+result = "R1116"
+why = "D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim."
+
+[[skip]]
+result = "R1117"
+why = "D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim."
+
+[[skip]]
+result = "R1118"
+why = "D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim."
+
+[[skip]]
+result = "R1119"
+why = "D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim."
+
+[[skip]]
+result = "R1120"
+why = "D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim."
+
+[[skip]]
+result = "R1121"
+why = "D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim."
+
+[[skip]]
+result = "R1122"
+why = "D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim."
+
+[[skip]]
+result = "R1123"
+why = "D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim."
+
+[[skip]]
+result = "R1124"
+why = "Restricted ghost-dilaton source or topology diagnostic. No priority or complete physical claim."
+
+[[skip]]
+result = "R1125"
+why = "Restricted ghost-dilaton source or topology diagnostic. No priority or complete physical claim."
