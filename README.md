@@ -7,7 +7,7 @@ I'm [Andrew Lee Ward](https://www.andrewleeward.com) ([ORCID iD 0009-0003-6382-2
 This repo holds all of it: the papers, code, data sources, working notes, dead ends and what we might try next. "We" means me and the AI systems I work with.
 
 > [!IMPORTANT]
-> **No outside specialist has reviewed any of this.** AI wrote most of the maths and code, and AI did the checking. Treat every result as a claim to test, not a fact to cite.
+> **No outside specialist has validated the project's mathematical results.** AI wrote most of the maths and code, and AI did the checking. Treat the research results as claims to test, not facts to cite. Two specific external outcomes are documented separately in [External outcomes](EXTERNAL-OUTCOMES.md).
 
 ## What we've found so far
 
