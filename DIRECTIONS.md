@@ -4933,7 +4933,7 @@ Evaluate the source-labelled, amputated broken-supercurrent identity in the two 
 - **Why it matters:** A single projected residual fixes the square-root correction in the common regular class. Direct bulk variation vanishes in this combination even for a finite rational lower amplitude.
 - **First step:** Take the soft limit before and after restricting bulk momenta to the brane. Compute the finite difference in the current insertion and its scalar transport using one set of sewing coordinates. Check the enhanced Fourier power only.
 - **What would kill it:** A matched residual, or a demonstrable loss of the regular polynomial restriction with its explicit surviving contribution. A separated pole count is insufficient.
-- **How it ended:** The transverse displacement and full disk comparison force the enhanced response and half-order to vanish in a common local S-matrix. A stronger two-background comparison gives a conditional Poisson equation. The light strip partners cancel explicitly. The microscopic background identity remains open. R1083–R1086.
+- **How it ended:** The transverse displacement and full disk comparison force the enhanced response and half-order to vanish in a common local S-matrix. A stronger two-background comparison gives a conditional Poisson equation. The light strip partners cancel explicitly. The microscopic background identity remains open. R1094–R1097.
 - **Grows from:** [R1057](RESULTS.md#r1057), [R1058](RESULTS.md#r1058), [R1059](RESULTS.md#r1059)
 - **What we saw:** Andrew drew attention to D376. D375 finds no exceptional polynomial output on the projected slice, but a soft subtraction can still act as an inhomogeneous source.
 - **Closest published work:** D375 FLAG and SOURCE-TEST, D365 SOFT-CUTS, D376 WARD and LSWY 1503.02077. Searched: 31 December 2026. Repository, arXiv Ward, broken supersymmetry, DBI and instanton primary searches in D375 SOURCES. D377 treats the ordinary sector. D378 targets the lower four-point source.
@@ -4965,7 +4965,7 @@ Does the mixed soft wave minus the covariant background derivative have a Q₁�
 - **Why it matters:** This tests the background premise of the D379 comparison independently of fitting any four-photon coefficient or imposing inversion symmetry.
 - **First step:** Differentiate a source-labelled regulated action twice, including the constant RR potential, ghost dilaton, instanton weight and moving cycle. Compare with U soft first at fixed generic V, then V soft. Test E in D379 COMPARISON §6.
 - **What would kill it:** An actual nonzero defect or a complete common-action identity. Rescaling sectors by a numerical fugacity at each vacuum shows why factorisation alone cannot settle this.
-- **Grows from:** [R1084](RESULTS.md#r1084), [R1086](RESULTS.md#r1086)
+- **Grows from:** [R1095](RESULTS.md#r1095), [R1097](RESULTS.md#r1097)
 - **What we saw:** The transverse scalar closes the projected polynomial Ward test, but a fixed-vacuum family can evade the differential conclusion.
 - **Closest published work:** D346 AXION, D365 SOFT-CUTS, D379 COMPARISON, 1907.10632 §1, 2205.00609 §§2–3 and 2407.06278 §§3–4. Searched: 31 December 2026. Mixed brane open-closed background independence and soft instanton literature in D379 PRIOR and COMPARISON. No direct calculation of this defect found.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d379/COMPARISON.md](explorations/five-track-audit/g49-subleading/d379/COMPARISON.md)

@@ -5605,7 +5605,7 @@ spark = "Andrew drew attention to D376. D375 finds no exceptional polynomial out
 closest = "D375 FLAG and SOURCE-TEST, D365 SOFT-CUTS, D376 WARD and LSWY 1503.02077."
 searched = "31 December 2026. Repository, arXiv Ward, broken supersymmetry, DBI and instanton primary searches in D375 SOURCES. D377 treats the ordinary sector. D378 targets the lower four-point source."
 notes = "explorations/five-track-audit/g49-subleading/d379/README.md"
-outcome = "The transverse displacement and full disk comparison force the enhanced response and half-order to vanish in a common local S-matrix. A stronger two-background comparison gives a conditional Poisson equation. The light strip partners cancel explicitly. The microscopic background identity remains open. R1083–R1086."
+outcome = "The transverse displacement and full disk comparison force the enhanced response and half-order to vanish in a common local S-matrix. A stronger two-background comparison gives a conditional Poisson equation. The light strip partners cancel explicitly. The microscopic background identity remains open. R1094–R1097."
 verdict = "partial"
 
 [[direction]]
@@ -5616,7 +5616,7 @@ question = "Does the mixed soft wave minus the covariant background derivative h
 why = "This tests the background premise of the D379 comparison independently of fitting any four-photon coefficient or imposing inversion symmetry."
 first = "Differentiate a source-labelled regulated action twice, including the constant RR potential, ghost dilaton, instanton weight and moving cycle. Compare with U soft first at fixed generic V, then V soft. Test E in D379 COMPARISON §6."
 kill = "An actual nonzero defect or a complete common-action identity. Rescaling sectors by a numerical fugacity at each vacuum shows why factorisation alone cannot settle this."
-from = ["R1084","R1086"]
+from = ["R1095","R1097"]
 spark = "The transverse scalar closes the projected polynomial Ward test, but a fixed-vacuum family can evade the differential conclusion."
 closest = "D346 AXION, D365 SOFT-CUTS, D379 COMPARISON, 1907.10632 §1, 2205.00609 §§2–3 and 2407.06278 §§3–4."
 searched = "31 December 2026. Mixed brane open-closed background independence and soft instanton literature in D379 PRIOR and COMPARISON. No direct calculation of this defect found."

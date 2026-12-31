@@ -9121,7 +9121,7 @@ why = "Polynomial divisibility by the brane minor, exact finite-field contractio
 weak = "Equal augmented ranks mod one prime do not imply a characteristic-zero or general cohomology no-go; full nonlinear source is open."
 
 [[result]]
-id = "R1083"
+id = "R1094"
 exploration = "explorations/five-track-audit/g49-subleading/d379/DISPLACEMENT.md"
 status = "proved"
 checked = "rerun"
@@ -9130,7 +9130,7 @@ why = "Independent hard-minor formula and exterior contractions, the D375 polyno
 weak = "These are polynomial identities. A physical subleading tilt requires a separate lower-source calculation."
 
 [[result]]
-id = "R1084"
+id = "R1095"
 exploration = "explorations/five-track-audit/g49-subleading/d379/COMPARISON.md"
 status = "conditional"
 checked = "read"
@@ -9139,7 +9139,7 @@ why = "Subtract the full disk scaled at one vacuum. The neutral continuum and pr
 weak = "Fixed-vacuum sewing alone admits a frozen fugacity countermodel. No direct global mixed string-field construction or independent specialist validation."
 
 [[result]]
-id = "R1085"
+id = "R1096"
 exploration = "explorations/five-track-audit/g49-subleading/d379/SOURCE.md"
 status = "conditional"
 checked = "read"
@@ -9148,7 +9148,7 @@ why = "All zero-excess massless graphs cancel in the comparison. The two cut log
 weak = "Inversion is an extra input for the divisor constants. A bulk-irreducible subtraction needs its own matching. No all-charge cycle determination."
 
 [[result]]
-id = "R1086"
+id = "R1097"
 exploration = "explorations/five-track-audit/g49-subleading/d379/SEWING.md"
 status = "proved"
 checked = "read"

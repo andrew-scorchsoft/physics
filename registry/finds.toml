@@ -6160,7 +6160,7 @@ id = "N326"
 title = "A transverse brane scalar tests the mixed D⁴F⁴ D-term after a physical pole comparison"
 use = "Researchers testing D3 instanton amplitudes can look for an explicit surviving lower source or a failure of the ordered background identity."
 size = "useful"
-results = ["R1083","R1084","R1085"]
+results = ["R1094","R1095","R1096"]
 closest = "Lin, Shao, Wang and Yin (1503.02077) (2.47), §§2–3 and Scheinpflug, Wang and Yin (2602.21281v1) §5. D375 and D377 supply the polynomial classification."
 ours = "One displacement detects the entire p⁸ projection. A frozen disk comparison and ordered scalar limits give a conditional Poisson equation and a sharp microscopic test. The proposed modular answer itself is known."
 search = "light"
@@ -6169,5 +6169,5 @@ paper = "maybe"
 paper_note = "The physical premises and the distinction from a linear D-term argument need independent string-theory scrutiny before treating this as a protection theorem."
 
 [[skip]]
-result = "R1086"
+result = "R1097"
 why = "A retained-sector transport check for the same comparison, with no independent priority claim."
