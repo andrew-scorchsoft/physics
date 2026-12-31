@@ -307,6 +307,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D362 · Can quantum regulator and local subgraph effects spoil the fixed-area tensor two-loop cancellation?](#d362) | Done | Do evanescent numerators, supersymmetric local counterterms, chiral measure effects or LSZ/contact matching introduce a shear-dependent degree-eight coefficient invisible to the D360 six-dimensional cut representative, and can an independent physical matching condition eliminate it? |
 | Not yet | [D363 · Can the ultraviolet completion of the wrapped M5 fix the D3 four-photon half-order?](#d363) | Done | Which marked mixed states and quantum contact terms survive decompactification before weak coupling, and can their charge-one coefficient be fixed or bounded in the same finite subtraction as SWY? |
 | Not yet | [D364 · Can a direct IIB pair insertion and relative supersymmetry test fix the omitted-state contribution?](#d364) | Done | In a compact Dirichlet D3 description, what is the lowest allowed physical two-closed winding-pair and four-open photon amplitude or cut, including endpoint contact companions and full relative graded state sum? Can its charge-one half-order be determined or excluded without the M5 quantum matching? |
+| Not yet | [D365 · Can the physical opposite-chirality double-soft bulk source directly read the D3 instanton square-root correction?](#d365) | Done | Can a completed four-photon plus two top axiodilaton source amplitude, in one canonical Einstein-frame hard subtraction, determine the D364 covariant Hessian of the physical charge-one D4F4 coefficient through relative square-root order, including logs? |
 | Not yet | [D366 · Can the charge-one D3 inclusive absorption be matched at moving string energy?](#d366) | Parked | Does a physical first-harmonic absorption or connected D4 displacement calculation give the required order-y⁻¹ᐟ² remainder in the common hard subtraction, including the low-energy endpoint? |
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Done | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
@@ -4668,6 +4669,22 @@ In a compact Dirichlet D3 description, what is the lowest allowed physical two-c
 - **What we saw:** Andrew asked for an ambitious Pro continuation plus complementary native Dot agents; split M-theory ultraviolet matching and direct IIB physical source/selection work.
 - **Closest published work:** SWY 2602.21281v1; Lin et al. 1503.02077; D345 ANNULUS, D346 SOFT, D356 HARD, D362 WRAPPED-MIXED. Searched: 31 December 2026: related searches for supervertex, winding, mixed brane photon terms; primary-source review and independent novelty search planned.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d364/README.md](explorations/five-track-audit/g49-subleading/d364/README.md)
+
+<a id="d365"></a>
+### D365 · Can the physical opposite-chirality double-soft bulk source directly read the D3 instanton square-root correction?
+
+**Not scored yet · Done**
+
+Can a completed four-photon plus two top axiodilaton source amplitude, in one canonical Einstein-frame hard subtraction, determine the D364 covariant Hessian of the physical charge-one D4F4 coefficient through relative square-root order, including logs?
+
+- **Why it matters:** R949 removes the leading and ordinary constant powers exactly. It offers a direct IIB source target independent of D363 omitted M5 spectrum/UV matching and D356's previously parked single-source and two-graviton comparison.
+- **First step:** Derive actual anti-instanton-chirality top scalar disk sources, soft Ward and physical finite contacts, instanton measure/log derivative grading, anti-MRV amplitude constraints and independent protected calibrations. Attack the required marked mixed six-point observable and identify the first missing physical input; do not duplicate D363.
+- **What would kill it:** A matched nonzero or zero double-top half coefficient, or explicit physical obstruction to inferring it from the chiral source or protected lower rows.
+- **How it ended:** Exact leading double-top mixed/exceptional cumulants, finite scalar and Maxwell soft transport, actual displaced stub response and variable chart compensation, incomplete two-dilaton/RR matching diagnostics, and unique anti-MRV local p8 vertex with two scalar Ward recursions. The full physical interacting six-point source and common subtraction remain open.
+- **Grows from:** [R764](RESULTS.md#r764), [R855](RESULTS.md#r855), [R856](RESULTS.md#r856), [R911](RESULTS.md#r911), [R949](RESULTS.md#r949), [R951](RESULTS.md#r951)
+- **What we saw:** Andrew asked whether another native Dot swarm would be useful during the D363 Pro job. D364 produced a covariant double-top detector that offers a sharply different target.
+- **Closest published work:** SWY 2602.21281v1; LSWY 1503.02077v3 §2,3; D356 TWO-WAVE and RESIDUAL; D364 SOFT-HESSIAN and CUTS. Searched: 31 December 2026: repo related searches for top scalar, axiodilaton and anti-MRV; prior R764 linear soft D-term obstruction and R949 exact detector. Primary literature and physical contact search planned.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d365/README.md](explorations/five-track-audit/g49-subleading/d365/README.md)
 
 <a id="d366"></a>
 ### D366 · Can the charge-one D3 inclusive absorption be matched at moving string energy?

@@ -8031,6 +8031,60 @@ why = "Exact contour current and position derivative, analytic long projector, m
 weak = "Not a canonical BV/quantum hard subtraction or uniform infinite tower proof; finite exchange reassignments, unphysical states and sewing weights not controlled."
 
 [[result]]
+id = "R970"
+exploration = "explorations/five-track-audit/g49-subleading/d365/TOP-SOURCE.md"
+status = "proved"
+checked = "again"
+claim = "The ordinary canonical coordinate scalar cubic sew for two on-shell same-top soft waves has a finite inverse-pole term which converts the direct source Taylor variation into its covariant Hessian; for the classical holomorphic D-instanton factor the two terms cancel exactly."
+why = "Actual IIB scalar sigma-model cubic contractions, closed TT sewing, normal-coordinate derivative, independent cold algebra check."
+weak = "Ordinary local scalar sector; not the completed physical mixed disk/annulus soft matching or full coefficient."
+
+[[result]]
+id = "R971"
+exploration = "explorations/five-track-audit/g49-subleading/d365/MEASURE-TOP.md"
+status = "proved"
+checked = "again"
+claim = "Within the actual leading SWY saturated collective measure with fixed Einstein displacement, the double-top source cumulants cancel. Direct/product contributions in raw auxiliary, post-auxiliary and integrated displacement charts are respectively ±9/16, ∓17/16 and ∓7/8, with zero total. A regular relative half contribution is not killed by this filter."
+why = "Independent auxiliary contour Gaussian and mixed radial gamma integrals; exact chart scaling, Jacobian and shifted shape checks."
+weak = "Leading action and prescribed measure only; does not establish other interacting quantum source contributions."
+
+[[result]]
+id = "R972"
+exploration = "explorations/five-track-audit/g49-subleading/d365/MEASURE-TOP.md"
+status = "conditional"
+checked = "again"
+claim = "The known displaced ξW fixed-stub cell gives nonzero normalized double-top response −3m₂ ε/16+O(ε³), ε=4 log(α_stub)√a. Exact invertible coordinate transport moves the same half term into a measure/source Jacobian; variable-stub detector shift determines necessary opposite compensation."
+why = "Exact displaced coefficient derivative, uniform one-sided radial bound, two coordinate quadratures and independent Taylor moment check."
+weak = "Actual specified cell and regular local displacement chart only. Physical complementary finite contact/measure and boundary matching not computed; not a physical nonzero half."
+
+[[result]]
+id = "R973"
+exploration = "explorations/five-track-audit/g49-subleading/d365/SOFT-CUTS.md"
+status = "conditional"
+checked = "again"
+claim = "In canonical local D3 Maxwell/axion and IIB scalar theory the simultaneous same-top soft external-leg sequential and quadratic cancelled propagators cancel raw photon normalization; the scalar merge is the sigma connection and TT graviton cubic vanishes. Regular protected lower source sewings have integer coupling powers."
+why = "Exact generic soft-current two helicities and recoil paths, scalar/graviton contractions and radial IR bound, independent cold audit."
+weak = "Matched local source and generic soft chart; does not prove common finite mixed DD/ND quantum hard matching or uniform full tower."
+
+[[result]]
+id = "R974"
+exploration = "explorations/five-track-audit/g49-subleading/d365/TRANSPORT.md"
+status = "conditional"
+checked = "again"
+claim = "An exact complex canonical same-top τ-fixed geodesic makes g_B affine. A pure-DD two-NSNS dilaton screen disk gives distinct finite cap constants under incomplete power-edge subtraction, and the symmetric zero-momentum RR representative loses constant C0. Completing finite source/LSZ/exceptional phase transport is essential."
+why = "Geodesic, exact matter Beta relation and total-derivative edge, RR primary-source comparison and independent transport audit."
+weak = "Fixed incomplete cap prescription, not an ambiguity of fully matched physical string amplitude; full BRST/ghost/vertical cells uncomputed."
+
+[[result]]
+id = "R975"
+exploration = "explorations/five-track-audit/g49-subleading/d365/ANTIMRV.md"
+status = "proved"
+checked = "rerun"
+claim = "For generic local on-shell p8 four-open two-top anti-MRV kinematics there is a unique nonzero polynomial up to overall normalization. Explicit p9 and p10 local seven- and eight-point seeds satisfy the first two transverse scalar soft Ward recursions in the stated class."
+why = "Polynomial denominator exclusion, little-group/Bose constraints, exact Grassmann computations and 7584 generic interpolation coefficient tests for the second recursion."
+weak = "Not the full nonlinear broken supersymmetry completion or physical charged coupling; protected residues alone do not fix it."
+
+[[result]]
 id = "R952"
 exploration = "explorations/five-track-audit/g49-subleading/d363/BULK.md"
 status = "conditional"
@@ -8101,3 +8155,12 @@ checked = "again"
 claim = "Crossing, identical-scalar elastic disks, the canonical tree and full leading logarithm still admit a finite-exponential-type analytic control with an arbitrary charge-one half shift and unchanged jumps."
 why = "The first profile fails the physical zeroth disk. A modified positive Stieltjes profile has uniform slack, checked independently against both infrared cuts and the entire addition."
 weak = "No common inelastic analytic completion, higher infrared matching or modular string amplitude. It tests a proposed weakening of the growth hypothesis only."
+
+[[result]]
+id = "R960"
+exploration = "explorations/five-track-audit/g49-subleading/d363/INTERVAL.md"
+status = "conditional"
+checked = "again"
+claim = "A compact logarithmic average of the D365 double-top response gives an exact three-coupling difference of the D363 signed moment. Given the leading limit, a finite scaled average is equivalent to a finite local half coefficient, subject to integrated source matching."
+why = "Factor the covariant Hessian into two first-order derivatives, integrate twice and invert both shift factors. An independent telescoping check includes the logs, signs and displaced auxiliary cell."
+weak = "The actual completed two-top source and its common hard matching are missing. An individual stub-dependent term does not fix the result."

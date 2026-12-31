@@ -2,7 +2,7 @@
 
 **Decision on 31 December 2026 — open.** We can exclude an entire family of **real production** contributions from a specified dispersive measurement. We can also identify one inclusive observable with absolute normalisation that would decide the question. We cannot evaluate it, prove all of its analytic hypotheses in string theory or exclude a virtual contribution through lighter states. This reaches the observable criterion (C) conditionally. It supplies neither a value (A) nor a complete exclusion (B). No specialist has reviewed it.
 
-Andrew Ward asked for ultraviolet matching beyond the fixed-area cancellation and directed attention to the new merge during the calculation (paraphrase). OpenAI Codex agents did the derivations, calculations and adversarial checks. Starting point [#184](https://github.com/andrew-scorchsoft/physics/pull/184), updated through [#186](https://github.com/andrew-scorchsoft/physics/pull/186). The [direct IIB work](../d364/README.md) is separate. The [source survey](SOURCES.md) and [dispersion comparison](PRIOR-FORWARD.md) record prior work. There is no priority claim.
+Andrew Ward asked for ultraviolet matching beyond the fixed-area cancellation and directed attention to both new merges during the calculation (paraphrase). OpenAI Codex agents did the derivations, calculations and adversarial checks. Starting point [#184](https://github.com/andrew-scorchsoft/physics/pull/184), updated through [#187](https://github.com/andrew-scorchsoft/physics/pull/187). The [direct IIB work](../d364/README.md) is separate. The [source survey](SOURCES.md) and [dispersion comparison](PRIOR-FORWARD.md) record prior work. There is no priority claim.
 
 ## The measurement
 
@@ -35,9 +35,11 @@ Sum over the full physical initial column including phase space in this partial-
 * [Quantum chiral comparison](CHIRAL.md) and [audit](AUDIT-CHIRAL.md). Including the crossed evanescent poles gives the full scalar control and a finite match removes it. For the leading tensor sector the opening of the remaining line is suppressed beyond degree eight **if** a common local subtraction commutes with marking that line and the renormalised six-leg Ward identities hold. This identifies a test for an actual quantum measure. It leaves a nonlocal completion and anomaly or inflow effects open.
 * [D4 static response](TRANSFER.md), [window](WINDOW.md) and [audit](AUDIT-DUAL.md). The connected fourth derivative of the twisted displacement functional gives a separate signed test, with six cyclic orderings, a neutral denominator, virtual states and matched LSZ residues. Its curvature and four-open benchmarks fix the constants. For the stated completed threshold density 1+a√e and no logarithm, c_half=a/(2√2). Neither a bound-state index nor fixed-radius smoothness computes a. The [one-wave test](PROBE.md) uses differences over a finite interval in y to avoid differentiating an uncontrolled asymptotic series.
 
-## What changed after #186
+## What changed after #186 and #187
 
-[D364](../d364/README.md) supplies nonzero restricted pair disks. Their existence fits the crossed source here. Its [two-bulk continuum cut](../d364/CUTS.md) begins at p¹⁶, exactly the multiplicity bound for two bulk particles in AUDIT-ARC. The estimate above controls the **integrated** real heavy-production tail left open there. The [fixed-gap Ward result](../d364/WARD.md) concerns a homogeneous regular graded trace. The physical signed absorption uses squared transition amplitudes before Fourier projection. These operations need not agree. D364's [moving open pole](../d364/FLUX-SOFT.md) is one reason to retain exchanges. With D=y∂y, our one-wave response is DR under soft matching, while the [covariant double insertion](../d364/SOFT-HESSIAN.md) measures (D+1)DR/4 and gives −1/16 on y⁻¹ᐟ². The separate [D365 preliminary source checks](https://github.com/andrew-scorchsoft/physics/blob/7fa0a0683e7d3d2985403ea3dfe567acb9fb0754/explorations/five-track-audit/g49-subleading/d365/LIVE.md) test its leading cancellation. We did not use the ongoing calculation to infer the unknown coefficient or edit either investigation.
+[D364](../d364/README.md) supplies nonzero restricted pair disks. Their existence fits the crossed source here. Its [two-bulk continuum cut](../d364/CUTS.md) begins at p¹⁶, exactly the multiplicity bound for two bulk particles in AUDIT-ARC. The estimate above controls the **integrated** real heavy-production tail left open there. The [fixed-gap Ward result](../d364/WARD.md) concerns a homogeneous regular graded trace. The physical signed absorption uses squared transition amplitudes before Fourier projection. These operations need not agree. D364's [moving open pole](../d364/FLUX-SOFT.md) is one reason to retain exchanges. With D=y∂y, our one-wave response is DR under soft matching, while the [covariant double insertion](../d364/SOFT-HESSIAN.md) measures (D+1)DR/4 and gives −1/16 on y⁻¹ᐟ².
+
+[The D365 double-top calculation](../d365/README.md) gives cancelling leading marks and a **nonzero section-dependent** term for an auxiliary cell. The new [integrated comparison](INTERVAL.md) converts the completed two-top source into a three-coupling measurement of the same signed moment. It removes the leading and ordinary 1/y powers, separates a half-order log and requires only an integrated bound on the transfer error. The individual cell cannot fix that bound or a physical sign. D364 and D365 are unchanged.
 
 ## Reproduction and open question
 
@@ -46,7 +48,7 @@ From the repository root, with Python 3, SymPy, NumPy, SciPy and mpmath availabl
 ```bash
 set -e
 export OPENBLAS_NUM_THREADS=1
-for study in d360 d362 d363 d364; do
+for study in d360 d362 d363 d364 d365; do
   (cd "explorations/five-track-audit/g49-subleading/$study"
    for script in check*.py; do python -B "$script"; done)
 done
@@ -54,6 +56,6 @@ python tools/build.py
 python tools/check.py
 ```
 
-The 20 D363 scripts and 36 comparison scripts passed. Tests cover explicit formulae, numerical examples and failure cases. They cannot check an unknown S matrix. Independent AI readers reviewed the main reductions. The paired interpolation upper bound and extension of the finite-type control to coherent open polarisations are additional internal calculations. No external validation.
+The 21 D363 scripts and 45 comparison scripts passed. Tests cover explicit formulae, numerical examples and failure cases. They cannot check an unknown S matrix. Independent AI readers reviewed the main reductions. The paired interpolation upper bound and extension of the finite-type control to coherent open polarisations are additional internal calculations. No external validation.
 
 **The next decisive question** is whether the complete first Fourier coefficient of the finite-energy absorption, including its dependence on y at moving string energy, obeys the imaginary-energy reconstruction with a controlled order-y⁻¹ᐟ² remainder. A specialist with access to the exact amplitude can test (3) of FORWARD at nonzero imaginary energy first. A failure tests the analytic or matching hypotheses before the local coefficient is inferred. Alternatively one can compute the normalised connected D4 response in TRANSFER (1) with its virtual and neutral subtractions. No calculation here fixes that response.

@@ -4900,3 +4900,10 @@ Every result that still stands is either above or here.
 | [R957](RESULTS.md#r957) | D363 conditional matching result or mathematical control built from known ingredients. No priority determination or UV-complete physical coefficient. |
 | [R958](RESULTS.md#r958) | D363 conditional matching result or mathematical control built from known ingredients. No priority determination or UV-complete physical coefficient. |
 | [R959](RESULTS.md#r959) | D363 conditional matching result or mathematical control built from known ingredients. No priority determination or UV-complete physical coefficient. |
+| [R960](RESULTS.md#r960) | Finite-difference application of the D364 and D365 Hessian to the D363 measurement. No novelty or physical value claimed. |
+| [R970](RESULTS.md#r970) | Restricted mathematical source identity or actual selected-cell benchmark using published ingredients; priority not established and no physical IIB half-order result claimed. |
+| [R971](RESULTS.md#r971) | Restricted mathematical source identity or actual selected-cell benchmark using published ingredients; priority not established and no physical IIB half-order result claimed. |
+| [R972](RESULTS.md#r972) | Restricted mathematical source identity or actual selected-cell benchmark using published ingredients; priority not established and no physical IIB half-order result claimed. |
+| [R973](RESULTS.md#r973) | Restricted mathematical source identity or actual selected-cell benchmark using published ingredients; priority not established and no physical IIB half-order result claimed. |
+| [R974](RESULTS.md#r974) | Restricted mathematical source identity or actual selected-cell benchmark using published ingredients; priority not established and no physical IIB half-order result claimed. |
+| [R975](RESULTS.md#r975) | Restricted mathematical source identity or actual selected-cell benchmark using published ingredients; priority not established and no physical IIB half-order result claimed. |

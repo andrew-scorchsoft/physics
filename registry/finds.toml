@@ -5647,6 +5647,30 @@ result = "R951"
 why = "Restricted physical source test and matching obstruction; priority not established and no physical half-order result claimed."
 
 [[skip]]
+result = "R970"
+why = "Restricted mathematical source identity or actual selected-cell benchmark using published ingredients; priority not established and no physical IIB half-order result claimed."
+
+[[skip]]
+result = "R971"
+why = "Restricted mathematical source identity or actual selected-cell benchmark using published ingredients; priority not established and no physical IIB half-order result claimed."
+
+[[skip]]
+result = "R972"
+why = "Restricted mathematical source identity or actual selected-cell benchmark using published ingredients; priority not established and no physical IIB half-order result claimed."
+
+[[skip]]
+result = "R973"
+why = "Restricted mathematical source identity or actual selected-cell benchmark using published ingredients; priority not established and no physical IIB half-order result claimed."
+
+[[skip]]
+result = "R974"
+why = "Restricted mathematical source identity or actual selected-cell benchmark using published ingredients; priority not established and no physical IIB half-order result claimed."
+
+[[skip]]
+result = "R975"
+why = "Restricted mathematical source identity or actual selected-cell benchmark using published ingredients; priority not established and no physical IIB half-order result claimed."
+
+[[skip]]
 result = "R952"
 why = "D363 conditional matching result or mathematical control built from known ingredients. No priority determination or UV-complete physical coefficient."
 
@@ -5677,3 +5701,7 @@ why = "D363 conditional matching result or mathematical control built from known
 [[skip]]
 result = "R959"
 why = "D363 conditional matching result or mathematical control built from known ingredients. No priority determination or UV-complete physical coefficient."
+
+[[skip]]
+result = "R960"
+why = "Finite-difference application of the D364 and D365 Hessian to the D363 measurement. No novelty or physical value claimed."
