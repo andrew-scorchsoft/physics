@@ -93,6 +93,18 @@ assert dd() == {0: 1} and dd(F) == {}
 assert dd(A, F) == {1: 1}
 
 # The only possible mixed words have precisely two charged insertions.
+# Enumerate the full pair budget, including one lifted DD spinor on WW.
+pairs = [(W,W),(W,M),(M,M)]
+hits = {}
+for j, pair in enumerate(pairs):
+    for a, f in product(range(2), repeat=2):
+        if 4+j+2*a+3*f >= 8:
+            continue
+        for r, mult in mixed(*pair, *([A]*a+[F]*f)).items():
+            if r:
+                hits[j,a,f,r] = mult
+assert hits == {(0,0,0,8):1, (0,0,1,7):1, (1,1,0,7):1, (2,0,0,6):1}
+assert mixed(W,W,T) == {7:1} and mixed(W,W,[s for s in F if s not in T]) == {}
 assert mixed(W, W) == {0: 1, 8: 1} and mixed(W, W, A) == {}
 assert mixed(W, M) == {} and mixed(W, M, A) == {7: 1}
 tangent = [v+(0, 0, 0) for v in vectors(2)]
@@ -103,7 +115,7 @@ assert mixed(M, M) == {6: 1}
 # Descents, including the opposite-spin ghost at the Ramond node.
 assert mixed(M, Mdual) == {0: 1, 8: 1} and mixed(W, Mdual) == {}
 assert mixed() == {0: 1, 8: 1}
-print("Mixed r>0: WW at 8, MM at 6, WMA at 7. No proper MM cap.")
+print("Mixed r>0: WW at 8, MM at 6, WMA and WWΨ at 7. No proper MM cap.")
 
 # r J's with one R twist or one NS twist and a canonical node, counting an R seam.
 for n in range(1, 6):
