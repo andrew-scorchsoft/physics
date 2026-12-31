@@ -294,7 +294,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D350 · What is the calibrated dotted annulus divergence with one displacement and one lifted fermion?](#d350) | Done | Does the χλ row of the zero-flux quantum Ward identity, with two mixed sew ends, agree with the sixteen-probe neutral slope in the very same physical hard prescription? |
 | Not yet | [D351 · Can the full marked annulus endpoint and quantum parameter be matched in admissible physical sections?](#d351) | Done | Does the leading chiral marked ground cancellation survive actual coupled plumbing corners, full mixed BPZ tower, quantum supersymmetry parameter and companion source/closed partitions, with physical hard marks? |
 | Not yet | [D352 · Does the finite DD Ramond seam cancel after the physical external derivative?](#d352) | Done | For the chi-lambda annulus test does the finite hard logarithmic density agree with the completed one after restoring the same external probes, period and retained exchanges? |
+| Not yet | [D353 · Do the linear-flux rows and the ordered hard comparison add anything beyond one zero-flux number?](#d353) | Done | In the charge-one D^4F^4 half-order, does I_J=P1-P2+P3 vanish once every regular change of generator, chart and source map is allowed, and does the ordered hard mismatch v2-2v1+v0 receive any contribution at relative order sqrt(g_B) from the exterior or from lower cylinder cuts? |
 | Not yet | [D354 · Does the first excited ghost in the marked DD neck have a compensating inner contraction?](#d354) | Idea | On a single transported composite physical-source insertion, does the level-one c d^2xi exp(-2phi) exterior trace pair nontrivially with the inner three-mark state and its adjacent vertical partners? |
+| Not yet | [D355 · Do four finite disk constants show whether the linear-flux row vanishes, without supersymmetry?](#d355) | Idea | In the section and subtraction used for the hard four-photon amplitude, is F_gg - F_gl - F_lg + F_ll zero, where F_XY is the finite constant left by sewing two mixed cubic vertices with a photon (g) or lifted fermion (l) on each side? |
 | Not yet | [D36 · Test the charged sequence at nonzero momentum](#d36) | Done | Can a fixed analytic theory still have infinitely many areas at the same three inputs if the states are required to have no growing modes at any spatial momentum? |
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Done | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
@@ -4449,6 +4451,22 @@ For the chi-lambda annulus test does the finite hard logarithmic density agree w
 - **Closest published work:** MSV 1907.10632v2 (5.5), Sen 1501.00988v2 §6, SWY 2602.21281v1 (A.22–31), Barman et al. 2606.06596v1 §6.8.4. Searched: 31 December 2026 D351 SEARCH including the closing literature and public code screen. No matching calculation found.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d351/README.md](explorations/five-track-audit/g49-subleading/d351/README.md)
 
+<a id="d353"></a>
+### D353 · Do the linear-flux rows and the ordered hard comparison add anything beyond one zero-flux number?
+
+**Not scored yet · Done**
+
+In the charge-one D^4F^4 half-order, does I_J=P1-P2+P3 vanish once every regular change of generator, chart and source map is allowed, and does the ordered hard mismatch v2-2v1+v0 receive any contribution at relative order sqrt(g_B) from the exterior or from lower cylinder cuts?
+
+- **Why it matters:** D349-D351 leave three unknowns, I_q, I_J and the hard second difference. If the last two are fixed by structure, one zero-flux calculation decides the coefficient.
+- **First step:** Solve every row of the dotted Ward identity on the light charged block with the most general regular covariant first correction to the generator, including ordinary gaugino normal terms and a quantum anomaly. Separately count and match the exterior expansion with the actual source insertions.
+- **What would kill it:** A regular covariant solution with I_J nonzero, or an allowed source insertion with a nonzero second difference that is not already counted.
+- **How it ended:** I_J=0 follows from a complete regular dotted Ward system in the full photon triplet, and an exact counterexample shows parallel photons are not enough; the hard section is not shown to carry that system. Fixed separation cannot supply the half-order under the genus expansion, but the hard mismatch is only conditionally zero and four exact countermodels pass the cut, protected-zero and supersymmetry tests. If both premises hold one saturated zero-flux slope decides the coefficient. The physical coefficient remains undetermined.
+- **Grows from:** [R880](RESULTS.md#r880), [R882](RESULTS.md#r882), [R885](RESULTS.md#r885), [R891](RESULTS.md#r891), [R892](RESULTS.md#r892)
+- **What we saw:** D349 found two chart-invariant rows and D350 a tree value for one of them, but neither said which regular quantum terms could move I_J.
+- **Closest published work:** SWY 2602.21281v1 (2.14-26), (3.3-16), MSV 1907.10632v2 (5.5), Green-Gutperle hep-th/0002011v2 sections 3-4, D349 DESCENT and WARD-REF. Searched: 31 December 2026 repository search and D349-D351 literature screens. A fresh search is part of this direction.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d353/README.md](explorations/five-track-audit/g49-subleading/d353/README.md)
+
 <a id="d354"></a>
 ### D354 · Does the first excited ghost in the marked DD neck have a compensating inner contraction?
 
@@ -4463,6 +4481,21 @@ On a single transported composite physical-source insertion, does the level-one 
 - **What we saw:** The two superghost-derivative Wick tests in D352 CORNER agree for the ground but differ at the first excited level.
 - **Closest published work:** SWY 2602.21281v1 A.28, MSV 1907.10632v2 5.5, Barman et al. 2606.06596v1 Appendix B, Cattaneo and Mnev 2605.30558v2 theorem 5.1. Searched: 31 December 2026 D352 SEARCH: primary quantum BV and explicit vertical-cell comparators; no claim of novelty for this component.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d352/CORNER.md](explorations/five-track-audit/g49-subleading/d352/CORNER.md)
+
+<a id="d355"></a>
+### D355 · Do four finite disk constants show whether the linear-flux row vanishes, without supersymmetry?
+
+**Not scored yet · Idea**
+
+In the section and subtraction used for the hard four-photon amplitude, is F_gg - F_gl - F_lg + F_ll zero, where F_XY is the finite constant left by sewing two mixed cubic vertices with a photon (g) or lifted fermion (l) on each side?
+
+- **Why it matters:** It equals -I_J. A non-zero value refutes the complete dotted Ward identity on that section, and zero removes one of the two local unknowns without assuming it.
+- **First step:** Evaluate the four mixed disks with one picture average and the full displaced pole removed, first in the symmetric plumbing chart where all four constants should agree, then with the vertical pieces and unequal stubs of the hard section.
+- **What would kill it:** Show that the vertical pieces are common to all four disks for every admissible section, or that the hard section can be moved to the symmetric one without changing the other finite terms.
+- **Grows from:** [R899](RESULTS.md#r899), [R900](RESULTS.md#r900)
+- **What we saw:** Only four of the eight D315 block coefficients enter I_J, and they enter as a double difference in which any constant common to the channel cancels.
+- **Closest published work:** SWY 2602.21281v1 (2.14-26) and appendix B, D315 POLES section 3, D349 DISK and STRIP, D351 SOURCE. Searched: 31 December 2026 D353 SEARCH: arXiv, INSPIRE and OpenAlex citations of SWY, Semantic Scholar, GitHub names and web. Two Zenodo phrase searches only.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d353/ROWS.md](explorations/five-track-audit/g49-subleading/d353/ROWS.md)
 
 <a id="d36"></a>
 ### D36 · Test the charged sequence at nonzero momentum
