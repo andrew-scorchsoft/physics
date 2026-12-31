@@ -5014,6 +5014,24 @@ ours = "We found no earlier proof of the bulk integral for all k, and no earlier
 search = "light"
 searched = "30 December 2026: INSPIRE citations and full text, arXiv, OpenAlex, Zenodo and the web for the integral. The factorisation argument had a short web search on 31 December, and a word search of hep-th/0211250, 0807.1666 and 1111.6709. See explorations/five-track-audit/g49-all-k/reviews/prior-work.md."
 paper = "maybe"
-paper_note = "It could become version 5 of Gravity 49 or a short paper of its own. Wuebben read; fresh native review supplies candidate estimate repairs. First verify the repairs and physical quartic action, and finish the priority search."
+paper_note = "It could become version 5 of Gravity 49 or a short paper of its own. Wuebben read; fresh native review supplies candidate estimate repairs. The quartic action has since been derived from the disk (R752). The integration cycle (D307) and the priority search remain."
 notes = "explorations/five-track-audit/g49-all-k/README.md"
 tell = "The authors of 2602.21281 can check the factor of i in (4.11) and the power of k in (4.14) directly. Hold outreach pending full proof and action validation."
+
+[[find]]
+id = "N320"
+title = "The four-boson disk for several D-instantons on a D3-brane, one colour ordering at a time"
+use = "Anyone extending the 2026 one-instanton calculation to more instantons gets the contact term that no longer cancels, its sign, and a warning about cutoffs that fake a squared trace."
+size = "small"
+results = ["R752"]
+closest = "Scheinpflug, Wang and Yin 2602.21281 Appendix B do k = 1. Maccaferri and Merlano 1801.07607 and 1905.04958 have both moment maps at zero momentum for general k. Polchinski hep-th/9611050 says the larger brane’s D-term drops out at infinite volume."
+ours = "We found no earlier example of this disk for general k with orderings kept apart, or of anyone noting that the Appendix B cancellation needs k = 1. The resulting action is the expected one and isn’t ours."
+search = "full"
+searched = "31 December 2026: arXiv, INSPIRE, OpenAlex, Zenodo and the web, all four papers citing 2602.21281, and its public notebook. See explorations/five-track-audit/g49-physical-action/reports/prior-work.md for what we couldn’t open."
+paper = "maybe"
+paper_note = "A section of a possible version 5 of Gravity 49. The integration cycle (D307) stays an assumption."
+notes = "explorations/five-track-audit/g49-physical-action/README.md"
+
+[[skip]]
+result = "R753"
+why = "The squared trace and its volume dependence are known physics. This records when the divisor sum stops applying."

@@ -31,7 +31,7 @@ Literal print:
 
 Supercharges (parameter ξ_{α̇A}, 8 of them; gauge c_ll=C,c_tt=1,c_a=-1,c_m=-2,c_1=c_2=-i, i.e. the uniform rule):
  δχa=Σ̄_a^{AB}ε̂^{α̇β̇}ξ_{α̇A}λ_{β̇B};  δa_{αα̇}=4ξ_{α̇A}θ_α^A;  δw_α̇=-4i ξ_{α̇A}μ^A;  δw̄^{α̇}=4i ε̂^{α̇β̇}ξ_{β̇A}μ̄^A;
- δλ_{β̇B}=2[χa,χb](Σ_aΣ̄_b)_B^A ξ_{β̇A} + (1/2C) P^c τ^c_{β̇α̇}ξ_{α̇B};  δθ_β^B=-2 Σ̄_a^{BA}ε̂^{β̇α̇}[χa,a_{ββ̇}]ξ_{α̇A};
+ δλ_{β̇B}=2[χa,χb]·(Σ_aΣ̄_b)_B^A ξ_{β̇A} + (1/2C) P^c τ^c_{β̇α̇}ξ_{α̇B};  δθ_β^B=-2 Σ̄_a^{BA}ε̂^{β̇α̇}[χa,a_{ββ̇}]ξ_{α̇A};
  δμ^B=-2i Σ̄_a^{BA}ε̂^{β̇α̇}χa w_β̇ ξ_{α̇A};  δμ̄^B=2i Σ̄_a^{BA} w̄^{α̇}χa ξ_{α̇A}.
 Checks (verifyA.py) EXACT-COMPUTER: k=2,3,4; C=1,2,8: bosonic-bosonic-bosonic-fermion part of δS residual 0; cubic fermion part residual 0 (k=2,3,4).
 Each term is a chain/trace of length ≤4, so k=4 random-integer tests see no trace identities; that is why I read it as all-k (Schwartz-Zippel, not a written proof).

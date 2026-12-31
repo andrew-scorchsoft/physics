@@ -3,7 +3,7 @@
 Search date: 31 December 2026 (UTC). Literature agent; no specialist has checked this.
 Labels: KNOWN = in a source opened here. "We found no earlier example" = only that, in the searches listed.
 Notation: W^c = wbar tau^c w is a k x k matrix. For one D3 (N=1) the D3-side moment map squared, Tr_N(w tau wbar)^2, equals (Tr_k W^c)^2.
-Downloaded sources are in `/tmp/claude-0/s/252636413824/scratchpad/agent-prior/dl/<arXiv id>/`; paper sources already held are in the shared `src/`.
+Downloaded sources are in `(agent workspace)/dl/<arXiv id>/`; paper sources already held are in the shared `src/`.
 
 ## 1. Short answers
 

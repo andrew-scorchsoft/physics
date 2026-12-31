@@ -340,6 +340,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N315](#n315) | A finite pair of combs with opposite verdicts at matched coupling | 🔢 Numerical | 🔎 Full search | In [G51](PAPERS.md#g51) |
 | [N317](#n317) | Two sharp width tests for a soft forward amplitude | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N318](#n318) | A finite crystal error bound for the two-angle comb comparison | 🔗 Conditional | 🔎 Full search | Maybe a paper |
+| [N320](#n320) | The four-boson disk for several D-instantons on a D3-brane, one colour ordering at a time | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 
 ## Papers worth writing next
 
@@ -4585,10 +4586,24 @@ The strongest case comes first. None of these is ready yet.
 - **Closest earlier work:** Dorey, Hollowood and Khoze (hep-th/0011247 (1.12), hep-th/0105090 (4.8)) state the number for all k by indirect arguments. Carron (0811.3870) proves that Nakajima’s metric is quasi-asymptotically locally Euclidean. Wuebben (Zenodo 25582954, 23 December 2026) uses a two-scale cluster argument on the same spaces. Full author-hosted paper read 31 December: Theorem 1.1 concerns twisted L² Dolbeault–Dirac kernels; Proposition 3.2 and Appendix A give overlapping product/coercivity bounds, not the bulk Euler integral.
 - **What we add:** We found no earlier proof of the bulk integral for all k, and no earlier derivation of the phases from factorisation. We do not claim the number. Wuebben does not establish the bulk Euler formula; general priority remains unverified.
 - **What we searched:** 30 December 2026: INSPIRE citations and full text, arXiv, OpenAlex, Zenodo and the web for the integral. The factorisation argument had a short web search on 31 December, and a word search of hep-th/0211250, 0807.1666 and 1111.6709. See explorations/five-track-audit/g49-all-k/reviews/prior-work.md.
-- **Paper:** It could become version 5 of Gravity 49 or a short paper of its own. Wuebben read; fresh native review supplies candidate estimate repairs. First verify the repairs and physical quartic action, and finish the priority search.
+- **Paper:** It could become version 5 of Gravity 49 or a short paper of its own. Wuebben read; fresh native review supplies candidate estimate repairs. The quartic action has since been derived from the disk (R752). The integration cycle (D307) and the priority search remain.
 - **Who might want to know:** The authors of 2602.21281 can check the factor of i in (4.11) and the power of k in (4.14) directly. Hold outreach pending full proof and action validation.
 - **The full record:** [R748](RESULTS.md#r748), [R749](RESULTS.md#r749), [R750](RESULTS.md#r750), [R751](RESULTS.md#r751)
 - **Working notes:** [explorations/five-track-audit/g49-all-k/README.md](explorations/five-track-audit/g49-all-k/README.md)
+
+<a id="n320"></a>
+### N320 · The four-boson disk for several D-instantons on a D3-brane, one colour ordering at a time
+
+🔗 Conditional · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Anyone extending the 2026 one-instanton calculation to more instantons gets the contact term that no longer cancels, its sign, and a warning about cutoffs that fake a squared trace.
+- **Closest earlier work:** Scheinpflug, Wang and Yin 2602.21281 Appendix B do k = 1. Maccaferri and Merlano 1801.07607 and 1905.04958 have both moment maps at zero momentum for general k. Polchinski hep-th/9611050 says the larger brane’s D-term drops out at infinite volume.
+- **What we add:** We found no earlier example of this disk for general k with orderings kept apart, or of anyone noting that the Appendix B cancellation needs k = 1. The resulting action is the expected one and isn’t ours.
+- **What we searched:** 31 December 2026: arXiv, INSPIRE, OpenAlex, Zenodo and the web, all four papers citing 2602.21281, and its public notebook. See explorations/five-track-audit/g49-physical-action/reports/prior-work.md for what we couldn’t open.
+- **Weak point:** The zero-momentum disk is taken as a limit from small momenta. All three quartic calculations share that regulator. The absence of other couplings rests on power counting. The referee checked the fermions by supersymmetry only. The integration cycle is not derived. No specialist has checked it.
+- **Paper:** A section of a possible version 5 of Gravity 49. The integration cycle (D307) stays an assumption.
+- **The full record:** [R752](RESULTS.md#r752)
+- **Working notes:** [explorations/five-track-audit/g49-physical-action/README.md](explorations/five-track-audit/g49-physical-action/README.md)
 
 ## What we left out, and why
 
@@ -4712,3 +4727,4 @@ Every result that still stands is either above or here.
 | [R709](RESULTS.md#r709) | Designed unitary conjugation of a specified target. It limits the interpretation of R707 and R710. |
 | [R711](RESULTS.md#r711) | A synthetic illustration and control on R707–708, with no independent experimental data. |
 | [R712](RESULTS.md#r712) | One controlled negative test of the growing-lead proposal. The general refocusing question and a full specialist priority check remain open. |
+| [R753](RESULTS.md#r753) | The squared trace and its volume dependence are known physics. This records when the divisor sum stops applying. |

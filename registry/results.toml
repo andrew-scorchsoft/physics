@@ -6542,7 +6542,7 @@ status = "conditional"
 checked = "again"
 claim = "In SWY’s Appendix C conventions, the centre-of-mass measure gives k^(−5/2). The leading D4F4 coefficient relative to k = 1 would be the divisor sum if the physical integral reduces to the bulk Euler integral and the geometric comparison holds for all k."
 why = "At k = 2, the normalised residues give 2 with mass removed first and 7/5 along the ray (2,5,3). The resolved bulk integral is 3/2. The logarithm of the equivariant series gives the divisor sum after removing the translation factor."
-weak = "The source reduction needs FI independence. Exact factorisation leaves unsaturated modes, but finite separation needs bounds. The bulk identification is open from k = 2, and the geometric argument needs uniform estimates for k ≥ 3."
+weak = "A second blind derivation on 31 December gave the same power. The source reduction needs FI independence. Exact factorisation leaves unsaturated modes, but finite separation needs bounds. The bulk identification is open from k = 2, and the geometric argument needs uniform estimates for k ≥ 3."
 
 [[result]]
 id = "R740"
@@ -6644,7 +6644,7 @@ status = "conditional"
 checked = "blind"
 claim = "Factorising four-fermion disks fixes the relative phases of the D-instanton couplings on a D3-brane. They are the supersymmetric ones, and SWY (4.11) as printed differs by a relative factor of i or −i. With SWY’s external amplitudes and the corrected power of k, the k-instanton D4F4 coefficient relative to k = 1 is then the sum of 1/d over the divisors of k."
 why = "One spinor component gives an integrand with two poles of equal residue, one for each exchanged field, so vertex phases and cocycles cancel. A second agent derived it without seeing the first answer. The corrected action passes all 72 component tests and the printed one fails."
-weak = "Uses standard spin-field exponents and the GSO projection, which already contain supersymmetry. It assumes SWY’s quadratic terms and external disks, and a contour phase that does not depend on k. No specialist has checked it."
+weak = "Uses standard spin-field exponents and the GSO projection, which already contain supersymmetry. It assumes SWY’s quadratic terms and external disks, and that the integral runs over the real cycle once (D307). R752 has since derived the quartic terms from the disk. No specialist has checked it."
 
 [[result]]
 id = "R751"
@@ -6653,3 +6653,20 @@ status = "numerical"
 claim = "At zero Fayet–Iliopoulos parameter, the two-instanton integral with SWY’s (4.11) phases as printed is about 0.28 or 0.03 times the supersymmetric integral in size, depending on how spinor indices are raised. It has an imaginary part in both cases."
 why = "Two samplers, one annealed and one Hamiltonian with 72 chains, reweight the same bosonic paths to each phase. They agree on the two phase choices that both of them ran."
 weak = "The reading that gives 0.28 was run with one sampler only. Both share the repository’s matrix conventions. We cannot tell which convention the authors’ own code uses."
+
+[[result]]
+id = "R752"
+exploration = "explorations/five-track-audit/g49-physical-action/README.md"
+status = "conditional"
+checked = "blind"
+claim = "For k D-instantons on one D3-brane of infinite volume, the string disks give the supersymmetric zero-mode action at leading order. The quartic is Tr WᶜWᶜ/(16C) with no squared trace, for every k. The relative sign in the moment map and all six fermion couplings, up to field redefinition, are those needed for the divisor sum."
+why = "For k > 1 the two orderings of SWY’s contact term carry different colour and don’t cancel. Each integrates to −1. Two blind disk calculations and a referee’s third gave the same quartic without assuming supersymmetry. Blind fermion disks and a blind reduction give the same action at k = 2 and 3 on random backgrounds, and it has eight supercharges."
+weak = "The zero-momentum disk is taken as a limit from small momenta. All three quartic calculations share that regulator. The absence of other couplings rests on power counting. The referee checked the fermions by supersymmetry only. The integration cycle is not derived. No specialist has checked it."
+
+[[result]]
+id = "R753"
+exploration = "explorations/five-track-audit/g49-physical-action/README.md"
+status = "conditional"
+claim = "If the D3-brane has finite volume V₄, the disk also gives a squared trace of the moment map, with relative size v = (2π)⁴α′²/V₄. The k-instanton coefficient relative to k = 1 is then multiplied by ((1+v)/(1+kv))^(7/2), so the divisor sum holds only at infinite volume."
+why = "This is the D3-brane’s own D-term, which is known to drop out at infinite volume. The volume dependence comes from the winding sum in the four-boson disk. The factor follows from the Ward identity for the trace of the moment map, and a k = 2 simulation agrees with its v dependence."
+weak = "It leaves out the D3-brane’s own zero modes and momentum states, which also matter on a compact brane. The boundary term in the Ward identity was only power counted."

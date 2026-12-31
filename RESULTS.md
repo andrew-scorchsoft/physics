@@ -770,6 +770,8 @@ None of this says whether a result matters, or whether specialists already know 
 | [R749](#r749) | If the k D-instanton matrix integral on one D3-brane has the supersymmetric couplings, it converges absolutely for every k and every Fayet–Iliopoulos value, does not depend on that value, and equals SWY (4.23) with the partition count replaced by the sum of 1/d over the divisors of k. | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-all-k/PROOF.md) |
 | [R750](#r750) | Factorising four-fermion disks fixes the relative phases of the D-instanton couplings on a D3-brane. They are the supersymmetric ones, and SWY (4.11) as printed differs by a relative factor of i or −i. With SWY’s external amplitudes and the corrected power of k, the k-instanton D4F4 coefficient relative to k = 1 is then the sum of 1/d over the divisors of k. | 🔗 Conditional | 👥 Found twice | [notes](explorations/five-track-audit/g49-all-k/PHASE.md) |
 | [R751](#r751) | At zero Fayet–Iliopoulos parameter, the two-instanton integral with SWY’s (4.11) phases as printed is about 0.28 or 0.03 times the supersymmetric integral in size, depending on how spinor indices are raised. It has an imaginary part in both cases. | 🔢 Numerical |  | [notes](explorations/five-track-audit/g49-all-k/REVIEW.md) |
+| [R752](#r752) | For k D-instantons on one D3-brane of infinite volume, the string disks give the supersymmetric zero-mode action at leading order. The quartic is Tr WᶜWᶜ/(16C) with no squared trace, for every k. The relative sign in the moment map and all six fermion couplings, up to field redefinition, are those needed for the divisor sum. | 🔗 Conditional | 👥 Found twice | [notes](explorations/five-track-audit/g49-physical-action/README.md) |
+| [R753](#r753) | If the D3-brane has finite volume V₄, the disk also gives a squared trace of the moment map, with relative size v = (2π)⁴α′²/V₄. The k-instanton coefficient relative to k = 1 is then multiplied by ((1+v)/(1+kv))^(7/2), so the divisor sum holds only at infinite volume. | 🔗 Conditional |  | [notes](explorations/five-track-audit/g49-physical-action/README.md) |
 
 ## Details
 
@@ -8269,7 +8271,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** At k = 2, the normalised residues give 2 with mass removed first and 7/5 along the ray (2,5,3). The resolved bulk integral is 3/2. The logarithm of the equivariant series gives the divisor sum after removing the translation factor.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
-- **Weak point:** The source reduction needs FI independence. Exact factorisation leaves unsaturated modes, but finite separation needs bounds. The bulk identification is open from k = 2, and the geometric argument needs uniform estimates for k ≥ 3.
+- **Weak point:** A second blind derivation on 31 December gave the same power. The source reduction needs FI independence. Exact factorisation leaves unsaturated modes, but finite separation needs bounds. The bulk identification is open from k = 2, and the geometric argument needs uniform estimates for k ≥ 3.
 - **Used in:** [D295](DIRECTIONS.md#d295)
 - **Source:** [G49](PAPERS.md#g49)
 
@@ -8377,7 +8379,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** A cluster-tree bound controls every escape direction and the boundary flux of an exact Ward identity. At a fixed nonzero Fayet–Iliopoulos value the integral reduces to the Euler form of R748. Two referees read the convergence steps and two the localisation. A fourth reader then checked the whole rewritten text. For k = 2 a blind exact calculation agrees. For k = 3 and 4 the local density matches the curvature to 9 digits or better.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** It is a statement about corrected H1, with specified auxiliary Gaussian, real cycle and Berezin orientation, not about (4.11) as printed. Native supplements give explicit chart, Ward, off-level and all-k local density derivations with fresh AI review, not specialist certification. Nobody has run the full matrix integral at k = 3. An extra squared trace of the moment map would keep supersymmetry and change the number.
-- **Used in:** [D305](DIRECTIONS.md#d305), [D306](DIRECTIONS.md#d306)
+- **Used in:** [D305](DIRECTIONS.md#d305), [D306](DIRECTIONS.md#d306), [D307](DIRECTIONS.md#d307)
 - **Source:** [notes](explorations/five-track-audit/g49-all-k/PROOF.md)
 
 <a id="r750"></a>
@@ -8387,7 +8389,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** One spinor component gives an integrand with two poles of equal residue, one for each exchanged field, so vertex phases and cocycles cancel. A second agent derived it without seeing the first answer. The corrected action passes all 72 component tests and the printed one fails.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
-- **Weak point:** Uses standard spin-field exponents and the GSO projection, which already contain supersymmetry. It assumes SWY’s quadratic terms and external disks, and a contour phase that does not depend on k. No specialist has checked it.
+- **Weak point:** Uses standard spin-field exponents and the GSO projection, which already contain supersymmetry. It assumes SWY’s quadratic terms and external disks, and that the integral runs over the real cycle once (D307). R752 has since derived the quartic terms from the disk. No specialist has checked it.
 - **Used in:** [D305](DIRECTIONS.md#d305), [D306](DIRECTIONS.md#d306)
 - **Source:** [notes](explorations/five-track-audit/g49-all-k/PHASE.md)
 
@@ -8399,3 +8401,23 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Two samplers, one annealed and one Hamiltonian with 72 chains, reweight the same bosonic paths to each phase. They agree on the two phase choices that both of them ran.
 - **Weak point:** The reading that gives 0.28 was run with one sampler only. Both share the repository’s matrix conventions. We cannot tell which convention the authors’ own code uses.
 - **Source:** [notes](explorations/five-track-audit/g49-all-k/REVIEW.md)
+
+<a id="r752"></a>
+### R752 · 🔗 Conditional
+
+**For k D-instantons on one D3-brane of infinite volume, the string disks give the supersymmetric zero-mode action at leading order. The quartic is Tr WᶜWᶜ/(16C) with no squared trace, for every k. The relative sign in the moment map and all six fermion couplings, up to field redefinition, are those needed for the divisor sum.**
+
+- **Why:** For k > 1 the two orderings of SWY’s contact term carry different colour and don’t cancel. Each integrates to −1. Two blind disk calculations and a referee’s third gave the same quartic without assuming supersymmetry. Blind fermion disks and a blind reduction give the same action at k = 2 and 3 on random backgrounds, and it has eight supercharges.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** The zero-momentum disk is taken as a limit from small momenta. All three quartic calculations share that regulator. The absence of other couplings rests on power counting. The referee checked the fermions by supersymmetry only. The integration cycle is not derived. No specialist has checked it.
+- **Used in:** [D307](DIRECTIONS.md#d307)
+- **Source:** [notes](explorations/five-track-audit/g49-physical-action/README.md)
+
+<a id="r753"></a>
+### R753 · 🔗 Conditional
+
+**If the D3-brane has finite volume V₄, the disk also gives a squared trace of the moment map, with relative size v = (2π)⁴α′²/V₄. The k-instanton coefficient relative to k = 1 is then multiplied by ((1+v)/(1+kv))^(7/2), so the divisor sum holds only at infinite volume.**
+
+- **Why:** This is the D3-brane’s own D-term, which is known to drop out at infinite volume. The volume dependence comes from the winding sum in the four-boson disk. The factor follows from the Ward identity for the trace of the moment map, and a k = 2 simulation agrees with its v dependence.
+- **Weak point:** It leaves out the D3-brane’s own zero modes and momentum states, which also matter on a compact brane. The boundary term in the Ward identity was only power counted.
+- **Source:** [notes](explorations/five-track-audit/g49-physical-action/README.md)
