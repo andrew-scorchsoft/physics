@@ -5324,3 +5324,17 @@ notes = "explorations/five-track-audit/g49-subleading/d362/README.md"
 
 outcome = "Flat homogeneous local countervertices and matched covariant subvertices are soft-suppressed; canonical oscillator kinetic response cancels conditionally. An explicit evanescent toy and actual mixed bulk mass kernel sharpen the remaining regulator/omitted-spectrum matching problem. No physical half-order."
 verdict = "partial"
+
+[[direction]]
+id = "D364"
+title = "Can a direct IIB pair insertion and relative supersymmetry test fix the omitted-state contribution?"
+status = "active"
+question = "In a compact Dirichlet D3 description, what is the lowest allowed physical two-closed winding-pair and four-open photon amplitude or cut, including endpoint contact companions and full relative graded state sum? Can its charge-one half-order be determined or excluded without the M5 quantum matching?"
+why = "D360 and D362 leave the omitted-spectrum weights and compact nonlocal remainder open. An independent equivalent IIB calculation could fix or falsify the crucial matching input for D363."
+first = "Read actual IIB disk/annulus and supervertex primary sources, derive winding pair selection, relative Ward and projector constraints, absolute photon/background calibration and physical momentum degree; attack exact finite hard pair kernel and independent signed-channel cuts. Do not duplicate D363 M5 vertices, chiral measure, or tower resummation."
+kill = "A physical matched nonzero half-term or rigorous selection/normalisation result excluding it; otherwise isolate an actual independent amplitude and distinguish known facts from unproved transfer."
+from = ["R764", "R772", "R855", "R856", "R938", "R939", "R942"]
+spark = "Andrew asked for an ambitious Pro continuation plus complementary native Dot agents; split M-theory ultraviolet matching and direct IIB physical source/selection work."
+closest = "SWY 2602.21281v1; Lin et al. 1503.02077; D345 ANNULUS, D346 SOFT, D356 HARD, D362 WRAPPED-MIXED."
+searched = "31 December 2026: related searches for supervertex, winding, mixed brane photon terms; primary-source review and independent novelty search planned."
+notes = "explorations/five-track-audit/g49-subleading/d364/README.md"
