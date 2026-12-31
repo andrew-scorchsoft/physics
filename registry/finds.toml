@@ -5171,3 +5171,31 @@ why = "Explicit scheme-dependent soft contact calculation, without an invariant 
 [[skip]]
 result = "R787"
 why = "A proposed application of known open–closed gauge transformations to the mixed null module, with physical transport still conditional."
+
+[[skip]]
+result = "R820"
+why = "Known topological mechanism, explicit finite-chart application."
+
+[[skip]]
+result = "R821"
+why = "Specialised off-shell application of standard transversality and topological degree; no independent priority claim."
+
+[[skip]]
+result = "R822"
+why = "Explicit weighted-asymptotic countermodels, not a physical H1 counterexample."
+
+[[skip]]
+result = "R823"
+why = "Conditional extension of existing dyadic estimates; physical transfer still open."
+
+[[skip]]
+result = "R824"
+why = "Specialised example of known Nicolai and complex-cycle mechanisms."
+
+[[skip]]
+result = "R825"
+why = "Known equivariant arithmetic, and a source-checked previously identified normalisation correction."
+
+[[skip]]
+result = "R826"
+why = "Elementary nonuniform determinant countermodel."

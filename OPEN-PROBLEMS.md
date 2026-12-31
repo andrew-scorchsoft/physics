@@ -260,8 +260,8 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D302 · Does the large-distance phase of a neutral channel bound the forward cone?](DIRECTIONS.md#d302) 🌱 Ours | [Q0847 · Can gravity emerge from something simpler and still treat everything equally?](explorations/open-problems/areas/quantum-gravity.md#q0847) |
 | [D303 · Can a measured structure factor constrain the two combs and their force noise?](DIRECTIONS.md#d303) 🌱 Ours | [Q0941 · Do rival quantum gravity theories predict different entanglement in tabletop tests?](explorations/open-problems/areas/gravity-quantum-tests.md#q0941) |
 | [D304 · How strong is the exclusion for identical spherical grains?](DIRECTIONS.md#d304) 🌱 Ours | [Q0941 · Do rival quantum gravity theories predict different entanglement in tabletop tests?](explorations/open-problems/areas/gravity-quantum-tests.md#q0941) |
-| [D308 · Does the D3-coupled OSFT cycle push forward to the real zero-mode thimble?](DIRECTIONS.md#d308) 🌱 Ours | Not linked to one yet |
 | [D315 · Can one symmetry-adapted projected soft cell close the charge-one physical D3 matching?](DIRECTIONS.md#d315) 🌱 Ours | Not linked to one yet |
+| [D330 · Can a defect-retaining, level-uniform BV normal form fix the leading D3 integration class?](DIRECTIONS.md#d330) 🌱 Ours | Not linked to one yet |
 
 ## By area
 
