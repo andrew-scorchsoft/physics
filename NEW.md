@@ -4864,3 +4864,8 @@ Every result that still stands is either above or here.
 | [R935](RESULTS.md#r935) | Known analytic, moment or information-theory tools in a restricted consistency or operational diagnostic; no claim of a novel physical string amplitude. |
 | [R936](RESULTS.md#r936) | Known analytic, moment or information-theory tools in a restricted consistency or operational diagnostic; no claim of a novel physical string amplitude. |
 | [R937](RESULTS.md#r937) | Constructed restrictive tree spectral countermodel; priority not established and no actual physical D3 amplitude claim. |
+| [R939](RESULTS.md#r939) | Restricted derivation or exact mathematical diagnostic based on published ingredients; priority not established and no physical IIB amplitude claimed. |
+| [R940](RESULTS.md#r940) | Restricted derivation or exact mathematical diagnostic based on published ingredients; priority not established and no physical IIB amplitude claimed. |
+| [R941](RESULTS.md#r941) | Restricted derivation or exact mathematical diagnostic based on published ingredients; priority not established and no physical IIB amplitude claimed. |
+| [R942](RESULTS.md#r942) | Restricted derivation or exact mathematical diagnostic based on published ingredients; priority not established and no physical IIB amplitude claimed. |
+| [R943](RESULTS.md#r943) | Restricted derivation or exact mathematical diagnostic based on published ingredients; priority not established and no physical IIB amplitude claimed. |

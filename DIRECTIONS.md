@@ -304,6 +304,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D36 · Test the charged sequence at nonzero momentum](#d36) | Done | Can a fixed analytic theory still have infinitely many areas at the same three inputs if the states are required to have no growing modes at any spatial momentum? |
 | Not yet | [D360 · Does the actual leading M5 eight-point tree cancel the p8 double-forward contact?](#d360) | Idea | In the two-forward compactified six-dimensional tensor construction, does the complete HSW eight-point tree, including its actual nonlinear contact, yield an analytic p8 four-open amplitude after all singular channels, tadpoles and collapsed denominators are matched? |
 | Not yet | [D361 · Can dispersive positivity or a calibrated scattering measurement distinguish the missing D3 instanton coefficient?](#d361) | Done | Can forward or nonforward photon spectral positivity, cross-charge unitarity and measured lower coefficients constrain the relative square-root coefficient, independently of the D360 M5 eight-particle calculation? |
+| Not yet | [D362 · Can quantum regulator and local subgraph effects spoil the fixed-area tensor two-loop cancellation?](#d362) | Done | Do evanescent numerators, supersymmetric local counterterms, chiral measure effects or LSZ/contact matching introduce a shear-dependent degree-eight coefficient invisible to the D360 six-dimensional cut representative, and can an independent physical matching condition eliminate it? |
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Done | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
@@ -4615,6 +4616,22 @@ Can forward or nonforward photon spectral positivity, cross-charge unitarity and
 - **What we saw:** Andrew asked whether the earlier information-theory maximum-detectability work can connect to dual descriptions and testability, and asked for complementary Dot work during D360.
 - **Closest published work:** SWY 2602.21281v1 section 5 and D295 SYMMETRY; G50 angular moments; observer-budgets. Searched: 31 December 2026 repo related search: modular, dispersion, positivity, scattering, detectability. Independent primary literature search planned before any result.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d361/README.md](explorations/five-track-audit/g49-subleading/d361/README.md)
+
+<a id="d362"></a>
+### D362 · Can quantum regulator and local subgraph effects spoil the fixed-area tensor two-loop cancellation?
+
+**Not scored yet · Done**
+
+Do evanescent numerators, supersymmetric local counterterms, chiral measure effects or LSZ/contact matching introduce a shear-dependent degree-eight coefficient invisible to the D360 six-dimensional cut representative, and can an independent physical matching condition eliminate it?
+
+- **Why it matters:** The active D360 branch's preliminary eight-tree and compact lattice checks isolate a finite-area cancellation in one representative; missing quantum regulator and UV completion must be controlled before inferring the IIB coefficient.
+- **First step:** Independently analyse compact dimensional reduction, evanescent times UV-pole terms, one-loop local subgraph and external residue inventory, chiral Ward/anomaly conditions and the omitted spectrum. Preserve the live D360 branch and avoid redoing its actual octic or lattice calculation.
+- **What would kill it:** A matched finite charge-one contribution, or an explicit cancellation/complete local counterterm classification including regulator and external residues; otherwise state the exact missing physical input.
+- **How it ended:** Flat homogeneous local countervertices and matched covariant subvertices are soft-suppressed; canonical oscillator kinetic response cancels conditionally. An explicit evanescent toy and actual mixed bulk mass kernel sharpen the remaining regulator/omitted-spectrum matching problem. No physical half-order.
+- **Grows from:** [R919](RESULTS.md#r919), [R922](RESULTS.md#r922), [R925](RESULTS.md#r925), [R929](RESULTS.md#r929), [R934](RESULTS.md#r934), [R937](RESULTS.md#r937)
+- **What we saw:** Andrew asked to inspect the running Pro calculation and guide complementary work; its preliminary fixed-area cancellation shifts attention to regulator and short-distance matching.
+- **Closest published work:** Live D360 SEW, LATTICE and SCOPE; D359 CONTACT and TILT; Carrasco–Pavao 2307.16812; Wen–Zhang 2004.02735; HSW 1710.02170. Searched: 31 December 2026 repo search evanescent, counterterm and wrapped M2, read live D360 scope. Independent source review in REGULATOR, SUBGRAPH and WRAPPED-MIXED; no novelty assertion.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d362/README.md](explorations/five-track-audit/g49-subleading/d362/README.md)
 
 <a id="d37"></a>
 ### D37 · Bound the potential below in the finite-area question

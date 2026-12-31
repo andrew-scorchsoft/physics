@@ -7903,3 +7903,48 @@ checked = "again"
 claim = "A real-analytic modular convex orbit of complete Abelian open-string tree amplitudes at slopes a, a/5 and a/7 gives a fixed tree pole-location family with shared global low-residue window, exact F4, target perturbative and leading all-charge coefficients and arbitrary-sign relative half-order. Double clipping preserves positivity and the specified asymptotics; the explicit convergent stripped fixed-t pole representation preserves crossing and tree residue positivity."
 why = "Gamma residue and fixed-transfer sum, Gaussian modular lattice bound, analytic clipping, independent cold audit of residue degeneracies and asymptotics, exact partial-wave spot checks and numeric modular tests."
 weak = "Tree-level toy orbit, not actual finite-coupling D3 spectrum or nonlinear bulk/all-loop unitarity; shared low residues are model data, and no arbitrary near-real aggregate Regge arc or exact physical matching is claimed."
+
+[[result]]
+id = "R939"
+exploration = "explorations/five-track-audit/g49-subleading/d362/REGULATOR.md"
+status = "proved"
+checked = "again"
+claim = "A homogeneous local six-point p8 deformation of one flat covariant (2,0) tensor multiplet preserving Spin(5), linear SUSY and enhanced scalar soft vanishes. Higher local D-term and required quartet pole completions in the stated covariant class are soft-suppressed above p8."
+why = "Independent scalar soft root count, exact Gram and scalar-state rank, CDI classification, explicit failed linear-only contact, exact higher vertex and field-redefinition checks."
+weak = "Assumes local covariant renormalized Ward identities; not finite compact-only, evanescent/nonlocal UV or a proof of a chiral quantum measure."
+
+[[result]]
+id = "R940"
+exploration = "explorations/five-track-audit/g49-subleading/d362/MATCHING.md"
+status = "conditional"
+checked = "again"
+claim = "Canonical physical M5 oscillator frequencies share the Boillat cone in the tested homogeneous weak background; 5 scalar + 3 tensor − 8 fermion supertrace cancels one-loop kinetic response including KK winding. Scalar-only shear-dependent term is nonzero."
+why = "Independent source cone and projector check, exact winding differentiation, matched endpoint/LSZ algebra and cold audit."
+weak = "Canonical physical oscillator prescription, not general off-shell PST/Sen measure or actual UV normalization."
+
+[[result]]
+id = "R941"
+exploration = "explorations/five-track-audit/g49-subleading/d362/EVANESCENT.md"
+status = "proved"
+checked = "again"
+claim = "A compact nested evanescent numerator with zero exact-6D cut has a finite charged residual after explicit minimal subtraction of its evanescent subgraph. The toy bare −1/20, subtraction −1/30 and residual −1/60 multiply the same positive winding tadpole normalization."
+why = "Independent direct Schwinger beta integral and nested subgraph dimension shift, cross-check of physical SUSY companion requirement."
+weak = "Toy not physical M5; covariant local SUSY matched subvertices are constrained by R939; no physical half-order."
+
+[[result]]
+id = "R942"
+exploration = "explorations/five-track-audit/g49-subleading/d362/WRAPPED-MIXED.md"
+status = "conditional"
+checked = "again"
+claim = "For the actual mixed KKA/KKB bulk BPS mass in a hypothetical scalar log threshold, the fixed-charge Fourier ratio to the pure KK kernel has uniform relative error at most 3/(16πky) from erfcx(b√πk). A simultaneous b~y^-1/2 path produces a spurious relative half-power. Fixed wrapping mass effects need not be uniformly suppressed as area shrinks."
+why = "Independent exact resolvent and real-axis Fourier derivation, uniform concavity inequality, mass/projector checks and numerical tests."
+weak = "Mass formula physical, scalar log and weights not established for four-open brane response; mixed states not excluded by the protected bulk trace alone."
+
+[[result]]
+id = "R943"
+exploration = "explorations/five-track-audit/g49-subleading/d362/NEXT-DERIVATIVE.md"
+status = "conditional"
+checked = "again"
+claim = "In D360 regulated quadratic lift the first higher derivative O′(0) equals minus the full compact integral of G/R. For fixed positive cutoff it has negative nonzero-charge coefficient and scales as v^-1 when ε/v fixed. It contributes at degree ten, not eight."
+why = "Two integrations by parts, fixed-cutoff dominated bound, charge positivity and scaling, independent cold check."
+weak = "No cutoff removal or physical uniform IIB remainder; not a shift of the p8 coupling."
