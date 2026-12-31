@@ -44,3 +44,12 @@ for y in (mp.mpf('0.8'),mp.mpf('1.3')):
     assert abs(projection-convolution)<mp.mpf('1.e-28') and projection>0
     print('y',y,'charge one J_f^2 at area 1',mp.nstr(projection/(16*pi**6),18))
 print('Boundary, zero-mode, threshold majorant, Fourier and nonzero control passed')
+
+# Outer angular calculation. First test the Laplace transform of the
+# sphere integral independently, then the remaining parameter integral.
+for t in (mp.mpf('0.02'),mp.mpf('0.9'),mp.mpf('4')):
+    val=mp.quad(lambda a:mp.exp(-a)*mp.hyp0f1(2,-a*t), [0,1,mp.inf])
+    assert abs(val+mp.expm1(-t)/t)<mp.mpf('1.e-26')
+    val=mp.quad(lambda b:-mp.exp(-b)*mp.expm1(-b*t)/(b*t), [0,1,mp.inf])
+    assert abs(val-mp.log1p(t)/t)<mp.mpf('1.e-26')
+print("Nonzero-transfer sphere moments and Laplace integrals passed")

@@ -51,6 +51,26 @@ so the remaining majorant is proportional to c⁻²d⁻². The large α or β bo
 
 For the UV faces the α,β integration already includes either collapsed edge, their simultaneous collapse and arbitrary ratios to c or d. Its exact answer at this order cancels **before** integration in c,d. Thus either small c or d, both small, and mixed UV/IR corners give zero in this prescription. There is no residual saddle to approximate by an interior expansion of [D358](../d358/THETA.md). The proof does not permit dropping a boundary in a single graph. A strictly six-dimensional covariant final local counterterm on this flat torus has no shear Fourier mode for canonical neutral photons. Finite subvertex changes require matching. The quartic residue is fixed, and an independent eight-derivative four-leg counterterm proportional to δ⁸Q times the symmetric invariant square has no ordinary soft constant with two hard six-null legs. These facts do not cover compact nonlocal inputs or different subtractions of unknown short-distance states.
 
+## Independent check at nonzero transfer
+
+At fixed ε integrate q first and call the resulting bubble F_ε(r). It depends on the compact label and continuous radius p=|r₄|. Let Q=p²+M_r² and t=S p²/Q². The **exact** four-dimensional angular average on the outer lines, continued from the Schwinger integral, gives
+
+    O(S) − J² = ∫_r F_ε(r) [ log(1+t)/t − 1 ].                    (3)
+
+Indeed the angular exponential averages to ₀F₁(;2;−Sαβ p²), by the sphere moments. It is bounded by one for S≥0 (a normalised sphere average of a phase). At fixed α,β the Gaussian calculation with null external vectors is analytic. After angular averaging the radial integrals are dominated by the S=0 expression at finite ε. Substituting a=αQ, b=βQ cancels the numerator. Integrating a against exp(−a) gives (1−exp(−tb))/(tb), then integrating b against exp(−b) gives log(1+t)/t. Thus (3) continues the Gaussian prescription. Naively integrating through shifted complex angular poles would require a contour choice.
+
+The zero-winding part of the inner bubble is proportional to
+
+    v ∫₀¹ dx' ∫₀^∞ du u⁻² exp[−u x'(1−x')Q].
+
+Subtract its constant and linear UV terms at a fixed scale. The result grows at most as (1+Q)log(2+Q) in fixed units. The nonzero winding terms are exponentially bounded at small u by Poisson transformation, uniformly in the shifted KK label. At large u the shifted heat trace is bounded by the unshifted trace, and the x' integral of the external exponential is O(min(1,1/(uQ))). Thus a renormalised F obeys
+
+    |F(r)| ≤ C_v,τ,μ [1+|log Q|+(1+Q)log(2+Q)].
+
+These subtractions are common to both sides of the collapse. For Q below a fixed positive separation scale the integrand in (3) tends to zero in L¹. In the only gapless sector t=S/p², and the bound on F is integrable against p³ dp. Above the scale subtract the first four **positive** powers of t in the square bracket to estimate the remainder. They all start above the requested order after multiplication by S². For small S the remainder is bounded by a constant times |S|⁵/Q⁵. This is integrable even with the six-dimensional large-radius measure and the displayed growth of F. Any prescribed finite parts of the higher Taylor coefficients are immaterial here. This establishes a zero constant in (3) also by working at nonzero transfer and removing local UV terms. Independent finite matching outside (1) remains a separate question.
+
+For continued S=−s±i0, s>0, the logarithm in (3) has a cut only if s≥(p²+M_r²)²/p²≥4M_r². At fixed torus below the first massive threshold its discontinuity has magnitude bounded after integration by a constant times ∫₀^√s p³(1+|log p²|)p²/s dp = O(s²(1+|log s|)). This threshold cannot compensate the four-photon powers. The bound is not uniform in the torus parameters.
+
 ## Nonzero check with the contact deleted
 
 Take the zero-winding local part out of each J in the same way. The finite piece is J_f=E(2)/(4π³v), using the unnormalised Epstein sum over all nonzero pairs in [D359](../d359/LATTICE.md). The factor follows from integrating v(4π)⁻³ t⁻³ exp(−|W|²/(4t)). Write e_k for the Fourier coefficients of E(2). Poisson summation gives
