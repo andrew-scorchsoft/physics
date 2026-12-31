@@ -4850,3 +4850,9 @@ Every result that still stands is either above or here.
 | [R921](RESULTS.md#r921) | Counterexample for mathematical scalar patch, not a physical prediction. |
 | [R922](RESULTS.md#r922) | Restricted cut check and hypothetical compact-response matching diagnostic. |
 | [R923](RESULTS.md#r923) | Known optical theorem and separate channel normalisation, not complete physical matching. |
+| [R924](RESULTS.md#r924) | Reconstruction and cross-check of published leading six-point tree, not asserted novelty. |
+| [R925](RESULTS.md#r925) | Conditional leading-EFT forward and mixed-response calculation; no complete physical amplitude. |
+| [R926](RESULTS.md#r926) | Restricted scalar lattice and threshold controls, no new physical amplitude. |
+| [R927](RESULTS.md#r927) | Conditional application of established nonlinear DBI soft equivalence principle, not a new physical protection theorem. |
+| [R928](RESULTS.md#r928) | Restricted oscillator and character diagnostics, not the differentiated amplitude. |
+| [R929](RESULTS.md#r929) | Explicit linear-SUSY mathematical counterexample to an overstrong inference, not actual M5 vertex or empirical prediction. |
