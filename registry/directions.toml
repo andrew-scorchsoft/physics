@@ -4878,7 +4878,7 @@ notes = "explorations/five-track-audit/g49-physical-action/d307/README.md"
 [[direction]]
 id = "D308"
 title = "Does the D3-coupled OSFT cycle push forward to the real zero-mode thimble?"
-status = "idea"
+status = "active"
 question = "Can one derive a controlled real gauge-fixed normal form and a uniform scaling-limit tail bound for the actual D(-1)/D3 string-field integral, excluding additional leading cycles?"
 why = "The finite-dimensional prescribed integral is well defined; the remaining global physical claim requires information about eliminated string fields and the actual contour at infinity."
 first = "Identify an explicit regulated BV integration prescription or finite-level real tachyon chart, including couplings to massless D3 modes and its uniform asymptotic bounds."
