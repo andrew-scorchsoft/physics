@@ -1,0 +1,33 @@
+# Cold review: D361 spectral and disk-moment reports
+
+31 December 2026. Independent analytical reread of `spectral/SPECTRAL.md`, `root/DISK-MOMENTS.md` and rerun of their scripts. **Pass within stated mathematical toy/forward scopes.** No specialist review and no physical subleading coefficient computed.
+
+## Strongest constructive result
+
+The Vandermonde deformation is valid: for `N+1` distinct free nodes `t_i`, the inverse row system `Σ v_i t_i^j=δ_{j1}` changes `m_1` by `D` when the weights are shifted by `(D/R) v_i`; all other moments of degree `0..N` stay fixed pointwise. A separate threshold atom has zero shift. Both signs maintain strict positive weights under the stated strict margin. Replacing each free node by a sufficiently narrow smooth bump preserves invertibility by continuity. The `{m_j:j≠1}` infinite moment data indeed determine `m_1` via polynomial approximation to `sqrt(z)` on `[0,R²]` and `z=x²`. The finite list cannot normally do so. One wording correction: the lower endpoint sharp measure is supported on **{0,R}**, not the open interval `(0,R)`. The endpoint at infinite energy is a compact moment-problem limit, not a finite-energy atom. The Markov–Lukács PSD criteria, finite-energy approach, and bounds all check.
+
+The globally positive modular toy scales its support `R=B/(Aα)` with `τ`; it keeps that **same** support for each λ, but the support is not prescribed by actual string masses or constant in axion. It matches its own other moments only. The toy modular log Fourier numbers agree in the chosen overall normalization; the protected constant `m_0` is unchanged. None of these properties establishes a full crossing-symmetric amplitude, partial-wave unitarity or actual D3 spectrum.
+
+## Weighted norm check, fixed charge and neutral mode
+
+Use the submultiplicative weighted Fourier norm `||a||_y=Σ_k |a_k| exp[2π(y−1)|k|]`. R755 gives `||H_{1/2}||_y=O(y^-1/2)` and the modular log's absolutely convergent Fourier series gives `R=R_const(y)+R_osc`, where `R_const~const*y>0` and `||R_osc||_y=O(1)`. The inverse then has norm `O(y^-1)` by a geometric series at large y. The argument of `tanh`, `Z=λH/(εAR)`, has norm `O_λ(y^-3/2)` so its convergent power series yields
+
+`||εAR (tanh Z−Z)||_y ≤ O_λ(y)·O_λ(y^-9/2)=O_λ(y^-7/2)`.
+
+For fixed nonzero integer k this implies `|(D_λ−λH)_k| = O_{λ,k}(y^-7/2 e^-2π|k|y)`; the constant includes `exp(2π|k|)`, so do not claim a uniform all-k estimate with k-independent constants. Thus the addition leaves **all fixed-charge leading terms** unchanged and varies the first-charge relative half-order arbitrarily.
+
+The same weighted norm alone only gives a polynomial zero-mode bound. However the pointwise cusp estimate `H=O(y^-1/2 e^-2πy)` uniformly in axion and `R~y` gives the stronger pointwise remainder `D_λ−λH=O_λ(y^-7/2 e^-6πy)`. R755 gives `H_0=O(y^-1/2 e^-4πy)`, hence `(D_λ)_0=O(y^-1/2 e^-4πy)`. The target neutral mode is therefore unchanged at every algebraic/logarithmic order, **not** exactly at I–antiI action: `Δ=q+...`, `E4³=1+720q+...` give numerator zero mode `1440 e^-4πy+...` and `H_0~1440 y^-1/2 e^-4πy` (the nonconstant inverse Eisenstein terms are relatively polynomially suppressed). This distinction is correctly implicit in the original perturbative-data wording; make it explicit if summarizing. The separate Cayley toy below fixes exact neutral absorption.
+
+## Disk benchmark and signed-moment diagnostic
+
+The finite expansion of the forward disk sum gives `B(a,b)+B(b,-a-b) → [ψ(1-a)−ψ(a)]/a = π cot(πa)/a`, while `B(a,-a)=−π/(a sin πa)`. The sum is `−π tan(πa/2)/a`; normalizing by `−π²/2` indeed gives `tan(πa/2)/(πa/2)` with positive odd-pole weights. The first three moments and variance in the root note follow exactly from the odd zeta sums. The target coefficient `π E0/2` in forward reduced units is correct relative to the source SWY (5.3), whose leading coefficient is `16π³ M_pl^-4 K` and forward eight-derivative ratio `π²y/12` in dimensionless Planck units. The source is not an all-coupling forward measure and quotes only tree data here.
+
+For any nonnegative full axion-dependent measure, charge-one projection obeys `|ν1|≤ν0` by the triangle inequality on integrals of the unit Fourier phase. With `ν1([0,R])=0`, subtracting a constant yields `|∫x dν1|≤∫|x-b|dν0`. Median minimization and signed extremizer are correct; `8/π²>1/2` makes the median of the normalized disk measure the first atom `R`, hence the displayed relaxed bound `(1-π²/12)R`. This is sharp for the relaxed signed measure conditions, **not necessarily attainable simultaneously with positivity and fixed all higher Fourier data**. If only ±1 Fourier harmonics are allowed, `νθ=ν0+2Re[e^{iθ}ν1]` implies the stronger density-wise bound `|dν1|≤dν0/2` (take a common axion-dense countable set and use the Radon–Nikodym density), and half the relaxed extremizer is feasible. The tree estimate cannot serve as the exact nonperturbative `ν0`. The bound is polynomially loose and cannot resolve an exponentially small correction. The original root report already states these limits.
+
+## Distinguish three countermodel classes
+
+1. The real Cayley partial-wave construction in `UNITARITY.md` is an exactly unitary S-matrix element at a fixed energy, not shown to be crossing-symmetric or a local UV theory. Its inverse `K=√(ρ/(4−ρ))` gives **exactly** fixed neutral absorptive mode; this does not fix the full complex neutral transition amplitude. Changing neutral transition interference is essential. It keeps all leading Fourier coefficients of T across the half-order deformation, since the family agrees at h=0, but not their higher algebraic terms.
+2. The crossing-symmetric reduced two-pole model in `UNITARITY.md` has positive forward spectral residues and fixed protected lower plus full zero-mode spectral data, and can shift the target. It is not proved exactly unitary or positive for arbitrary polarizations. In particular it is not the same construction as 1.
+3. The modular Vandermonde model in `SPECTRAL.md` has positive forward Stieltjes measures and exact finite moment preservation outside the target, with modular varying support. It is not a complete crossing amplitude or exact S matrix and generally changes the neutral target coefficient exponentially at second action. None of the three establishes realization of the actual R755 modular D-term in a physical string amplitude.
+
+Both `python spectral/check_d361_spectral.py` and `python root/check_disk_moments.py` pass freshly; the exact rational tests and numerical q/Bessel evaluations corroborate, but do not replace, the analytic arguments above. Final status remains **undetermined physical half order**.

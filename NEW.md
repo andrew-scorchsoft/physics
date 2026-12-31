@@ -4856,3 +4856,11 @@ Every result that still stands is either above or here.
 | [R927](RESULTS.md#r927) | Conditional application of established nonlinear DBI soft equivalence principle, not a new physical protection theorem. |
 | [R928](RESULTS.md#r928) | Restricted oscillator and character diagnostics, not the differentiated amplitude. |
 | [R929](RESULTS.md#r929) | Explicit linear-SUSY mathematical counterexample to an overstrong inference, not actual M5 vertex or empirical prediction. |
+| [R930](RESULTS.md#r930) | Known analytic, moment or information-theory tools in a restricted consistency or operational diagnostic; no claim of a novel physical string amplitude. |
+| [R931](RESULTS.md#r931) | Known analytic, moment or information-theory tools in a restricted consistency or operational diagnostic; no claim of a novel physical string amplitude. |
+| [R932](RESULTS.md#r932) | Known analytic, moment or information-theory tools in a restricted consistency or operational diagnostic; no claim of a novel physical string amplitude. |
+| [R933](RESULTS.md#r933) | Known analytic, moment or information-theory tools in a restricted consistency or operational diagnostic; no claim of a novel physical string amplitude. |
+| [R934](RESULTS.md#r934) | Known analytic, moment or information-theory tools in a restricted consistency or operational diagnostic; no claim of a novel physical string amplitude. |
+| [R935](RESULTS.md#r935) | Known analytic, moment or information-theory tools in a restricted consistency or operational diagnostic; no claim of a novel physical string amplitude. |
+| [R936](RESULTS.md#r936) | Known analytic, moment or information-theory tools in a restricted consistency or operational diagnostic; no claim of a novel physical string amplitude. |
+| [R937](RESULTS.md#r937) | Constructed restrictive tree spectral countermodel; priority not established and no actual physical D3 amplitude claim. |
