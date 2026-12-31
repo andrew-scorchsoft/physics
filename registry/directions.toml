@@ -5611,7 +5611,7 @@ verdict = "partial"
 [[direction]]
 id = "D383"
 title = "Can the ordered axiodilaton variation be derived on the complete instanton integration cycle?"
-status = "idea"
+status = "active"
 question = "Does the mixed soft wave minus the covariant background derivative have a Q₁√y term in a direct D(−1)/D3 calculation with one finite subtraction?"
 why = "This tests the background premise of the D379 comparison independently of fitting any four-photon coefficient or imposing inversion symmetry."
 first = "Differentiate a source-labelled regulated action twice, including the constant RR potential, ghost dilaton, instanton weight and moving cycle. Compare with U soft first at fixed generic V, then V soft. Test E in D379 COMPARISON §6."
