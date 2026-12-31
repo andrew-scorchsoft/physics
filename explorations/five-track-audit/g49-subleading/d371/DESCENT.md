@@ -31,6 +31,14 @@ To fix normalisation, take α⁴=−1/32, β=α/√2. In terms of the real sampl
 
 Here S^i are the six antisymmetric Pauli blocks of G49's corrected sampler. For completeness, writing e=iτ₂, they are e⊗1, τ₃⊗e, τ₁⊗e, i e⊗τ₁, i 1⊗e and i e⊗τ₃. In the same sampler spin frames scale adjoint fermions by r and both fundamental fermions by −√2 r, where αr²=−1. Equivalently the six integer Yukawa blocks acquire the sampler multipliers (−1,−1,−2,−1,1,1). The bosonic blocks V₁,V₂,V₃,con(W,W),con(W,B),con(B,B) of the G49 integer basis then have coefficients (−1/2,1/4,−1/2,−1/32,1/16,−1/32) at unit width in the unscaled sampler spin coordinates. These follow by multiplying (16,−8,32,4,−4,1) by the fourth powers or mixed products of α and β. Constant Jacobians cancel in normalised averages. The separate numerical check `python check_real_frame.py` substitutes these coordinates in the graded cyclic words and compares the action and insertion with direct Hermitian-frame expressions at k=1,2,3,5 and three pairs of widths. It uses NumPy and two independent odd test directions in each run.
 
+The conversion in DESCENT can be checked for arbitrary colour size by retaining all colour matrices as words. Put p=(iτ₁,−iτ₂,iτ₃,−1), so a_st=α p^μ_st a_μ, and σ=(iτ₁,iτ₂,iτ₃,1). If # denotes the indicated epsilon dual, the only spin identities needed beyond direct multiplication are
+
+    #S^i = −conj(S^i),    Σ_{A<B} S^i_AB (#S^j)_AB = −2δij,
+    Σ_st (−1)^(s+t) p^μ_st p^ν_{1−s,1−t} = 2δμν,
+    (−1)^(s+t) p^μ_{1−s,t} = σ^μ_{s,1−t}.
+
+Thus the pure χ, χ–a and χ–w bosonic terms after substitution are 2g Σ_{i,j} ||[χ_i,χ_j]||², Σ_{i,μ} ||[χ_i,a_μ]||² and Σ_{i,t} ||χ_i w_phys[t]||². Reordering the odd rows cyclically gives exactly the six sampler multipliers stated in DESCENT. No two-by-two colour trace identity enters.
+
 Define the symmetric matrix and pairing
 
     N_ij = [a_0i,a_1j]+[a_0j,a_1i]−2(b_i w_j+b_j w_i),
@@ -56,6 +64,8 @@ The two auxiliary components that occur have means (N₀)_00/g and (N₀)_11/g i
     N_00 = 2α² G†,    N_11 = −2α² G,
     H = β²(U+Tr X†X+Tr Y†Y),
     Σ_s (−1)^s Tr(a_s0 N_00) Tr(a_{1−s,1} N_11) = −4 α⁶ K².
+
+In addition to N₀₀ and N₁₁ as written, N₀₁=−α²M₃. Hence con(N,N)=−2α⁴||M||²=||M||²/16, separately for trace and traceless projections. One can take the explicit Fourier contour D₁₁=−D₀₀†, D₀₁ Hermitian. N₁₁=N₀₀†, N₀₁ anti-Hermitian, so the linear term is imaginary for real FI and the quadratic exponent is negative.
 
 Since −4α⁶/β²=1/4, the conditional auxiliary average of 𝒴 equals β² (U+K²/(4g)). This calculation fixes both the sign and coefficient of the contact. There is no inverse of a dynamical matrix anywhere in the construction.
 

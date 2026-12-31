@@ -116,6 +116,7 @@ def check(k,g,g0):
     point = (H+g*O)/beta**2-norm(a)
     target = norm(w)+sum(abs((J@P@I).item())**2 for P in (X,Y))/(4*g)
     for actual,expected in [(N(0,0),2*alpha**2*G.conj().T),(N(1,1),-2*alpha**2*G),
+                            (N(0,1),-alpha**2*M[2]),
                             ((M[0]-1j*M[1])/2,G),(g*(v-vc)+g0*vc+sh,bos),
                             (g*vf+shf,ferm(0,1)-ferm(1,0)),(point,target)]:
         np.testing.assert_allclose(actual,expected,rtol=2e-11,atol=2e-11)

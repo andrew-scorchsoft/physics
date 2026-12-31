@@ -4,6 +4,8 @@ OpenAI Codex, independent hostile check. I used SWY v1 (2.11–2.16), (3.6–3.1
 
 ## An on-shell regulator for the disk
 
+Take care over the orientation in [D311](../d311/MIXED-DISK.md). In SWY A.6 axes use k₁=(1,i,0,0), k₂=(1,−i,0,0), e₁=(0,0,1,i), e₂=(0,0,1,−i). These give v₁₂=8. Copying the primitive (1,1) example literally from the standard complex-plane orientation would give zero in these dotted axes. Reflecting coordinate four flips the second-plane spin charges of both currents and spin fields, preserving all pairwise products and the two powers t and 1/t.
+
 Here is a further way of checking the mixed ends without giving either external mixed NS field a non-zero conformal weight. Use the formal six common T-dual coordinates of D5/D9 as a *tree correlator regulator only*. Remove the common zero-mode delta. Keep the two D311 null ND momenta and crossed transverse polarisations, p=2α′k₁·k₂. Give the photons common null momenta l₁,l₂ and the two mixed vertices common null momenta m,n. Choose
 
     2α′m·l₁=2α′m·l₂=a,   2α′l₁·l₂=−2a,   m+n+l₁+l₂=0.
@@ -29,7 +31,7 @@ Before collapsing the propagator the two orders are N₁PN₂ and N₂PN₁ on s
 
 ## Transfer of the annulus test, with the colour distinction
 
-Let P act on colour C^k times dotted spin C², P_c=tr_spin P, P_s=tr_colour P. In the point photon density the quartic is ½Σ_a(Tr W^a)². Sewing a complex mixed fluctuation once into this vertex gives, with A_a=1⊗σ_a,
+Compare [the charge-one calculation](../d372/WORLDSHEET.md) and [its Hessian test](../d372/NONUNIFORM.md). Let P act on colour C^k times dotted spin C², P_c=tr_spin P, P_s=tr_colour P. In the point photon density the quartic is ½Σ_a(Tr W^a)². Sewing a complex mixed fluctuation once into this vertex gives, with A_a=1⊗σ_a,
 
     exchange = Σ A_a P A_a = 2 P_c⊗1 − P,
     self     = Σ A_a Tr(A_a P) = 2·1⊗P_s − Tr(P)·1.
@@ -42,7 +44,7 @@ For identical h and zero J it is 3k/h while the photon piece is 3/h. One cannot 
 
 For either linear colour map replace every long retained kernel by F_s(K)=exp(−sK)/K−1/K=−∫₀ˢ exp(−lK) dl, including insertions by differentiation of the whole expression. For finite k this is an entire matrix function bounded by s exp(s‖K‖). The first constants in the two maps are −3s and −3ks, both scalar. No simultaneous diagonalisation is required. Any other retained DD or mixed ground modes have to be removed in their own channels. In particular a loop determinant of the retained interacting Hessian with h and g U in the same eigenvalues would double count the integration. This test does not identify a universal off-shell projector.
 
-There is a short closed-form check on the two omitted length wedges in D372. For mixed length s and ordinary length t both ≥L, put x=s/(s+t), B=(1−δ)/δ>1, mixed eigenvalue m>0. After integrating the ordinary four-momentum the scalar measure is e^(−ms) ds dt/t², dropping 1/(16π²). Then
+There is a short closed-form check on the two omitted length wedges in [D372](../d372/PRIOR-DENSITY.md). For mixed length s and ordinary length t both ≥L, put x=s/(s+t), B=(1−δ)/δ>1, mixed eigenvalue m>0. After integrating the ordinary four-momentum the scalar measure is e^(−ms) ds dt/t², dropping 1/(16π²). Then
 
     x≤δ       gives B⁻¹ E₁(mL),
     x≥1−δ     gives exp(−BmL)/(mL) − B E₁(BmL),
