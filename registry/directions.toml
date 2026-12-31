@@ -4840,3 +4840,17 @@ searched = "31 December 2026: SWY v1 (4.5),(4.14); Sen 2104.11109 and 2104.15110
 outcome = "Local phase is i for every k: i^(k²)(−i)^(k²−1)=i in SWY’s prescribed gauge/relative-time measure. This does not establish the global thimble multiplier or full Berezin orientation."
 verdict = "KNOWN within the published local measure prescription; global cycle and orientation remain conditional."
 notes = "explorations/five-track-audit/g49-all-k/DOT-REVIEW-2026-12-31.md"
+
+[[direction]]
+id = "D306"
+title = "Does the string disk force the exact quartic couplings of k D-instantons on a D3-brane?"
+status = "active"
+question = "For k D-instantons on one D3-brane, do the string disks themselves fix every leading coupling of the zero modes, including the coefficient of a double-trace term |Tr W|², without assuming the supersymmetric matrix model?"
+why = "The divisor sum for every k (R749) assumes the supersymmetric couplings. A |Tr W|² term keeps every supersymmetry and changes the number, so symmetry cannot settle it. Only a string calculation can."
+first = "Compute the disk with four stretched bosons one colour ordering at a time. For one instanton the two orderings add up and part of the answer cancels. For k > 1 it does not."
+kill = "The coefficient of |Tr W|² depends on a regulator, or is a nonzero number for a D3-brane of infinite size."
+from = ["R749", "R750"]
+spark = "SWY's Appendix B says the four-point contact piece cancels after summing two cyclic orders. Those two orders carry different colour when k > 1."
+closest = "Scheinpflug, Wang and Yin 2602.21281 Appendix B for k = 1. Maccaferri and Merlano 1801.07607 for the zero-momentum quartic potential of k D(-1) on N D3."
+searched = "31 December 2026: SWY and its references on the quartic disk. A full search is running."
+notes = "explorations/five-track-audit/g49-physical-action/README.md"

@@ -269,6 +269,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D303 · Can a measured structure factor constrain the two combs and their force noise?](#d303) | Idea | Can correlated modes of a real solid be included in the joint matrix with a sufficiently small uncertainty to certify both signs and a tolerable force spectrum? |
 | Not yet | [D304 · How strong is the exclusion for identical spherical grains?](#d304) | Idea | For equal uniform balls at a prescribed positive displacement divided by radius, what is the maximal correlation at fixed enlarged clearance? |
 | Not yet | [D305 · Does the time contour give every instanton number the same phase?](#d305) | Done | In the string field theory treatment of k D-instantons on a D3-brane, does rotating the k² time-like modes and ghost zero modes give the same overall phase for every k? |
+| Not yet | [D306 · Does the string disk force the exact quartic couplings of k D-instantons on a D3-brane?](#d306) | Active | For k D-instantons on one D3-brane, do the string disks themselves fix every leading coupling of the zero modes, including the coefficient of a double-trace term |Tr W|², without assuming the supersymmetric matrix model? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -4030,6 +4031,21 @@ In the string field theory treatment of k D-instantons on a D3-brane, does rotat
 - **What we saw:** A blind check of the normalisation found that every power of 2, π and α′ could be derived, but that the phase per generator was assumed.
 - **Closest published work:** Scheinpflug, Wang and Yin 2602.21281 §2, and Sen 2104.15110 for D-instantons in empty space. Searched: 31 December 2026: SWY v1 (4.5),(4.14); Sen 2104.11109 and 2104.15110.
 - **Working notes:** [explorations/five-track-audit/g49-all-k/DOT-REVIEW-2026-12-31.md](explorations/five-track-audit/g49-all-k/DOT-REVIEW-2026-12-31.md)
+
+<a id="d306"></a>
+### D306 · Does the string disk force the exact quartic couplings of k D-instantons on a D3-brane?
+
+**Not scored yet · Active**
+
+For k D-instantons on one D3-brane, do the string disks themselves fix every leading coupling of the zero modes, including the coefficient of a double-trace term |Tr W|², without assuming the supersymmetric matrix model?
+
+- **Why it matters:** The divisor sum for every k (R749) assumes the supersymmetric couplings. A |Tr W|² term keeps every supersymmetry and changes the number, so symmetry cannot settle it. Only a string calculation can.
+- **First step:** Compute the disk with four stretched bosons one colour ordering at a time. For one instanton the two orderings add up and part of the answer cancels. For k > 1 it does not.
+- **What would kill it:** The coefficient of |Tr W|² depends on a regulator, or is a nonzero number for a D3-brane of infinite size.
+- **Grows from:** [R749](RESULTS.md#r749), [R750](RESULTS.md#r750)
+- **What we saw:** SWY's Appendix B says the four-point contact piece cancels after summing two cyclic orders. Those two orders carry different colour when k > 1.
+- **Closest published work:** Scheinpflug, Wang and Yin 2602.21281 Appendix B for k = 1. Maccaferri and Merlano 1801.07607 for the zero-momentum quartic potential of k D(-1) on N D3. Searched: 31 December 2026: SWY and its references on the quartic disk. A full search is running.
+- **Working notes:** [explorations/five-track-audit/g49-physical-action/README.md](explorations/five-track-audit/g49-physical-action/README.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

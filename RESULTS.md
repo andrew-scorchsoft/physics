@@ -8377,7 +8377,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** A cluster-tree bound controls every escape direction and the boundary flux of an exact Ward identity. At a fixed nonzero Fayet–Iliopoulos value the integral reduces to the Euler form of R748. Two referees read the convergence steps and two the localisation. A fourth reader then checked the whole rewritten text. For k = 2 a blind exact calculation agrees. For k = 3 and 4 the local density matches the curvature to 9 digits or better.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** It is a statement about the supersymmetric action, not about (4.11) as printed. Nobody has run the full matrix integral at k = 3. An extra squared trace of the moment map would keep the supersymmetry and change the number.
-- **Used in:** [D305](DIRECTIONS.md#d305)
+- **Used in:** [D305](DIRECTIONS.md#d305), [D306](DIRECTIONS.md#d306)
 - **Source:** [notes](explorations/five-track-audit/g49-all-k/PROOF.md)
 
 <a id="r750"></a>
@@ -8388,7 +8388,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** One spinor component gives an integrand with two poles of equal residue, one for each exchanged field, so vertex phases and cocycles cancel. A second agent derived it without seeing the first answer. The corrected action passes all 72 component tests and the printed one fails.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
 - **Weak point:** Uses standard spin-field exponents and the GSO projection, which already contain supersymmetry. It assumes SWY’s quadratic terms and external disks, and a contour phase that does not depend on k. No specialist has checked it.
-- **Used in:** [D305](DIRECTIONS.md#d305)
+- **Used in:** [D305](DIRECTIONS.md#d305), [D306](DIRECTIONS.md#d306)
 - **Source:** [notes](explorations/five-track-audit/g49-all-k/PHASE.md)
 
 <a id="r751"></a>
