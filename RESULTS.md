@@ -29,7 +29,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0401-0600](RESULTS-0401-0600.md) (198 records)
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
-- [R1001-1200](RESULTS-1001-1200.md) (66 records)
+- [R1001-1200](RESULTS-1001-1200.md) (68 records)
 
 ## Index
 
@@ -1040,6 +1040,8 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1064"></a> [R1064](RESULTS-1001-1200.md#r1064) | The regular charge-one exceptional interactions listed through weight six give zero calibrated second difference in a common stationary chart. | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d375/QUOTIENT.md) |
 | <a id="r1065"></a> [R1065](RESULTS-1001-1200.md#r1065) | The signed calibration kernel of a common two-scale residual is W(x)=12x²(x²−3x+1)/(1+x)^7 with absolute mass 12√5/125. | ✅ Proved | ⚪ No separate check | [notes](explorations/five-track-audit/g49-subleading/d375/MATCH.md) |
 | <a id="r1066"></a> [R1066](RESULTS-1001-1200.md#r1066) | Distinct finite raw charge harmonics of the p¹⁰ slope require at least inverse-area total variation in a common proper-time reweighting of the wrapped… | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d375/BUBBLE.md) |
+| <a id="r1067"></a> [R1067](RESULTS-1001-1200.md#r1067) | The projected local D377 lower-five amplitudes have dimensions zero at p⁷ and one at p⁹. Matching the latter by the direct bulk actions alone requires… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d375/AFTER-199.md) |
+| <a id="r1068"></a> [R1068](RESULTS-1001-1200.md#r1068) | In the charge-one leading density the complete mixed radial field change cancels row by row. Omitting just the moving-split Jacobian derivative for… | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d375/AFTER-199.md) |
 
 ## Details
 

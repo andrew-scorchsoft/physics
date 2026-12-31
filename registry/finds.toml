@@ -6079,3 +6079,11 @@ why = "Supporting calculation or conditional application in D375. We have not se
 [[skip]]
 result = "R1066"
 why = "Supporting calculation or conditional application in D375. We have not settled physical matching or established separate priority."
+
+[[skip]]
+result = "R1067"
+why = "Lower-source diagnostic for D377 and the separate D378 investigation. Physical completion and priority remain open."
+
+[[skip]]
+result = "R1068"
+why = "Concrete check of a redundant field change in the D375 integral, extending the D374 and D377 cutoff tests."

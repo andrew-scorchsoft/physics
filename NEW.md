@@ -4734,6 +4734,8 @@ Every result that still stands is either above or here.
 | [R1064](RESULTS.md#r1064) | Supporting calculation or conditional application in D375. We have not settled physical matching or established separate priority. |
 | [R1065](RESULTS.md#r1065) | Supporting calculation or conditional application in D375. We have not settled physical matching or established separate priority. |
 | [R1066](RESULTS.md#r1066) | Supporting calculation or conditional application in D375. We have not settled physical matching or established separate priority. |
+| [R1067](RESULTS.md#r1067) | Lower-source diagnostic for D377 and the separate D378 investigation. Physical completion and priority remain open. |
+| [R1068](RESULTS.md#r1068) | Concrete check of a redundant field change in the D375 integral, extending the D374 and D377 cutoff tests. |
 | [R11](RESULTS.md#r11) | The maths has a very close precedent (Makarov and Poltoratski), Mohsenvand gets the same integral another way, and our review couldn't show the formula was unpublished. |
 | [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |

@@ -8975,3 +8975,21 @@ checked = "read"
 claim = "Distinct finite raw charge harmonics of the p¹⁰ slope require at least inverse-area total variation in a common proper-time reweighting of the wrapped M5 scalar bubble."
 why = "Explicit winding ratio inequality and signed inversion-odd example attaining the rate without changing any lower harmonic."
 weak = "Common label- and momentum-independent weights only. Additional diagrams or momentum dependence evade the bound."
+
+[[result]]
+id = "R1067"
+exploration = "explorations/five-track-audit/g49-subleading/d375/AFTER-199.md"
+status = "conditional"
+checked = "again"
+claim = "The projected local D377 lower-five amplitudes have dimensions zero at p⁷ and one at p⁹. Matching the latter by the direct bulk actions alone requires g₄₀=2g₃₁ in the specified order-eight basis."
+why = "Five-leg character extraction, independent alternating tensor, exact symbolic momentum identity and six-column fixture comparison."
+weak = "Additional soft-current and nonlocal terms can compensate the mismatch of the isolated (6,0) vertex. No physical determination of the lower source."
+
+[[result]]
+id = "R1068"
+exploration = "explorations/five-track-audit/g49-subleading/d375/AFTER-199.md"
+status = "proved"
+checked = "read"
+claim = "In the charge-one leading density the complete mixed radial field change cancels row by row. Omitting just the moving-split Jacobian derivative for A=1/(1+x) gives a false calibrated curvature −3κ/(280π^(3/2))."
+why = "Four-real Jacobian, saturated Yukawa and photon marks, shifted exceptional Gaussian and explicit tilted beta moments."
+weak = "Tests a specified transformation of the actual leading integral. Does not prove that the complete physical correction is such a transformation."
