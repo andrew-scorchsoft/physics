@@ -29,7 +29,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0401-0600](RESULTS-0401-0600.md) (198 records)
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
-- [R1001-1200](RESULTS-1001-1200.md) (86 records)
+- [R1001-1200](RESULTS-1001-1200.md) (87 records)
 
 ## Index
 
@@ -1060,6 +1060,7 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1095"></a> [R1095](RESULTS-1001-1200.md#r1095) | With ordinary local D3/IIB matching in one smooth dynamical background, the physical nonzero Fourier modes of the degree-eight four-photon coefficient… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d379/COMPARISON.md) |
 | <a id="r1096"></a> [R1096](RESULTS-1001-1200.md#r1096) | Comparing affine-related leading actions and including both annulus channels gives ΔF=2π⁴ in the fixed-Planck full amplitude under the comparison and… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d379/SOURCE.md) |
 | <a id="r1097"></a> [R1097](RESULTS-1001-1200.md#r1097) | In the leading retained SWY interaction a short NS strip induces a two-photon contact and a short Ramond strip a lifted-fermion bilinear. The… | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d379/SEWING.md) |
+| <a id="r1098"></a> [R1098](RESULTS-1001-1200.md#r1098) | With just the specified p¹⁰ poles, the displacement and tilt tests have rank five on three contact and three rational columns. The mixed residue fixes… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d379/TILT.md) |
 
 ## Details
 

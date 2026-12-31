@@ -4779,6 +4779,7 @@ Every result that still stands is either above or here.
 | [R1081](RESULTS.md#r1081) | D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion. |
 | [R1082](RESULTS.md#r1082) | Restricted explicit family and finite-field diagnostic, not a full characteristic-zero classification or physical result. |
 | [R1097](RESULTS.md#r1097) | A retained-sector transport check for the same comparison, with no independent priority claim. |
+| [R1098](RESULTS.md#r1098) | Higher-derivative test of N326 in a restricted pole class. The physical scope and priority of the mixed source relation need separate checks. |
 | [R11](RESULTS.md#r11) | The maths has a very close precedent (Makarov and Poltoratski), Mohsenvand gets the same integral another way, and our review couldn't show the formula was unpublished. |
 | [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |

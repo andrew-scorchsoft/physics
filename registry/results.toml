@@ -9155,3 +9155,12 @@ checked = "read"
 claim = "In the leading retained SWY interaction a short NS strip induces a two-photon contact and a short Ramond strip a lifted-fermion bilinear. The normalised short second differences 2 and 4 cancel their long partners. One unmatched radial boundary gives −2/e."
 why = "Gaussian convolution, the displaced BRST seam, a charged field lift and an exact radial derivative after saturated odd integration."
 weak = "Only strip transport of the specified interactions. A separate compact current is not determined."
+
+[[result]]
+id = "R1098"
+exploration = "explorations/five-track-audit/g49-subleading/d379/TILT.md"
+status = "conditional"
+checked = "read"
+claim = "With just the specified p¹⁰ poles, the displacement and tilt tests have rank five on three contact and three rational columns. The mixed residue fixes both chiral residues and the ordered scalar response. In the stated physical conventions this would give Δf=96π³g."
+why = "Construct the pole completions, cancel the spurious double pole, evaluate the rational kernel exactly and calibrate the nested residue against both Maxwell currents."
+weak = "The rational class, physical tilt, ordered background transport at p¹⁰ and nonzero-charge mixed coefficient g have not been established together. No homogeneous equation follows from the disk."

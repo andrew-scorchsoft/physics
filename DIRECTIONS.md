@@ -325,6 +325,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D379 · Does the projected Goldstino current at enhanced one-instanton order equal the covariant mixed scalar response?](#d379) | Done | Evaluate the source-labelled, amputated broken-supercurrent identity in the two noncollinear D375 soft directions, including the finite mixed scalar contact and parallel external conversion. |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D383 · Can the ordered axiodilaton variation be derived on the complete instanton integration cycle?](#d383) | Idea | Does the mixed soft wave minus the covariant background derivative have a Q₁√y term in a direct D(−1)/D3 calculation with one finite subtraction? |
+| Not yet | [D384 · Test the D⁶F⁴ source against the mixed two-open amplitude](#d384) | Idea | Does Δf=96π³g hold for the same physical component and subtraction at degree ten, and is the mixed 4/0 coefficient g proportional to f beyond disk order? |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
@@ -4933,7 +4934,7 @@ Evaluate the source-labelled, amputated broken-supercurrent identity in the two 
 - **Why it matters:** A single projected residual fixes the square-root correction in the common regular class. Direct bulk variation vanishes in this combination even for a finite rational lower amplitude.
 - **First step:** Take the soft limit before and after restricting bulk momenta to the brane. Compute the finite difference in the current insertion and its scalar transport using one set of sewing coordinates. Check the enhanced Fourier power only.
 - **What would kill it:** A matched residual, or a demonstrable loss of the regular polynomial restriction with its explicit surviving contribution. A separated pole count is insufficient.
-- **How it ended:** The transverse displacement and full disk comparison force the enhanced response and half-order to vanish in a common local S-matrix. A stronger two-background comparison gives a conditional Poisson equation. The light strip partners cancel explicitly. The microscopic background identity remains open. R1094–R1097.
+- **How it ended:** The transverse displacement and full disk comparison force the enhanced response and half-order to vanish in a common local S-matrix. A stronger two-background comparison gives a conditional Poisson equation. The light strip partners cancel explicitly. The microscopic background identity remains open. R1094–R1098.
 - **Grows from:** [R1057](RESULTS.md#r1057), [R1058](RESULTS.md#r1058), [R1059](RESULTS.md#r1059)
 - **What we saw:** Andrew drew attention to D376. D375 finds no exceptional polynomial output on the projected slice, but a soft subtraction can still act as an inhomogeneous source.
 - **Closest published work:** D375 FLAG and SOURCE-TEST, D365 SOFT-CUTS, D376 WARD and LSWY 1503.02077. Searched: 31 December 2026. Repository, arXiv Ward, broken supersymmetry, DBI and instanton primary searches in D375 SOURCES. D377 treats the ordinary sector. D378 targets the lower four-point source.
@@ -4969,6 +4970,21 @@ Does the mixed soft wave minus the covariant background derivative have a Q₁�
 - **What we saw:** The transverse scalar closes the projected polynomial Ward test, but a fixed-vacuum family can evade the differential conclusion.
 - **Closest published work:** D346 AXION, D365 SOFT-CUTS, D379 COMPARISON, 1907.10632 §1, 2205.00609 §§2–3 and 2407.06278 §§3–4. Searched: 31 December 2026. Mixed brane open-closed background independence and soft instanton literature in D379 PRIOR and COMPARISON. No direct calculation of this defect found.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d379/COMPARISON.md](explorations/five-track-audit/g49-subleading/d379/COMPARISON.md)
+
+<a id="d384"></a>
+### D384 · Test the D⁶F⁴ source against the mixed two-open amplitude
+
+**Not scored yet · Idea**
+
+Does Δf=96π³g hold for the same physical component and subtraction at degree ten, and is the mixed 4/0 coefficient g proportional to f beyond disk order?
+
+- **Why it matters:** The displacement and tilt test isolates the mixed coefficient as the possible independent source. The disk ratio alone cannot determine the modular equation.
+- **First step:** Test the absence of extra excess-two contributions and compute the tilted full-amplitude soft derivative. Measure g from the two-open two-bulk 4/0 pole-normalised amplitude at fixed charge, keeping both B₁,₄ residues.
+- **What would kill it:** Find an extra physical term changing the six-column relation or match the mixed response at a new order in a common subtraction. Fitting a proposed modular function does not count.
+- **Grows from:** [R1098](RESULTS.md#r1098), [R1080](RESULTS.md#r1080)
+- **What we saw:** The two leading displacement rows have a one-dimensional contact kernel at p¹⁰. The tilt detects it and correlates three residue coefficients.
+- **Closest published work:** D378 TREE-DISK-AUDIT and WARD-SOURCE, D379 TILT and BOUNDARY §6, 1503.02077 §2. Searched: 31 December 2026. G49 mixed soft and threshold literature in D378 and D379 PRIOR. No general full-amplitude tilt relation at this order established here.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d379/TILT.md](explorations/five-track-audit/g49-subleading/d379/TILT.md)
 
 <a id="d39"></a>
 ### D39 · How fast does a typical signed point response grow?

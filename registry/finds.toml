@@ -6171,3 +6171,7 @@ paper_note = "The physical premises and the distinction from a linear D-term arg
 [[skip]]
 result = "R1097"
 why = "A retained-sector transport check for the same comparison, with no independent priority claim."
+
+[[skip]]
+result = "R1098"
+why = "Higher-derivative test of N326 in a restricted pole class. The physical scope and priority of the mixed source relation need separate checks."
