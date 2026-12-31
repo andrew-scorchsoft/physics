@@ -279,7 +279,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D312 · Do the remaining projected auxiliary and ghost boundaries exhaust the finite D3 instanton half-order?](#d312) | Done | Can a single cyclic sewing and BV subtraction prescription fix the remaining ξW4, ξ²W², six-W and spectator gauge measure finite combinations and prove the physical coefficient or an obstruction? |
 | Not yet | [D313 · Can protected D3 gravitational and mixed couplings calibrate the complete first subleading D4F4 instanton coefficient?](#d313) | Done | Do protected R² and D²RF² local Fourier coefficients probe precisely the same reduced n=0 and n=1 moments, with p2 fixed by the physical BPS minimum, thereby proving half-order cancellation? |
 | Not yet | [D314 · Does one projected mixed Hessian reproduce both the separated spin poles and the physical photon sources?](#d314) | Done | In one cyclic background-field prescription, does the weighted combination of three separated residues and the second difference of the chiral spectator discrepancies vanish uniformly? |
-| Not yet | [D315 · Can one symmetry-adapted projected soft cell close the charge-one physical D3 matching?](#d315) | Idea | Does a common open–closed BV prescription give the same finite chiral soft insertion, projected Hessian and true Goldstino density after all ξ, Ramond, PCO, and retained pole partners are included? |
+| Not yet | [D315 · Can one symmetry-adapted projected soft cell close the charge-one physical D3 matching?](#d315) | Active | Does a common open–closed BV prescription give the same finite chiral soft insertion, projected Hessian and true Goldstino density after all ξ, Ramond, PCO, and retained pole partners are included? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
 | Not yet | [D34 · Keep the gravity law fixed as precision improves](#d34) | Done | Can one fixed analytic action realise the noisy shear lower bounds at arbitrarily many error scales with the same measured mass, charge and chemical potential? |
@@ -4203,7 +4203,7 @@ In one cyclic background-field prescription, does the weighted combination of th
 <a id="d315"></a>
 ### D315 · Can one symmetry-adapted projected soft cell close the charge-one physical D3 matching?
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 Does a common open–closed BV prescription give the same finite chiral soft insertion, projected Hessian and true Goldstino density after all ξ, Ramond, PCO, and retained pole partners are included?
 

@@ -9,6 +9,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | ID | What we'd expect to see | Status | Follows from |
 | --- | --- | --- | --- |
 | [P15](#p15) | In a large enough simulation, waves on a single causal set start growing again even at a smearing of 0.01 | 🎯 Can be tested now | T04-24 |
+| [P79](#p79) | How fast does a pair of null quadrupole tubes decay with a moving cut? | 🎯 Can be tested now | D315 |
 | [P01](#p01) | If gravity entangles two small, undriven spheres beyond a negativity of 0.0813, any classical theory of gravity left needs memory (or jumps) and a break with exact relativity (or infinite noise) | ⏳ Waiting | T05-01, T05-34 |
 | [P02](#p02) | If time runs slow because it stops for about a Planck time at a time, wide atom interferometers should go blurry at a fixed rate | ⏳ Waiting | T05-101 |
 | [P03](#p03) | A neutron star lighter than the heaviest one but more tightly packed would mean that its matter goes soft in the core and then stiff again | ⏳ Waiting | R23, R24 |
@@ -1131,3 +1132,15 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** Any sign, angle, margin, matching or numerical stability test in the freeze fails.
 - **Who else would predict it:** End rails and edges can move the matched direction or remove the switch. Shield dynamics and added noise can change an experimental outcome.
 - **What happened (2026-12-30):** All six tests passed at two working precisions. b(x) = 0.26215035, angle 80.84761 degrees, margins +0.07012 and −0.29270. Free-space heat-kernel integration independently reproduced the entries. Frozen at 40964f4c. Synthetic only.
+
+<a id="p79"></a>
+### P79 · How fast does a pair of null quadrupole tubes decay with a moving cut?
+
+**🎯 Can be tested now** · written down 2026-12-31
+
+- **What we'd expect:** For the normalised D315 tubes, 1/[24 (4π)³ (T+S)³]. At T=2/g, S=5/√g the leading power is g³ and the relative √g coefficient is −15/2.
+- **Why:** The traceless fourth moment selects two pairings and cancels both denominators. Control for isolated massless numerators only.
+- **Follows from:** [D315](#d315)
+- **Where to look:** explorations/five-track-audit/g49-subleading/d315/START.md. Independent position-space test including T=3 and S=5.
+- **We'd be wrong if:** Wrong coefficient, power or dependence on the split after recombination.
+- **Who else would predict it:** A scalar numerator or an omitted mixed short-long contribution changes the result.

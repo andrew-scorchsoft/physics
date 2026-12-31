@@ -4988,7 +4988,7 @@ verdict = "PARTIAL. Stronger explicit projected tests; the physical half-order i
 [[direction]]
 id = "D315"
 title = "Can one symmetry-adapted projected soft cell close the charge-one physical D3 matching?"
-status = "idea"
+status = "active"
 question = "Does a common open–closed BV prescription give the same finite chiral soft insertion, projected Hessian and true Goldstino density after all ξ, Ramond, PCO, and retained pole partners are included?"
 why = "D314 fixes the three pole tests in a common quadratic representation and isolates a concrete chart-dependent scalar contact. A matched physical source and uniform remainder could prove or falsify the entire remaining half-order, without repeating high-valence radial calculations."
 first = "Extend the matched coincident symmetric B.1/DD scalar–ξ–WW cell to h>0 and the true odd orbit; compare the full chiral soft sources and projected null module in that same prescription. Audit fixed IR subtraction, annulus transport and physical cycle."
