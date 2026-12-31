@@ -5211,7 +5211,7 @@ outcome = "Direct ordinary canonical analytic four-disk calculation gives zero i
 [[direction]]
 id = "D356"
 title = "Can the physical source-normal beta-cubic projection and hard long numerator jets be computed together?"
-status = "idea"
+status = "done"
 question = "In the same charge-one hard section and subtraction, does the complete external ordinary gaugino/photon antifield derivative at fixed scalar position and asymptotic flux cancel the beta-cubic term after eight lifted integrations? Does the complete marked remainder have the required uniform bound?"
 why = "D354 isolates the beta-cubic direction not measured by either the body slope or the ordinary D355 flux combination; long analytic numerator jets survive pole removal. This is the shortest remaining path to a physical coefficient rather than further isolated tower levels."
 first = "Construct and sew the physical marked composite with external antifield before restriction, match all long analytic numerator jets to short cells, and evaluate the full source-normal projection at fixed physical flux. Audit one-loop mixed and ordinary/closed channels, including the completed higher-level state sum, in a common cut and compare the resulting hard second difference."
@@ -5220,4 +5220,22 @@ from = ["R904", "R905", "R906", "R907", "R908", "R909", "R910"]
 spark = "The exact eight-lambda beta-cubic source-shift direction survives the tree I_J projection; all-derivative-ghost tower tests rule out relying on the first cancelling level."
 closest = "SWY 2602.21281v1 (2.14–26, 3.16), MSV 1907.10632v2 (5.5), D354 SATURATED/TRANSPORT/PAIRING, D355 FLUX, 2403.10471v1 and 2103.04920v2."
 searched = "31 December 2026 D354 TRANSPORT primary-source review and related work: quantum bosonic stubs and classical NS source deformation do not prove the marked mixed quantum physical map."
-notes = "explorations/five-track-audit/g49-subleading/d354/README.md"
+notes = "explorations/five-track-audit/g49-subleading/d356/README.md"
+verdict = "partial"
+outcome = "The ordinary DD connector sum is nonzero on a specified vertical patch. The separated source equation reduces conditionally and two graviton probes separate otherwise degenerate helicity terms. The calibrated degree-five marked equation and the zero-transfer hard matching, including the integrated remainder, remain unproved. No physical value or sign."
+
+[[direction]]
+id = "D357"
+title = "Does the marked two-graviton comparison survive physical four-photon amputation?"
+status = "parked"
+question = "In a common marked open–closed construction, does the two-scalar plus four-photon coefficient after removal of both scalar responses at zero total transfer agree through relative square-root order with the independently amputated four-photon coefficient?"
+why = "The independent-transfer comparison separates a crossed contact and collapses the regular hard test. A finite four-open contact or threshold missed by continuing the six-leg coefficient can still change the entire physical verdict."
+first = "Reopen only with the actual source section or an independent direct amplitude. Keep the four-leg comparison and the five-lifted-mark antifield projection in that section, and bound the integrated difference through h of order square root of g."
+kill = "A surviving matched finite term, a nonanalytic obstruction or a uniform proof of equality. An individual off-shell disk, cut variation or higher oscillator level cannot decide it."
+from = ["R911", "R912", "R913", "R914", "R915"]
+spark = "The crossed helicity term is proportional to the leading polynomial at four-open conservation but linearly independent at generic transfer."
+closest = "SWY 2602.21281v1 (3.16), Lin et al. 1503.02077v3 sections 2 and 3, MSV 1907.10632v2 (5.5) and D356 TWO-WAVE and RESIDUAL."
+searched = "31 December 2026 D356 SEARCH and review of related work on mixed bulk and brane supervertices, quantum BV transfer, two gravitons and D4F4. No direct finite matching found in the limited search."
+notes = "explorations/five-track-audit/g49-subleading/d356/README.md"
+outcome = "D356 gives the transfer polynomial and the two regular matching equations, conditional on the same physical reduction."
+verdict = "Park until a physical marked source or independent hard amplitude is available."

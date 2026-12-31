@@ -261,7 +261,6 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D303 · Can a measured structure factor constrain the two combs and their force noise?](DIRECTIONS.md#d303) 🌱 Ours | [Q0941 · Do rival quantum gravity theories predict different entanglement in tabletop tests?](explorations/open-problems/areas/gravity-quantum-tests.md#q0941) |
 | [D304 · How strong is the exclusion for identical spherical grains?](DIRECTIONS.md#d304) 🌱 Ours | [Q0941 · Do rival quantum gravity theories predict different entanglement in tabletop tests?](explorations/open-problems/areas/gravity-quantum-tests.md#q0941) |
 | [D331 · Can the stabilized rectangular tachyon core be treated with its full supersymmetric boundary evolution?](DIRECTIONS.md#d331) 🌱 Ours | Not linked to one yet |
-| [D356 · Can the physical source-normal beta-cubic projection and hard long numerator jets be computed together?](DIRECTIONS.md#d356) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

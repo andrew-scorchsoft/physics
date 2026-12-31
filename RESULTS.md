@@ -882,6 +882,11 @@ None of this says whether a result matters, or whether specialists already know 
 | [R908](#r908) | Short massless propagators of finite common length and compact free geometric marked cells give uniform Taylor bounds under the stated conditions. The… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d354/TRANSPORT.md) |
 | [R909](#r909) | The actual positive-stub closed and joined scalar long-channel kernels specified in D351 have explicit uniform derivatives in separation squared,… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d354/HARD.md) |
 | [R910](#r910) | A regular momentum-diagonal single physical photon potential map from one ASD triplet Z has projected delta J proportional to k^2 f(k^2) Z and cannot… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d354/SOURCE-REF.md) |
+| [R911](#r911) | Summing the ordinary pure DD NS connector at all levels with the projected mixed-ground self-sew gives a nonzero ordered vertical wall even for centred… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d356/SEW.md) |
+| [R912](#r912) | The ordinary five-point plus factor of the crossed helicity contribution vanishes with equal collision collars. A compact-interior change of mapping… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d356/HARD.md) |
+| [R913](#r913) | At fixed positive separation a boundary-free BV integration of the complete mixed sector on a solved family leaves a tree open action on the connected… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d356/RESIDUAL.md) |
+| [R914](#r914) | A fixed-centre localised quadratic ordinary tensor kernel with the stated compact regularity and sufficiently long positive stubs has trace norm O(rho)… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d356/UNIFORM.md) |
+| [R915](#r915) | Under the regular graded hypotheses two spin-two bulk waves compare all three hard rows. At independent transfer the crossed four-photon polynomial is… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d356/TWO-WAVE.md) |
 
 ## Details
 
@@ -9724,3 +9729,58 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Only regular one-leg external restriction and the specified ordinary joined channel. No exclusion of complete multisource BV derivative, normal field mapping, retained-region enhancements or hard contact.
 - **Used in:** [D356](DIRECTIONS.md#d356)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d354/SOURCE-REF.md)
+
+<a id="r911"></a>
+### R911 · 🔗 Conditional
+
+**Summing the ordinary pure DD NS connector at all levels with the projected mixed-ground self-sew gives a nonzero ordered vertical wall even for centred symmetric maps. Its first surviving strip power in that chart is cubic. The adjacent elementary interval cancels the moving-cut derivative.**
+
+- **Why:** Finite-chart NS and Ramond Wick contractions, exact rational and integrated primitive checks, independent low-order expansion and quadrature.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** One lifted fermion on one marked patch. Other mixed states, the global cap and the higher marked physical projection remain open.
+- **Used in:** [D357](DIRECTIONS.md#d357)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d356/SEW.md)
+
+<a id="r912"></a>
+### R912 · 🔗 Conditional
+
+**The ordinary five-point plus factor of the crossed helicity contribution vanishes with equal collision collars. A compact-interior change of mapping radii shifts the bare minus disk separation derivative by 3 sigma / 2^33 at fixed degeneration data. A matched light-field redefinition cancels the shift including the lifted determinant and joined terms.**
+
+- **Why:** Ordered spin and ghost contractions, angular integration and arcsine moment determinant checked against independent polarisation and Selberg calculations.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Restricted disk and test change of variables. Neither determines all finite physical contacts.
+- **Used in:** [D357](DIRECTIONS.md#d357)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d356/HARD.md)
+
+<a id="r913"></a>
+### R913 · 🔗 Conditional
+
+**At fixed positive separation a boundary-free BV integration of the complete mixed sector on a solved family leaves a tree open action on the connected annulus, up to the closed error. With calibrated pure translations the coefficients of A_i and A_i w are q and -2P3 in the stated block. Under the single-wave disk hypothesis the isolated ranks recover the translation orbit.**
+
+- **Why:** Euler grading, distributional source subtraction and exact exterior identities. An independent Clifford representation checks the ranks, with the physical hypotheses reviewed separately in ORBIT and REVIEW.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** No reduction of the actual physical hard marked section to this residual equation. The degree-five test alone misses a possible independent top insertion.
+- **Used in:** [D357](DIRECTIONS.md#d357)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d356/RESIDUAL.md)
+
+<a id="r914"></a>
+### R914 · 🔗 Conditional
+
+**A fixed-centre localised quadratic ordinary tensor kernel with the stated compact regularity and sufficiently long positive stubs has trace norm O(rho) including the first trace. Mixed endpoint damping renders the selected borderline joined exterior integrable.**
+
+- **Why:** Fourier inversion into rank-one kernels, an absolute trace bound, reflected ordinary cubic tests and an explicit displacement factor.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Excludes neither an unbounded physical source map nor a new threshold from the remaining marked cells or integration cycle.
+- **Used in:** [D357](DIRECTIONS.md#d357)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d356/UNIFORM.md)
+
+<a id="r915"></a>
+### R915 · 🔗 Conditional
+
+**Under the regular graded hypotheses two spin-two bulk waves compare all three hard rows. At independent transfer the crossed four-photon polynomial is 6u+3z against a constant 6, forcing its net coefficient to vanish in this class. The four- and six-leg comparisons give D=d and C+2d=b_G-c_B. With common zero-transfer matching only three scalar additions are needed, giving zero hard second difference.**
+
+- **Why:** Independent spin and helicity derivation, exact multiplicity and polynomial rank checks, radial identities, finite change of coordinates and final adversarial review.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The projected six-leg continuation after removing the scalar responses has not been equated to the physical four-open amplitude with a uniform integrated remainder. No unconditional half-order result.
+- **Used in:** [D357](DIRECTIONS.md#d357)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d356/TWO-WAVE.md)

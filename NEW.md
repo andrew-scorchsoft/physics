@@ -4837,3 +4837,8 @@ Every result that still stands is either above or here.
 | [R908](RESULTS.md#r908) | Sufficient matching criterion and analytic bookkeeping for the same unresolved physical comparison. |
 | [R909](RESULTS.md#r909) | Physical scalar kernel bounds and matching formulae in a restricted channel; no claimed new amplitude. |
 | [R910](RESULTS.md#r910) | Restricted source-map kinematic exclusion and coordinate countermodel, not a physical coefficient. |
+| [R911](RESULTS.md#r911) | One restricted vertical form. A nonzero patch has no independent amplitude interpretation. |
+| [R912](RESULTS.md#r912) | Coordinate and collision-prescription diagnostics for the still missing finite combination. |
+| [R913](RESULTS.md#r913) | Conditional application of BV integration, with the physical marked reduction outstanding. |
+| [R914](RESULTS.md#r914) | Standard trace estimates applied to selected kernels in this comparison. |
+| [R915](RESULTS.md#r915) | Internal matching test conditional on a common regular expansion and physical continuation. No priority or physical amplitude claim. |
