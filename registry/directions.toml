@@ -5068,7 +5068,7 @@ verdict = "PARTIAL. Geometric all-source slope obstruction removed within pole p
 [[direction]]
 id = "D347"
 title = "Can the physical fixed-charge soft Ward remainder and cubic stationary value be matched through half-order?"
-status = "idea"
+status = "active"
 question = "In the same SWY projected local D3 amplitude, do the complete finite-momentum soft axion-dilaton vertex and background modulus derivative agree through relative sqrt(g), and does the fixed-flux physical stationary E−Z norm exclude cubic excess?"
 why = "D346 removes the common geometric source-frame obstacle, independently confirms Claude R864, closes one restricted auxiliary PCO-jet ambiguity, and rules out a regular background additive mixed mass. The remaining Ward source and hard complement are not fixed by geometric physical poles or a constant derivative alone."
 first = "Compute the actual ordered one-soft current and complementary hard BV/source antifield matrix elements after preserving RR potential and exact retained mixed Gaussian. Verify the physical local eight-bulk Ward calibration and differentiated weighted remainder. In parallel derive the physical projected static conserved charge bracket or full cubic fixed-flux saddle with matched pure-D3 relaxation."

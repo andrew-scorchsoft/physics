@@ -1,0 +1,5 @@
+# D347 · Physical half-order matching
+
+31 December 2026. Base 7415a85e (#170). Andrew Ward asked for the physical charge-one decision and independent adversarial checks. Work by OpenAI Codex and parallel OpenAI agents. A valid calculation would tell D3 amplitude practitioners whether a fractional power can enter the first unprotected coupling and what comparison with protected amplitudes measures.
+
+The two local searches (D3 instanton half-order, axion dilaton stationary flux) lead to D315, D345 and D346. They agree conditionally. Neither geometric pole equality nor the transported constant background controls the true projected finite vertex. A moving threshold or a finite term amplified by a light propagator would kill such an inference. Test the actual mixed numerator and its complement, the fixed-angle cubic after pure brane relaxation, the two calibrations and the global integration assumptions. Freeze the blind reduction before comparison. Preserve a negative result if the physical inputs disagree. No outreach or release.
