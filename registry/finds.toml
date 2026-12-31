@@ -5947,3 +5947,39 @@ why = "D374 explicit restricted marked-chain or source-matching control using es
 [[skip]]
 result = "R1035"
 why = "D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction."
+
+[[skip]]
+result = "R1036"
+why = "D376 exact conditionally matched ordinary two-loop tests and restricted control using primary ingredients; physical calculation and priority not settled."
+
+[[skip]]
+result = "R1037"
+why = "D376 exact conditionally matched ordinary two-loop tests and restricted control using primary ingredients; physical calculation and priority not settled."
+
+[[skip]]
+result = "R1038"
+why = "D376 exact conditionally matched ordinary two-loop tests and restricted control using primary ingredients; physical calculation and priority not settled."
+
+[[skip]]
+result = "R1040"
+why = "D376 exact conditionally matched ordinary two-loop tests and restricted control using primary ingredients; physical calculation and priority not settled."
+
+[[skip]]
+result = "R1041"
+why = "D376 exact conditionally matched ordinary two-loop tests and restricted control using primary ingredients; physical calculation and priority not settled."
+
+[[skip]]
+result = "R1042"
+why = "D376 exact conditionally matched ordinary two-loop tests and restricted control using primary ingredients; physical calculation and priority not settled."
+
+[[skip]]
+result = "R1043"
+why = "D376 exact conditionally matched ordinary two-loop tests and restricted control using primary ingredients; physical calculation and priority not settled."
+
+[[skip]]
+result = "R1044"
+why = "D376 exact conditionally matched ordinary two-loop tests and restricted control using primary ingredients; physical calculation and priority not settled."
+
+[[skip]]
+result = "R1045"
+why = "D376 exact conditionally matched ordinary two-loop tests and restricted control using primary ingredients; physical calculation and priority not settled."

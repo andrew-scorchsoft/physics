@@ -5542,7 +5542,7 @@ notes = "explorations/five-track-audit/g49-subleading/d371/CENTRE.md"
 [[direction]]
 id = "D376"
 title = "Does the two-loop perturbative D3 D⁶F⁴ coefficient match the instanton-tested modular prediction?"
-status = "active"
+status = "done"
 question = "Compute the perturbative Euler-characteristic minus-one local K stu coefficient on a single D3, summing oriented genus-zero three-boundary and genus-one one-boundary surfaces in the same hard subtraction."
 why = "D371 derived leading charge factors conditionally without modular input; a separate perturbative calculation would test the proposed completion from a distinct sector rather than repeat the instanton matching of D375."
 first = "Read two-loop open-superstring four-point primary measures and monodromy, distinguish both oriented topologies/abelian permutations, extract compact low-energy K stu and its massless/closed-channel finite subtraction, test independent effective and dual descriptions."
@@ -5552,3 +5552,6 @@ spark = "Andrew initiated Pro D375 and requested a separate Dot swarm; D371 COMP
 closest = "D371 COMPARISONS, D367 D6F4, D358–362 M5, Garousi 1108.4782, Tourkine–Vanhove 1608.01665, D'Hoker–Phong hep-th/0501197."
 searched = "31 December 2026: related two-loop and perturbative searches; primary open genus-two and D3 modular literature; D375 reserved."
 notes = "explorations/five-track-audit/g49-subleading/d376/README.md"
+
+outcome = "Exact compact planar and handle boundary moments and real-period integrals give a convergent paired Taylor candidate +16π⁵/3 under the separately motivated opposite topology orientation and open normalization. Corrected a determinant basis sign; unsummed ordered ribbon cut motivates the physical relative sign. Long-soft matching criterion, dual UV obstruction and restricted nonlinear-soft rank check leave global finite-momentum sewing and full physical coefficient unproved."
+verdict = "partial"

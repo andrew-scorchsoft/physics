@@ -319,6 +319,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D373 · Can the compact two-boundary-changing D(-1)–D3 annulus and its marked completion determine the remaining half-order density?](#d373) | Done | Evaluate the finite two-BCC annulus with the stretched pair retained, using actual ND4 fluxed BCFT, spin structures, excited twists and canonical ghost/PCO sewing, and test the matched radial and hard-source projection. |
 | Not yet | [D374 · Can the nonzero compact marked vertical face be closed into the physical even quantum source?](#d374) | Done | Complete or constrain the actual χλ one-ghost marked chain with both CP/RNS BPZ placements, PCO horizontal/vertical companions, exceptional projections and matched sewing, and derive the invariant source response. |
 | Not yet | [D375 · Does the complete hard D⁶F⁴ source reduce uniformly to the two D371 trees?](#d375) | Idea | At k=2, does transporting the common broken supersymmetry through the retained and exceptional-state subtractions leave a finite stu contact or a contribution at large relative separation? |
+| Not yet | [D376 · Does the two-loop perturbative D3 D⁶F⁴ coefficient match the instanton-tested modular prediction?](#d376) | Done | Compute the perturbative Euler-characteristic minus-one local K stu coefficient on a single D3, summing oriented genus-zero three-boundary and genus-one one-boundary surfaces in the same hard subtraction. |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
@@ -4868,6 +4869,22 @@ At k=2, does transporting the common broken supersymmetry through the retained a
 - **What we saw:** The D371 contour works on a complete tree. Universal caps pass the elementary spin tests, while SWY distinguish the deformed on-shell boundary from an off-shell vertex.
 - **Closest published work:** SWY 2602.21281v1 (2.12), (3.6), D368 WORLD-SHEET, D372 WORLDSHEET, D373 MARKED and D371 CENTRE. Searched: 31 December 2026. Repository searches for mixed disk and Goldstino, D3 ADHM and worldsheet primary searches in D371 COMPARISONS. No full matched multi-instanton slope found.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d371/CENTRE.md](explorations/five-track-audit/g49-subleading/d371/CENTRE.md)
+
+<a id="d376"></a>
+### D376 · Does the two-loop perturbative D3 D⁶F⁴ coefficient match the instanton-tested modular prediction?
+
+**Not scored yet · Done**
+
+Compute the perturbative Euler-characteristic minus-one local K stu coefficient on a single D3, summing oriented genus-zero three-boundary and genus-one one-boundary surfaces in the same hard subtraction.
+
+- **Why it matters:** D371 derived leading charge factors conditionally without modular input; a separate perturbative calculation would test the proposed completion from a distinct sector rather than repeat the instanton matching of D375.
+- **First step:** Read two-loop open-superstring four-point primary measures and monodromy, distinguish both oriented topologies/abelian permutations, extract compact low-energy K stu and its massless/closed-channel finite subtraction, test independent effective and dual descriptions.
+- **What would kill it:** A physical matched coefficient agreeing or disagreeing with the proposed modular value, or precise missing topology/finite term. Do not use modularity as normalization input or equate planar SU(N) result with U(1).
+- **How it ended:** Exact compact planar and handle boundary moments and real-period integrals give a convergent paired Taylor candidate +16π⁵/3 under the separately motivated opposite topology orientation and open normalization. Corrected a determinant basis sign; unsummed ordered ribbon cut motivates the physical relative sign. Long-soft matching criterion, dual UV obstruction and restricted nonlinear-soft rank check leave global finite-momentum sewing and full physical coefficient unproved.
+- **Grows from:** [R1001](RESULTS.md#r1001), [R1026](RESULTS.md#r1026), [R1027](RESULTS.md#r1027)
+- **What we saw:** Andrew initiated Pro D375 and requested a separate Dot swarm; D371 COMPARISONS explicitly lists the untested ordinary perturbative coefficient.
+- **Closest published work:** D371 COMPARISONS, D367 D6F4, D358–362 M5, Garousi 1108.4782, Tourkine–Vanhove 1608.01665, D'Hoker–Phong hep-th/0501197. Searched: 31 December 2026: related two-loop and perturbative searches; primary open genus-two and D3 modular literature; D375 reserved.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d376/README.md](explorations/five-track-audit/g49-subleading/d376/README.md)
 
 <a id="d38"></a>
 ### D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?
