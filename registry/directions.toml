@@ -5389,3 +5389,17 @@ spark = "In D363 the physical absorptive measure has a protected budget, yet res
 closest = "D361 UNITARITY, D364 CUTS, D363 FORWARD and ESCAPE, SWY (3.15) and (3.16), 2612.25308 App. D."
 searched = "31 December 2026, D363 source and endpoint surveys, related searches on Stieltjes transforms, Chebyshev extrapolation and signed variation. No physical first-harmonic transition measure identified."
 notes = "explorations/five-track-audit/g49-subleading/d363/FORWARD.md"
+
+[[direction]]
+id = "D368"
+title = "Can actual direct instanton asymptotics exclude the fractional hard remainder independently of D4?"
+status = "active"
+question = "Can a uniform weak-coupling saddle/region analysis in the direct type-IIB D(-1)/D3 description fix the physical relative square-root correction or isolate a genuine surviving term?"
+why = "D363 identifies a signed inclusive measurement, but the actual physical remainder is unknown. A direct instanton analysis independent of the live D367 D4 displacement calculation could resolve the same coefficient."
+first = "Search for exact physical source vertices and degenerate-saddle asymptotic controls, test the actual charge-one radial endpoint and missing moduli domain, inspect parity and nonlinear Ward constraints, and require independent hostile checks."
+kill = "A physical matched half-order coefficient or an explicit genuine fractional contribution; otherwise identify the smallest unproved uniformity or contact assumption."
+from = ["R757", "R776", "R897", "R956"]
+spark = "Andrew asked for parallel Dot agents while Claude works on D4; keep the direct instanton route separate."
+closest = "D295, D309, D315, D345, D347, D356, D363, D364, D365; SWY 2602.21281v1."
+searched = "31 Dec 2026 repo related search: half-order, nonuniform, degenerate saddle, threshold, Mellin. Primary literature search underway."
+notes = "explorations/five-track-audit/g49-subleading/d368/README.md"
