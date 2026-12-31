@@ -5132,7 +5132,7 @@ verdict = "PARTIAL. Concrete restricted cancellation tests, no complete physical
 [[direction]]
 id = "D351"
 title = "Can the full marked annulus endpoint and quantum parameter be matched in admissible physical sections?"
-status = "idea"
+status = "active"
 question = "Does the leading chiral marked ground cancellation survive actual coupled plumbing corners, full mixed BPZ tower, quantum supersymmetry parameter and companion source/closed partitions, with physical hard marks?"
 why = "D350 gives finite chiral endpoint and off-shell conversion benchmarks with explicit cutoff dependence, and rules out a free unmarked completed vacuum slope. Missing terms are more sharply identified than a general Ward or determinant claim."
 first = "Construct two actual admissible paired decorated sections, evaluate the full marked same-order quantum Ward including all projected BPZ states, auxiliary/vertical/corner and parameter compensator terms; match hard external antifields and the remaining exterior. Independently check the chiral phase and finite open/closed cap before combining weighted invariant rows."
