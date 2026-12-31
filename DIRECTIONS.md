@@ -316,6 +316,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D370 · Can the first actual quantum rigid-supercharge BV trace and physical marked-source companion be evaluated?](#d370) | Done | Can one compute or exclude the charge-one weight-seven effective disk two-rigid-ghost/neutral-scalar-antifield/field-antifield trace and its matched source and annulus companions, rather than assume the exact reduced charge? |
 | Not yet | [D371 · Does the two-instanton D⁶F⁴ coefficient on a D3-brane follow E₃/₂?](#d371) | Idea | Is the charge-two D⁶F⁴ coefficient 32π⁴·√2·5/4 in the normalisation where charge one gives 32π⁴? |
 | Not yet | [D372 · Does the one-pair D(−1)–D3 annulus in constant flux contain a non-polynomial term?](#d372) | Done | With one stretched pair kept, does the order-√g density contain a function of χ²/(g w̄w), and are its χ² slope and |F|³ coefficient zero in the four-photon subtraction? |
+| Not yet | [D373 · Can the compact two-boundary-changing D(-1)–D3 annulus and its marked completion determine the remaining half-order density?](#d373) | Done | Evaluate the finite two-BCC annulus with the stretched pair retained, using actual ND4 fluxed BCFT, spin structures, excited twists and canonical ghost/PCO sewing, and test the matched radial and hard-source projection. |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
@@ -4817,6 +4818,22 @@ With one stretched pair kept, does the order-√g density contain a function of 
 - **What we saw:** The referee of the on-shell route found that log(χ²/(g w̄w)) passes every protected test we have and still moves the answer.
 - **Closest published work:** D370 REGULAR-SOURCE, D345 NEUTRAL and D356 RESIDUAL; Scheinpflug, Wang and Yin 2602.21281 Appendix B. Searched: 31 December 2026: repository searches and the D367 literature note. No published one-pair annulus in constant flux found.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d372/README.md](explorations/five-track-audit/g49-subleading/d372/README.md)
+
+<a id="d373"></a>
+### D373 · Can the compact two-boundary-changing D(-1)–D3 annulus and its marked completion determine the remaining half-order density?
+
+**Not scored yet · Done**
+
+Evaluate the finite two-BCC annulus with the stretched pair retained, using actual ND4 fluxed BCFT, spin structures, excited twists and canonical ghost/PCO sewing, and test the matched radial and hard-source projection.
+
+- **Why it matters:** D372 excluded specific long/cap logarithms and identified the compact finite kernel that could decide whether remaining even quantum density modifies the physical charge-one D4F4 coefficient.
+- **First step:** Read the Coudarchet–Partouche two-BCC primary construction and related monodromy kernels; adapt actual noncompact ND4 data, check zero and small active flux, calculate projected finite interior or exact cancellation and the missing quantum source companion with independent tests.
+- **What would kill it:** A complete matched invariant nonzero or exact zero; an unmarked vacuum cylinder or bare horizontal spin sum alone is insufficient.
+- **How it ended:** Actual noncompact zero-flux compact ND excited-pair Green and trace-class relative determinant, exact DD displacement, pointwise horizontal internal spin zero and quadratic-angle cancellation, and genuine nonzero massive matter/marked vertical subprojections with distinct scopes. The full covariant source and BV chain remain open; no complete physical coefficient.
+- **Grows from:** [R1007](RESULTS.md#r1007), [R1008](RESULTS.md#r1008), [R1009](RESULTS.md#r1009), [R1010](RESULTS.md#r1010), [R1014](RESULTS.md#r1014)
+- **What we saw:** Andrew asked for another Dot swarm while D371 proceeds; D372 discovers the actual two-BCC correlator.
+- **Closest published work:** D372 PRIOR-DENSITY, WORLDSHEET, EVEN-BV; D310 annulus; D368 six-twist; Coudarchet–Partouche 2011.13725, Abel–Goodsell hep-th/0512072. Searched: 31 December 2026: related annulus and twist searches; primary two-BCC papers identified in D372, live D371 distinct.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d373/README.md](explorations/five-track-audit/g49-subleading/d373/README.md)
 
 <a id="d38"></a>
 ### D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?

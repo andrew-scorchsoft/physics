@@ -8509,3 +8509,75 @@ checked = "again"
 claim = "The actual retained SWY mixed Hessian would generate a mixed-ratio logarithm if improperly Gaussian-eliminated; fixed-stub projected mixed and ordinary ground propagators and the scalar determinant exclude that specific mechanism."
 why = "Actual Hessian eigenvalues, rank-six point-source determinant and explicit weak-coupling remainder; two-number Route B audit distinguishes matched effective q from bare separated slope."
 weak = "Remaining nonuniform compact/marked seam and effective physical q transfer are open."
+
+[[result]]
+id = "R1015"
+exploration = "explorations/five-track-audit/g49-subleading/d373/TWIST.md"
+status = "conditional"
+checked = "again"
+claim = "The actual noncompact zero-flux ND scalar excited two-BCC annulus factor at fixed compact moduli is the endpoint covariance of the inverse support-restricted cylinder DtN form."
+why = "Exact line Chebyshev form and smooth period/wall correction, both spectator and arc samples, collision/conformal strip tests and independent direct Bessel-Fourier check."
+weak = "Normalized scalar Green only; not the spin/ghost sum, flux or absolute annulus."
+
+[[result]]
+id = "R1016"
+exploration = "explorations/five-track-audit/g49-subleading/d373/DET-RATIO.md"
+status = "proved"
+checked = "again"
+claim = "At fixed strict zero-flux arc the four-real-scalar relative two-BCC partition factor is the inverse-square trace-class Fredholm determinant of the corrected line quadratic form."
+why = "Gaussian measure ratio, smooth-kernel trace-class proof, independent compact numerics, short-arc limit and exact conformal D-spectator long-strip ratio."
+weak = "Relative line and pure spectator reference, not full absolute SFT normalization or string measure."
+
+[[result]]
+id = "R1017"
+exploration = "explorations/five-track-audit/g49-subleading/d373/SEPARATION.md"
+status = "proved"
+checked = "again"
+claim = "The physical six transverse DD displacement factor in a fixed angular two-BCC cylinder chart is exp(−h A), with A an explicit theta-prime ratio and classical zero-mode quadratic."
+why = "Exact Fourier harmonic action, regulated product, orientation identity, collision and mixed proper-length limit; independent Green/Parseval check and theta modular transform."
+weak = "Fixed local coordinate subtraction, undifferentiated scalar factor. Additional excited and marked insertions and full ghost chain remain."
+
+[[result]]
+id = "R1018"
+exploration = "explorations/five-track-audit/g49-subleading/d373/SPIN.md"
+status = "conditional"
+checked = "again"
+claim = "In the flat spectator-matched horizontal two-X0 two-BCC NS section the internal excited-pair spin numerator is exactly 2θ₁(z/2)²θ₁(Jz)², vanishing pointwise at J=0 with zero first angle derivative."
+why = "Primary BCC spin charges, relative pure-reference and ghost-picture selection, exact quartic theta identity, independent spin and flux checks including opposite reference."
+weak = "Regular horizontal ordinary NS section only; transported holonomy, vertical and marked hard contacts not determined."
+
+[[result]]
+id = "R1019"
+exploration = "explorations/five-track-audit/g49-subleading/d373/FLUX-INTERIOR.md"
+status = "conditional"
+checked = "again"
+claim = "The actual piecewise boundary gluing yields an even bosonic magnetic determinant and fixed-mode resolvent bound |b|<1, with a nontrivial interior angle dependence rather than a uniform cylinder derivative."
+why = "Boundary quadratic form with oriented derivative, target conjugation and Stokes estimate; compact numerical checks for both spectators."
+weak = "Finite-mode determinant variation not renormalized; no global uniformity or physical hard coefficient."
+
+[[result]]
+id = "R1020"
+exploration = "explorations/five-track-audit/g49-subleading/d373/SPECTRAL.md"
+status = "conditional"
+checked = "read"
+claim = "A specified massive NS Fock matter subtrace of actual three-string mixed-state transitions has generating function q f′(q)f(q), f=2K(q)/π, and an exact positive-stub integral."
+why = "SWY normalized oscillator state matrix elements, derivative Pochhammer coefficients and reflected matter norm; first massive level and finite sum checks."
+weak = "Unsigned selected off-shell Fock subtrace, not BRST cohomology or complete GSO/BV compact vertex."
+
+[[result]]
+id = "R1021"
+exploration = "explorations/five-track-audit/g49-subleading/d373/HARD-MATCH.md"
+status = "conditional"
+checked = "again"
+claim = "The compact Coudarchet–Partouche supersymmetric mass spin cancellation coexists with a nonzero kinetic coefficient; its external branch is not the flat common-spin annulus, and an off-shell SWY BCC carries an h c₀ BRST defect."
+why = "Primary spin sums, nonzero kinetic theta factor samples and b₀Q_B=L₀; horizontal/vertical and compact grade comparison."
+weak = "No claim the compact model reproduces the flat marked source; full local coordinate and sewing companions needed."
+
+[[result]]
+id = "R1022"
+exploration = "explorations/five-track-audit/g49-subleading/d373/MARKED.md"
+status = "conditional"
+checked = "again"
+claim = "An explicit compact vertical ghost-only face of the actual ordinary NS/R χλ marked ground projection has nonzero finite primitive with the inverse-picture Y left unattached."
+why = "Both BPZ placements, chiral images, exact η–ξ derivatives and independent ghost contraction recursion and D351 spin benchmark; convergent finite box check and fresh audit."
+weak = "Coordinate-specific face with stripped orientations, not the complete BV tower/exceptional projection or a physical anomaly."
