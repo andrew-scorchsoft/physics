@@ -5488,3 +5488,17 @@ notes = "explorations/five-track-audit/g49-subleading/d372/README.md"
 
 outcome = "Actual mixed-ground photon/scalar two-puncture sewings with retained projection exclude the specified joint denominator and fixed-fraction logarithm; the known leading ordinary source block is polynomial or analytic. Exact auxiliary one-ghost trace primitive can be nonzero, flux charge norm has uniform analytic limit, and calibrated log rows sharpen the remaining obstruction. Full compact excited-twist annulus, quantum marked source and hard matched effective q remain uncomputed; physical half-order open."
 verdict = "partial"
+
+[[direction]]
+id = "D373"
+title = "Can the compact two-boundary-changing D(-1)–D3 annulus and its marked completion determine the remaining half-order density?"
+status = "active"
+question = "Evaluate the finite two-BCC annulus with the stretched pair retained, using actual ND4 fluxed BCFT, spin structures, excited twists and canonical ghost/PCO sewing, and test the matched radial and hard-source projection."
+why = "D372 excluded specific long/cap logarithms and identified the compact finite kernel that could decide whether remaining even quantum density modifies the physical charge-one D4F4 coefficient."
+first = "Read the Coudarchet–Partouche two-BCC primary construction and related monodromy kernels; adapt actual noncompact ND4 data, check zero and small active flux, calculate projected finite interior or exact cancellation and the missing quantum source companion with independent tests."
+kill = "A complete matched invariant nonzero or exact zero; an unmarked vacuum cylinder or bare horizontal spin sum alone is insufficient."
+from = ["R1007", "R1008", "R1009", "R1010", "R1014"]
+spark = "Andrew asked for another Dot swarm while D371 proceeds; D372 discovers the actual two-BCC correlator."
+closest = "D372 PRIOR-DENSITY, WORLDSHEET, EVEN-BV; D310 annulus; D368 six-twist; Coudarchet–Partouche 2011.13725, Abel–Goodsell hep-th/0512072."
+searched = "31 December 2026: related annulus and twist searches; primary two-BCC papers identified in D372, live D371 distinct."
+notes = "explorations/five-track-audit/g49-subleading/d373/README.md"
