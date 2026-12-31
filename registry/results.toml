@@ -7831,3 +7831,75 @@ checked = "again"
 claim = "An explicit Bose-symmetric Spin(5)-singlet linear-SUSY eight-point degree-eight D-term test has a nonzero p8 four-photon double-forward component in exact generic spinor data; linear Ward identities alone cannot require octic forward contacts to vanish."
 why = "Exact perfect-matching Grassmann polynomial and independent forward-first exterior contraction, nonzero forward scalar multiplier 41580 and four-photon projection 10395 in the stated multiplied normalization."
 weak = "A mathematical test supervertex, not the actual nonlinear HSW octic vertex or evidence of a nonzero physical two-loop term."
+
+[[result]]
+id = "R930"
+exploration = "explorations/five-track-audit/g49-subleading/d361/DISK-MOMENTS.md"
+status = "proved"
+checked = "again"
+claim = "The full tree Abelian D3 forward pole sum is the tangent quotient with positive odd-level weights 8/(π²n²). The dimensionless moment variance is π⁴R²/720, not a saturated single-pole measure. Under a common charged-moment representation with zero protected lowest moment the sharp relaxed bound is the weighted L1 median error."
+why = "Independent gamma and residue derivations, exact zeta identities and cold median proof."
+weak = "Physical massless neutral envelope diverges; F4 superconvergence and common subtraction require their own justification."
+
+[[result]]
+id = "R931"
+exploration = "explorations/five-track-audit/g49-subleading/d361/SPECTRAL.md"
+status = "proved"
+checked = "again"
+claim = "In the stated crossing-even gapped spectral model, the classical sharp moment interval and Vandermonde deformation permit an arbitrary-sign modular half-order shift while fixing any finite list of other model moments and the threshold residue; the target perturbative expansion and all leading fixed-charge coefficients survive."
+why = "Positive finite-node weights, exact Hausdorff moment and Vandermonde checks, independent weighted Fourier-norm audit."
+weak = "Toy spectrum/gap and moment values, not the actual D3 spectrum, full crossing, or hard-subtracted positivity; neutral target beyond perturbation can change."
+
+[[result]]
+id = "R932"
+exploration = "explorations/five-track-audit/g49-subleading/d361/MODULAR.md"
+status = "proved"
+checked = "again"
+claim = "A modular positive forward model on primitive (p,q) odd disk pole locations has exact fixed F4, target perturbative/asymptotic leading all-charge D4F4 and freely signed small relative half-order shift. A crossing tree extension preserves positive rescalings of original disk residues and linear SUSY factor."
+why = "Analytic uniform domain bounds, independent residue and primitive-lattice audit, exact and high-precision checks."
+weak = "Tree-like tension spectrum assumption; residues and higher moments may change, generic finite-angle Regge/nonlinear unitarity not established, no physical half-order value."
+
+[[result]]
+id = "R933"
+exploration = "explorations/five-track-audit/g49-subleading/d361/UNITARITY.md"
+status = "proved"
+checked = "again"
+claim = "For a positive inclusive absorption Gram model the first-charge harmonic is interference. A sharp projected bound on its half-order coefficient requires a leading Gram saturation and independent norm derivative to force zero. Exact unitary partial-wave and separate crossing reduced-pole controls permit either sign."
+why = "Exact Gram projections and sharpness, Cayley identity/neutral absorption and pole-moment checks, independent scope audit."
+weak = "Not one crossing-unitary UV model; ordinary versus instanton transition vectors and physical local subtraction not fixed."
+
+[[result]]
+id = "R934"
+exploration = "explorations/five-track-audit/g49-subleading/d361/SEARCH.md"
+status = "conditional"
+checked = "read"
+claim = "The charge-one physical forward D4F4 dispersion could remove the specified neutral open and leading bulk p8 logarithms under matched canonical physical normalization, with independent lower-moment and UV arc conditions; the remaining charged spectral integral is signed."
+why = "Primary photon/brane dispersion and D-instanton cut sources; protected open and leading bulk power count and codimension-six phase measure."
+weak = "Full massless cut exhaustion, arc, inclusive-to-local matching and higher energy absorptive data not established."
+
+[[result]]
+id = "R935"
+exploration = "explorations/five-track-audit/g49-subleading/d361/OPERATIONAL.md"
+status = "proved"
+checked = "again"
+claim = "At fixed E/Ms=ξ, a half-order D4F4 deformation changes the model dimensionless scattering amplitude by order ξ⁸g_B^(5/2)exp(−2π/g_B). In an idealised two-mode phase oracle, exact coherent and independent query costs scale as the inverse phase difference and its inverse square; finite dephasing restores inverse-square cost for fixed decoherence rate."
+why = "Exact spectral phase discrimination and finite-coherence fidelity bound, independent audit, executable finite-dimensional checks."
+weak = "A conditional oracle/probe model, not a bound on all physical measurements, string testing feasibility or a new empirical prediction."
+
+[[result]]
+id = "R936"
+exploration = "explorations/five-track-audit/g49-subleading/d361/OPTIMAL-CONTRAST.md"
+status = "proved"
+checked = "read"
+claim = "For the specified angular shape and uniform sampling, bounded nuisance-cancelling expectation contrast is maximised by a median threshold giving a²/8; freely chosen two-setting sampling gives a²/4. The L2 homoscedastic signal/noise criterion instead favours the centred quadratic."
+why = "L1 duality and two-point extremum, exact symbolic integral and executable checks."
+weak = "Calibrated scalar angle shape and toy noise/measurement assumptions, not a general physical detector optimality statement."
+
+[[result]]
+id = "R937"
+exploration = "explorations/five-track-audit/g49-subleading/d361/HOSTILE.md"
+status = "proved"
+checked = "again"
+claim = "A real-analytic modular convex orbit of complete Abelian open-string tree amplitudes at slopes a, a/5 and a/7 gives a fixed tree pole-location family with shared global low-residue window, exact F4, target perturbative and leading all-charge coefficients and arbitrary-sign relative half-order. Double clipping preserves positivity and the specified asymptotics; the explicit convergent stripped fixed-t pole representation preserves crossing and tree residue positivity."
+why = "Gamma residue and fixed-transfer sum, Gaussian modular lattice bound, analytic clipping, independent cold audit of residue degeneracies and asymptotics, exact partial-wave spot checks and numeric modular tests."
+weak = "Tree-level toy orbit, not actual finite-coupling D3 spectrum or nonlinear bulk/all-loop unitarity; shared low residues are model data, and no arbitrary near-real aggregate Regge arc or exact physical matching is claimed."

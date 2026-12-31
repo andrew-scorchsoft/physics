@@ -303,6 +303,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D359 · Can the complete mixed massive M5 tensor one-loop response close the two-loop four-photon matching?](#d359) | Done | At finite torus volume, does the full four-tensor one-loop amplitude with two zero-mode photons and two massive KK tensor legs have a nonzero delta8Q M(q)^4 term in the ordinary soft limit, including rational, tadpole and inverse-propagator contacts? Can the corresponding two-loop Fourier asymptotic and UV completion decide the physical half-order? |
 | Not yet | [D36 · Test the charged sequence at nonzero momentum](#d36) | Done | Can a fixed analytic theory still have infinitely many areas at the same three inputs if the states are required to have no growing modes at any spatial momentum? |
 | Not yet | [D360 · Does the actual leading M5 eight-point tree cancel the p8 double-forward contact?](#d360) | Idea | In the two-forward compactified six-dimensional tensor construction, does the complete HSW eight-point tree, including its actual nonlinear contact, yield an analytic p8 four-open amplitude after all singular channels, tadpoles and collapsed denominators are matched? |
+| Not yet | [D361 · Can dispersive positivity or a calibrated scattering measurement distinguish the missing D3 instanton coefficient?](#d361) | Done | Can forward or nonforward photon spectral positivity, cross-charge unitarity and measured lower coefficients constrain the relative square-root coefficient, independently of the D360 M5 eight-particle calculation? |
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Done | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
@@ -4598,6 +4599,22 @@ In the two-forward compactified six-dimensional tensor construction, does the co
 - **What we saw:** The D359 one-pair contact vanishes by rank-two spinor saturation, but an explicit Bose/R-singlet linear-SUSY octic D-term has nonzero p8 two-pair trace.
 - **Closest published work:** HSW 1710.02170v3 (101),(143),(145), Wen–Zhang 2004.02735v2 double-forward construction, Carrasco–Pavao 2307.16812 section 4.2.3, Córdova–Dumitrescu–Yin 1505.03850 and D359 FORWARD. Searched: 31 December 2026 D359 primary-source and targeted related-work searches; published uncompactified cuts and octic components, not a complete compact double-forward finite amplitude.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d359/FORWARD.md](explorations/five-track-audit/g49-subleading/d359/FORWARD.md)
+
+<a id="d361"></a>
+### D361 · Can dispersive positivity or a calibrated scattering measurement distinguish the missing D3 instanton coefficient?
+
+**Not scored yet · Done**
+
+Can forward or nonforward photon spectral positivity, cross-charge unitarity and measured lower coefficients constrain the relative square-root coefficient, independently of the D360 M5 eight-particle calculation?
+
+- **Why it matters:** D295 R755 leaves a modular ambiguity even with all leading Fourier data; independent spectral or operational constraints could sharpen that ambiguity and provide checks for the wrapped-M5 result.
+- **First step:** Review actual brane amplitude dispersion and massless exchange/subtraction conditions; test joint positive spectral moments and interference of charge sectors, modular deformations and operational discrimination using earlier G50 and finite-observer results. Do not duplicate D360 double-forward or compact-loop amplitude work.
+- **What would kill it:** An explicit positive spectral countermodel with both signs and all stipulated matched data, or a justified sharp relation excluding or fixing the half coefficient. Distinguish conditional gapped models from the actual gravitational amplitude.
+- **How it ended:** Independent tree spectral, modular crossing toy, Gram and operational tests show why positivity and leading data alone do not decide the physical half-order. Conditional signed dispersion defines an alternate physical target. No physical value; D360 remains separate.
+- **Grows from:** [R746](RESULTS.md#r746), [R755](RESULTS.md#r755), [R916](RESULTS.md#r916), [R929](RESULTS.md#r929)
+- **What we saw:** Andrew asked whether the earlier information-theory maximum-detectability work can connect to dual descriptions and testability, and asked for complementary Dot work during D360.
+- **Closest published work:** SWY 2602.21281v1 section 5 and D295 SYMMETRY; G50 angular moments; observer-budgets. Searched: 31 December 2026 repo related search: modular, dispersion, positivity, scattering, detectability. Independent primary literature search planned before any result.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d361/README.md](explorations/five-track-audit/g49-subleading/d361/README.md)
 
 <a id="d37"></a>
 ### D37 · Bound the potential below in the finite-area question

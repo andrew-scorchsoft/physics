@@ -901,6 +901,14 @@ None of this says whether a result matters, or whether specialists already know 
 | [R927](#r927) | For a canonically normalised short KK BPS scalar multiplet with regular simultaneous double-soft expansion and exact ambient tilt Ward identity, the… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d359/TILT.md) |
 | [R928](#r928) | The restricted two-angle mixed massive oscillator constant-source J^4 K^2 coefficient is nonzero with coincidence value 8π⁶ ζ(3); its finite primitive… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d359/DUAL-MIXED-FLUX.md) |
 | [R929](#r929) | An explicit Bose-symmetric Spin(5)-singlet linear-SUSY eight-point degree-eight D-term test has a nonzero p8 four-photon double-forward component in… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d359/FORWARD.md) |
+| [R930](#r930) | The full tree Abelian D3 forward pole sum is the tangent quotient with positive odd-level weights 8/(π²n²). The dimensionless moment variance is… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d361/DISK-MOMENTS.md) |
+| [R931](#r931) | In the stated crossing-even gapped spectral model, the classical sharp moment interval and Vandermonde deformation permit an arbitrary-sign modular… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d361/SPECTRAL.md) |
+| [R932](#r932) | A modular positive forward model on primitive (p,q) odd disk pole locations has exact fixed F4, target perturbative/asymptotic leading all-charge D4F4… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d361/MODULAR.md) |
+| [R933](#r933) | For a positive inclusive absorption Gram model the first-charge harmonic is interference. A sharp projected bound on its half-order coefficient… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d361/UNITARITY.md) |
+| [R934](#r934) | The charge-one physical forward D4F4 dispersion could remove the specified neutral open and leading bulk p8 logarithms under matched canonical physical… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d361/SEARCH.md) |
+| [R935](#r935) | At fixed E/Ms=ξ, a half-order D4F4 deformation changes the model dimensionless scattering amplitude by order ξ⁸g_B^(5/2)exp(−2π/g_B). In an idealised… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d361/OPERATIONAL.md) |
+| [R936](#r936) | For the specified angular shape and uniform sampling, bounded nuisance-cancelling expectation contrast is maximised by a median threshold giving a²/8;… | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d361/OPTIMAL-CONTRAST.md) |
+| [R937](#r937) | A real-analytic modular convex orbit of complete Abelian open-string tree amplitudes at slopes a, a/5 and a/7 gives a fixed tree pole-location family… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d361/HOSTILE.md) |
 
 ## Details
 
@@ -8476,7 +8484,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Angular regularity alone does not close the loophole in R743. A separate referee checked the Wigner estimate, smoothed integral argument and analytic allocation.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
 - **Weak point:** Requires the stated forward hypotheses. Neither a nonforward crossing relation nor the required angular bound follows for a gapless theory. No physical charge is inferred.
-- **Used in:** [D302](DIRECTIONS.md#d302)
+- **Used in:** [D302](DIRECTIONS.md#d302), [D361](DIRECTIONS.md#d361)
 - **Source:** [notes](explorations/defect-charge/ANGLE.md)
 
 <a id="r747"></a>
@@ -8571,7 +8579,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Lattice modularity and positivity of Eisenstein denominator; weighted Fourier convolution bounds; explicit mixed-scalar local D-term Grassmann certificate. Independent cold review and finite Fourier checks pass.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** This is mathematical underdetermination, not a claim that H_r is physically realised or admits nonlinear string-theory completion. Linearised SUSY alone does not fix it. Earlier SWY notes generic Maass cusp ambiguity.
-- **Used in:** [D309](DIRECTIONS.md#d309), [D358](DIRECTIONS.md#d358)
+- **Used in:** [D309](DIRECTIONS.md#d309), [D358](DIRECTIONS.md#d358), [D361](DIRECTIONS.md#d361)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/SYMMETRY.md)
 
 <a id="r756"></a>
@@ -9809,7 +9817,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Independent DBI and t8 spinor normalisations, physical two-state gluings, graph factor 1/2, independent log-product and Poisson lattice transforms, open-cut check and exact coefficients.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** This is a leading EFT lattice continuation, not the complete physical amplitude. Small-torus ultraviolet completion, other states and higher loops are not controlled.
-- **Used in:** [D359](DIRECTIONS.md#d359), [D360](DIRECTIONS.md#d360)
+- **Used in:** [D359](DIRECTIONS.md#d359), [D360](DIRECTIONS.md#d360), [D361](DIRECTIONS.md#d361)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d358/BLIND-BUBBLE.md)
 
 <a id="r917"></a>
@@ -9952,5 +9960,85 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Exact perfect-matching Grassmann polynomial and independent forward-first exterior contraction, nonzero forward scalar multiplier 41580 and four-photon projection 10395 in the stated multiplied normalization.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** A mathematical test supervertex, not the actual nonlinear HSW octic vertex or evidence of a nonzero physical two-loop term.
-- **Used in:** [D360](DIRECTIONS.md#d360)
+- **Used in:** [D360](DIRECTIONS.md#d360), [D361](DIRECTIONS.md#d361)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d359/FORWARD.md)
+
+<a id="r930"></a>
+### R930 · ✅ Proved
+
+**The full tree Abelian D3 forward pole sum is the tangent quotient with positive odd-level weights 8/(π²n²). The dimensionless moment variance is π⁴R²/720, not a saturated single-pole measure. Under a common charged-moment representation with zero protected lowest moment the sharp relaxed bound is the weighted L1 median error.**
+
+- **Why:** Independent gamma and residue derivations, exact zeta identities and cold median proof.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Physical massless neutral envelope diverges; F4 superconvergence and common subtraction require their own justification.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d361/DISK-MOMENTS.md)
+
+<a id="r931"></a>
+### R931 · ✅ Proved
+
+**In the stated crossing-even gapped spectral model, the classical sharp moment interval and Vandermonde deformation permit an arbitrary-sign modular half-order shift while fixing any finite list of other model moments and the threshold residue; the target perturbative expansion and all leading fixed-charge coefficients survive.**
+
+- **Why:** Positive finite-node weights, exact Hausdorff moment and Vandermonde checks, independent weighted Fourier-norm audit.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Toy spectrum/gap and moment values, not the actual D3 spectrum, full crossing, or hard-subtracted positivity; neutral target beyond perturbation can change.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d361/SPECTRAL.md)
+
+<a id="r932"></a>
+### R932 · ✅ Proved
+
+**A modular positive forward model on primitive (p,q) odd disk pole locations has exact fixed F4, target perturbative/asymptotic leading all-charge D4F4 and freely signed small relative half-order shift. A crossing tree extension preserves positive rescalings of original disk residues and linear SUSY factor.**
+
+- **Why:** Analytic uniform domain bounds, independent residue and primitive-lattice audit, exact and high-precision checks.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Tree-like tension spectrum assumption; residues and higher moments may change, generic finite-angle Regge/nonlinear unitarity not established, no physical half-order value.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d361/MODULAR.md)
+
+<a id="r933"></a>
+### R933 · ✅ Proved
+
+**For a positive inclusive absorption Gram model the first-charge harmonic is interference. A sharp projected bound on its half-order coefficient requires a leading Gram saturation and independent norm derivative to force zero. Exact unitary partial-wave and separate crossing reduced-pole controls permit either sign.**
+
+- **Why:** Exact Gram projections and sharpness, Cayley identity/neutral absorption and pole-moment checks, independent scope audit.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Not one crossing-unitary UV model; ordinary versus instanton transition vectors and physical local subtraction not fixed.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d361/UNITARITY.md)
+
+<a id="r934"></a>
+### R934 · 🔗 Conditional
+
+**The charge-one physical forward D4F4 dispersion could remove the specified neutral open and leading bulk p8 logarithms under matched canonical physical normalization, with independent lower-moment and UV arc conditions; the remaining charged spectral integral is signed.**
+
+- **Why:** Primary photon/brane dispersion and D-instanton cut sources; protected open and leading bulk power count and codimension-six phase measure.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Full massless cut exhaustion, arc, inclusive-to-local matching and higher energy absorptive data not established.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d361/SEARCH.md)
+
+<a id="r935"></a>
+### R935 · ✅ Proved
+
+**At fixed E/Ms=ξ, a half-order D4F4 deformation changes the model dimensionless scattering amplitude by order ξ⁸g_B^(5/2)exp(−2π/g_B). In an idealised two-mode phase oracle, exact coherent and independent query costs scale as the inverse phase difference and its inverse square; finite dephasing restores inverse-square cost for fixed decoherence rate.**
+
+- **Why:** Exact spectral phase discrimination and finite-coherence fidelity bound, independent audit, executable finite-dimensional checks.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** A conditional oracle/probe model, not a bound on all physical measurements, string testing feasibility or a new empirical prediction.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d361/OPERATIONAL.md)
+
+<a id="r936"></a>
+### R936 · ✅ Proved
+
+**For the specified angular shape and uniform sampling, bounded nuisance-cancelling expectation contrast is maximised by a median threshold giving a²/8; freely chosen two-setting sampling gives a²/4. The L2 homoscedastic signal/noise criterion instead favours the centred quadratic.**
+
+- **Why:** L1 duality and two-point extremum, exact symbolic integral and executable checks.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Calibrated scalar angle shape and toy noise/measurement assumptions, not a general physical detector optimality statement.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d361/OPTIMAL-CONTRAST.md)
+
+<a id="r937"></a>
+### R937 · ✅ Proved
+
+**A real-analytic modular convex orbit of complete Abelian open-string tree amplitudes at slopes a, a/5 and a/7 gives a fixed tree pole-location family with shared global low-residue window, exact F4, target perturbative and leading all-charge coefficients and arbitrary-sign relative half-order. Double clipping preserves positivity and the specified asymptotics; the explicit convergent stripped fixed-t pole representation preserves crossing and tree residue positivity.**
+
+- **Why:** Gamma residue and fixed-transfer sum, Gaussian modular lattice bound, analytic clipping, independent cold audit of residue degeneracies and asymptotics, exact partial-wave spot checks and numeric modular tests.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Tree-level toy orbit, not actual finite-coupling D3 spectrum or nonlinear bulk/all-loop unitarity; shared low residues are model data, and no arbitrary near-real aggregate Regge arc or exact physical matching is claimed.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d361/HOSTILE.md)
