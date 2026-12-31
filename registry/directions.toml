@@ -5595,7 +5595,7 @@ verdict = "partial"
 [[direction]]
 id = "D379"
 title = "Does the projected Goldstino current at enhanced one-instanton order equal the covariant mixed scalar response?"
-status = "idea"
+status = "active"
 question = "Evaluate the source-labelled, amputated broken-supercurrent identity in the two noncollinear D375 soft directions, including the finite mixed scalar contact and parallel external conversion."
 why = "A single projected residual fixes the square-root correction in the common regular class. Direct bulk variation vanishes in this combination even for a finite rational lower amplitude."
 first = "Take the soft limit before and after restricting bulk momenta to the brane. Compute the finite difference in the current insertion and its scalar transport using one set of sewing coordinates. Check the enhanced Fourier power only."
