@@ -21,7 +21,7 @@ Comparing the TeX of MSV v1 and v2 shows two space labels changed in the closed 
 | SWY (2.16), (2.20), (2.26) | \(h\bar ww\), the mixed Yukawas and the full charge-one exponent | agrees with [D349 DESCENT](../d349/DESCENT.md) |
 | SWY (2.21) | the preserved combinations on the D(−1) and the D3 | agrees |
 | SWY (A.28), (A.44), (B.1)–(B.7) | picture changer, its action on the ground state, and plumbing maps | agrees with [D351 SOURCE](../d351/SOURCE.md), including the picture quarter and \(\rho=\sqrt{\alpha'}/2\) at boundary momentum \(2p\) |
-| MSV (1.14)–(1.16) | open transformation with \(-g_s\), closed with \(g_s^2\), and no \(\mathcal G\) on the tilded fields | agrees with [D349 WARD](../d349/WARD.md) |
+| MSV (1.14)–(1.16) | open transformation with \(-g_s\), closed with \(g_s^2\), and no \(\mathcal G\) on the tilded fields | agrees with [D351 WARD](../d351/WARD.md) |
 | MSV (5.2), (5.4), (5.5) | \(\tfrac12(S,S)+\Delta S=0\), with self-sewing \(-\tfrac12g_s^2\) and \(-\tfrac12g_s(-1)^{\phi_s}\) | agrees with D351 |
 | Green–Gutperle (3.13)–(3.19), (4.25)–(4.28) | broken and preserved transformations, and the shift \(\Phi-\chi\) | agrees with [D350 FLUX-TREE](../d350/FLUX-TREE.md) |
 

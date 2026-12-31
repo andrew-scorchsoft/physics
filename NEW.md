@@ -4826,3 +4826,7 @@ Every result that still stands is either above or here.
 | [R896](RESULTS.md#r896) | Exact conditional radial diagnostic for nonanalytic profiles, not an identified physical logarithm. |
 | [R897](RESULTS.md#r897) | Hostile mathematical control for joint regularity, not an observed or calculated physical correction. |
 | [R898](RESULTS.md#r898) | Specific finite-level component of an existing marked corner investigation; inner comparison and novelty remain open. |
+| [R899](RESULTS.md#r899) | Exact constraint on one parametrised light block. Useful inside this investigation; its physical premise is open and no priority claim is made. |
+| [R900](RESULTS.md#r900) | Invariant bookkeeping for the same block, with one useful test left to compute. |
+| [R901](RESULTS.md#r901) | Conditional power count that narrows where the half-order can come from, not a coefficient. |
+| [R902](RESULTS.md#r902) | Countermodels to an inference in our own earlier notes. |

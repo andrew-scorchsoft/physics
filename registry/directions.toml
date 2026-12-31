@@ -5163,7 +5163,7 @@ outcome = "Specified genuine ground corners and ordinary strip residues narrowed
 [[direction]]
 id = "D353"
 title = "Do the linear-flux rows and the ordered hard comparison add anything beyond one zero-flux number?"
-status = "active"
+status = "done"
 question = "In the charge-one D^4F^4 half-order, does I_J=P1-P2+P3 vanish once every regular change of generator, chart and source map is allowed, and does the ordered hard mismatch v2-2v1+v0 receive any contribution at relative order sqrt(g_B) from the exterior or from lower cylinder cuts?"
 why = "D349-D351 leave three unknowns, I_q, I_J and the hard second difference. If the last two are fixed by structure, one zero-flux calculation decides the coefficient."
 first = "Solve every row of the dotted Ward identity on the light charged block with the most general regular covariant first correction to the generator, including ordinary gaugino normal terms and a quantum anomaly. Separately count and match the exterior expansion with the actual source insertions."
@@ -5172,7 +5172,9 @@ from = ["R880", "R882", "R885", "R891", "R892"]
 spark = "D349 found two chart-invariant rows and D350 a tree value for one of them, but neither said which regular quantum terms could move I_J."
 closest = "SWY 2602.21281v1 (2.14-26), (3.3-16), MSV 1907.10632v2 (5.5), Green-Gutperle hep-th/0002011v2 sections 3-4, D349 DESCENT and WARD-REF."
 searched = "31 December 2026 repository search and D349-D351 literature screens. A fresh search is part of this direction."
-notes = "explorations/five-track-audit/g49-subleading/d353/START.md"
+notes = "explorations/five-track-audit/g49-subleading/d353/README.md"
+verdict = "partial"
+outcome = "I_J=0 follows from a complete regular dotted Ward system in the full photon triplet, and an exact counterexample shows parallel photons are not enough; the hard section is not shown to carry that system. Fixed separation cannot supply the half-order under the genus expansion, but the hard mismatch is only conditionally zero and four exact countermodels pass the cut, protected-zero and supersymmetry tests. If both premises hold one saturated zero-flux slope decides the coefficient. The physical coefficient remains undetermined."
 
 [[direction]]
 id = "D354"
@@ -5187,3 +5189,17 @@ spark = "The two superghost-derivative Wick tests in D352 CORNER agree for the g
 closest = "SWY 2602.21281v1 A.28, MSV 1907.10632v2 5.5, Barman et al. 2606.06596v1 Appendix B, Cattaneo and Mnev 2605.30558v2 theorem 5.1."
 searched = "31 December 2026 D352 SEARCH: primary quantum BV and explicit vertical-cell comparators; no claim of novelty for this component."
 notes = "explorations/five-track-audit/g49-subleading/d352/CORNER.md"
+
+[[direction]]
+id = "D355"
+title = "Do four finite disk constants show whether the linear-flux row vanishes, without supersymmetry?"
+status = "idea"
+question = "In the section and subtraction used for the hard four-photon amplitude, is F_gg - F_gl - F_lg + F_ll zero, where F_XY is the finite constant left by sewing two mixed cubic vertices with a photon (g) or lifted fermion (l) on each side?"
+why = "It equals -I_J. A non-zero value refutes the complete dotted Ward identity on that section, and zero removes one of the two local unknowns without assuming it."
+first = "Evaluate the four mixed disks with one picture average and the full displaced pole removed, first in the symmetric plumbing chart where all four constants should agree, then with the vertical pieces and unequal stubs of the hard section."
+kill = "Show that the vertical pieces are common to all four disks for every admissible section, or that the hard section can be moved to the symmetric one without changing the other finite terms."
+from = ["R899", "R900"]
+spark = "Only four of the eight D315 block coefficients enter I_J, and they enter as a double difference in which any constant common to the channel cancels."
+closest = "SWY 2602.21281v1 (2.14-26) and appendix B, D315 POLES section 3, D349 DISK and STRIP, D351 SOURCE."
+searched = "31 December 2026 D353 SEARCH: arXiv, INSPIRE and OpenAlex citations of SWY, Semantic Scholar, GitHub names and web. Two Zenodo phrase searches only."
+notes = "explorations/five-track-audit/g49-subleading/d353/ROWS.md"

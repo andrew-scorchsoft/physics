@@ -870,6 +870,11 @@ None of this says whether a result matters, or whether specialists already know 
 | [R896](#r896) | For the common body power h^p in the real leading radial measure, divided by each m_n, the curvature and stationary weights are respectively… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d352/THRESHOLD.md) |
 | [R897](#r897) | A scalar profile g h^3/(h^2+g)^2 has zero fixed-g first derivative at h=0 and zero separated leading difference but nonzero joint half-order curvature,… | ✅ Proved | ⚪ No separate check | [notes](explorations/five-track-audit/g49-subleading/d352/HOSTILE.md) |
 | [R898](#r898) | On the same outer three-puncture NS disk a level-one GSO ghost descendant Z=c d^2xi exp(-2phi) gives a nonzero two-placement difference proportional to -(u-v)/[(u-a)(v-a)], even though the ground test Y cancels. The allowed c dη inner vertical test also has a nonzero reflected rational shape with O(epsilon^(5/2)) collar bound. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d352/CORNER.md) |
+| [R899](#r899) | If the separated light logarithm obeys D_i C1 + V1_i C0 + delta A_i = 0 at every power of lambda and for every direction of the photon triplet J, with… | ✅ Proved | 👥 Found twice | [notes](explorations/five-track-audit/g49-subleading/d353/ROWS.md) |
+| [R900](#r900) | I_J is the only combination of (q,P1,P2,P3) unchanged by regular rescalings of chi, lambda and J and by J -> J + sigma chi.L. It equals minus the… | ✅ Proved | 👥 Found twice | [notes](explorations/five-track-audit/g49-subleading/d353/ROWS.md) |
+| [R901](#r901) | With the genus expansion valid at fixed separation, integrable at large separation, every fixed-h contribution to the D^4F^4 threshold with 2n photons… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d353/HARD.md) |
+| [R902](#r902) | The cylinder cut rule, both protected zeros and the linear supersymmetry Ward identities do not imply v2-2v1+v0=0. Closed-closed and photon-closed… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d353/HARD.md) |
+| [R903](#r903) | The ordered hard mismatch v2-2v1+v0 reduces to three added-scalar increments on reduced integrals. | ❌ False | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d353/HARD.md) |
 
 ## Details
 
@@ -9583,3 +9588,55 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Both representatives have separate stripped factors; no complete inverse BPZ contraction or physical finite remainder. An excited test is not itself BRST closed.
 - **Used in:** [D354](DIRECTIONS.md#d354)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d352/CORNER.md)
+
+<a id="r899"></a>
+### R899 · ✅ Proved
+
+**If the separated light logarithm obeys D_i C1 + V1_i C0 + delta A_i = 0 at every power of lambda and for every direction of the photon triplet J, with V1_i a first-order differential operator polynomial in all three J components, then q+delta=0 and I_J = P1-P2+P3 = 0, and no other combination is forced. For photons along one axis only, the conclusion fails: an exact regular operator containing lambda^3 d/dJ solves every row with I_J=1.**
+
+- **Why:** Five-line written proof by setting J=-v, where any first-order operator on the leading logarithm vanishes. Exact linear algebra modulo a prime with no covariance assumed, separate solutions by several agents including one given only the question, and an exact rational counterexample on one axis. Regular second-order BV-type operators also force I_J=0 in a 3369-column exact computation, without a written proof.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Algebra only. The existence of such a complete dotted identity on the hard four-photon section is not established. The first draft wrongly claimed the one-axis version.
+- **Used in:** [D355](DIRECTIONS.md#d355)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d353/ROWS.md)
+
+<a id="r900"></a>
+### R900 · ✅ Proved
+
+**I_J is the only combination of (q,P1,P2,P3) unchanged by regular rescalings of chi, lambda and J and by J -> J + sigma chi.L. It equals minus the double difference of four finite mixed-NS plumbing constants. The saturated slopes obey S0-2S1+S2 = -32 I_J/63, so when I_J=0 they are linear in photon number and I_q = 2S0-S1.**
+
+- **Why:** Exact symbolic shifts, eight-lambda projection and block-coefficient substitution in check_rows.py, repeated by a blind agent.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** The four disk constants are equal only in the symmetric cells already computed; vertical and auxiliary pieces in the hard section are not evaluated. A photon rescaling moves I_q and is invisible to I_J.
+- **Used in:** [D355](DIRECTIONS.md#d355)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d353/ROWS.md)
+
+<a id="r901"></a>
+### R901 · 🔗 Conditional
+
+**With the genus expansion valid at fixed separation, integrable at large separation, every fixed-h contribution to the D^4F^4 threshold with 2n photons at generic momenta starts at relative order g_B^(3/2+n). This known count from D349 covers lower cuts, cancelled poles and joined disks, so none of the exterior terms D351 left open can supply order sqrt(g_B).**
+
+- **Why:** Euler-number and measure count on total topology, a written splitting lemma, direct quadrature of the exterior powers and two-tube order-t coefficients. Rederived by a blind agent and attacked by a hostile one.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Does not exclude h log h, a nonuniform inner layer or terms supported at special momenta, and does not fix the joint coefficient.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d353/HARD.md)
+
+<a id="r902"></a>
+### R902 · ✅ Proved
+
+**The cylinder cut rule, both protected zeros and the linear supersymmetry Ward identities do not imply v2-2v1+v0=0. Closed-closed and photon-closed contacts, a common h factor and a term in the four-photon row alone satisfy them and give x, -4z, 3c'/kappa and x.**
+
+- **Why:** Exact countermodels evaluated from the D347 definitions in check_hard.py, recomputed by a separate hostile agent.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Mathematical countermodels, not string vertices. Topology, translation of the isolated instanton disk or a common finite subtraction would exclude them.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d353/HARD.md)
+
+<a id="r903"></a>
+### R903 · ❌ False
+
+**The ordered hard mismatch v2-2v1+v0 reduces to three added-scalar increments on reduced integrals.**
+
+- **Why:** It identified the physical four-photon row with the reduced integral y2, which is what has to be shown. The correct identity is the second difference of hard rows minus reduced integrals.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Our own first draft, withdrawn after hostile review.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d353/HARD.md)
