@@ -5660,7 +5660,7 @@ verdict = "partial"
 [[direction]]
 id = "D386"
 title = "Can the complete marked ghost-dilaton four-form be integrated into the physical Euler source on the mixed annulus?"
-status = "idea"
+status = "active"
 question = "Do the actual QW four-form, compact co-moving primitive, unstable mixed and spectator disk collars, exceptional quotient and matched RR/metric source give the required background derivative at the relative half-order?"
 why = "D385 computes a finite actual W primitive and compact attached cancellation in specified slices, but the complete representative change and physical Euler/source identity remain open. This is the direct remaining local string calculation for E."
 first = "Use D385 VERTICAL-DILATON, ANNULUS-GHOST, DISK-EXCEPTIONAL, CLOSED-DILATON, ANNULUS-UNIFORM and CHANNEL-TEST; derive all marked QW four-form and common cutoff/PCO face terms and compare with the exact constant background Euler variation and source marks at fixed M."
