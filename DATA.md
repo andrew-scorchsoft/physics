@@ -116,6 +116,7 @@ We used these for one search and stored only small results. Each list says who m
 - [five-track-audit/g49-subleading/d348](explorations/five-track-audit/g49-subleading/d348/SOURCES.md)
 - [five-track-audit/g49-subleading/d350](explorations/five-track-audit/g49-subleading/d350/SOURCES.md)
 - [five-track-audit/g49-subleading/d363](explorations/five-track-audit/g49-subleading/d363/SOURCES.md)
+- [five-track-audit/g49-subleading/d377](explorations/five-track-audit/g49-subleading/d377/SOURCES.md)
 - [one-force](explorations/one-force/SOURCES.md)
 - [records-complexity-spacetime-synthesis](explorations/records-complexity-spacetime-synthesis/SOURCES.md)
 

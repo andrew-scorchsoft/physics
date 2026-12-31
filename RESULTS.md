@@ -29,7 +29,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0401-0600](RESULTS-0401-0600.md) (198 records)
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
-- [R1001-1200](RESULTS-1001-1200.md) (45 records)
+- [R1001-1200](RESULTS-1001-1200.md) (56 records)
 
 ## Index
 
@@ -1019,6 +1019,17 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1043"></a> [R1043](RESULTS-1001-1200.md#r1043) | Actual leading two-loop massless maximal-multiplet cut has a nonzero cutoff-dependent local degree-ten coefficient but massless nonanalytic term starts… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d376/THRESHOLDS.md) |
 | <a id="r1044"></a> [R1044](RESULTS-1001-1200.md#r1044) | In an enlarged 23-dimensional parallel-null-bulk polynomial D-term seed class, every homogeneous broken-Goldstino-soft-compatible direction has zero… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d376/WARD.md) |
 | <a id="r1045"></a> [R1045](RESULTS-1001-1200.md#r1045) | The actual regulated wrapped-M5 p10 partial winding suborbit has a shape-dependent subdivergence and logarithmic E3-type term; the one-loop neutral… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d376/DUAL.md) |
+| <a id="r1046"></a> [R1046](RESULTS-1001-1200.md#r1046) | On both smooth real genus-two open components the coincident noncompact DD to NN scalar partition ratio is proportional to sqrt(det(2Y)); six scalar… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d377/MEASURE-AUDIT.md) |
+| <a id="r1047"></a> [R1047](RESULTS-1001-1200.md#r1047) | The generic central hyperelliptic involution of the double preserves the one-boundary handle half but exchanges the planar three-boundary halves. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d377/MEASURE.md) |
+| <a id="r1048"></a> [R1048](RESULTS-1001-1200.md#r1048) | The standard open D9 pure-spinor smooth four-state chiral formula transfers to the coincident D3 with det(Y)^−2 and the same period wedge; ordered cuts… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d377/MEASURE.md) |
+| <a id="r1049"></a> [R1049](RESULTS-1001-1200.md#r1049) | Regular puncture-exact gauge-slice contributions cancel on the full oriented U(1) boundary product after loop-momentum transport; singular collision… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d377/ORIENTATION-AUDIT.md) |
+| <a id="r1050"></a> [R1050](RESULTS-1001-1200.md#r1050) | Euler grading gives all-soft ordinary degree at least twelve for four open states at g_B cubed under leading disk/sphere derivative bounds, and… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d377/FOREST-CLASSIFICATION.md) |
+| <a id="r1051"></a> [R1051](RESULTS-1001-1200.md#r1051) | Under matched analytic hard-source and uniform sector hypotheses, ordinary degree-ten long-tail error is O((1+log R)/R), including cutoff-dependent… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d377/CROSSCHECK.md) |
+| <a id="r1052"></a> [R1052](RESULTS-1001-1200.md#r1052) | An isolated canceled Q² quadratic insertion can give a finite degree-ten Taylor artefact with retained long stubs. Complete four covariance allocations… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d377/EOM-TRANSPORT.md) |
+| <a id="r1053"></a> [R1053](RESULTS-1001-1200.md#r1053) | For the actual leading D3 B1,1 photon sources at constant zero axion, canonical Euclidean NS and RR two-form Feynman-gauge transverse quadratic… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d377/UNIFORM.md) |
+| <a id="r1054"></a> [R1054](RESULTS-1001-1200.md#r1054) | On the relaxed parallel-null polynomial six-leg slice, all preserved Ward representatives in the relevant bidegree have polynomial D-term preimages;… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d377/SOFT.md) |
+| <a id="r1055"></a> [R1055](RESULTS-1001-1200.md#r1055) | A lower-five-point polynomial D-term classification on the corresponding relaxed slice reduces the three six-point soft witness sources to one lower… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d377/SOFT.md) |
+| <a id="r1056"></a> [R1056](RESULTS-1001-1200.md#r1056) | An explicit local preserved-supersymmetry p8 two-open/two-bulk Spin(8)-invariant D-term has nonzero parallel-slice photon and bulk-state component and… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d377/SOFT.md) |
 
 ## Details
 

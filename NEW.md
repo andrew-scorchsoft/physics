@@ -4700,6 +4700,17 @@ Every result that still stands is either above or here.
 | [R1043](RESULTS.md#r1043) | D376 exact conditionally matched ordinary two-loop tests and restricted control using primary ingredients; physical calculation and priority not settled. |
 | [R1044](RESULTS.md#r1044) | D376 exact conditionally matched ordinary two-loop tests and restricted control using primary ingredients; physical calculation and priority not settled. |
 | [R1045](RESULTS.md#r1045) | D376 exact conditionally matched ordinary two-loop tests and restricted control using primary ingredients; physical calculation and priority not settled. |
+| [R1046](RESULTS.md#r1046) | D377 mathematical/source-matching controls and known primary ingredients; physical calculation and priority not settled. |
+| [R1047](RESULTS.md#r1047) | D377 mathematical/source-matching controls and known primary ingredients; physical calculation and priority not settled. |
+| [R1048](RESULTS.md#r1048) | D377 mathematical/source-matching controls and known primary ingredients; physical calculation and priority not settled. |
+| [R1049](RESULTS.md#r1049) | D377 mathematical/source-matching controls and known primary ingredients; physical calculation and priority not settled. |
+| [R1050](RESULTS.md#r1050) | D377 mathematical/source-matching controls and known primary ingredients; physical calculation and priority not settled. |
+| [R1051](RESULTS.md#r1051) | D377 mathematical/source-matching controls and known primary ingredients; physical calculation and priority not settled. |
+| [R1052](RESULTS.md#r1052) | D377 mathematical/source-matching controls and known primary ingredients; physical calculation and priority not settled. |
+| [R1053](RESULTS.md#r1053) | D377 mathematical/source-matching controls and known primary ingredients; physical calculation and priority not settled. |
+| [R1054](RESULTS.md#r1054) | D377 mathematical/source-matching controls and known primary ingredients; physical calculation and priority not settled. |
+| [R1055](RESULTS.md#r1055) | D377 mathematical/source-matching controls and known primary ingredients; physical calculation and priority not settled. |
+| [R1056](RESULTS.md#r1056) | D377 mathematical/source-matching controls and known primary ingredients; physical calculation and priority not settled. |
 | [R11](RESULTS.md#r11) | The maths has a very close precedent (Makarov and Poltoratski), Mohsenvand gets the same integral another way, and our review couldn't show the formula was unpublished. |
 | [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |

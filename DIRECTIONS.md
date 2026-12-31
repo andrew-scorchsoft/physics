@@ -320,6 +320,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D374 · Can the nonzero compact marked vertical face be closed into the physical even quantum source?](#d374) | Done | Complete or constrain the actual χλ one-ghost marked chain with both CP/RNS BPZ placements, PCO horizontal/vertical companions, exceptional projections and matched sewing, and derive the invariant source response. |
 | Not yet | [D375 · Does the complete hard D⁶F⁴ source reduce uniformly to the two D371 trees?](#d375) | Idea | At k=2, does transporting the common broken supersymmetry through the retained and exceptional-state subtractions leave a finite stu contact or a contribution at large relative separation? |
 | Not yet | [D376 · Does the two-loop perturbative D3 D⁶F⁴ coefficient match the instanton-tested modular prediction?](#d376) | Done | Compute the perturbative Euler-characteristic minus-one local K stu coefficient on a single D3, summing oriented genus-zero three-boundary and genus-one one-boundary surfaces in the same hard subtraction. |
+| Not yet | [D377 · Can the physically normalised oriented two-loop D3 amplitude validate the paired Taylor coefficient?](#d377) | Done | Does an independently calibrated full bordered supermoduli measure with finite-momentum matching yield the D376 paired local K stu coefficient, and do nonlinear soft relations independently constrain it? |
+| Not yet | [D378 · Can the physical two-open/two-bulk p8 source decide the broken-Ward curvature row?](#d378) | Idea | What is the canonically matched ordinary Euler-minus-one two-open/two-bulk lower source in the precise bulk spectator and photon projections of D377, including the broken-charge action and nonlocal pole companions? |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
@@ -4885,6 +4887,37 @@ Compute the perturbative Euler-characteristic minus-one local K stu coefficient 
 - **What we saw:** Andrew initiated Pro D375 and requested a separate Dot swarm; D371 COMPARISONS explicitly lists the untested ordinary perturbative coefficient.
 - **Closest published work:** D371 COMPARISONS, D367 D6F4, D358–362 M5, Garousi 1108.4782, Tourkine–Vanhove 1608.01665, D'Hoker–Phong hep-th/0501197. Searched: 31 December 2026: related two-loop and perturbative searches; primary open genus-two and D3 modular literature; D375 reserved.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d376/README.md](explorations/five-track-audit/g49-subleading/d376/README.md)
+
+<a id="d377"></a>
+### D377 · Can the physically normalised oriented two-loop D3 amplitude validate the paired Taylor coefficient?
+
+**Not scored yet · Done**
+
+Does an independently calibrated full bordered supermoduli measure with finite-momentum matching yield the D376 paired local K stu coefficient, and do nonlinear soft relations independently constrain it?
+
+- **Why it matters:** D376's conditional exact match is an ordinary perturbative test of the same duality prediction examined at fixed instanton charge by D375. Removing its physical assumptions would give a genuinely independent check.
+- **First step:** Compare actual bordered supermoduli and ordered cuts, quotient weights and closed-channel matching; prove or falsify a uniform small-momentum expansion and investigate nonlinear Ward sources without importing the target modular value.
+- **What would kill it:** An independent physical orientation or quotient mismatch, an additional finite local contact or an uncontrolled endpoint surviving at degree ten. Agreement with modularity alone cannot decide.
+- **How it ended:** Two independent NN/DD determinant ratios, open pure-spinor saturation, generic topology quotient and canonical sewing check substantially strengthen the smooth lift. Exact soft Euler census and nested-scale bounds isolate actual finite canceled source artifacts and matched companions. Conditional flag-bundle and lower-five nonlinear-soft classifications narrow the remaining physical sources. No full finite-momentum string matching or physical modular coefficient. R1046–R1056.
+- **Grows from:** [R1041](RESULTS.md#r1041), [R1043](RESULTS.md#r1043), [R1044](RESULTS.md#r1044)
+- **What we saw:** Andrew asked for a complementary Dot swarm while D375 Pro runs, focused on the D376 physical gaps rather than another instanton calculation.
+- **Closest published work:** D376 PERIOD-CONE, MATCHING, WARD and AUDIT-NORMALIZATION; D371 COMPARISONS; primary two-loop open superstring and soft-supervertex literature. Searched: 31 December 2026: related.py supermoduli and two-loop; D376 complete, D375 live and excluded.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d377/README.md](explorations/five-track-audit/g49-subleading/d377/README.md)
+
+<a id="d378"></a>
+### D378 · Can the physical two-open/two-bulk p8 source decide the broken-Ward curvature row?
+
+**Not scored yet · Idea**
+
+What is the canonically matched ordinary Euler-minus-one two-open/two-bulk lower source in the precise bulk spectator and photon projections of D377, including the broken-charge action and nonlocal pole companions?
+
+- **Why it matters:** The homogeneous polynomial six-point and lower-five soft rank tests narrow the possible independent deformation; the physical inhomogeneous source now requires a lower mixed amplitude distinct from the protected one-bulk/two-open vertex.
+- **First step:** Open the primary LSWY lower amplitude construction and mixed tree disk relations, enumerate actual two-open/two-bulk sources and hard subtraction, test the p8 local contact and determine its soft transport before claiming a modular differential equation.
+- **What would kill it:** A genuine independent source contact or nonlocal contribution that shifts the witness, or exact source transport fixing it. The preserved-charge contact alone is not the actual amplitude.
+- **Grows from:** [R1054](RESULTS.md#r1054), [R1055](RESULTS.md#r1055), [R1056](RESULTS.md#r1056)
+- **What we saw:** D377 flag-bundle classification excludes exceptional local polynomial escape on the parallel-null slice, but the actual lower mixed source may be nonzero.
+- **Closest published work:** LSWY 1503.02077v3 §2–3.2 (one bulk and two open), Stieberger–Taylor 1510.01774 mixed disk; D376 WARD and D377 SOFT. Searched: 31 December 2026: D377 primary literature and repository search on mixed supervertices. No assertion of novelty for the lower physical amplitude.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d377/SOFT.md](explorations/five-track-audit/g49-subleading/d377/SOFT.md)
 
 <a id="d38"></a>
 ### D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?
