@@ -7957,3 +7957,75 @@ checked = "again"
 claim = "In D360 regulated quadratic lift the first higher derivative O′(0) equals minus the full compact integral of G/R. For fixed positive cutoff it has negative nonzero-charge coefficient and scales as v^-1 when ε/v fixed. It contributes at degree ten, not eight."
 why = "Two integrations by parts, fixed-cutoff dominated bound, charge positivity and scaling, independent cold check."
 weak = "No cutoff removal or physical uniform IIB remainder; not a shift of the p8 coupling."
+
+[[result]]
+id = "R944"
+exploration = "explorations/five-track-audit/g49-subleading/d364/PAIR-DISK.md"
+status = "conditional"
+checked = "again"
+claim = "For the stated actual pure fundamental winding-pair disk polarization at fixed finite mass m, the regular two-photon elastic coefficient at order ω⁴ is ζ(2)α′³ d m²/4 + ζ(3)α′⁴m⁴/8 after the indicated pole subtraction; the real soft domain shrinks at large mass."
+why = "Exact published disk reduction with spectator T-duality, explicit pole residue and recoil series; independent source and calculation review."
+weak = "Polarisation-specific perturbative disk, not full multiplet or physical charge-one D4F4, absolute string amplitude phase not the target."
+
+[[result]]
+id = "R945"
+exploration = "explorations/five-track-audit/g49-subleading/d364/FLUX.md"
+status = "conditional"
+checked = "again"
+claim = "The selected physical mixed momentum–winding NSNS leading-Regge spectator pair disk at N=nw has a constant-flux Gamma ratio −Γ(A)Γ(B+1)/Γ(A+B), calibrated at level zero; its finite hard flux response need not decay with N."
+why = "Physical chiral state, Wick contractions, normalized N! pair, beta integral, phase and massless calibration, independent audit."
+weak = "Selected perturbative bosonic state and fixed common polar prescription, no full weighted supertrace, no derivative four-photon or uniform UV limit."
+
+[[result]]
+id = "R946"
+exploration = "explorations/five-track-audit/g49-subleading/d364/GAMMA.md"
+status = "proved"
+checked = "again"
+claim = "For G=Γ(A)Γ(B+1)/Γ(A+B), the simultaneous analytic subtraction of B/A and r_N(A)/(B+N) gives H(0,−N)=1+N H_N and explicitly determined first two A Taylor coefficients; the bare open-pole large-radius growth is not its finite coefficient."
+why = "Exact Gamma and digamma recurrence and independent finite high-precision calculations and residue audit."
+weak = "Prescribed polar subtraction of a scalar ratio; actual momentum-dependent sources and Ward-restored physical hard terms require separate matching."
+
+[[result]]
+id = "R947"
+exploration = "explorations/five-track-audit/g49-subleading/d364/WARD.md"
+status = "conditional"
+checked = "again"
+claim = "For any regular homogeneous local invariant with four open N=4 legs and a fixed-gap relative long massive pair, single-leg supercharge contraction gives D-exactness; zero-transfer homogeneous scalar shift forces its degree-eight simple graded-forward trace to vanish."
+why = "Exact relative D3 Clifford projectors, contracting homotopy, scalar little-group test, two independent proofs and exact graded matrix tests."
+weak = "Requires true homogeneous analytic piece and full unweighted graded pairing, fixed long gap; neither actual exchange subtraction nor decompactification justified."
+
+[[result]]
+id = "R948"
+exploration = "explorations/five-track-audit/g49-subleading/d364/CUTS.md"
+status = "conditional"
+checked = "rerun"
+claim = "Actual leading scalar two-bulk cut of the D3 photon amplitude has nonzero opposite-helicity emission but continuum phase and source degree start at p16 (both zero circle KK modes p14), not p8; charge-one cut is an interference."
+why = "DBI canonical scalar source and photon-pole cancellation, exact phase volume and nonzero physical angular/mass integral; calibrated source power check."
+weak = "Leading massless channel only; cannot conclude finite hard heavy-state moment or rule out all other cuts and contact terms."
+
+[[result]]
+id = "R949"
+exploration = "explorations/five-track-audit/g49-subleading/d364/SOFT-HESSIAN.md"
+status = "proved"
+checked = "again"
+claim = "For a neutral Einstein-frame charge-one coefficient e^{2πiτ} y^-r the covariant double-top scalar derivative B1B0 multiplies it by r(r−1)/4, removing r=0 and 1 and retaining r=1/2 with −1/16. Log polynomial P(log y) transforms by [P″+(1−2r)P′+r(r−1)P]/4."
+why = "Independent modular weight and geodesic normal-coordinate derivations; symbolic chirality and logarithm checks."
+weak = "Only a conditional physical soft detector after matching canonical sources and finite soft thresholds; not a Ward identity requiring the unknown term to vanish."
+
+[[result]]
+id = "R950"
+exploration = "explorations/five-track-audit/g49-subleading/d364/ALL-CHARGE.md"
+status = "proved"
+checked = "again"
+claim = "A real-analytic radial primitive modular orbit can preserve every fixed leading charged Fourier coefficient and all algebraic perturbative data, add no neutral action below 4π, and arbitrarily shift the charge-one half-power, using a recursive Laplace seed and superflat compensation."
+why = "Constructive recurrence and absolute convergence, contour asymptotic and independent real Gaussian–Laplace saddle/tail proof; exact and numerical checks."
+weak = "Mathematical radial orbit deformation, not actual brane spectrum or physical S-matrix positivity; full neutral and higher subleading transseries not fixed."
+
+[[result]]
+id = "R951"
+exploration = "explorations/five-track-audit/g49-subleading/d364/FLUX-SOFT.md"
+status = "conditional"
+checked = "again"
+claim = "Actual integrated Dirichlet displacement zero modes at opposite transverse transfer obey the constant shift Ward identity. A fixed-gap on-shell homotopy projection yields a simultaneous homogeneous regular contact split, but finite exchange companions remain unconstrained; a mixed open pole approaches soft energy as R^-3 for fixed n,w."
+why = "Exact contour current and position derivative, analytic long projector, moving pole kinematics and independent cutoff/weighted-trace counterexamples."
+weak = "Not a canonical BV/quantum hard subtraction or uniform infinite tower proof; finite exchange reassignments, unphysical states and sewing weights not controlled."

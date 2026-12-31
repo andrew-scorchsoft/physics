@@ -915,6 +915,14 @@ None of this says whether a result matters, or whether specialists already know 
 | [R941](#r941) | A compact nested evanescent numerator with zero exact-6D cut has a finite charged residual after explicit minimal subtraction of its evanescent… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d362/EVANESCENT.md) |
 | [R942](#r942) | For the actual mixed KKA/KKB bulk BPS mass in a hypothetical scalar log threshold, the fixed-charge Fourier ratio to the pure KK kernel has uniform… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d362/WRAPPED-MIXED.md) |
 | [R943](#r943) | In D360 regulated quadratic lift the first higher derivative O′(0) equals minus the full compact integral of G/R. For fixed positive cutoff it has… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d362/NEXT-DERIVATIVE.md) |
+| [R944](#r944) | For the stated actual pure fundamental winding-pair disk polarization at fixed finite mass m, the regular two-photon elastic coefficient at order ω⁴ is… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d364/PAIR-DISK.md) |
+| [R945](#r945) | The selected physical mixed momentum–winding NSNS leading-Regge spectator pair disk at N=nw has a constant-flux Gamma ratio −Γ(A)Γ(B+1)/Γ(A+B),… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d364/FLUX.md) |
+| [R946](#r946) | For G=Γ(A)Γ(B+1)/Γ(A+B), the simultaneous analytic subtraction of B/A and r_N(A)/(B+N) gives H(0,−N)=1+N H_N and explicitly determined first two A… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d364/GAMMA.md) |
+| [R947](#r947) | For any regular homogeneous local invariant with four open N=4 legs and a fixed-gap relative long massive pair, single-leg supercharge contraction… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d364/WARD.md) |
+| [R948](#r948) | Actual leading scalar two-bulk cut of the D3 photon amplitude has nonzero opposite-helicity emission but continuum phase and source degree start at p16… | 🔗 Conditional | ♻️ Rerunnable | [notes](explorations/five-track-audit/g49-subleading/d364/CUTS.md) |
+| [R949](#r949) | For a neutral Einstein-frame charge-one coefficient e^{2πiτ} y^-r the covariant double-top scalar derivative B1B0 multiplies it by r(r−1)/4, removing r=0 and 1 and retaining r=1/2 with −1/16. Log polynomial P(log y) transforms by [P″+(1−2r)P′+r(r−1)P]/4. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d364/SOFT-HESSIAN.md) |
+| [R950](#r950) | A real-analytic radial primitive modular orbit can preserve every fixed leading charged Fourier coefficient and all algebraic perturbative data, add no… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d364/ALL-CHARGE.md) |
+| [R951](#r951) | Actual integrated Dirichlet displacement zero modes at opposite transverse transfer obey the constant shift Ward identity. A fixed-gap on-shell… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d364/FLUX-SOFT.md) |
 
 ## Details
 
@@ -8684,7 +8692,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Bose symmetric little-group invariant exterior seed, polynomial momentum-conserving soft path, exact 768 exterior coefficient extended to each scalar subset and sixteen finite checks.
 - **How it was checked:** ♻️ Rerunnable (see check legend above)
 - **Weak point:** Preserved linear Ward identities only; nonlinear broken symmetries, factorisation across multiplicities and exact UV matching may impose further constraints. No specialist check or novelty claim.
-- **Used in:** [D311](DIRECTIONS.md#d311)
+- **Used in:** [D311](DIRECTIONS.md#d311), [D364](DIRECTIONS.md#d364)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d310/SOFT.md)
 
 <a id="r765"></a>
@@ -8771,7 +8779,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Generic complex common-momentum Gram independence, ND little-group and fermion counting, invertible common-vector chiral SUSY variation, final scalar Ward. Independent hostile review and symbolic algebra checks. Actual linear D9 source maps to restricted 6D vector component representation using 10D Dirac.
 - **How it was checked:** ✍️ Worked out again (see check legend above)
 - **Weak point:** After matching lower on-shell amplitudes and factorization; does not set individual off-shell disk contact zero or prove full local BV equivalence, source measure, or nonlocal/zero-momentum limit.
-- **Used in:** [D313](DIRECTIONS.md#d313)
+- **Used in:** [D313](DIRECTIONS.md#d313), [D364](DIRECTIONS.md#d364)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d312/VERTICES.md)
 
 <a id="r773"></a>
@@ -9164,7 +9172,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Actual GS oscillator charge representation and relative triality, independent Clifford trace and Eisenstein derivative, Mellin cancellation and direct quadrature; separate hostile check of the oscillator algebra.
 - **How it was checked:** ✍️ Worked out again (see check legend above)
 - **Weak point:** The geometric boundary-state source and physical covariant off-shell projected BV prescription have not been identified; no physical S0 or complete amplitude claim.
-- **Used in:** [D346](DIRECTIONS.md#d346), [D358](DIRECTIONS.md#d358)
+- **Used in:** [D346](DIRECTIONS.md#d346), [D358](DIRECTIONS.md#d358), [D364](DIRECTIONS.md#d364)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d345/ANNULUS.md)
 
 <a id="r856"></a>
@@ -9175,7 +9183,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Exact even/odd trace algebra, vanishing weighted nested commutator and independent triality and Mellin referee. With homogeneous Fourier continuation and matching measure this predicts zero linear saturated h slopes.
 - **How it was checked:** ✍️ Worked out again (see check legend above)
 - **Weak point:** Covariant continuation to a common source chart, independently integrated momenta, and local inverse-propagator contacts remain unproved.
-- **Used in:** [D346](DIRECTIONS.md#d346)
+- **Used in:** [D346](DIRECTIONS.md#d346), [D364](DIRECTIONS.md#d364)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d345/ANNULUS.md)
 
 <a id="r857"></a>
@@ -10059,6 +10067,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Soft tree reconstruction, independent scalar determinant and exact polynomial division, complete lower cuts and two subtracted lattice prescriptions.
 - **How it was checked:** ✍️ Worked out again (see check legend above)
 - **Weak point:** Fixed area and specified sewing, currents and external residues. The quantum measure, extra spectrum and small-torus matching remain open.
+- **Used in:** [D364](DIRECTIONS.md#d364)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d360/README.md)
 
 <a id="r939"></a>
@@ -10069,6 +10078,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Independent scalar soft root count, exact Gram and scalar-state rank, CDI classification, explicit failed linear-only contact, exact higher vertex and field-redefinition checks.
 - **How it was checked:** ✍️ Worked out again (see check legend above)
 - **Weak point:** Assumes local covariant renormalized Ward identities; not finite compact-only, evanescent/nonlocal UV or a proof of a chiral quantum measure.
+- **Used in:** [D364](DIRECTIONS.md#d364)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d362/REGULATOR.md)
 
 <a id="r940"></a>
@@ -10099,6 +10109,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Independent exact resolvent and real-axis Fourier derivation, uniform concavity inequality, mass/projector checks and numerical tests.
 - **How it was checked:** ✍️ Worked out again (see check legend above)
 - **Weak point:** Mass formula physical, scalar log and weights not established for four-open brane response; mixed states not excluded by the protected bulk trace alone.
+- **Used in:** [D364](DIRECTIONS.md#d364)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d362/WRAPPED-MIXED.md)
 
 <a id="r943"></a>
@@ -10110,3 +10121,83 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** ✍️ Worked out again (see check legend above)
 - **Weak point:** No cutoff removal or physical uniform IIB remainder; not a shift of the p8 coupling.
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d362/NEXT-DERIVATIVE.md)
+
+<a id="r944"></a>
+### R944 · 🔗 Conditional
+
+**For the stated actual pure fundamental winding-pair disk polarization at fixed finite mass m, the regular two-photon elastic coefficient at order ω⁴ is ζ(2)α′³ d m²/4 + ζ(3)α′⁴m⁴/8 after the indicated pole subtraction; the real soft domain shrinks at large mass.**
+
+- **Why:** Exact published disk reduction with spectator T-duality, explicit pole residue and recoil series; independent source and calculation review.
+- **How it was checked:** ✍️ Worked out again (see check legend above)
+- **Weak point:** Polarisation-specific perturbative disk, not full multiplet or physical charge-one D4F4, absolute string amplitude phase not the target.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d364/PAIR-DISK.md)
+
+<a id="r945"></a>
+### R945 · 🔗 Conditional
+
+**The selected physical mixed momentum–winding NSNS leading-Regge spectator pair disk at N=nw has a constant-flux Gamma ratio −Γ(A)Γ(B+1)/Γ(A+B), calibrated at level zero; its finite hard flux response need not decay with N.**
+
+- **Why:** Physical chiral state, Wick contractions, normalized N! pair, beta integral, phase and massless calibration, independent audit.
+- **How it was checked:** ✍️ Worked out again (see check legend above)
+- **Weak point:** Selected perturbative bosonic state and fixed common polar prescription, no full weighted supertrace, no derivative four-photon or uniform UV limit.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d364/FLUX.md)
+
+<a id="r946"></a>
+### R946 · ✅ Proved
+
+**For G=Γ(A)Γ(B+1)/Γ(A+B), the simultaneous analytic subtraction of B/A and r_N(A)/(B+N) gives H(0,−N)=1+N H_N and explicitly determined first two A Taylor coefficients; the bare open-pole large-radius growth is not its finite coefficient.**
+
+- **Why:** Exact Gamma and digamma recurrence and independent finite high-precision calculations and residue audit.
+- **How it was checked:** ✍️ Worked out again (see check legend above)
+- **Weak point:** Prescribed polar subtraction of a scalar ratio; actual momentum-dependent sources and Ward-restored physical hard terms require separate matching.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d364/GAMMA.md)
+
+<a id="r947"></a>
+### R947 · 🔗 Conditional
+
+**For any regular homogeneous local invariant with four open N=4 legs and a fixed-gap relative long massive pair, single-leg supercharge contraction gives D-exactness; zero-transfer homogeneous scalar shift forces its degree-eight simple graded-forward trace to vanish.**
+
+- **Why:** Exact relative D3 Clifford projectors, contracting homotopy, scalar little-group test, two independent proofs and exact graded matrix tests.
+- **How it was checked:** ✍️ Worked out again (see check legend above)
+- **Weak point:** Requires true homogeneous analytic piece and full unweighted graded pairing, fixed long gap; neither actual exchange subtraction nor decompactification justified.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d364/WARD.md)
+
+<a id="r948"></a>
+### R948 · 🔗 Conditional
+
+**Actual leading scalar two-bulk cut of the D3 photon amplitude has nonzero opposite-helicity emission but continuum phase and source degree start at p16 (both zero circle KK modes p14), not p8; charge-one cut is an interference.**
+
+- **Why:** DBI canonical scalar source and photon-pole cancellation, exact phase volume and nonzero physical angular/mass integral; calibrated source power check.
+- **How it was checked:** ♻️ Rerunnable (see check legend above)
+- **Weak point:** Leading massless channel only; cannot conclude finite hard heavy-state moment or rule out all other cuts and contact terms.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d364/CUTS.md)
+
+<a id="r949"></a>
+### R949 · ✅ Proved
+
+**For a neutral Einstein-frame charge-one coefficient e^{2πiτ} y^-r the covariant double-top scalar derivative B1B0 multiplies it by r(r−1)/4, removing r=0 and 1 and retaining r=1/2 with −1/16. Log polynomial P(log y) transforms by [P″+(1−2r)P′+r(r−1)P]/4.**
+
+- **Why:** Independent modular weight and geodesic normal-coordinate derivations; symbolic chirality and logarithm checks.
+- **How it was checked:** ✍️ Worked out again (see check legend above)
+- **Weak point:** Only a conditional physical soft detector after matching canonical sources and finite soft thresholds; not a Ward identity requiring the unknown term to vanish.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d364/SOFT-HESSIAN.md)
+
+<a id="r950"></a>
+### R950 · ✅ Proved
+
+**A real-analytic radial primitive modular orbit can preserve every fixed leading charged Fourier coefficient and all algebraic perturbative data, add no neutral action below 4π, and arbitrarily shift the charge-one half-power, using a recursive Laplace seed and superflat compensation.**
+
+- **Why:** Constructive recurrence and absolute convergence, contour asymptotic and independent real Gaussian–Laplace saddle/tail proof; exact and numerical checks.
+- **How it was checked:** ✍️ Worked out again (see check legend above)
+- **Weak point:** Mathematical radial orbit deformation, not actual brane spectrum or physical S-matrix positivity; full neutral and higher subleading transseries not fixed.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d364/ALL-CHARGE.md)
+
+<a id="r951"></a>
+### R951 · 🔗 Conditional
+
+**Actual integrated Dirichlet displacement zero modes at opposite transverse transfer obey the constant shift Ward identity. A fixed-gap on-shell homotopy projection yields a simultaneous homogeneous regular contact split, but finite exchange companions remain unconstrained; a mixed open pole approaches soft energy as R^-3 for fixed n,w.**
+
+- **Why:** Exact contour current and position derivative, analytic long projector, moving pole kinematics and independent cutoff/weighted-trace counterexamples.
+- **How it was checked:** ✍️ Worked out again (see check legend above)
+- **Weak point:** Not a canonical BV/quantum hard subtraction or uniform infinite tower proof; finite exchange reassignments, unphysical states and sewing weights not controlled.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d364/FLUX-SOFT.md)
