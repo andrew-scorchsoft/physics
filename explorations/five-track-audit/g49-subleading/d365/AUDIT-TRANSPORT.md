@@ -1,0 +1,17 @@
+# D365 cold audit: NSNS disk finite cap and RR potential
+
+**Conditional pass, no physical pair amplitude.** Checked the actual vertices in Garousi–Myers [hep-th/9603194](https://arxiv.org/pdf/hep-th/9603194) equations (2)–(8) and polarization (4). The same screen E annihilates both null momenta for complex p1·p2≠0. Every ψ contraction involving p2 is then zero (either p2² or contraction into the screen). Cross ∂X attachments to either exponential are likewise zero. With D=−I, the parent amplitude has the stated two image contractions and superghost separation; combined traces are 8. Conventions and the overall factor are immaterial to the comparison of cap prescriptions and were not absolutely normalized.
+
+An independent check on the general amplitude numerator: in that source's (12),(13), for E1=E2=E and D=−I, q_parallel²=0, all momentum-screen contractions vanish; a1=0 and the only remaining a2 contribution is the double trace, 4t with their t=−2 p1·p2 at α′=2. This gives a generic open-channel pole proportional to t, consistent with the cap integral's logarithmic residue proportional to A and zero at A=0. Their later p=−1 special-case examples (61)–(62) do not themselves settle this pure DD contact.
+
+Let r be the gauge-fixed disk modulus (called y in TRANSPORT), ω=((1−r)/(1+r))². Since
+    r=(1−√ω)/(1+√ω),
+    1/r²−1=4√ω/(1−√ω)²,
+    |dr/dω|=1/[√ω(1+√ω)²],
+the integrand ½(r^-2−1)|dr/dω| equals 2/(1−ω)² exactly. At zero momentum, the primitive at r=ε gives 1/(2ε)−1+ε/2. The same endpoint expressed in ω has δ=4ε/(1+ε)²; its primitive is 2/δ−2. The naive power subtractions differ by 1+ε/2 and their respective constants differ by one. This is scheme dependence of an incomplete subtraction, **not** a physical ambiguity after a correct common SFT prescription. At nonzero A the meromorphic test 2 Γ(A+1) Γ(B−1)/Γ(A+B) expands as −2A/B + 2A[ψ(A)+γ−1]+O(B); the finite part goes to −2. This is an auxiliary regulator since the D-instanton parallel invariant is identically zero; cannot identify it as varying actual external momentum.
+
+Checked Alexandrov–Sen–Stefański [2110.06949](https://arxiv.org/pdf/2110.06949) (E.9),(E.21),(E.23): for pure C0, the potential-state representative can take A=0, E=C0 I, D=−C0 I (their two spinor index placements), whereas the symmetric field-strength representative is F=−C0 slash p. The latter loses the constant potential at p=0. Recovering the amplitude of a fixed nonzero C0 family from the field-strength representative requires an unbounded inverse near p=0. This does not refute equivalence of physical representatives at nonzero p, and no RR-RR or mixed pair disk was evaluated. The zero-momentum potential has additional ghost components; it is not an ordinary matter vertex in the symmetric picture.
+
+Checked MSV [1907.10632](https://arxiv.org/pdf/1907.10632) (1.13), its remarks following (1.22), and §5: the complementary closed field enters quadratic/cross kinetic terms and linear disk tadpole, no nonlinear interactions; quantum BV has the same variable dependence. This supports the background phase argument for shifting a BRST-closed kernel state at fixed charge, not a proof that a regulated finite-momentum axion limit transports that state plus all boundary compensation.
+
+The screen cap and RR rank loss thus provide explicit diagnostics for matching, not a nonzero physical c_half and not proof that a completed double-soft identity fails. Full exceptional open zero-mode, ghost, vertical integration, mixed RR/NSNS and finite sewing completion still required.

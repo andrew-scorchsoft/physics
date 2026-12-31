@@ -5341,3 +5341,20 @@ notes = "explorations/five-track-audit/g49-subleading/d364/README.md"
 
 outcome = "Exact pure and mixed fundamental winding-pair disk benchmarks, matched polar Gamma kernel, fixed-long homogeneous graded p8 selection using a single-leg homotopy, signed cut grading, double-top soft detector and a radial all-charge ambiguity. Finite physical exchange/measure weights and ordered uniform IIB limit remain open."
 verdict = "partial"
+
+[[direction]]
+id = "D365"
+title = "Can the physical opposite-chirality double-soft bulk source directly read the D3 instanton square-root correction?"
+status = "done"
+question = "Can a completed four-photon plus two top axiodilaton source amplitude, in one canonical Einstein-frame hard subtraction, determine the D364 covariant Hessian of the physical charge-one D4F4 coefficient through relative square-root order, including logs?"
+why = "R949 removes the leading and ordinary constant powers exactly. It offers a direct IIB source target independent of D363 omitted M5 spectrum/UV matching and D356's previously parked single-source and two-graviton comparison."
+first = "Derive actual anti-instanton-chirality top scalar disk sources, soft Ward and physical finite contacts, instanton measure/log derivative grading, anti-MRV amplitude constraints and independent protected calibrations. Attack the required marked mixed six-point observable and identify the first missing physical input; do not duplicate D363."
+kill = "A matched nonzero or zero double-top half coefficient, or explicit physical obstruction to inferring it from the chiral source or protected lower rows."
+from = ["R764", "R855", "R856", "R911", "R949", "R951"]
+spark = "Andrew asked whether another native Dot swarm would be useful during the D363 Pro job. D364 produced a covariant double-top detector that offers a sharply different target."
+closest = "SWY 2602.21281v1; LSWY 1503.02077v3 §2,3; D356 TWO-WAVE and RESIDUAL; D364 SOFT-HESSIAN and CUTS."
+searched = "31 December 2026: repo related searches for top scalar, axiodilaton and anti-MRV; prior R764 linear soft D-term obstruction and R949 exact detector. Primary literature and physical contact search planned."
+notes = "explorations/five-track-audit/g49-subleading/d365/README.md"
+
+outcome = "Exact leading double-top mixed/exceptional cumulants, finite scalar and Maxwell soft transport, actual displaced stub response and variable chart compensation, incomplete two-dilaton/RR matching diagnostics, and unique anti-MRV local p8 vertex with two scalar Ward recursions. The full physical interacting six-point source and common subtraction remain open."
+verdict = "partial"
