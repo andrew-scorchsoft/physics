@@ -272,8 +272,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D306 · Does the string disk force the exact quartic couplings of k D-instantons on a D3-brane?](#d306) | Done | For k D-instantons on one D3-brane, do the string disks themselves fix every leading coupling of the zero modes, including the coefficient of a double-trace term |Tr W|², without assuming the supersymmetric matrix model? |
 | Not yet | [D307 · Does string field theory integrate two D-instantons over the ordinary real cycle, once?](#d307) | Done | For two D-instantons on a D3-brane, does the string field theory contour become the Hermitian matrix integral with weight one, or does it pick up another cycle when the instantons come close together? |
 | Not yet | [D308 · Does the D3-coupled OSFT cycle push forward to the real zero-mode thimble?](#d308) | Idea | Can one derive a controlled real gauge-fixed normal form and a uniform scaling-limit tail bound for the actual D(-1)/D3 string-field integral, excluding additional leading cycles? |
-| Not yet | [D309 · Can the full first half-order D3 one-instanton correction be reduced to the protected metric class?](#d309) | Idea | Do all physical O(√g_s) source, vacuum and measure terms cancel with matched OSFT/BV subtractions, or does a nonzero complete local eight-derivative coefficient survive? |
+| Not yet | [D309 · Can the full first half-order D3 one-instanton correction be reduced to the protected metric class?](#d309) | Done | Do all physical O(√g_s) source, vacuum and measure terms cancel with matched OSFT/BV subtractions, or does a nonzero complete local eight-derivative coefficient survive? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
+| Not yet | [D310 · Can the physical first subleading D3 instanton source satisfy the exact Gaussian Ward identity?](#d310) | Idea | Can physical OSFT matching fix the reduced partition normalization and exact source Ward identity or all remaining invariant combinations in the half-order amplitude? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
 | Not yet | [D34 · Keep the gravity law fixed as precision improves](#d34) | Done | Can one fixed analytic action realise the noisy shear lower bounds at arbitrarily many error scales with the same measured mass, charge and chemical potential? |
@@ -4086,17 +4087,18 @@ Can one derive a controlled real gauge-fixed normal form and a uniform scaling-l
 <a id="d309"></a>
 ### D309 · Can the full first half-order D3 one-instanton correction be reduced to the protected metric class?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Do all physical O(√g_s) source, vacuum and measure terms cancel with matched OSFT/BV subtractions, or does a nonzero complete local eight-derivative coefficient survive?
 
 - **Why it matters:** Tests an independent prediction of Green–Gutperle, unlike the leading all-k calculation; the specified metric class cancels but the full physical interaction may lie outside it.
 - **First step:** Audit D295, then match the surviving one-/two-photon, vacuum sextic/four-Ramond, annulus and source/measure terms in one consistent scheme.
 - **What would kill it:** A complete nonzero coefficient falsifies the conjecture, or prove all terms cancel under the actual action and source measure. An isolated term or generic symmetry does not decide it.
+- **How it ended:** Reduced six-coefficient Gaussian matching to three invariants; compact BPS saddle condition would fix one; two Ramond disk diagnostics isolate pure pole and stub-scale logarithms. Actual physical other invariants, source/BV matching and volume limit unresolved.
 - **Grows from:** [R755](RESULTS.md#r755), [R756](RESULTS.md#r756), [R757](RESULTS.md#r757)
 - **What we saw:** D295 derived a conditional Gibbons–Hawking weight cancellation but explicit allowed formal terms remain.
 - **Closest published work:** SWY 2602.21281; Green and Gutperle hep-th/0002011; Sen 2002.04043; Agmon et al 2205.00609; Vošmera 1910.00538. Searched: 31 December 2026: D295 primary-source review; no direct D3 subleading calculation located.
-- **Working notes:** [explorations/five-track-audit/g49-subleading/README.md](explorations/five-track-audit/g49-subleading/README.md)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d309/README.md](explorations/five-track-audit/g49-subleading/d309/README.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?
@@ -4112,6 +4114,21 @@ If spacetime is one fixed random web of points, does a wave held in a well get n
 - **What we saw:** A referee's simulation for G13. In a well that binds, the mean square rose from 0.095 to about 13 while the bound state's average alone would have kept it near 0.07. The growth rate fell roughly in proportion to one over the density. A later check of 6,000 webs (explorations/named-problems/final-checks/numerics/well_quantiles.out) found that rare webs drive this: by t = 228 the median had only gone from 0.087 to 0.124, and 1% of the webs supplied 64% of the mean.
 - **Closest published work:** Theorem 9 in G13 covers only wells too weak to bind. Pierrat, Rocha and Carminati (arXiv 2410.18576) treat growth in media that vary at random in time, not on a causal set. Searched: 27 December 2026, a light search. arXiv, Zenodo and the web for bound states, wells and outside potentials on causal sets. Nothing found. The literature on random scatterers hasn't been searched.
 - **Working notes:** [explorations/named-problems](explorations/named-problems)
+
+<a id="d310"></a>
+### D310 · Can the physical first subleading D3 instanton source satisfy the exact Gaussian Ward identity?
+
+**Not scored yet · Idea**
+
+Can physical OSFT matching fix the reduced partition normalization and exact source Ward identity or all remaining invariant combinations in the half-order amplitude?
+
+- **Why it matters:** D309 constrains a bosonic invariant under a compact BPS matching hypothesis but neither the reduced normalization nor source moment is protected by lower on-shell physical amplitudes.
+- **First step:** Independently reconstruct the matched off-shell charge, measure and constant-source limit; alternatively compute p0+2p1+4p2 in the same regulator including all other allowed sectors.
+- **What would kill it:** A complete verified coefficient, zero or nonzero, or a demonstrable obstruction to the proposed exact Ward identity in the physical scheme.
+- **Grows from:** [R758](RESULTS.md#r758), [R759](RESULTS.md#r759), [R760](RESULTS.md#r760)
+- **What we saw:** D309 source quotient and conditional BPS reduction leave two invariant components even if the BPS bridge holds.
+- **Closest published work:** Green–Gutperle hep-th/0002011 §§3–5; Hollowood–Khoze hep-th/0011247 §4; SWY 2602.21281; Maccaferri–Vošmera 2103.04921. Searched: 31 December 2026: D309 primary-source follow-up; no complete physical matching found.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d309/README.md](explorations/five-track-audit/g49-subleading/d309/README.md)
 
 <a id="d32"></a>
 ### D32 · How accurately can noisy shear spectra reveal a horizon?

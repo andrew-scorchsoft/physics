@@ -776,6 +776,9 @@ None of this says whether a result matters, or whether specialists already know 
 | [R755](#r755) | For every r>0 the real smooth modular invariant deformation H_r=y^12(Δ overline(E4³)+c.c.)/E_(12+r) preserves every fixed-charge leading instanton coefficient and all algebraic or logarithmic perturbative terms but changes the relative g_s^r one-instanton coefficient. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/SYMMETRY.md) |
 | [R756](#r756) | In the standard gauged two-derivative single-hypermultiplet model with complete tri-holomorphic U(1) moment map, fixed Haar fibre, specified mathematical measure and purely linear moment-map photon sources, hyperkähler metric deformations cancel from the four-source integral pointwise to all orders. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/DIRECT.md) |
 | [R757](#r757) | The formal corrected single-instanton zero-mode expansion first allows relative sqrt(g_s) corrections. The isolated polynomial half-order coefficient is radially integrable under the stated grading; simple Grassmann saturation and metric cancellation do not eliminate every allowed interaction class. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/POWER-COUNT.md) |
+| [R758](#r758) | For the specified reduced Gaussian polynomial half-order class of six scalar coefficients, all even source moments depend on three invariant linear combinations; three explicit integration-by-parts directions span the kernel. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d309/README.md) |
+| [R759](#r759) | An analytic local single-hyper cubic constant-background potential matching the even exact compact D(-1)/D3 BPS binding energy is removable through that order by two source-dependent coordinate directions. The four-source quantum response still has two independent invariant components. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d309/README.md) |
+| [R760](#r760) | In the stated projected mixed four-Ramond and WML photon components, minimal worldsheet cross-ratio integrands reduce to massless endpoint poles. Pure K/y with retained SWY plumbing subtraction leaves 2K log(alpha), not a zero Wilsonian vertex. | 🔗 Conditional | ⚪ No separate check | [notes](explorations/five-track-audit/g49-subleading/d309/RAMOND.md) |
 
 ## Details
 
@@ -8469,3 +8472,36 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Formal grading and toy coefficients do not establish a physical correction. Need all matched vertices, auxiliary/ghost terms, nonlinear source Ward identities, subtraction and tail control. The first physical coefficient is unresolved.
 - **Used in:** [D309](DIRECTIONS.md#d309)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/POWER-COUNT.md)
+
+<a id="r758"></a>
+### R758 · ✅ Proved
+
+**For the specified reduced Gaussian polynomial half-order class of six scalar coefficients, all even source moments depend on three invariant linear combinations; three explicit integration-by-parts directions span the kernel.**
+
+- **Why:** Exact angular integration and Gaussian Gamma recursion, rank-three moment polynomial, inner and outer boundary estimates. Independent symbolic and angular integrals through n=4 and independent referee.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Physical string action membership, coefficients and all threshold terms are not matched; unnormalised moments, not physical lower-point amplitudes.
+- **Used in:** [D310](DIRECTIONS.md#d310)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d309/README.md)
+
+<a id="r759"></a>
+### R759 · 🔗 Conditional
+
+**An analytic local single-hyper cubic constant-background potential matching the even exact compact D(-1)/D3 BPS binding energy is removable through that order by two source-dependent coordinate directions. The four-source quantum response still has two independent invariant components.**
+
+- **Why:** Evaluate perturbation on the leading stationary point; expand the published exact BPS defect, prove the coordinate converse and match the Gaussian quotient. Independent referee verifies compact-volume caveat.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** No established compact-to-noncompact and physical source matching, no complete measure or nonlinear Ward calculation. Not proof the physical coefficient vanishes.
+- **Used in:** [D310](DIRECTIONS.md#d310)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d309/README.md)
+
+<a id="r760"></a>
+### R760 · 🔗 Conditional
+
+**In the stated projected mixed four-Ramond and WML photon components, minimal worldsheet cross-ratio integrands reduce to massless endpoint poles. Pure K/y with retained SWY plumbing subtraction leaves 2K log(alpha), not a zero Wilsonian vertex.**
+
+- **Why:** Bosonised spin and superghost weights, spin-current Ward identity, CP ordering and direct plumbing integral; Gaussian contractions identify nonzero mixed Ramond response.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** Partial projections and linear source limit, relative phase/normalisation and full consistent BV sewing and measure still require independent audit. Physical coefficient not calculated.
+- **Used in:** [D310](DIRECTIONS.md#d310)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d309/RAMOND.md)

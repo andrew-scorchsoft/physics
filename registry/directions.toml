@@ -4892,7 +4892,7 @@ notes = "explorations/five-track-audit/g49-physical-action/d307/PHYSICAL-ROUTE.m
 [[direction]]
 id = "D309"
 title = "Can the full first half-order D3 one-instanton correction be reduced to the protected metric class?"
-status = "idea"
+status = "done"
 question = "Do all physical O(√g_s) source, vacuum and measure terms cancel with matched OSFT/BV subtractions, or does a nonzero complete local eight-derivative coefficient survive?"
 why = "Tests an independent prediction of Green–Gutperle, unlike the leading all-k calculation; the specified metric class cancels but the full physical interaction may lie outside it."
 first = "Audit D295, then match the surviving one-/two-photon, vacuum sextic/four-Ramond, annulus and source/measure terms in one consistent scheme."
@@ -4901,4 +4901,20 @@ from = ["R755", "R756", "R757"]
 spark = "D295 derived a conditional Gibbons–Hawking weight cancellation but explicit allowed formal terms remain."
 closest = "SWY 2602.21281; Green and Gutperle hep-th/0002011; Sen 2002.04043; Agmon et al 2205.00609; Vošmera 1910.00538."
 searched = "31 December 2026: D295 primary-source review; no direct D3 subleading calculation located."
-notes = "explorations/five-track-audit/g49-subleading/README.md"
+notes = "explorations/five-track-audit/g49-subleading/d309/README.md"
+outcome = "Reduced six-coefficient Gaussian matching to three invariants; compact BPS saddle condition would fix one; two Ramond disk diagnostics isolate pure pole and stub-scale logarithms. Actual physical other invariants, source/BV matching and volume limit unresolved."
+verdict = "PARTIAL. Invariant quotient and conditional reductions, not a full physical amplitude."
+
+[[direction]]
+id = "D310"
+title = "Can the physical first subleading D3 instanton source satisfy the exact Gaussian Ward identity?"
+status = "idea"
+question = "Can physical OSFT matching fix the reduced partition normalization and exact source Ward identity or all remaining invariant combinations in the half-order amplitude?"
+why = "D309 constrains a bosonic invariant under a compact BPS matching hypothesis but neither the reduced normalization nor source moment is protected by lower on-shell physical amplitudes."
+first = "Independently reconstruct the matched off-shell charge, measure and constant-source limit; alternatively compute p0+2p1+4p2 in the same regulator including all other allowed sectors."
+kill = "A complete verified coefficient, zero or nonzero, or a demonstrable obstruction to the proposed exact Ward identity in the physical scheme."
+from = ["R758", "R759", "R760"]
+spark = "D309 source quotient and conditional BPS reduction leave two invariant components even if the BPS bridge holds."
+closest = "Green–Gutperle hep-th/0002011 §§3–5; Hollowood–Khoze hep-th/0011247 §4; SWY 2602.21281; Maccaferri–Vošmera 2103.04921."
+searched = "31 December 2026: D309 primary-source follow-up; no complete physical matching found."
+notes = "explorations/five-track-audit/g49-subleading/d309/README.md"
