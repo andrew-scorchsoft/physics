@@ -724,6 +724,8 @@ Red outline: failed. Dashed outline: superseded.
 | [R1095](RESULTS.md#r1095) With ordinary local D3/IIB matching in one smooth dynamical background, the physical nonzero Fourier modes of the degree-eight four-photon coefficient are harmonic. This gives zero for both enhanced current rows, the mixed identification defect and the relative charge-one square-root correction. | None | [D383](DIRECTIONS.md#d383), [D385](DIRECTIONS.md#d385) |
 | [R1097](RESULTS.md#r1097) In the leading retained SWY interaction a short NS strip induces a two-photon contact and a short Ramond strip a lifted-fermion bilinear. The normalised short second differences 2 and 4 cancel their long partners. One unmatched radial boundary gives −2/e. | None | [D383](DIRECTIONS.md#d383), [D385](DIRECTIONS.md#d385) |
 | [R1098](RESULTS.md#r1098) With just the specified p¹⁰ poles, the displacement and tilt tests have rank five on three contact and three rational columns. The mixed residue fixes both chiral residues and the ordered scalar response. In the stated physical conventions this would give Δf=96π³g. | None | [D384](DIRECTIONS.md#d384) |
+| [R1124](RESULTS.md#r1124) The bosonic open-closed Euler insertion weight excludes unstable underlying cells, and the NSR sign-repair primitive's one-b descent has a nonzero local PCO OPE. The stated missing Euler-weight term would shift the enhanced background defect by 4π δe β. | None | [D386](DIRECTIONS.md#d386) |
+| [R1125](RESULTS.md#r1125) A specific stable mixed three-open D(−1)/D3 disk with two boundary-changing waves and neutral DD displacement has a nonzero local marked PCO-transport residue although its hard matter-ghost amplitude is PCO-independent. | None | [D386](DIRECTIONS.md#d386) |
 
 ## The thread running through it
 

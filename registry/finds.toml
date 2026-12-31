@@ -6239,3 +6239,55 @@ why = "Restricted ghost-dilaton source or topology diagnostic. No priority or co
 [[skip]]
 result = "R1125"
 why = "Restricted ghost-dilaton source or topology diagnostic. No priority or complete physical claim."
+
+[[skip]]
+result = "R1126"
+why = "Actual restricted string-source or exact component check; not a complete physical E or priority conclusion."
+
+[[skip]]
+result = "R1127"
+why = "Actual restricted string-source or exact component check; not a complete physical E or priority conclusion."
+
+[[skip]]
+result = "R1128"
+why = "Actual restricted string-source or exact component check; not a complete physical E or priority conclusion."
+
+[[skip]]
+result = "R1129"
+why = "Actual restricted string-source or exact component check; not a complete physical E or priority conclusion."
+
+[[skip]]
+result = "R1130"
+why = "Actual restricted string-source or exact component check; not a complete physical E or priority conclusion."
+
+[[skip]]
+result = "R1131"
+why = "Actual restricted string-source or exact component check; not a complete physical E or priority conclusion."
+
+[[skip]]
+result = "R1132"
+why = "Actual restricted string-source or exact component check; not a complete physical E or priority conclusion."
+
+[[skip]]
+result = "R1133"
+why = "Actual restricted string-source or exact component check; not a complete physical E or priority conclusion."
+
+[[skip]]
+result = "R1134"
+why = "Actual restricted string-source or exact component check; not a complete physical E or priority conclusion."
+
+[[skip]]
+result = "R1135"
+why = "Actual restricted string-source or exact component check; not a complete physical E or priority conclusion."
+
+[[skip]]
+result = "R1136"
+why = "Actual restricted string-source or exact component check; not a complete physical E or priority conclusion."
+
+[[skip]]
+result = "R1137"
+why = "Actual restricted physical compact source selection, not complete E."
+
+[[skip]]
+result = "R1138"
+why = "Restricted actual compact representative transport, not complete physical E."

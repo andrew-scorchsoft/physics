@@ -29,7 +29,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0401-0600](RESULTS-0401-0600.md) (198 records)
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
-- [R1001-1200](RESULTS-1001-1200.md) (103 records)
+- [R1001-1200](RESULTS-1001-1200.md) (116 records)
 
 ## Index
 
@@ -1077,6 +1077,19 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1123"></a> [R1123](RESULTS-1001-1200.md#r1123) | The December 2026 bosonic open-closed dilaton Euler theorem and NSNS super ghost-dilaton primitive sharpen the known regular topology and local… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d383/PRIOR-DILATON-2026.md) |
 | <a id="r1124"></a> [R1124](RESULTS-1001-1200.md#r1124) | The bosonic open-closed Euler insertion weight excludes unstable underlying cells, and the NSR sign-repair primitive's one-b descent has a nonzero… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d383/BV-DILATON-SEWING.md) |
 | <a id="r1125"></a> [R1125](RESULTS-1001-1200.md#r1125) | A specific stable mixed three-open D(−1)/D3 disk with two boundary-changing waves and neutral DD displacement has a nonzero local marked PCO-transport… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d383/DILATON-PCO-SCOUT.md) |
+| <a id="r1126"></a> [R1126](RESULTS-1001-1200.md#r1126) | The specified actual even-spin mixed two-BCC matter PCO sum has S(0)=S′(0)=0 and S″(0)=2θ₁(x)²θ₁′(0)²; its marked ∂φ current has a required harmonic… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d385/ANNULUS-GHOST.md) |
+| <a id="r1127"></a> [R1127](RESULTS-1001-1200.md#r1127) | The regular stretched normal branch has an extra exact h factor at compact fixed chart, and the actual SWY average of g_B Rh is 3g_B, below the… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d385/ANNULUS-GHOST.md) |
+| <a id="r1128"></a> [R1128](RESULTS-1001-1200.md#r1128) | The actual ordinary even-spin W vertical fiber primitive with two-BCC ghost branch is an elliptic Szegő ratio product from conditioned commuting βγ;… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d385/VERTICAL-DILATON.md) |
+| <a id="r1129"></a> [R1129](RESULTS-1001-1200.md#r1129) | The selected compact co-moving ghost W horizontal X₀=c∂ξ and its own vertical −da∂ξ contribution cancel exactly on a=v+d at fixed relative offset; the… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d385/VERTICAL-DILATON.md) |
+| <a id="r1130"></a> [R1130](RESULTS-1001-1200.md#r1130) | The specified actual separated NSNS two-BCC screen disk is I(Q,h)=4πZ_h(Q−2h)H(Q). The regular normalized h term matches fixed-Planck-scale mass… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d385/DISK-EXCEPTIONAL.md) |
+| <a id="r1131"></a> [R1131](RESULTS-1001-1200.md#r1131) | The selected off-shell two-BCC vertical W-defect combination has double zeros at the remaining PCO fused with either closed vertex, so its local finite… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d385/DISK-EXCEPTIONAL.md) |
+| <a id="r1132"></a> [R1132](RESULTS-1001-1200.md#r1132) | Already-raised ghost D0 direct top form and primitive vanish in the linear mixed one-modulus disk chart with two hard open vertices. | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d385/DISK-EXCEPTIONAL.md) |
+| <a id="r1133"></a> [R1133](RESULTS-1001-1200.md#r1133) | The actual distinct exceptional closed spectator disk has finite local horizontal representative discrepancy, normalized −2/5 versus +2/5, canceled by… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d385/CLOSED-DILATON.md) |
+| <a id="r1134"></a> [R1134](RESULTS-1001-1200.md#r1134) | The NSNS boundary-state ghost overlap is +2 relative to the matter trace in the stated ket convention, giving D3 zero total and D-instanton −8 raw. The… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d385/CLOSED-DILATON.md) |
+| <a id="r1135"></a> [R1135](RESULTS-1001-1200.md#r1135) | Choosing common local radii r₁r₂≤e^−L (2sinπx)² bounds the actual normal BCC factor uniformly in separation and marked collision, with controlled… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d385/ANNULUS-UNIFORM.md) |
+| <a id="r1136"></a> [R1136](RESULTS-1001-1200.md#r1136) | The normalized actual mixed cubic −χ/√2 equals the SWY mass derivative; its restricted separating neutral-translation residue vanishes against the… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d385/CHANNEL-TEST.md) |
+| <a id="r1137"></a> [R1137](RESULTS-1001-1200.md#r1137) | The actual ordinary compact attached NSNS (0,0) physical soft bosonic term multiplies the vanishing tangent spin sum; the regular normal term has an… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d385/ANNULUS-GHOST.md) |
+| <a id="r1138"></a> [R1138](RESULTS-1001-1200.md#r1138) | The selected ordinary compact W three-form vanishes in every basis wedge in the specified fixed linear co-moving attached chart; local QW four-form… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d385/VERTICAL-DILATON.md) |
 
 ## Details
 

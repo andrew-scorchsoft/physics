@@ -4797,6 +4797,19 @@ Every result that still stands is either above or here.
 | [R1123](RESULTS.md#r1123) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
 | [R1124](RESULTS.md#r1124) | Restricted ghost-dilaton source or topology diagnostic. No priority or complete physical claim. |
 | [R1125](RESULTS.md#r1125) | Restricted ghost-dilaton source or topology diagnostic. No priority or complete physical claim. |
+| [R1126](RESULTS.md#r1126) | Actual restricted string-source or exact component check; not a complete physical E or priority conclusion. |
+| [R1127](RESULTS.md#r1127) | Actual restricted string-source or exact component check; not a complete physical E or priority conclusion. |
+| [R1128](RESULTS.md#r1128) | Actual restricted string-source or exact component check; not a complete physical E or priority conclusion. |
+| [R1129](RESULTS.md#r1129) | Actual restricted string-source or exact component check; not a complete physical E or priority conclusion. |
+| [R1130](RESULTS.md#r1130) | Actual restricted string-source or exact component check; not a complete physical E or priority conclusion. |
+| [R1131](RESULTS.md#r1131) | Actual restricted string-source or exact component check; not a complete physical E or priority conclusion. |
+| [R1132](RESULTS.md#r1132) | Actual restricted string-source or exact component check; not a complete physical E or priority conclusion. |
+| [R1133](RESULTS.md#r1133) | Actual restricted string-source or exact component check; not a complete physical E or priority conclusion. |
+| [R1134](RESULTS.md#r1134) | Actual restricted string-source or exact component check; not a complete physical E or priority conclusion. |
+| [R1135](RESULTS.md#r1135) | Actual restricted string-source or exact component check; not a complete physical E or priority conclusion. |
+| [R1136](RESULTS.md#r1136) | Actual restricted string-source or exact component check; not a complete physical E or priority conclusion. |
+| [R1137](RESULTS.md#r1137) | Actual restricted physical compact source selection, not complete E. |
+| [R1138](RESULTS.md#r1138) | Restricted actual compact representative transport, not complete physical E. |
 | [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |

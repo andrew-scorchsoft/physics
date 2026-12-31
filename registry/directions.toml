@@ -5642,7 +5642,7 @@ notes = "explorations/five-track-audit/g49-subleading/d379/TILT.md"
 [[direction]]
 id = "D385"
 title = "Can the actual open-closed superstring ghost-dilaton sewing establish the projected D3 background identity?"
-status = "active"
+status = "done"
 question = "Does the NSNS ghost-dilaton horizontal, PCO and vertical completion on the D(−1)/D3 marked BCC disk/annulus, together with the RR potential and retained translation conversion, supply the ordered physical source identity E=0 or a genuine nonzero term?"
 why = "D379 reduced the full physical half-order to E. D383 excludes a universal hard fugacity and the regular marked escaping regions, leaving actual ghost-dilaton/source sewing. Recent Dec 23 papers make the missing completion specific."
 first = "Read Fırat 2612.39791 eq21 and Mamade 2612.39804 §4, check scope. Compute actual BCC disk/annulus ghost-dilaton PCO collision and common vertical companions at the target grade, including potential conversion and complete regulated source."
@@ -5652,3 +5652,21 @@ spark = "D383 identified recent explicit ghost-dilaton horizontal primitive and 
 closest = "D379 COMPARISON and SEWING; D383 BV-BACKGROUND, DILATON-BACKGROUND, RR-ORDERED, MARKED-UNIFORM; Fırat and Mamade Dec 23 2026."
 searched = "31 December 2026: recent arXiv dilaton theorem, D383 source readback and repo related searches. No complete mixed superstring projected proof found."
 notes = "explorations/five-track-audit/g49-subleading/d383/README.md"
+
+outcome = "Actual compact free-PCO matter and harmonic superghost current, finite even-spin W vertical primitive and selected co-moving ghost cancellation; separated physical scalar disk classical source match and fused vertical defect cancellation; exceptional spectator ghost mismatch and exact local collar, uniform normal factor and paired scalar source tests. Complete physical QW/source integration and E remain open."
+verdict = "partial"
+
+
+[[direction]]
+id = "D386"
+title = "Can the complete marked ghost-dilaton four-form be integrated into the physical Euler source on the mixed annulus?"
+status = "idea"
+question = "Do the actual QW four-form, compact co-moving primitive, unstable mixed and spectator disk collars, exceptional quotient and matched RR/metric source give the required background derivative at the relative half-order?"
+why = "D385 computes a finite actual W primitive and compact attached cancellation in specified slices, but the complete representative change and physical Euler/source identity remain open. This is the direct remaining local string calculation for E."
+first = "Use D385 VERTICAL-DILATON, ANNULUS-GHOST, DISK-EXCEPTIONAL, CLOSED-DILATON, ANNULUS-UNIFORM and CHANNEL-TEST; derive all marked QW four-form and common cutoff/PCO face terms and compare with the exact constant background Euler variation and source marks at fixed M."
+kill = "A genuinely matched remaining physical source term or full projected equality; restricted ghost primitive or bare compact nonzero alone cannot decide."
+from = ["R1124","R1125"]
+spark = "D385 explicit even-spin primitive and compact co-moving ghost compensation, plus actual exception-disk collar, motivate integrated source test."
+closest = "D383 BV-DILATON-SEWING and DILATON-PCO-SCOUT; D385 VERTICAL-DILATON and DISK-EXCEPTIONAL; 2612.39791 and 2612.39804."
+searched = "31 December 2026; D385 independent annulus and disk source literature and repo comparisons."
+notes = "explorations/five-track-audit/g49-subleading/d385/README.md"
