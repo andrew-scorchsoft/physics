@@ -624,6 +624,8 @@ Red outline: failed. Dashed outline: superseded.
 | [R871](RESULTS.md#r871) In the stated displaced RNS picture section, rigid NS and R ghost attenuation is an analytic trivial BV equation-of-motion term with ΔF=0. The mixed ghost/λ local-coordinate collar has exact magnitude 2 logα in SWY plumbing, both mixed orientations have zero off-diagonal charged trace, and the regular charged congruence has a unit-measure canonical lift. | None | [D347](DIRECTIONS.md#d347) |
 | [R872](RESULTS.md#r872) Fixed total Page charge fixes the transported constant axion derivative. The D3 WZ parabolic shift reduces exactly to the total-derivative F∧F term, and the constant axion and dilaton mixed NS ground-state Hessian derivatives have no coincident additive mass. The normalized covariant charged soft derivative contains no relative half-order even for an arbitrary hard half-order. | None | [D347](DIRECTIONS.md#d347) |
 | [R873](RESULTS.md#r873) The actual coincident SWY auxiliary state A=c∂c e^(-2φ)∂ξ has BRST image −cη/2. The derivative of its NSNS vertex under arbitrary regular PCO contour-germ changes at fixed base equals the vertical primitive on this partner. In the matched local tree prescription the complementary contact cancels the otherwise half-order b/(2a²) jet term. | None | [D347](DIRECTIONS.md#d347) |
+| [R874](RESULTS.md#r874) The formal small-flux disk Ward map has an eight-dimensional kernel. Its subtracted two-form response has no quadratic term. | None | [D348](DIRECTIONS.md#d348) |
+| [R875](RESULTS.md#r875) On the common geometric triplet cycle the integrated eight-fermion top is π⁵δ³(ξ)/8. Pointwise integration misses the leading answer. | None | [D348](DIRECTIONS.md#d348) |
 
 ## The thread running through it
 

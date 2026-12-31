@@ -287,7 +287,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D34 · Keep the gravity law fixed as precision improves](#d34) | Done | Can one fixed analytic action realise the noisy shear lower bounds at arbitrarily many error scales with the same measured mass, charge and chemical potential? |
 | Not yet | [D345 · Can one compute the fully saturated three-slope test in a common physical D3 source frame?](#d345) | Done | For the actual cyclic projected single-instanton prescription, what is the weighted relative h coefficient 5S₀−7S₁+3S₂ after integrating all eight lifted modes, and does the common joined-source finite part preserve it? |
 | Not yet | [D346 · Can the geometric saturated cylinder be transferred to the covariant quantum source without a half-order contact?](#d346) | Done | Does the exact geometric D(-1)/D3 source oscillator cancellation extend to the common physical cyclic off-shell BV chart, including all-source and neutral measure maps, exceptional states, covariant independent momentum sewings and joined finite contacts? |
-| Not yet | [D347 · Can the physical fixed-charge soft Ward remainder and cubic stationary value be matched through half-order?](#d347) | Idea | In the same SWY projected local D3 amplitude, do the complete finite-momentum soft axion-dilaton vertex and background modulus derivative agree through relative sqrt(g), and does the fixed-flux physical stationary E−Z norm exclude cubic excess? |
+| Not yet | [D347 · Can the physical fixed-charge soft Ward remainder and cubic stationary value be matched through half-order?](#d347) | Done | In the same SWY projected local D3 amplitude, do the complete finite-momentum soft axion-dilaton vertex and background modulus derivative agree through relative sqrt(g), and does the fixed-flux physical stationary E−Z norm exclude cubic excess? |
+| Not yet | [D348 · Does the physical mixed-threshold integral preserve the protected comparison?](#d348) | Idea | At charge one, what is the weighted sum of the projected measure and finite source mismatch on h of order √a and |W₀| of order 1/√a in the same hard D3 prescription? |
 | Not yet | [D35 · Can scalar stability alone force finitely many areas?](#d35) | Done | In a fixed analytic theory with the boundary conditions of G14, does nonnegativity of the homogeneous scalar form suffice for finite area sets at fixed mass, charge and chemical potential without the pointwise radial inequality? |
 | Not yet | [D36 · Test the charged sequence at nonzero momentum](#d36) | Done | Can a fixed analytic theory still have infinitely many areas at the same three inputs if the states are required to have no growing modes at any spatial momentum? |
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Done | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
@@ -4334,17 +4335,33 @@ Does the exact geometric D(-1)/D3 source oscillator cancellation extend to the c
 <a id="d347"></a>
 ### D347 · Can the physical fixed-charge soft Ward remainder and cubic stationary value be matched through half-order?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 In the same SWY projected local D3 amplitude, do the complete finite-momentum soft axion-dilaton vertex and background modulus derivative agree through relative sqrt(g), and does the fixed-flux physical stationary E−Z norm exclude cubic excess?
 
 - **Why it matters:** D346 removes the common geometric source-frame obstacle, independently confirms Claude R864, closes one restricted auxiliary PCO-jet ambiguity, and rules out a regular background additive mixed mass. The remaining Ward source and hard complement are not fixed by geometric physical poles or a constant derivative alone.
 - **First step:** Compute the actual ordered one-soft current and complementary hard BV/source antifield matrix elements after preserving RR potential and exact retained mixed Gaussian. Verify the physical local eight-bulk Ward calibration and differentiated weighted remainder. In parallel derive the physical projected static conserved charge bracket or full cubic fixed-flux saddle with matched pure-D3 relaxation.
 - **What would kill it:** A matched physical finite-part zero/nonzero together with both protected calibrations and uniform integral control, or a concrete physical boundary/source term changing it. Another toy countermodel, conditional positivity statement, or an assumed background derivative identity is insufficient.
+- **How it ended:** A formal disk rank calculation fixes the subtracted two-form current. An integrated geometric calculation recovers the threshold delta function and a weighted mismatch test. Finite-momentum spectator splits and a joint countertest isolate the missing physical comparison.
 - **Grows from:** [R865](RESULTS.md#r865), [R867](RESULTS.md#r867), [R869](RESULTS.md#r869), [R870](RESULTS.md#r870), [R871](RESULTS.md#r871), [R872](RESULTS.md#r872), [R873](RESULTS.md#r873)
 - **What we saw:** Both the independent geometric cylinder and the BPS plus soft comparison predict zero; the exact BRST auxiliary pair and fixed-charge axion Ward identity localize possible discrepancies to the true common projected source and hard contact.
 - **Closest published work:** SWY 2602.21281v1; LSWY 1503.02077v3; MSV 1907.10632v2; Agmon–Balthazar–Cho–Rodriguez–Yin 2205.00609; Maccaferri–Vošmera 2103.04921v2; Sen 2002.04043v2. Searched: 31 December 2026 D346 geometric, background, soft dilaton/axion, rigid-gauge and stationary BPS primary sources; no complete physical common D3 finite-part Ward and cubic verification located.
-- **Working notes:** [explorations/five-track-audit/g49-subleading/d346/README.md](explorations/five-track-audit/g49-subleading/d346/README.md)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d347/README.md](explorations/five-track-audit/g49-subleading/d347/README.md)
+
+<a id="d348"></a>
+### D348 · Does the physical mixed-threshold integral preserve the protected comparison?
+
+**Not scored yet · Idea**
+
+At charge one, what is the weighted sum of the projected measure and finite source mismatch on h of order √a and |W₀| of order 1/√a in the same hard D3 prescription?
+
+- **Why it matters:** A bounded smooth density family can evade every fixed-separation power and all 21 spectator increments. The physical light push-forward could settle both the geometric transfer and the finite Ward comparison.
+- **First step:** Retain the entire mixed ground complex in the SWY external-state prescription. Derive the first joint differential of the heavy BV push-forward including source antifields, then integrate the scaled mismatch with the complementary hard cell and bound the exterior on the same cycle. Use the two-form mark as a cross-check.
+- **What would kill it:** A complete physical weighted value or o(√g_B) remainder with the two hard calibrations. An isolated disk, another regular model or agreement of separated slopes cannot settle it.
+- **Grows from:** [R874](RESULTS.md#r874), [R875](RESULTS.md#r875)
+- **What we saw:** D347 recovers a leading contact distribution missed by pointwise integration. Its joint referee constructed an undetectable change of the next coefficient which fails a specific smoothness test in physical variables.
+- **Closest published work:** SWY 2602.21281v1 (2.12–27), (3.3–16); MSV 1907.10632v2 §§1,5; Sen 2407.06278v2; LSWY 1503.02077v3 §2.5. Searched: 31 December 2026 D347 source ledger and follow-up on fermionic displacement, mixed-source threshold, disk rank, D3 amplitude and later SWY citations. No complete physical weighted calculation located.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d347/README.md](explorations/five-track-audit/g49-subleading/d347/README.md)
 
 <a id="d35"></a>
 ### D35 · Can scalar stability alone force finitely many areas?

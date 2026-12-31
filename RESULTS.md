@@ -845,6 +845,8 @@ None of this says whether a result matters, or whether specialists already know 
 | [R871](#r871) | In the stated displaced RNS picture section, rigid NS and R ghost attenuation is an analytic trivial BV equation-of-motion term with ΔF=0. The mixed ghost/λ local-coordinate collar has exact magnitude 2 logα in SWY plumbing, both mixed orientations have zero off-diagonal charged trace, and the regular charged congruence has a unit-measure canonical lift. | 🔗 Conditional | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-subleading/d346/MEASURE.md) |
 | [R872](#r872) | Fixed total Page charge fixes the transported constant axion derivative. The D3 WZ parabolic shift reduces exactly to the total-derivative F∧F term, and the constant axion and dilaton mixed NS ground-state Hessian derivatives have no coincident additive mass. The normalized covariant charged soft derivative contains no relative half-order even for an arbitrary hard half-order. | 🔗 Conditional | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-subleading/d346/AXION.md) |
 | [R873](#r873) | The actual coincident SWY auxiliary state A=c∂c e^(-2φ)∂ξ has BRST image −cη/2. The derivative of its NSNS vertex under arbitrary regular PCO contour-germ changes at fixed base equals the vertical primitive on this partner. In the matched local tree prescription the complementary contact cancels the otherwise half-order b/(2a²) jet term. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d346/SOFT-CONTACT.md) |
+| [R874](#r874) | The formal small-flux disk Ward map has an eight-dimensional kernel. Its subtracted two-form response has no quadratic term. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d347/RESPONSE.md) |
+| [R875](#r875) | On the common geometric triplet cycle the integrated eight-fermion top is π⁵δ³(ξ)/8. Pointwise integration misses the leading answer. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d347/README.md) |
 
 ## Details
 
@@ -9287,3 +9289,25 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Fixed-base matched coincident tree cell only, not arbitrary conformal welding, finite-q hard/soft background generator, or full physical quantum transport.
 - **Used in:** [D347](DIRECTIONS.md#d347)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d346/SOFT-CONTACT.md)
+
+<a id="r874"></a>
+### R874 · 🔗 Conditional
+
+**The formal small-flux disk Ward map has an eight-dimensional kernel. Its subtracted two-form response has no quadratic term.**
+
+- **Why:** Two Ramond rank bounds, both closed Ward rows, the separate RR functional and independent Clifford and infrared checks.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The stationary cubic requires matched open and closed insertions. No quantum projection follows.
+- **Used in:** [D348](DIRECTIONS.md#d348)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d347/RESPONSE.md)
+
+<a id="r875"></a>
+### R875 · 🔗 Conditional
+
+**On the common geometric triplet cycle the integrated eight-fermion top is π⁵δ³(ξ)/8. Pointwise integration misses the leading answer.**
+
+- **Why:** Displacement identity, oscillator bounds, Fourier and independent Mellin tests. Shifting only the light source preserves the geometric half-order.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The physical measure, source contact and cycle may differ. The fixed-momentum spectator comparison also needs graded exhaustion.
+- **Used in:** [D348](DIRECTIONS.md#d348)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d347/README.md)
