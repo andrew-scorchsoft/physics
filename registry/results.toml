@@ -8029,3 +8029,75 @@ checked = "again"
 claim = "Actual integrated Dirichlet displacement zero modes at opposite transverse transfer obey the constant shift Ward identity. A fixed-gap on-shell homotopy projection yields a simultaneous homogeneous regular contact split, but finite exchange companions remain unconstrained; a mixed open pole approaches soft energy as R^-3 for fixed n,w."
 why = "Exact contour current and position derivative, analytic long projector, moving pole kinematics and independent cutoff/weighted-trace counterexamples."
 weak = "Not a canonical BV/quantum hard subtraction or uniform infinite tower proof; finite exchange reassignments, unphysical states and sewing weights not controlled."
+
+[[result]]
+id = "R952"
+exploration = "explorations/five-track-audit/g49-subleading/d363/BULK.md"
+status = "conditional"
+checked = "author"
+claim = "In the crossed soft limit the equal-chirality two-photon shape residue on a regular mixed BPS particle is κ₉² y(∂y−iσ∂x)M² per polarisation. The minimal oscillator pair has a nonzero ordinary pole norm and zero identity supertrace."
+why = "Canonical torus reduction, relativistic on-shell mass variation, spin counting and explicit tensor and Fourier checks. The spectrum note separately computes the level arithmetic and shear projection."
+weak = "Requires a regular elastic pole at a marginal threshold. Neither the timelike regular part nor the marked four-open response follows."
+
+[[result]]
+id = "R953"
+exploration = "explorations/five-track-audit/g49-subleading/d363/CHIRAL.md"
+status = "conditional"
+checked = "read"
+claim = "Both crossed triangles in the D362 scalar forest have evanescent poles but no surviving physical winding after full minimal subtraction. For the leading local tensor sector a matched marked-edge forest and the restored physical six-leg Ward identity suffice for the fixed-area cancellation."
+why = "Residues by two parameter calculations, a separate chiral audit, forward scaling and opening the last propagator after subgraph matching."
+weak = "The scalar example is a regulator control. The nonlinear quantum measure, Ward restoration, inflow and nonlocal completion are not derived."
+
+[[result]]
+id = "R954"
+exploration = "explorations/five-track-audit/g49-subleading/d363/TRANSFER.md"
+status = "conditional"
+checked = "again"
+claim = "A connected static D4 displacement response has charge-one normalisation V² exp(−2πy)/(128π² T₃²) after canonical amputation. With the stated transfer and edge conditions a completed density 1+a√e gives the relative half coefficient a/(2√2)."
+why = "Cyclic resolvents, neutral denominator, virtual insertions, direct tensor normalisation, noncommuting finite spectra, the curvature check and an independent inverse-Laplace audit."
+weak = "The interacting matrix elements, the continuum and the short-circle limit are missing. The threshold test does not identify the response with an index."
+
+[[result]]
+id = "R955"
+exploration = "explorations/five-track-audit/g49-subleading/d363/ASYMPTOTIC.md"
+status = "conditional"
+checked = "again"
+claim = "In the exact unitary scalar channel the smeared fourth cut tail above energy squared Λ is O(1/(εΛ³)) uniformly over physical final-state subsets. All production thresholds above c(y)/A therefore disappear at fixed transfer scale before the soft limit."
+why = "Two Legendre integrations, change of crossed physical energy before smearing, independent cut reconstruction, sharp angular controls. The arc note excludes an entire quartic under additional subexponential growth."
+weak = "A bound on real production cannot exclude virtual shifts in light transitions. No exact analytic growth theorem for the string defect."
+
+[[result]]
+id = "R956"
+exploration = "explorations/five-track-audit/g49-subleading/d363/PHYSICAL.md"
+status = "conditional"
+checked = "again"
+claim = "In the matched massless D3 and IIB expansion the only continuum cuts through p⁸ are the protected brane-pair and single-bulk cuts. Their first Fourier jump vanishes. A shrinking-window fourth difference then needs only physical-angle interference data."
+why = "Independent graph and final-state multiplicity counting, compact jump identity and exact finite-angle Mellin reconstruction of the disk pole weights."
+weak = "Requires the distributional infrared expansion, physical crossing, the stated dispersion and common hard subtraction. No full energy-dependent instanton transitions computed."
+
+[[result]]
+id = "R957"
+exploration = "explorations/five-track-audit/g49-subleading/d363/FORWARD.md"
+status = "conditional"
+checked = "again"
+claim = "With endpoint dispersion and the protected second coefficient, positive transfer smearing gives a forward probability with flat axion marginal. Every nonzero harmonic of a fourth production tail is bounded by 1/(2πT₃Λ²). A single neutral log and regular charged Euclidean expansion give a sharp signed infrared moment."
+why = "Exact crossed positive kernel, Fatou and domination, a second proof of the sharp phase bound, two-triple reconstruction and an independently checked Tauberian limit."
+weak = "No pointwise forward Regge estimate is used, but endpoint analyticity and matching still need physical justification. The bound reaches the required weak-coupling precision only at an exponentially high cutoff."
+
+[[result]]
+id = "R958"
+exploration = "explorations/five-track-audit/g49-subleading/d363/ESCAPE.md"
+status = "conditional"
+checked = "read"
+claim = "Approximating one on a fixed positive interval by a Stieltjes transform of a signed zero-mass measure to uniform error E requires and permits variation of order log²(1/E). In the forward representation a power-rate fixed-string-energy leading instanton therefore requires at least log² y rescaled variation."
+why = "Chebyshev rational test and Lagrange extrapolation, separate examination of the lower bound, paired finite-measure construction and exact residue checks."
+weak = "The fixed-energy hypothesis is stronger than a local coefficient. The matching upper bound is for measures only, with no physical string completion. No inference of the actual half-order."
+
+[[result]]
+id = "R959"
+exploration = "explorations/five-track-audit/g49-subleading/d363/AUDIT-EXAMPLE.md"
+status = "conditional"
+checked = "again"
+claim = "Crossing, identical-scalar elastic disks, the canonical tree and full leading logarithm still admit a finite-exponential-type analytic control with an arbitrary charge-one half shift and unchanged jumps."
+why = "The first profile fails the physical zeroth disk. A modified positive Stieltjes profile has uniform slack, checked independently against both infrared cuts and the entire addition."
+weak = "No common inelastic analytic completion, higher infrared matching or modular string amplitude. It tests a proposed weakening of the growth hypothesis only."
