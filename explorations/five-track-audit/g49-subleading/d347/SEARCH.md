@@ -104,3 +104,12 @@ mass insertion. Lin et al. (3.15) includes the conjugate Ward construction.
 Compagnin et al. (E.30) gives the purely axio-dilaton cubic tensor in
 their light-cone polarisations. Neither passage identifies a mixed retained
 two-open-state coefficient by the proposed momentum-polynomial comparison.
+
+A second check searched identical chiral scalar pairs, the two-point D3
+superamplitude, axion/dilaton disk scattering and four-derivative couplings.
+The degree bound is a consequence of Lin et al. (2.7), (2.17).
+Compagnin et al. (E.12) pairs P with its conjugate on the retained states.
+Compagnin and Schachner Appendix A, Fig. 2 concerns two real axions.
+I found no explicit use there of the identical complex scalar null as
+a half-order test of the mixed open pair. The null itself follows from
+the known Ward identities.
