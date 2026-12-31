@@ -5052,7 +5052,7 @@ verdict = "PARTIAL. Strong geometric cylinder result and physical finite-sector 
 [[direction]]
 id = "D346"
 title = "Can the geometric saturated cylinder be transferred to the covariant quantum source without a half-order contact?"
-status = "idea"
+status = "done"
 question = "Does the exact geometric D(-1)/D3 source oscillator cancellation extend to the common physical cyclic off-shell BV chart, including all-source and neutral measure maps, exceptional states, covariant independent momentum sewings and joined finite contacts?"
 why = "D345 obtains the geometric full eight-source zero-flux trace and a finite-angle parity test; the remaining physical issue is now focused on the off-shell map and contacts, not the source-only oscillator tower."
 first = "Construct a common gluing/PCO and source-differentiated BV transfer between the GS geometric supersymmetry orbit and the actual SWY RNS vertices at positive separation. Derive q-dependent covariant tensor and inverse-propagator contact terms before saturation; match them to joined hard vertices and density, keeping the exact light Gaussian and uniform grade estimates."
@@ -5061,4 +5061,20 @@ from = ["R855", "R856", "R858", "R859", "R860", "R861"]
 spark = "The odd-winding Mellin pole cancels in the dynamical geometric trace; finite-angle oscillator and charged physical spectrum agree in the specified sectors, but q-dependent lightcone/off-shell BV mapping persists."
 closest = "Green–Gutperle hep-th/9604091v1; Morales–Scrucca–Serone hep-th/9801183v3; SWY 2602.21281v1 §§2–3; Sen 2002.04043; LSWY 1503.02077v3; Compagnin–Schachner 2612.31208v1."
 searched = "31 December 2026: D345 primary-source mixed cylinder, flux, charged disk, covariant BV, joined source and contemporary D3 amplitude screen. No complete common physical map located."
-notes = "explorations/five-track-audit/g49-subleading/d345/README.md"
+notes = "explorations/five-track-audit/g49-subleading/d346/README.md"
+outcome = "Common separation-aligned geometric pole continuation including all zero-mode shifts; independent #169 reduction, exact matched stationary Gaussian cubic, actual rigid-ghost collar and auxiliary BRST/PCO compensation in the fixed coincident cell, quantitative soft-background and threshold estimates. Physical hard/soft Ward matching, stationary charge norm and global bounds remain open."
+verdict = "PARTIAL. Geometric all-source slope obstruction removed within pole prescription; restricted physical contact excluded; actual physical half-order still conditional."
+
+[[direction]]
+id = "D347"
+title = "Can the physical fixed-charge soft Ward remainder and cubic stationary value be matched through half-order?"
+status = "idea"
+question = "In the same SWY projected local D3 amplitude, do the complete finite-momentum soft axion-dilaton vertex and background modulus derivative agree through relative sqrt(g), and does the fixed-flux physical stationary E−Z norm exclude cubic excess?"
+why = "D346 removes the common geometric source-frame obstacle, independently confirms Claude R864, closes one restricted auxiliary PCO-jet ambiguity, and rules out a regular background additive mixed mass. The remaining Ward source and hard complement are not fixed by geometric physical poles or a constant derivative alone."
+first = "Compute the actual ordered one-soft current and complementary hard BV/source antifield matrix elements after preserving RR potential and exact retained mixed Gaussian. Verify the physical local eight-bulk Ward calibration and differentiated weighted remainder. In parallel derive the physical projected static conserved charge bracket or full cubic fixed-flux saddle with matched pure-D3 relaxation."
+kill = "A matched physical finite-part zero/nonzero together with both protected calibrations and uniform integral control, or a concrete physical boundary/source term changing it. Another toy countermodel, conditional positivity statement, or an assumed background derivative identity is insufficient."
+from = ["R865", "R867", "R869", "R870", "R871", "R872", "R873"]
+spark = "Both the independent geometric cylinder and the BPS plus soft comparison predict zero; the exact BRST auxiliary pair and fixed-charge axion Ward identity localize possible discrepancies to the true common projected source and hard contact."
+closest = "SWY 2602.21281v1; LSWY 1503.02077v3; MSV 1907.10632v2; Agmon–Balthazar–Cho–Rodriguez–Yin 2205.00609; Maccaferri–Vošmera 2103.04921v2; Sen 2002.04043v2."
+searched = "31 December 2026 D346 geometric, background, soft dilaton/axion, rigid-gauge and stationary BPS primary sources; no complete physical common D3 finite-part Ward and cubic verification located."
+notes = "explorations/five-track-audit/g49-subleading/d346/README.md"

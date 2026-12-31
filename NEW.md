@@ -4792,3 +4792,12 @@ Every result that still stands is either above or here.
 | [R862](RESULTS.md#r862) | Explicit extension of an established contemporary disk-action test; no priority claim. |
 | [R863](RESULTS.md#r863) | Elementary Fourier transform of the previously derived finite tachyon representative. |
 | [R864](RESULTS.md#r864) | Conditional rearrangement of the D312 and D315 inputs. The physical transfers are not established. |
+| [R865](RESULTS.md#r865) | Independent refinement of the earlier reduced Gaussian and conditional physical matching criteria. |
+| [R866](RESULTS.md#r866) | Elementary heat-transform and uniformity estimate, with an explicit nonphysical moving-stub control. |
+| [R867](RESULTS.md#r867) | Exact scoped differential and known background-spectrum identity; physical soft transfer open. |
+| [R868](RESULTS.md#r868) | Physical spectrum readback and conditional threshold/weighted bound; not complete projected BV control. |
+| [R869](RESULTS.md#r869) | An explicit extension of the prior geometric oscillator and known lightcone spectral construction; physical off-shell transfer unproved. |
+| [R870](RESULTS.md#r870) | Exact local Gaussian stationary comparison and conditional supersymmetry argument; not an established physical BPS energy transfer. |
+| [R871](RESULTS.md#r871) | Explicit restricted real ghost and collar checks, not the complete physical quantum BV matching. |
+| [R872](RESULTS.md#r872) | Known fixed-charge/soft Ward structure and explicit D3 mass/transport diagnostic, not a physical half-order result. |
+| [R873](RESULTS.md#r873) | Explicit restricted implementation of known BRST descent, extending the prior Möbius comparison; physical quantum source still open. |

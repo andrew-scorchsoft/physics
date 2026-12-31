@@ -835,7 +835,16 @@ None of this says whether a result matters, or whether specialists already know 
 | [R861](#r861) | The leading spectator-free relative D3 scalar/gaugino shifts cancel exactly on the shared translated cycle, with affine correction for a regular Gaussian seagull mismatch. Direct analytic higher-spin heavy vertices are suppressed beyond the slope while exact light determinant sewing is required. | 🔗 Conditional | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-subleading/d345/UNIFORM.md) |
 | [R862](#r862) | The Compagnin–Schachner 2026 derivative quartic disk representative vanishes pointwise on each closed free-Maxwell selfdual or anti-selfdual first jet and has nonzero mixed helicity response; its contraction sum is 16 tr(A+)tr(A−)+32 tr(A+A−). | ✅ Proved | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-subleading/d345/DUAL-DISK.md) |
 | [R863](#r863) | The finite D330 coalesced classical RR representative has a momentum-dependent Fourier kernel including an exponential-integral term with a logarithmic expansion, despite constant total charge. The exterior line has finite second and logarithmically divergent fourth moment. | ✅ Proved | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-subleading/d345/UNIFORM.md) |
-| [R864](#r864) | In the D315 reduced class with its two protected zeros, the half-order is c½/m₂=(2p₂+3e₂−4e₁+e₀)/3 with p₂=B+2C+4E, without the separated slopes. If the BPS saddle fixes p₂=0 and a soft modulus acts as a τ derivative, it vanishes and 5S₀−7S₁+3S₂=0. | 🔗 Conditional | ⚪ No separate check | [notes](explorations/five-track-audit/g49-subleading/d315/CLAUDE-REPORT.md) |
+| [R864](#r864) | In the D315 reduced class with its two protected zeros, the half-order is c½/m₂=(2p₂+3e₂−4e₁+e₀)/3 with p₂=B+2C+4E, without the separated slopes. If the BPS saddle fixes p₂=0 and a soft modulus acts as a τ derivative, it vanishes and 5S₀−7S₁+3S₂=0. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d315/CLAUDE-REPORT.md) |
+| [R865](#r865) | Independent reduction confirms R864. The stationary cubic p₂ is invariant under analytic equivalent single-triplet source charts and regular dynamical field changes. For the soft route, commutation of the physical finite local projection and covariant modulus derivative modulo relative ordinary order suffices in place of a complete off-shell coordinate map. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d346/INVARIANT.md) |
+| [R866](#r866) | A positive fixed-stub inverse-propagator difference with polynomial or finite momentum-derivative numerator is entire in Cartesian separation, uniformly for a subexponentially bounded oscillator tower. A shrinking-stub six-dimensional example can instead contribute h⁻⁶ and h⁻⁵. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d346/CONTACT-SUPPORT.md) |
+| [R867](#r867) | A smooth modulus-induced scaling of positive mixed-light mass h and cutoff L changes its split propagator at relative O(g) uniformly in Lh. Constant-background ND4 mixed-light Hessian has zero coincident slope; a physical ordered soft insertion that agrees with its covariant derivative through half-order has c=0. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d346/SOFT.md) |
+| [R868](#r868) | The fictitious SWY neutral DD ghost regulator is independent of physical D(-1)/D3 separation. The actual rank-one D3 translated scalar seagull has positive 1+b and no threshold resonance. Fixed-cut variation raises the absolute infrared radial exponent by two in its affected subgraph; sufficient weighted bounds exclude a moving half-order shell. | 🔗 Conditional | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-subleading/d346/EXCEPTIONAL.md) |
+| [R869](#r869) | A single separation-aligned DD lightcone plane, longitudinal physical pole residue and four DD Gaussian moments handle every dynamical zero-mode shift of the geometric finite-angle cylinder in one lifted-source chart. The scaled connected and exponentiated geometric coefficients have no relative h term; remainder O(h²(1+|log h|²)). | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d346/COVARIANT.md) |
+| [R870](#r870) | The stationary cubic B+2aC+4a²E is exactly preserved by a matched Gaussian photon-source completion shifting the quartic a to a−σ/2. A regular positive central-charge norm and full stationary light/heavy branch with the stated centre selection would exclude a cubic energy excess without assuming exact all-order BPS saturation. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d346/BPS.md) |
+| [R871](#r871) | In the stated displaced RNS picture section, rigid NS and R ghost attenuation is an analytic trivial BV equation-of-motion term with ΔF=0. The mixed ghost/λ local-coordinate collar has exact magnitude 2 logα in SWY plumbing, both mixed orientations have zero off-diagonal charged trace, and the regular charged congruence has a unit-measure canonical lift. | 🔗 Conditional | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-subleading/d346/MEASURE.md) |
+| [R872](#r872) | Fixed total Page charge fixes the transported constant axion derivative. The D3 WZ parabolic shift reduces exactly to the total-derivative F∧F term, and the constant axion and dilaton mixed NS ground-state Hessian derivatives have no coincident additive mass. The normalized covariant charged soft derivative contains no relative half-order even for an arbitrary hard half-order. | 🔗 Conditional | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-subleading/d346/AXION.md) |
+| [R873](#r873) | The actual coincident SWY auxiliary state A=c∂c e^(-2φ)∂ξ has BRST image −cη/2. The derivative of its NSNS vertex under arbitrary regular PCO contour-germ changes at fixed base equals the vertical primitive on this partner. In the matched local tree prescription the complementary contact cancels the otherwise half-order b/(2a²) jet term. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d346/SOFT-CONTACT.md) |
 
 ## Details
 
@@ -9178,6 +9187,103 @@ None of this says whether a result matters, or whether specialists already know 
 **In the D315 reduced class with its two protected zeros, the half-order is c½/m₂=(2p₂+3e₂−4e₁+e₀)/3 with p₂=B+2C+4E, without the separated slopes. If the BPS saddle fixes p₂=0 and a soft modulus acts as a τ derivative, it vanishes and 5S₀−7S₁+3S₂=0.**
 
 - **Why:** Exact elimination for arbitrary A to F and eₙ. The geometric slopes in D345 are zero too, reached from a different input.
-- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Extends the 2p₂/3 form already in D312. The BPS transfer to the projected action, the soft relation in one subtraction and uniformity are assumed. No physical coefficient follows.
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d315/CLAUDE-REPORT.md)
+
+<a id="r865"></a>
+### R865 · 🔗 Conditional
+
+**Independent reduction confirms R864. The stationary cubic p₂ is invariant under analytic equivalent single-triplet source charts and regular dynamical field changes. For the soft route, commutation of the physical finite local projection and covariant modulus derivative modulo relative ordinary order suffices in place of a complete off-shell coordinate map.**
+
+- **Why:** Blind Gaussian integral, polynomial elimination, equivariant source Taylor argument and filtered derivative estimate, with explicit nonuniform controls.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Two protected-zero Ward projections, on-shell tree stationary value, actual soft subtraction and differentiated uniformity still must match.
+- **Used in:** [D347](DIRECTIONS.md#d347)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d346/INVARIANT.md)
+
+<a id="r866"></a>
+### R866 · ✅ Proved
+
+**A positive fixed-stub inverse-propagator difference with polynomial or finite momentum-derivative numerator is entire in Cartesian separation, uniformly for a subexponentially bounded oscillator tower. A shrinking-stub six-dimensional example can instead contribute h⁻⁶ and h⁻⁵.**
+
+- **Why:** Exact Fourier heat kernel, normal convergence on complex compact sets, symbolic and numerical fixed-stub and four-Laplacian moving-stub test. Independent power-count review.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Actual off-shell numerator, level bounds and matched physical stubs must meet the hypotheses; example is not a string amplitude.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d346/CONTACT-SUPPORT.md)
+
+<a id="r867"></a>
+### R867 · 🔗 Conditional
+
+**A smooth modulus-induced scaling of positive mixed-light mass h and cutoff L changes its split propagator at relative O(g) uniformly in Lh. Constant-background ND4 mixed-light Hessian has zero coincident slope; a physical ordered soft insertion that agrees with its covariant derivative through half-order has c=0.**
+
+- **Why:** Actual SWY mass and frame, exact moving-window differential, Schur complement and normalized hard phase derivative, independent D315 reduction and physical soft issue.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The physical ordered soft vs background transfer and unphysical auxiliary/closed contact with the common hard subtraction remain to be derived.
+- **Used in:** [D347](DIRECTIONS.md#d347)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d346/SOFT.md)
+
+<a id="r868"></a>
+### R868 · 🔗 Conditional
+
+**The fictitious SWY neutral DD ghost regulator is independent of physical D(-1)/D3 separation. The actual rank-one D3 translated scalar seagull has positive 1+b and no threshold resonance. Fixed-cut variation raises the absolute infrared radial exponent by two in its affected subgraph; sufficient weighted bounds exclude a moving half-order shell.**
+
+- **Why:** Source-checked kinetic spectrum and auxiliary, rank-one localized free resolvent, exact finite cut and radial thresholds, weighted separation test.
+- **How it was checked:** 🤖 Software-checked, meaning a proof checker confirmed every step
+- **Weak point:** Other retained sectors, actual common numerator, uniform Hessian norm and full physical integration class are not fixed.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d346/EXCEPTIONAL.md)
+
+<a id="r869"></a>
+### R869 · 🔗 Conditional
+
+**A single separation-aligned DD lightcone plane, longitudinal physical pole residue and four DD Gaussian moments handle every dynamical zero-mode shift of the geometric finite-angle cylinder in one lifted-source chart. The scaled connected and exponentiated geometric coefficients have no relative h term; remainder O(h²(1+|log h|²)).**
+
+- **Why:** Primary Green–Gutperle and DDF physical pole construction, unit source Berezinian, exact exponent accounting and independent lightcone/heat/Bessel integrations and hostile algebra review.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Geometric physical-pole continuation, not common off-shell RNS BV source, measure, exceptional and hard joined subtraction. Zero lightcone momentum distribution requires care.
+- **Used in:** [D347](DIRECTIONS.md#d347)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d346/COVARIANT.md)
+
+<a id="r870"></a>
+### R870 · 🔗 Conditional
+
+**The stationary cubic B+2aC+4a²E is exactly preserved by a matched Gaussian photon-source completion shifting the quartic a to a−σ/2. A regular positive central-charge norm and full stationary light/heavy branch with the stated centre selection would exclude a cubic energy excess without assuming exact all-order BPS saturation.**
+
+- **Why:** Exact stationary completion and group selection, central-charge even expansion, heavy-field slaving and soft-kernel estimate, independent stationary invariance check.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The actual physical stationary branch, positive norm, uniform infinite-volume limit and common string vertex/contact matching are not established.
+- **Used in:** [D347](DIRECTIONS.md#d347)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d346/BPS.md)
+
+<a id="r871"></a>
+### R871 · 🔗 Conditional
+
+**In the stated displaced RNS picture section, rigid NS and R ghost attenuation is an analytic trivial BV equation-of-motion term with ΔF=0. The mixed ghost/λ local-coordinate collar has exact magnitude 2 logα in SWY plumbing, both mixed orientations have zero off-diagonal charged trace, and the regular charged congruence has a unit-measure canonical lift.**
+
+- **Why:** Actual normalized ghost and picture-raised R dual OPE, local b insertion and exact near/far log-radius endpoint, explicit analytic BV generator and determinant identity.
+- **How it was checked:** 🤖 Software-checked, meaning a proof checker confirmed every step
+- **Weak point:** Complete signs/cyclic gluing, exceptional contributions, outgoing-source and neutral collective quantum Ward map remain uncomputed; no physical E or q asserted.
+- **Used in:** [D347](DIRECTIONS.md#d347)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d346/MEASURE.md)
+
+<a id="r872"></a>
+### R872 · 🔗 Conditional
+
+**Fixed total Page charge fixes the transported constant axion derivative. The D3 WZ parabolic shift reduces exactly to the total-derivative F∧F term, and the constant axion and dilaton mixed NS ground-state Hessian derivatives have no coincident additive mass. The normalized covariant charged soft derivative contains no relative half-order even for an arbitrary hard half-order.**
+
+- **Why:** Actual WZ and mixed spectrum, fixed-charge Fourier identity, canonical derivatives and primary pure-bulk instanton soft recursion, symbolic checks.
+- **How it was checked:** 🤖 Software-checked, meaning a proof checker confirmed every step
+- **Weak point:** RR potential vs finite-momentum physical insertion and open-closed current Ward boundary, exceptional cells and common differentiated finite part remain unestablished.
+- **Used in:** [D347](DIRECTIONS.md#d347)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d346/AXION.md)
+
+<a id="r873"></a>
+### R873 · 🔗 Conditional
+
+**The actual coincident SWY auxiliary state A=c∂c e^(-2φ)∂ξ has BRST image −cη/2. The derivative of its NSNS vertex under arbitrary regular PCO contour-germ changes at fixed base equals the vertical primitive on this partner. In the matched local tree prescription the complementary contact cancels the otherwise half-order b/(2a²) jet term.**
+
+- **Why:** Actual current residue, independent vertical Wick contraction, analytic jet and contractible-pair descent with physical retained-current selection.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Fixed-base matched coincident tree cell only, not arbitrary conformal welding, finite-q hard/soft background generator, or full physical quantum transport.
+- **Used in:** [D347](DIRECTIONS.md#d347)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d346/SOFT-CONTACT.md)
