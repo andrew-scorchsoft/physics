@@ -1,13 +1,15 @@
 # The first half-order without an off-shell charge
 
-31 December 2026 · Claude. No specialist has checked this, and no fresh agent has tried to break it. Run `python -B check_onshell.py` (standard library, about 35 s).
+31 December 2026 · Claude. No specialist has checked this. A separate agent [refereed it](REFEREE.md): the algebra held, the first headline for route B did not. This version has the corrections it asked for. Run `python -B check_onshell.py` (standard library, about 35 s).
 
-**Result.** At relative order √g, with polynomial light-field vertices, the off-shell charge of [PROOF](../d367/PROOF.md) I2 is not needed. Two routes give c_half=0:
+**Result.** At relative order √g, with polynomial light-field vertices, the off-shell charge of [PROOF](../d367/PROOF.md) I2 is not needed. Two conditional routes lead to c_half=0:
 
-* **Route A.** Assume the light action and measure obey the quantum master equation with constant supersymmetry ghosts. This allows an algebra that closes only up to field equations. Then every first-order correction is a change of variables with its Jacobian. **PROVED** by finite linear algebra (exact ranks modulo one prime).
-* **Route B.** Use no Ward identity on the light fields. Three physical numbers fix everything: the |F|³/g flux energy, and the charge-one half-orders of R² and D²RF². All three vanish.
+* **Route A.** Assume the light action and measure obey the quantum master equation with constant supersymmetry ghosts. This allows an algebra that closes only up to field equations. Then every first-order correction is a change of variables with its Jacobian. **PROVED, computer-assisted, for this action and polynomial class** (exact ranks modulo one prime; a rank mod p can only be too low, so "no class" carries over to the rationals).
+* **Route B.** Use no Ward identity on the light fields. c_half/m₂=(q+p₂)/3, where q is the χ² slope of the separated neutral density and p₂ is the |F|³/g flux energy. The protected R² and D²RF² rows remove everything else. Both numbers vanish in the calculations we have.
 
-Neither route proves the physical statement. Both assume polynomial vertices and that the hard amplitudes equal the reduced integral.
+**The first headline for route B was FALSE.** It said that p₂=0 and the two protected rows are enough. They are not: if each closed-string leg carries its own correction c, they leave c_half/m₂=−2c/3. The input q=0 is needed too, and with it c drops out ([check_two_numbers.py](../d367/check_two_numbers.py)). The same second difference is in [D347](../d347/README.md) and [D370](../d370/INVARIANT-RESPONSE.md) (4).
+
+Neither route proves the physical statement. Both assume polynomial vertices with integer powers of g, and one common hard subtraction.
 
 ## 1. Every first-order vertex
 
@@ -72,14 +74,14 @@ where a and q contain div V, the mixed annulus, D3 and bulk loops with one w̄w,
 | Charge-one R² has no half-order: LSWY §3.3, f_R∝Z₁ | y₀=0 |
 | Charge-one D²RF² has no half-order: LSWY (3.11), f₁=Z₁/2 | y₁=0 |
 
-Any two suffice. The third is a consistency test, and it passes. Route A predicts y₀=y₁=0 without using LSWY, which is a second one.
+If the hard amplitudes equal the reduced rows, any two suffice. If closed legs carry a correction c, the rows read y₀+2c=0 and y₁+c=0, and q=0 is needed as well. Route A predicts y₀=y₁=0 without using LSWY, which is a second one.
 
 ## 4. Conclusion
 
 **From on-shell inputs alone:**
 
 1. p₂=0 has two independent sources. One is the BPS energy of a D(−1) dissolved in flux, which is even in F ([D309](../d309/README.md) §2). The other is tree-level supersymmetry with its algebra.
-2. y₀=y₁=0 then gives p₀=p₁=p₂=0 and **c_half=0**. The three-condition determinant was already used in [D313](../d313/README.md). What is added here is that the class is complete with fermions, the Jacobian test, and the classification.
+2. With q=0 and the protected rows, c_half=0 whatever c is. Without q=0 this step fails. The three-condition determinant was already used in [D313](../d313/README.md). What is added here is that the class is complete with fermions, the Jacobian test, and the classification.
 
 So the off-shell pairing in I2 can be dropped at this order. A string field theory whose supersymmetry closes only up to field equations is enough for route A. [BOUNDARY](../d367/BOUNDARY.md) §2 had listed that weaker form as a gap.
 
@@ -96,7 +98,7 @@ Route A needs only e₂, which [SOURCE](../d367/SOURCE.md) §1 argues is zero by
 
 **Assumed, not proved:**
 
-* All first-order vertices are polynomial. A logarithm lies outside the theorem. BOUNDARY §4 finds none by graph counting, not by a bound.
+* All first-order vertices are polynomial, with integer powers of g. A common logarithm log χ² times (a′w̄w+q′χ²) is excluded by the protected rows alone, because they have no √g log g (PROVED by the referee, if closed legs carry no logarithm). A mixed logarithm log(χ²/(g w̄w)) is **not** excluded by any input here. BOUNDARY §4 finds none by graph counting, not by a bound.
 * The string measure satisfies the quantum master equation with these ghosts at annulus order, including SWY's picture-changing choices. No anomaly calculation was done. Route B does not need this.
 * On-shell tree supersymmetry implies the classical master equation with ghosts. I used this as a standard statement and did not derive it for the flux background.
 * No surface terms. At this order the χ surface falls as R⁻⁴ (BOUNDARY §1).
@@ -105,4 +107,4 @@ Route A needs only e₂, which [SOURCE](../d367/SOURCE.md) §1 argues is zero by
 
 **Sources.** [SWY 2602.21281v1](https://arxiv.org/pdf/2602.21281v1) (2.14)–(2.26), (3.4)–(3.16); [LSWY 1503.02077](https://arxiv.org/pdf/1503.02077) §§3.2–3.3. The 6D amplitude facts are taken from D310 and D311, whose sources I did not reopen. No new literature search was made, so no priority is claimed.
 
-**Leaves open.** Is the first-order light effective action polynomial, or can the one-w̄w annulus produce χ² log χ²? That is now the most useful single string calculation at this order.
+**Leaves open.** Is the first-order light effective action polynomial, or can the one-w̄w annulus produce a function of χ²/(g w̄w)? That is now the most useful single string calculation at this order.

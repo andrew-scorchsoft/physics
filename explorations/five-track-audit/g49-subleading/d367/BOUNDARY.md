@@ -7,7 +7,7 @@
 | Input | Verdict |
 |---|---|
 | I3, annulus and its products | PROVED for the geometric annulus, using the D347 bounds; numbers rechecked |
-| I3, order by order in α' | Holds by weight at n=1,2. Not guaranteed from n=3. FALSE at n=5 |
+| I3, order by order in α' | Holds by weight at n=1,2 for powers of χ² only; the later [referee](REFEREE.md) found that odd fields with a 1/g can leave a constant independent of F at n=1. Not guaranteed from n=3. FALSE at n=5 |
 | I2, physical closed poles | Derived at finite flux for every oscillator level and all four oscillator sources |
 | I2, full off-shell integral | CONJECTURE |
 | Massive tower | No odd power or log in the geometric annulus. Dissolved-state annulus not computed |

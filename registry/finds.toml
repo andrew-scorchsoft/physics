@@ -5789,3 +5789,41 @@ why = "D370 restricted physical selection or control using established ingredien
 [[skip]]
 result = "R996"
 why = "D370 restricted physical selection or control using established ingredients; no settled novelty or complete physical correction."
+
+[[find]]
+id = "N322"
+title = "The leading one-instanton D⁶F⁴ coefficient on a D3-brane"
+use = "Anyone testing the modular completion of D3-brane photon couplings gets a second charge-one number, 32π⁴, and a predicted two-instanton value to check next."
+size = "useful"
+results = ["R1001"]
+closest = "Garousi 1108.4782 (32) conjectures the completion that implies the number. Scheinpflug, Wang and Yin 2602.21281 compute D⁴F⁴ and supply the measure."
+ours = "We found no earlier direct instanton calculation of D⁶F⁴. The value was already implied by a conjecture, so the calculation is the addition, not the number."
+search = "light"
+searched = "31 December 2026: arXiv, INSPIRE and web searches, all four papers citing 2602.21281, and a GitHub repository search. Several Zenodo searches were refused by its rate limit. The four that ran found nothing relevant."
+paper = "maybe"
+paper_note = "A section beside D⁴F⁴ in a later version of Gravity 49. The two-instanton term should come first."
+notes = "explorations/five-track-audit/g49-subleading/d367-d6f4/D6F4.md"
+
+[[skip]]
+result = "R997"
+why = "A restricted repair of our own argument built on D368 and D369, with a standard homotopy. No claim of priority."
+
+[[skip]]
+result = "R998"
+why = "Completes our own D309 classification. Useful inside this problem only."
+
+[[skip]]
+result = "R999"
+why = "A finite check of the reduced action. The string measure it is meant for is not covered."
+
+[[skip]]
+result = "R1000"
+why = "The second-difference form was already in D347 and D370. Conditional."
+
+[[skip]]
+result = "R1002"
+why = "Closes one of our own routes, using published superfields and coefficients."
+
+[[skip]]
+result = "R1003"
+why = "A warning about our own argument. The freedom was already noted in SYMMETRY.md."

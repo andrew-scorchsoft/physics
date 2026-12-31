@@ -25,7 +25,7 @@ The bulk correction comes from the form factor exp(−π²q²/W), q²/W ~ y⁻¹
 
 A disc with one on-shell photon has no invariant, so it has no energy dependence. The first energy dependence comes from two photons and w̄w on **one** disc. With z the ratio of insertion points and M_i=f_i·σ the couplings of (3.7), free fields give the integrand
 
-    (dz/z) [M₁·M₂ + ½[M₁,M₂](1+z)/(1−z)] ((1−√z)/(1+√z))^(−s).
+    (dz/z) [M₁·M₂ + ½[M₁,M₂]·(1+z)/(1−z)] ((1−√z)/(1+√z))^(−s).
 
 The ∂X∂X and ψ⁴ double poles cancel. Terms odd under exchange cancel between the two orderings. Subtracting the retained w pole leaves (f₁·f₂)W g(s) with
 

@@ -5379,7 +5379,7 @@ verdict = "partial"
 [[direction]]
 id = "D367"
 title = "Does an exact constant-flux supersymmetry identity fix the charge-one D4 response edge?"
-status = "active"
+status = "done"
 question = "Is the degree-eight one-instanton coefficient on a D3-brane, through relative half-order including logarithms, determined by the D-instanton (or wrapped D0) partition function in a constant worldvolume flux, and does the supersymmetry preserved by brane plus flux remove the square-root edge of the connected D4 displacement response?"
 why = "D363 left the edge of the connected D4 response undetermined. If four displacements are the superspace completion of four constant fluxes, a signed trace with preserved supercharges replaces unknown noncommuting matrix elements."
 first = "Derive the source reduction, the preserved supercharge in constant flux, the boundary terms at large separation and in the light-mode integral. Test against the absolute SWY coefficient and against supersymmetric and non-supersymmetric order-alpha-prime deformations. Then attack the D4 trace, order of limits and reducible exchanges."
@@ -5389,6 +5389,9 @@ spark = "Andrew asked for an actual calculation of the D4 displacement response.
 closest = "D295 DIRECT metric cancellation, D345 ANNULUS, D363 TRANSFER, SWY 2602.21281v1."
 searched = "31 December 2026: repository searches for localisation, constant flux, FI and noncommutative instantons. Literature search assigned to a separate agent."
 notes = "explorations/five-track-audit/g49-subleading/d367/README.md"
+
+outcome = "Two conditional routes give zero for the relative square-root correction and none gives a nonzero value. The first uses one exact charge and a transverse rotation. The second reduces the unknown to the separated χ² slope and the |F|³ flux energy. Neither is a physical proof: the order-√g density with the stretched pair kept has not been calculated in the hard four-photon subtraction. Nine shortcuts are recorded as false, including three of our own versions. By-product: the leading one-instanton D⁶F⁴ coefficient, 32π⁴, derived twice."
+verdict = "partial"
 
 [[direction]]
 id = "D366"
@@ -5454,3 +5457,31 @@ notes = "explorations/five-track-audit/g49-subleading/d370/README.md"
 
 outcome = "The actual central IIB parity makes the zero-flux field-independent relative quantum charge and contracted two-ghost scalar-antifield trace odd in an equivariant matched chart. Explicit mixed NS decorated radius and mixed R ghost dual numerators show why bare local pieces need a completed trace; isolated DD Cartesian translation removes one entry. Actual retained auxiliary covariance and matched ordinary scalar loop give restricted zero/contact exclusions. Physical even source curvature invariant remains; full hard coefficient open."
 verdict = "partial"
+
+[[direction]]
+id = "D371"
+title = "Does the two-instanton D⁶F⁴ coefficient on a D3-brane follow E₃/₂?"
+status = "idea"
+question = "Is the charge-two D⁶F⁴ coefficient 32π⁴·√2·5/4 in the normalisation where charge one gives 32π⁴?"
+why = "The charge-one value agrees with the completion Garousi conjectured in 2011. For D⁴F⁴ the higher charges are disputed: SWY report a failure and G49 argues for a miscounted power of k. The same measure enters here, so D⁶F⁴ tests both the conjecture and that count."
+first = "Extend the two-photon, one-pair disk to U(2) matrices with both colour orderings (N320 warns about cutoffs), insert it in the published charge-two matrix integral, and compare with the D⁴F⁴ charge-two calculation as a control."
+kill = "A charge-two value different from 32π⁴·√2·5/4, or an ordering contact term that makes the disk slope ambiguous."
+from = ["R1001", "R752", "R766"]
+spark = "The D367 scattering agent noticed that the same disk slope that enters the half-order problem gives exactly the charge-one term of E₃/₂."
+closest = "Garousi 1108.4782 (32); Scheinpflug, Wang and Yin 2602.21281 §4 for D⁴F⁴ at higher charge."
+searched = "31 December 2026: arXiv, INSPIRE and web searches, and the four papers citing 2602.21281. No charge-two D⁶F⁴ found. Zenodo only partly searched."
+notes = "explorations/five-track-audit/g49-subleading/d367-d6f4/D6F4.md"
+
+[[direction]]
+id = "D372"
+title = "Does the one-pair D(−1)–D3 annulus in constant flux contain a non-polynomial term?"
+status = "idea"
+question = "With one stretched pair kept, does the order-√g density contain a function of χ²/(g w̄w), and are its χ² slope and |F|³ coefficient zero in the four-photon subtraction?"
+why = "Within D367 this is the one string calculation that decides the D3 four-photon half-order. Every other input is protected, checked or shown to drop out."
+first = "Take the D370 scalar loop as the template: keep w, use one stub, and do the photon and massive-string parts of the annulus with one pair. Check that integrating w out reproduces the known vanishing displaced annulus."
+kill = "A nonzero χ² slope, a |F|³ term or a mixed logarithm in the common subtraction. Any of these gives a nonzero half-order."
+from = ["R998", "R1000", "R1006"]
+spark = "The referee of the on-shell route found that log(χ²/(g w̄w)) passes every protected test we have and still moves the answer."
+closest = "D370 REGULAR-SOURCE, D345 NEUTRAL and D356 RESIDUAL; Scheinpflug, Wang and Yin 2602.21281 Appendix B."
+searched = "31 December 2026: repository searches and the D367 literature note. No published one-pair annulus in constant flux found."
+notes = "explorations/five-track-audit/g49-subleading/d367/README.md"

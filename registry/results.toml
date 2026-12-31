@@ -8353,3 +8353,87 @@ checked = "again"
 claim = "The exact local saturated SWY scalar curvature combination B−C+4D is invariant under the tested joint mixed/Cartesian coordinate and density transports; known displaced auxiliary and rigid ghost contributions are affine in that class."
 why = "Exact radial Gamma weights and coordinate variations, quantum-canonical identities and independent audit."
 weak = "Matched local comparison required; general finite physical source and nonuniform region remain open."
+
+[[result]]
+id = "R997"
+exploration = "explorations/five-track-audit/g49-subleading/d367/PROOF.md"
+status = "proved"
+checked = "again"
+claim = "In the leading one-instanton light integral on a D3-brane, a closed, regular first-order insertion that keeps the transverse rotation, has integer powers of g and none below 1/g, leaves the flux-dependent part unchanged."
+why = "A contracting homotopy pairs every light field except one complex scalar. That scalar carries rotation charge, so no invariant of weight two is left. The surface term scales as ε^(4+2n′+4k) and only a constant independent of the flux can survive."
+weak = "The first wording was false and a separate referee corrected it. The corrected wording has had no referee of its own. It says nothing about whether the string vertices meet the conditions."
+
+[[result]]
+id = "R998"
+exploration = "explorations/five-track-audit/g49-subleading/d367-onshell/ONSHELL.md"
+status = "proved"
+checked = "again"
+claim = "Every polynomial first-order vertex of the one-instanton D(−1)–D3 light action changes the 2n-source response by P(n)/(n+1) in units of m_n√g, with P quadratic."
+why = "All 24 string-allowed terms and both annulus terms integrated exactly, fermions included. A referee redid 20 with separate code and proved the quadratic form for all n by power counting."
+weak = "Polynomial vertices with integer powers of g only."
+
+[[result]]
+id = "R999"
+exploration = "explorations/five-track-audit/g49-subleading/d367-onshell/ONSHELL.md"
+status = "proved"
+checked = "read"
+claim = "The reduced one-instanton D(−1)–D3 action in constant flux has no supersymmetric first-order deformation beyond changes of variables, even if the algebra closes only up to field equations."
+why = "Exact ranks of the extended action with eight constant ghosts and all antifields, 201 cochains, with a control that finds the expected classes at lower weight."
+weak = "Computer-assisted, modulo one prime. The referee tested only the class that weak invariance leaves. Not derived for the string measure."
+
+[[result]]
+id = "R1000"
+exploration = "explorations/five-track-audit/g49-subleading/d367/PROOF.md"
+status = "conditional"
+checked = "read"
+claim = "The charge-one half-order of the D3 four-photon coefficient is (16/(5√π))(q+p₂)/3 in the polynomial class. q is the χ² slope of the separated density and p₂ the |F|³ flux energy, both zero in existing calculations."
+why = "The protected R² and D²RF² rows remove every other number, including an arbitrary correction on each closed-string leg."
+weak = "Needs one common subtraction and no function of χ²/(g w̄w). The second-difference form was already in D347 and D370. The physical coefficient is still open."
+
+[[result]]
+id = "R1001"
+exploration = "explorations/five-track-audit/g49-subleading/d367-d6f4/D6F4.md"
+status = "conditional"
+checked = "blind"
+claim = "The leading one-instanton D⁶F⁴ coefficient on a D3-brane is 32π⁴ α′⁵τ₂^(−5/2)e^(2πiτ) K stu."
+why = "One disk with two photons and one stretched pair is the only leading source. Two agents derived it separately, and the disk slope agrees with R766."
+weak = "Takes the published instanton measure and fermion dressing as given. It matches a completion conjectured in 2011 but does not prove it."
+
+[[result]]
+id = "R1002"
+exploration = "explorations/five-track-audit/g49-subleading/d367-g3/G3ROW.md"
+status = "conditional"
+checked = "read"
+claim = "The exactly known charge-one G₃⁴ coupling on a D3-brane contains no stretched-pair sources at leading order, so it cannot fix the four-photon half-order."
+why = "Counting of the eight fermion coordinates, explicit spinor matrices, and an exact match of three published coefficients to independent disks."
+weak = "Assumes joint two-closed-string disks start one order later. No second agent has checked it."
+
+[[result]]
+id = "R1003"
+exploration = "explorations/five-track-audit/g49-subleading/d367/ATTACK.md"
+status = "proved"
+checked = "again"
+claim = "Linear supersymmetry alone does not exclude a half-order in the four-photon coefficient: ε√g(F·F)²/g² is invariant and shifts it."
+why = "The term contains no integration variable. Two referees reached the same example."
+weak = "A formal term. No string diagram is known to produce it."
+
+[[result]]
+id = "R1004"
+exploration = "explorations/five-track-audit/g49-subleading/d367/PROOF.md"
+status = "false"
+claim = "Smoothness in the flux together with an expansion about the dissolved instanton removes every half-order term."
+why = "|u|erf|u|+e^(−u²)/√π is smooth, equals |u| to every order and has a nonzero quartic response."
+
+[[result]]
+id = "R1005"
+exploration = "explorations/five-track-audit/g49-subleading/d367/PROOF.md"
+status = "false"
+claim = "Exact support at D=F with integer-power polynomial vertices forces integer powers of g after integration."
+why = "OpenAI Dot built an exact counterexample in D368 (R982) with an unpaired real scalar."
+
+[[result]]
+id = "R1006"
+exploration = "explorations/five-track-audit/g49-subleading/d367-onshell/ONSHELL.md"
+status = "false"
+claim = "An even flux energy and the protected R² and D²RF² rows are enough to make the four-photon half-order vanish."
+why = "A correction c on each closed-string leg passes all three and leaves −2c/3."

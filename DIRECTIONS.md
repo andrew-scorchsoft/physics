@@ -309,11 +309,13 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D364 · Can a direct IIB pair insertion and relative supersymmetry test fix the omitted-state contribution?](#d364) | Done | In a compact Dirichlet D3 description, what is the lowest allowed physical two-closed winding-pair and four-open photon amplitude or cut, including endpoint contact companions and full relative graded state sum? Can its charge-one half-order be determined or excluded without the M5 quantum matching? |
 | Not yet | [D365 · Can the physical opposite-chirality double-soft bulk source directly read the D3 instanton square-root correction?](#d365) | Done | Can a completed four-photon plus two top axiodilaton source amplitude, in one canonical Einstein-frame hard subtraction, determine the D364 covariant Hessian of the physical charge-one D4F4 coefficient through relative square-root order, including logs? |
 | Not yet | [D366 · Can the charge-one D3 inclusive absorption be matched at moving string energy?](#d366) | Parked | Does a physical first-harmonic absorption or connected D4 displacement calculation give the required order-y⁻¹ᐟ² remainder in the common hard subtraction, including the low-energy endpoint? |
-| Not yet | [D367 · Does an exact constant-flux supersymmetry identity fix the charge-one D4 response edge?](#d367) | Active | Is the degree-eight one-instanton coefficient on a D3-brane, through relative half-order including logarithms, determined by the D-instanton (or wrapped D0) partition function in a constant worldvolume flux, and does the supersymmetry preserved by brane plus flux remove the square-root edge of the connected D4 displacement response? |
+| Not yet | [D367 · Does an exact constant-flux supersymmetry identity fix the charge-one D4 response edge?](#d367) | Done | Is the degree-eight one-instanton coefficient on a D3-brane, through relative half-order including logarithms, determined by the D-instanton (or wrapped D0) partition function in a constant worldvolume flux, and does the supersymmetry preserved by brane plus flux remove the square-root edge of the connected D4 displacement response? |
 | Not yet | [D368 · Can actual direct instanton asymptotics exclude the fractional hard remainder independently of D4?](#d368) | Done | Can a uniform weak-coupling saddle/region analysis in the direct type-IIB D(-1)/D3 description fix the physical relative square-root correction or isolate a genuine surviving term? |
 | Not yet | [D369 · Does the actual IIB equivariant supercharge and its BV measure eliminate the first half-order polynomial sector?](#d369) | Done | Can the unpaired-modulus cohomology and transverse phase symmetry proposed in D368 be established in the real D(-1)/D3 charged complex through first relative square-root order, including the necessary ghost and noncompact Ward identities? |
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Done | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
 | Not yet | [D370 · Can the first actual quantum rigid-supercharge BV trace and physical marked-source companion be evaluated?](#d370) | Done | Can one compute or exclude the charge-one weight-seven effective disk two-rigid-ghost/neutral-scalar-antifield/field-antifield trace and its matched source and annulus companions, rather than assume the exact reduced charge? |
+| Not yet | [D371 · Does the two-instanton D⁶F⁴ coefficient on a D3-brane follow E₃/₂?](#d371) | Idea | Is the charge-two D⁶F⁴ coefficient 32π⁴·√2·5/4 in the normalisation where charge one gives 32π⁴? |
+| Not yet | [D372 · Does the one-pair D(−1)–D3 annulus in constant flux contain a non-polynomial term?](#d372) | Idea | With one stretched pair kept, does the order-√g density contain a function of χ²/(g w̄w), and are its χ² slope and |F|³ coefficient zero in the four-photon subtraction? |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
@@ -4708,13 +4710,14 @@ Does a physical first-harmonic absorption or connected D4 displacement calculati
 <a id="d367"></a>
 ### D367 · Does an exact constant-flux supersymmetry identity fix the charge-one D4 response edge?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 Is the degree-eight one-instanton coefficient on a D3-brane, through relative half-order including logarithms, determined by the D-instanton (or wrapped D0) partition function in a constant worldvolume flux, and does the supersymmetry preserved by brane plus flux remove the square-root edge of the connected D4 displacement response?
 
 - **Why it matters:** D363 left the edge of the connected D4 response undetermined. If four displacements are the superspace completion of four constant fluxes, a signed trace with preserved supercharges replaces unknown noncommuting matrix elements.
 - **First step:** Derive the source reduction, the preserved supercharge in constant flux, the boundary terms at large separation and in the light-mode integral. Test against the absolute SWY coefficient and against supersymmetric and non-supersymmetric order-alpha-prime deformations. Then attack the D4 trace, order of limits and reducible exchanges.
 - **What would kill it:** A surviving boundary term, a Ward anomaly, a source structure not generated by constant flux, or an allowed supersymmetric order-alpha-prime vertex with nonzero half-order response.
+- **How it ended:** Two conditional routes give zero for the relative square-root correction and none gives a nonzero value. The first uses one exact charge and a transverse rotation. The second reduces the unknown to the separated χ² slope and the |F|³ flux energy. Neither is a physical proof: the order-√g density with the stretched pair kept has not been calculated in the hard four-photon subtraction. Nine shortcuts are recorded as false, including three of our own versions. By-product: the leading one-instanton D⁶F⁴ coefficient, 32π⁴, derived twice.
 - **Grows from:** [R764](RESULTS.md#r764), [R954](RESULTS.md#r954), [R957](RESULTS.md#r957)
 - **What we saw:** Andrew asked for an actual calculation of the D4 displacement response. The energy above threshold in that response maps to the square of the auxiliary field in the D-instanton integral, so a square-root edge is an odd power of that field.
 - **Closest published work:** D295 DIRECT metric cancellation, D345 ANNULUS, D363 TRANSFER, SWY 2602.21281v1. Searched: 31 December 2026: repository searches for localisation, constant flux, FI and noncommutative instantons. Literature search assigned to a separate agent.
@@ -4783,6 +4786,36 @@ Can one compute or exclude the charge-one weight-seven effective disk two-rigid-
 - **What we saw:** Andrew asked to continue after merging D369; pursue its explicit quantum-source trace rather than another algebraic restatement.
 - **Closest published work:** D312, D349–D350, D356, D369 OPEN-CHARGE and BV-CHARGE, D367 live 82ab7599; SWY (2.11–27), Appendix A–C, Sen and MSV. Searched: 31 Dec 2026 related searches for antifield, rigid ghost, quantum charge, marked annulus, BV Ward. D350 already computes a restricted horizontal one-parameter annulus; this is the two-ghost retained tree trace and compensated charge/source.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d370/README.md](explorations/five-track-audit/g49-subleading/d370/README.md)
+
+<a id="d371"></a>
+### D371 · Does the two-instanton D⁶F⁴ coefficient on a D3-brane follow E₃/₂?
+
+**Not scored yet · Idea**
+
+Is the charge-two D⁶F⁴ coefficient 32π⁴·√2·5/4 in the normalisation where charge one gives 32π⁴?
+
+- **Why it matters:** The charge-one value agrees with the completion Garousi conjectured in 2011. For D⁴F⁴ the higher charges are disputed: SWY report a failure and G49 argues for a miscounted power of k. The same measure enters here, so D⁶F⁴ tests both the conjecture and that count.
+- **First step:** Extend the two-photon, one-pair disk to U(2) matrices with both colour orderings (N320 warns about cutoffs), insert it in the published charge-two matrix integral, and compare with the D⁴F⁴ charge-two calculation as a control.
+- **What would kill it:** A charge-two value different from 32π⁴·√2·5/4, or an ordering contact term that makes the disk slope ambiguous.
+- **Grows from:** [R1001](RESULTS.md#r1001), [R752](RESULTS.md#r752), [R766](RESULTS.md#r766)
+- **What we saw:** The D367 scattering agent noticed that the same disk slope that enters the half-order problem gives exactly the charge-one term of E₃/₂.
+- **Closest published work:** Garousi 1108.4782 (32); Scheinpflug, Wang and Yin 2602.21281 §4 for D⁴F⁴ at higher charge. Searched: 31 December 2026: arXiv, INSPIRE and web searches, and the four papers citing 2602.21281. No charge-two D⁶F⁴ found. Zenodo only partly searched.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d367-d6f4/D6F4.md](explorations/five-track-audit/g49-subleading/d367-d6f4/D6F4.md)
+
+<a id="d372"></a>
+### D372 · Does the one-pair D(−1)–D3 annulus in constant flux contain a non-polynomial term?
+
+**Not scored yet · Idea**
+
+With one stretched pair kept, does the order-√g density contain a function of χ²/(g w̄w), and are its χ² slope and |F|³ coefficient zero in the four-photon subtraction?
+
+- **Why it matters:** Within D367 this is the one string calculation that decides the D3 four-photon half-order. Every other input is protected, checked or shown to drop out.
+- **First step:** Take the D370 scalar loop as the template: keep w, use one stub, and do the photon and massive-string parts of the annulus with one pair. Check that integrating w out reproduces the known vanishing displaced annulus.
+- **What would kill it:** A nonzero χ² slope, a |F|³ term or a mixed logarithm in the common subtraction. Any of these gives a nonzero half-order.
+- **Grows from:** [R998](RESULTS.md#r998), [R1000](RESULTS.md#r1000), [R1006](RESULTS.md#r1006)
+- **What we saw:** The referee of the on-shell route found that log(χ²/(g w̄w)) passes every protected test we have and still moves the answer.
+- **Closest published work:** D370 REGULAR-SOURCE, D345 NEUTRAL and D356 RESIDUAL; Scheinpflug, Wang and Yin 2602.21281 Appendix B. Searched: 31 December 2026: repository searches and the D367 literature note. No published one-pair annulus in constant flux found.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d367/README.md](explorations/five-track-audit/g49-subleading/d367/README.md)
 
 <a id="d38"></a>
 ### D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?

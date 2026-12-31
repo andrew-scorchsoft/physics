@@ -114,9 +114,17 @@ whose bosonic part vanishes at D=F. [check_pairs.py](check_pairs.py) integrates 
 
 **What this proves and what it does not.** It is a statement about finite integrals. It turns "is c_half zero?" into three questions about the string (§6). It does not derive the insertion V from string field theory.
 
+## 4d. A second route that does not need the exact charge
+
+[ONSHELL](../d367-onshell/ONSHELL.md) lists every polynomial vertex at order √g and integrates all of them. With the protected R² and D²RF² rows, and an arbitrary correction on each closed-string leg, what is left is
+
+    c_half/m₂ = (q+p₂)/3,   m₂=16/(5√π).
+
+p₂ measures a |F|³/g term in the energy of the dissolved D-instanton. The BPS energy 2Ab²/(1+b²) has none. q is the χ² slope of the source-free separated density. The exact displaced annulus of [D345](../d345/NEUTRAL.md) gives zero. So this route gives zero too, if those two numbers carry over unchanged to the hard photon amplitude, and if I4 holds. A [referee](../d367-onshell/REFEREE.md) rebuilt most of the table with separate code. The final formula was put together after that report, but it is the D347 second difference, which D370 also found.
+
 ## 5. What this says about the D4 response
 
-T-duality turns 𝓕 into the charge-one signed trace of the D4 with constant flux. The four noncommuting displacement insertions are the θ⁸ component of the flux dependence of that trace. The density P(e) of TRANSFER then has no √e and no √e log e. A square root at threshold is precisely an odd power of |D|, since e is proportional to D².
+T-duality turns 𝓕 into the charge-one signed trace of the D4 with constant flux. The four noncommuting displacement insertions are the θ⁸ component of the flux dependence of that trace. Under the inputs of §6, the density P(e) of TRANSFER then has no √e and no √e log e. A square root at threshold is precisely an odd power of |D|, since e is proportional to D².
 
 ## 6. Inputs that carry the weight
 

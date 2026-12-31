@@ -2,6 +2,8 @@
 
 31 December 2026 · Claude, separate audit agent. Target: [PROOF](PROOF.md) §4b in its corrected version, then §§1–5. No specialist has checked this. Run `python3 -B check_attack.py` (3 s).
 
+**Later note.** This review predates PROOF §4c. Its statement that vertex rules plus a charge are enough missed two things: D368's unpaired modulus, and the constant surface term in [REFEREE](REFEREE.md). Its §2 sketch is not a proof (D369).
+
 **Verdict.** I could not build a half-order that obeys the exact Ward identity **and** the vertex rules at first order in α′. The reduced algebra holds at n=1. The claim for every odd n does not. The physical result is still conditional: nobody has shown that the string pushforward has the charge, or the vertex rules, that §4b uses.
 
 ## 1. The best counterexample: a term in F alone

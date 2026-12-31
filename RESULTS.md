@@ -28,7 +28,8 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0201-0400](RESULTS-0201-0400.md) (197 records)
 - [R0401-0600](RESULTS-0401-0600.md) (198 records)
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
-- [R0801-1000](RESULTS-0801-1000.md) (153 records)
+- [R0801-1000](RESULTS-0801-1000.md) (157 records)
+- [R1001-1200](RESULTS-1001-1200.md) (6 records)
 
 ## Index
 
@@ -969,6 +970,16 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r994"></a> [R994](RESULTS-0801-1000.md#r994) | The matched leading relative scalar loop gives an apparent half-order overlap pole but no new distributional auxiliary contact; its marked cutoff edge… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d370/REGULAR-SOURCE.md) |
 | <a id="r995"></a> [R995](RESULTS-0801-1000.md#r995) | The actual leading retained SWY auxiliary Gaussian produces a quadratic antifield covariance with vanishing trace, while a first-order one-ghost… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d370/EFFECTIVE-TRACE.md) |
 | <a id="r996"></a> [R996](RESULTS-0801-1000.md#r996) | The exact local saturated SWY scalar curvature combination B−C+4D is invariant under the tested joint mixed/Cartesian coordinate and density… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d370/INVARIANT-RESPONSE.md) |
+| <a id="r997"></a> [R997](RESULTS-0801-1000.md#r997) | In the leading one-instanton light integral on a D3-brane, a closed, regular first-order insertion that keeps the transverse rotation, has integer… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d367/PROOF.md) |
+| <a id="r998"></a> [R998](RESULTS-0801-1000.md#r998) | Every polynomial first-order vertex of the one-instanton D(−1)–D3 light action changes the 2n-source response by P(n)/(n+1) in units of m_n√g, with P… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d367-onshell/ONSHELL.md) |
+| <a id="r999"></a> [R999](RESULTS-0801-1000.md#r999) | The reduced one-instanton D(−1)–D3 action in constant flux has no supersymmetric first-order deformation beyond changes of variables, even if the… | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d367-onshell/ONSHELL.md) |
+| <a id="r1000"></a> [R1000](RESULTS-0801-1000.md#r1000) | The charge-one half-order of the D3 four-photon coefficient is (16/(5√π))(q+p₂)/3 in the polynomial class. q is the χ² slope of the separated density… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d367/PROOF.md) |
+| <a id="r1001"></a> [R1001](RESULTS-1001-1200.md#r1001) | The leading one-instanton D⁶F⁴ coefficient on a D3-brane is 32π⁴ α′⁵τ₂^(−5/2)e^(2πiτ) K stu. | 🔗 Conditional | 👥 Found twice | [notes](explorations/five-track-audit/g49-subleading/d367-d6f4/D6F4.md) |
+| <a id="r1002"></a> [R1002](RESULTS-1001-1200.md#r1002) | The exactly known charge-one G₃⁴ coupling on a D3-brane contains no stretched-pair sources at leading order, so it cannot fix the four-photon half-order. | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d367-g3/G3ROW.md) |
+| <a id="r1003"></a> [R1003](RESULTS-1001-1200.md#r1003) | Linear supersymmetry alone does not exclude a half-order in the four-photon coefficient: ε√g(F·F)²/g² is invariant and shifts it. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d367/ATTACK.md) |
+| <a id="r1004"></a> [R1004](RESULTS-1001-1200.md#r1004) | Smoothness in the flux together with an expansion about the dissolved instanton removes every half-order term. | ❌ False |  | [notes](explorations/five-track-audit/g49-subleading/d367/PROOF.md) |
+| <a id="r1005"></a> [R1005](RESULTS-1001-1200.md#r1005) | Exact support at D=F with integer-power polynomial vertices forces integer powers of g after integration. | ❌ False |  | [notes](explorations/five-track-audit/g49-subleading/d367/PROOF.md) |
+| <a id="r1006"></a> [R1006](RESULTS-1001-1200.md#r1006) | An even flux energy and the protected R² and D²RF² rows are enough to make the four-photon half-order vanish. | ❌ False |  | [notes](explorations/five-track-audit/g49-subleading/d367-onshell/ONSHELL.md) |
 
 ## Details
 
