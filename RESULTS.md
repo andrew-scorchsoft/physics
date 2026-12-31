@@ -895,6 +895,12 @@ None of this says whether a result matters, or whether specialists already know 
 | [R921](#r921) | At fixed charge and full-rank interior stationary map a smooth compact torus Schwinger Gaussian patch has integer relative powers after the instanton… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d358/THETA.md) |
 | [R922](#r922) | Restricted leading chiral M5 four-propagator two-loop double bubble and doubled-edge triangle supersums begin at p^12 and p^10 in analytic fixed… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d358/TWO-LOOP.md) |
 | [R923](#r923) | The formal neutral KK analytic logarithm and ordinary open-channel massless threshold share the canonical two-F4 bubble normalisation. A separate… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d358/OPEN-THRESHOLD.md) |
+| [R924](#r924) | For the leading single abelian six-dimensional (2,0) tensor tree, the six-point pole sum corrected by its explicit local little-group Grassmann contact… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d359/CONTACT.md) |
+| [R925](#r925) | In the complete leading tensor six-point tree, the single-forward contact trace vanishes; paired split-triplet polynomials cancel by s+t+u=0, and the… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d359/FORWARD.md) |
+| [R926](#r926) | At fixed positive torus volume and external six-null nonzero charge q the ordinary mixed scalar bubble finite winding part reduces to the rank-one sum… | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d359/LATTICE.md) |
+| [R927](#r927) | For a canonically normalised short KK BPS scalar multiplet with regular simultaneous double-soft expansion and exact ambient tilt Ward identity, the… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d359/TILT.md) |
+| [R928](#r928) | The restricted two-angle mixed massive oscillator constant-source J^4 K^2 coefficient is nonzero with coincidence value 8π⁶ ζ(3); its finite primitive… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d359/DUAL-MIXED-FLUX.md) |
+| [R929](#r929) | An explicit Bose-symmetric Spin(5)-singlet linear-SUSY eight-point degree-eight D-term test has a nonzero p8 four-photon double-forward component in… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d359/FORWARD.md) |
 
 ## Details
 
@@ -9803,7 +9809,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Independent DBI and t8 spinor normalisations, physical two-state gluings, graph factor 1/2, independent log-product and Poisson lattice transforms, open-cut check and exact coefficients.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** This is a leading EFT lattice continuation, not the complete physical amplitude. Small-torus ultraviolet completion, other states and higher loops are not controlled.
-- **Used in:** [D359](DIRECTIONS.md#d359)
+- **Used in:** [D359](DIRECTIONS.md#d359), [D360](DIRECTIONS.md#d360)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d358/BLIND-BUBBLE.md)
 
 <a id="r917"></a>
@@ -9836,7 +9842,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Exact elementary Bessel integral and positive tail bound, two independent scaled quadratures.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** This diagnoses the nonuniform shrinking-torus EFT approximation; it does not invalidate the protected coefficient or prove a physical missing term.
-- **Used in:** [D359](DIRECTIONS.md#d359)
+- **Used in:** [D359](DIRECTIONS.md#d359), [D360](DIRECTIONS.md#d360)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d358/CUTOFF.md)
 
 <a id="r920"></a>
@@ -9869,7 +9875,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Seven 1PI topologies including tadpoles, exact Grassmann determinant gluing and Epstein identity, comparison to Carrasco–Pavao cuts.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Test vertex not an established M5 coupling. Single-cut massive tadpoles, collapsed propagators, external source contacts and UV completion remain open.
-- **Used in:** [D359](DIRECTIONS.md#d359)
+- **Used in:** [D359](DIRECTIONS.md#d359), [D360](DIRECTIONS.md#d360)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d358/TWO-LOOP.md)
 
 <a id="r923"></a>
@@ -9882,3 +9888,69 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** A forward-channel comparison in specified conventions, not the complete string annulus or globally matched local subtraction.
 - **Used in:** [D359](DIRECTIONS.md#d359)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d358/OPEN-THRESHOLD.md)
+
+<a id="r924"></a>
+### R924 · ✅ Proved
+
+**For the leading single abelian six-dimensional (2,0) tensor tree, the six-point pole sum corrected by its explicit local little-group Grassmann contact obeys all linear and R Ward identities and has the HSW exchange components. The rational superamplitude agrees with the leading HSW tree under the stated generic on-shell assumptions.**
+
+- **Why:** Three independent analytic exterior-algebra derivations, characteristic-zero full Ward coefficients, exact 21-column HSW all-B projection injectivity and 640 component arm comparisons.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Leading tree, generic rational kinematics and published single-tensor supervertex assumptions, not a new higher-order physical vertex.
+- **Used in:** [D360](DIRECTIONS.md#d360)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d359/CONTACT.md)
+
+<a id="r925"></a>
+### R925 · 🔗 Conditional
+
+**In the complete leading tensor six-point tree, the single-forward contact trace vanishes; paired split-triplet polynomials cancel by s+t+u=0, and the four external-leg singular channels vanish under a generic regulated forward deformation. With a full shift-invariant KK lattice and common subtraction the leading mixed one-loop response is the ordinary bubble and has no additional regular constant soft multiplier.**
+
+- **Why:** Independent analytic Ward and forward derivations with exact massive external labels, two momentum-conserving shear regulators, explicit all-single-cut polynomial ambiguity test, and fixed-volume scalar bound.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Restricted leading EFT/cut prescription; possible nonuniform singular angles, unknown UV completion, compact nonlocal matching and double-forward terms remain open.
+- **Used in:** [D360](DIRECTIONS.md#d360)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d359/FORWARD.md)
+
+<a id="r926"></a>
+### R926 · ✅ Proved
+
+**At fixed positive torus volume and external six-null nonzero charge q the ordinary mixed scalar bubble finite winding part reduces to the rank-one sum πy gcd(q)^2/(3|q_m−τq_n|²). Its nonprimitive threshold has square-root and endpoint log but no inverse soft power. Individual compact tensor tadpoles can have nonzero null contractions and Fourier modes, while complete shifted collapsed pairs cancel.**
+
+- **Why:** Exact Feynman/Poisson x-projection and uniform fixed-volume estimates, Gaussian tensor moments and independent numerical quadrature; algebraic momentum shifts across full KK lattice.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Scalar controls, defined local finite subtraction and fixed charge; full UV limit, outer charge sum and actual tensor numerator not inferred.
+- **Used in:** [D360](DIRECTIONS.md#d360)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d359/LATTICE.md)
+
+<a id="r927"></a>
+### R927 · 🔗 Conditional
+
+**For a canonically normalised short KK BPS scalar multiplet with regular simultaneous double-soft expansion and exact ambient tilt Ward identity, the induced-metric variation of any matched hard quadratic kernel reduces on shell to the universal leading double-soft coupling: the wavefunction derivative cancels under LSZ. Generic four-point tensor Ward classification then pins the regular soft multiplier.**
+
+- **Why:** Independent geometric variation and canonical LSZ checks, exact scalar components and 6D Grassmann quotient rank; hostile review added short-representation/pole condition.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Established DBI equivalence principle adapted to the restricted compact response. Stable isolated pole, analytic limits and exact physical matching are necessary; no string half-order conclusion.
+- **Used in:** [D360](DIRECTIONS.md#d360)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d359/TILT.md)
+
+<a id="r928"></a>
+### R928 · 🔗 Conditional
+
+**The restricted two-angle mixed massive oscillator constant-source J^4 K^2 coefficient is nonzero with coincidence value 8π⁶ ζ(3); its finite primitive first-level threshold and compact radius limits test massive excitations independently. Long eight-real-supercharge Clifford multiplets can have vanishing quadratic but nonzero quartic spin trace.**
+
+- **Why:** Exact theta ratio, independent series integration and numerical finite-radius limits; short/long multiplet character identity.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Constant-angle source, not the marked momentum derivative amplitude; higher scaled grade and no full fermion or physical UV matching.
+- **Used in:** [D360](DIRECTIONS.md#d360)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d359/DUAL-MIXED-FLUX.md)
+
+<a id="r929"></a>
+### R929 · ✅ Proved
+
+**An explicit Bose-symmetric Spin(5)-singlet linear-SUSY eight-point degree-eight D-term test has a nonzero p8 four-photon double-forward component in exact generic spinor data; linear Ward identities alone cannot require octic forward contacts to vanish.**
+
+- **Why:** Exact perfect-matching Grassmann polynomial and independent forward-first exterior contraction, nonzero forward scalar multiplier 41580 and four-photon projection 10395 in the stated multiplied normalization.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** A mathematical test supervertex, not the actual nonlinear HSW octic vertex or evidence of a nonzero physical two-loop term.
+- **Used in:** [D360](DIRECTIONS.md#d360)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d359/FORWARD.md)

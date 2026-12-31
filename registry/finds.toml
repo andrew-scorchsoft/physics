@@ -5523,3 +5523,27 @@ why = "Restricted cut check and hypothetical compact-response matching diagnosti
 [[skip]]
 result = "R923"
 why = "Known optical theorem and separate channel normalisation, not complete physical matching."
+
+[[skip]]
+result = "R924"
+why = "Reconstruction and cross-check of published leading six-point tree, not asserted novelty."
+
+[[skip]]
+result = "R925"
+why = "Conditional leading-EFT forward and mixed-response calculation; no complete physical amplitude."
+
+[[skip]]
+result = "R926"
+why = "Restricted scalar lattice and threshold controls, no new physical amplitude."
+
+[[skip]]
+result = "R927"
+why = "Conditional application of established nonlinear DBI soft equivalence principle, not a new physical protection theorem."
+
+[[skip]]
+result = "R928"
+why = "Restricted oscillator and character diagnostics, not the differentiated amplitude."
+
+[[skip]]
+result = "R929"
+why = "Explicit linear-SUSY mathematical counterexample to an overstrong inference, not actual M5 vertex or empirical prediction."

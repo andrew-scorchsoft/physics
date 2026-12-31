@@ -300,8 +300,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D356 · Can the physical source-normal beta-cubic projection and hard long numerator jets be computed together?](#d356) | Done | In the same charge-one hard section and subtraction, does the complete external ordinary gaugino/photon antifield derivative at fixed scalar position and asymptotic flux cancel the beta-cubic term after eight lifted integrations? Does the complete marked remainder have the required uniform bound? |
 | Not yet | [D357 · Does the marked two-graviton comparison survive physical four-photon amputation?](#d357) | Parked | In a common marked open–closed construction, does the two-scalar plus four-photon coefficient after removal of both scalar responses at zero total transfer agree through relative square-root order with the independently amputated four-photon coefficient? |
 | Not yet | [D358 · Can wrapped M5 and D0/D4 responses independently determine the D3 four-photon instanton correction?](#d358) | Done | Can the protected wrapped-M5 proper-time calculation be extended to the neutral four-open D4F4 response, or a T-dual D0/D4 wrapped-particle response, with a controlled decompactification and the actual string matching? |
-| Not yet | [D359 · Can the complete mixed massive M5 tensor one-loop response close the two-loop four-photon matching?](#d359) | Idea | At finite torus volume, does the full four-tensor one-loop amplitude with two zero-mode photons and two massive KK tensor legs have a nonzero delta8Q M(q)^4 term in the ordinary soft limit, including rational, tadpole and inverse-propagator contacts? Can the corresponding two-loop Fourier asymptotic and UV completion decide the physical half-order? |
+| Not yet | [D359 · Can the complete mixed massive M5 tensor one-loop response close the two-loop four-photon matching?](#d359) | Done | At finite torus volume, does the full four-tensor one-loop amplitude with two zero-mode photons and two massive KK tensor legs have a nonzero delta8Q M(q)^4 term in the ordinary soft limit, including rational, tadpole and inverse-propagator contacts? Can the corresponding two-loop Fourier asymptotic and UV completion decide the physical half-order? |
 | Not yet | [D36 · Test the charged sequence at nonzero momentum](#d36) | Done | Can a fixed analytic theory still have infinitely many areas at the same three inputs if the states are required to have no growing modes at any spatial momentum? |
+| Not yet | [D360 · Does the actual leading M5 eight-point tree cancel the p8 double-forward contact?](#d360) | Idea | In the two-forward compactified six-dimensional tensor construction, does the complete HSW eight-point tree, including its actual nonlinear contact, yield an analytic p8 four-open amplitude after all singular channels, tadpoles and collapsed denominators are matched? |
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Done | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
@@ -4554,13 +4555,14 @@ Can the protected wrapped-M5 proper-time calculation be extended to the neutral 
 <a id="d359"></a>
 ### D359 · Can the complete mixed massive M5 tensor one-loop response close the two-loop four-photon matching?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 At finite torus volume, does the full four-tensor one-loop amplitude with two zero-mode photons and two massive KK tensor legs have a nonzero delta8Q M(q)^4 term in the ordinary soft limit, including rational, tadpole and inverse-propagator contacts? Can the corresponding two-loop Fourier asymptotic and UV completion decide the physical half-order?
 
 - **Why it matters:** The formally exact one-loop bubble independently matches the known leading D3 amplitude, but massless external data cannot test the additional compact response. Controlling it would test higher-loop contamination of the proposed modular answer.
 - **First step:** Compute the massive single-forward six-point tensor state sum from 1710.02170v3 (101), including six- and eight-point contact companions, using independent massive external states and a common finite subtraction. Evaluate charge-one boundary contributions and test the shrinking-torus limit or supply a UV-complete construction.
 - **What would kill it:** A real surviving same-order matched term, or a full cancellation including the massive vertex, boundary contacts and a uniform UV completion; no conclusion from purely massless cuts or a formal determinant.
+- **How it ended:** The explicit supersymmetric six-tree contact and its regulated single-forward trace are reconstructed independently; regular mixed KK response reduces to the ordinary bubble in the leading local tensor EFT. Fixed-volume threshold and conditional tilt Ward tests corroborate it. A nonzero linear-SUSY octic double-forward test shows the next genuine gap. No physical higher-loop or small-torus completion.
 - **Grows from:** [R916](RESULTS.md#r916), [R917](RESULTS.md#r917), [R918](RESULTS.md#r918), [R919](RESULTS.md#r919), [R920](RESULTS.md#r920), [R921](RESULTS.md#r921), [R922](RESULTS.md#r922), [R923](RESULTS.md#r923)
 - **What we saw:** D358 formal one-loop M5 prediction agrees absolutely with SWY; two-loop maximal cuts start too high in external derivative degree but a compact massive-source supervertex diagnostic shows why the missing single-cut contact may matter.
 - **Closest published work:** Wen and Zhang 2004.02735v2 (65-68,77-80), Heydeman et al. 1710.02170v3 (101,133-143), Carrasco and Pavao 2307.16812 (4.84,4.87-88), CKS 2612.27028v1 and D358 TWO-LOOP. Searched: 31 December 2026 D358 primary and related literature search; no complete finite torus mixed massive external unprotected response found in limited search.
@@ -4581,6 +4583,21 @@ Can a fixed analytic theory still have infinitely many areas at the same three i
 - **What we saw:** The G15 homogeneous form and local Hessian pass even though one pointwise condition in the G12 longitudinal test fails.
 - **Closest published work:** Mohsenvand (2612.01537v2, Section XXV) asks about charged stable profiles. His common smooth family is neutral and radially unstable. Searched: 27 December 2026. Reviewed finite-momentum instabilities, coupled master systems, boundary conditions and multiplicity. Repeated for the final all-momentum claim in G16.
 - **Working notes:** [papers/gravity/gravity-16](papers/gravity/gravity-16)
+
+<a id="d360"></a>
+### D360 · Does the actual leading M5 eight-point tree cancel the p8 double-forward contact?
+
+**Not scored yet · Idea**
+
+In the two-forward compactified six-dimensional tensor construction, does the complete HSW eight-point tree, including its actual nonlinear contact, yield an analytic p8 four-open amplitude after all singular channels, tadpoles and collapsed denominators are matched?
+
+- **Why it matters:** D359 removes the leading mixed one-loop source constant yet a linear-SUSY octic contact can carry nonzero p8 double-forward trace. Computing the actual octic response is needed to test the one-loop modular prediction beyond its leading EFT calculation.
+- **First step:** Compute the full eight-point superamplitude using HSW (101),(143),(145), complete factorisation and nonlinearly realised supersymmetry or a forward tree calculation. Compare the explicit octic D-term diagnostic, regulate both forward pairs and check actual lattice finite contacts and boundary limits.
+- **What would kill it:** A surviving matched two-loop p8 term, or a complete proof of cancellation including both forward pairs and controlled ultraviolet/torus collapse; linear SUSY and maximal cuts alone do not settle it.
+- **Grows from:** [R916](RESULTS.md#r916), [R919](RESULTS.md#r919), [R922](RESULTS.md#r922), [R924](RESULTS.md#r924), [R925](RESULTS.md#r925), [R926](RESULTS.md#r926), [R927](RESULTS.md#r927), [R928](RESULTS.md#r928), [R929](RESULTS.md#r929)
+- **What we saw:** The D359 one-pair contact vanishes by rank-two spinor saturation, but an explicit Bose/R-singlet linear-SUSY octic D-term has nonzero p8 two-pair trace.
+- **Closest published work:** HSW 1710.02170v3 (101),(143),(145), Wen–Zhang 2004.02735v2 double-forward construction, Carrasco–Pavao 2307.16812 section 4.2.3, Córdova–Dumitrescu–Yin 1505.03850 and D359 FORWARD. Searched: 31 December 2026 D359 primary-source and targeted related-work searches; published uncompactified cuts and octic components, not a complete compact double-forward finite amplitude.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d359/FORWARD.md](explorations/five-track-audit/g49-subleading/d359/FORWARD.md)
 
 <a id="d37"></a>
 ### D37 · Bound the potential below in the finite-area question
