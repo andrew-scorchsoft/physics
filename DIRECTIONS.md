@@ -258,7 +258,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D292 · Which sets of charges allow a causal multi-centre solution at all?](#d292) | Idea | The matrix test needs positions that already solve Denef's equations. For which charges is there any solution with no negative eigenvalue, and is a connected family causal exactly when a flow tree ends in it? |
 | Not yet | [D293 · What do loops put back when SO(10) hides proton decay?](#d293) | Idea | At the point where every two-body proton decay cancels at tree level, how large are the decays that one-loop corrections bring back, and is there a true ceiling on the lifetime? |
 | Not yet | [D294 · Can small momentum transfers alone rule out a massive graviton?](#d294) | Idea | With momentum transfers no larger than twice the graviton mass, is there any sum rule that excludes the last line of bimetric couplings, or the best case of massive gravity? |
-| Not yet | [D295 · Does the first correction around one D-instanton on a D3-brane vanish?](#d295) | Idea | Green and Gutperle’s proposed function has no power corrections around the one-instanton D4F4 term. Does a direct string calculation at next order give zero? |
+| Not yet | [D295 · Does the first correction around one D-instanton on a D3-brane vanish?](#d295) | Done | Green and Gutperle’s proposed function has no power corrections around the one-instanton D4F4 term. Does a direct string calculation at next order give zero? |
 | Not yet | [D296 · Is the best-shaped gravity experiment the one that classical gravity can fake?](#d296) | Done | At what normalised coupling must the minimal Diósi–Penrose model have entangling capacity for two disjoint bodies, and is the bound sharp for actual shapes? |
 | Not yet | [D297 · Can a hot early universe with extra matter magnetise itself in equilibrium?](#d297) | Idea | A 2012 paper says that a lepton or baryon excess makes the hot plasma grow large-scale magnetic fields, even in full equilibrium. Is that effect exactly zero to all orders, because a uniform shift of the field is only a change of gauge? |
 | Not yet | [D298 · Can a finite shielded comb switch the DP verdict without changing the gravitational coupling?](#d298) | Done | Can two orientations of one finite device retain a measurable rate contrast at matched coupling once caps, clearances, electrostatic shielding and calibrated noise enter? |
@@ -272,6 +272,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D306 · Does the string disk force the exact quartic couplings of k D-instantons on a D3-brane?](#d306) | Done | For k D-instantons on one D3-brane, do the string disks themselves fix every leading coupling of the zero modes, including the coefficient of a double-trace term |Tr W|², without assuming the supersymmetric matrix model? |
 | Not yet | [D307 · Does string field theory integrate two D-instantons over the ordinary real cycle, once?](#d307) | Done | For two D-instantons on a D3-brane, does the string field theory contour become the Hermitian matrix integral with weight one, or does it pick up another cycle when the instantons come close together? |
 | Not yet | [D308 · Does the D3-coupled OSFT cycle push forward to the real zero-mode thimble?](#d308) | Idea | Can one derive a controlled real gauge-fixed normal form and a uniform scaling-limit tail bound for the actual D(-1)/D3 string-field integral, excluding additional leading cycles? |
+| Not yet | [D309 · Can the full first half-order D3 one-instanton correction be reduced to the protected metric class?](#d309) | Idea | Do all physical O(√g_s) source, vacuum and measure terms cancel with matched OSFT/BV subtractions, or does a nonzero complete local eight-derivative coefficient survive? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -3860,17 +3861,18 @@ With momentum transfers no larger than twice the graviton mass, is there any sum
 <a id="d295"></a>
 ### D295 · Does the first correction around one D-instanton on a D3-brane vanish?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Green and Gutperle’s proposed function has no power corrections around the one-instanton D4F4 term. Does a direct string calculation at next order give zero?
 
 - **Why it matters:** A nonzero result would challenge this specific modular function. A cancellation would motivate looking for a protection mechanism without establishing one.
 - **First step:** Set up the next-order diagrams with the string field theory method of 2602.21281, and count which ones can contribute.
 - **What would kill it:** The next-order calculation needs terms that nobody can fix yet, or the answer is already in print.
+- **How it ended:** R755–757. Native study finds explicit all-leading-data modular ambiguity, exact cancellation within gauged two-derivative metric class, and half-order power-counting/matching target. Full physical coefficient not calculated; see D309.
 - **Grows from:** [R739](RESULTS.md#r739)
 - **What we saw:** The single-instanton terms agree at leading order. Going one order higher tests the proposal independently of the multi-instanton dispute.
 - **Closest published work:** Scheinpflug, Wang and Yin 2602.21281 have the leading order and the method. Green and Gutperle hep-th/0002011. Searched: 30 December 2026. The search for Gravity 49, plus two arXiv queries.
-- **Working notes:** [papers/gravity/gravity-49/README.md](papers/gravity/gravity-49/README.md)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/README.md](explorations/five-track-audit/g49-subleading/README.md)
 
 <a id="d296"></a>
 ### D296 · Is the best-shaped gravity experiment the one that classical gravity can fake?
@@ -4080,6 +4082,21 @@ Can one derive a controlled real gauge-fixed normal form and a uniform scaling-l
 - **What we saw:** D307 disproved the naive fixed-action Wick rotation and proved real-cycle regulator robustness, isolating the missing global input.
 - **Closest published work:** Sen 2104.11109 and 2012.00041; Asakawa, Matsuura and Ohta hep-th/0604104; Vošmera 1910.00538. Searched: 31 December 2026, D307 physical-route source review; broader OSFT search needed if restarted.
 - **Working notes:** [explorations/five-track-audit/g49-physical-action/d307/PHYSICAL-ROUTE.md](explorations/five-track-audit/g49-physical-action/d307/PHYSICAL-ROUTE.md)
+
+<a id="d309"></a>
+### D309 · Can the full first half-order D3 one-instanton correction be reduced to the protected metric class?
+
+**Not scored yet · Idea**
+
+Do all physical O(√g_s) source, vacuum and measure terms cancel with matched OSFT/BV subtractions, or does a nonzero complete local eight-derivative coefficient survive?
+
+- **Why it matters:** Tests an independent prediction of Green–Gutperle, unlike the leading all-k calculation; the specified metric class cancels but the full physical interaction may lie outside it.
+- **First step:** Audit D295, then match the surviving one-/two-photon, vacuum sextic/four-Ramond, annulus and source/measure terms in one consistent scheme.
+- **What would kill it:** A complete nonzero coefficient falsifies the conjecture, or prove all terms cancel under the actual action and source measure. An isolated term or generic symmetry does not decide it.
+- **Grows from:** [R755](RESULTS.md#r755), [R756](RESULTS.md#r756), [R757](RESULTS.md#r757)
+- **What we saw:** D295 derived a conditional Gibbons–Hawking weight cancellation but explicit allowed formal terms remain.
+- **Closest published work:** SWY 2602.21281; Green and Gutperle hep-th/0002011; Sen 2002.04043; Agmon et al 2205.00609; Vošmera 1910.00538. Searched: 31 December 2026: D295 primary-source review; no direct D3 subleading calculation located.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/README.md](explorations/five-track-audit/g49-subleading/README.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

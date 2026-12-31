@@ -4670,7 +4670,9 @@ notes = "papers/gravity/gravity-48/README.md"
 [[direction]]
 id = "D295"
 title = "Does the first correction around one D-instanton on a D3-brane vanish?"
-status = "idea"
+status = "done"
+outcome = "R755–757. Native study finds explicit all-leading-data modular ambiguity, exact cancellation within gauged two-derivative metric class, and half-order power-counting/matching target. Full physical coefficient not calculated; see D309."
+verdict = "PARTIAL. Conditional subset cancellation and independent symmetry obstruction. No physical next-order coefficient."
 question = "Green and Gutperle’s proposed function has no power corrections around the one-instanton D4F4 term. Does a direct string calculation at next order give zero?"
 why = "A nonzero result would challenge this specific modular function. A cancellation would motivate looking for a protection mechanism without establishing one."
 first = "Set up the next-order diagrams with the string field theory method of 2602.21281, and count which ones can contribute."
@@ -4679,7 +4681,7 @@ from = ["R739"]
 spark = "The single-instanton terms agree at leading order. Going one order higher tests the proposal independently of the multi-instanton dispute."
 closest = "Scheinpflug, Wang and Yin 2602.21281 have the leading order and the method. Green and Gutperle hep-th/0002011."
 searched = "30 December 2026. The search for Gravity 49, plus two arXiv queries."
-notes = "papers/gravity/gravity-49/README.md"
+notes = "explorations/five-track-audit/g49-subleading/README.md"
 
 [[direction]]
 id = "D296"
@@ -4886,3 +4888,17 @@ spark = "D307 disproved the naive fixed-action Wick rotation and proved real-cyc
 closest = "Sen 2104.11109 and 2012.00041; Asakawa, Matsuura and Ohta hep-th/0604104; Vošmera 1910.00538."
 searched = "31 December 2026, D307 physical-route source review; broader OSFT search needed if restarted."
 notes = "explorations/five-track-audit/g49-physical-action/d307/PHYSICAL-ROUTE.md"
+
+[[direction]]
+id = "D309"
+title = "Can the full first half-order D3 one-instanton correction be reduced to the protected metric class?"
+status = "idea"
+question = "Do all physical O(√g_s) source, vacuum and measure terms cancel with matched OSFT/BV subtractions, or does a nonzero complete local eight-derivative coefficient survive?"
+why = "Tests an independent prediction of Green–Gutperle, unlike the leading all-k calculation; the specified metric class cancels but the full physical interaction may lie outside it."
+first = "Audit D295, then match the surviving one-/two-photon, vacuum sextic/four-Ramond, annulus and source/measure terms in one consistent scheme."
+kill = "A complete nonzero coefficient falsifies the conjecture, or prove all terms cancel under the actual action and source measure. An isolated term or generic symmetry does not decide it."
+from = ["R755", "R756", "R757"]
+spark = "D295 derived a conditional Gibbons–Hawking weight cancellation but explicit allowed formal terms remain."
+closest = "SWY 2602.21281; Green and Gutperle hep-th/0002011; Sen 2002.04043; Agmon et al 2205.00609; Vošmera 1910.00538."
+searched = "31 December 2026: D295 primary-source review; no direct D3 subleading calculation located."
+notes = "explorations/five-track-audit/g49-subleading/README.md"

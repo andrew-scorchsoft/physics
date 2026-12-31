@@ -4729,3 +4729,6 @@ Every result that still stands is either above or here.
 | [R712](RESULTS.md#r712) | One controlled negative test of the growing-lead proposal. The general refocusing question and a full specialist priority check remain open. |
 | [R753](RESULTS.md#r753) | The squared trace and its volume dependence are known physics. This records when the divisor sum stops applying. |
 | [R754](RESULTS.md#r754) | Technical strengthening and limitation of the R749 calculation; general thimble and regulator arguments are standard, and separate novelty of this application has not been established. |
+| [R755](RESULTS.md#r755) | Explicit strengthening of SWY's known modular ambiguity; priority for this construction not established, and no physical completion claimed. |
+| [R756](RESULTS.md#r756) | Useful conditional matching theorem; Gibbons–Hawking and supersymmetric gauging are known and priority of this application is unverified. |
+| [R757](RESULTS.md#r757) | Partial technical power count and matching checklist, not a completed physical amplitude or novelty claim. |

@@ -6679,3 +6679,30 @@ checked = "again"
 claim = "For corrected H1 at fixed k on the real Euclidean prequotient matrix cycle, a positive definite quadratic regulator makes the real plane the single stable thimble of the origin. Under R749's dyadic bounds, its removal with bounded order-h fermion mass recovers the original integral. A straight fixed-action relative-time Wick rotation is obstructed by exponential growth at infinity already at k = 2."
 why = "Euler homogeneity and the stable manifold theorem identify the real thimble. Pfaffian deletion counts leave strictly positive regulator powers at all cluster nodes. An embedded noncommuting SU(2) pair exhibits the growth cone. Fresh independent reviewers challenged both proofs."
 weak = "The regulator must damp all tree scales and have no uncancelled inverse-h normalization. Physical spectator separation h is not established to do this. This does not fix the full D3-coupled OSFT integration class or exclude additional independent leading cycles. No specialist review."
+
+[[result]]
+id = "R755"
+exploration = "explorations/five-track-audit/g49-subleading/SYMMETRY.md"
+status = "proved"
+checked = "again"
+claim = "For every r>0 the real smooth modular invariant deformation H_r=y^12(Δ overline(E4³)+c.c.)/E_(12+r) preserves every fixed-charge leading instanton coefficient and all algebraic or logarithmic perturbative terms but changes the relative g_s^r one-instanton coefficient."
+why = "Lattice modularity and positivity of Eisenstein denominator; weighted Fourier convolution bounds; explicit mixed-scalar local D-term Grassmann certificate. Independent cold review and finite Fourier checks pass."
+weak = "This is mathematical underdetermination, not a claim that H_r is physically realised or admits nonlinear string-theory completion. Linearised SUSY alone does not fix it. Earlier SWY notes generic Maass cusp ambiguity."
+
+[[result]]
+id = "R756"
+exploration = "explorations/five-track-audit/g49-subleading/DIRECT.md"
+status = "conditional"
+checked = "again"
+claim = "In the standard gauged two-derivative single-hypermultiplet model with complete tri-holomorphic U(1) moment map, fixed Haar fibre, specified mathematical measure and purely linear moment-map photon sources, hyperkähler metric deformations cancel from the four-source integral pointwise to all orders."
+why = "Gibbons–Hawking volume V times six-real Gaussian V³ times paired odd determinant V^-4 equals one; full moment-map Gaussian then independent of metric. Independent reviewer checked SWY measure and source contact. Exact radial response and coordinate-redefinition identities corroborate."
+weak = "The actual SFT action, higher interactions, Jacobian and photon sources have not been matched to this restricted class; full FI shift changes the observable. Not a proof of physical NLO cancellation."
+
+[[result]]
+id = "R757"
+exploration = "explorations/five-track-audit/g49-subleading/POWER-COUNT.md"
+status = "conditional"
+checked = "again"
+claim = "The formal corrected single-instanton zero-mode expansion first allows relative sqrt(g_s) corrections. The isolated polynomial half-order coefficient is radially integrable under the stated grading; simple Grassmann saturation and metric cancellation do not eliminate every allowed interaction class."
+why = "Disk/annulus grading, charge and SU4 symmetry and radial estimates. Conditional exact Goldstino pull prunes several source classes; a toy mixed four-Ramond contraction survives. Explicit finite scalar matching formula and independent IR/measure analysis isolate remaining terms."
+weak = "Formal grading and toy coefficients do not establish a physical correction. Need all matched vertices, auxiliary/ghost terms, nonlinear source Ward identities, subtraction and tail control. The first physical coefficient is unresolved."

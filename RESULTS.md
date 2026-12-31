@@ -773,6 +773,9 @@ None of this says whether a result matters, or whether specialists already know 
 | [R752](#r752) | For k D-instantons on one D3-brane of infinite volume, the string disks give the supersymmetric zero-mode action at leading order. The quartic is Tr WᶜWᶜ/(16C) with no squared trace, for every k. The relative sign in the moment map and all six fermion couplings, up to field redefinition, are those needed for the divisor sum. | 🔗 Conditional | 👥 Found twice | [notes](explorations/five-track-audit/g49-physical-action/README.md) |
 | [R753](#r753) | If the D3-brane has finite volume V₄, the disk also gives a squared trace of the moment map, with relative size v = (2π)⁴α′²/V₄. The k-instanton coefficient relative to k = 1 is then multiplied by ((1+v)/(1+kv))^(7/2), so the divisor sum holds only at infinite volume. | 🔗 Conditional |  | [notes](explorations/five-track-audit/g49-physical-action/README.md) |
 | [R754](#r754) | For corrected H1 at fixed k on the real Euclidean prequotient matrix cycle, a positive definite quadratic regulator makes the real plane the single stable thimble of the origin. Under R749's dyadic bounds, its removal with bounded order-h fermion mass recovers the original integral. A straight fixed-action relative-time Wick rotation is obstructed by exponential growth at infinity already at k = 2. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-physical-action/d307/README.md) |
+| [R755](#r755) | For every r>0 the real smooth modular invariant deformation H_r=y^12(Δ overline(E4³)+c.c.)/E_(12+r) preserves every fixed-charge leading instanton coefficient and all algebraic or logarithmic perturbative terms but changes the relative g_s^r one-instanton coefficient. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/SYMMETRY.md) |
+| [R756](#r756) | In the standard gauged two-derivative single-hypermultiplet model with complete tri-holomorphic U(1) moment map, fixed Haar fibre, specified mathematical measure and purely linear moment-map photon sources, hyperkähler metric deformations cancel from the four-source integral pointwise to all orders. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/DIRECT.md) |
+| [R757](#r757) | The formal corrected single-instanton zero-mode expansion first allows relative sqrt(g_s) corrections. The isolated polynomial half-order coefficient is radially integrable under the stated grading; simple Grassmann saturation and metric cancellation do not eliminate every allowed interaction class. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/POWER-COUNT.md) |
 
 ## Details
 
@@ -8433,3 +8436,36 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** The regulator must damp all tree scales and have no uncancelled inverse-h normalization. Physical spectator separation h is not established to do this. This does not fix the full D3-coupled OSFT integration class or exclude additional independent leading cycles. No specialist review.
 - **Used in:** [D308](DIRECTIONS.md#d308)
 - **Source:** [notes](explorations/five-track-audit/g49-physical-action/d307/README.md)
+
+<a id="r755"></a>
+### R755 · ✅ Proved
+
+**For every r>0 the real smooth modular invariant deformation H_r=y^12(Δ overline(E4³)+c.c.)/E_(12+r) preserves every fixed-charge leading instanton coefficient and all algebraic or logarithmic perturbative terms but changes the relative g_s^r one-instanton coefficient.**
+
+- **Why:** Lattice modularity and positivity of Eisenstein denominator; weighted Fourier convolution bounds; explicit mixed-scalar local D-term Grassmann certificate. Independent cold review and finite Fourier checks pass.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** This is mathematical underdetermination, not a claim that H_r is physically realised or admits nonlinear string-theory completion. Linearised SUSY alone does not fix it. Earlier SWY notes generic Maass cusp ambiguity.
+- **Used in:** [D309](DIRECTIONS.md#d309)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/SYMMETRY.md)
+
+<a id="r756"></a>
+### R756 · 🔗 Conditional
+
+**In the standard gauged two-derivative single-hypermultiplet model with complete tri-holomorphic U(1) moment map, fixed Haar fibre, specified mathematical measure and purely linear moment-map photon sources, hyperkähler metric deformations cancel from the four-source integral pointwise to all orders.**
+
+- **Why:** Gibbons–Hawking volume V times six-real Gaussian V³ times paired odd determinant V^-4 equals one; full moment-map Gaussian then independent of metric. Independent reviewer checked SWY measure and source contact. Exact radial response and coordinate-redefinition identities corroborate.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The actual SFT action, higher interactions, Jacobian and photon sources have not been matched to this restricted class; full FI shift changes the observable. Not a proof of physical NLO cancellation.
+- **Used in:** [D309](DIRECTIONS.md#d309)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/DIRECT.md)
+
+<a id="r757"></a>
+### R757 · 🔗 Conditional
+
+**The formal corrected single-instanton zero-mode expansion first allows relative sqrt(g_s) corrections. The isolated polynomial half-order coefficient is radially integrable under the stated grading; simple Grassmann saturation and metric cancellation do not eliminate every allowed interaction class.**
+
+- **Why:** Disk/annulus grading, charge and SU4 symmetry and radial estimates. Conditional exact Goldstino pull prunes several source classes; a toy mixed four-Ramond contraction survives. Explicit finite scalar matching formula and independent IR/measure analysis isolate remaining terms.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Formal grading and toy coefficients do not establish a physical correction. Need all matched vertices, auxiliary/ghost terms, nonlinear source Ward identities, subtraction and tail control. The first physical coefficient is unresolved.
+- **Used in:** [D309](DIRECTIONS.md#d309)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/POWER-COUNT.md)
