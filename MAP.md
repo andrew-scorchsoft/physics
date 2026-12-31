@@ -642,6 +642,8 @@ Red outline: failed. Dashed outline: superseded.
 | [R889](RESULTS.md#r889) For the two local nested NS sections the shift of a Ramond wall cancels against the picture and angular interfaces. With identical three-NS vertices the specified formal full-arc completion leaves 4 pi i log(1-b) in stripped units. | None | [D352](DIRECTIONS.md#d352) |
 | [R890](RESULTS.md#r890) The pure DD Ramond bubble of the preserved free parameter has zero ground output. Its picture displacement is invisible to the zero-momentum translation bra but has a nonzero cubic-order matrix element on a compact mixed NS marked self-sew. | None | [D352](DIRECTIONS.md#d352) |
 | [R891](RESULTS.md#r891) On the ordinary D3 massless Ramond strip a compact asymmetric change of mixed disk picture gives a nonzero longitudinal finite change cancelled by its ghost wall. The displaced dotted two-end derivatives in the indicated charts give L times the signed residues. | None | [D352](DIRECTIONS.md#d352) |
+| [R894](RESULTS.md#r894) The outer three-puncture mixed NS and R ground trace through a pure DD NS neck vanishes at coincidence in the specified genuine all-mark cluster, including the active raised R ghost partner. The fixed free displaced Wick continuation has the same paired cancellation in the stated section. | None | [D354](DIRECTIONS.md#d354) |
+| [R898](RESULTS.md#r898) On the same outer three-puncture NS disk a level-one GSO ghost descendant Z=c d^2xi exp(-2phi) gives a nonzero two-placement difference proportional to -(u-v)/[(u-a)(v-a)], even though the ground test Y cancels. The allowed c dη inner vertical test also has a nonzero reflected rational shape with O(epsilon^(5/2)) collar bound. | None | [D354](DIRECTIONS.md#d354) |
 
 ## The thread running through it
 

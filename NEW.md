@@ -4820,3 +4820,9 @@ Every result that still stands is either above or here.
 | [R890](RESULTS.md#r890) | Useful finite-seam test for the D3 calculation, restricted to one free parameter and a particular paired surface. No global projection or priority claim. |
 | [R891](RESULTS.md#r891) | Restricted change of source prescription, without a measurement of its absolute value. |
 | [R892](RESULTS.md#r892) | Specialised physical cut restrictions and kernel bounds without a full physical coefficient. |
+| [R893](RESULTS.md#r893) | Restricted genuine ground collar tests in the existing marked seam investigation, not a completed physical coefficient. |
+| [R894](RESULTS.md#r894) | Ground factorization benchmark, not full state pairing or a priority claim. |
+| [R895](RESULTS.md#r895) | Component-level source transport test of existing scalar disk result, with matched normal term and absolute source comparison still open. |
+| [R896](RESULTS.md#r896) | Exact conditional radial diagnostic for nonanalytic profiles, not an identified physical logarithm. |
+| [R897](RESULTS.md#r897) | Hostile mathematical control for joint regularity, not an observed or calculated physical correction. |
+| [R898](RESULTS.md#r898) | Specific finite-level component of an existing marked corner investigation; inner comparison and novelty remain open. |

@@ -49,7 +49,7 @@ The same argument applies to the body part of a regular gauge-period factor, aft
 
 Consequently WARD (5) needs strengthening to a uniform statement in the simultaneous h=tH, YbarY=t r limit, with odd/source derivatives taken before restriction. One sufficient route is to prove the above remainder plus the exterior bound for the calibrated body and separately control marked terms. Alternatively directly evaluate the weighted difference of the actual retained-light pushforward before expanding in g at fixed h. The D351 marked seam demonstrates why a projection at finite radius alone cannot supply this bound. The counterexample shows why a formally exact coincidence derivative alone cannot supply it either.
 
-Reproduce check_d352_hostile.py. Its symbolic derivative and limit checks are exact; integration checks illustrate the analytic positive result. It does not calculate an SFT vertex or prove the physical coefficient.
+Reproduce check_hostile.py. Its symbolic derivative and limit checks are exact; integration checks illustrate the analytic positive result. It does not calculate an SFT vertex or prove the physical coefficient.
 
 ### Optional stronger algebraic control: include the protected zeros
 

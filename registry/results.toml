@@ -7498,3 +7498,57 @@ checked = "again"
 claim = "In the isolated simultaneous physical massless cuts with one centre the dotted degree budget is 4m0+2m1=8. The exceptional three-cylinder four-photon coefficient vanishes at zero total spectator transfer on the generic specified rays. Scalar convolutions are bounded at fixed positive unequal stubs."
 why = "Complementary on-shell multiplet pairing, independent open factorisation test, generic pole estimates and both Schwinger and position-space threshold checks."
 weak = "Only separated maximal cuts and the stated Euclidean bounds. Cancelled propagators, lower cuts and absolute local terms are outside the result."
+
+[[result]]
+id = "R893"
+exploration = "explorations/five-track-audit/g49-subleading/d352/SEAM.md"
+status = "conditional"
+checked = "again"
+claim = "In the specified nested DD collars the bulk-lambda cap has only the translation ground projection, the bulk-chi raised ground output and exceptional ghost test vanish at zero DD momentum, and genuine chi-lambda Ramond ground propagation has no logarithmic residue. The allowed same-side separated seam also has an O(delta^3) bound."
+why = "Explicit zero-level picture and ghost inventory, angular normalization and integral, and separate hostile check of negative-picture and raised dual closure."
+weak = "Local specified retained sectors and compact shapes only; no full massive sum, simultaneous corner or quantum exterior source matching."
+
+[[result]]
+id = "R894"
+exploration = "explorations/five-track-audit/g49-subleading/d352/CORNER.md"
+status = "conditional"
+checked = "again"
+claim = "The outer three-puncture mixed NS and R ground trace through a pure DD NS neck vanishes at coincidence in the specified genuine all-mark cluster, including the active raised R ghost partner. The fixed free displaced Wick continuation has the same paired cancellation in the stated section."
+why = "Independent BPZ, opposite GSO spin and parity counting, zero-modulus BRST transport and direct free Wick selection reviewed independently."
+weak = "Only the specified outer ground contraction; actual exceptional algebraic contacts, higher levels and raw master identity are not a Siegel propagator. BRST transport does not extend to positive h."
+
+[[result]]
+id = "R895"
+exploration = "explorations/five-track-audit/g49-subleading/d352/PROBES.md"
+status = "conditional"
+checked = "again"
+claim = "The actual generic-momentum scalar form factor gives relative g_B Q H(Q)/(4 pi h) from one long retained NS sewing. With a common translation endpoint normalization the mixed R normal angular term cancels the NS normal term; the remaining restricted RR phase coefficient is strictly momentum-dependent."
+why = "Independent scalar Gaussian normalization, finite angular quadrature and Ramond spin-charge count with opposite determinant derivatives."
+weak = "Component only, counted once in the joint quartic integral. Absolute physical scalar phase, lifted probe rows, other seams and ordinary external antifields remain open."
+
+[[result]]
+id = "R896"
+exploration = "explorations/five-track-audit/g49-subleading/d352/THRESHOLD.md"
+status = "proved"
+checked = "again"
+claim = "For the common body power h^p in the real leading radial measure, divided by each m_n, the curvature and stationary weights are respectively (p+1)(p+3)/24 and (p-1)(p+1)/24 times the common Mellin factor. For h log h the curvature log coefficient is four times the finite stationary coefficient."
+why = "Exact gamma moments and derivative, independent derivations and numerical quadrature, with explicit bounded exterior and uniform remainder conditions."
+weak = "Conditional application to a physical density; no actual nonanalytic correction identified."
+
+[[result]]
+id = "R897"
+exploration = "explorations/five-track-audit/g49-subleading/d352/HOSTILE.md"
+status = "proved"
+checked = "author"
+claim = "A scalar profile g h^3/(h^2+g)^2 has zero fixed-g first derivative at h=0 and zero separated leading difference but nonzero joint half-order curvature, with an exact positive integral. A regular retained radial term instead gives a common divided moment."
+why = "Explicit threshold scaling, gamma and positive Laplace integral, independent numerical methods in one author check; algebraic protected-zero control."
+weak = "Mathematical nonuniform profile, not a string vertex or evidence of a physical anomaly."
+
+[[result]]
+id = "R898"
+exploration = "explorations/five-track-audit/g49-subleading/d352/CORNER.md"
+status = "conditional"
+checked = "again"
+claim = "On the same outer three-puncture NS disk a level-one GSO ghost descendant Z=c d^2xi exp(-2phi) gives a nonzero two-placement difference proportional to -(u-v)/[(u-a)(v-a)], even though the ground test Y cancels. The allowed c dη inner vertical test also has a nonzero reflected rational shape with O(epsilon^(5/2)) collar bound."
+why = "Direct b-ghost determinant and two superghost derivative terms, with independent charge and shape reconstruction. Explicit example at fixed finite coordinates."
+weak = "Both representatives have separate stripped factors; no complete inverse BPZ contraction or physical finite remainder. An excited test is not itself BRST closed."
