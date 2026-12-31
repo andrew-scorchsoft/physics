@@ -1204,7 +1204,7 @@ id = "P79"
 title = "How fast does a pair of null quadrupole tubes decay with a moving cut?"
 expect = "For the normalised D315 tubes, 1/[24 (4π)³ (T+S)³]. At T=2/g, S=5/√g the leading power is g³ and the relative √g coefficient is −15/2."
 because = "The traceless fourth moment selects two pairings and cancels both denominators. Control for isolated massless numerators only."
-from = ["D315"]
+from = ["R783"]
 where = "explorations/five-track-audit/g49-subleading/d315/START.md. Independent position-space test including T=3 and S=5."
 fails_if = "Wrong coefficient, power or dependence on the split after recombination."
 rivals = "A scalar numerator or an omitted mixed short-long contribution changes the result."
