@@ -4782,3 +4782,12 @@ Every result that still stands is either above or here.
 | [R852](RESULTS.md#r852) | A finite coordinate and section diagnostic without a physical coefficient. |
 | [R853](RESULTS.md#r853) | Application of massless representation theory and heat-kernel identities to selected isolated channels. |
 | [R854](RESULTS.md#r854) | Conditional single-source moment interpolation. It supplies no measured ordinary correction. |
+| [R855](RESULTS.md#r855) | Explicit geometric oscillator application with independent checks; full physical transfer and comprehensive priority search remain open. |
+| [R856](RESULTS.md#r856) | Conditional geometric oscillator asymptotics; not yet the physical saturated slopes. |
+| [R857](RESULTS.md#r857) | Extension of prior source-only oscillator character by analyticity and a frame check. |
+| [R858](RESULTS.md#r858) | Specific source-matching calculation and known twist spectrum; physical quantum comparison still required. |
+| [R859](RESULTS.md#r859) | Physical chart and finite cutoff diagnostics, not a complete density. |
+| [R860](RESULTS.md#r860) | Conditional finite-topology/derivative selection and known tree-coupling computation. |
+| [R861](RESULTS.md#r861) | Exact scoped Gaussian identities and power-counting, physical uniformity remains open. |
+| [R862](RESULTS.md#r862) | Explicit extension of an established contemporary disk-action test; no priority claim. |
+| [R863](RESULTS.md#r863) | Elementary Fourier transform of the previously derived finite tachyon representative. |

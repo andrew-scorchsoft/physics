@@ -285,7 +285,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D330 · Can a defect-retaining, level-uniform BV normal form fix the leading D3 integration class?](#d330) | Done | For the full physical D(-1)/D3 integration prescription, can one retain the rank-defect modes and control the effective odd row weights and normalised heavy superdeterminant uniformly at every separation and field level, then certify the rapid-decay class and multiplicity? |
 | Not yet | [D331 · Can the stabilized rectangular tachyon core be treated with its full supersymmetric boundary evolution?](#d331) | Idea | Can the exact rectangular-to-square finite-profile homotopy be implemented with all light Chan–Paton channels and derivative/fermion insertions in the worldsheet and matched quantum BV measure, producing a uniform physical leading contour argument? |
 | Not yet | [D34 · Keep the gravity law fixed as precision improves](#d34) | Done | Can one fixed analytic action realise the noisy shear lower bounds at arbitrarily many error scales with the same measured mass, charge and chemical potential? |
-| Not yet | [D345 · Can one compute the fully saturated three-slope test in a common physical D3 source frame?](#d345) | Idea | For the actual cyclic projected single-instanton prescription, what is the weighted relative h coefficient 5S₀−7S₁+3S₂ after integrating all eight lifted modes, and does the common joined-source finite part preserve it? |
+| Not yet | [D345 · Can one compute the fully saturated three-slope test in a common physical D3 source frame?](#d345) | Done | For the actual cyclic projected single-instanton prescription, what is the weighted relative h coefficient 5S₀−7S₁+3S₂ after integrating all eight lifted modes, and does the common joined-source finite part preserve it? |
+| Not yet | [D346 · Can the geometric saturated cylinder be transferred to the covariant quantum source without a half-order contact?](#d346) | Idea | Does the exact geometric D(-1)/D3 source oscillator cancellation extend to the common physical cyclic off-shell BV chart, including all-source and neutral measure maps, exceptional states, covariant independent momentum sewings and joined finite contacts? |
 | Not yet | [D35 · Can scalar stability alone force finitely many areas?](#d35) | Done | In a fixed analytic theory with the boundary conditions of G14, does nonnegativity of the homogeneous scalar form suffice for finite area sets at fixed mass, charge and chemical potential without the pointwise radial inequality? |
 | Not yet | [D36 · Test the charged sequence at nonzero momentum](#d36) | Done | Can a fixed analytic theory still have infinitely many areas at the same three inputs if the states are required to have no growing modes at any spatial momentum? |
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Done | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
@@ -4300,17 +4301,33 @@ Can one fixed analytic action realise the noisy shear lower bounds at arbitraril
 <a id="d345"></a>
 ### D345 · Can one compute the fully saturated three-slope test in a common physical D3 source frame?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 For the actual cyclic projected single-instanton prescription, what is the weighted relative h coefficient 5S₀−7S₁+3S₂ after integrating all eight lifted modes, and does the common joined-source finite part preserve it?
 
 - **Why it matters:** One combination decides the unprotected charge-one half-order if the physical local source comparison holds. The lower-order Ward test still needs a uniform remainder.
 - **First step:** At positive separation take source derivatives of the physical mixed cylinder including the neutral Berezinian, exceptional and ghost partners. Compare the saturated result with one common hard amplitude subtraction including inverse-propagator contacts and varying both window splits.
 - **What would kill it:** An invariant value after common matching and a uniform contour estimate, or a physical lower-order contribution outside the stated grading. A model profile or another stub cancellation alone is insufficient.
+- **How it ended:** Exact all-eight geometric zero-flux oscillator trace lacks next separation power; finite-angle oscillator parity, charged frame/finite-angle projections, neutral common-cut and regular joined-soft exclusions support geometric zero slopes. Actual covariant BV source transport, exceptional contacts and uniformity are not established.
 - **Grows from:** [R850](RESULTS.md#r850), [R851](RESULTS.md#r851), [R852](RESULTS.md#r852), [R853](RESULTS.md#r853)
 - **What we saw:** The individual charged frames have a five-dimensional redundancy. A neutral density trades against the two odd pole residues without changing the saturated measurements.
 - **Closest published work:** SWY 2602.21281v1 §§2–3, LSWY 1503.02077v3 §3, Compagnin and Schachner 2612.31208v1 §5.2. Searched: 31 December 2026. D315 screen including December 2026 D3 modular couplings, mixed open-string cylinders, BV source transport and odd saturation. No matched evaluation located.
-- **Working notes:** [explorations/five-track-audit/g49-subleading/d315/README.md](explorations/five-track-audit/g49-subleading/d315/README.md)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d345/README.md](explorations/five-track-audit/g49-subleading/d345/README.md)
+
+<a id="d346"></a>
+### D346 · Can the geometric saturated cylinder be transferred to the covariant quantum source without a half-order contact?
+
+**Not scored yet · Idea**
+
+Does the exact geometric D(-1)/D3 source oscillator cancellation extend to the common physical cyclic off-shell BV chart, including all-source and neutral measure maps, exceptional states, covariant independent momentum sewings and joined finite contacts?
+
+- **Why it matters:** D345 obtains the geometric full eight-source zero-flux trace and a finite-angle parity test; the remaining physical issue is now focused on the off-shell map and contacts, not the source-only oscillator tower.
+- **First step:** Construct a common gluing/PCO and source-differentiated BV transfer between the GS geometric supersymmetry orbit and the actual SWY RNS vertices at positive separation. Derive q-dependent covariant tensor and inverse-propagator contact terms before saturation; match them to joined hard vertices and density, keeping the exact light Gaussian and uniform grade estimates.
+- **What would kill it:** A verified complete source and measure transfer with matched local contacts and global uniform bound, or an explicit physical mismatch that changes the weighted S or E. A mere lightcone frame rotation or another conditional regular-block cancellation is insufficient.
+- **Grows from:** [R855](RESULTS.md#r855), [R856](RESULTS.md#r856), [R858](RESULTS.md#r858), [R859](RESULTS.md#r859), [R860](RESULTS.md#r860), [R861](RESULTS.md#r861)
+- **What we saw:** The odd-winding Mellin pole cancels in the dynamical geometric trace; finite-angle oscillator and charged physical spectrum agree in the specified sectors, but q-dependent lightcone/off-shell BV mapping persists.
+- **Closest published work:** Green–Gutperle hep-th/9604091v1; Morales–Scrucca–Serone hep-th/9801183v3; SWY 2602.21281v1 §§2–3; Sen 2002.04043; LSWY 1503.02077v3; Compagnin–Schachner 2612.31208v1. Searched: 31 December 2026: D345 primary-source mixed cylinder, flux, charged disk, covariant BV, joined source and contemporary D3 amplitude screen. No complete common physical map located.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d345/README.md](explorations/five-track-audit/g49-subleading/d345/README.md)
 
 <a id="d35"></a>
 ### D35 · Can scalar stability alone force finitely many areas?

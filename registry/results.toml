@@ -7156,3 +7156,84 @@ checked = "again"
 claim = "In the Euler-graded one-triplet integral the ordinary relative coefficient is polynomial of degree at most three plus 12R₂(−1/2)/(n+1/2), determined in its reciprocal part by five separated measurements. A fixed-angle stationary match further fixes the second difference up to that reciprocal term."
 why = "Two orders of integration and independent interpolation across 29 extremal cases. The highest Gaussian degrees checked directly against the shifted saddle."
 weak = "No physical ordinary coefficient follows. A nonlinear flux change and bulk-source terms matter at this order. The argument counts source pairs, not charge."
+
+[[result]]
+id = "R855"
+exploration = "explorations/five-track-audit/g49-subleading/d345/ANNULUS.md"
+status = "conditional"
+checked = "again"
+claim = "In the geometric broken-supercharge boundary-state chart, the connected zero-flux all-eight lifted-source oscillator trace is the odd-winding series O(t) with short-time leading 1/(16π²t⁴) and no t⁻³ correction. Its six-transverse scalar heat transform is 15 h⁻⁶/(128π⁸) plus a regular analytic part in the stripped normalisation."
+why = "Actual GS oscillator charge representation and relative triality, independent Clifford trace and Eisenstein derivative, Mellin cancellation and direct quadrature; separate hostile check of the oscillator algebra."
+weak = "The geometric boundary-state source and physical covariant off-shell projected BV prescription have not been identified; no physical S0 or complete amplitude claim."
+
+[[result]]
+id = "R856"
+exploration = "explorations/five-track-audit/g49-subleading/d345/ANNULUS.md"
+status = "conditional"
+checked = "again"
+claim = "In the finite-angle geometric oscillator character the symmetric BCH expansion removes the next winding power, and Clifford parity and the odd-winding Mellin multiplier eliminate the possible first-subleading secondary poles in the relevant spin/flux sectors."
+why = "Exact even/odd trace algebra, vanishing weighted nested commutator and independent triality and Mellin referee. With homogeneous Fourier continuation and matching measure this predicts zero linear saturated h slopes."
+weak = "Covariant continuation to a common source chart, independently integrated momenta, and local inverse-propagator contacts remain unproved."
+
+[[result]]
+id = "R857"
+exploration = "explorations/five-track-audit/g49-subleading/d345/FLUX-SCALED.md"
+status = "proved"
+checked = "software"
+claim = "In the true constant-angle, zero-lifted-source annulus, the ground-excised character is jointly analytic J⁴ times a regular function of h,J²; at J=hj the normalised body is (1−j²)^−1(1+O(h⁴)) uniformly on fixed disks below light threshold."
+why = "Explicit theta/Fourier character and modular short-length estimate, controlled large-length bound, and independent quadrature and exact finite source-rescaling checks."
+weak = "Only the body source in this chart; h-linear physical source mismatch and odd-source density are separate."
+
+[[result]]
+id = "R858"
+exploration = "explorations/five-track-audit/g49-subleading/d345/SOURCE.md"
+status = "conditional"
+checked = "again"
+claim = "The normalized finite-angle mixed NS/R charged spectrum, R PCO, cubic coupling and complete tested W²λλ and four-R spin-weight kernels match the common cyclic pole block with P1=P2=P3=0 up to a regular unit charged frame change."
+why = "Exact spin-weight enumeration and twist dimensions, same-source finite-angle cubic and pure poles, exceptional selection in the stated sectors, exact congruence; independent geometric spin comparison."
+weak = "This is the specified charged tree block, not full quantum BV/neutral density or joined momentum source matching."
+
+[[result]]
+id = "R859"
+exploration = "explorations/five-track-audit/g49-subleading/d345/NEUTRAL.md"
+status = "conditional"
+checked = "software"
+claim = "The isolated displaced zero-source ND4 BCFT annulus has no neutral slope in a common light/heavy normalisation. Explicit unequal-cut and radial/odd chart changes expose spurious q slopes; a finite exceptional auxiliary exchange contributes only an affine moment."
+why = "Level trace at common cut, SWY ghost normalization, E1 window integral and exact radial/odd/source transformations, displaced auxiliary exchange with analytic factor."
+weak = "The actual common physical source-dependent q and quantum BV transport are still unproved."
+
+[[result]]
+id = "R860"
+exploration = "explorations/five-track-audit/g49-subleading/d345/JOINED.md"
+status = "conditional"
+checked = "software"
+claim = "In the regular homogeneous fixed-cut joined added-soft class, the physical D3 one-soft/one-open endpoint cannot supply a finite non-affine half-order discrepancy even after inverse-propagator cancellation. Other regular joined topologies are higher grade or affine."
+why = "Primary LSWY and D3 disk couplings, actual analytic scalar numerator q_a p²F and transverse Gaussian, connected topology grading and common window checks; explicit ordinary-order Maxwell contact."
+weak = "Exceptional light and moving or nonuniform regimes, u_n and full common off-shell contact restoration not established."
+
+[[result]]
+id = "R861"
+exploration = "explorations/five-track-audit/g49-subleading/d345/UNIFORM.md"
+status = "conditional"
+checked = "software"
+claim = "The leading spectator-free relative D3 scalar/gaugino shifts cancel exactly on the shared translated cycle, with affine correction for a regular Gaussian seagull mismatch. Direct analytic higher-spin heavy vertices are suppressed beyond the slope while exact light determinant sewing is required."
+why = "Primary relative moduli action, exact Gaussian translation and Schur determinant, physical Maxwell quartic contact rescaling and weighted spectral/Grassmann degree checks."
+weak = "Uniform bounds for actual exceptional states, all physical source insertions and global cycle remain open."
+
+[[result]]
+id = "R862"
+exploration = "explorations/five-track-audit/g49-subleading/d345/DUAL-DISK.md"
+status = "proved"
+checked = "software"
+claim = "The Compagnin–Schachner 2026 derivative quartic disk representative vanishes pointwise on each closed free-Maxwell selfdual or anti-selfdual first jet and has nonzero mixed helicity response; its contraction sum is 16 tr(A+)tr(A−)+32 tr(A+A−)."
+why = "Exact all 3876 quartic coefficients, harmonic closed first-jet construction, independent conserved-null-wave calibration to their amplitude formula."
+weak = "A tree disk identity, not a value of G49 physical instanton correction; one-chirality constraints cannot fix the local mixed interaction."
+
+[[result]]
+id = "R863"
+exploration = "explorations/five-track-audit/g49-subleading/d345/UNIFORM.md"
+status = "proved"
+checked = "software"
+claim = "The finite D330 coalesced classical RR representative has a momentum-dependent Fourier kernel including an exponential-integral term with a logarithmic expansion, despite constant total charge. The exterior line has finite second and logarithmically divergent fourth moment."
+why = "Exact Gaussian mixture transform and independent radial/Bessel integrations, matched D330 Chern-character coefficients."
+weak = "Finite tachyon tangent coordinates, not transverse χ separation or the actual quantum physical soft source."
