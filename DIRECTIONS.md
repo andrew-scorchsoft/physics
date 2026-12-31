@@ -317,7 +317,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D371 · Does the two-instanton D⁶F⁴ coefficient on a D3-brane follow E₃/₂?](#d371) | Done | Is the charge-two D⁶F⁴ coefficient 32π⁴·√2·5/4 in the normalisation where charge one gives 32π⁴? |
 | Not yet | [D372 · Does the one-pair D(−1)–D3 annulus in constant flux contain a non-polynomial term?](#d372) | Done | With one stretched pair kept, does the order-√g density contain a function of χ²/(g w̄w), and are its χ² slope and |F|³ coefficient zero in the four-photon subtraction? |
 | Not yet | [D373 · Can the compact two-boundary-changing D(-1)–D3 annulus and its marked completion determine the remaining half-order density?](#d373) | Done | Evaluate the finite two-BCC annulus with the stretched pair retained, using actual ND4 fluxed BCFT, spin structures, excited twists and canonical ghost/PCO sewing, and test the matched radial and hard-source projection. |
-| Not yet | [D374 · Does the complete hard D⁶F⁴ source reduce uniformly to the two D371 trees?](#d374) | Idea | At k=2, does transporting the common broken supersymmetry through the retained and exceptional-state subtractions leave a finite stu contact or a contribution at large relative separation? |
+| Not yet | [D375 · Does the complete hard D⁶F⁴ source reduce uniformly to the two D371 trees?](#d375) | Idea | At k=2, does transporting the common broken supersymmetry through the retained and exceptional-state subtractions leave a finite stu contact or a contribution at large relative separation? |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
@@ -4837,8 +4837,8 @@ Evaluate the finite two-BCC annulus with the stretched pair retained, using actu
 - **Closest published work:** D372 PRIOR-DENSITY, WORLDSHEET, EVEN-BV; D310 annulus; D368 six-twist; Coudarchet–Partouche 2011.13725, Abel–Goodsell hep-th/0512072. Searched: 31 December 2026: related annulus and twist searches; primary two-BCC papers identified in D372, live D371 distinct.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d373/README.md](explorations/five-track-audit/g49-subleading/d373/README.md)
 
-<a id="d374"></a>
-### D374 · Does the complete hard D⁶F⁴ source reduce uniformly to the two D371 trees?
+<a id="d375"></a>
+### D375 · Does the complete hard D⁶F⁴ source reduce uniformly to the two D371 trees?
 
 **Not scored yet · Idea**
 

@@ -5509,7 +5509,7 @@ outcome = "Actual noncompact zero-flux compact ND excited-pair Green and trace-c
 verdict = "partial"
 
 [[direction]]
-id = "D374"
+id = "D375"
 title = "Does the complete hard D⁶F⁴ source reduce uniformly to the two D371 trees?"
 status = "idea"
 question = "At k=2, does transporting the common broken supersymmetry through the retained and exceptional-state subtractions leave a finite stu contact or a contribution at large relative separation?"
