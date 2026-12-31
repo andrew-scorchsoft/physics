@@ -5437,3 +5437,20 @@ notes = "explorations/five-track-audit/g49-subleading/d369/README.md"
 
 outcome = "The actual centred leading SWY off-shell auxiliary complex and invariant polynomial cohomology support the transverse phase repair independently adopted by Claude. Quantitative primitive cutoffs give a boundary-free subclass; logarithmic and singular support tests limit its extension. A matched FI example closes the Q-exact moment cancellation, but untransported sources fail. Mixed canonical RNS closure needs auxiliary partners and exact physical marked transport; BV pushforward and Cartan lift controls identify a remaining two-ghost effective antifield trace. No full physical coefficient."
 verdict = "partial"
+
+[[direction]]
+id = "D370"
+title = "Can the first actual quantum rigid-supercharge BV trace and physical marked-source companion be evaluated?"
+status = "done"
+question = "Can one compute or exclude the charge-one weight-seven effective disk two-rigid-ghost/neutral-scalar-antifield/field-antifield trace and its matched source and annulus companions, rather than assume the exact reduced charge?"
+why = "D369 establishes the leading finite cohomology and conditional integrated cancellation but identifies a missing effective quantum BV charge and source. These are the smallest actual string inputs that could validate or invalidate the repaired D367 localization result."
+first = "Use SWY original sources and Sen/MSV open-closed SFT to pin rigid ghost representatives, antifield states, relative gauge quotient, actual projected disk and annulus contractions, and common massive/massless sewing. Evaluate possible traced numerator or contact cancellation with a genuine physical source. Keep separate from D367 D4/on-shell response."
+kill = "A genuine nonzero invariant traced obstruction or a complete matched zero with source and uniform boundaries. A bare section-dependent finite term or toy is insufficient."
+from = ["R773", "R871", "R987", "R988", "R989"]
+spark = "Andrew asked to continue after merging D369; pursue its explicit quantum-source trace rather than another algebraic restatement."
+closest = "D312, D349–D350, D356, D369 OPEN-CHARGE and BV-CHARGE, D367 live 82ab7599; SWY (2.11–27), Appendix A–C, Sen and MSV."
+searched = "31 Dec 2026 related searches for antifield, rigid ghost, quantum charge, marked annulus, BV Ward. D350 already computes a restricted horizontal one-parameter annulus; this is the two-ghost retained tree trace and compensated charge/source."
+notes = "explorations/five-track-audit/g49-subleading/d370/README.md"
+
+outcome = "The actual central IIB parity makes the zero-flux field-independent relative quantum charge and contracted two-ghost scalar-antifield trace odd in an equivariant matched chart. Explicit mixed NS decorated radius and mixed R ghost dual numerators show why bare local pieces need a completed trace; isolated DD Cartesian translation removes one entry. Actual retained auxiliary covariance and matched ordinary scalar loop give restricted zero/contact exclusions. Physical even source curvature invariant remains; full hard coefficient open."
+verdict = "partial"

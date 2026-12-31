@@ -5761,3 +5761,31 @@ why = "D369 restricted leading algebra, matching condition or mathematical contr
 [[skip]]
 result = "R989"
 why = "D369 restricted leading algebra, matching condition or mathematical control using known ingredients. No physical coefficient or settled novelty."
+
+[[skip]]
+result = "R990"
+why = "D370 restricted physical selection or control using established ingredients; no settled novelty or complete physical correction."
+
+[[skip]]
+result = "R991"
+why = "D370 restricted physical selection or control using established ingredients; no settled novelty or complete physical correction."
+
+[[skip]]
+result = "R992"
+why = "D370 restricted physical selection or control using established ingredients; no settled novelty or complete physical correction."
+
+[[skip]]
+result = "R993"
+why = "D370 restricted physical selection or control using established ingredients; no settled novelty or complete physical correction."
+
+[[skip]]
+result = "R994"
+why = "D370 restricted physical selection or control using established ingredients; no settled novelty or complete physical correction."
+
+[[skip]]
+result = "R995"
+why = "D370 restricted physical selection or control using established ingredients; no settled novelty or complete physical correction."
+
+[[skip]]
+result = "R996"
+why = "D370 restricted physical selection or control using established ingredients; no settled novelty or complete physical correction."

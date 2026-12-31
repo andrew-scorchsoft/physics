@@ -313,6 +313,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D368 · Can actual direct instanton asymptotics exclude the fractional hard remainder independently of D4?](#d368) | Done | Can a uniform weak-coupling saddle/region analysis in the direct type-IIB D(-1)/D3 description fix the physical relative square-root correction or isolate a genuine surviving term? |
 | Not yet | [D369 · Does the actual IIB equivariant supercharge and its BV measure eliminate the first half-order polynomial sector?](#d369) | Done | Can the unpaired-modulus cohomology and transverse phase symmetry proposed in D368 be established in the real D(-1)/D3 charged complex through first relative square-root order, including the necessary ghost and noncompact Ward identities? |
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Done | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
+| Not yet | [D370 · Can the first actual quantum rigid-supercharge BV trace and physical marked-source companion be evaluated?](#d370) | Done | Can one compute or exclude the charge-one weight-seven effective disk two-rigid-ghost/neutral-scalar-antifield/field-antifield trace and its matched source and annulus companions, rather than assume the exact reduced charge? |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
@@ -4766,6 +4767,22 @@ If the scalar potential is bounded below, can infinitely many areas still occur 
 - **What we saw:** Section 13 of G15 forces the potential below minus two thirds of the sixth power of the horizon coordinate. The estimate does not bound the scalar slope at the outer boundary.
 - **Closest published work:** Mohsenvand (2612.01537v2, Eq. 186) bounds an area estimation error with a potential floor. Faulkner, Horowitz and Roberts (1006.2387) analyse neutral superpotential walls. Searched: 27 December 2026. Searched again for positive limiting areas, prescribed sequences, ordered perturbations, neutral limits and noisy shear. See the G17 prior-work record.
 - **Working notes:** [papers/gravity/gravity-17](papers/gravity/gravity-17)
+
+<a id="d370"></a>
+### D370 · Can the first actual quantum rigid-supercharge BV trace and physical marked-source companion be evaluated?
+
+**Not scored yet · Done**
+
+Can one compute or exclude the charge-one weight-seven effective disk two-rigid-ghost/neutral-scalar-antifield/field-antifield trace and its matched source and annulus companions, rather than assume the exact reduced charge?
+
+- **Why it matters:** D369 establishes the leading finite cohomology and conditional integrated cancellation but identifies a missing effective quantum BV charge and source. These are the smallest actual string inputs that could validate or invalidate the repaired D367 localization result.
+- **First step:** Use SWY original sources and Sen/MSV open-closed SFT to pin rigid ghost representatives, antifield states, relative gauge quotient, actual projected disk and annulus contractions, and common massive/massless sewing. Evaluate possible traced numerator or contact cancellation with a genuine physical source. Keep separate from D367 D4/on-shell response.
+- **What would kill it:** A genuine nonzero invariant traced obstruction or a complete matched zero with source and uniform boundaries. A bare section-dependent finite term or toy is insufficient.
+- **How it ended:** The actual central IIB parity makes the zero-flux field-independent relative quantum charge and contracted two-ghost scalar-antifield trace odd in an equivariant matched chart. Explicit mixed NS decorated radius and mixed R ghost dual numerators show why bare local pieces need a completed trace; isolated DD Cartesian translation removes one entry. Actual retained auxiliary covariance and matched ordinary scalar loop give restricted zero/contact exclusions. Physical even source curvature invariant remains; full hard coefficient open.
+- **Grows from:** [R773](RESULTS.md#r773), [R871](RESULTS.md#r871), [R987](RESULTS.md#r987), [R988](RESULTS.md#r988), [R989](RESULTS.md#r989)
+- **What we saw:** Andrew asked to continue after merging D369; pursue its explicit quantum-source trace rather than another algebraic restatement.
+- **Closest published work:** D312, D349–D350, D356, D369 OPEN-CHARGE and BV-CHARGE, D367 live 82ab7599; SWY (2.11–27), Appendix A–C, Sen and MSV. Searched: 31 Dec 2026 related searches for antifield, rigid ghost, quantum charge, marked annulus, BV Ward. D350 already computes a restricted horizontal one-parameter annulus; this is the two-ghost retained tree trace and compensated charge/source.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d370/README.md](explorations/five-track-audit/g49-subleading/d370/README.md)
 
 <a id="d38"></a>
 ### D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?
