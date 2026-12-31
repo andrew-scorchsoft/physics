@@ -6,6 +6,8 @@ A few D-instantons sitting on a D3-brane give light on the brane a tiny extra in
 
 Andrew Ward asked for a hostile review of our earlier checks ([#151](../g49-finite-fi/README.md), [#152](../g49-physical-phase/README.md)), and then whether the result could be proved for every number of instantons.
 
+**Independent follow-up (31 December):** [native OpenAI Dot review and proposed proof repairs](DOT-REVIEW-2026-12-31.md). The previously unread Wuebben paper is distinct, and the local Wick/gauge phase cancels in SWY's prescription. The geometry review passed conditionally; the full off-level localisation and physical action still require validation. No specialist has checked the result.
+
 ## What we found
 
 1. **For two instantons the earlier 3/2 stands**, for the action our code uses. A separate exact calculation reproduces every step we tried. [Full review](REVIEW.md)
@@ -20,7 +22,7 @@ So the conflict with Green and Gutperle goes away at this order, **if** the cond
 
 - The four-fermion argument for the factor of i. It uses standard string rules, which already contain supersymmetry. It is a separate route, not a separate principle.
 - SWY's external photon amplitudes and measures, apart from the power of k.
-- The time contour giving the same phase for every k. We assume this.
+- A common global integration-cycle multiplier and full fermion orientation. The local Wick/gauge phase is exactly common to all k in SWY (4.5),(4.14); this does not prove the global cycle.
 - One published estimate, by [Carron](https://arxiv.org/abs/0811.3870), for the shape of the instanton space at large distances.
 
 ## What isn't ours
@@ -29,7 +31,7 @@ So the conflict with Green and Gutperle goes away at this order, **if** the cond
 - **The value 3/2 for two instantons**, which is classical for the Eguchi–Hanson space.
 - **The comparison with a compact space** was proposed in G49 without the estimates.
 
-We found no earlier proof for all k. [The search](reviews/prior-work.md) covered INSPIRE, arXiv, OpenAlex, Zenodo and the web on 30 December 2026. We also searched for the factorisation argument on 31 December. The nearest papers, [Billò et al.](https://arxiv.org/abs/hep-th/0211250), [Billò et al. on fluxes](https://arxiv.org/abs/0807.1666) and [Ito et al.](https://arxiv.org/abs/1111.6709), compute the couplings one disk at a time. A word search of their text found no two-channel test. **One close paper is unread:** B. J. Wuebben, [Zenodo 25582954](https://doi.org/10.5281/zenodo.25582954), 23 December 2026. Its abstract describes a similar two-scale argument about clusters on the same spaces. Zenodo refused our downloads with "too many requests" on 30 and 31 December. It might already contain part of this proof. Read it before anyone calls the proof new.
+We found no earlier proof for all k. [The search](reviews/prior-work.md) covered INSPIRE, arXiv, OpenAlex, Zenodo and the web on 30 December 2026. We also searched for the factorisation argument on 31 December. The nearest papers, [Billò et al.](https://arxiv.org/abs/hep-th/0211250), [Billò et al. on fluxes](https://arxiv.org/abs/0807.1666) and [Ito et al.](https://arxiv.org/abs/1111.6709), compute the couplings one disk at a time. A word search of their text found no two-channel test. **Wuebben now read in full:** B. J. Wuebben, [Zenodo 25582954](https://doi.org/10.5281/zenodo.25582954), 23 December 2026, [author-hosted PDF](https://bwuebben.github.io/papers/dirac-hilbert-schemes/paper.pdf). Theorem 1.1 computes twisted L² Dolbeault–Dirac characters, not the bulk Euler integral. Proposition 3.2 and Appendix A supply overlapping product geometry and gauge inverse estimates. The specific priority concern is clarified; wider novelty remains unverified. See the independent review.
 
 ## Numerical checks
 
@@ -72,5 +74,5 @@ It takes about a minute on four cores and needs NumPy, SciPy, SymPy, python-flin
 
 ## What it leaves open
 
-- Does the time contour give every instanton number the same phase ([D305](../../../DIRECTIONS.md#d305))?
+- The local contour phase cancels for every k ([D305](../../../DIRECTIONS.md#d305)); does the global D3-coupled cycle give the intended multiplier and orientation?
 - Does the first string-coupling correction around one D-instanton vanish, as Green and Gutperle's function says ([D295](../../../DIRECTIONS.md#d295))?

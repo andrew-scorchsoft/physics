@@ -268,7 +268,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D302 · Does the large-distance phase of a neutral channel bound the forward cone?](#d302) | Idea | Can crossed-channel discontinuities and a causal large-impact-parameter phase force either of the angular exclusions of R746 without a mass gap? |
 | Not yet | [D303 · Can a measured structure factor constrain the two combs and their force noise?](#d303) | Idea | Can correlated modes of a real solid be included in the joint matrix with a sufficiently small uncertainty to certify both signs and a tolerable force spectrum? |
 | Not yet | [D304 · How strong is the exclusion for identical spherical grains?](#d304) | Idea | For equal uniform balls at a prescribed positive displacement divided by radius, what is the maximal correlation at fixed enlarged clearance? |
-| Not yet | [D305 · Does the time contour give every instanton number the same phase?](#d305) | Idea | In the string field theory treatment of k D-instantons on a D3-brane, does rotating the k² time-like modes and ghost zero modes give the same overall phase for every k? |
+| Not yet | [D305 · Does the time contour give every instanton number the same phase?](#d305) | Done | In the string field theory treatment of k D-instantons on a D3-brane, does rotating the k² time-like modes and ghost zero modes give the same overall phase for every k? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -4018,17 +4018,18 @@ For equal uniform balls at a prescribed positive displacement divided by radius,
 <a id="d305"></a>
 ### D305 · Does the time contour give every instanton number the same phase?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 In the string field theory treatment of k D-instantons on a D3-brane, does rotating the k² time-like modes and ghost zero modes give the same overall phase for every k?
 
 - **Why it matters:** It is the main assumption left between the proved matrix integral and the ratio of string amplitudes. A sign that alternated with k would break the match with Green and Gutperle’s function.
 - **First step:** Follow the contour in SWY (2.12) and the ghost factors for two instantons far apart, and compare with the square of one.
 - **What would kill it:** Factorisation at large separation already fixes the phase for every k.
+- **How it ended:** Local phase is i for every k: i^(k²)(−i)^(k²−1)=i in SWY’s prescribed gauge/relative-time measure. This does not establish the global thimble multiplier or full Berezin orientation.
 - **Grows from:** [R749](RESULTS.md#r749), [R750](RESULTS.md#r750)
 - **What we saw:** A blind check of the normalisation found that every power of 2, π and α′ could be derived, but that the phase per generator was assumed.
-- **Closest published work:** Scheinpflug, Wang and Yin 2602.21281 §2, and Sen 2104.15110 for D-instantons in empty space. Searched: 30 December 2026. Only the search for R748–R750.
-- **Working notes:** [explorations/five-track-audit/g49-all-k/README.md](explorations/five-track-audit/g49-all-k/README.md)
+- **Closest published work:** Scheinpflug, Wang and Yin 2602.21281 §2, and Sen 2104.15110 for D-instantons in empty space. Searched: 31 December 2026: SWY v1 (4.5),(4.14); Sen 2104.11109 and 2104.15110.
+- **Working notes:** [explorations/five-track-audit/g49-all-k/DOT-REVIEW-2026-12-31.md](explorations/five-track-audit/g49-all-k/DOT-REVIEW-2026-12-31.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?
