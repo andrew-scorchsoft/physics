@@ -4921,3 +4921,10 @@ Every result that still stands is either above or here.
 | [R987](RESULTS.md#r987) | D369 restricted leading algebra, matching condition or mathematical control using known ingredients. No physical coefficient or settled novelty. |
 | [R988](RESULTS.md#r988) | D369 restricted leading algebra, matching condition or mathematical control using known ingredients. No physical coefficient or settled novelty. |
 | [R989](RESULTS.md#r989) | D369 restricted leading algebra, matching condition or mathematical control using known ingredients. No physical coefficient or settled novelty. |
+| [R990](RESULTS.md#r990) | D370 restricted physical selection or control using established ingredients; no settled novelty or complete physical correction. |
+| [R991](RESULTS.md#r991) | D370 restricted physical selection or control using established ingredients; no settled novelty or complete physical correction. |
+| [R992](RESULTS.md#r992) | D370 restricted physical selection or control using established ingredients; no settled novelty or complete physical correction. |
+| [R993](RESULTS.md#r993) | D370 restricted physical selection or control using established ingredients; no settled novelty or complete physical correction. |
+| [R994](RESULTS.md#r994) | D370 restricted physical selection or control using established ingredients; no settled novelty or complete physical correction. |
+| [R995](RESULTS.md#r995) | D370 restricted physical selection or control using established ingredients; no settled novelty or complete physical correction. |
+| [R996](RESULTS.md#r996) | D370 restricted physical selection or control using established ingredients; no settled novelty or complete physical correction. |

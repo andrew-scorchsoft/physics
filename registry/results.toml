@@ -8290,3 +8290,66 @@ checked = "again"
 claim = "For the specified real log h/log r class the doublet homotopy gives a convergent polynomial-log primitive without inverse powers; an explicit singular support class can evade polynomial cohomology and shift the radial half-order."
 why = "Log-scale bounds, distributional support and exact radial stress calculation; independent review."
 weak = "The singular toy deliberately violates the matched vertex regularity requirement; no physical string term."
+
+[[result]]
+id = "R990"
+exploration = "explorations/five-track-audit/g49-subleading/d370/ANNULUS-CHARGE.md"
+status = "conditional"
+checked = "again"
+claim = "The central IIB parity preserves D(-1) and D3 RR charges and makes the zero-flux constant relative quantum fermion shift and corresponding contracted tree two-ghost trace odd."
+why = "Primary boundary-state and ghost phase calculation, finite measure and independent doubled parity audits."
+weak = "Requires the full equivariant BRST/BPZ, source, contour and finite subtraction; does not force the even physical response."
+
+[[result]]
+id = "R991"
+exploration = "explorations/five-track-audit/g49-subleading/d370/MIXED-DISK-TRACE.md"
+status = "conditional"
+checked = "again"
+claim = "The actual mixed NS two-rigid-ghost disk fixed-map horizontal four-form vanishes, but antifield-radius descents give an explicit nonzero decorated section component."
+why = "Exact ghost/picture count, spin/current Wick factor and coordinate-radius test; reflected component audit."
+weak = "A single section is not a complete physical trace; matched parity-reflected sewing/vertical chain required."
+
+[[result]]
+id = "R992"
+exploration = "explorations/five-track-audit/g49-subleading/d370/TRACE-INVENTORY.md"
+status = "conditional"
+checked = "again"
+claim = "The actual mixed Ramond raised ghost dual has a nonzero allowed horizontal Wick component at coincidence despite vanishing raised matter numerator."
+why = "MSV doubled BPZ inventory, full selected ghost contractions and independent pairing review."
+weak = "Individual R term not the signed contracted trace; partner placement, full chain and source transport missing."
+
+[[result]]
+id = "R993"
+exploration = "explorations/five-track-audit/g49-subleading/d370/TRANSLATED-DISK.md"
+status = "proved"
+checked = "again"
+claim = "In the isolated translation-adapted pure-DD tree, the zero-momentum Cartesian displacement entry of the marked trace is the vanishing common translation derivative."
+why = "Exact current residue and CP forest lemma, independent translation and collar audit."
+weak = "No mixed or closed-exchange boundary, non-co-translated chart or ordinary-source trace addressed."
+
+[[result]]
+id = "R994"
+exploration = "explorations/five-track-audit/g49-subleading/d370/REGULAR-SOURCE.md"
+status = "conditional"
+checked = "again"
+claim = "The matched leading relative scalar loop gives an apparent half-order overlap pole but no new distributional auxiliary contact; its marked cutoff edge cancels the inner region. The ordinary flux Hessian changes the soft exchange only at even order."
+why = "Exact Fourier limit, cutoff profile, DBI Hessian and independent radial audit."
+weak = "Specified spectator-free leading scalar/soft current and common Gaussian only, not a full hard source vertex."
+
+[[result]]
+id = "R995"
+exploration = "explorations/five-track-audit/g49-subleading/d370/EFFECTIVE-TRACE.md"
+status = "conditional"
+checked = "again"
+claim = "The actual leading retained SWY auxiliary Gaussian produces a quadratic antifield covariance with vanishing trace, while a first-order one-ghost deformation needs additional transport; its zero-flux contracted parity-odd part vanishes in the equivariant chart."
+why = "Explicit normalized auxiliary Gaussian, parity-contraction and exceptional ghost current tests."
+weak = "No full massive-solved marked BV trace or corrected quantum charge derived."
+
+[[result]]
+id = "R996"
+exploration = "explorations/five-track-audit/g49-subleading/d370/INVARIANT-RESPONSE.md"
+status = "proved"
+checked = "again"
+claim = "The exact local saturated SWY scalar curvature combination B−C+4D is invariant under the tested joint mixed/Cartesian coordinate and density transports; known displaced auxiliary and rigid ghost contributions are affine in that class."
+why = "Exact radial Gamma weights and coordinate variations, quantum-canonical identities and independent audit."
+weak = "Matched local comparison required; general finite physical source and nonuniform region remain open."
