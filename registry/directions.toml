@@ -5277,16 +5277,19 @@ verdict = "partial"
 [[direction]]
 id = "D360"
 title = "Does the actual leading M5 eight-point tree cancel the p8 double-forward contact?"
-status = "idea"
+status = "done"
 question = "In the two-forward compactified six-dimensional tensor construction, does the complete HSW eight-point tree, including its actual nonlinear contact, yield an analytic p8 four-open amplitude after all singular channels, tadpoles and collapsed denominators are matched?"
 why = "D359 removes the leading mixed one-loop source constant yet a linear-SUSY octic contact can carry nonzero p8 double-forward trace. Computing the actual octic response is needed to test the one-loop modular prediction beyond its leading EFT calculation."
-first = "Compute the full eight-point superamplitude using HSW (101),(143),(145), complete factorisation and nonlinearly realised supersymmetry or a forward tree calculation. Compare the explicit octic D-term diagnostic, regulate both forward pairs and check actual lattice finite contacts and boundary limits."
+first = "Compute the full eight-point superamplitude using HSW (101),(143)–(144), complete factorisation and nonlinearly realised supersymmetry or a forward tree calculation. Compare the explicit octic D-term diagnostic, regulate both forward pairs and check actual lattice finite contacts and boundary limits."
 kill = "A surviving matched two-loop p8 term, or a complete proof of cancellation including both forward pairs and controlled ultraviolet/torus collapse; linear SUSY and maximal cuts alone do not settle it."
 from = ["R916", "R919", "R922", "R924", "R925", "R926", "R927", "R928", "R929"]
 spark = "The D359 one-pair contact vanishes by rank-two spinor saturation, but an explicit Bose/R-singlet linear-SUSY octic D-term has nonzero p8 two-pair trace."
-closest = "HSW 1710.02170v3 (101),(143),(145), Wen–Zhang 2004.02735v2 double-forward construction, Carrasco–Pavao 2307.16812 section 4.2.3, Córdova–Dumitrescu–Yin 1505.03850 and D359 FORWARD."
-searched = "31 December 2026 D359 primary-source and targeted related-work searches; published uncompactified cuts and octic components, not a complete compact double-forward finite amplitude."
-notes = "explorations/five-track-audit/g49-subleading/d359/FORWARD.md"
+closest = "HSW 1710.02170v3 (101),(143)–(144), Wen–Zhang 2004.02735v2 double-forward construction, Carrasco–Pavao 2307.16812 section 4.2.3, Córdova–Dumitrescu–Yin 1505.03850 and D359 FORWARD."
+searched = "31 December 2026 D359 and D360 primary-source, soft recursion and compact loop searches; published uncompactified cuts and octic components, not a complete compact double-forward finite amplitude."
+notes = "explorations/five-track-audit/g49-subleading/d360/README.md"
+
+outcome = "The physical leading eight-tree gives H minus eight times the symmetric invariant square. Its weighted double tadpole cancels the degree-eight compact triangle in the common rational sewing prescription. Quantum matching and the full physical IIB half-order remain open."
+verdict = "partial"
 
 [[direction]]
 id = "D361"

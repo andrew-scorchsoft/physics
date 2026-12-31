@@ -5579,3 +5579,17 @@ why = "Known analytic, moment or information-theory tools in a restricted consis
 [[skip]]
 result = "R937"
 why = "Constructed restrictive tree spectral countermodel; priority not established and no actual physical D3 amplitude claim."
+
+[[find]]
+id = "N321"
+title = "How a compact tadpole cancels the M5 two-loop four-photon contribution"
+use = "Brane amplitude calculations can check the term missed by dropping compact tadpoles or continuing only the maximal cuts."
+size = "small"
+results = ["R938"]
+closest = "Heydeman, Schwarz and Wen 1710.02170v3 (101), (143)–(144) supply the tree. Wen–Zhang 2004.02735v2 give forward gluing and the one-loop D3 test. Carrasco–Pavao 2307.16812 give related uncompactified cuts."
+ours = "We found no earlier example of this explicit two-pair tensor trace with its fixed polynomial in the stated lift and the compact degree-eight cancellation, including the charged cutoff subgraph."
+search = "full"
+searched = "31 December 2026. Separate initial and final searches for rational maps, scalar and soft recursion, compact M5 and DBIVA loops, forward limits and tadpoles, including arXiv, recent work and indexed GitHub and Zenodo records. Closest primary papers and limits in D360 SCOPE."
+paper = "maybe"
+paper_note = "Consider a technical note only after independent quantum matching and review. No physical IIB half-order claim."
+notes = "explorations/five-track-audit/g49-subleading/d360/README.md"

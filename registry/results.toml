@@ -7903,3 +7903,12 @@ checked = "again"
 claim = "A real-analytic modular convex orbit of complete Abelian open-string tree amplitudes at slopes a, a/5 and a/7 gives a fixed tree pole-location family with shared global low-residue window, exact F4, target perturbative and leading all-charge coefficients and arbitrary-sign relative half-order. Double clipping preserves positivity and the specified asymptotics; the explicit convergent stripped fixed-t pole representation preserves crossing and tree residue positivity."
 why = "Gamma residue and fixed-transfer sum, Gaussian modular lattice bound, analytic clipping, independent cold audit of residue degeneracies and asymptotics, exact partial-wave spot checks and numeric modular tests."
 weak = "Tree-level toy orbit, not actual finite-coupling D3 spectrum or nonlinear bulk/all-loop unitarity; shared low residues are model data, and no arbitrary near-real aggregate Regge arc or exact physical matching is claimed."
+
+[[result]]
+id = "R938"
+exploration = "explorations/five-track-audit/g49-subleading/d360/README.md"
+status = "conditional"
+checked = "again"
+claim = "The leading M5 double-forward trace is H − 8(s²+t²+u²) in the stated lift. With graph weights the polynomial cancels the compact two-loop triangle at four-photon degree eight."
+why = "Soft tree reconstruction, independent scalar determinant and exact polynomial division, complete lower cuts and two subtracted lattice prescriptions."
+weak = "Fixed area and specified sewing, currents and external residues. The quantum measure, extra spectrum and small-torus matching remain open."
