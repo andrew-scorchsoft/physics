@@ -5123,3 +5123,23 @@ why = "Promising conditional physical relation to known protected amplitudes; fu
 [[skip]]
 result = "R775"
 why = "Partial offshell scheme diagnostics and exact change-of-coordinate relation; finite invariant not established."
+
+[[skip]]
+result = "R776"
+why = "Conditional diagnostic for the D3 calibration. The complete physical transfer is open."
+
+[[skip]]
+result = "R777"
+why = "Uses known boundary-state spin cancellations. The application to the physical reduced measure remains conditional."
+
+[[skip]]
+result = "R778"
+why = "Specific cell and cross-check of protected amplitudes. No priority claim for the disk form factor or full complex source."
+
+[[skip]]
+result = "R779"
+why = "Local component restriction used in a matching calculation. Independent priority as a supervertex classification has not been established."
+
+[[skip]]
+result = "R780"
+why = "Specialised elementary asymptotic estimate and diagnostic counterexample."

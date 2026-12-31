@@ -277,7 +277,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D310 · Can the physical first subleading D3 instanton source satisfy the exact Gaussian Ward identity?](#d310) | Done | Can physical OSFT matching fix the reduced partition normalization and exact source Ward identity or all remaining invariant combinations in the half-order amplitude? |
 | Not yet | [D311 · Can the exact BPS fluctuation prefactor fix the remaining D3 instanton correction?](#d311) | Done | Does a full normalised physical linear-source partition agree with a BPS trace or exact Ward identity in a uniform large-rescaled-source, small-field limit, fixing p0 and p1? |
 | Not yet | [D312 · Do the remaining projected auxiliary and ghost boundaries exhaust the finite D3 instanton half-order?](#d312) | Done | Can a single cyclic sewing and BV subtraction prescription fix the remaining ξW4, ξ²W², six-W and spectator gauge measure finite combinations and prove the physical coefficient or an obstruction? |
-| Not yet | [D313 · Can protected D3 gravitational and mixed couplings calibrate the complete first subleading D4F4 instanton coefficient?](#d313) | Idea | Do protected R² and D²RF² local Fourier coefficients probe precisely the same reduced n=0 and n=1 moments, with p2 fixed by the physical BPS minimum, thereby proving half-order cancellation? |
+| Not yet | [D313 · Can protected D3 gravitational and mixed couplings calibrate the complete first subleading D4F4 instanton coefficient?](#d313) | Done | Do protected R² and D²RF² local Fourier coefficients probe precisely the same reduced n=0 and n=1 moments, with p2 fixed by the physical BPS minimum, thereby proving half-order cancellation? |
+| Not yet | [D314 · Does one projected mixed Hessian reproduce both the separated spin poles and the physical photon sources?](#d314) | Idea | In one cyclic background-field prescription, does the weighted combination of three separated residues and the second difference of the chiral spectator discrepancies vanish uniformly? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
 | Not yet | [D34 · Keep the gravity law fixed as precision improves](#d34) | Done | Can one fixed analytic action realise the noisy shear lower bounds at arbitrarily many error scales with the same measured mass, charge and chemical potential? |
@@ -4169,17 +4170,33 @@ Can a single cyclic sewing and BV subtraction prescription fix the remaining ξW
 <a id="d313"></a>
 ### D313 · Can protected D3 gravitational and mixed couplings calibrate the complete first subleading D4F4 instanton coefficient?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Do protected R² and D²RF² local Fourier coefficients probe precisely the same reduced n=0 and n=1 moments, with p2 fixed by the physical BPS minimum, thereby proving half-order cancellation?
 
 - **Why it matters:** The three protected calibration equations fix the entire reduced quotient if matched physically; this avoids equating individual chart-dependent ghost and auxiliary coefficients to zero.
 - **First step:** Run independent Pro parallel proof/refutation of D312 protected calibration, including exact true-Goldstino orbit/soft closed probe, D9 source normal form, BV and IR uniformity. If established, compute ordinary gs correction.
 - **What would kill it:** A verified same-scheme transfer of all three probes or a concrete additional contribution invalidating a calibration; do not promote conditional local theorem to full string amplitude without matching.
+- **How it ended:** Projected eight-dilatino calibration, separated spin-pole test, independent protected and NSNS slopes, local four-point exclusion and uniform remainder diagnostic. No regulator-complete physical transfer or verified obstruction.
 - **Grows from:** [R772](RESULTS.md#r772), [R773](RESULTS.md#r773), [R774](RESULTS.md#r774), [R775](RESULTS.md#r775)
 - **What we saw:** Green–Gutperle minimal R² no-W source and Lin–Shao–Wang–Yin protected R²/D²RF² yield independent physical normalisations.
-- **Closest published work:** Green–Gutperle hep-th/0002011 §7; Lin–Shao–Wang–Yin 1503.02077 §§3.2–3.3; hep-th/9903210; SWY 2602.21281; Arvanitakis 2511.00144 and 2511.01810. Searched: 31 December 2026 D312 primary-source protected calibration exploration; full regulated physical transfer not established.
-- **Working notes:** [explorations/five-track-audit/g49-subleading/d312/README.md](explorations/five-track-audit/g49-subleading/d312/README.md)
+- **Closest published work:** Green–Gutperle hep-th/0002011 §7; Lin–Shao–Wang–Yin 1503.02077 §§3.2–3.3; hep-th/9903210; SWY 2602.21281; Arvanitakis 2511.00144 and Borsten et al. 2511.01810. Searched: 31 December 2026 D312 primary-source protected calibration exploration; full regulated physical transfer not established.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d313/README.md](explorations/five-track-audit/g49-subleading/d313/README.md)
+
+<a id="d314"></a>
+### D314 · Does one projected mixed Hessian reproduce both the separated spin poles and the physical photon sources?
+
+**Not scored yet · Idea**
+
+In one cyclic background-field prescription, does the weighted combination of three separated residues and the second difference of the chiral spectator discrepancies vanish uniformly?
+
+- **Why it matters:** This would decide the charge-one D3 half-order without a full high-point tree reconstruction or an isolated gauge Jacobian.
+- **First step:** Keep h positive, compare gluing variations to two actual photon insertions in the mixed NS and Ramond Hessian, and compute the weighted residual of D313. Include the eight- and nine-bulk-state soft comparison.
+- **What would kill it:** An uncompensated matched residue, boundary or nonuniform layer, or a proof of the common transfer including coincident separation. A change of one local coordinate alone is inconclusive.
+- **Grows from:** [R776](RESULTS.md#r776), [R777](RESULTS.md#r777), [R778](RESULTS.md#r778), [R779](RESULTS.md#r779), [R780](RESULTS.md#r780)
+- **What we saw:** The moment combination F−2D+2E removes the high-valence radial sectors, and common affine scalar discrepancies drop out.
+- **Closest published work:** SWY 2602.21281v1, LSWY 1503.02077, Green and Gutperle hep-th/9604091, Morales et al. hep-th/9801183. Searched: 31 December 2026 D313 primary screen and follow-up searches for D3 subleading mixed disks, bulk dilatinos and flux or spin cylinders. No common regulated comparison located.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d313/TRANSFER.md](explorations/five-track-audit/g49-subleading/d313/TRANSFER.md)
 
 <a id="d32"></a>
 ### D32 · How accurately can noisy shear spectra reveal a horizon?
