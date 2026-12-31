@@ -5605,3 +5605,17 @@ spark = "Andrew drew attention to D376. D375 finds no exceptional polynomial out
 closest = "D375 FLAG and SOURCE-TEST, D365 SOFT-CUTS, D376 WARD and LSWY 1503.02077."
 searched = "31 December 2026. Repository, arXiv Ward, broken supersymmetry, DBI and instanton primary searches in D375 SOURCES. D377 treats the ordinary sector. D378 targets the lower four-point source."
 notes = "explorations/five-track-audit/g49-subleading/d375/SOURCE-TEST.md"
+
+[[direction]]
+id = "D380"
+title = "Can the full two-loop open D3 endpoint matching certify the independent modular test?"
+status = "active"
+question = "Do the complete simultaneous degeneration and contact terms leave a finite degree-ten shift of the oriented two-loop four-photon amplitude in the common frame?"
+why = "An independent ordinary-sector determination tests the same modular completion as the instanton calculation, without duplicating D379's enhanced current."
+first = "Use actual bordered open factorisation, pure-spinor four-point numerator and compact graph/closed degeneration estimates to close or disprove the uniform matched endpoint criterion in D376 and D377."
+kill = "A definite matched finite remainder or a uniform vanishing bound. A new conditional scalar example alone is insufficient."
+from = ["R1043","R1046","R1052"]
+spark = "Andrew asked for continued parallel research alongside D379, directed at the strongest coherent Harvard-facing result."
+closest = "D376 MATCHING and THRESHOLDS; D377 UNIFORM, MEASURE, EOM-TRANSPORT and FOREST-CLASSIFICATION; D378 MIXED-THRESHOLDS."
+searched = "31 December 2026: related.py two-loop and open sewing; D379 active and excluded."
+notes = "explorations/five-track-audit/g49-subleading/d380/README.md"
