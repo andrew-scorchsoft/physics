@@ -8366,7 +8366,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** A metric that is exactly a product when clusters separate has an Euler form of compact support. On a generalised Kummer manifold it appears k⁴ times. A transgression estimate compares it with Nakajima’s metric. Four AI referees read it, the last one cold. A referee’s own code gave 1.50006, 1.334 ± 0.003 and 1.773 ± 0.053 for k = 2, 3 and 4.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
-- **Weak point:** The number is due to Dorey, Hollowood and Khoze. The comparison uses Carron’s published estimate with a general separation constant. A December 2026 Zenodo paper by Wuebben, with a similar cluster argument, could not be downloaded, so it may overlap.
+- **Weak point:** The number is due to Dorey, Hollowood and Khoze. The native supplement expands the variable-separation Carron chart under standard elliptic estimates; it has only AI review. Wuebben’s December paper, read in full, studies twisted L² Dirac characters and supplies overlapping geometric estimates, not the bulk Euler formula. Wider priority remains unverified.
 - **Source:** [notes](explorations/five-track-audit/g49-all-k/PROOF.md)
 
 <a id="r749"></a>
@@ -8376,7 +8376,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** A cluster-tree bound controls every escape direction and the boundary flux of an exact Ward identity. At a fixed nonzero Fayet–Iliopoulos value the integral reduces to the Euler form of R748. Two referees read the convergence steps and two the localisation. A fourth reader then checked the whole rewritten text. For k = 2 a blind exact calculation agrees. For k = 3 and 4 the local density matches the curvature to 9 digits or better.
 - **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
-- **Weak point:** It is a statement about the supersymmetric action, not about (4.11) as printed. Nobody has run the full matrix integral at k = 3. An extra squared trace of the moment map would keep the supersymmetry and change the number.
+- **Weak point:** It is a statement about corrected H1, with specified auxiliary Gaussian, real cycle and Berezin orientation, not about (4.11) as printed. Native supplements give explicit chart, Ward, off-level and all-k local density derivations with fresh AI review, not specialist certification. Nobody has run the full matrix integral at k = 3. An extra squared trace of the moment map would keep supersymmetry and change the number.
 - **Used in:** [D305](DIRECTIONS.md#d305), [D306](DIRECTIONS.md#d306)
 - **Source:** [notes](explorations/five-track-audit/g49-all-k/PROOF.md)
 
