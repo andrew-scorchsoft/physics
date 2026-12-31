@@ -5287,3 +5287,17 @@ spark = "The D359 one-pair contact vanishes by rank-two spinor saturation, but a
 closest = "HSW 1710.02170v3 (101),(143),(145), Wen–Zhang 2004.02735v2 double-forward construction, Carrasco–Pavao 2307.16812 section 4.2.3, Córdova–Dumitrescu–Yin 1505.03850 and D359 FORWARD."
 searched = "31 December 2026 D359 primary-source and targeted related-work searches; published uncompactified cuts and octic components, not a complete compact double-forward finite amplitude."
 notes = "explorations/five-track-audit/g49-subleading/d359/FORWARD.md"
+
+[[direction]]
+id = "D361"
+title = "Can dispersive positivity or a calibrated scattering measurement distinguish the missing D3 instanton coefficient?"
+status = "active"
+question = "Can forward or nonforward photon spectral positivity, cross-charge unitarity and measured lower coefficients constrain the relative square-root coefficient, independently of the D360 M5 eight-particle calculation?"
+why = "D295 R755 leaves a modular ambiguity even with all leading Fourier data; independent spectral or operational constraints could sharpen that ambiguity and provide checks for the wrapped-M5 result."
+first = "Review actual brane amplitude dispersion and massless exchange/subtraction conditions; test joint positive spectral moments and interference of charge sectors, modular deformations and operational discrimination using earlier G50 and finite-observer results. Do not duplicate D360 double-forward or compact-loop amplitude work."
+kill = "An explicit positive spectral countermodel with both signs and all stipulated matched data, or a justified sharp relation excluding or fixing the half coefficient. Distinguish conditional gapped models from the actual gravitational amplitude."
+from = ["R746", "R755", "R916", "R929"]
+spark = "Andrew asked whether the earlier information-theory maximum-detectability work can connect to dual descriptions and testability, and asked for complementary Dot work during D360."
+closest = "SWY 2602.21281v1 section 5 and D295 SYMMETRY; G50 angular moments; observer-budgets."
+searched = "31 December 2026 repo related search: modular, dispersion, positivity, scattering, detectability. Independent primary literature search planned before any result."
+notes = "explorations/five-track-audit/g49-subleading/d361/README.md"
