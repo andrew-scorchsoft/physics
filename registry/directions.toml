@@ -5559,7 +5559,7 @@ verdict = "partial"
 [[direction]]
 id = "D377"
 title = "Can the physically normalised oriented two-loop D3 amplitude validate the paired Taylor coefficient?"
-status = "active"
+status = "done"
 question = "Does an independently calibrated full bordered supermoduli measure with finite-momentum matching yield the D376 paired local K stu coefficient, and do nonlinear soft relations independently constrain it?"
 why = "D376's conditional exact match is an ordinary perturbative test of the same duality prediction examined at fixed instanton charge by D375. Removing its physical assumptions would give a genuinely independent check."
 first = "Compare actual bordered supermoduli and ordered cuts, quotient weights and closed-channel matching; prove or falsify a uniform small-momentum expansion and investigate nonlinear Ward sources without importing the target modular value."
@@ -5569,3 +5569,20 @@ spark = "Andrew asked for a complementary Dot swarm while D375 Pro runs, focused
 closest = "D376 PERIOD-CONE, MATCHING, WARD and AUDIT-NORMALIZATION; D371 COMPARISONS; primary two-loop open superstring and soft-supervertex literature."
 searched = "31 December 2026: related.py supermoduli and two-loop; D376 complete, D375 live and excluded."
 notes = "explorations/five-track-audit/g49-subleading/d377/README.md"
+
+outcome = "Two independent NN/DD determinant ratios, open pure-spinor saturation, generic topology quotient and canonical sewing check substantially strengthen the smooth lift. Exact soft Euler census and nested-scale bounds isolate actual finite canceled source artifacts and matched companions. Conditional flag-bundle and lower-five nonlinear-soft classifications narrow the remaining physical sources. No full finite-momentum string matching or physical modular coefficient. R1046–R1056."
+verdict = "partial"
+
+[[direction]]
+id = "D378"
+title = "Can the physical two-open/two-bulk p8 source decide the broken-Ward curvature row?"
+status = "idea"
+question = "What is the canonically matched ordinary Euler-minus-one two-open/two-bulk lower source in the precise bulk spectator and photon projections of D377, including the broken-charge action and nonlocal pole companions?"
+why = "The homogeneous polynomial six-point and lower-five soft rank tests narrow the possible independent deformation; the physical inhomogeneous source now requires a lower mixed amplitude distinct from the protected one-bulk/two-open vertex."
+first = "Open the primary LSWY lower amplitude construction and mixed tree disk relations, enumerate actual two-open/two-bulk sources and hard subtraction, test the p8 local contact and determine its soft transport before claiming a modular differential equation."
+kill = "A genuine independent source contact or nonlocal contribution that shifts the witness, or exact source transport fixing it. The preserved-charge contact alone is not the actual amplitude."
+from = ["R1054", "R1055", "R1056"]
+spark = "D377 flag-bundle classification excludes exceptional local polynomial escape on the parallel-null slice, but the actual lower mixed source may be nonzero."
+closest = "LSWY 1503.02077v3 §2–3.2 (one bulk and two open), Stieberger–Taylor 1510.01774 mixed disk; D376 WARD and D377 SOFT."
+searched = "31 December 2026: D377 primary literature and repository search on mixed supervertices. No assertion of novelty for the lower physical amplitude."
+notes = "explorations/five-track-audit/g49-subleading/d377/SOFT.md"

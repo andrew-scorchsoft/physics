@@ -5983,3 +5983,47 @@ why = "D376 exact conditionally matched ordinary two-loop tests and restricted c
 [[skip]]
 result = "R1045"
 why = "D376 exact conditionally matched ordinary two-loop tests and restricted control using primary ingredients; physical calculation and priority not settled."
+
+[[skip]]
+result = "R1046"
+why = "D377 mathematical/source-matching controls and known primary ingredients; physical calculation and priority not settled."
+
+[[skip]]
+result = "R1047"
+why = "D377 mathematical/source-matching controls and known primary ingredients; physical calculation and priority not settled."
+
+[[skip]]
+result = "R1048"
+why = "D377 mathematical/source-matching controls and known primary ingredients; physical calculation and priority not settled."
+
+[[skip]]
+result = "R1049"
+why = "D377 mathematical/source-matching controls and known primary ingredients; physical calculation and priority not settled."
+
+[[skip]]
+result = "R1050"
+why = "D377 mathematical/source-matching controls and known primary ingredients; physical calculation and priority not settled."
+
+[[skip]]
+result = "R1051"
+why = "D377 mathematical/source-matching controls and known primary ingredients; physical calculation and priority not settled."
+
+[[skip]]
+result = "R1052"
+why = "D377 mathematical/source-matching controls and known primary ingredients; physical calculation and priority not settled."
+
+[[skip]]
+result = "R1053"
+why = "D377 mathematical/source-matching controls and known primary ingredients; physical calculation and priority not settled."
+
+[[skip]]
+result = "R1054"
+why = "D377 mathematical/source-matching controls and known primary ingredients; physical calculation and priority not settled."
+
+[[skip]]
+result = "R1055"
+why = "D377 mathematical/source-matching controls and known primary ingredients; physical calculation and priority not settled."
+
+[[skip]]
+result = "R1056"
+why = "D377 mathematical/source-matching controls and known primary ingredients; physical calculation and priority not settled."

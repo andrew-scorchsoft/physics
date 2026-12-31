@@ -262,6 +262,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D304 · How strong is the exclusion for identical spherical grains?](DIRECTIONS.md#d304) 🌱 Ours | [Q0941 · Do rival quantum gravity theories predict different entanglement in tabletop tests?](explorations/open-problems/areas/gravity-quantum-tests.md#q0941) |
 | [D331 · Can the stabilized rectangular tachyon core be treated with its full supersymmetric boundary evolution?](DIRECTIONS.md#d331) 🌱 Ours | Not linked to one yet |
 | [D375 · Does the complete hard D⁶F⁴ source reduce uniformly to the two D371 trees?](DIRECTIONS.md#d375) 🌱 Ours | Not linked to one yet |
+| [D378 · Can the physical two-open/two-bulk p8 source decide the broken-Ward curvature row?](DIRECTIONS.md#d378) 🌱 Ours | Not linked to one yet |
 
 ## By area
 
