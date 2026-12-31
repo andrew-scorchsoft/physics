@@ -1,0 +1,3 @@
+# D363 · Quantum and spectral matching for a wrapped M5
+
+Andrew asked for an independent physical test of the charge-one four-photon coefficient (31 December 2026, paraphrase). The target is a UV-complete, canonically normalised response in a common hard subtraction. [D358](../d358/README.md) fixes a leading benchmark, [D360](../d360/SCOPE.md) warns against exchanging the limits, [D361](../d361/UNITARITY.md) rules out an unsigned moment shortcut and [D362](../d362/WRAPPED-MIXED.md) supplies masses without the marked transition matrix. An independent coupling or a nonuniform endpoint would defeat extrapolation of the tensor cancellation. The direct IIB and relative supersymmetry questions belong to D364.

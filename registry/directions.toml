@@ -5324,3 +5324,17 @@ notes = "explorations/five-track-audit/g49-subleading/d362/README.md"
 
 outcome = "Flat homogeneous local countervertices and matched covariant subvertices are soft-suppressed; canonical oscillator kinetic response cancels conditionally. An explicit evanescent toy and actual mixed bulk mass kernel sharpen the remaining regulator/omitted-spectrum matching problem. No physical half-order."
 verdict = "partial"
+
+[[direction]]
+id = "D363"
+title = "Can the ultraviolet completion of the wrapped M5 fix the D3 four-photon half-order?"
+status = "active"
+question = "Which marked mixed states and quantum contact terms survive decompactification before weak coupling, and can their charge-one coefficient be fixed or bounded in the same finite subtraction as SWY?"
+why = "The D360 cancellation at finite area and D362 local tests leave physical winding weights and quantum matching undetermined. Brane amplitude specialists need an independent physical probe of the missing coefficient."
+first = "Check the actual neutral brane coupling, spectrum, chiral subtraction and dual marked observable. Test the order of limits. Leave the direct IIB and relative supersymmetry investigation to D364."
+kill = "An independent absolute coefficient or controlled exclusion decides it. Missing brane form factors, unfixed compact terms or a nonuniform endpoint defeat inference from bulk indices or fixed-area graphs."
+from = ["R916", "R920", "R934", "R940", "R941", "R942"]
+spark = "Andrew asked for the ultraviolet-complete M5 route in parallel with the separate D364 direct calculation."
+closest = "D358 D0-DUAL and CUTOFF, D360 SCOPE, D361 UNITARITY and D362 WRAPPED-MIXED and EVANESCENT."
+searched = "31 December 2026, related searches on M5/KKB/winding and D0/D4/supertrace/wrapped. The protected curvature response calibrates the lattice but lacks photon transition weights."
+notes = "explorations/five-track-audit/g49-subleading/d363/README.md"
