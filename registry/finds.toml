@@ -5613,3 +5613,35 @@ why = "Restricted derivation or exact mathematical diagnostic based on published
 [[skip]]
 result = "R943"
 why = "Restricted derivation or exact mathematical diagnostic based on published ingredients; priority not established and no physical IIB amplitude claimed."
+
+[[skip]]
+result = "R944"
+why = "Restricted benchmark, mathematical construction or conditional physical selection from published ingredients; priority not established and no physical IIB half-order result claimed."
+
+[[skip]]
+result = "R945"
+why = "Restricted benchmark, mathematical construction or conditional physical selection from published ingredients; priority not established and no physical IIB half-order result claimed."
+
+[[skip]]
+result = "R946"
+why = "Restricted benchmark, mathematical construction or conditional physical selection from published ingredients; priority not established and no physical IIB half-order result claimed."
+
+[[skip]]
+result = "R947"
+why = "Restricted benchmark, mathematical construction or conditional physical selection from published ingredients; priority not established and no physical IIB half-order result claimed."
+
+[[skip]]
+result = "R948"
+why = "Restricted benchmark, mathematical construction or conditional physical selection from published ingredients; priority not established and no physical IIB half-order result claimed."
+
+[[skip]]
+result = "R949"
+why = "Restricted benchmark, mathematical construction or conditional physical selection from published ingredients; priority not established and no physical IIB half-order result claimed."
+
+[[skip]]
+result = "R950"
+why = "Restricted benchmark, mathematical construction or conditional physical selection from published ingredients; priority not established and no physical IIB half-order result claimed."
+
+[[skip]]
+result = "R951"
+why = "Restricted physical source test and matching obstruction; priority not established and no physical half-order result claimed."
