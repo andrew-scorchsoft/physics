@@ -6670,3 +6670,12 @@ status = "conditional"
 claim = "If the D3-brane has finite volume V₄, the disk also gives a squared trace of the moment map, with relative size v = (2π)⁴α′²/V₄. The k-instanton coefficient relative to k = 1 is then multiplied by ((1+v)/(1+kv))^(7/2), so the divisor sum holds only at infinite volume."
 why = "This is the D3-brane’s own D-term, which is known to drop out at infinite volume. The volume dependence comes from the winding sum in the four-boson disk. The factor follows from the Ward identity for the trace of the moment map, and a k = 2 simulation agrees with its v dependence."
 weak = "It leaves out the D3-brane’s own zero modes and momentum states, which also matter on a compact brane. The boundary term in the Ward identity was only power counted."
+
+[[result]]
+id = "R754"
+exploration = "explorations/five-track-audit/g49-physical-action/d307/README.md"
+status = "conditional"
+checked = "again"
+claim = "For corrected H1 at fixed k on the real Euclidean prequotient matrix cycle, a positive definite quadratic regulator makes the real plane the single stable thimble of the origin. Under R749's dyadic bounds, its removal with bounded order-h fermion mass recovers the original integral. A straight fixed-action relative-time Wick rotation is obstructed by exponential growth at infinity already at k = 2."
+why = "Euler homogeneity and the stable manifold theorem identify the real thimble. Pfaffian deletion counts leave strictly positive regulator powers at all cluster nodes. An embedded noncommuting SU(2) pair exhibits the growth cone. Fresh independent reviewers challenged both proofs."
+weak = "The regulator must damp all tree scales and have no uncancelled inverse-h normalization. Physical spectator separation h is not established to do this. This does not fix the full D3-coupled OSFT integration class or exclude additional independent leading cycles. No specialist review."
