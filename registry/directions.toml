@@ -5239,3 +5239,17 @@ searched = "31 December 2026 D356 SEARCH and review of related work on mixed bul
 notes = "explorations/five-track-audit/g49-subleading/d356/README.md"
 outcome = "D356 gives the transfer polynomial and the two regular matching equations, conditional on the same physical reduction."
 verdict = "Park until a physical marked source or independent hard amplitude is available."
+
+[[direction]]
+id = "D358"
+title = "Can wrapped M5 and D0/D4 responses independently determine the D3 four-photon instanton correction?"
+status = "active"
+question = "Can the protected wrapped-M5 proper-time calculation be extended to the neutral four-open D4F4 response, or a T-dual D0/D4 wrapped-particle response, with a controlled decompactification and the actual string matching?"
+why = "An independent dual description could determine the missing half-order term without assuming the D356 marked source equality; a demonstrated obstruction would prevent further unproductive work."
+first = "Reproduce the known protected R2 benchmark, derive the M5 four-field source and loop grading, independently check the D0/D4 map and attack higher-order matching and half-power ambiguities."
+kill = "An unconstrained same-order interaction or nonuniform limiting contribution not fixed by the duality, or a complete independent matched computation."
+from = ["R752", "R753", "R755", "R911", "R915"]
+spark = "Andrew asked whether the wider repo could supply a genuinely different M-theory route rather than continue D357; the December wrapped-M5 paper explicitly proposes higher-loop generalisations."
+closest = "Compagnin et al. 2612.27028v1 sections 3.2 and 6; companion 2612.31208v1 equation 3.21; D345 DUAL-DISK and ANNULUS; G49 all-k, D306 and D356."
+searched = "31 December 2026: D356 SEARCH and direct primary-source scope review; additional search in progress."
+notes = "explorations/five-track-audit/g49-subleading/d358/README.md"
