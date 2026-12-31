@@ -4582,11 +4582,11 @@ The strongest case comes first. None of these is ready yet.
 🔗 Conditional · 🔍 Light search · Maybe a paper
 
 - **Who could use it:** Anyone using the 2026 D3-brane instanton result can check one four-fermion disk and one power of k. Geometers get the bulk Euler integral of the centred Hilbert scheme for every k.
-- **Closest earlier work:** Dorey, Hollowood and Khoze (hep-th/0011247 (1.12), hep-th/0105090 (4.8)) state the number for all k by indirect arguments. Carron (0811.3870) proves that Nakajima’s metric is quasi-asymptotically locally Euclidean. Wuebben (Zenodo 25582954, 23 December 2026) uses a two-scale cluster argument on the same spaces. We have read only its abstract.
-- **What we add:** We found no earlier proof of the bulk integral for all k, and no earlier derivation of the phases from factorisation. We do not claim the number. The Wuebben paper must be read before the proof is called new.
+- **Closest earlier work:** Dorey, Hollowood and Khoze (hep-th/0011247 (1.12), hep-th/0105090 (4.8)) state the number for all k by indirect arguments. Carron (0811.3870) proves that Nakajima’s metric is quasi-asymptotically locally Euclidean. Wuebben (Zenodo 25582954, 23 December 2026) uses a two-scale cluster argument on the same spaces. Full author-hosted paper read 31 December: Theorem 1.1 concerns twisted L² Dolbeault–Dirac kernels; Proposition 3.2 and Appendix A give overlapping product/coercivity bounds, not the bulk Euler integral.
+- **What we add:** We found no earlier proof of the bulk integral for all k, and no earlier derivation of the phases from factorisation. We do not claim the number. Wuebben does not establish the bulk Euler formula; general priority remains unverified.
 - **What we searched:** 30 December 2026: INSPIRE citations and full text, arXiv, OpenAlex, Zenodo and the web for the integral. The factorisation argument had a short web search on 31 December, and a word search of hep-th/0211250, 0807.1666 and 1111.6709. See explorations/five-track-audit/g49-all-k/reviews/prior-work.md.
-- **Paper:** It could become version 5 of Gravity 49 or a short paper of its own. First read Wuebben, search fully for the factorisation argument and get a fresh read.
-- **Who might want to know:** The authors of 2602.21281 can check the factor of i in (4.11) and the power of k in (4.14) directly. Hold any email until the unread paper has been read.
+- **Paper:** It could become version 5 of Gravity 49 or a short paper of its own. Wuebben read; fresh native review supplies candidate estimate repairs. First verify the repairs and physical quartic action, and finish the priority search.
+- **Who might want to know:** The authors of 2602.21281 can check the factor of i in (4.11) and the power of k in (4.14) directly. Hold outreach pending full proof and action validation.
 - **The full record:** [R748](RESULTS.md#r748), [R749](RESULTS.md#r749), [R750](RESULTS.md#r750), [R751](RESULTS.md#r751)
 - **Working notes:** [explorations/five-track-audit/g49-all-k/README.md](explorations/five-track-audit/g49-all-k/README.md)
 
