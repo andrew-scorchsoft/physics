@@ -26,7 +26,7 @@ Expand the cube choosing d factors l² and b factors −2l·h. Put j=floor(b/2),
     × (2 ceil(b/2)−1)!! / prod_{i=0}^{ceil(b/2)−1}(6+2i)
     × [z if b odd, 1−z if b even] × C(n+2,2) (−Δ)^n.
 
-Indeed the odd moment pairs μ_r·l with one l·h, producing z μ_r². The radial moment of (l²)^n/(l²+Δ)³ supplies the last binomial including the 2 of Feynman parametrisation. At k=a=r=0 the coefficient of the formal μ_r² is −(10/3)m⁶. The script recomputes this and generic values by a separate large-|P| angular expansion **without** shifting the loop momentum.
+Indeed the odd moment pairs μ_r·l with one l·h, producing z μ_r². The radial moment of (l²)^n/(l²+Δ)³ supplies the last binomial including the 2 of Feynman parametrisation. At k=a=r=0 the coefficient of the formal μ_r² is −(5/3)m⁶ per crossed triangle, −(10/3)m⁶ for both. The odd-moment contribution +5m⁶/3 per triangle was omitted in the first written example, as found by the [independent check](AUDIT-CHIRAL.md). The script recomputes this and generic values by a separate large-|P| angular expansion **without** shifting the loop momentum.
 
 Subtract the complete pole as a function of r. In the remaining nonzero external winding the finite triangle still contains μ_r², hence its outer integral vanishes with ε. More explicitly one can integrate the two Gaussians before continuation. At fixed outer effective proper time the only negative power of ε is the indicated inner residue. After its subtraction the remaining evanescent contraction has a factor ε, with the small overall time exponentially suppressed. The fixed m makes the other endpoints integrable. This is the point of keeping the **outer** evanescent operator in the forest.
 
