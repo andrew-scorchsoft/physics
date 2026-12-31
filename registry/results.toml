@@ -9119,3 +9119,102 @@ checked = "read"
 claim = "Seven additional local polynomial divided-bilinear F-type combinations broaden the transverse lower-four family; sampled finite-field soft equations have rank six in the expanded twelve-column set."
 why = "Polynomial divisibility by the brane minor, exact finite-field contractions at unequal and noncollinear normal spinor frames, and augmented source-row rank test."
 weak = "Equal augmented ranks mod one prime do not imply a characteristic-zero or general cohomology no-go; full nonlinear source is open."
+
+[[result]]
+id = "R1099"
+exploration = "explorations/five-track-audit/g49-subleading/d382/LITERATURE-TRANSFERS.md"
+status = "conditional"
+checked = "again"
+claim = "In the exclusively selected open two-photon cut, interference of the leading F4 and charge-one D4F4 local amplitudes gives the p12 discontinuity with forward coefficient 5π⁶/6 times M_pl^-12 Q1 s⁶ and the same relative half-order."
+why = "Independent two-body angular average and normalisation by two agents, recovered exact symbolic checks."
+weak = "One open two-photon cut contribution, not the full inclusive amplitude; requires physical local four-photon matching."
+
+[[result]]
+id = "R1100"
+exploration = "explorations/five-track-audit/g49-subleading/d382/LITERATURE-TRANSFERS.md"
+status = "conditional"
+checked = "again"
+claim = "Two separated D4F4 vertices on opposite open-cut sides yield angular factor [83s²+(t−u)²]/30; the split contributions at charge two and instanton–anti-instanton neutral order have relative half terms 2c and 2Re c, respectively."
+why = "Exact independent angular contraction and polynomial RG decomposition, explicit complex charge conjugation."
+weak = "Only split on-shell subvertex contribution; other sources/cuts and irreducible two-instanton or neutral sectors not fixed."
+
+[[result]]
+id = "R1101"
+exploration = "explorations/five-track-audit/g49-subleading/d382/LITERATURE-TRANSFERS.md"
+status = "conditional"
+checked = "again"
+claim = "The leading one-bulk two-open axiodilaton source sewn to the charged D4F4 photon vertex yields a distinct mixed higher-derivative form-factor threshold, with −5β s⁴/(96π²) logarithm relative to the source in the stated convention."
+why = "Primary mixed amplitude, two-open angular moment and independent form-factor versus squared absorption check."
+weak = "Selected tree-source times charged vertex contribution only, not complete mixed physical amplitude."
+
+[[result]]
+id = "R1102"
+exploration = "explorations/five-track-audit/g49-subleading/d382/DISPERSIVE-CONSEQUENCES.md"
+status = "conditional"
+checked = "again"
+claim = "The low-energy exclusive open cut feeds back fraction (5π/24) ξ⁴ g_B of the target charge-one dispersive coefficient below E=ξ M_s under the stated crossing-even forward dispersion assumptions."
+why = "Exact low-energy integration and separate cut normalisation checks."
+weak = "Other channels, IR/subtraction and UV arc/remainder can dominate; does not prove positivity at a single Fourier charge."
+
+[[result]]
+id = "R1103"
+exploration = "explorations/five-track-audit/g49-subleading/d382/DISPERSIVE-CONSEQUENCES.md"
+status = "conditional"
+checked = "again"
+claim = "A neutral J=2 partial-wave variance subtracting the exact complex neutral amplitude squared has a positive contribution 2|f₂,1|² with relative half coefficient 2Re c under the stated CP and charge hierarchy."
+why = "Parseval identity and exact Legendre projection, neutral-mode subtraction."
+weak = "Requires exact axion Fourier extraction and physical amplitude matching; not a feasible experiment or universal complete absorption coefficient."
+
+[[result]]
+id = "R1104"
+exploration = "explorations/five-track-audit/g49-subleading/d382/MIXED-CONSEQUENCES.md"
+status = "conditional"
+checked = "read"
+claim = "In the D375 specified local parallel six-point projection the opposite-graviton finite-transfer seed is 48 times its stated spinor polynomial G, and its enhanced coefficient is conditionally 4π c_half Q1 y^1/2 G."
+why = "Exact exterior algebra across 18 evaluations, independent finite-recoil fixture; recovered script confirms component ratio."
+weak = "Requires physical scalar identification including δ and common source; if E shifts the Hessian, enhanced mixed zero alone cannot decide c."
+
+[[result]]
+id = "R1105"
+exploration = "explorations/five-track-audit/g49-subleading/d382/DUAL-CONSEQUENCES.md"
+status = "conditional"
+checked = "again"
+claim = "Longitudinal D3 circle T-duality maps the hypothetical half-order to the neutral noncompact M2 scalar four-point tensor with coefficient π³ℓ_p⁷/(4a) Q1 c_half/√y times (s²+t²+u²)² for identical scalar, in the stated asymptotic flat metric."
+why = "Independent torus radius and canonical zero-mode normalisation, supersymmetry component and Nambu–Goto checks."
+weak = "Needs a common matched hard amplitude and decompactification taken before low energy; correlated finite-area term can imitate a half-order."
+
+[[result]]
+id = "R1106"
+exploration = "explorations/five-track-audit/g49-subleading/d382/MODULAR-IMPLICATIONS.md"
+status = "proved"
+checked = "again"
+claim = "A differentiable fixed-charge relative half-order implies a fractional enhanced Laplace source; any finite constant-coefficient polynomial Laplace equation lacking that fractional source is incompatible with nonzero c_half."
+why = "Exact Fourier differential recurrence and independently checked falling-half-integer leading term."
+weak = "No claim that the physical amplitude obeys such an equation. A zero at charge one alone does not establish full completion."
+
+[[result]]
+id = "R1107"
+exploration = "explorations/five-track-audit/g49-subleading/d382/MODULAR-IMPLICATIONS.md"
+status = "proved"
+checked = "again"
+claim = "An exact one-prime affine Hecke law, continuous modular invariance, and square-integrable tree-matched difference determine the regularised E1 coefficient up to a constant. The mode-one law would propagate relative order r by N^−r."
+why = "Two independent derivations of affine Hecke anomaly and Markov/Jensen rigidity, explicit divisor and Fourier identities."
+weak = "Exact physical Hecke law not established and is stronger than matching asymptotic divisor factors."
+
+[[result]]
+id = "R1108"
+exploration = "explorations/five-track-audit/g49-subleading/d382/MODULAR-IMPLICATIONS.md"
+status = "proved"
+checked = "again"
+claim = "A real-index Fourier–Bessel spectral measure with finite first absolute moment cannot supply a relative half-power; an explicit Cauchy spectral model violates this condition and generates one."
+why = "Gaussian dominated convergence and exact cosine transform, independent recovery check."
+weak = "Mathematical single-mode spectral diagnostic, not a full modular or physical amplitude."
+
+[[result]]
+id = "R1109"
+exploration = "explorations/five-track-audit/g49-subleading/d382/HOSTILE-TRANSFER.md"
+status = "proved"
+checked = "again"
+claim = "Index-p common sublattice counting for two coupled torus loop vectors subtracts a strictly positive rank-two contribution; the specified regulated M5 p10 Schwinger representative inherits a nonconstant rank defect with transported cutoff."
+why = "Independent finite-field rank enumeration, coupled theta identity and homogeneous measure rescaling."
+weak = "Reconstructed regulated sector only, no physical violation at p8 or proof of full two-loop Hecke failure."

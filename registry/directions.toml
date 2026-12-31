@@ -5609,7 +5609,7 @@ notes = "explorations/five-track-audit/g49-subleading/d375/SOURCE-TEST.md"
 [[direction]]
 id = "D382"
 title = "Which independent physical predictions would a decided charge-one D3 instanton half-order unlock?"
-status = "active"
+status = "done"
 question = "If the physical charge-one square-root coefficient is fixed to zero or a nonzero value, which genuinely distinct observables or structural equations can we derive or falsify without importing unsupported duality or matching?"
 why = "A reliable result is worth more if it yields independently testable secondary predictions; this also prevents overclaiming from a single coefficient."
 first = "Compare actual modular Fourier and source equations, mixed soft amplitudes, wrapped M5 duality, dispersive or positivity constraints, and other physical systems. Derive exact conditional consequences for both possible outcomes; prioritise specialist-valued checks over extrapolation."
@@ -5619,3 +5619,6 @@ spark = "Andrew asked to magnify a decisive result by finding quick consequentia
 closest = "D375 SOURCE-TEST; D358/D359 M5; D361 operational distinguishability and spectral countermodels; D376–378 ordinary and mixed Ward limits; D380 modular ambiguity."
 searched = "31 December 2026: repository related.py modular and supervertex; D379 enhanced current, D380 endpoints and D381 physical all-charge cycle are separate claims."
 notes = "explorations/five-track-audit/g49-subleading/d382/README.md"
+
+outcome = "Exact conditional pure-open and mixed higher-derivative cuts; charge-two and neutral split-vertex angular/RG signatures; dispersive feedback and partial-wave variance; finite-transfer mixed graviton prediction; wrapped M2 scalar observable; modular/Hecke rigidity and interacting rank defect. These tests magnify either possible physical coefficient but do not determine it."
+verdict = "partial"

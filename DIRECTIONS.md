@@ -324,6 +324,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D378 · Can the physical two-open/two-bulk p8 source decide the broken-Ward curvature row?](#d378) | Done | What is the canonically matched ordinary Euler-minus-one two-open/two-bulk lower source in the precise bulk spectator and photon projections of D377, including the broken-charge action and nonlocal pole companions? |
 | Not yet | [D379 · Does the projected Goldstino current at enhanced one-instanton order equal the covariant mixed scalar response?](#d379) | Idea | Evaluate the source-labelled, amputated broken-supercurrent identity in the two noncollinear D375 soft directions, including the finite mixed scalar contact and parallel external conversion. |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
+| Not yet | [D382 · Which independent physical predictions would a decided charge-one D3 instanton half-order unlock?](#d382) | Done | If the physical charge-one square-root coefficient is fixed to zero or a nonzero value, which genuinely distinct observables or structural equations can we derive or falsify without importing unsupported duality or matching? |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
@@ -4952,6 +4953,22 @@ Can rare sprinklings alone explain the growth of the mean square in G13? Check S
 - **What we saw:** Section 7 of double-check/does-weak-noise-grow.md, flagged for review in the final checks.
 - **Closest published work:** Kaneko, Zenodo 23091783, sections 6 and 7, measures a different statistic over a finite time. Searched: See the G13 searches for R100 and R101. A separate search on 27 December 2026 covered arXiv, GitHub, indexed Zenodo records and the web. See PRIOR.md for scope and limits.
 - **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
+
+<a id="d382"></a>
+### D382 · Which independent physical predictions would a decided charge-one D3 instanton half-order unlock?
+
+**Not scored yet · Done**
+
+If the physical charge-one square-root coefficient is fixed to zero or a nonzero value, which genuinely distinct observables or structural equations can we derive or falsify without importing unsupported duality or matching?
+
+- **Why it matters:** A reliable result is worth more if it yields independently testable secondary predictions; this also prevents overclaiming from a single coefficient.
+- **First step:** Compare actual modular Fourier and source equations, mixed soft amplitudes, wrapped M5 duality, dispersive or positivity constraints, and other physical systems. Derive exact conditional consequences for both possible outcomes; prioritise specialist-valued checks over extrapolation.
+- **What would kill it:** Any purported transfer fails if the needed independent source, state identification, or exact differential equation is unproved; document the failure.
+- **How it ended:** Exact conditional pure-open and mixed higher-derivative cuts; charge-two and neutral split-vertex angular/RG signatures; dispersive feedback and partial-wave variance; finite-transfer mixed graviton prediction; wrapped M2 scalar observable; modular/Hecke rigidity and interacting rank defect. These tests magnify either possible physical coefficient but do not determine it.
+- **Grows from:** [R1057](RESULTS.md#r1057), [R1058](RESULTS.md#r1058), [R1059](RESULTS.md#r1059), [R1072](RESULTS.md#r1072), [R1080](RESULTS.md#r1080)
+- **What we saw:** Andrew asked to magnify a decisive result by finding quick consequential checks in other research areas, for either answer.
+- **Closest published work:** D375 SOURCE-TEST; D358/D359 M5; D361 operational distinguishability and spectral countermodels; D376–378 ordinary and mixed Ward limits; D380 modular ambiguity. Searched: 31 December 2026: repository related.py modular and supervertex; D379 enhanced current, D380 endpoints and D381 physical all-charge cycle are separate claims.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d382/README.md](explorations/five-track-audit/g49-subleading/d382/README.md)
 
 <a id="d39"></a>
 ### D39 · How fast does a typical signed point response grow?

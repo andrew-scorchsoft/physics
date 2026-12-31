@@ -4765,7 +4765,18 @@ Every result that still stands is either above or here.
 | [R1080](RESULTS.md#r1080) | D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion. |
 | [R1081](RESULTS.md#r1081) | D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion. |
 | [R1082](RESULTS.md#r1082) | Restricted explicit family and finite-field diagnostic, not a full characteristic-zero classification or physical result. |
+| [R1099](RESULTS.md#r1099) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
 | [R11](RESULTS.md#r11) | The maths has a very close precedent (Makarov and Poltoratski), Mohsenvand gets the same integral another way, and our review couldn't show the formula was unpublished. |
+| [R1100](RESULTS.md#r1100) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
+| [R1101](RESULTS.md#r1101) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
+| [R1102](RESULTS.md#r1102) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
+| [R1103](RESULTS.md#r1103) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
+| [R1104](RESULTS.md#r1104) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
+| [R1105](RESULTS.md#r1105) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
+| [R1106](RESULTS.md#r1106) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
+| [R1107](RESULTS.md#r1107) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
+| [R1108](RESULTS.md#r1108) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
+| [R1109](RESULTS.md#r1109) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
 | [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |

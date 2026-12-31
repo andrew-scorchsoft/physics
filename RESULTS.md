@@ -29,7 +29,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0401-0600](RESULTS-0401-0600.md) (198 records)
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
-- [R1001-1200](RESULTS-1001-1200.md) (82 records)
+- [R1001-1200](RESULTS-1001-1200.md) (93 records)
 
 ## Index
 
@@ -1056,6 +1056,17 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1080"></a> [R1080](RESULTS-1001-1200.md#r1080) | D375's two-direction projector eliminates the direct bulk action also in the ordinary p10 mixed Ward problem. A local B2,2 p8 lower contact cannot by… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d378/WARD-SOURCE.md) |
 | <a id="r1081"></a> [R1081](RESULTS-1001-1200.md#r1081) | The ordinary mixed two-scalar Maxwell/WZ transport contributes an antisymmetric helicity curvature term removed by symmetric extraction. If the… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d378/WARD-SOURCE.md) |
 | <a id="r1082"></a> [R1082](RESULTS-1001-1200.md#r1082) | Seven additional local polynomial divided-bilinear F-type combinations broaden the transverse lower-four family; sampled finite-field soft equations… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d378/COHOMOLOGY.md) |
+| <a id="r1099"></a> [R1099](RESULTS-1001-1200.md#r1099) | In the exclusively selected open two-photon cut, interference of the leading F4 and charge-one D4F4 local amplitudes gives the p12 discontinuity with… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d382/LITERATURE-TRANSFERS.md) |
+| <a id="r1100"></a> [R1100](RESULTS-1001-1200.md#r1100) | Two separated D4F4 vertices on opposite open-cut sides yield angular factor [83s²+(t−u)²]/30; the split contributions at charge two and instanton–anti-instanton neutral order have relative half terms 2c and 2Re c, respectively. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d382/LITERATURE-TRANSFERS.md) |
+| <a id="r1101"></a> [R1101](RESULTS-1001-1200.md#r1101) | The leading one-bulk two-open axiodilaton source sewn to the charged D4F4 photon vertex yields a distinct mixed higher-derivative form-factor… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d382/LITERATURE-TRANSFERS.md) |
+| <a id="r1102"></a> [R1102](RESULTS-1001-1200.md#r1102) | The low-energy exclusive open cut feeds back fraction (5π/24) ξ⁴ g_B of the target charge-one dispersive coefficient below E=ξ M_s under the stated… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d382/DISPERSIVE-CONSEQUENCES.md) |
+| <a id="r1103"></a> [R1103](RESULTS-1001-1200.md#r1103) | A neutral J=2 partial-wave variance subtracting the exact complex neutral amplitude squared has a positive contribution 2|f₂,1|² with relative half… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d382/DISPERSIVE-CONSEQUENCES.md) |
+| <a id="r1104"></a> [R1104](RESULTS-1001-1200.md#r1104) | In the D375 specified local parallel six-point projection the opposite-graviton finite-transfer seed is 48 times its stated spinor polynomial G, and… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d382/MIXED-CONSEQUENCES.md) |
+| <a id="r1105"></a> [R1105](RESULTS-1001-1200.md#r1105) | Longitudinal D3 circle T-duality maps the hypothetical half-order to the neutral noncompact M2 scalar four-point tensor with coefficient π³ℓ_p⁷/(4a) Q1… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d382/DUAL-CONSEQUENCES.md) |
+| <a id="r1106"></a> [R1106](RESULTS-1001-1200.md#r1106) | A differentiable fixed-charge relative half-order implies a fractional enhanced Laplace source; any finite constant-coefficient polynomial Laplace… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d382/MODULAR-IMPLICATIONS.md) |
+| <a id="r1107"></a> [R1107](RESULTS-1001-1200.md#r1107) | An exact one-prime affine Hecke law, continuous modular invariance, and square-integrable tree-matched difference determine the regularised E1… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d382/MODULAR-IMPLICATIONS.md) |
+| <a id="r1108"></a> [R1108](RESULTS-1001-1200.md#r1108) | A real-index Fourier–Bessel spectral measure with finite first absolute moment cannot supply a relative half-power; an explicit Cauchy spectral model… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d382/MODULAR-IMPLICATIONS.md) |
+| <a id="r1109"></a> [R1109](RESULTS-1001-1200.md#r1109) | Index-p common sublattice counting for two coupled torus loop vectors subtracts a strictly positive rank-two contribution; the specified regulated M5… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d382/HOSTILE-TRANSFER.md) |
 
 ## Details
 
