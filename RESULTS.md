@@ -875,6 +875,13 @@ None of this says whether a result matters, or whether specialists already know 
 | [R901](#r901) | With the genus expansion valid at fixed separation, integrable at large separation, every fixed-h contribution to the D^4F^4 threshold with 2n photons… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d353/HARD.md) |
 | [R902](#r902) | The cylinder cut rule, both protected zeros and the linear supersymmetry Ward identities do not imply v2-2v1+v0=0. Closed-closed and photon-closed… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d353/HARD.md) |
 | [R903](#r903) | The ordered hard mismatch v2-2v1+v0 reduces to three added-scalar increments on reduced integrals. | ❌ False | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d353/HARD.md) |
+| [R904](#r904) | For the ordinary canonical analytic mixed-disk block at minimum degree, the four finite constants F_XY=log alpha_X,L+log alpha_Y,R after full displaced… | 🔗 Conditional | 👥 Found twice | [notes](explorations/five-track-audit/g49-subleading/d355/README.md) |
+| [R905](#r905) | In the specified homogeneous regular first/second-order full-triplet light-block Ward class, a characteristic-zero rational left functional annihilates… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d354/WARD-RATIONAL.md) |
+| [R906](#r906) | The complete ordinary pure-DD NS connector level-one exterior state from the retained mixed ground NS and R pair cancels in the specified common affine… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d354/PAIRING.md) |
+| [R907](#r907) | In the D353 analytic light block, the complete eight-lifted projection at J=(beta-1)v has relative polynomial beta^4+h[q beta^4-4 beta^2(P1(beta-1)^2+P2(beta-1)+P3)]. With I_J=P1=0 the beta^3 coefficient isolates the missing source transport. The external generator sigma J* hv has zero bare divergence yet changes the saturated density by +4 sigma h; the transported physical source delta exactly compensates it. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d354/SATURATED.md) |
+| [R908](#r908) | Short massless propagators of finite common length and compact free geometric marked cells give uniform Taylor bounds under the stated conditions. The… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d354/TRANSPORT.md) |
+| [R909](#r909) | The actual positive-stub closed and joined scalar long-channel kernels specified in D351 have explicit uniform derivatives in separation squared,… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d354/HARD.md) |
+| [R910](#r910) | A regular momentum-diagonal single physical photon potential map from one ASD triplet Z has projected delta J proportional to k^2 f(k^2) Z and cannot… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d354/SOURCE-REF.md) |
 
 ## Details
 
@@ -9640,3 +9647,80 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Our own first draft, withdrawn after hostile review.
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d353/HARD.md)
+
+<a id="r904"></a>
+### R904 · 🔗 Conditional
+
+**For the ordinary canonical analytic mixed-disk block at minimum degree, the four finite constants F_XY=log alpha_X,L+log alpha_Y,R after full displaced subtraction have identically zero double difference with unequal factorised stubs. The physical nonzero same-helicity singlet projection with e.f=0 has vanishing relevant PCO and auxiliary contributions; the unprojected asymmetric primitive factors into the two auxiliary cubics.**
+
+- **Why:** Independent full mixed endpoint and spin/ghost calculations, explicitly checked on-shell polarisation, asymmetric auxiliary cubic and separated longitudinal gauge comparison, and checks of unequal cut algebra by another agent.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Ordinary canonical projected tree block and common labelled section. Unknown quantum hard source map or nonfactorisable contact can evade the reduction to these four disks.
+- **Used in:** [D356](DIRECTIONS.md#d356)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d355/README.md)
+
+<a id="r905"></a>
+### R905 · ✅ Proved
+
+**In the specified homogeneous regular first/second-order full-triplet light-block Ward class, a characteristic-zero rational left functional annihilates all 3369 nuisance columns at twelve nonsingular samples and has target coefficients (0,1,-1,1,0); thus I_J=P1-P2+P3 must vanish. The independent polynomial second-order Euler and Laplacian operator can absorb arbitrary q+delta.**
+
+- **Why:** Exact rational functional verified against the complete integer matrix, two independent denominator, realification, leading generator and magnitude reviews, and a written q counteroperator. Small prime only selects a minor.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Finite algebraic class, not proof the physical section admits such an operator. Does not constrain singular or higher-order action or the hard subtraction.
+- **Used in:** [D356](DIRECTIONS.md#d356)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d354/WARD-RATIONAL.md)
+
+<a id="r906"></a>
+### R906 · 🔗 Conditional
+
+**The complete ordinary pure-DD NS connector level-one exterior state from the retained mixed ground NS and R pair cancels in the specified common affine section before contraction against the inner marked component. Higher selected derivative-ghost tests do not all cancel; the level-two outer trace and an allowed inner BPZ test are nonzero.**
+
+- **Why:** Complete level-one ghost state expansion and independent normalised mixed-sector and spin/ghost basis count; direct derivative tower tests and independent inner inversion/Wick calculations.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Fixed free mixed ground projection. Not the whole massive state sum, quantum source derivative or simultaneous hard matching. Nonzero component is not a physical finite remainder.
+- **Used in:** [D356](DIRECTIONS.md#d356)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d354/PAIRING.md)
+
+<a id="r907"></a>
+### R907 · ✅ Proved
+
+**In the D353 analytic light block, the complete eight-lifted projection at J=(beta-1)v has relative polynomial beta^4+h[q beta^4-4 beta^2(P1(beta-1)^2+P2(beta-1)+P3)]. With I_J=P1=0 the beta^3 coefficient isolates the missing source transport. The external generator sigma J* hv has zero bare divergence yet changes the saturated density by +4 sigma h; the transported physical source delta exactly compensates it.**
+
+- **Why:** Exact six alternating matrices, independent Grassmann integration and rotational contraction, source generator and inverse pullback checks.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Analytic diagnostic and coordinate control, not an actual string antifield vertex or physical S0.
+- **Used in:** [D356](DIRECTIONS.md#d356)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d354/SATURATED.md)
+
+<a id="r908"></a>
+### R908 · 🔗 Conditional
+
+**Short massless propagators of finite common length and compact free geometric marked cells give uniform Taylor bounds under the stated conditions. The analytic regular coefficient from a long tree channel with independent inverse-propagator variables is the corresponding mixed derivative of exp(-sum L_i x_i) N(x) at zero, not determined by the leading pole residue. A homogeneous full on-shell common analytic finite projection preserves the linear Ward identity.**
+
+- **Why:** Direct finite Schwinger and classical free BCFT estimates, explicit analytic Laurent jet, log constant and independent matched mixed-disk cutoff check; review of bosonic quantum stub and classical NS source literature.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Sufficient construction, actual complete quantum marked section and light projection not established; dependent denominators need off-shell germ before restriction.
+- **Used in:** [D356](DIRECTIONS.md#d356)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d354/TRANSPORT.md)
+
+<a id="r909"></a>
+### R909 · 🔗 Conditional
+
+**The actual positive-stub closed and joined scalar long-channel kernels specified in D351 have explicit uniform derivatives in separation squared, excluding an h log h term locally in those kernels. The unequal-stub two-cylinder scalar kernel has an exact finite x coefficient after subtracting the x log(x/mu^2) term, with cut derivatives given by the two Feynman parameter regions.**
+
+- **Why:** Independent Schwinger and position-space bounds, exact E1 integration, numerical and analytic unequal-stub finite-part checks in TRANSPORT.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Selected scalar kernels; a single bare joined exterior is borderline logarithmic and full tensor numerator, complex momentum and marked hard finite comparison remain open.
+- **Used in:** [D356](DIRECTIONS.md#d356)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d354/HARD.md)
+
+<a id="r910"></a>
+### R910 · 🔗 Conditional
+
+**A regular momentum-diagonal single physical photon potential map from one ASD triplet Z has projected delta J proportional to k^2 f(k^2) Z and cannot give a momentum-independent nonzero shift on null k. The specified DD two-fermion closed two-form emission and D3 current/Maxwell joined response can induce a field but is not an amputated source shift and costs higher grade. A covariant off-shell near-field map can shift local F(X) while leaving asymptotic flux unchanged.**
+
+- **Why:** Exact 't Hooft tensor algebra, actual source channel and six-normal continuum integral, independent hostile near-field and spectator tensor control.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Only regular one-leg external restriction and the specified ordinary joined channel. No exclusion of complete multisource BV derivative, normal field mapping, retained-region enhancements or hard contact.
+- **Used in:** [D356](DIRECTIONS.md#d356)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d354/SOURCE-REF.md)

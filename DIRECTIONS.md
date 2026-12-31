@@ -295,8 +295,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D351 · Can the full marked annulus endpoint and quantum parameter be matched in admissible physical sections?](#d351) | Done | Does the leading chiral marked ground cancellation survive actual coupled plumbing corners, full mixed BPZ tower, quantum supersymmetry parameter and companion source/closed partitions, with physical hard marks? |
 | Not yet | [D352 · Does the finite DD Ramond seam cancel after the physical external derivative?](#d352) | Done | For the chi-lambda annulus test does the finite hard logarithmic density agree with the completed one after restoring the same external probes, period and retained exchanges? |
 | Not yet | [D353 · Do the linear-flux rows and the ordered hard comparison add anything beyond one zero-flux number?](#d353) | Done | In the charge-one D^4F^4 half-order, does I_J=P1-P2+P3 vanish once every regular change of generator, chart and source map is allowed, and does the ordered hard mismatch v2-2v1+v0 receive any contribution at relative order sqrt(g_B) from the exterior or from lower cylinder cuts? |
-| Not yet | [D354 · Does the first excited ghost in the marked DD neck have a compensating inner contraction?](#d354) | Idea | On a single transported composite physical-source insertion, does the level-one c d^2xi exp(-2phi) exterior trace pair nontrivially with the inner three-mark state and its adjacent vertical partners? |
-| Not yet | [D355 · Do four finite disk constants show whether the linear-flux row vanishes, without supersymmetry?](#d355) | Idea | In the section and subtraction used for the hard four-photon amplitude, is F_gg - F_gl - F_lg + F_ll zero, where F_XY is the finite constant left by sewing two mixed cubic vertices with a photon (g) or lifted fermion (l) on each side? |
+| Not yet | [D354 · Does the first excited ghost in the marked DD neck have a compensating inner contraction?](#d354) | Done | On a single transported composite physical-source insertion, does the level-one c d^2xi exp(-2phi) exterior trace pair nontrivially with the inner three-mark state and its adjacent vertical partners? |
+| Not yet | [D355 · Do four finite disk constants show whether the linear-flux row vanishes, without supersymmetry?](#d355) | Done | In the section and subtraction used for the hard four-photon amplitude, is F_gg - F_gl - F_lg + F_ll zero, where F_XY is the finite constant left by sewing two mixed cubic vertices with a photon (g) or lifted fermion (l) on each side? |
+| Not yet | [D356 · Can the physical source-normal beta-cubic projection and hard long numerator jets be computed together?](#d356) | Idea | In the same charge-one hard section and subtraction, does the complete external ordinary gaugino/photon antifield derivative at fixed scalar position and asymptotic flux cancel the beta-cubic term after eight lifted integrations? Does the complete marked remainder have the required uniform bound? |
 | Not yet | [D36 · Test the charged sequence at nonzero momentum](#d36) | Done | Can a fixed analytic theory still have infinitely many areas at the same three inputs if the states are required to have no growing modes at any spatial momentum? |
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Done | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
@@ -4470,32 +4471,49 @@ In the charge-one D^4F^4 half-order, does I_J=P1-P2+P3 vanish once every regular
 <a id="d354"></a>
 ### D354 · Does the first excited ghost in the marked DD neck have a compensating inner contraction?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 On a single transported composite physical-source insertion, does the level-one c d^2xi exp(-2phi) exterior trace pair nontrivially with the inner three-mark state and its adjacent vertical partners?
 
 - **Why it matters:** D352 excludes the specified ground residues but finds a nonzero exterior level-one ghost test; higher-level cancellation cannot be inferred from ground weights.
 - **First step:** Use the two nonzero outer and inner level-one representatives to compute the complete inverse BPZ-dual contraction with the actual vertical picture changes and ordinary external antifields, then use the calibrated closure projection in D352 SEARCH to include the rest of the state sum under the same cut.
 - **What would kill it:** A matched inner and companion cancellation, a genuine nonzero finite projection, or an explicit retained cohomology or uniformity obstruction; do not count one excited component as the final amplitude.
+- **How it ended:** The complete level-one retained mixed-ground ordinary NS neck state cancels between NS and R sectors in the common affine chart. A higher derivative-ghost tower and matching inner components survive selected tests. The saturated beta^3 source-normal derivative and absolute hard matching remain undetermined.
 - **Grows from:** [R894](RESULTS.md#r894), [R898](RESULTS.md#r898)
 - **What we saw:** The two superghost-derivative Wick tests in D352 CORNER agree for the ground but differ at the first excited level.
 - **Closest published work:** SWY 2602.21281v1 A.28, MSV 1907.10632v2 5.5, Barman et al. 2606.06596v1 Appendix B, Cattaneo and Mnev 2605.30558v2 theorem 5.1. Searched: 31 December 2026 D352 SEARCH: primary quantum BV and explicit vertical-cell comparators; no claim of novelty for this component.
-- **Working notes:** [explorations/five-track-audit/g49-subleading/d352/CORNER.md](explorations/five-track-audit/g49-subleading/d352/CORNER.md)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d354/README.md](explorations/five-track-audit/g49-subleading/d354/README.md)
 
 <a id="d355"></a>
 ### D355 · Do four finite disk constants show whether the linear-flux row vanishes, without supersymmetry?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 In the section and subtraction used for the hard four-photon amplitude, is F_gg - F_gl - F_lg + F_ll zero, where F_XY is the finite constant left by sewing two mixed cubic vertices with a photon (g) or lifted fermion (l) on each side?
 
 - **Why it matters:** It equals -I_J. A non-zero value refutes the complete dotted Ward identity on that section, and zero removes one of the two local unknowns without assuming it.
 - **First step:** Evaluate the four mixed disks with one picture average and the full displaced pole removed, first in the symmetric plumbing chart where all four constants should agree, then with the vertical pieces and unequal stubs of the hard section.
 - **What would kill it:** Show that the vertical pieces are common to all four disks for every admissible section, or that the hard section can be moved to the symmetric one without changing the other finite terms.
+- **How it ended:** Direct ordinary canonical analytic four-disk calculation gives zero independent of unequal factorised stubs, including the specified vertical and auxiliary projection. The regular second-order Ward implication now has a characteristic-zero certificate. Physical quantum hard source exhaustion remains unproved.
 - **Grows from:** [R899](RESULTS.md#r899), [R900](RESULTS.md#r900)
 - **What we saw:** Only four of the eight D315 block coefficients enter I_J, and they enter as a double difference in which any constant common to the channel cancels.
 - **Closest published work:** SWY 2602.21281v1 (2.14-26) and appendix B, D315 POLES section 3, D349 DISK and STRIP, D351 SOURCE. Searched: 31 December 2026 D353 SEARCH: arXiv, INSPIRE and OpenAlex citations of SWY, Semantic Scholar, GitHub names and web. Two Zenodo phrase searches only.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d353/ROWS.md](explorations/five-track-audit/g49-subleading/d353/ROWS.md)
+
+<a id="d356"></a>
+### D356 · Can the physical source-normal beta-cubic projection and hard long numerator jets be computed together?
+
+**Not scored yet · Idea**
+
+In the same charge-one hard section and subtraction, does the complete external ordinary gaugino/photon antifield derivative at fixed scalar position and asymptotic flux cancel the beta-cubic term after eight lifted integrations? Does the complete marked remainder have the required uniform bound?
+
+- **Why it matters:** D354 isolates the beta-cubic direction not measured by either the body slope or the ordinary D355 flux combination; long analytic numerator jets survive pole removal. This is the shortest remaining path to a physical coefficient rather than further isolated tower levels.
+- **First step:** Construct and sew the physical marked composite with external antifield before restriction, match all long analytic numerator jets to short cells, and evaluate the full source-normal projection at fixed physical flux. Audit one-loop mixed and ordinary/closed channels, including the completed higher-level state sum, in a common cut and compare the resulting hard second difference.
+- **What would kill it:** A nonzero complete source-normal or finite hard contribution, or a proof of its cancellation with a uniform joint remainder. Do not infer the quantum source map from on-shell single-leg projection or the first excited level.
+- **Grows from:** [R904](RESULTS.md#r904), [R905](RESULTS.md#r905), [R906](RESULTS.md#r906), [R907](RESULTS.md#r907), [R908](RESULTS.md#r908), [R909](RESULTS.md#r909), [R910](RESULTS.md#r910)
+- **What we saw:** The exact eight-lambda beta-cubic source-shift direction survives the tree I_J projection; all-derivative-ghost tower tests rule out relying on the first cancelling level.
+- **Closest published work:** SWY 2602.21281v1 (2.14–26, 3.16), MSV 1907.10632v2 (5.5), D354 SATURATED/TRANSPORT/PAIRING, D355 FLUX, 2403.10471v1 and 2103.04920v2. Searched: 31 December 2026 D354 TRANSPORT primary-source review and related work: quantum bosonic stubs and classical NS source deformation do not prove the marked mixed quantum physical map.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d354/README.md](explorations/five-track-audit/g49-subleading/d354/README.md)
 
 <a id="d36"></a>
 ### D36 · Test the charged sequence at nonzero momentum

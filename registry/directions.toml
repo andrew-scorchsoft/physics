@@ -5179,7 +5179,7 @@ outcome = "I_J=0 follows from a complete regular dotted Ward system in the full 
 [[direction]]
 id = "D354"
 title = "Does the first excited ghost in the marked DD neck have a compensating inner contraction?"
-status = "idea"
+status = "done"
 question = "On a single transported composite physical-source insertion, does the level-one c d^2xi exp(-2phi) exterior trace pair nontrivially with the inner three-mark state and its adjacent vertical partners?"
 why = "D352 excludes the specified ground residues but finds a nonzero exterior level-one ghost test; higher-level cancellation cannot be inferred from ground weights."
 first = "Use the two nonzero outer and inner level-one representatives to compute the complete inverse BPZ-dual contraction with the actual vertical picture changes and ordinary external antifields, then use the calibrated closure projection in D352 SEARCH to include the rest of the state sum under the same cut."
@@ -5188,12 +5188,14 @@ from = ["R894", "R898"]
 spark = "The two superghost-derivative Wick tests in D352 CORNER agree for the ground but differ at the first excited level."
 closest = "SWY 2602.21281v1 A.28, MSV 1907.10632v2 5.5, Barman et al. 2606.06596v1 Appendix B, Cattaneo and Mnev 2605.30558v2 theorem 5.1."
 searched = "31 December 2026 D352 SEARCH: primary quantum BV and explicit vertical-cell comparators; no claim of novelty for this component."
-notes = "explorations/five-track-audit/g49-subleading/d352/CORNER.md"
+notes = "explorations/five-track-audit/g49-subleading/d354/README.md"
+verdict = "partial"
+outcome = "The complete level-one retained mixed-ground ordinary NS neck state cancels between NS and R sectors in the common affine chart. A higher derivative-ghost tower and matching inner components survive selected tests. The saturated beta^3 source-normal derivative and absolute hard matching remain undetermined."
 
 [[direction]]
 id = "D355"
 title = "Do four finite disk constants show whether the linear-flux row vanishes, without supersymmetry?"
-status = "idea"
+status = "done"
 question = "In the section and subtraction used for the hard four-photon amplitude, is F_gg - F_gl - F_lg + F_ll zero, where F_XY is the finite constant left by sewing two mixed cubic vertices with a photon (g) or lifted fermion (l) on each side?"
 why = "It equals -I_J. A non-zero value refutes the complete dotted Ward identity on that section, and zero removes one of the two local unknowns without assuming it."
 first = "Evaluate the four mixed disks with one picture average and the full displaced pole removed, first in the symmetric plumbing chart where all four constants should agree, then with the vertical pieces and unequal stubs of the hard section."
@@ -5203,3 +5205,19 @@ spark = "Only four of the eight D315 block coefficients enter I_J, and they ente
 closest = "SWY 2602.21281v1 (2.14-26) and appendix B, D315 POLES section 3, D349 DISK and STRIP, D351 SOURCE."
 searched = "31 December 2026 D353 SEARCH: arXiv, INSPIRE and OpenAlex citations of SWY, Semantic Scholar, GitHub names and web. Two Zenodo phrase searches only."
 notes = "explorations/five-track-audit/g49-subleading/d353/ROWS.md"
+verdict = "partial"
+outcome = "Direct ordinary canonical analytic four-disk calculation gives zero independent of unequal factorised stubs, including the specified vertical and auxiliary projection. The regular second-order Ward implication now has a characteristic-zero certificate. Physical quantum hard source exhaustion remains unproved."
+
+[[direction]]
+id = "D356"
+title = "Can the physical source-normal beta-cubic projection and hard long numerator jets be computed together?"
+status = "idea"
+question = "In the same charge-one hard section and subtraction, does the complete external ordinary gaugino/photon antifield derivative at fixed scalar position and asymptotic flux cancel the beta-cubic term after eight lifted integrations? Does the complete marked remainder have the required uniform bound?"
+why = "D354 isolates the beta-cubic direction not measured by either the body slope or the ordinary D355 flux combination; long analytic numerator jets survive pole removal. This is the shortest remaining path to a physical coefficient rather than further isolated tower levels."
+first = "Construct and sew the physical marked composite with external antifield before restriction, match all long analytic numerator jets to short cells, and evaluate the full source-normal projection at fixed physical flux. Audit one-loop mixed and ordinary/closed channels, including the completed higher-level state sum, in a common cut and compare the resulting hard second difference."
+kill = "A nonzero complete source-normal or finite hard contribution, or a proof of its cancellation with a uniform joint remainder. Do not infer the quantum source map from on-shell single-leg projection or the first excited level."
+from = ["R904", "R905", "R906", "R907", "R908", "R909", "R910"]
+spark = "The exact eight-lambda beta-cubic source-shift direction survives the tree I_J projection; all-derivative-ghost tower tests rule out relying on the first cancelling level."
+closest = "SWY 2602.21281v1 (2.14–26, 3.16), MSV 1907.10632v2 (5.5), D354 SATURATED/TRANSPORT/PAIRING, D355 FLUX, 2403.10471v1 and 2103.04920v2."
+searched = "31 December 2026 D354 TRANSPORT primary-source review and related work: quantum bosonic stubs and classical NS source deformation do not prove the marked mixed quantum physical map."
+notes = "explorations/five-track-audit/g49-subleading/d354/README.md"
