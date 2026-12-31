@@ -4940,7 +4940,7 @@ verdict = "PARTIAL. Actual finite integrals and all-power restricted oscillator 
 [[direction]]
 id = "D312"
 title = "Do the remaining projected auxiliary and ghost boundaries exhaust the finite D3 instanton half-order?"
-status = "idea"
+status = "active"
 question = "Can a single cyclic sewing and BV subtraction prescription fix the remaining ξW4, ξ²W², six-W and spectator gauge measure finite combinations and prove the physical coefficient or an obstruction?"
 why = "D311 computes projected disk residues and the complete common kinetic-aware variation; auxiliary and ghost bare finite terms are demonstrably coordinate dependent. The local analytic defect normal form cancels but its physical exhaustiveness remains to be shown."
 first = "Complete an explicit common local-coordinate/PCO cell and BV projector match or prove a physical off-shell invariant classification including Jacobian and source, then evaluate p0 and p1."
