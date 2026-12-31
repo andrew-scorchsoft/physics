@@ -5,6 +5,8 @@ OpenAI Codex. Before reading D348 I sent these SHA-256 values to the lead.
 - `BLIND.md` — `d2ae2f10168c50ea02f041a68a5ed4826d4cf9672fceabd15b28686e633257c6`
 - `check_blind.py` — `83e3c0215e0f01c36fab0c9ac31368d6519aeedf05175472fbe46e7819dde961`
 
+The frozen files are at commit 17e0b1b1. In the final rendering of BLIND.md a single space separates a closing square bracket from the following factor on line 52 so the repository link checker does not parse it as a link. Remove that space to recover the hash above. The formula is unchanged.
+
 ## Signed comparison
 
 Use the notation of [the blind derivation](BLIND.md). Its $t$ is **minus** D348's $Q$, $F(t)=H(Q)$, $\rho=\bar w w$ is unscaled, $u=\zeta/\pi$ and $g_B=1/\tau_2$. [RR-DISK](../d348/RR-DISK.md) and [RR-DISPLACED](../d348/RR-DISPLACED.md) agree pointwise. In particular $\sqrt v$ on the negative-ray continuation is minus the principal square root. This changes both the reflected tangent momentum and the spinor monodromy. With both changes, the excited-twist factor and the spin ratio $-i\sin(\theta/2)/2$ agree. The preserved charges are specified around SWY **(2.21)**, not (2.23). The orthogonal labelled pure displacements used here have the same product of momentum contractions as the two tangent labels in [RR-REF](../d348/RR-REF.md). One cyclic cell covers both labels.

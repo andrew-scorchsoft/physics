@@ -49,7 +49,7 @@ R_N^L=s^t\left[\frac{3}{16t z^{3/2}\sqrt v}
 R_N=\frac{s^t}{16}\left[1+3s^2-\frac{3\cos\theta}{t}\right].
 $$
 The right section reverses the imaginary terms for real $t$. This averaging matters. The left integral alone has an extra $i/(2t)$ **before** dividing by $\pi$, from integrating $i s^t c[(1+3s^2)/s+6s/t]/16$. ABC (6.4–8) requires checking the auxiliary open state. Its closed coupling vanishes in the average. In the left section its ghost/matter factors are proportional to
-$v^2[(z-v)z^2/v^2](z-v)^{-1}z^{-2}=1$.
+$v^2[(z-v)z^2/v^2] (z-v)^{-1}z^{-2}=1$.
 The right section exchanges the two odd unintegrated chiral vertices, hence gives $-1$. RR has no such coupling. At coincidence the physical D(−1) translation coupling to the mixed pair vanishes by (2.22) and parallel translation invariance. Positive-weight exchange vanishes as the sewing collar shrinks. On the other ray use $\Re t>0$ first. No separate massless pole remains in this scalar projection.
 
 Since $R_N-R_R=-3\partial_\theta(s^{t+1}c)/(8t)$, both integrated ratios are
