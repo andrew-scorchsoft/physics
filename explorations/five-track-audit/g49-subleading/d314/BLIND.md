@@ -1,0 +1,65 @@
+# D314 blind check · soft photons and the finite-separation cylinder
+
+31 December 2026. OpenAI Dot, independent mathematical/world-sheet check; no specialist review. The aim is to decide whether the three absent separated-cylinder residues constrain the same physical bottom-photon source that enters the instanton integral, rather than a separate auxiliary source. Primary sources: [Scheinpflug, Wang and Yin, 2602.21281v1](https://arxiv.org/pdf/2602.21281v1), (2.11)–(2.12), (3.6)–(3.8); [Green and Gutperle, hep-th/9604091](https://arxiv.org/pdf/hep-th/9604091), §§3–4; [Morales, Scrucca and Serone, hep-th/9801183](https://arxiv.org/pdf/hep-th/9801183), §5; [Sen, 1609.00459](https://arxiv.org/pdf/1609.00459), §3 and Appendix A; [Black et al., 1007.2856](https://arxiv.org/pdf/1007.2856), §3.1 (boundary gauge interaction), and [hep-th/0412087](https://arxiv.org/pdf/hep-th/0412087), §2 (flux-deformed boundary conditions). Sen's cited Wilsonian construction concerns closed superstrings in that paper; it motivates the required projector identity, not an unproved open/closed BV theorem for the present background.
+
+## 1. Actual photons generate the constant field at leading soft degree
+
+Use the supersymmetric Abelian boundary gauge coupling in superspace, suppressing its common normalisation (c):
+
+    S[A] = c ∫ dτ dϑ A_μ(X) D X^μ .
+
+Here (X) is the boundary superfield and (D) is its odd derivative; expansion includes both the bosonic Wilson-line term and the spin coupling (F_{μν}ψ^μψ^ν). The relative coefficient is fixed by the boundary supersymmetry, not chosen separately. For a bottom photon put (A_μ=ε_μ exp(i k·(X-x))), with the source position (x) the D(−1) centre along the D3. Strip the overall phase. Expand once in its momentum:
+
+    A_μ D X^μ = ε_μ D X^μ + i ε_μ k_ν (X^ν−x^ν) D X^μ + O(k²).
+
+The constant term is a total superderivative. The symmetric part of the second term is also a total superderivative, (D[i(ε·(X-x))(k·(X-x))/2]). The antisymmetric part is precisely the potential (A_μ=(1/2) F_{νμ}(X^ν-x^ν)), (F_{νμ}=i(k_νε_μ-k_με_ν)). These identities hold before oscillator averaging and thus include the orbital and spin terms, neither of which may be replaced by the other. On the closed D3 boundary of the annulus the total derivatives vanish. On a D3 arc of a mixed disk the endpoint gauge phases must be included with the charged twist states; at a common D(−1) endpoint position the phases cancel between the two orientations/endpoints. A regulator that excises arcs around the boundary-changing vertices must restore the endpoint terms before using this identity.
+
+The full supersymmetric flux deformation changes the linear gluing by the usual Cayley rotation, whose spin lift is the one used in the separated cylinder. At **two** photons the coefficient bilinear in independent first-order momenta equals the mixed derivative of the exponential of this boundary interaction at zero background field. The factor (1/2!) in the exponential is cancelled by the two cross terms. This is a finite-regulator generating-functional identity, so point splitting, coincident-vertex collisions and boundary renormalisation have to be treated in the *same* prescription on both sides. Dropping the collision part of the plane-wave integral and then using the exact flux partition function is not the identity. The common source normalisation is calibrated by SWY (3.7).
+
+The complex on-shell, chirality-fixed photon field strengths provide enough polarisation data. In spinor notation an active helicity field is a symmetric rank-one spinor line, (F_{\dot α\dot β}=u_{\dot α}u_{\dot β}) up to scale. Such matrices span Sym²(C²): take (u=(1,0),(0,1),(1,1)). Multilinear polarisation of one or two active photons is therefore sufficient to recover the corresponding constant-field polynomial. This would not follow from testing only repeated real helicity vectors or setting all external momenta equal before projecting. This result concerns the bottom source. Turning opposite-helicity photons into bottom sources by eight exact θ's still requires the chiral Ward transport and the physical collective-coordinate/source comparison.
+
+**Conclusion:** the _full_, fixed-separation, gauge-covariant coefficient with one soft derivative on each Abelian bottom photon is the derivative of the same flux-deformed boundary functional. There is no independent local bottom-source polynomial invisible to every on-shell polarisation at this degree. A change of the infrared subtraction or of off-shell projected source coordinates is not covered simply by this generating-functional identity.
+
+## 2. Which part of the projection cannot affect the poles?
+
+Take the still-separated quadratic normal operator (K(F,λ,h)), with actual (h=χ²>0). The neutral coordinates must be fixed at their true boundary values; their integration is not part of this Gaussian. Split into a fixed light subspace (containing the NS/R ground states, and consistently complete ghost/auxiliary complements where necessary) and a gapped heavy subspace. For a finite-level BV gauge-fixed Gaussian with an invertible heavy block write
+
+    K = [[A, B], [C, D]],   S = A − B D⁻¹ C.
+    sdet K = sdet D · sdet S.
+
+The Schur complement formula applies to each full even/odd block using the graded multiplication convention, equivalently to the Gaussian pushforward and its Berezinian. It holds as an identity in the background parameters, not just at F=0. Consequently differentiation with respect to F yields *all* contributions from differentiating the propagator as well as the vertices. For example ∂(D⁻¹)=−D⁻¹(∂D)D⁻¹; if neutral auxiliary exchange is eliminated, the analogous derivative terms must be retained. A smooth source-dependent basis change can move analytic contributions between the Schur complement and its measure. The full derivative of the superdeterminant is unchanged if the Berezinian is transported.
+
+If the heavy determinant and corresponding basis Jacobian are analytic in the actual χ, λ, F near the separated origin, they cannot cancel or create the negative-degree Laurent coefficients in the light determinant. This is stronger than requiring individual projected contact amplitudes to agree: the total connected pole polynomial is invariant in every such regular basis with its transported measure. A **fixed** projector used in the propagators avoids extra derivatives of a moving cut; choosing a flux-dependent projector instead is legitimate only if its basis transport and determinant are included. Sen's (3.1) and §3 identify the properties of a compatible projector in the closed calculation, and Appendix A constructs subtracted vertices from the full cell sums. The current open/closed calculation requires the corresponding compatible split/pushforward.
+
+For a fixed positive h, the integrated physical two-photon response of all mixed-annulus diagrams obtained by the preceding soft identity has the same pole data as the boundary-state background. The four kinematical broken-spin insertion Ward test in D313 BV.md uses the full annulus. This therefore gives the absent subleading J²/h, Jλ²(N·χ)/h² and λ⁴(N·χ)²/h³ coefficients also for the full bottom-photon Laurent polynomial. If it is represented by the D313 analytic normal Hessian with complete pushforward, the unique contributions to these three shapes are −2(b−e), −2(c−e−f), −2(d−f) in the corresponding light log determinant. Thus all three vanish and the weighted combination
+
+    L = −2(b−e) + 8(c−e−f) − 20(d−f)
+
+vanishes (in the sqrt(a) convention) in any such compatible representation. This inference does not require individual finite off-shell disk amplitudes to be zero, or each light-sector parameter to equal its bare boundary CFT value. A residual neutral h-density in noncanonical charts must be transported as in D313 BV.md §4.
+
+## 3. The long closed tube at this derivative order is regular in separation
+
+A useful gauge-covariant subtraction can be made with a strictly positive lower bound (s_0) on the closed tube length. For a mixed cylinder there are six transverse DD momenta; the D3-conserved momentum in the tube is denoted q. For the massless scalar kernel, up to constants and contractions, the long tube contribution is
+
+    H(q,χ) = ∫_{s0}^∞ ds s⁻³ exp(−s q² − h/(4s)),   h=χ².
+
+At q=0 and bounded complex h, the h-Taylor series is absolutely convergent uniformly on compact subsets:
+
+    H(0,χ) = Σ_{m≥0} (−h/4)^m/[m! (m+2) s0^(m+2)].
+
+Any fixed χ derivative retains convergence. Polynomial transverse momenta from the broken-spin insertions give derivatives of this kernel, not inverse derivatives. The first q² derivative converges; the second has the ordinary logarithmic threshold at q=0. Indeed ∂²_{q²}H(q,0)=E₁(s0 q²), so the first possible nonanalytic term is −(q²)² log(q²)/2. In the already gauge-covariant two-photon term, which is bilinear in their first-order momenta, this threshold is beyond the target soft degree. There is no negative power of h from subtracting this long massless tube at the degree in question. Massive closed modes and finite tube intervals are regular under the usual gapped oscillator convergence. This argument is restricted to a single closed cylinder in the already gauged bottom-source comparison; it is not a bound on all higher-point dilatino diagrams or the full instanton integral.
+
+On the open side the retained-light poles arise from the long open tube. The ground-excised massive J² character is pointwise zero (D311 ANNULUS.md), and in the four selected kinematical spin components D313 derives the derivatives of that same character. A fixed positive spectral gap for the remaining mixed levels makes the long-open-tube contribution analytic in h and F near zero, provided the corresponding subtracted insertions obey a uniform polynomial-times-exponential bound in tube length. The exact constant-flux character verifies this for the tested background derivatives. It does not itself verify the required RNS projected insertion estimate with arbitrary ξ, PCO or ghost excursions.
+
+## 4. What a residue comparison alone cannot fix
+
+Here is a simple exact diagnostic of finite contact ambiguity when comparing amplitudes rather than a common off-shell pushforward. Let the retained intermediate inverse propagator be P(q)=h+q² and let both source numerators have a common active field-strength factor U=F₁·F₂. The expressions
+
+    M(q)=U [a/P(q)+b],
+    M'(q)=U [a+b P(q)]/P(q)
+
+are identical as full functions. Subtraction of just the pole residue leaves (b U); subtracting the entire exchange with the second off-shell numerator leaves zero. In a consistent effective action this is compensated by a change in the local contact. A residue-only subtraction is not automatically the one selected by a specific oscillator projection. No physical nonzero coefficient follows from this example. It shows why a finite projected contact cannot be certified by checking only the spectrum and pole residues across two different subtraction conventions. In actual mixed channels involving a D(−1) endpoint the denominator at zero flux is h independent of D3 momentum (no ND spatial zero mode); a pure D3 channel can instead carry q². The same algebra holds for either. The full Abelian disk has no physical on-shell pure D3 three-photon pole; off-shell EOM or ghost numerators and their sewn contact partners cannot be removed merely by quoting that on-shell fact.
+
+The moment relation of D313 is therefore not yet an unconditional physical result. Section 1 removes any need to guess an additional regular local _bottom photon_ contact undetectable in a constant background, at this soft degree. Sections 2–3 make the pole extraction independent of analytic light-basis changes and analytic closed long-tube subtraction **if** the common BV light split is established. The missing proof is that the physical amplitude with its eight θ integrations and protected source calibrations uses that same gauged pushforward, including contributions of nonminimal sectors and all finite compensations, and a sufficiently uniform coincidence limit. In particular an analytic radial density may not affect the three separated poles but may enter the source second difference after a changed collective-coordinate map. This is why even the strengthened bottom-source matching is insufficient alone to conclude c₁/₂=0. No computation of the physical ordinary-g correction or general all-charge amplitude is implied.
+
+The result that a finite regulator user can actually exploit is the explicit test: use the full integrated first-order soft gauge vertex (including its spin term), differentiate the entire cylinder before separating the light subspace, keep h positive, and project the same connected amplitude after choosing a fixed gauge-compatible split. Compare the negative Laurent coefficients, not finite disk contact terms in isolation. The long closed massless tube may be subtracted at fixed positive s₀ without affecting those three poles.
