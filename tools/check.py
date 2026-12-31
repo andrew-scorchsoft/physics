@@ -21,6 +21,16 @@ for n in ("papers", "results", "claims", "directions"):
         for k in ("folder", "exploration", "notes"):
             if k in r and not (ROOT / r[k]).exists(): bad.append(f'{r["id"]}: missing {r[k]}')
 bad += [f"duplicate id {i}" for i in set(ids) if ids.count(i) > 1]
+
+# RESULTS.md#rNN is a permanent public index link, even when details are paged.
+result_index = (ROOT / "RESULTS.md").read_text(encoding="utf-8")
+for row in tomllib.loads((ROOT / "registry/results.toml").read_text())["result"]:
+    ident = row["id"].lower()
+    lo = ((int(ident[1:]) - 1) // 200) * 200 + 1
+    page = f"RESULTS-{lo:04d}-{lo + 199:04d}.md"
+    if result_index.count(f'<a id="{ident}"></a>') != 1 or f"]({page}#{ident})" not in result_index:
+        bad.append(f"{row['id']}: missing or duplicate stable result index anchor/detail link")
+
 table = (ROOT / "explorations/README.md").read_text(encoding="utf-8")
 bad += [f"explorations/{d.name}: add a row to explorations/README.md saying what it asks and what it found" for d in sorted((ROOT / "explorations").iterdir()) if d.is_dir() and any(d.rglob("*.md")) and f"]({d.name}" not in table]
 import finds, readiness; bad += finds.problems() + readiness.problems()

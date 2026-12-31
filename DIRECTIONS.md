@@ -311,6 +311,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D366 · Can the charge-one D3 inclusive absorption be matched at moving string energy?](#d366) | Parked | Does a physical first-harmonic absorption or connected D4 displacement calculation give the required order-y⁻¹ᐟ² remainder in the common hard subtraction, including the low-energy endpoint? |
 | Not yet | [D367 · Does an exact constant-flux supersymmetry identity fix the charge-one D4 response edge?](#d367) | Active | Is the degree-eight one-instanton coefficient on a D3-brane, through relative half-order including logarithms, determined by the D-instanton (or wrapped D0) partition function in a constant worldvolume flux, and does the supersymmetry preserved by brane plus flux remove the square-root edge of the connected D4 displacement response? |
 | Not yet | [D368 · Can actual direct instanton asymptotics exclude the fractional hard remainder independently of D4?](#d368) | Done | Can a uniform weak-coupling saddle/region analysis in the direct type-IIB D(-1)/D3 description fix the physical relative square-root correction or isolate a genuine surviving term? |
+| Not yet | [D369 · Does the actual IIB equivariant supercharge and its BV measure eliminate the first half-order polynomial sector?](#d369) | Done | Can the unpaired-modulus cohomology and transverse phase symmetry proposed in D368 be established in the real D(-1)/D3 charged complex through first relative square-root order, including the necessary ghost and noncompact Ward identities? |
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Done | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
@@ -4733,6 +4734,22 @@ Can a uniform weak-coupling saddle/region analysis in the direct type-IIB D(-1)/
 - **What we saw:** Andrew asked for parallel Dot agents while Claude works on D4; keep the direct instanton route separate.
 - **Closest published work:** D295, D309, D315, D345, D347, D356, D363, D364, D365; SWY 2602.21281v1. Searched: 31 Dec 2026 repo related search: half-order, nonuniform, degenerate saddle, threshold, Mellin. Primary literature search underway.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d368/README.md](explorations/five-track-audit/g49-subleading/d368/README.md)
+
+<a id="d369"></a>
+### D369 · Does the actual IIB equivariant supercharge and its BV measure eliminate the first half-order polynomial sector?
+
+**Not scored yet · Done**
+
+Can the unpaired-modulus cohomology and transverse phase symmetry proposed in D368 be established in the real D(-1)/D3 charged complex through first relative square-root order, including the necessary ghost and noncompact Ward identities?
+
+- **Why it matters:** D367's candidate flux localization and leading tests leave its exact off-shell charge and the unpaired modulus subtle. A physical proof or obstruction to the specific cohomology repair would materially address the first half-order without repeating the live D4 response.
+- **First step:** Derive actual charged and neutral Q pairings from source, classify gauge-invariant polynomial and logarithmic representatives, check open/closed string field BV pushforward, and examine Q-exact boundary estimates for the relevant insertion class. Test real source/ghost normalization, not just toy delta support.
+- **What would kill it:** A genuine symmetry-preserving weight-two physical contribution, nonvanishing matched boundary term, or a complete convergent cohomology identity eliminating the physical first-order class.
+- **How it ended:** The actual centred leading SWY off-shell auxiliary complex and invariant polynomial cohomology support the transverse phase repair independently adopted by Claude. Quantitative primitive cutoffs give a boundary-free subclass; logarithmic and singular support tests limit its extension. A matched FI example closes the Q-exact moment cancellation, but untransported sources fail. Mixed canonical RNS closure needs auxiliary partners and exact physical marked transport; BV pushforward and Cartan lift controls identify a remaining two-ghost effective antifield trace. No full physical coefficient.
+- **Grows from:** [R773](RESULTS.md#r773), [R784](RESULTS.md#r784), [R976](RESULTS.md#r976), [R980](RESULTS.md#r980), [R982](RESULTS.md#r982)
+- **What we saw:** Andrew asked for another complementary Dot swarm after D368, while D367 remains live.
+- **Closest published work:** D308, D309, D315, D347, D356, D364–365, D368 D367-CROSSCHECK; D367 live BOUNDARY, SOURCE, RESPONSE at 91087bdc. Searched: 31 December 2026 related search on equivariant doublet cohomology, gauge fermion, boundary Ward, goldstino and BV; inspect live D367 before work.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d369/README.md](explorations/five-track-audit/g49-subleading/d369/README.md)
 
 <a id="d37"></a>
 ### D37 · Bound the potential below in the finite-area question
