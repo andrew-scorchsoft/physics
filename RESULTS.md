@@ -821,6 +821,11 @@ None of this says whether a result matters, or whether specialists already know 
 | [R832](#r832) | In the finite rectangular rapid-rotation model the moving-basis off-diagonal connection stays order one on a scaled defect core. An explicit stabilized rectangular-to-square homotopy acquires a second light channel whose integrated positive heat has a Gaussian joint-endpoint factor. | ✅ Proved | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-physical-action/d330/STRING-DISK.md) |
 | [R833](#r833) | A fixed-stub paired heavy determinant admits a uniform trace-norm mismatch bound; the sharp oscillator estimate controls certain shrinking-stub rates. A critical shrinking-stub toy keeps a finite multiplier exp(1/√2) despite operator-small mismatch and uniform gap. | 🔗 Conditional | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-physical-action/d330/BV-DETERMINANT.md) |
 | [R834](#r834) | An oriented Q-exact Gaussian quartet with mass parameter a has normalized factor a/√(a²+h), exhibiting a sign change across rank failure despite equal squared spectra. | ✅ Proved | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-physical-action/d330/BV-DETERMINANT.md) |
+| [R850](#r850) | In the stated analytic charged block the three pole invariants have a five-dimensional regular frame kernel. The relative h slopes Sₙ of the fully saturated separated density give the radial curvature through 3(5S₀−7S₁+3S₂)=3q−2P₁+8P₂−20P₃, including neutral density 1+qh. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d315/README.md) |
+| [R851](#r851) | A single soft spectator step gives eₙ=8b−(6+n)c in the common regular local charge-one class. The weighted error cancels without a postulate of an invariant bare odd density. A lower-order all-bottom Ward test can replace part of the null-module hypothesis. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d315/QUANTUM.md) |
+| [R852](#r852) | For the specified displaced pure-side DD Möbius coordinate the ordered two-move picture primitive has finite coefficient B/(4a) after averaging, matching the size of the auxiliary exchange. Moving the contour inside the mixed puncture reverses the finite sign. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d315/CELL.md) |
+| [R853](#r853) | An isolated on-shell massless pole at zero parallel transfer admits at most four dotted broken insertions on its instanton one-point leg. The specified two-spin product is integrable. Equal-cut translated scalar exchange and its seagull cancel on the displacement Gaussian. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d315/IR.md) |
+| [R854](#r854) | In the Euler-graded one-triplet integral the ordinary relative coefficient is polynomial of degree at most three plus 12R₂(−1/2)/(n+1/2), determined in its reciprocal part by five separated measurements. A fixed-angle stationary match further fixes the second difference up to that reciprocal term. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d315/ORDINARY.md) |
 
 ## Details
 
@@ -9006,3 +9011,57 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Finite Gaussian diagnostic, not a demonstration of physical OSFT contour change.
 - **Used in:** [D331](DIRECTIONS.md#d331)
 - **Source:** [notes](explorations/five-track-audit/g49-physical-action/d330/BV-DETERMINANT.md)
+
+<a id="r850"></a>
+### R850 · ✅ Proved
+
+**In the stated analytic charged block the three pole invariants have a five-dimensional regular frame kernel. The relative h slopes Sₙ of the fully saturated separated density give the radial curvature through 3(5S₀−7S₁+3S₂)=3q−2P₁+8P₂−20P₃, including neutral density 1+qh.**
+
+- **Why:** Explicit Schur section and rank computation. Angular calculation, independent Laplacian and exact eight-variable exterior algebra give the same three rows and the +8P₁ error for the shorter substitution.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** This is a theorem about the specified projection. No determination of the physical saturated inputs or proof that the string integral uses the same source.
+- **Used in:** [D345](DIRECTIONS.md#d345)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d315/README.md)
+
+<a id="r851"></a>
+### R851 · 🔗 Conditional
+
+**A single soft spectator step gives eₙ=8b−(6+n)c in the common regular local charge-one class. The weighted error cancels without a postulate of an invariant bare odd density. A lower-order all-bottom Ward test can replace part of the null-module hypothesis.**
+
+- **Why:** Spin(10) exterior multiplicities checked by Weyl sums and highest-weight kernels. Independent degree and moment checks, odd-frame divergence and source Jacobian calculations, two nonzero all-bottom configurations.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Requires an isolated chart, common subtracted on-shell Ward projection and uniform grading. An ungraded profile passes two lower tests and changes the extra-radius comparison by −1/80.
+- **Used in:** [D345](DIRECTIONS.md#d345)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d315/QUANTUM.md)
+
+<a id="r852"></a>
+### R852 · 🔗 Conditional
+
+**For the specified displaced pure-side DD Möbius coordinate the ordered two-move picture primitive has finite coefficient B/(4a) after averaging, matching the size of the auxiliary exchange. Moving the contour inside the mixed puncture reverses the finite sign.**
+
+- **Why:** Rational ghost determinant, both PCO orders, explicit real boundary average and separate contour residues. Independent slope checks in the symmetric section.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Sign cancellation assumes the stated chain orientation. The full cyclic source and scalar physical soft subtraction are not fixed.
+- **Used in:** [D345](DIRECTIONS.md#d345)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d315/CELL.md)
+
+<a id="r853"></a>
+### R853 · 🔗 Conditional
+
+**An isolated on-shell massless pole at zero parallel transfer admits at most four dotted broken insertions on its instanton one-point leg. The specified two-spin product is integrable. Equal-cut translated scalar exchange and its seagull cancel on the displacement Gaussian.**
+
+- **Why:** Rank of the null transverse Clifford block, separate spin-product and threshold calculations, P79 radial quadrature and exact Gaussian boundary identity.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The product normalisation uses leading pole matching. Joined emissions and inverse-propagator contacts need the actual physical amplitude and global cycle.
+- **Used in:** [D345](DIRECTIONS.md#d345)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d315/IR.md)
+
+<a id="r854"></a>
+### R854 · 🔗 Conditional
+
+**In the Euler-graded one-triplet integral the ordinary relative coefficient is polynomial of degree at most three plus 12R₂(−1/2)/(n+1/2), determined in its reciprocal part by five separated measurements. A fixed-angle stationary match further fixes the second difference up to that reciprocal term.**
+
+- **Why:** Two orders of integration and independent interpolation across 29 extremal cases. The highest Gaussian degrees checked directly against the shifted saddle.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** No physical ordinary coefficient follows. A nonlinear flux change and bulk-source terms matter at this order. The argument counts source pairs, not charge.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d315/ORDINARY.md)

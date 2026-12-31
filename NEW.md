@@ -4777,3 +4777,8 @@ Every result that still stands is either above or here.
 | [R832](RESULTS.md#r832) | Known matrix boundary ordering problem and a concrete stabilized finite-profile example; full physical equivalence open. |
 | [R833](RESULTS.md#r833) | Conditional standard trace-norm estimate and explicit oscillator-limit diagnostic. |
 | [R834](RESULTS.md#r834) | Finite illustrative signed-Gaussian example of the established orientation problem. |
+| [R850](RESULTS.md#r850) | Specialised algebraic reduction of the earlier conditional pole transfer. The physical slopes have not been established. |
+| [R851](RESULTS.md#r851) | Conditional local selection argument with the quantum source and infrared identification still open. |
+| [R852](RESULTS.md#r852) | A finite coordinate and section diagnostic without a physical coefficient. |
+| [R853](RESULTS.md#r853) | Application of massless representation theory and heat-kernel identities to selected isolated channels. |
+| [R854](RESULTS.md#r854) | Conditional single-source moment interpolation. It supplies no measured ordinary correction. |

@@ -279,12 +279,13 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D312 · Do the remaining projected auxiliary and ghost boundaries exhaust the finite D3 instanton half-order?](#d312) | Done | Can a single cyclic sewing and BV subtraction prescription fix the remaining ξW4, ξ²W², six-W and spectator gauge measure finite combinations and prove the physical coefficient or an obstruction? |
 | Not yet | [D313 · Can protected D3 gravitational and mixed couplings calibrate the complete first subleading D4F4 instanton coefficient?](#d313) | Done | Do protected R² and D²RF² local Fourier coefficients probe precisely the same reduced n=0 and n=1 moments, with p2 fixed by the physical BPS minimum, thereby proving half-order cancellation? |
 | Not yet | [D314 · Does one projected mixed Hessian reproduce both the separated spin poles and the physical photon sources?](#d314) | Done | In one cyclic background-field prescription, does the weighted combination of three separated residues and the second difference of the chiral spectator discrepancies vanish uniformly? |
-| Not yet | [D315 · Can one symmetry-adapted projected soft cell close the charge-one physical D3 matching?](#d315) | Idea | Does a common open–closed BV prescription give the same finite chiral soft insertion, projected Hessian and true Goldstino density after all ξ, Ramond, PCO, and retained pole partners are included? |
+| Not yet | [D315 · Can one symmetry-adapted projected soft cell close the charge-one physical D3 matching?](#d315) | Done | Does a common open–closed BV prescription give the same finite chiral soft insertion, projected Hessian and true Goldstino density after all ξ, Ramond, PCO, and retained pole partners are included? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
 | Not yet | [D330 · Can a defect-retaining, level-uniform BV normal form fix the leading D3 integration class?](#d330) | Done | For the full physical D(-1)/D3 integration prescription, can one retain the rank-defect modes and control the effective odd row weights and normalised heavy superdeterminant uniformly at every separation and field level, then certify the rapid-decay class and multiplicity? |
 | Not yet | [D331 · Can the stabilized rectangular tachyon core be treated with its full supersymmetric boundary evolution?](#d331) | Idea | Can the exact rectangular-to-square finite-profile homotopy be implemented with all light Chan–Paton channels and derivative/fermion insertions in the worldsheet and matched quantum BV measure, producing a uniform physical leading contour argument? |
 | Not yet | [D34 · Keep the gravity law fixed as precision improves](#d34) | Done | Can one fixed analytic action realise the noisy shear lower bounds at arbitrarily many error scales with the same measured mass, charge and chemical potential? |
+| Not yet | [D345 · Can one compute the fully saturated three-slope test in a common physical D3 source frame?](#d345) | Idea | For the actual cyclic projected single-instanton prescription, what is the weighted relative h coefficient 5S₀−7S₁+3S₂ after integrating all eight lifted modes, and does the common joined-source finite part preserve it? |
 | Not yet | [D35 · Can scalar stability alone force finitely many areas?](#d35) | Done | In a fixed analytic theory with the boundary conditions of G14, does nonnegativity of the homogeneous scalar form suffice for finite area sets at fixed mass, charge and chemical potential without the pointwise radial inequality? |
 | Not yet | [D36 · Test the charged sequence at nonzero momentum](#d36) | Done | Can a fixed analytic theory still have infinitely many areas at the same three inputs if the states are required to have no growing modes at any spatial momentum? |
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Done | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
@@ -4206,17 +4207,18 @@ In one cyclic background-field prescription, does the weighted combination of th
 <a id="d315"></a>
 ### D315 · Can one symmetry-adapted projected soft cell close the charge-one physical D3 matching?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Does a common open–closed BV prescription give the same finite chiral soft insertion, projected Hessian and true Goldstino density after all ξ, Ramond, PCO, and retained pole partners are included?
 
 - **Why it matters:** D314 fixes the three pole tests in a common quadratic representation and isolates a concrete chart-dependent scalar contact. A matched physical source and uniform remainder could prove or falsify the entire remaining half-order, without repeating high-valence radial calculations.
 - **First step:** Extend the matched coincident symmetric B.1/DD scalar–ξ–WW cell to h>0 and the true odd orbit; compare the full chiral soft sources and projected null module in that same prescription. Audit fixed IR subtraction, annulus transport and physical cycle.
 - **What would kill it:** A matched regulator-independent non-affine source discrepancy or nonzero weighted residue, or complete common physical matching and uniformity with zero residual. A scheme-dependent bare contact alone is inconclusive.
+- **How it ended:** Three fully saturated separated slopes fix the curvature within the analytic class. A one-extra-scalar comparison removes the common hard quantum density locally. Independent checks recover the weights and give a failure outside the grading. Includes a nonzero DD endpoint change and isolated spin and IR tests.
 - **Grows from:** [R781](RESULTS.md#r781), [R782](RESULTS.md#r782), [R783](RESULTS.md#r783), [R784](RESULTS.md#r784), [R785](RESULTS.md#r785), [R786](RESULTS.md#r786), [R787](RESULTS.md#r787)
 - **What we saw:** D314 explicit ghost coordinate jet, NSNS/RR constant background checks, and full projected W/R block reconstruction.
 - **Closest published work:** SWY 2602.21281v1; Maccaferri–Vošmera 2103.04921; Moosavian–Sen–Verma 1907.10632; Alexandrov–Sen–Stefański 2110.06949; Sen 2002.04043. Searched: 31 December 2026: D314 independent prior screen, primary open–closed SFT and localised NS mass calculations. No regulator-complete physical matching found.
-- **Working notes:** [explorations/five-track-audit/g49-subleading/d314/README.md](explorations/five-track-audit/g49-subleading/d314/README.md)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d315/README.md](explorations/five-track-audit/g49-subleading/d315/README.md)
 
 <a id="d32"></a>
 ### D32 · How accurately can noisy shear spectra reveal a horizon?
@@ -4294,6 +4296,21 @@ Can one fixed analytic action realise the noisy shear lower bounds at arbitraril
 - **What we saw:** The paired solutions in D32 share couplings at each error level, but the construction changes those couplings when the error decreases.
 - **Closest published work:** Mohsenvand (2612.01537v2, Section XXIII) uses a common smooth theory for work data. G12 fixes a common analytic theory within each pair. Searched: 27 December 2026, arXiv, web, indexed GitHub and Zenodo for fixed-action ambiguity, noisy shear and inverse scattering.
 - **Working notes:** [papers/gravity/gravity-14](papers/gravity/gravity-14)
+
+<a id="d345"></a>
+### D345 · Can one compute the fully saturated three-slope test in a common physical D3 source frame?
+
+**Not scored yet · Idea**
+
+For the actual cyclic projected single-instanton prescription, what is the weighted relative h coefficient 5S₀−7S₁+3S₂ after integrating all eight lifted modes, and does the common joined-source finite part preserve it?
+
+- **Why it matters:** One combination decides the unprotected charge-one half-order if the physical local source comparison holds. The lower-order Ward test still needs a uniform remainder.
+- **First step:** At positive separation take source derivatives of the physical mixed cylinder including the neutral Berezinian, exceptional and ghost partners. Compare the saturated result with one common hard amplitude subtraction including inverse-propagator contacts and varying both window splits.
+- **What would kill it:** An invariant value after common matching and a uniform contour estimate, or a physical lower-order contribution outside the stated grading. A model profile or another stub cancellation alone is insufficient.
+- **Grows from:** [R850](RESULTS.md#r850), [R851](RESULTS.md#r851), [R852](RESULTS.md#r852), [R853](RESULTS.md#r853)
+- **What we saw:** The individual charged frames have a five-dimensional redundancy. A neutral density trades against the two odd pole residues without changing the saturated measurements.
+- **Closest published work:** SWY 2602.21281v1 §§2–3, LSWY 1503.02077v3 §3, Compagnin and Schachner 2612.31208v1 §5.2. Searched: 31 December 2026. D315 screen including December 2026 D3 modular couplings, mixed open-string cylinders, BV source transport and odd saturation. No matched evaluation located.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d315/README.md](explorations/five-track-audit/g49-subleading/d315/README.md)
 
 <a id="d35"></a>
 ### D35 · Can scalar stability alone force finitely many areas?

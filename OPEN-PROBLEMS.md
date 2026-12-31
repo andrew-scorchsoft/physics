@@ -260,8 +260,8 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D302 · Does the large-distance phase of a neutral channel bound the forward cone?](DIRECTIONS.md#d302) 🌱 Ours | [Q0847 · Can gravity emerge from something simpler and still treat everything equally?](explorations/open-problems/areas/quantum-gravity.md#q0847) |
 | [D303 · Can a measured structure factor constrain the two combs and their force noise?](DIRECTIONS.md#d303) 🌱 Ours | [Q0941 · Do rival quantum gravity theories predict different entanglement in tabletop tests?](explorations/open-problems/areas/gravity-quantum-tests.md#q0941) |
 | [D304 · How strong is the exclusion for identical spherical grains?](DIRECTIONS.md#d304) 🌱 Ours | [Q0941 · Do rival quantum gravity theories predict different entanglement in tabletop tests?](explorations/open-problems/areas/gravity-quantum-tests.md#q0941) |
-| [D315 · Can one symmetry-adapted projected soft cell close the charge-one physical D3 matching?](DIRECTIONS.md#d315) 🌱 Ours | Not linked to one yet |
 | [D331 · Can the stabilized rectangular tachyon core be treated with its full supersymmetric boundary evolution?](DIRECTIONS.md#d331) 🌱 Ours | Not linked to one yet |
+| [D345 · Can one compute the fully saturated three-slope test in a common physical D3 source frame?](DIRECTIONS.md#d345) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

@@ -5231,3 +5231,23 @@ why = "Conditional standard trace-norm estimate and explicit oscillator-limit di
 [[skip]]
 result = "R834"
 why = "Finite illustrative signed-Gaussian example of the established orientation problem."
+
+[[skip]]
+result = "R850"
+why = "Specialised algebraic reduction of the earlier conditional pole transfer. The physical slopes have not been established."
+
+[[skip]]
+result = "R851"
+why = "Conditional local selection argument with the quantum source and infrared identification still open."
+
+[[skip]]
+result = "R852"
+why = "A finite coordinate and section diagnostic without a physical coefficient."
+
+[[skip]]
+result = "R853"
+why = "Application of massless representation theory and heat-kernel identities to selected isolated channels."
+
+[[skip]]
+result = "R854"
+why = "Conditional single-source moment interpolation. It supplies no measured ordinary correction."

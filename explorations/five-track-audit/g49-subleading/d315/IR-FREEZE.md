@@ -1,0 +1,3 @@
+# P2 supplement to D315 P79
+
+Internal prediction before running P2 tests, 31 Dec 2026. Only P79 was publicly registered. In SWY Gaussian normalisation, with u=tan(πJ)/π, the projected exponential of the isolated pole log starts at 15/(4h⁶), 35u²/(4h⁸), 63u⁴/(8h¹⁰) through fourth order in u (coefficients at large h before α′-scale contacts). The two-quadrupole piece starts with a Fourier threshold +π³(p²)³ log(p²)/12288. Hold out an additional unequal cut T=t^(−5/3), S=t^(-2), t=√g. No isolated relative t tail survives exact recombination. Constant transverse-scalar exchange and its seagull cancel in all leading moments at common cuts. These are conditional sector checks, not observations.

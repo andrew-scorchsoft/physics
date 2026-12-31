@@ -75,6 +75,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P74](#p74) | Do three calibrated speeds exclude a positive tower of even massive spins? | ✅ Came true | P73 |
 | [P77](#p77) | Does rotating two displacements keep the pull but change what minimal DP can do? | ✅ Came true | R741 |
 | [P78](#p78) | Can one pair of finite connected combs switch the minimal DP verdict at matched coupling? | ✅ Came true | R741, P77 |
+| [P79](#p79) | How fast does a pair of null quadrupole tubes decay with a moving cut? | ✅ Came true | R783 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P37](#p37) | One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave | ❌ Wrong | R513 |
@@ -1131,3 +1132,16 @@ These need two or more of our results together, so neither gives them alone.
 - **We'd be wrong if:** Any sign, angle, margin, matching or numerical stability test in the freeze fails.
 - **Who else would predict it:** End rails and edges can move the matched direction or remove the switch. Shield dynamics and added noise can change an experimental outcome.
 - **What happened (2026-12-30):** All six tests passed at two working precisions. b(x) = 0.26215035, angle 80.84761 degrees, margins +0.07012 and −0.29270. Free-space heat-kernel integration independently reproduced the entries. Frozen at 40964f4c. Synthetic only.
+
+<a id="p79"></a>
+### P79 · How fast does a pair of null quadrupole tubes decay with a moving cut?
+
+**✅ Came true** · written down 2026-12-31
+
+- **What we'd expect:** For the normalised D315 tubes, 1/[24 (4π)³ (T+S)³]. At T=2/g, S=5/√g the leading power is g³ and the relative √g coefficient is −15/2.
+- **Why:** The traceless fourth moment selects two pairings and cancels both denominators. Control for isolated massless numerators only.
+- **Follows from:** [R783](RESULTS.md#r783)
+- **Where to look:** explorations/five-track-audit/g49-subleading/d315/START.md. Independent position-space test including T=3 and S=5.
+- **We'd be wrong if:** Wrong coefficient, power or dependence on the split after recombination.
+- **Who else would predict it:** A scalar numerator or an omitted mixed short-long contribution changes the result.
+- **What happened (2026-12-31):** Frozen in 6dfe2cdb. At cuts 3,5 the result is 1/(786432π³). The moving term is g³/(12288π³) times 1−15√g/2+O(g). Both window schemes reassemble the same integral. This is an isolated model check.

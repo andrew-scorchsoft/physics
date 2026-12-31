@@ -4990,7 +4990,7 @@ verdict = "PARTIAL. Stronger explicit projected tests; the physical half-order i
 [[direction]]
 id = "D315"
 title = "Can one symmetry-adapted projected soft cell close the charge-one physical D3 matching?"
-status = "idea"
+status = "done"
 question = "Does a common open–closed BV prescription give the same finite chiral soft insertion, projected Hessian and true Goldstino density after all ξ, Ramond, PCO, and retained pole partners are included?"
 why = "D314 fixes the three pole tests in a common quadratic representation and isolates a concrete chart-dependent scalar contact. A matched physical source and uniform remainder could prove or falsify the entire remaining half-order, without repeating high-valence radial calculations."
 first = "Extend the matched coincident symmetric B.1/DD scalar–ξ–WW cell to h>0 and the true odd orbit; compare the full chiral soft sources and projected null module in that same prescription. Audit fixed IR subtraction, annulus transport and physical cycle."
@@ -4999,7 +4999,9 @@ from = ["R781", "R782", "R783", "R784", "R785", "R786", "R787"]
 spark = "D314 explicit ghost coordinate jet, NSNS/RR constant background checks, and full projected W/R block reconstruction."
 closest = "SWY 2602.21281v1; Maccaferri–Vošmera 2103.04921; Moosavian–Sen–Verma 1907.10632; Alexandrov–Sen–Stefański 2110.06949; Sen 2002.04043."
 searched = "31 December 2026: D314 independent prior screen, primary open–closed SFT and localised NS mass calculations. No regulator-complete physical matching found."
-notes = "explorations/five-track-audit/g49-subleading/d314/README.md"
+notes = "explorations/five-track-audit/g49-subleading/d315/README.md"
+outcome = "Three fully saturated separated slopes fix the curvature within the analytic class. A one-extra-scalar comparison removes the common hard quantum density locally. Independent checks recover the weights and give a failure outside the grading. Includes a nonzero DD endpoint change and isolated spin and IR tests."
+verdict = "PARTIAL. The physical separated slopes, common source and IR subtraction and global integration control are still missing. No physical coefficient determined."
 
 [[direction]]
 id = "D330"
@@ -5030,3 +5032,17 @@ spark = "The exact finite superconnection half-core/outer split and continuous c
 closest = "AMO hep-th/0604104; Hashimoto–Terashima hep-th/0511297; Jones–Leblond–Tye hep-th/0307086 §§3.2,3.5,5; Takayanagi–Terashima–Uesugi hep-th/0012210."
 searched = "31 December 2026: D330 primary studies of unequal-rank RR superconnection, rectangular BSFT boundary mixing, and level-uniform BV determinant criteria. No full physical ordered core transfer located."
 notes = "explorations/five-track-audit/g49-physical-action/d330/README.md"
+
+[[direction]]
+id = "D345"
+title = "Can one compute the fully saturated three-slope test in a common physical D3 source frame?"
+status = "idea"
+question = "For the actual cyclic projected single-instanton prescription, what is the weighted relative h coefficient 5S₀−7S₁+3S₂ after integrating all eight lifted modes, and does the common joined-source finite part preserve it?"
+why = "One combination decides the unprotected charge-one half-order if the physical local source comparison holds. The lower-order Ward test still needs a uniform remainder."
+first = "At positive separation take source derivatives of the physical mixed cylinder including the neutral Berezinian, exceptional and ghost partners. Compare the saturated result with one common hard amplitude subtraction including inverse-propagator contacts and varying both window splits."
+kill = "An invariant value after common matching and a uniform contour estimate, or a physical lower-order contribution outside the stated grading. A model profile or another stub cancellation alone is insufficient."
+from = ["R850","R851","R852","R853"]
+spark = "The individual charged frames have a five-dimensional redundancy. A neutral density trades against the two odd pole residues without changing the saturated measurements."
+closest = "SWY 2602.21281v1 §§2–3, LSWY 1503.02077v3 §3, Compagnin and Schachner 2612.31208v1 §5.2."
+searched = "31 December 2026. D315 screen including December 2026 D3 modular couplings, mixed open-string cylinders, BV source transport and odd saturation. No matched evaluation located."
+notes = "explorations/five-track-audit/g49-subleading/d315/README.md"
