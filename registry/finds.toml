@@ -5051,3 +5051,15 @@ why = "Useful conditional matching theorem; Gibbons–Hawking and supersymmetric
 [[skip]]
 result = "R757"
 why = "Partial technical power count and matching checklist, not a completed physical amplitude or novelty claim."
+
+[[skip]]
+result = "R758"
+why = "Exact technical Gaussian matching quotient; general Gaussian integration by parts is standard, novelty of this application not established."
+
+[[skip]]
+result = "R759"
+why = "Conditional combination of known BPS mass defect and local coordinate analysis; physical matching not established."
+
+[[skip]]
+result = "R760"
+why = "Partial disk and subtraction diagnostic; lacks independent full worldsheet audit and physical result."

@@ -4732,3 +4732,6 @@ Every result that still stands is either above or here.
 | [R755](RESULTS.md#r755) | Explicit strengthening of SWY's known modular ambiguity; priority for this construction not established, and no physical completion claimed. |
 | [R756](RESULTS.md#r756) | Useful conditional matching theorem; Gibbons–Hawking and supersymmetric gauging are known and priority of this application is unverified. |
 | [R757](RESULTS.md#r757) | Partial technical power count and matching checklist, not a completed physical amplitude or novelty claim. |
+| [R758](RESULTS.md#r758) | Exact technical Gaussian matching quotient; general Gaussian integration by parts is standard, novelty of this application not established. |
+| [R759](RESULTS.md#r759) | Conditional combination of known BPS mass defect and local coordinate analysis; physical matching not established. |
+| [R760](RESULTS.md#r760) | Partial disk and subtraction diagnostic; lacks independent full worldsheet audit and physical result. |
