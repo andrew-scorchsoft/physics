@@ -96,19 +96,19 @@ At k=1 one can first integrate χ with weight exp(−rχ²), obtaining 3/r exact
 
 ## 5. Eliminate the photon mark in favour of a closed-string measurement
 
-Let L_k be the coefficient of the new momentum polynomial P·Q in the two-graviton response **divided by its own leading response**, holding the tangent momentum fixed and reversing one transverse momentum. The pure one-boundary linear displacements are 2πi√α′ Tr χ·P and 2πi√α′ Tr χ·Q, each divided by k from the leading source. Their product gives −2π²α′⟨X_c⟩/3 as the slope after the six-dimensional scalar projection. This is a mixed derivative, so no quadratic coupling on one of the disks is required.
+Let D_k (the derivative ∂z Lₖ in [GRAVITONS](GRAVITONS.md)) be the coefficient of the new momentum polynomial P·Q in the two-graviton response **divided by its own leading response**, holding the tangent momentum fixed and reversing one transverse momentum. The pure one-boundary linear displacements are 2πi√α′ Tr χ·P and 2πi√α′ Tr χ·Q, each divided by k from the leading source. Their product gives −2π²α′⟨X_c⟩/3 as the slope after the six-dimensional scalar projection. This is a mixed derivative, so no quadratic coupling on one of the disks is required.
 
 For the common prescription, the slope formulas of [D371 (4)](../d371/README.md) and [D375](../d375/TRANSFER.md) are now
 
     F_k = 2π²α′ ⟨r²Y∥⟩/(8kC)² = 16π²α′ ⟨X_c⟩/3,
     H_k = π²α′ ⟨Y(n)⟩/(8kC)   =  2π²α′ ⟨X_c⟩/3,
-    F_k = 8 H_k = −8 L_k.                                        (6)
+    F_k = 8 H_k = −8 D_k.                                        (6)
 
-F_k multiplies K stu relative to K Σs². H_k uses s for two photons and two gravitons as in TRANSFER. For example (2) gives L₂ = −5α′/(3√(2τ₂)). The numerical coefficient in the last equality of (6) does not use (2).
+F_k multiplies K stu relative to K Σs². H_k uses s for two photons and two gravitons as in TRANSFER. For example (2) gives D₂ = −5α′/(3√(2τ₂)). The numerical coefficient in the last equality of (6) does not use (2).
 
 At leading order the same reduction sets the stripped four-photon coefficient relative to its charge-one value equal to the stripped R² coefficient relative to its charge-one value. Indeed the four-source moment gives k² and the two traces give k², multiplying the same centred period. Consequently the nonzero-amplitude case can be written
 
-    A₈,k / A₈,1 = R_k / R₁,     A₁₀,k / A₈,k = −8 L_k,
+    A₈,k / A₈,1 = R_k / R₁,     A₁₀,k / A₈,k = −8 D_k,
 
 where classical exponentials and momentum tensors are removed and A₁₀ uses stu. Cross-multiplied identities, or the Ward equations directly on unnormalised integrals with the common trivial scaling removed, avoid division by a vanishing period.
 

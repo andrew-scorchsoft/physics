@@ -8,7 +8,7 @@ Work in [D371](../d371/README.md) conventions. Write β²=π²α′/C, so a rela
     H_k = relative s slope of GG ++ at fixed transverse data,
     I_k = σ₋₁(k),   B_k = Σ_{j=1}^{k−1} I_j I_{k−j}.
 
-For the undeformed real integral with the stated source, [D375 TRANSFER](../d375/TRANSFER.md) gives F_k = 8H_k. Denote by c the Pfaffian of the projected chiral lift relative to the reference √h lift, with c=γ h as h↓0. The critical two-block coefficient of the [regulated integral](RAMOND.md) in the normalisation of I_k is h γ B_k/2 + o(h). The unmarked limit remains I_k. At fixed C, taking the derivative before removing h, we obtain
+For the undeformed real integral with the stated source, [D375 TRANSFER](../d375/TRANSFER.md) gives F_k = 8H_k. Use the family B=ε₂⊗D with D symmetric as in [RAMOND](RAMOND.md). Denote by c the Pfaffian of the projected chiral lift relative to the reference √h lift, with c=γ h as h↓0. The escaping critical two-block coefficient of the [regulated integral](RAMOND.md) in the normalisation of I_k is h γ B_k/2 + o(h). This denotes only the contribution from escape, not the full order-h correction. The unmarked limit remains I_k. At fixed C, taking the derivative before removing h, we obtain
 
     ΔH_k = β² γ B_k/(8k I_k),
     ΔF_k = 6 ΔH_k,
