@@ -806,6 +806,13 @@ None of this says whether a result matters, or whether specialists already know 
 | [R785](#r785) | The coincident derivative-free mixed NS mass correction for the physical symmetric dilaton is zero in the localised NS prescription; a constant BRST-closed complementary RR potential shift changes only the fixed disk tadpole in doubled open–closed SFT. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d314/NSNS-LOCAL.md) |
 | [R786](#r786) | The pure boundary NSNS scalar–off-Siegel ξ ghost PCO correlator has a finite local-coordinate jet term proportional to (x−z)(x−t)b/(2a²). In a common reflection-symmetric B.1 coincident section the averaged ξ and DD vertical finite parts vanish; the local NSNS/RR scalar–WW constant is zero with the stated zero-level sewings and soft subtraction. An analytic fixed-cut continuation C(h)=O(h) then contributes at most O(g), not √g, in this isolated insertion. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d314/SOFT-CONTACT.md) |
 | [R787](#r787) | The open–closed classical gauge formula admits a candidate broken supersymmetry flow using a zero-momentum closed Ramond/NS gauge parameter, with explicit nonzero ghost-dependent disk overlap; a compatible regular mixed projection would exclude the negative-grade nilpotent Hessian masses. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d314/ODD-REVIEW.md) |
+| [R820](#r820) | For the finite AMO one-D3 affine tachyon on commutative R⁴, no global full-column-rank polar chart exists for any k>0, independently of ADHM equations. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-physical-action/d308/TACHYON-CHART.md) |
+| [R821](#r821) | In the unrestricted off-shell Hermitian affine tachyon coefficient space, a generic profile has at least k simple isolated rank defects, yielding a scaled heat-core lower bound kπ²/a² for each a>0. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-physical-action/d308/TACHYON-CHART.md) |
+| [R822](#r822) | Even a coercive analytic unique-saddle real action with uniform heavy Hessian can have an actual leading coefficient 3π/4 instead of the compact quartic normal form value π/2. A separate linear-pencil perturbation yields an extra √π. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-physical-action/d308/NORMAL-FORM.md) |
+| [R823](#r823) | For the specified real H1 cycle with D307/B1 row weights, an h-order odd-matrix perturbation bounded by C(1+||x||)^r with r<1/2 leaves the leading real-cycle coefficient unchanged. General dyadic shell margins control other weighted perturbations. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-physical-action/d308/WEIGHTED-TAIL.md) |
+| [R824](#r824) | A compact-group-equivariant finite Nicolai map A→A+A³ admits three oriented rapid-decay sheets with equal Gaussian periods at arbitrary matrix rank; including the nonreal conjugate sheets preserves reality and nilpotent symmetry but changes the total. | ✅ Proved | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-physical-action/d308/CYCLE-REFEREE.md) |
+| [R825](#r825) | In the SWY equivariant residue normalisation the all-charge polynomial F_k(c)/c has endpoints σ_-1(k) and p(k), strictly distinct for k≥2. The centre-of-mass correction is a separate factor of k. | ✅ Proved | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-physical-action/d308/SPECIALIST-LEDGER.md) |
+| [R826](#r826) | Even uniformly positive heavy Gaussian Hessians do not alone permit interchanging the level limit and weak-coupling limit: a field-dependent determinant gives different finite scaled limits when the number of heavy modes grows like g^(-1/2). | ✅ Proved | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-physical-action/d308/NORMAL-FORM.md) |
 
 ## Details
 
@@ -8828,3 +8835,79 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Actual relative gluing phases, global charge representative, regular gauge restoration and quantum measure have not been verified in SWY.
 - **Used in:** [D315](DIRECTIONS.md#d315)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d314/ODD-REVIEW.md)
+
+<a id="r820"></a>
+### R820 · ✅ Proved
+
+**For the finite AMO one-D3 affine tachyon on commutative R⁴, no global full-column-rank polar chart exists for any k>0, independently of ADHM equations.**
+
+- **Why:** Global polar completion would extend a winding of magnitude k across a ball. Separate referee checked frame transport and orientation; finite rank checks.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Known ABS/K-theory mechanism applied to this chart; not a physical OSFT contour obstruction.
+- **Used in:** [D330](DIRECTIONS.md#d330)
+- **Source:** [notes](explorations/five-track-audit/g49-physical-action/d308/TACHYON-CHART.md)
+
+<a id="r821"></a>
+### R821 · ✅ Proved
+
+**In the unrestricted off-shell Hermitian affine tachyon coefficient space, a generic profile has at least k simple isolated rank defects, yielding a scaled heat-core lower bound kπ²/a² for each a>0.**
+
+- **Why:** Incidence derivative surjectivity, proper projection and Sard regularity, local signed degree, Stokes sum and exact singular-value Gaussian lower bound, independently reviewed.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Genericity is not on the ADHM constraint surface; the finite tachyon heat trace is not the quantum physical measure.
+- **Used in:** [D330](DIRECTIONS.md#d330)
+- **Source:** [notes](explorations/five-track-audit/g49-physical-action/d308/TACHYON-CHART.md)
+
+<a id="r822"></a>
+### R822 · ✅ Proved
+
+**Even a coercive analytic unique-saddle real action with uniform heavy Hessian can have an actual leading coefficient 3π/4 instead of the compact quartic normal form value π/2. A separate linear-pencil perturbation yields an extra √π.**
+
+- **Why:** Exact anisotropic scaling and dominated convergence; two independent derivations, Grassmann realization and finite quadrature. The companion VALLEY-FAMILY gives the gamma-family threshold.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Finite-dimensional countermodels, not counterexamples to actual H1 or OSFT. Weighted singular-integral phenomenon has broad known ancestry.
+- **Used in:** [D330](DIRECTIONS.md#d330)
+- **Source:** [notes](explorations/five-track-audit/g49-physical-action/d308/NORMAL-FORM.md)
+
+<a id="r823"></a>
+### R823 · 🔗 Conditional
+
+**For the specified real H1 cycle with D307/B1 row weights, an h-order odd-matrix perturbation bounded by C(1+||x||)^r with r<1/2 leaves the leading real-cycle coefficient unchanged. General dyadic shell margins control other weighted perturbations.**
+
+- **Why:** Pfaffian deletion expansion, absorption in half the Gaussian regulator, geometric shell estimates and over one million rational finite checks; cross-checked against the exact countermodels.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Sufficient rather than necessary; depends on the actual B1 estimates and physical effective odd/source rows matching the assumptions.
+- **Used in:** [D330](DIRECTIONS.md#d330)
+- **Source:** [notes](explorations/five-track-audit/g49-physical-action/d308/WEIGHTED-TAIL.md)
+
+<a id="r824"></a>
+### R824 · ✅ Proved
+
+**A compact-group-equivariant finite Nicolai map A→A+A³ admits three oriented rapid-decay sheets with equal Gaussian periods at arbitrary matrix rank; including the nonreal conjugate sheets preserves reality and nilpotent symmetry but changes the total.**
+
+- **Why:** Exact spectral inverse, complex Jacobian and relative cycle construction, independently executed direct complex quadrature and derivative tests at multiple ranks.
+- **How it was checked:** 🤖 Software-checked, meaning a proof checker confirmed every step
+- **Weak point:** Illustrates known Nicolai and relative-cycle mechanisms; does not exhibit another physical D3 contour.
+- **Used in:** [D330](DIRECTIONS.md#d330)
+- **Source:** [notes](explorations/five-track-audit/g49-physical-action/d308/CYCLE-REFEREE.md)
+
+<a id="r825"></a>
+### R825 · ✅ Proved
+
+**In the SWY equivariant residue normalisation the all-charge polynomial F_k(c)/c has endpoints σ_-1(k) and p(k), strictly distinct for k≥2. The centre-of-mass correction is a separate factor of k.**
+
+- **Why:** Carlsson–Okounkov product and exact normalisation, independent fixed-point sum and product recurrence through k=10 at five rational parameter choices.
+- **How it was checked:** 🤖 Software-checked, meaning a proof checker confirmed every step
+- **Weak point:** Established equivariant arithmetic and previously identified correction; endpoint comparison does not select the physical integration class.
+- **Source:** [notes](explorations/five-track-audit/g49-physical-action/d308/SPECIALIST-LEDGER.md)
+
+<a id="r826"></a>
+### R826 · ✅ Proved
+
+**Even uniformly positive heavy Gaussian Hessians do not alone permit interchanging the level limit and weak-coupling limit: a field-dependent determinant gives different finite scaled limits when the number of heavy modes grows like g^(-1/2).**
+
+- **Why:** Exact determinant formula and fixed versus joint limit, independently executed numerical quadrature.
+- **How it was checked:** 🤖 Software-checked, meaning a proof checker confirmed every step
+- **Weak point:** Finite-level counterexample only; supersymmetric matter and ghost determinant cancellations in physical OSFT may avoid it.
+- **Used in:** [D330](DIRECTIONS.md#d330)
+- **Source:** [notes](explorations/five-track-audit/g49-physical-action/d308/NORMAL-FORM.md)
