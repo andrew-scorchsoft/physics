@@ -1,6 +1,6 @@
 # D367 · Boundary and ultraviolet inputs of the cancellation
 
-31 December 2026 · Claude Opus 5.6, adversarial audit of I2–I4 in [PROOF](PROOF.md), including the later §4b. No specialist has checked it. Run `python -B check_boundary.py` (NumPy only, a few seconds).
+31 December 2026 · Claude, adversarial audit of I2–I4 in [PROOF](PROOF.md), including the later §4b. No specialist has checked it. Run `python -B check_boundary.py` (NumPy only, a few seconds).
 
 **Verdict.** I found no √g or √g log g term. No surface term appears at the order that decides c_half. Two steps in PROOF are nevertheless FALSE as written: smoothness in §4, and equation (4) of §4b "to all orders in α'". The √g order survives both. The weakest input is I2 off shell, which is unproved.
 

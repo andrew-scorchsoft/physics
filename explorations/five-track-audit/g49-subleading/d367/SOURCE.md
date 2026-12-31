@@ -1,6 +1,6 @@
 # Audit of the source: PROOF §§1, 5, input I1 and the D4 frame
 
-31 December 2026, Claude Opus 5.6, same-session audit agent. No specialist check. Sources opened: [SWY 2602.21281v1](https://arxiv.org/pdf/2602.21281v1) §§2–5, App. A; [LSWY 1503.02077](https://arxiv.org/pdf/1503.02077) §§3–4 in part. Run `python -B check_source.py`. b=2πτ₂=2π/g; f=2πα′F₁₂=2πα′F₃₄.
+31 December 2026, Claude, same-session audit agent. No specialist check. Sources opened: [SWY 2602.21281v1](https://arxiv.org/pdf/2602.21281v1) §§2–5, App. A; [LSWY 1503.02077](https://arxiv.org/pdf/1503.02077) §§3–4 in part. Run `python -B check_source.py`. b=2πτ₂=2π/g; f=2πα′F₁₂=2πα′F₃₄.
 
 **Verdict.** Section 1 survives after one repair. Section 5 is right in substance and needs a precise statement (§4). The step "(2) leaves only |u|³ and |u|" in PROOF §4 is **FALSE** as written. The leading 4π⁴ can be rederived without SWY's measure.
 
