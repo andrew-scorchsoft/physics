@@ -48,6 +48,22 @@ from |f|³/g in the disk action and |f| in the one-loop term, possibly multiplie
 
 A constant term in φ would need a term in log 𝓕 of order √g f⁰. (2) has none.
 
+## 4b. A sharper version that needs neither a saddle nor global smoothness
+
+This replaces §§3–4 where it applies. It works order by order in the string correction, with the triplet D kept as an integration variable (Hubbard–Stratonovich variable of the quartic). Give χ weight 1, D and F weight 2, w weight −1, λ weight 3/2, μ weight 1/2, and g weight 4. The leading action has weight zero. A string correction of order α'^n has weight 2n and coefficients that are polynomial in D, F and the light fields (or at worst contain logarithms of the light fields from massless exchange), times integer powers of g. By weight, α'^n is relative order g^(n/2).
+
+Let G(D,F;g) be the density after integrating everything except D. Let the exact charge act on the lifted modes as U'λ = (D−F) + α'N₁ + α'²N₂ + … . The Ward identity with no surface term says that the insertion of U'λ vanishes. At leading order (D−F)G₀=0, so G₀ = C₀(F,g)δ³(D−F). At each later order
+
+    (D−F)^c G_n = −Σ_{m≥1} (insertion of N_m^c in the order n−m density).            (4)
+
+By induction the right side is supported at D=F, so G_n is a finite sum of derivatives of δ³(D−F) with coefficients depending on F and g. F enters the vertices polynomially and through D−F, so G_n, smeared in D, is smooth in the vector F. These coefficients are therefore smooth homogeneous rotation-covariant tensors in **one** vector F.
+
+Integrate over D. The result C_n(F,g) is a smooth rotation-invariant function of F, so it is a polynomial in F·F at each power of g. F·F and g both have weight 4. C_n has relative weight 2n. Hence **C_n=0 for every odd n**. All half-integer relative powers of g vanish, with or without logarithms, from the light sector.
+
+Without supersymmetry G_n is not supported at D=F. It is a homogeneous function such as |D−F|^(−2), whose Gaussian average has any weight. That is how a bare mass shift gives a half-order. The parity used here is not a symmetry assumed for the string: it is the fact that a rotation-invariant polynomial in one vector is even.
+
+The odd-n densities have even homogeneous degree in D, while an invariant derivative of δ³ has odd degree −3−2j. So no resonance can generate a logarithm in the extension at D=F.
+
 ## 5. What this says about the D4 response
 
 T-duality turns 𝓕 into the charge-one signed trace of the D4 with constant flux. The four noncommuting displacement insertions are the θ⁸ component of the flux dependence of that trace. The density P(e) of TRANSFER then has no √e and no √e log e. A square root at threshold is precisely an odd power of |D|, since e is proportional to D².
@@ -57,7 +73,7 @@ T-duality turns 𝓕 into the charge-one signed trace of the D4 with constant fl
 * **I1.** Four-point on-shell supersymmetry with reducible graphs subtracted, and commuting small momentum with small g.
 * **I2.** U' is an exact, measure-preserving symmetry of the full one-instanton integral, including massive strings, ghosts and D3 and bulk fluctuations.
 * **I3.** No boundary flux at large separation for the complete closed-string exchange.
-* **I4.** Smoothness in F at fixed g, and a scaling expansion uniform enough to pick out the √g term.
+* **I4.** For §4: smoothness in F at fixed g and a uniform scaling expansion. For §4b: vertices polynomial in F, D and light fields up to logarithms of light fields, and convergence of the light integral as a distribution in D.
 * **I5.** Every contribution outside the light sector (reducible exchange, D3 and bulk loops, field redefinitions) enters at integer relative powers of g, up to integer-order logarithms.
 
 What would refute it: a U'-invariant vertex at relative order √g whose response is nonzero, a nonzero boundary flux, or a reducible graph at half-order.
