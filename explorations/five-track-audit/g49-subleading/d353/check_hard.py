@@ -1,4 +1,4 @@
-"""D353. Hard comparison: reduction to three added-scalar increments, source table, exact
+"""D353. Hard comparison: hard rows minus reduced integral, source table, exact
 countermodels, and the size of anything supported at fixed separation. About a second."""
 import sympy as s, numpy as np
 from math import pi
@@ -55,11 +55,13 @@ for n in range(3):
 # D352 control g h^3/(h^2+g)^2: invisible at fixed h and at h=0, yet an INNER order-t term. It is excluded
 # only by regularity of the inner coefficient, never by the exterior count.
 u,wu=np.polynomial.laguerre.laggauss(120); lr=np.linspace(-20,2,3000)
+unit=1.
 def y(n):
-    rr=np.exp(lr); Z=u[None,:]; Hh=Z/rr[:,None]
+    rr=np.exp(lr); Z=u[None,:]; Hh=Z/rr[:,None]/unit
     val=(2*rr[:,None]**(2*n+3)*np.exp(-rr[:,None]**2)*Z**2/2*wu*Hh**3/(1+Hh**2)**2).sum()*(lr[1]-lr[0])
     return val/float(gamma(n+2))
-c=y(2)-2*y(1)+y(0); print("D352 nonuniform control curvature",c); assert abs(c-0.0154078331)<1e-6
+c=y(2)-2*y(1)+y(0); print("D352 nonuniform control curvature, h=tH:",c); assert abs(c-0.0154078331)<1e-6
+unit=K; c=y(2)-2*y(1)+y(0); print("same control, h=tH/kappa:",c); assert abs(c-0.005598)<2e-6
 # order-t coefficient for the exact two-tube factor of D351 HARD at unequal stubs, against 3A_1 Gamma(n+1)/kappa
 def tube(h,T):                               # 2T^2 int_0^{1/T} v e^{-hv/4} dv
     q=h/(4*T); return np.where(q<1e-3,1-2*q/3+q*q/4,2*(1-(1+q)*np.exp(-q))/np.where(q<1e-3,1,q)**2)

@@ -17,7 +17,7 @@ Andrew set the problem and the three tests. The derivations and checks are AI wo
 | \(I_J\) | Zero if the complete dotted Ward identity acts by any first-order operator polynomial in \(J\), with a regular anomaly. The proof is five lines. | PROVED as algebra, conditional as physics |
 | \(I_J\), second route | Minus the double difference of four finite disk constants. Zero in the symmetric cells already computed, with no use of a supercharge. | Exact in those cells |
 | \(P_1,P_2,P_3\) separately | \(P_1=0\) in the coordinates of the exact annulus. Then \(P_2=P_3\), and that common value is only the normalisation of \(\lambda\). | Exact annulus, plus the assumption above |
-| \(v_2-2v_1+v_0\), fixed separation | Starts at relative order \(t^{3+2n}\), so lower cuts and cancelled poles can't reach order \(t\). | Conditional on the genus expansion at fixed \(h\) |
+| \(v_2-2v_1+v_0\), fixed separation | Starts at relative order \(t^{3+2n}\) with \(t=\sqrt{g_B}\), so lower cuts and cancelled poles can't reach order \(t\). | Conditional on the genus expansion at fixed \(h\), at generic momenta |
 | \(v_2-2v_1+v_0\), threshold | Zero for the actual insertions in the regular class | Conditional |
 | \(v_2-2v_1+v_0\), from cuts, protected zeros and linear supersymmetry alone | Does **not** follow. Four exact countermodels give any value. | FALSE as an inference |
 | \(I_q\) | Equal to \(S_0\), one zero-flux slope defined below, if \(I_J=0\) and \(\chi,J\) are the physical position and flux | Not computed |
@@ -27,7 +27,7 @@ Andrew set the problem and the three tests. The derivations and checks are AI wo
 Assume
 
 * **(A)** the hard decorated section carries dotted closed parameters whose action on the reduced separated density is first order in derivatives and polynomial in \(J\), with at most a regular local anomaly, so that the identity holds at every order in \(\lambda\) and \(J\);
-* **(B)** the premises listed in [HARD §5](HARD.md) for the hard comparison, by either route;
+* **(B)** the seven regular-class premises of [HARD §5](HARD.md), or the soft-scalar premise there together with \(u_2-2u_1+u_0=0\);
 * **(C)** the integrated exhaustion premise of [D347 TRANSFER](../d347/TRANSFER.md) behind the formula itself.
 
 Then \(I_J=0\) and \(v_2-2v_1+v_0=0\), and
@@ -55,7 +55,7 @@ It is (A). A dotted closed parameter has to exist on the *same* section and subt
 
 of the finite constants of four mixed disks, \(\bar w\gamma\gamma w\), \(\bar w\gamma\lambda\mu\), \(\bar\mu\lambda\gamma w\) and \(\bar\mu\lambda\lambda\mu\), in the hard section, with one picture average, the full displaced pole removed and the vertical pieces included. It equals \(-I_J\). It needs no annulus, no Ramond channel in the crossed direction and no supersymmetry argument. A non-zero value would refute (A) for that section.
 
-The matching test for (B) is the finite part of the marked eight-dilatino amplitude with zero, two and four photons, against the reduced integral in one subtraction. The mismatch is exactly *hard rows minus reduced integral* ([HARD §1](HARD.md)). The 21 ordered steps locate it but can't show that it is absent.
+The matching test for (B) is the four-photon row at order \(\sqrt{g_B}\) minus \(y_2-2y_1+y_0\), in one subtraction. That is as hard as the original problem, and we found nothing easier that decides (B) outright. The mismatch is exactly *hard rows minus reduced integral* ([HARD §1](HARD.md)). The 21 ordered steps locate it but can't show that it is absent.
 
 ## Proven algebra, physical assumptions, AI checks
 
