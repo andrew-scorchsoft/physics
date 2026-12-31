@@ -4840,3 +4840,33 @@ searched = "31 December 2026: SWY v1 (4.5),(4.14); Sen 2104.11109 and 2104.15110
 outcome = "Local phase is i for every k: i^(k²)(−i)^(k²−1)=i in SWY’s prescribed gauge/relative-time measure. This does not establish the global thimble multiplier or full Berezin orientation."
 verdict = "KNOWN within the published local measure prescription; global cycle and orientation remain conditional."
 notes = "explorations/five-track-audit/g49-all-k/DOT-REVIEW-2026-12-31.md"
+
+[[direction]]
+id = "D306"
+title = "Does the string disk force the exact quartic couplings of k D-instantons on a D3-brane?"
+status = "done"
+question = "For k D-instantons on one D3-brane, do the string disks themselves fix every leading coupling of the zero modes, including the coefficient of a double-trace term |Tr W|², without assuming the supersymmetric matrix model?"
+why = "The divisor sum for every k (R749) assumes the supersymmetric couplings. A |Tr W|² term keeps every supersymmetry and changes the number, so symmetry cannot settle it. Only a string calculation can."
+first = "Compute the disk with four stretched bosons one colour ordering at a time. For one instanton the two orderings add up and part of the answer cancels. For k > 1 it does not."
+kill = "The coefficient of |Tr W|² depends on a regulator, or is a nonzero number for a D3-brane of infinite size."
+from = ["R749", "R750"]
+spark = "SWY's Appendix B says the four-point contact piece cancels after summing two cyclic orders. Those two orders carry different colour when k > 1."
+closest = "Scheinpflug, Wang and Yin 2602.21281 Appendix B for k = 1. Maccaferri and Merlano 1801.07607 for the zero-momentum quartic potential of k D(-1) on N D3."
+searched = "31 December 2026: arXiv, INSPIRE, OpenAlex, Zenodo and the web, with about 45 sources downloaded. The larger brane’s D-term dropping out at infinite volume is known (Polchinski hep-th/9611050, Johnson hep-th/0007170). See explorations/five-track-audit/g49-physical-action/reports/prior-work.md for limits."
+outcome = "For a D3-brane of infinite volume, three disk calculations give (1/16C) Tr WᶜWᶜ for every k and no |Tr W|². Fermion disks give the supersymmetric phases, and a blind reduction gives the same action. The measure has k^(−5/2) and a common local phase. On a brane of finite volume V₄ the extra term is present, with relative size (2π)⁴α′²/V₄. The kill condition was not met."
+verdict = "CONDITIONAL. The leading action matches the supersymmetric one (R752). That the integral runs over the real cycle once, and no other, is still assumed (D307)."
+notes = "explorations/five-track-audit/g49-physical-action/README.md"
+
+[[direction]]
+id = "D307"
+title = "Does string field theory integrate two D-instantons over the ordinary real cycle, once?"
+status = "idea"
+question = "For two D-instantons on a D3-brane, does the string field theory contour become the Hermitian matrix integral with weight one, or does it pick up another cycle when the instantons come close together?"
+why = "It is the last input between the proved divisor sum and the leading string amplitude. Two distant instantons cannot detect a cycle that never reaches large real separation, and an extra one would change 3/2."
+first = "Take k = 2 with the small kinetic term h kept. Rotate the relative time-like and ghost modes to the real cycle, send h to zero, and look for a singularity on the way, from large separation down to none."
+kill = "No singularity is crossed at any separation. Then the real cycle appears once and the assumption holds at k = 2."
+from = ["R749", "R752"]
+spark = "Multiplying every centred boson by i leaves the bosonic action unchanged and gives a second cycle that factorisation at large separation cannot see."
+closest = "Sen 2104.15110 on multi-instantons in type IIB, which argues for the single-instanton multiplier by reality, and Scheinpflug, Wang and Yin 2602.21281 §4."
+searched = "31 December 2026: contour passages of Sen 2104.11109, 2104.15110, 2101.08566, 2002.04043 and 2012.00041, the last three by keyword only. A full search is needed before starting."
+notes = "explorations/five-track-audit/g49-physical-action/README.md"

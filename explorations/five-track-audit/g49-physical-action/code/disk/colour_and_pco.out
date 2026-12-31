@@ -1,0 +1,14 @@
+k=1 Tr W^cW^c-(2P-Q)=-1.8e-15  (TrW^c)^2-(2Q-P)=-1.8e-15 | [Q/2+(P-Q)]*2/TrW2=1.000000000000  alt sign [Q/2-(P-Q)]*2=6.770 (TrW2=6.770)
+k=2 Tr W^cW^c-(2P-Q)=0.0e+00  (TrW^c)^2-(2Q-P)=-1.1e-15 | [Q/2+(P-Q)]*2/TrW2=1.000000000000  alt sign [Q/2-(P-Q)]*2=-1.656 (TrW2=6.796)
+k=3 Tr W^cW^c-(2P-Q)=7.1e-15  (TrW^c)^2-(2Q-P)=-3.6e-15 | [Q/2+(P-Q)]*2/TrW2=1.000000000000  alt sign [Q/2-(P-Q)]*2=4.798 (TrW2=27.713)
+k=5 Tr W^cW^c-(2P-Q)=2.3e-13  (TrW^c)^2-(2Q-P)=-4.3e-14 | [Q/2+(P-Q)]*2/TrW2=1.000000000000  alt sign [Q/2-(P-Q)]*2=-232.060 (TrW2=1123.199)
+k=2, w=identity: 2P-Q = 6  wrong-sign 3Q-2P = -2  (negative: unbounded below)
+SWY: sigb^mu eps_(undotted) sigb_mu^T = c * eps^(dotted), c = -4.0
+Schouten eps^ac eps^bd = eps^ab eps^cd - eps^ad eps^cb, max violation 0
+SWY one cyclic order, in units 1/C: exchange -(1/8) a ;
+ printed line READ AS  -<V0 V-1 V0 V-1>  : A4=+(1/16)(-4)(a-b)(-1)=+(1/4)(a-b) -> total -(1/8)(2b-a)   [= D5/D9 result]
+ printed line READ AS  +<V0 V-1 V0 V-1>  : A4=-(1/4)(a-b)                    -> total -(1/8)(3a-2b)   [wrong sign]
+PCO dependence at zero momentum; vertex region [eps,1], a- and b- coefficients
+ eps=0.1 (1,3): a=-0.94901243 b=0.94901243 | (1,2) bulk: a=-9.4901243 b=0.0 ; vertical: a=8.5411119 b=0.94901243 ; sum a=-0.94901243 b=0.94901243
+ eps=0.01 (1,3): a=-0.99499058 b=0.99499058 | (1,2) bulk: a=-99.499058 b=0.0 ; vertical: a=98.504067 b=0.99499058 ; sum a=-0.99499058 b=0.99499058
+  (Y(eps)=F(1-eps)/eps ; the two totals agree identically for every eps: -F/eps+F(1-eps)/eps=-F)

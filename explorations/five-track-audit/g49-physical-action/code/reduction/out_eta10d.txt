@@ -1,0 +1,7 @@
+tau == +i etabar False  == -i etabar False  +i eta True  -i eta False
+tau^T == +i etabar False  == -i etabar False  +i eta False  -i eta False
+gamma5 literal -i g0g1g2g3 with euclid g0=1: [0.-1.j 0.-1.j 0.+1.j 0.+1.j]
+C Gamma symmetric: [True, True, True, True, True, True, True, True, True, True]
+c_tt (basis th_al^A): {np.complex128(-0+1j)}
+coefficient on eh_{adot bdot} lam^{adot}lam^{bdot}: {np.complex128(1j)}
+coefficient on eh^{al be}th_al a_{be ad} lam^{ad} (each ordering): {np.complex128(1j)}

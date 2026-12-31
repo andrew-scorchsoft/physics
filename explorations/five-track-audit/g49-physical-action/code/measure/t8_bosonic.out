@@ -1,0 +1,7 @@
+max |S_B - direct|/S = 5.502325788046861e-16   min S_B over 500 random x = 195.61649625032496
+separated region: weight(r) = r^2 r^{-18} <Pf_72> with off-diagonals y ~ N(0,1/r)
+8 mean 2.629e-02 +- 6.8e-03   mean|.| 5.796e-02 
+16 mean 2.461e-06 +- 1.9e-07   mean|.| 2.589e-06  local power: mean|.| -14.45
+32 mean 6.062e-10 +- 4.4e-11   mean|.| 6.078e-10  local power: mean|.| -12.06
+64 mean 1.491e-13 +- 1.1e-14   mean|.| 1.491e-13  local power: mean|.| -11.99
+128 mean 3.648e-17 +- 2.6e-18   mean|.| 3.648e-17  local power: mean|.| -12.00

@@ -1,0 +1,11 @@
+delta part: -0.937535455441  -(t-u)/(2s) R: -0.937535455584
+G part: -0.656274818909  -(1/2) R: -0.656274818909  R(0,0)= 1.0
+eta=-1 would leave a pole at s=-1 (residue of (1-s)/(1+s) = 2): GSO tachyon exchange, excluded. eta=+1 is the only choice.
+chi chi (polarisations transverse to all momenta): I= -0.876358498907  u/s Rc = -[(t-u)/(2s)+1/2]Rc: -0.87635849905
+=> M(order wb chi_a chi_b w) = -g^2 delta_ab[(t-u)/s + 1] : contact V=+g^2 wb chi^can_a chi^can_a w = wb chi_a chi_a w ; no antisymmetric part (psi^a psi^b is NS on Delta S)
+=> M(order wb a_mu a_nu w) = -g^2 [ (t-u)/s d + G ] : no delta contact (a=const is a modulus), G contact
+cross term 2 tr(ww.aa)= (186.3809613114+0j)  disk chain w G wb a a = (93.1904806557-0j)  ratio (2+0j)
+=> V=g^2 disk with canonical a_can (Tr(1/2)(Da)^2) = g^2 * (1/2)*cross => lam=1/2 for a_can = lam=1 for a=a_can/sqrt2 (SWY's a)
+H^1_{23}, H^1_{01}, H^2_{31}, H^3_{12} (x a_mu a_nu*2 = [a_mu,a_nu]) : 1.0 1.0 1.0 1.0
+tr Tr M_tl^2 = (799.202940381+0j)  (1/2)Tr(W^c+i H^c[a,a])^2 = (799.202940381+0j)
+sum_c (iH[a,a])^2 vs -2 Tr[a,a]^2 : (289.325437623+0j) (289.325437623+0j)

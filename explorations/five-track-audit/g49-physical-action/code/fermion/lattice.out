@@ -1,0 +1,5 @@
+basis [('0', '1', '0', '0', '0', '-1', '0'), ('-1/2', '1/2', '1/2', '1/2', '-1/2', '-1/2', '0'), ('-1/2', '-1/2', '-1/2', '1/2', '-1/2', '-1/2', '0'), ('-1/2', '-1/2', '1/2', '-1/2', '-1/2', '-1/2', '0'), ('1', '0', '0', '0', '0', '-1', '0'), ('0', '0', '0', '1', '0', '-1', '0'), ('1/2', '-1/2', '0', '0', '0', '-1', '1')]
+DD (incl theta) non-integral pairs 0 statistics violations 0
+local set incl. twists, no theta/a non-integral pairs 0 statistics violations 0
+3-pt cyclicity: tested 324 violations 0
+4-fermion cyclicity: tested 1424 violations 0

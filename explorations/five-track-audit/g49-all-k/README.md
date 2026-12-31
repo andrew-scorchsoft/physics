@@ -10,6 +10,8 @@ Andrew Ward asked for a hostile review of our earlier checks ([#151](../g49-fini
 
 **Later native follow-up:** [explicit proof supplements and independent checks](native/README.md) address the four remaining mathematical estimates under H1 and the stated real-cycle measure. The actual physical cubic/quartic action and physical measure orientation remain separate; no specialist has checked the work.
 
+**Physical action (31 December):** [the string disks give the action assumed here](../g49-physical-action/README.md), for a D3-brane of infinite volume and at leading order. No |Tr W|² term appears. The measure's power of k and local phase were derived again. What is still assumed is that the integral runs over the real cycle once, and no other.
+
 ## What we found
 
 1. **For two instantons the earlier 3/2 stands**, for the action our code uses. A separate exact calculation reproduces every step we tried. [Full review](REVIEW.md)

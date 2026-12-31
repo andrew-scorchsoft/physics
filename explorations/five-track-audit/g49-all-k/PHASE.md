@@ -72,6 +72,10 @@ The auxiliary field and massive levels don't contribute to the massless poles.
 | Printed action | Residue ratio ±i in 24 of 24 |
 | Corrected action | Ratio 1 in all 24 and all 48 |
 
+## Later check
+
+On 31 December 2026 a [separate derivation](../g49-physical-action/README.md) found the same phases from three-point and four-fermion disks, and calculated the bosonic quartic terms that this page takes from supersymmetry.
+
 ## What would change our mind
 
 A ten-dimensional spin-field calculation with a residue ratio other than +1. Or a coefficient map from the authors showing that (4.11) uses a convention we haven't tried.

@@ -1,0 +1,47 @@
+SUSY fermion phases
+k=2 C=2.0 multi=False singular tail [1.73375396e-16 2.93357872e-16 1.59305467e-01 1.63381220e-01]  null dim 2
+    {'chi4:Tr aabb': (1+0j), 'chi4:Tr abab': (-1+0j), '[chi,a]^2': (-0.125+0j), '[a,a]^2': (-0.00781+0j), 'W[a,a]': (-0.00781-0j), 'wb chi chi w': (0.125-0j), '(tr B)^2=(TrW0)^2': (0.00586-0j), 'dlam [chi,chi]': (0.25-0j), 'dlam [a,a]': (-0.03125-0j), 'dlam W^c': (0.03125+0j), 'dlam TrW^c 1': (0.01562+0j), 'dth [chi,a]': (-0.25+0j), 'dmu chi w': -0.25j, 'dmub wb chi': 0.25j}
+    {'tr B^2=TrW0^2': (1+0j), '(tr B)^2=(TrW0)^2': (-0.5-0j), 'dlam TrW^c 1': (4+0j)}
+k=3 C=2.0 multi=False singular tail [2.18879229e-16 7.38296297e-16 1.44688185e-01 1.69372789e-01]  null dim 2
+    {'chi4:Tr aabb': (1+0j), 'chi4:Tr abab': (-1+0j), '[chi,a]^2': (-0.125-0j), '[a,a]^2': (-0.00781+0j), 'W[a,a]': (-0.00781-0j), 'wb chi chi w': (0.125+0j), '(tr B)^2=(TrW0)^2': (0.00586+0j), 'dlam [chi,chi]': (0.25+0j), 'dlam [a,a]': (-0.03125+0j), 'dlam W^c': (0.03125+0j), 'dlam TrW^c 1': (0.01562-0j), 'dth [chi,a]': (-0.25+0j), 'dmu chi w': (-0-0.25j), 'dmub wb chi': (-0+0.25j)}
+    {'tr B^2=TrW0^2': (1+0j), '(tr B)^2=(TrW0)^2': (-0.5+0j), 'dlam TrW^c 1': (4+0j)}
+k=1 C=2.0 multi=False singular tail [1.81046385e-50 6.65983510e-34 1.58326171e-33 1.92785092e-32
+ 2.75627548e-19 3.40012938e-18 1.29721379e-17 1.75529502e-17
+ 2.49681627e-17 4.95475269e-17 7.24502972e-17 1.81423828e-16
+ 7.51241118e-02 1.20272900e-01]  null dim 12
+    {'chi4:Tr aabb': (1+0j), 'chi4:Tr abab': (-1-0j)}
+    {'[chi,a]^2': (1+0j)}
+    {'[a,a]^2': (1+0j)}
+    {'W[a,a]': (1+0j)}
+    {'wb chi chi w': (1+0j), 'dmu chi w': -2j, 'dmub wb chi': (-0+2j)}
+    {'tr B^2=TrW0^2': (1-0j), 'dlam TrW^c 1': (8-0j)}
+    {'(tr B)^2=(TrW0)^2': (1+0j), 'dlam TrW^c 1': (8+0j)}
+    {'dlam [chi,chi]': (1+0j)}
+    {'dlam [a,a]': (1-0j)}
+    {'dlam W^c': (1+0j), 'dlam TrW^c 1': (-1+0j)}
+    {'dlam W0': (1-0j), 'dlam TrW0 1': (-1+0j)}
+    {'dth [chi,a]': (1+0j)}
+allowing extra-boundary (multi-trace) chi structures
+k=2 C=2.0 multi=True singular tail [9.59056973e-17 1.25366816e-16 1.30524751e-16 1.92715928e-16
+ 2.40412288e-16 2.53944331e-16 3.79950853e-16 8.91925313e-02
+ 9.45433196e-02]  null dim 7
+    {'chi4:Tr aabb': (1+0j), '(Tr chi^2)^2': (-0.5+0j), '(Trchi)^4': (0.5-0j), 'TrchiaTrchibTrchiachib': (-1+0j)}
+    {'chi4:Tr abab': (1+0j), '(Tr chi^2)^2': (0.5-0j), '(Tr chi_a chi_b)^2': (-1+0j), 'Trchi_a Tr chi_a chi^2': (-2+0j), '(Trchi)^4': (-0.5+0j), 'TrchiaTrchibTrchiachib': (2-0j)}
+    {'[chi,a]^2': (1-0j), '[a,a]^2': (0.0625+0j), 'W[a,a]': (0.0625+0j), '(tr B)^2=(TrW0)^2': (-0.04687+0j), '(Tr chi^2)^2': (-8+0j), '(Tr chi_a chi_b)^2': (8-0j), 'Trchi^2 TrW0': (-0.5+0j), '(Trchi)^2 TrW0': (0.5-0j), 'Trchi_a Tr chi_a W0': (-1-0j), 'Trchi_a Tr chi_a chi^2': (16-0j), '(Trchi)^4': (8-0j), 'TrchiaTrchibTrchiachib': (-24+0j), 'dlam [chi,chi]': (-2+0j), 'dlam [a,a]': (0.25+0j), 'dlam W^c': (-0.25+0j), 'dlam TrW^c 1': (-0.125+0j), 'dth [chi,a]': (2-0j), 'dmu chi w': (-0+2j), 'dmub wb chi': -2j}
+    {'wb chi chi w': (1-0j), 'Trchi^2 TrW0': (-0.5+0j), '(Trchi)^2 TrW0': (0.5-0j), 'Trchi_a Tr chi_a W0': (-1+0j)}
+    {'tr B^2=TrW0^2': (1+0j), '(tr B)^2=(TrW0)^2': (-0.5+0j), 'dlam TrW^c 1': (4+0j)}
+    {'(Trchi_a)^2 Trchi^2': (1-0j), 'Trchi_a Tr chi_a chi^2': (-2+0j), '(Trchi)^4': (-1+0j), 'TrchiaTrchibTrchiachib': (2-0j)}
+    {'dlam chi^2': (1+0j), 'dlam Tr chi^2 1': (-0.5+0j), 'dlam (Trchi)^2': (0.5+0j), 'dlam Trchi_a chi_a': (-1+0j)}
+k=3 C=2.0 multi=True singular tail [1.24087903e-16 4.15213895e-16 6.19793197e-16 1.42783412e-02
+ 1.47009107e-02]  null dim 3
+    {'chi4:Tr aabb': (1-0j), '[chi,a]^2': (-0.04167-0j), '[a,a]^2': (-0.0026+0j), 'W[a,a]': (-0.0026-0j), 'wb chi chi w': (0.04167-0j), '(tr B)^2=(TrW0)^2': (0.00195-0j), '(Tr chi^2)^2': (-0.16667-0j), '(Tr chi_a chi_b)^2': (-0.33333-0j), '(Trchi_a)^2 Trchi^2': (0.33333-0j), 'Trchi_a Tr chi_a chi^2': (-1.33333-0j), '(Trchi)^4': (-0.16667-0j), 'TrchiaTrchibTrchiachib': (0.66667+0j), 'dlam [chi,chi]': (0.08333+0j), 'dlam [a,a]': (-0.01042+0j), 'dlam W^c': (0.01042-0j), 'dlam TrW^c 1': (0.00521+0j), 'dth [chi,a]': (-0.08333+0j), 'dmu chi w': (-0-0.08333j), 'dmub wb chi': (-0+0.08333j)}
+    {'chi4:Tr abab': (1+0j), '[chi,a]^2': (0.08333-0j), '[a,a]^2': (0.00521-0j), 'W[a,a]': (0.00521-0j), 'wb chi chi w': (-0.08333-0j), '(tr B)^2=(TrW0)^2': (-0.00391-0j), '(Tr chi^2)^2': (-0.16667+0j), '(Tr chi_a chi_b)^2': (-0.33333-0j), '(Trchi_a)^2 Trchi^2': (0.33333-0j), 'Trchi_a Tr chi_a chi^2': (-1.33333-0j), '(Trchi)^4': (-0.16667-0j), 'TrchiaTrchibTrchiachib': (0.66667+0j), 'dlam [chi,chi]': (-0.16667+0j), 'dlam [a,a]': (0.02083-0j), 'dlam W^c': (-0.02083-0j), 'dlam TrW^c 1': (-0.01042-0j), 'dth [chi,a]': (0.16667-0j), 'dmu chi w': 0.16667j, 'dmub wb chi': -0.16667j}
+    {'tr B^2=TrW0^2': (1+0j), '(tr B)^2=(TrW0)^2': (-0.5+0j), 'dlam TrW^c 1': (4-0j)}
+PRINTED phases (c_m=-2i,c1=c2=i-type)
+k=2 C=2.0 multi=False singular tail [1.24548107e-16 2.92674907e-16 1.59032680e-01 1.62603919e-01]  null dim 2
+    {'chi4:Tr aabb': (1-0j), 'chi4:Tr abab': (-1+0j), '[chi,a]^2': (-0.125-0j), '[a,a]^2': (-0.00781+0j), 'W[a,a]': (-0+0.00781j), 'wb chi chi w': -0.125j, '(tr B)^2=(TrW0)^2': (-0.00586-0j), 'dlam [chi,chi]': (0.25-0j), 'dlam [a,a]': (-0.03125-0j), 'dlam W^c': (-0-0.03125j), 'dlam TrW^c 1': -0.01562j, 'dth [chi,a]': (-0.25-0j), 'dmu chi w': (-0.25+0j), 'dmub wb chi': (0.25-0j)}
+    {'tr B^2=TrW0^2': (1+0j), '(tr B)^2=(TrW0)^2': (-0.5-0j), 'dlam TrW^c 1': (-0+4j)}
+I1 -> -I1
+k=2 C=2.0 multi=False singular tail [1.47347344e-16 2.98213888e-16 1.57056760e-01 1.67359332e-01]  null dim 2
+    {'chi4:Tr aabb': (1+0j), 'chi4:Tr abab': (-1+0j), '[chi,a]^2': (0.125+0j), '[a,a]^2': (-0.00781-0j), 'W[a,a]': (0.00781-0j), 'wb chi chi w': (0.125-0j), '(tr B)^2=(TrW0)^2': (0.00586+0j), 'dlam [chi,chi]': (0.25-0j), 'dlam [a,a]': (0.03125+0j), 'dlam W^c': (0.03125+0j), 'dlam TrW^c 1': (0.01562-0j), 'dth [chi,a]': (0.25+0j), 'dmu chi w': (-0-0.25j), 'dmub wb chi': (-0+0.25j)}
+    {'tr B^2=TrW0^2': (1+0j), '(tr B)^2=(TrW0)^2': (-0.5+0j), 'dlam TrW^c 1': (4-0j)}

@@ -1,0 +1,39 @@
+(1) (process,n_12,n_23,n_13):count
+    ('bmbm', -1, -1, 0) 24
+    ('llbm', -1, -1, 0) 24
+    ('llbm', -1, 0, -1) 24
+    ('llbm', 0, -1, -1) 8
+    ('llll', -1, -1, 0) 48
+    ('llll', -1, 0, -1) 48
+    ('llll', 0, -1, -1) 48
+    ('lltt', -1, -1, 0) 48
+    ('lltt', -1, 0, -1) 48
+    ('lltt', 0, -1, -1) 16
+    ('ltlt', -1, -1, 0) 16
+    ('ltlt', -1, 0, -1) 48
+    ('ltlt', 0, -1, -1) 48
+    ('lttl', -1, -1, 0) 48
+    ('lttl', -1, 0, -1) 16
+    ('lttl', 0, -1, -1) 48
+    ('tttt', -1, -1, 0) 48
+    ('tttt', -1, 0, -1) 48
+    ('tttt', 0, -1, -1) 48
+    any (0,0,-2)? False
+(2) check identity: integral[.2,.7] 1.6783781045424189243 = y(.2)-y(.7) = 1.678378104542419163
+    hence int_eps^1 = y(eps) = -log(eps/16) : finite part = log 16 = 2.7725887222397812377 ; check y(1e-8)+log(1e-8) = 2.7725887172397907917
+(3) det of fermion form, tr(theta) removed: ratios to 'printed with c_m=+2'
+   k=1 config 0: rephased(Psi terms x i) (1+0j)   printed(4.11) (1+0j)
+   k=1 config 1: rephased(Psi terms x i) (1+0j)   printed(4.11) (1+0j)
+   k=1 config 2: rephased(Psi terms x i) (1+0j)   printed(4.11) (1+0j)
+   k=2 config 0: rephased(Psi terms x i) (1+0j)   printed(4.11) (3.14555+1.127868j)
+   k=2 config 1: rephased(Psi terms x i) (1+0j)   printed(4.11) (0.837501-0.156461j)
+   k=2 config 2: rephased(Psi terms x i) (1-0j)   printed(4.11) (0.918099+0.015015j)
+(4) column reading; need I2*kappa=+2C again (natural kappa'=-kappa, c1'=-c2, c2'=c1)
+   printed-form c_m=2 kappa=+1 : smallest sv 4.8e-01
+   printed-form c_m=2 kappa=-1 : smallest sv 7.9e-01
+   printed-form c_m=-2 kappa=+1 : smallest sv 3.7e-01
+   printed-form c_m=-2 kappa=-1 : smallest sv 3.8e-12
+   printed-form c_m=2j kappa=+1 : smallest sv 6.4e-01
+   printed-form c_m=2j kappa=-1 : smallest sv 6.3e-01
+   printed-form c_m=(-0-2j) kappa=+1 : smallest sv 6.2e-01
+   printed-form c_m=(-0-2j) kappa=-1 : smallest sv 5.1e-01

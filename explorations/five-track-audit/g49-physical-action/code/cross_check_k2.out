@@ -1,0 +1,11 @@
+k = 2
+bosonic action: S_disk(kappa)/S_reduction(sx=-1, the case its SUSY check verifies)
+  kappa=+1 [1.+0.j 1.+0.j 1.-0.j]
+  kappa=-1 [1.00204374+0.00305874j 0.99723329+0.01752569j 1.0048212 +0.00906371j]
+fermion determinant ratio to the reduction action, normalised to background 1 (1,1,1 = same action)
+  disk derived                       [1.+0.j 1.-0.j 1.+0.j]
+  printed (4.11), uniform raising    [1.        +0.j         0.7264149 +0.07385991j 0.72368835+0.06272601j]
+  printed x i on ll,tt,a             [1.+0.j 1.-0.j 1.+0.j]
+  disk derived, I2 -> -I2            [1.        +0.j         1.51179577+0.33421223j 1.33740902+0.32328928j]
+moment-map term, <aaww> disk / reduction: sx=-1 (SUSY): [1.+0.j 1.+0.j 1.-0.j]  sx=+1: [1.0515+0.0004j 0.7106-0.1156j 0.7362+0.1085j]
+H1: S / (C V_0) at C=3.7, Hermitian fields: (1+0j)

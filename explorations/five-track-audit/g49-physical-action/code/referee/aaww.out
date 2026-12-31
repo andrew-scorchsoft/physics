@@ -1,0 +1,4 @@
+1e-2 delta part minus gauge exchange -(t-u)/4s: -0.0142806   i*Mmunu contact: 0.25324559
+1e-3 delta part minus gauge exchange -(t-u)/4s: -0.00151497   i*Mmunu contact: 0.25034431
+1e-4 delta part minus gauge exchange -(t-u)/4s: -0.000152393   i*Mmunu contact: 0.25003463
+w^4 disk in same normalisation: contact -(2P-Q)/4. Contact magnitudes 1/4 each => D-term (g^2/2)Tr(W^c + kappa*(i/2) E^c[phi,phi])^2 with |kappa|=1; no a_mu a_mu wbar w contact
