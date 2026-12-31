@@ -1,0 +1,9 @@
+eta from sigma-bar = +etab? False  = -etab? False  eta/-eta True False
+   |w|^2=2.088  |[a,a]|=0.284
+etab residual E 6.38378239159465e-16  lambda mass matrix deviation from 1_2: 1.2048100445464152
+   |w|^2=2.088  |[a,a]|=0.315
+-etab residual E 4.3021142204224816e-16  lambda mass matrix deviation from 1_2: 1.0712748982614222
+   |w|^2=2.088  |[a,a]|=0.313
+eta residual E 6.661338147750939e-16  lambda mass matrix deviation from 1_2: 8.881784197001252e-16
+   |w|^2=2.088  |[a,a]|=0.321
+-eta residual E 1.5543122344752192e-15  lambda mass matrix deviation from 1_2: 1.7796961243540348

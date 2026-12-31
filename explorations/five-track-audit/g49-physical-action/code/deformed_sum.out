@@ -1,0 +1,3 @@
+a= 1/17  a formula ok: True  log coeff / a = [1, 3/2, 4/3, 7/4, 6/5, 2]  = sigma_-1: True
+a= 4825/217  a formula ok: True  log coeff / a = [1, 3/2, 4/3, 7/4, 6/5, 2]  = sigma_-1: True
+a= -332/625  a formula ok: True  log coeff / a = [1, 3/2, 4/3, 7/4, 6/5, 2]  = sigma_-1: True
