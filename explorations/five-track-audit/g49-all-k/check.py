@@ -22,6 +22,7 @@ QUICK = [
     ("geometry", "t1.py"), ("geometry", "t2.py"), ("geometry", "t3.py"), ("geometry", "offblock.py"), ("geometry", "resid.py"),
     ("geometry", "ref_t5.py"), ("geometry", "ref_t6.py"), ("geometry", "ref_t7.py"), ("geometry", "ref_comb.py"),
     ("literal", "rankw.py"), ("literal", "an.py"),
+    ("geometry/final", "loc.py"), ("geometry/final", "decay.py"), ("geometry/final", "jk2.py"),
 ]
 SLOW = [("phase", "t11.py"), ("ward", "valleys.py"), ("ward/k3", "trace_check.py"), ("geometry", "scale.py"),
         ("geometry", "ref_t4.py"), ("geometry", "ref_t2.py", "R", "75", "1"), ("geometry", "ref_t2.py", "noF", "60", "2"),
@@ -46,6 +47,9 @@ EXPECT = {
     "ref_t6.py": [r"10 chi\(K\)= 18000 .* True"],
     "ref_comb.py": [r"mean 1\.77"],
     "rankw.py": [r"left contraction: rank 40", r"kappa=1 reading\): 24"],
+    "loc.py": [r"^3 res.*\((0\.99999999|1\.00000000)"],
+    "decay.py": [r"slopes \[(1\.9|2\.0)\d* +(2\.9|3\.0)"],
+    "jk2.py": [r"minus claim: 0 "],
     "an.py": [r"\(1, 1j\) X= \(0\.44-0\.064j\)"],
 }
 
@@ -56,7 +60,7 @@ def run(job, base):
     p = subprocess.run([sys.executable, *job[1:]], cwd=base / job[0], env=env, capture_output=True, text=True)
     if p.returncode:
         return job, p.returncode, time.time() - start, p.stdout[-1500:] + p.stderr[-1500:]
-    missing = [e for e in EXPECT.get(job[1], []) if not re.search(e, p.stdout)]
+    missing = [e for e in EXPECT.get(job[1], []) if not re.search(e, p.stdout, re.M)]
     return job, len(missing), time.time() - start, p.stdout.rstrip() + "".join(f"\nMISSING: {e}" for e in missing)
 
 def main():

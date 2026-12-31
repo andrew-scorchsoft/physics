@@ -6625,8 +6625,8 @@ exploration = "explorations/five-track-audit/g49-all-k/PROOF.md"
 status = "proved"
 checked = "again"
 claim = "For every k, the Euler form of Nakajima’s metric on the centred Hilbert scheme of k points in the plane integrates to the sum of 1/d over the divisors d of k. The total Euler number is the number of partitions of k, so the rest sits at infinity."
-why = "A metric that is exactly a product when clusters separate has an Euler form of compact support. On a generalised Kummer manifold it appears k⁴ times. A transgression estimate compares it with Nakajima’s metric. A referee’s own code gave 1.50006, 1.334 ± 0.003 and 1.773 ± 0.053 for k = 2, 3 and 4."
-weak = "The number is due to Dorey, Hollowood and Khoze. The comparison uses Carron’s published estimate. A December 2026 Zenodo paper by Wuebben, with a similar cluster argument, could not be downloaded, so it may overlap."
+why = "A metric that is exactly a product when clusters separate has an Euler form of compact support. On a generalised Kummer manifold it appears k⁴ times. A transgression estimate compares it with Nakajima’s metric. Four AI referees read it, the last one cold. A referee’s own code gave 1.50006, 1.334 ± 0.003 and 1.773 ± 0.053 for k = 2, 3 and 4."
+weak = "The number is due to Dorey, Hollowood and Khoze. The comparison uses Carron’s published estimate with a general separation constant. A December 2026 Zenodo paper by Wuebben, with a similar cluster argument, could not be downloaded, so it may overlap."
 
 [[result]]
 id = "R749"
@@ -6634,7 +6634,7 @@ exploration = "explorations/five-track-audit/g49-all-k/PROOF.md"
 status = "proved"
 checked = "read"
 claim = "If the k D-instanton matrix integral on one D3-brane has the supersymmetric couplings, it converges absolutely for every k and every Fayet–Iliopoulos value, does not depend on that value, and equals SWY (4.23) with the partition count replaced by the sum of 1/d over the divisors of k."
-why = "A cluster-tree bound controls every escape direction and the boundary flux of an exact Ward identity. At a fixed nonzero Fayet–Iliopoulos value the integral reduces to the Euler form of R748. For k = 2 a blind exact calculation agrees. For k = 3 and 4 the local density matches the curvature to 9 digits or better."
+why = "A cluster-tree bound controls every escape direction and the boundary flux of an exact Ward identity. At a fixed nonzero Fayet–Iliopoulos value the integral reduces to the Euler form of R748. Two referees read the convergence steps and two the localisation. A fourth reader then checked the whole rewritten text. For k = 2 a blind exact calculation agrees. For k = 3 and 4 the local density matches the curvature to 9 digits or better."
 weak = "It is a statement about the supersymmetric action, not about (4.11) as printed. Nobody has run the full matrix integral at k = 3. An extra squared trace of the moment map would keep the supersymmetry and change the number."
 
 [[result]]

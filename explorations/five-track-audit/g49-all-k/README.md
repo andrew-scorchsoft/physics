@@ -60,7 +60,7 @@ Nothing here can be seen in an experiment. It tests whether the theory agrees wi
 | Two-instanton value and all powers of 2, π, α′ and k | A blind derivation |
 | Factor of i | Two derivations, the second blind |
 | First version of the all-k proof | Three referees: [whole](reviews/proof-full.md), [convergence](reviews/proof-convergence.md), [localisation](reviews/proof-localisation.md) |
-| Current text of the proof | A fresh referee is reading it now. Treat the rewritten parts as unchecked |
+| Current text of the proof | A [fourth referee](reviews/proof-final-read.md) who hadn't seen the earlier reports. They found no fatal error and asked for eleven corrections, all made. They then checked the edits and supplied one last sentence, which only the lead agent has read since |
 
 All of them are AI agents of the same kind, so they may share blind spots.
 
