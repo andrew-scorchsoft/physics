@@ -8164,3 +8164,75 @@ checked = "again"
 claim = "A compact logarithmic average of the D365 double-top response gives an exact three-coupling difference of the D363 signed moment. Given the leading limit, a finite scaled average is equivalent to a finite local half coefficient, subject to integrated source matching."
 why = "Factor the covariant Hessian into two first-order derivatives, integrate twice and invert both shift factors. An independent telescoping check includes the logs, signs and displaced auxiliary cell."
 weak = "The actual completed two-top source and its common hard matching are missing. An individual stub-dependent term does not fix the result."
+
+[[result]]
+id = "R976"
+exploration = "explorations/five-track-audit/g49-subleading/d368/RADIAL.md"
+status = "conditional"
+checked = "again"
+claim = "The light-subtracted D345 geometric eight-spin trace has exact zero flat displacement moment; leading quartic dressing suppresses its relative correction to q⁵ or q⁶."
+why = "Convergent modular and beta proofs, exact moments and independent audit."
+weak = "Zero-flux primitive only; physical BV, measure and flux matching open."
+
+[[result]]
+id = "R977"
+exploration = "explorations/five-track-audit/g49-subleading/d368/SOURCE-SURVEY.md"
+status = "conditional"
+checked = "again"
+claim = "The noncompact six-twist kernel yields a nonzero aligned-spin component in a balanced raised horizontal disk section."
+why = "Published periods, independent quadratures, SWY quartic and shrinking-cycle audit."
+weak = "Not the completed finite sextic vertex; vertical and sewing terms missing."
+
+[[result]]
+id = "R978"
+exploration = "explorations/five-track-audit/g49-subleading/d368/WORLD-SHEET.md"
+status = "conditional"
+checked = "again"
+claim = "The coincident contour-mapped joined-photon helicity rows have the same finite bottom singlet −log κ; regulator mixed derivative is 7ζ(3)."
+why = "SWY currents, exact integral, two independent section and collar audits."
+weak = "Off-shell marked-chain transport and physical hard mismatch open."
+
+[[result]]
+id = "R979"
+exploration = "explorations/five-track-audit/g49-subleading/d368/WARD-ASYMPTOTIC.md"
+status = "proved"
+checked = "again"
+claim = "A biharmonic seed kernel gives an all-multiplicity local completion of the leading scalar displacement-soft ladder in the specified same-chirality class."
+why = "Exact trace decomposition, triangular inversion and independent exterior checks."
+weak = "Not full nonlinear supersymmetry or a matched physical S matrix."
+
+[[result]]
+id = "R980"
+exploration = "explorations/five-track-audit/g49-subleading/d368/POWER-COUNT.md"
+status = "proved"
+checked = "again"
+claim = "A bounded separated all-genus-flat deformation of the SWY leading radial density preserves two protected moments but changes the hard half-order."
+why = "Exact Borel branch, integration by parts, parity, independent positive shift."
+weak = "Mathematical countermodel only; uniform physical summability may exclude it."
+
+[[result]]
+id = "R981"
+exploration = "explorations/five-track-audit/g49-subleading/d368/HOSTILE.md"
+status = "conditional"
+checked = "again"
+claim = "An analytic moving infrared continuum hides arbitrary half shifts from fixed positive energies despite protected mass and finite threshold checks."
+why = "Laguerre orthogonality, positive transform and independent positivity audit."
+weak = "Abstract signed measure; full string S matrix not established."
+
+[[result]]
+id = "R982"
+exploration = "explorations/five-track-audit/g49-subleading/d368/D367-CROSSCHECK.md"
+status = "proved"
+checked = "again"
+claim = "An exact-Q neutral toy with delta support and polynomial vertices has a square-root quartic response from an unpaired scalar integral."
+why = "Exact localization and gamma coefficient; independent audit and conditional cohomology rescue."
+weak = "Toy differs from SWY; full charges, phase symmetry and contour unproved."
+
+[[result]]
+id = "R983"
+exploration = "explorations/five-track-audit/g49-subleading/d368/LORENTZ-TEST.md"
+status = "conditional"
+checked = "software"
+claim = "The restricted leading displacement ladder has a nonzero subleading scalar-soft coefficient versus an isolated geometric contact."
+why = "Exact mixed-bulk fixture and intrinsic pullback test."
+weak = "No fresh review; full bulk Ward identity and exchanges uncomputed."

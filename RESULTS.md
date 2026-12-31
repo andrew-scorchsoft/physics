@@ -938,6 +938,14 @@ None of this says whether a result matters, or whether specialists already know 
 | [R958](#r958) | Approximating one on a fixed positive interval by a Stieltjes transform of a signed zero-mass measure to uniform error E requires and permits variation… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d363/ESCAPE.md) |
 | [R959](#r959) | Crossing, identical-scalar elastic disks, the canonical tree and full leading logarithm still admit a finite-exponential-type analytic control with an… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d363/AUDIT-EXAMPLE.md) |
 | [R960](#r960) | A compact logarithmic average of the D365 double-top response gives an exact three-coupling difference of the D363 signed moment. Given the leading… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d363/INTERVAL.md) |
+| [R976](#r976) | The light-subtracted D345 geometric eight-spin trace has exact zero flat displacement moment; leading quartic dressing suppresses its relative… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d368/RADIAL.md) |
+| [R977](#r977) | The noncompact six-twist kernel yields a nonzero aligned-spin component in a balanced raised horizontal disk section. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d368/SOURCE-SURVEY.md) |
+| [R978](#r978) | The coincident contour-mapped joined-photon helicity rows have the same finite bottom singlet −log κ; regulator mixed derivative is 7ζ(3). | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d368/WORLD-SHEET.md) |
+| [R979](#r979) | A biharmonic seed kernel gives an all-multiplicity local completion of the leading scalar displacement-soft ladder in the specified same-chirality class. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d368/WARD-ASYMPTOTIC.md) |
+| [R980](#r980) | A bounded separated all-genus-flat deformation of the SWY leading radial density preserves two protected moments but changes the hard half-order. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d368/POWER-COUNT.md) |
+| [R981](#r981) | An analytic moving infrared continuum hides arbitrary half shifts from fixed positive energies despite protected mass and finite threshold checks. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d368/HOSTILE.md) |
+| [R982](#r982) | An exact-Q neutral toy with delta support and polynomial vertices has a square-root quartic response from an unpaired scalar integral. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d368/D367-CROSSCHECK.md) |
+| [R983](#r983) | The restricted leading displacement ladder has a nonzero subleading scalar-soft coefficient versus an isolated geometric contact. | 🔗 Conditional | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-subleading/d368/LORENTZ-TEST.md) |
 
 ## Details
 
@@ -8630,7 +8638,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Disk/annulus grading, charge and SU4 symmetry and radial estimates. Conditional exact Goldstino pull prunes several source classes; a toy mixed four-Ramond contraction survives. Explicit finite scalar matching formula and independent IR/measure analysis isolate remaining terms.
 - **How it was checked:** ✍️ Worked out again (see check legend above)
 - **Weak point:** Formal grading and toy coefficients do not establish a physical correction. Need all matched vertices, auxiliary/ghost terms, nonlinear source Ward identities, subtraction and tail control. The first physical coefficient is unresolved.
-- **Used in:** [D309](DIRECTIONS.md#d309)
+- **Used in:** [D309](DIRECTIONS.md#d309), [D368](DIRECTIONS.md#d368)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/POWER-COUNT.md)
 
 <a id="r758"></a>
@@ -8838,7 +8846,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Exact moment subtraction and eight-dilatino component projection with graded disk enumeration. Independent checks use exterior minors and ordered soft scaling.
 - **How it was checked:** ✍️ Worked out again (see check legend above)
 - **Weak point:** Physical transfer needs the same regulated chiral soft limit, collective density, local pole subtraction and uniform expansion. No unconditional value for the instanton amplitude.
-- **Used in:** [D314](DIRECTIONS.md#d314)
+- **Used in:** [D314](DIRECTIONS.md#d314), [D368](DIRECTIONS.md#d368)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d313/TRANSFER.md)
 
 <a id="r777"></a>
@@ -9641,6 +9649,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Explicit threshold scaling, gamma and positive Laplace integral, independent numerical methods in one author check; algebraic protected-zero control.
 - **How it was checked:** ⚪ No separate check (see check legend above)
 - **Weak point:** Mathematical nonuniform profile, not a string vertex or evidence of a physical anomaly.
+- **Used in:** [D368](DIRECTIONS.md#d368)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d352/HOSTILE.md)
 
 <a id="r898"></a>
@@ -10331,7 +10340,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Independent graph and final-state multiplicity counting, compact jump identity and exact finite-angle Mellin reconstruction of the disk pole weights.
 - **How it was checked:** ✍️ Worked out again (see check legend above)
 - **Weak point:** Requires the distributional infrared expansion, physical crossing, the stated dispersion and common hard subtraction. No full energy-dependent instanton transitions computed.
-- **Used in:** [D366](DIRECTIONS.md#d366)
+- **Used in:** [D366](DIRECTIONS.md#d366), [D368](DIRECTIONS.md#d368)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d363/PHYSICAL.md)
 
 <a id="r957"></a>
@@ -10375,3 +10384,83 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** ✍️ Worked out again (see check legend above)
 - **Weak point:** The actual completed two-top source and its common hard matching are missing. An individual stub-dependent term does not fix the result.
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d363/INTERVAL.md)
+
+<a id="r976"></a>
+### R976 · 🔗 Conditional
+
+**The light-subtracted D345 geometric eight-spin trace has exact zero flat displacement moment; leading quartic dressing suppresses its relative correction to q⁵ or q⁶.**
+
+- **Why:** Convergent modular and beta proofs, exact moments and independent audit.
+- **How it was checked:** ✍️ Worked out again (see check legend above)
+- **Weak point:** Zero-flux primitive only; physical BV, measure and flux matching open.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d368/RADIAL.md)
+
+<a id="r977"></a>
+### R977 · 🔗 Conditional
+
+**The noncompact six-twist kernel yields a nonzero aligned-spin component in a balanced raised horizontal disk section.**
+
+- **Why:** Published periods, independent quadratures, SWY quartic and shrinking-cycle audit.
+- **How it was checked:** ✍️ Worked out again (see check legend above)
+- **Weak point:** Not the completed finite sextic vertex; vertical and sewing terms missing.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d368/SOURCE-SURVEY.md)
+
+<a id="r978"></a>
+### R978 · 🔗 Conditional
+
+**The coincident contour-mapped joined-photon helicity rows have the same finite bottom singlet −log κ; regulator mixed derivative is 7ζ(3).**
+
+- **Why:** SWY currents, exact integral, two independent section and collar audits.
+- **How it was checked:** ✍️ Worked out again (see check legend above)
+- **Weak point:** Off-shell marked-chain transport and physical hard mismatch open.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d368/WORLD-SHEET.md)
+
+<a id="r979"></a>
+### R979 · ✅ Proved
+
+**A biharmonic seed kernel gives an all-multiplicity local completion of the leading scalar displacement-soft ladder in the specified same-chirality class.**
+
+- **Why:** Exact trace decomposition, triangular inversion and independent exterior checks.
+- **How it was checked:** ✍️ Worked out again (see check legend above)
+- **Weak point:** Not full nonlinear supersymmetry or a matched physical S matrix.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d368/WARD-ASYMPTOTIC.md)
+
+<a id="r980"></a>
+### R980 · ✅ Proved
+
+**A bounded separated all-genus-flat deformation of the SWY leading radial density preserves two protected moments but changes the hard half-order.**
+
+- **Why:** Exact Borel branch, integration by parts, parity, independent positive shift.
+- **How it was checked:** ✍️ Worked out again (see check legend above)
+- **Weak point:** Mathematical countermodel only; uniform physical summability may exclude it.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d368/POWER-COUNT.md)
+
+<a id="r981"></a>
+### R981 · 🔗 Conditional
+
+**An analytic moving infrared continuum hides arbitrary half shifts from fixed positive energies despite protected mass and finite threshold checks.**
+
+- **Why:** Laguerre orthogonality, positive transform and independent positivity audit.
+- **How it was checked:** ✍️ Worked out again (see check legend above)
+- **Weak point:** Abstract signed measure; full string S matrix not established.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d368/HOSTILE.md)
+
+<a id="r982"></a>
+### R982 · ✅ Proved
+
+**An exact-Q neutral toy with delta support and polynomial vertices has a square-root quartic response from an unpaired scalar integral.**
+
+- **Why:** Exact localization and gamma coefficient; independent audit and conditional cohomology rescue.
+- **How it was checked:** ✍️ Worked out again (see check legend above)
+- **Weak point:** Toy differs from SWY; full charges, phase symmetry and contour unproved.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d368/D367-CROSSCHECK.md)
+
+<a id="r983"></a>
+### R983 · 🔗 Conditional
+
+**The restricted leading displacement ladder has a nonzero subleading scalar-soft coefficient versus an isolated geometric contact.**
+
+- **Why:** Exact mixed-bulk fixture and intrinsic pullback test.
+- **How it was checked:** 🤖 Software-checked (see check legend above)
+- **Weak point:** No fresh review; full bulk Ward identity and exchanges uncomputed.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d368/LORENTZ-TEST.md)
