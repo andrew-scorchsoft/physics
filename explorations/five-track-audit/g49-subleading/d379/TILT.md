@@ -54,7 +54,7 @@ In the second sum let V=M_xay, U=M_xua and use
     D_uv = [va]² W_u² (2[xy] W_x V + [xb] V²)
          + 2[ba][va] W_u U (2[xy] W_v V + [vb] V²).
 
-All terms have the required weights and degree, and the sum is symmetric. For [xb]=0, W_x=[xa](cθ_x−θ_b) and M_xby=[xy](cθ_x−θ_b), giving (1). To check the remaining pole write w_x=W_x/[xa]. The two Schouten identities are
+All terms have the required weights and degree, and the sum is symmetric. For [xb]=0, W_x=[xa] (cθ_x−θ_b) and M_xby=[xy] (cθ_x−θ_b), giving (1). To check the remaining pole write w_x=W_x/[xa]. The two Schouten identities are
 
     [xa] M_xby = [xy] W_x + [xb] V,
     w_x − w_u = [ba] U / ([xa][ua]).
