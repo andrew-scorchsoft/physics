@@ -5393,7 +5393,7 @@ notes = "explorations/five-track-audit/g49-subleading/d363/FORWARD.md"
 [[direction]]
 id = "D368"
 title = "Can actual direct instanton asymptotics exclude the fractional hard remainder independently of D4?"
-status = "active"
+status = "done"
 question = "Can a uniform weak-coupling saddle/region analysis in the direct type-IIB D(-1)/D3 description fix the physical relative square-root correction or isolate a genuine surviving term?"
 why = "D363 identifies a signed inclusive measurement, but the actual physical remainder is unknown. A direct instanton analysis independent of the live D367 D4 displacement calculation could resolve the same coefficient."
 first = "Search for exact physical source vertices and degenerate-saddle asymptotic controls, test the actual charge-one radial endpoint and missing moduli domain, inspect parity and nonlinear Ward constraints, and require independent hostile checks."
@@ -5403,3 +5403,6 @@ spark = "Andrew asked for parallel Dot agents while Claude works on D4; keep the
 closest = "D295, D309, D315, D345, D347, D356, D363, D364, D365; SWY 2602.21281v1."
 searched = "31 Dec 2026 repo related search: half-order, nonuniform, degenerate saddle, threshold, Mellin. Primary literature search underway."
 notes = "explorations/five-track-audit/g49-subleading/d368/README.md"
+
+outcome = "The isolated geometric eight-spin heavy-minus-light remainder vanishes against the flat transverse measure and its retained-quartic dressing enters well beyond half-order. The six-twist balanced ordinary disk is explicitly nonzero in one horizontal section; a separate joined-photon coincident section has equal helicity finite parts. All leading scalar translation soft recursions admit a local tower; two exact nonuniform countermodels show why separated perturbation and fixed-energy tests alone cannot decide the full physical correction. The read-only D367 crosscheck finds a missing unpaired-modulus assumption in the generic localization parity inference and offers a conditional cohomology/rotation repair."
+verdict = "partial"

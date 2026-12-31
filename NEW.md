@@ -4907,3 +4907,11 @@ Every result that still stands is either above or here.
 | [R973](RESULTS.md#r973) | Restricted mathematical source identity or actual selected-cell benchmark using published ingredients; priority not established and no physical IIB half-order result claimed. |
 | [R974](RESULTS.md#r974) | Restricted mathematical source identity or actual selected-cell benchmark using published ingredients; priority not established and no physical IIB half-order result claimed. |
 | [R975](RESULTS.md#r975) | Restricted mathematical source identity or actual selected-cell benchmark using published ingredients; priority not established and no physical IIB half-order result claimed. |
+| [R976](RESULTS.md#r976) | D368 restricted matching calculation or mathematical control using established ingredients; no settled novelty or complete physical amplitude. |
+| [R977](RESULTS.md#r977) | D368 restricted matching calculation or mathematical control using established ingredients; no settled novelty or complete physical amplitude. |
+| [R978](RESULTS.md#r978) | D368 restricted matching calculation or mathematical control using established ingredients; no settled novelty or complete physical amplitude. |
+| [R979](RESULTS.md#r979) | D368 restricted matching calculation or mathematical control using established ingredients; no settled novelty or complete physical amplitude. |
+| [R980](RESULTS.md#r980) | D368 restricted matching calculation or mathematical control using established ingredients; no settled novelty or complete physical amplitude. |
+| [R981](RESULTS.md#r981) | D368 restricted matching calculation or mathematical control using established ingredients; no settled novelty or complete physical amplitude. |
+| [R982](RESULTS.md#r982) | Mathematical neutral Q-doublet diagnostic and conditional rescue, no physical priority or completed source. |
+| [R983](RESULTS.md#r983) | Restricted local contact diagnostic, full nonlinear matching and independent review absent. |
