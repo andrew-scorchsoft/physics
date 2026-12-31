@@ -5260,7 +5260,7 @@ verdict = "partial"
 [[direction]]
 id = "D359"
 title = "Can the complete mixed massive M5 tensor one-loop response close the two-loop four-photon matching?"
-status = "idea"
+status = "active"
 question = "At finite torus volume, does the full four-tensor one-loop amplitude with two zero-mode photons and two massive KK tensor legs have a nonzero delta8Q M(q)^4 term in the ordinary soft limit, including rational, tadpole and inverse-propagator contacts? Can the corresponding two-loop Fourier asymptotic and UV completion decide the physical half-order?"
 why = "The formally exact one-loop bubble independently matches the known leading D3 amplitude, but massless external data cannot test the additional compact response. Controlling it would test higher-loop contamination of the proposed modular answer."
 first = "Compute the massive single-forward six-point tensor state sum from 1710.02170v3 (101), including six- and eight-point contact companions, using independent massive external states and a common finite subtraction. Evaluate charge-one boundary contributions and test the shrinking-torus limit or supply a UV-complete construction."
