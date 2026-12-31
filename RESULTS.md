@@ -29,7 +29,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0401-0600](RESULTS-0401-0600.md) (198 records)
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
-- [R1001-1200](RESULTS-1001-1200.md) (56 records)
+- [R1001-1200](RESULTS-1001-1200.md) (68 records)
 
 ## Index
 
@@ -1030,6 +1030,18 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1054"></a> [R1054](RESULTS-1001-1200.md#r1054) | On the relaxed parallel-null polynomial six-leg slice, all preserved Ward representatives in the relevant bidegree have polynomial D-term preimages;… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d377/SOFT.md) |
 | <a id="r1055"></a> [R1055](RESULTS-1001-1200.md#r1055) | A lower-five-point polynomial D-term classification on the corresponding relaxed slice reduces the three six-point soft witness sources to one lower… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d377/SOFT.md) |
 | <a id="r1056"></a> [R1056](RESULTS-1001-1200.md#r1056) | An explicit local preserved-supersymmetry p8 two-open/two-bulk Spin(8)-invariant D-term has nonzero parallel-slice photon and bulk-state component and… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d377/SOFT.md) |
+| <a id="r1057"></a> [R1057](RESULTS-1001-1200.md#r1057) | On the parallel-null G⁴H⁺H⁻ projection all active-degree-twelve polynomial Ward solutions are polynomial D-term images. The brane-symmetric dimensions… | ✅ Proved | 👥 Found twice | [notes](explorations/five-track-audit/g49-subleading/d375/FLAG.md) |
+| <a id="r1058"></a> [R1058](RESULTS-1001-1200.md#r1058) | After eliminating every finite direct dotted bulk action [15]L, the local mixed soft map remains injective at both orders. The order-eight ratio of the double-bulk-soft row to the projected Goldstino row is −31/3330. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d375/SOURCE-TEST.md) |
+| <a id="r1059"></a> [R1059](RESULTS-1001-1200.md#r1059) | In a common regular covariant restriction the charge-one relative square-root term equals −J/(852480π) for one normalised enhanced soft projection. The… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d375/SOURCE-TEST.md) |
+| <a id="r1060"></a> [R1060](RESULTS-1001-1200.md#r1060) | The two mixed orderings give equal converted singlet slopes −2π²α′b² at common θ degrees zero, four and eight on the specified local tree sections. | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d375/DISK.md) |
+| <a id="r1061"></a> [R1061](RESULTS-1001-1200.md#r1061) | The real H1 insertion has the same signed mean |T|σ₂/σ₁ at every tilt for almost every T. Its absolute separation tail is O(R⁻⁶), sharp already at k=2. | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d375/WEIGHT.md) |
+| <a id="r1062"></a> [R1062](RESULTS-1001-1200.md#r1062) | The mixed two-photon two-graviton s slope at fixed transverse momenta is H_k=α′σ₂/(√(ky)σ₁). The predicted four-open ratio is 8H_k. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d375/TRANSFER.md) |
+| <a id="r1063"></a> [R1063](RESULTS-1001-1200.md#r1063) | At arbitrary separation the signed free mixed Ramond ground sewing pair is BRST closed, including the −E/4 ghost companion in the BPZ frame. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d375/RAMOND.md) |
+| <a id="r1064"></a> [R1064](RESULTS-1001-1200.md#r1064) | The regular charge-one exceptional interactions listed through weight six give zero calibrated second difference in a common stationary chart. | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d375/QUOTIENT.md) |
+| <a id="r1065"></a> [R1065](RESULTS-1001-1200.md#r1065) | The signed calibration kernel of a common two-scale residual is W(x)=12x²(x²−3x+1)/(1+x)^7 with absolute mass 12√5/125. | ✅ Proved | ⚪ No separate check | [notes](explorations/five-track-audit/g49-subleading/d375/MATCH.md) |
+| <a id="r1066"></a> [R1066](RESULTS-1001-1200.md#r1066) | Distinct finite raw charge harmonics of the p¹⁰ slope require at least inverse-area total variation in a common proper-time reweighting of the wrapped… | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d375/BUBBLE.md) |
+| <a id="r1067"></a> [R1067](RESULTS-1001-1200.md#r1067) | The projected local D377 lower-five amplitudes have dimensions zero at p⁷ and one at p⁹. Matching the latter by the direct bulk actions alone requires… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d375/AFTER-199.md) |
+| <a id="r1068"></a> [R1068](RESULTS-1001-1200.md#r1068) | In the charge-one leading density the complete mixed radial field change cancels row by row. Omitting just the moving-split Jacobian derivative for… | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d375/AFTER-199.md) |
 
 ## Details
 

@@ -240,6 +240,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N319](#n319) | A proof of the D-instanton divisor sum for every k, and the factor of i it needs | 🔗 Conditional | 🔍 Light search | Maybe a paper |
 | [N322](#n322) | The leading one-instanton D⁶F⁴ coefficient on a D3-brane | 🔗 Conditional | 🔍 Light search | Maybe a paper |
 | [N323](#n323) | A weighted Euler integral and a charge-by-charge D⁶F⁴ test | 🔗 Conditional | 🔍 Light search | Worth a paper |
+| [N324](#n324) | How many mixed D3 contact amplitudes survive a Goldstino soft test? | ✅ Proved | 🔎 Full search | Worth a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -377,6 +378,7 @@ The strongest case comes first. None of these is ready yet.
 | **One finite reference for two timing tests** | [N260](#n260) | An exact finite optimum and sharp crossover separate phase control from disturbance of neighbouring clocks. | Check the spectral priority with a specialist, identify a concrete restricted analyser and give finite onset examples. Keep universal gravitational claims out. |
 | **When a black hole and a uniform acceleration cost a split charge the same coherence** | [N292](#n292) | One reason covers scalar fields, light and trace-free tides at every radius, and says where the match ends. A blind calculation and a hostile referee agree with it. | Credit Teukolsky's 1973 thesis first. Say openly that Gal'tsov (1982) and Hartle (1973) could not be read. Use a turned bar and not a split mass for gravity. A fresh read of the complete manuscript. |
 | **A weighted bulk Euler integral for D-instanton photon amplitudes** | [N323](#n323) | The extra position moment supplies a charge-dependent test beyond the unmarked count, including a direct charge-two evaluation. | Full priority check and independent mathematical review. Keep any string application conditional pending the physical matching test. |
+| **Polynomial mixed Ward solutions and a source test on the parallel D3 slice** | [N324](#n324) | Separates a complete local contact classification from the actual broken current at two derivative orders. | Independent specialist check of the projected states and soft transport. Keep the conditional instanton calculation distinct. |
 
 ## Details
 
@@ -4650,6 +4652,19 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R1023](RESULTS.md#r1023), [R1024](RESULTS.md#r1024), [R1025](RESULTS.md#r1025), [R1026](RESULTS.md#r1026)
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d371/README.md](explorations/five-track-audit/g49-subleading/d371/README.md)
 
+<a id="n324"></a>
+### N324 · How many mixed D3 contact amplitudes survive a Goldstino soft test?
+
+✅ Proved · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Amplitude researchers can replace a search over mixed local representatives by one soft projection at degree eight and three at degree ten. These probes remove the direct bulk variation.
+- **Closest earlier work:** D376 tests 23 seeds. D377 independently closes the parallel p¹⁰ polynomial spanning question and studies the lower-five source. Elvang–Freedman–Kiermaier 0911.3169 give generic Ward structures, El Maazouz et al. 2406.17331 the spinor flag, Huang et al. 2610.02124 the quotient.
+- **What we add:** We found no earlier example of the paired fixed-degree brane-symmetric counts and the two-chart direct-source elimination in the papers searched. The physical inhomogeneous matching remains open.
+- **What we searched:** 31 December 2026. Multiple arXiv and literature searches on superamplitudes, flag varieties, NMHV, harmonic and tableau bases, brane soft charges and bulk projections. Over twenty candidates screened and closest primary comparisons recorded in D375 SOURCES and FLAG.
+- **Paper:** The on-shell classification stands apart from the conditional application. Review extending the supersymmetry argument beyond the projection before making any physical claim.
+- **The full record:** [R1057](RESULTS.md#r1057), [R1058](RESULTS.md#r1058)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d375/FLAG.md](explorations/five-track-audit/g49-subleading/d375/FLAG.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -4711,6 +4726,16 @@ Every result that still stands is either above or here.
 | [R1054](RESULTS.md#r1054) | D377 mathematical/source-matching controls and known primary ingredients; physical calculation and priority not settled. |
 | [R1055](RESULTS.md#r1055) | D377 mathematical/source-matching controls and known primary ingredients; physical calculation and priority not settled. |
 | [R1056](RESULTS.md#r1056) | D377 mathematical/source-matching controls and known primary ingredients; physical calculation and priority not settled. |
+| [R1059](RESULTS.md#r1059) | Supporting calculation or conditional application in D375. We have not settled physical matching or established separate priority. |
+| [R1060](RESULTS.md#r1060) | Supporting calculation or conditional application in D375. We have not settled physical matching or established separate priority. |
+| [R1061](RESULTS.md#r1061) | Supporting calculation or conditional application in D375. We have not settled physical matching or established separate priority. |
+| [R1062](RESULTS.md#r1062) | Supporting calculation or conditional application in D375. We have not settled physical matching or established separate priority. |
+| [R1063](RESULTS.md#r1063) | Supporting calculation or conditional application in D375. We have not settled physical matching or established separate priority. |
+| [R1064](RESULTS.md#r1064) | Supporting calculation or conditional application in D375. We have not settled physical matching or established separate priority. |
+| [R1065](RESULTS.md#r1065) | Supporting calculation or conditional application in D375. We have not settled physical matching or established separate priority. |
+| [R1066](RESULTS.md#r1066) | Supporting calculation or conditional application in D375. We have not settled physical matching or established separate priority. |
+| [R1067](RESULTS.md#r1067) | Lower-source diagnostic for D377 and the separate D378 investigation. Physical completion and priority remain open. |
+| [R1068](RESULTS.md#r1068) | Concrete check of a redundant field change in the D375 integral, extending the D374 and D377 cutoff tests. |
 | [R11](RESULTS.md#r11) | The maths has a very close precedent (Makarov and Poltoratski), Mohsenvand gets the same integral another way, and our review couldn't show the formula was unpublished. |
 | [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
