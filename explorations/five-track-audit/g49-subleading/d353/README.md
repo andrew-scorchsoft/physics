@@ -19,7 +19,7 @@ Andrew set the problem and the three tests. The derivations and checks are AI wo
 | \(P_1,P_2,P_3\) separately | \(P_1=0\) in the coordinates of the exact annulus. Then \(P_2=P_3\), and that common value is only the normalisation of \(\lambda\). | Exact annulus, plus the assumption above |
 | \(v_2-2v_1+v_0\), fixed separation | Starts at relative order \(t^{3+2n}\), so lower cuts and cancelled poles can't reach order \(t\). | Conditional on the genus expansion at fixed \(h\) |
 | \(v_2-2v_1+v_0\), threshold | Zero for the actual insertions in the regular class | Conditional |
-| \(v_2-2v_1+v_0\), from cuts, protected zeros and linear supersymmetry alone | Does **not** follow. Three exact countermodels give any value. | FALSE as an inference |
+| \(v_2-2v_1+v_0\), from cuts, protected zeros and linear supersymmetry alone | Does **not** follow. Four exact countermodels give any value. | FALSE as an inference |
 | \(I_q\) | Equal to \(S_0\), one zero-flux slope defined below, if \(I_J=0\) and \(\chi,J\) are the physical position and flux | Not computed |
 
 ## Conditional theorem
@@ -55,11 +55,11 @@ It is (A). A dotted closed parameter has to exist on the *same* section and subt
 
 of the finite constants of four mixed disks, \(\bar w\gamma\gamma w\), \(\bar w\gamma\lambda\mu\), \(\bar\mu\lambda\gamma w\) and \(\bar\mu\lambda\lambda\mu\), in the hard section, with one picture average, the full displaced pole removed and the vertical pieces included. It equals \(-I_J\). It needs no annulus, no Ramond channel in the crossed direction and no supersymmetry argument. A non-zero value would refute (A) for that section.
 
-The matching test for (B) is the response of the vacuum to one and then two bottom scalars and of a photon pair to one, at minimum momentum degree. [HARD §1](HARD.md) shows those three increments are all that is left of the 21 ordered steps.
+The matching test for (B) is the finite part of the marked eight-dilatino amplitude with zero, two and four photons, against the reduced integral in one subtraction. The mismatch is exactly *hard rows minus reduced integral* ([HARD §1](HARD.md)). The 21 ordered steps locate it but can't show that it is absent.
 
 ## Proven algebra, physical assumptions, AI checks
 
-* **Proven, with a written proof here:** \(I_J=0\) from the full Ward system; the reduction of the hard comparison to three increments, given the undotted identity; the splitting lemma; the countermodels; linear \(S_n\) when \(I_J=0\).
+* **Proven, with a written proof here:** \(I_J=0\) from the full Ward system; the splitting lemma; the countermodels; linear \(S_n\) when \(I_J=0\).
 * **Exact calculation:** the shift table, the block-coefficient form of \(I_J\), the annulus poles and \(J^2,J^4\) terms.
 * **Physical assumptions:** (A), (B), (C) above.
 * **AI only:** all of it. [REVIEW](REVIEW.md) says what the separate agents were told, what they found and what was changed.
@@ -68,7 +68,7 @@ The matching test for (B) is the response of the vacuum to one and then two bott
 
 1. The double difference of the four disk constants above, including the vertical pieces.
 2. The absolute zero-flux slope \(S_0\), with \(\chi\) and \(J\) calibrated by external probes.
-3. Whether the canonically marked bottom scalar couples to the reduced integrals by one regular factor through the crossover \(h\sim\sqrt{g_B}\).
+3. Whether the hard rows and the reduced integral have the same finite part, with one regular source factor and no \(h\log h\) term through the crossover \(h\sim\sqrt{g_B}\).
 
 ## Reproduction
 
