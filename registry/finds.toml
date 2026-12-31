@@ -5002,3 +5002,18 @@ searched = "30 December 2026. See explorations/finite-combs/MATERIAL-PRIOR.md on
 paper = "maybe"
 paper_note = "Keep as a technical extension of G51 pending a measured structure factor and a joint noise estimate."
 notes = "explorations/finite-combs/MATERIAL.md"
+
+[[find]]
+id = "N319"
+title = "A proof of the D-instanton divisor sum for every k, and the factor of i it needs"
+use = "Anyone using the 2026 D3-brane instanton result can check one four-fermion disk and one power of k. Geometers get the bulk Euler integral of the centred Hilbert scheme for every k."
+size = "useful"
+results = ["R748", "R749", "R750", "R751"]
+closest = "Dorey, Hollowood and Khoze (hep-th/0011247 (1.12), hep-th/0105090 (4.8)) state the number for all k by indirect arguments. Carron (0811.3870) proves that Nakajima’s metric is quasi-asymptotically locally Euclidean. Wuebben (Zenodo 25582954, 23 December 2026) uses a two-scale cluster argument on the same spaces. We have read only its abstract."
+ours = "We found no earlier proof of the bulk integral for all k, and no earlier derivation of the phases from factorisation. We do not claim the number. The Wuebben paper must be read before the proof is called new."
+search = "light"
+searched = "30 December 2026: INSPIRE citations and full text, arXiv, OpenAlex, Zenodo and the web for the integral. The factorisation argument had a short web search on 31 December, and a word search of hep-th/0211250, 0807.1666 and 1111.6709. See explorations/five-track-audit/g49-all-k/reviews/prior-work.md."
+paper = "maybe"
+paper_note = "It could become version 5 of Gravity 49 or a short paper of its own. First read Wuebben, search fully for the factorisation argument and get a fresh read."
+notes = "explorations/five-track-audit/g49-all-k/README.md"
+tell = "The authors of 2602.21281 can check the factor of i in (4.11) and the power of k in (4.14) directly. Hold any email until the unread paper has been read."

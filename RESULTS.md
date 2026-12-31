@@ -766,6 +766,10 @@ None of this says whether a result matters, or whether specialists already know 
 | [R745](#r745) | For two sets of individually neutral density changes whose supporting balls stay disjoint after enlargement by λ > 1, the supremum of absolute normalised Newtonian cross energy is 3/(1+2λ³). Enlargement by 1.174780 suffices to exclude entanglement in the two-position minimal DP model. | ✅ Proved | ✍️ Worked out again | [G51](PAPERS.md#g51) |
 | [R746](#r746) | A real half-height cone or a polynomially controlled positive series at imaginary angle gives a sharp reciprocal integral test for the width of soft forward scattering. Every admissible upper budget allows nonzero diagonal data real analytic along positive energies and entire in angle. | ✅ Proved | 👀 Read only | [notes](explorations/defect-charge/ANGLE.md) |
 | [R747](#r747) | For the P78 combs on a registered gold-scale FCC lattice with common Gaussian filtering, a matched switch persists between 80 and 82 degrees under the two averaging rules and widths specified. The cross entry changes from the continuum value by less than 0.00084. | 🔗 Conditional | 👀 Read only | [notes](explorations/finite-combs/MATERIAL.md) |
+| [R748](#r748) | For every k, the Euler form of Nakajima’s metric on the centred Hilbert scheme of k points in the plane integrates to the sum of 1/d over the divisors d of k. The total Euler number is the number of partitions of k, so the rest sits at infinity. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-all-k/PROOF.md) |
+| [R749](#r749) | If the k D-instanton matrix integral on one D3-brane has the supersymmetric couplings, it converges absolutely for every k and every Fayet–Iliopoulos value, does not depend on that value, and equals SWY (4.23) with the partition count replaced by the sum of 1/d over the divisors of k. | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-all-k/PROOF.md) |
+| [R750](#r750) | Factorising four-fermion disks fixes the relative phases of the D-instanton couplings on a D3-brane. They are the supersymmetric ones, and SWY (4.11) as printed differs by a relative factor of i or −i. With SWY’s external amplitudes and the corrected power of k, the k-instanton D4F4 coefficient relative to k = 1 is then the sum of 1/d over the divisors of k. | 🔗 Conditional | 👥 Found twice | [notes](explorations/five-track-audit/g49-all-k/PHASE.md) |
+| [R751](#r751) | At zero Fayet–Iliopoulos parameter, the two-instanton integral with SWY’s (4.11) phases as printed is about 0.28 or 0.03 times the supersymmetric integral in size, depending on how spinor indices are raised. It has an imaginary part in both cases. | 🔢 Numerical |  | [notes](explorations/five-track-audit/g49-all-k/REVIEW.md) |
 
 ## Details
 
@@ -8354,3 +8358,44 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Conditional on the P78 numerical tolerance, exact cell cuts, the chosen filter and the noise model. A measured bulk density does not specify the relevant kernel, correlations or noise of a real device.
 - **Used in:** [D303](DIRECTIONS.md#d303)
 - **Source:** [notes](explorations/finite-combs/MATERIAL.md)
+
+<a id="r748"></a>
+### R748 · ✅ Proved
+
+**For every k, the Euler form of Nakajima’s metric on the centred Hilbert scheme of k points in the plane integrates to the sum of 1/d over the divisors d of k. The total Euler number is the number of partitions of k, so the rest sits at infinity.**
+
+- **Why:** A metric that is exactly a product when clusters separate has an Euler form of compact support. On a generalised Kummer manifold it appears k⁴ times. A transgression estimate compares it with Nakajima’s metric. Four AI referees read it, the last one cold. A referee’s own code gave 1.50006, 1.334 ± 0.003 and 1.773 ± 0.053 for k = 2, 3 and 4.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The number is due to Dorey, Hollowood and Khoze. The comparison uses Carron’s published estimate with a general separation constant. A December 2026 Zenodo paper by Wuebben, with a similar cluster argument, could not be downloaded, so it may overlap.
+- **Source:** [notes](explorations/five-track-audit/g49-all-k/PROOF.md)
+
+<a id="r749"></a>
+### R749 · ✅ Proved
+
+**If the k D-instanton matrix integral on one D3-brane has the supersymmetric couplings, it converges absolutely for every k and every Fayet–Iliopoulos value, does not depend on that value, and equals SWY (4.23) with the partition count replaced by the sum of 1/d over the divisors of k.**
+
+- **Why:** A cluster-tree bound controls every escape direction and the boundary flux of an exact Ward identity. At a fixed nonzero Fayet–Iliopoulos value the integral reduces to the Euler form of R748. Two referees read the convergence steps and two the localisation. A fourth reader then checked the whole rewritten text. For k = 2 a blind exact calculation agrees. For k = 3 and 4 the local density matches the curvature to 9 digits or better.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** It is a statement about the supersymmetric action, not about (4.11) as printed. Nobody has run the full matrix integral at k = 3. An extra squared trace of the moment map would keep the supersymmetry and change the number.
+- **Used in:** [D305](DIRECTIONS.md#d305)
+- **Source:** [notes](explorations/five-track-audit/g49-all-k/PROOF.md)
+
+<a id="r750"></a>
+### R750 · 🔗 Conditional
+
+**Factorising four-fermion disks fixes the relative phases of the D-instanton couplings on a D3-brane. They are the supersymmetric ones, and SWY (4.11) as printed differs by a relative factor of i or −i. With SWY’s external amplitudes and the corrected power of k, the k-instanton D4F4 coefficient relative to k = 1 is then the sum of 1/d over the divisors of k.**
+
+- **Why:** One spinor component gives an integrand with two poles of equal residue, one for each exchanged field, so vertex phases and cocycles cancel. A second agent derived it without seeing the first answer. The corrected action passes all 72 component tests and the printed one fails.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Uses standard spin-field exponents and the GSO projection, which already contain supersymmetry. It assumes SWY’s quadratic terms and external disks, and a contour phase that does not depend on k. No specialist has checked it.
+- **Used in:** [D305](DIRECTIONS.md#d305)
+- **Source:** [notes](explorations/five-track-audit/g49-all-k/PHASE.md)
+
+<a id="r751"></a>
+### R751 · 🔢 Numerical
+
+**At zero Fayet–Iliopoulos parameter, the two-instanton integral with SWY’s (4.11) phases as printed is about 0.28 or 0.03 times the supersymmetric integral in size, depending on how spinor indices are raised. It has an imaginary part in both cases.**
+
+- **Why:** Two samplers, one annealed and one Hamiltonian with 72 chains, reweight the same bosonic paths to each phase. They agree on the two phase choices that both of them ran.
+- **Weak point:** The reading that gives 0.28 was run with one sampler only. Both share the repository’s matrix conventions. We cannot tell which convention the authors’ own code uses.
+- **Source:** [notes](explorations/five-track-audit/g49-all-k/REVIEW.md)

@@ -6,6 +6,8 @@
 
 String theory says that forces between light on a D3-brane get tiny corrections from D-instantons, events at a single point in space and time. In 2000 Green and Gutperle used S-duality, a symmetry between strong and weak coupling, to guess the size of the correction from k instantons together: the sum of 1/d over the divisors d of k. In February 2026 Scheinpflug, Wang and Yin calculated it directly ([2602.21281](https://arxiv.org/abs/2602.21281)). Their answer matches for one instanton. For more, they report p(k)/k, where p(k) counts the partitions of k, and conclude that the formula is ruled out.
 
+> **Follow-up, 31 December 2026.** A [later note](../../../explorations/five-track-audit/g49-all-k/README.md) gives a written proof of the integral for every k and an argument for the couplings string theory needs. The paper below hasn’t been changed.
+
 We find two points worth checking before excluding the proposal. The power of k can be checked independently of what the regulator does.
 
 ## What we show
