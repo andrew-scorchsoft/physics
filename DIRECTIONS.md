@@ -292,7 +292,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D349 · Can the actual marked compact BV jet and joined hard source be evaluated in one physical projection?](#d349) | Done | At charge one, can the compact source-dependent neutral determinant, mixed two-photon disk, quantum canonical source-antifield transport and complementary hard finite cells be combined to compute the one weighted half-order number? |
 | Not yet | [D35 · Can scalar stability alone force finitely many areas?](#d35) | Done | In a fixed analytic theory with the boundary conditions of G14, does nonnegativity of the homogeneous scalar form suffice for finite area sets at fixed mass, charge and chemical potential without the pointwise radial inequality? |
 | Not yet | [D350 · What is the calibrated dotted annulus divergence with one displacement and one lifted fermion?](#d350) | Done | Does the χλ row of the zero-flux quantum Ward identity, with two mixed sew ends, agree with the sixteen-probe neutral slope in the very same physical hard prescription? |
-| Not yet | [D351 · Can the full marked annulus endpoint and quantum parameter be matched in admissible physical sections?](#d351) | Idea | Does the leading chiral marked ground cancellation survive actual coupled plumbing corners, full mixed BPZ tower, quantum supersymmetry parameter and companion source/closed partitions, with physical hard marks? |
+| Not yet | [D351 · Can the full marked annulus endpoint and quantum parameter be matched in admissible physical sections?](#d351) | Done | Does the leading chiral marked ground cancellation survive actual coupled plumbing corners, full mixed BPZ tower, quantum supersymmetry parameter and companion source/closed partitions, with physical hard marks? |
+| Not yet | [D352 · Does the finite DD Ramond seam cancel after the physical external derivative?](#d352) | Idea | For the chi-lambda annulus test does the finite hard logarithmic density agree with the completed one after restoring the same external probes, period and retained exchanges? |
 | Not yet | [D36 · Test the charged sequence at nonzero momentum](#d36) | Done | Can a fixed analytic theory still have infinitely many areas at the same three inputs if the states are required to have no growing modes at any spatial momentum? |
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Done | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
@@ -4418,17 +4419,33 @@ Does the χλ row of the zero-flux quantum Ward identity, with two mixed sew end
 <a id="d351"></a>
 ### D351 · Can the full marked annulus endpoint and quantum parameter be matched in admissible physical sections?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Does the leading chiral marked ground cancellation survive actual coupled plumbing corners, full mixed BPZ tower, quantum supersymmetry parameter and companion source/closed partitions, with physical hard marks?
 
 - **Why it matters:** D350 gives finite chiral endpoint and off-shell conversion benchmarks with explicit cutoff dependence, and rules out a free unmarked completed vacuum slope. Missing terms are more sharply identified than a general Ward or determinant claim.
 - **First step:** Construct two actual admissible paired decorated sections, evaluate the full marked same-order quantum Ward including all projected BPZ states, auxiliary/vertical/corner and parameter compensator terms; match hard external antifields and the remaining exterior. Independently check the chiral phase and finite open/closed cap before combining weighted invariant rows.
 - **What would kill it:** A physical weighted coefficient or an identified physical boundary/source contribution. A ghost-free chiral subcell, completed vacuum zero or symmetric geometric contact alone is not enough.
+- **How it ended:** Physical half-order undetermined. Mixed NS dual placements cancel at fixed scales, but a finite picture move invisible to the translation test survives the marked disk trace. Two coupled local sections, an ordinary Ramond wall and separated physical cuts were evaluated. The absolute external-source comparison is open.
 - **Grows from:** [R884](RESULTS.md#r884), [R885](RESULTS.md#r885), [R886](RESULTS.md#r886), [R887](RESULTS.md#r887)
 - **What we saw:** D350 isolated precise finite chiral endpoint dependence and matched two actual mixed source contact classes.
 - **Closest published work:** MSV 1907.10632v2 (5.5), SWY 2602.21281v1 (2.14–27), Sen 1501.00988v2 §6 and 2407.06278v2 §2, Green–Gutperle hep-th/0002011v2 §3, D350 SOURCES. Searched: 31 December 2026 D350 searches of quantum BV background independence, mixed annulus self-sew, boundary state supersymmetry and local source vertices; full marked physical calculation not identified.
-- **Working notes:** [explorations/five-track-audit/g49-subleading/d350/README.md](explorations/five-track-audit/g49-subleading/d350/README.md)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d351/README.md](explorations/five-track-audit/g49-subleading/d351/README.md)
+
+<a id="d352"></a>
+### D352 · Does the finite DD Ramond seam cancel after the physical external derivative?
+
+**Not scored yet · Idea**
+
+For the chi-lambda annulus test does the finite hard logarithmic density agree with the completed one after restoring the same external probes, period and retained exchanges?
+
+- **Why it matters:** The preserved parameter emits no R ground state on the pure DD bubble, yet its vertical difference has a nonzero compact matrix element on the mixed marked disk. A physical projection could still cancel it.
+- **First step:** Match the finite-state test in D351 SEAM (1) on both sides of the DD Ramond degeneration. Transport the two moving pictures into the adjacent lambda-chi and bulk-plus-lambda cells and compute the external BV derivative before restricting sources. Use WARD (4) to check cut variation and measure the constant in (5).
+- **What would kill it:** A cut-independent determination of (5), a demonstrated nonanalytic term, or a proof that this compensated projection is insufficient. A slope in the cutoff alone cannot measure the constant.
+- **Grows from:** [R888](RESULTS.md#r888), [R889](RESULTS.md#r889), [R890](RESULTS.md#r890), [R891](RESULTS.md#r891)
+- **What we saw:** D351 WARD and SEAM distinguish a zero ground projection, exact translation bra and a nonzero finite marked matrix element in the same local bubble.
+- **Closest published work:** MSV 1907.10632v2 (5.5), Sen 1501.00988v2 §6, SWY 2602.21281v1 (A.22–31), Barman et al. 2606.06596v1 §6.8.4. Searched: 31 December 2026 D351 SEARCH including the closing literature and public code screen. No matching calculation found.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d351/README.md](explorations/five-track-audit/g49-subleading/d351/README.md)
 
 <a id="d36"></a>
 ### D36 · Test the charged sequence at nonzero momentum

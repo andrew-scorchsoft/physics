@@ -5383,3 +5383,23 @@ why = "Specific mixed tree contact benchmark and conditional geometric frame, no
 [[skip]]
 result = "R887"
 why = "Restricted local off-shell source conversion benchmark; no full physical amplitude or priority claim."
+
+[[skip]]
+result = "R888"
+why = "Local BPZ and picture convention check within the existing marked source investigation."
+
+[[skip]]
+result = "R889"
+why = "A cut-dependent subchain benchmark with formal angular completion."
+
+[[skip]]
+result = "R890"
+why = "Useful finite-seam test for the D3 calculation, restricted to one free parameter and a particular paired surface. No global projection or priority claim."
+
+[[skip]]
+result = "R891"
+why = "Restricted change of source prescription, without a measurement of its absolute value."
+
+[[skip]]
+result = "R892"
+why = "Specialised physical cut restrictions and kernel bounds without a full physical coefficient."

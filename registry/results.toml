@@ -7453,3 +7453,48 @@ checked = "again"
 claim = "The two horizontal mixed Ramond conversion PCO choices at coincidence give opposite longitudinal finite singlet contacts after the off-shell propagator, with the same triplet. Their equal reflected average cancels the singlet; in the common regular comparison even an individual radial term is affine."
 why = "Twisted derivative endpoint signs, spin reversal, Weyl propagator cancellation and independent phase/grade/PCO check."
 weak = "Fixed horizontal external contour and prescribed average, not the full external-state BV and vertical representative."
+
+[[result]]
+id = "R888"
+exploration = "explorations/five-track-audit/g49-subleading/d351/BPZ.md"
+status = "conditional"
+checked = "again"
+claim = "The two mixed NS ground dual placements of the free dotted marked disk cancel at constant product of map slopes. With one mobile picture the difference is a wedge of the log slope derivative, a current differential and the exact derivative of v/(y-v)."
+why = "Independent BPZ and ghost determinants, both dummy orders, direct Wick contractions including the moving-picture term, symbolic checks on the full patch."
+weak = "One traced ground sector with two attached pictures. Local exactness does not settle the boundaries."
+
+[[result]]
+id = "R889"
+exploration = "explorations/five-track-audit/g49-subleading/d351/CAP.md"
+status = "conditional"
+checked = "again"
+claim = "For the two local nested NS sections the shift of a Ramond wall cancels against the picture and angular interfaces. With identical three-NS vertices the specified formal full-arc completion leaves 4 pi i log(1-b) in stripped units."
+why = "Explicit wall, inner corner and angular integrals, independent sign and vertex relabelling review and direct finite-radius comparisons."
+weak = "A finite primitive on a restricted band with a formal angular continuation. The other cells and global picture assignments are absent."
+
+[[result]]
+id = "R890"
+exploration = "explorations/five-track-audit/g49-subleading/d351/SEAM.md"
+status = "conditional"
+checked = "again"
+claim = "The pure DD Ramond bubble of the preserved free parameter has zero ground output. Its picture displacement is invisible to the zero-momentum translation bra but has a nonzero cubic-order matrix element on a compact mixed NS marked self-sew."
+why = "Two derivations of the cubic state, separated-PCO translation test, independent reconstruction of the reflected rational form up to a common sign, and numerical integration with the analytic edge primitive."
+weak = "Local comparison at finite radius. Overall amplitude normalisation, the nested cells and the quantum source derivative have not been matched. The extending-domain bound was checked by the author."
+
+[[result]]
+id = "R891"
+exploration = "explorations/five-track-audit/g49-subleading/d351/SOURCE.md"
+status = "conditional"
+checked = "again"
+claim = "On the ordinary D3 massless Ramond strip a compact asymmetric change of mixed disk picture gives a nonzero longitudinal finite change cancelled by its ghost wall. The displaced dotted two-end derivatives in the indicated charts give L times the signed residues."
+why = "Twist and superghost powers, contour, cyclic and independent sewing checks, two finite cut comparisons retaining the entire displaced unit strip."
+weak = "A difference at a specified level and a regular tree normal derivative. Neither fixes the absolute interacting source."
+
+[[result]]
+id = "R892"
+exploration = "explorations/five-track-audit/g49-subleading/d351/HARD.md"
+status = "conditional"
+checked = "again"
+claim = "In the isolated simultaneous physical massless cuts with one centre the dotted degree budget is 4m0+2m1=8. The exceptional three-cylinder four-photon coefficient vanishes at zero total spectator transfer on the generic specified rays. Scalar convolutions are bounded at fixed positive unequal stubs."
+why = "Complementary on-shell multiplet pairing, independent open factorisation test, generic pole estimates and both Schwinger and position-space threshold checks."
+weak = "Only separated maximal cuts and the stated Euclidean bounds. Cancelled propagators, lower cuts and absolute local terms are outside the result."

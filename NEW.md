@@ -4815,3 +4815,8 @@ Every result that still stands is either above or here.
 | [R885](RESULTS.md#r885) | Known mixed vacuum character plus restricted topology/calibration argument, not the marked hard result. |
 | [R886](RESULTS.md#r886) | Specific mixed tree contact benchmark and conditional geometric frame, no absolute quantum claim. |
 | [R887](RESULTS.md#r887) | Restricted local off-shell source conversion benchmark; no full physical amplitude or priority claim. |
+| [R888](RESULTS.md#r888) | Local BPZ and picture convention check within the existing marked source investigation. |
+| [R889](RESULTS.md#r889) | A cut-dependent subchain benchmark with formal angular completion. |
+| [R890](RESULTS.md#r890) | Useful finite-seam test for the D3 calculation, restricted to one free parameter and a particular paired surface. No global projection or priority claim. |
+| [R891](RESULTS.md#r891) | Restricted change of source prescription, without a measurement of its absolute value. |
+| [R892](RESULTS.md#r892) | Specialised physical cut restrictions and kernel bounds without a full physical coefficient. |
