@@ -50,7 +50,7 @@ One can probe the two possible bulk actions in [D377's row 776](../d377/SOFT.md)
 Call the soft brane s, the two hard branes i,j and the bulks a,b. The missing spectator index is 0. Put λ̃_s=0, vary d=λ_s. Both hard branes have four active variables. Define the two spectator coefficients with the monomials in the displayed order, suppressing their common active factor,
 
     a₀ a₁ a₂ a₃       g₄₀ F₄₀,    F₄₀ = ⟨ij⟩⁴[ia]²[ja]²,
-    b₀ a₁ a₂ a₃       g₃₁ F₃₁,    F₃₁ = ⟨ij⟩⁴[ia][ja]([ia][jb]+[ib][ja]).
+    b₀ a₁ a₂ a₃       g₃₁ F₃₁,    F₃₁ = ⟨ij⟩⁴[ia][ja] ([ia][jb]+[ib][ja]).
 
 Each is a possible four-dimensional polynomial tensor. The symmetric multiplicity for weight (2,2,3,1) at p⁸ is one (identity and transposition characters 2,0), as for the 40 tensor (1,1). The local direct contribution to the soft equation with these conventions is
 
