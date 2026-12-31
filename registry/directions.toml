@@ -4892,7 +4892,7 @@ notes = "explorations/five-track-audit/g49-physical-action/d307/PHYSICAL-ROUTE.m
 [[direction]]
 id = "D309"
 title = "Can the full first half-order D3 one-instanton correction be reduced to the protected metric class?"
-status = "idea"
+status = "active"
 question = "Do all physical O(√g_s) source, vacuum and measure terms cancel with matched OSFT/BV subtractions, or does a nonzero complete local eight-derivative coefficient survive?"
 why = "Tests an independent prediction of Green–Gutperle, unlike the leading all-k calculation; the specified metric class cancels but the full physical interaction may lie outside it."
 first = "Audit D295, then match the surviving one-/two-photon, vacuum sextic/four-Ramond, annulus and source/measure terms in one consistent scheme."
