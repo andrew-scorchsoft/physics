@@ -38,7 +38,7 @@ Run check_d350_neutral.py for exact tree edge-subset exclusion (with cyclic coun
 
 ## Addendum: why the 16-probe determinant is a *body* calibration, even with exact linear probes
 
-For clarity isolate a finite-dimensional quadratic odd model, which is not assumed to be the full physical action. Let ξ have 16 neutral components and μ eight mixed odd components. Write the linear probe matrix as T ξ+U μ, with T invertible at the bosonic point, and the quadratic form as (ξ,μ)^T [[A,B],[-B^T,C]](ξ,μ)/2 (antisymmetric A,C, chosen positive exponent convention). Exterior product of the 16 probes gives det T times the product of ξ'=ξ+E μ with E=T⁻¹ U. The change ξ=ξ'−Eμ has unit Berezinian. Saturation of all ξ' then gives, with a fixed ordered odd measure,
+For clarity isolate a finite-dimensional quadratic odd model, which is not assumed to be the full physical action. Let ξ have 16 neutral components and μ eight mixed odd components. Write the linear probe matrix as T ξ+U μ, with T invertible at the bosonic point, and the quadratic form as (ξ,μ)^T [[A,B],[-B^T,C]] · (ξ,μ)/2 (antisymmetric A,C, chosen positive exponent convention). Exterior product of the 16 probes gives det T times the product of ξ'=ξ+E μ with E=T⁻¹ U. The change ξ=ξ'−Eμ has unit Berezinian. Saturation of all ξ' then gives, with a fixed ordered odd measure,
 
     det T · Pf(C+E^T A E−E^T B+B^T E).
 
