@@ -3282,7 +3282,6 @@ closest = "Oppenheim and Reznik (0902.2361) have noise that acts only on pairs, 
 searched = "28 December 2026: explorations/dark-means-quantum/test/REPORT.md covers pair-only noise. The swap over all events wasn't searched on its own, so search again before starting."
 notes = "explorations/dark-means-quantum/counterexample/REPORT.md"
 
-
 [[direction]]
 id = "D207"
 title = "Can a growing causal set let one mass be in two places?"
@@ -5595,7 +5594,7 @@ verdict = "partial"
 [[direction]]
 id = "D379"
 title = "Does the projected Goldstino current at enhanced one-instanton order equal the covariant mixed scalar response?"
-status = "idea"
+status = "done"
 question = "Evaluate the source-labelled, amputated broken-supercurrent identity in the two noncollinear D375 soft directions, including the finite mixed scalar contact and parallel external conversion."
 why = "A single projected residual fixes the square-root correction in the common regular class. Direct bulk variation vanishes in this combination even for a finite rational lower amplitude."
 first = "Take the soft limit before and after restricting bulk momenta to the brane. Compute the finite difference in the current insertion and its scalar transport using one set of sewing coordinates. Check the enhanced Fourier power only."
@@ -5604,4 +5603,84 @@ from = ["R1057","R1058","R1059"]
 spark = "Andrew drew attention to D376. D375 finds no exceptional polynomial output on the projected slice, but a soft subtraction can still act as an inhomogeneous source."
 closest = "D375 FLAG and SOURCE-TEST, D365 SOFT-CUTS, D376 WARD and LSWY 1503.02077."
 searched = "31 December 2026. Repository, arXiv Ward, broken supersymmetry, DBI and instanton primary searches in D375 SOURCES. D377 treats the ordinary sector. D378 targets the lower four-point source."
-notes = "explorations/five-track-audit/g49-subleading/d375/SOURCE-TEST.md"
+notes = "explorations/five-track-audit/g49-subleading/d379/README.md"
+outcome = "The transverse displacement and full disk comparison force the enhanced response and half-order to vanish in a common local S-matrix. A stronger two-background comparison gives a conditional Poisson equation. The light strip partners cancel explicitly. The microscopic background identity remains open. R1094–R1098."
+verdict = "partial"
+
+[[direction]]
+id = "D380"
+title = "Can the full two-loop open D3 endpoint matching certify the independent modular test?"
+status = "done"
+question = "Do the complete simultaneous degeneration and contact terms leave a finite degree-ten shift of the oriented two-loop four-photon amplitude in the common frame?"
+why = "An independent ordinary-sector determination tests the same modular completion as the instanton calculation, without duplicating D379's enhanced current."
+first = "Use actual bordered open factorisation, pure-spinor four-point numerator and compact graph/closed degeneration estimates to close or disprove the uniform matched endpoint criterion in D376 and D377."
+kill = "A definite matched finite remainder or a uniform vanishing bound. A new conditional scalar example alone is insufficient."
+from = ["R1043","R1046","R1052"]
+spark = "Andrew asked for continued parallel research alongside D379, directed at the strongest coherent Harvard-facing result."
+closest = "D376 MATCHING and THRESHOLDS; D377 UNIFORM, MEASURE, EOM-TRANSPORT and FOREST-CLASSIFICATION; D378 MIXED-THRESHOLDS."
+searched = "31 December 2026: related.py two-loop and open sewing; D379 active and excluded."
+notes = "explorations/five-track-audit/g49-subleading/d380/README.md"
+
+outcome = "Independent ordered colour sign and smooth D3 spin gluing; actual signed strip/resistance and conditional all-long bounds; exact canonical cutoff and Mellin countermodel; interacting longitudinal gauge forest; modular ambiguity flat beyond conventional instanton sectors. Global physical source matching and ordinary coefficient remain open."
+verdict = "partial"
+
+[[direction]]
+id = "D382"
+title = "Which independent physical predictions would a decided charge-one D3 instanton half-order unlock?"
+status = "done"
+question = "If the physical charge-one square-root coefficient is fixed to zero or a nonzero value, which genuinely distinct observables or structural equations can we derive or falsify without importing unsupported duality or matching?"
+why = "A reliable result is worth more if it yields independently testable secondary predictions; this also prevents overclaiming from a single coefficient."
+first = "Compare actual modular Fourier and source equations, mixed soft amplitudes, wrapped M5 duality, dispersive or positivity constraints, and other physical systems. Derive exact conditional consequences for both possible outcomes; prioritise specialist-valued checks over extrapolation."
+kill = "Any purported transfer fails if the needed independent source, state identification, or exact differential equation is unproved; document the failure."
+from = ["R1057","R1058","R1059","R1072","R1080"]
+spark = "Andrew asked to magnify a decisive result by finding quick consequential checks in other research areas, for either answer."
+closest = "D375 SOURCE-TEST; D358/D359 M5; D361 operational distinguishability and spectral countermodels; D376–378 ordinary and mixed Ward limits; D380 modular ambiguity."
+searched = "31 December 2026: repository related.py modular and supervertex; D379 enhanced current, D380 endpoints and D381 physical all-charge cycle are separate claims."
+notes = "explorations/five-track-audit/g49-subleading/d382/README.md"
+
+outcome = "Exact conditional pure-open and mixed higher-derivative cuts; charge-two and neutral split-vertex angular/RG signatures; dispersive feedback and partial-wave variance; finite-transfer mixed graviton prediction; wrapped M2 scalar observable; modular/Hecke rigidity and interacting rank defect. These tests magnify either possible physical coefficient but do not determine it."
+verdict = "partial"
+
+[[direction]]
+id = "D383"
+title = "Can the ordered axiodilaton variation be derived on the complete instanton integration cycle?"
+status = "done"
+question = "Does the mixed soft wave minus the covariant background derivative have a Q₁√y term in a direct D(−1)/D3 calculation with one finite subtraction?"
+why = "This tests the background premise of the D379 comparison independently of fitting any four-photon coefficient or imposing inversion symmetry."
+first = "Differentiate a source-labelled regulated action twice, including the constant RR potential, ghost dilaton, instanton weight and moving cycle. Compare with U soft first at fixed generic V, then V soft. Test E in D379 COMPARISON §6."
+kill = "An actual nonzero defect or a complete common-action identity. Rescaling sectors by a numerical fugacity at each vacuum shows why factorisation alone cannot settle this."
+from = ["R1095","R1097"]
+spark = "The transverse scalar closes the projected polynomial Ward test, but a fixed-vacuum family can evade the differential conclusion."
+closest = "D346 AXION, D365 SOFT-CUTS, D379 COMPARISON, 1907.10632 §1, 2205.00609 §§2–3 and 2407.06278 §§3–4."
+searched = "31 December 2026. Mixed brane open-closed background independence and soft instanton literature in D379 PRIOR and COMPARISON. No direct calculation of this defect found."
+notes = "explorations/five-track-audit/g49-subleading/d379/COMPARISON.md"
+outcome = "Exact conditional background semidensity and cutoff calibrations, actual mixed RR relative form factor, chiral isolated U source cancellation, marked regular radial/compact collar/heat bounds and no-go tests for universal multiplier and distant ordinary exchange. Fresh superstring dilaton literature identifies unresolved PCO/vertical completion. Physical E not determined."
+verdict = "partial"
+
+[[direction]]
+id = "D384"
+title = "Test the D⁶F⁴ source against the mixed two-open amplitude"
+status = "idea"
+question = "Does Δf=96π³g hold for the same physical component and subtraction at degree ten, and is the mixed 4/0 coefficient g proportional to f beyond disk order?"
+why = "The displacement and tilt test isolates the mixed coefficient as the possible independent source. The disk ratio alone cannot determine the modular equation."
+first = "Test the absence of extra excess-two contributions and compute the tilted full-amplitude soft derivative. Measure g from the two-open two-bulk 4/0 pole-normalised amplitude at fixed charge, keeping both B₁,₄ residues."
+kill = "Find an extra physical term changing the six-column relation or match the mixed response at a new order in a common subtraction. Fitting a proposed modular function does not count."
+from = ["R1098","R1080"]
+spark = "The two leading displacement rows have a one-dimensional contact kernel at p¹⁰. The tilt detects it and correlates three residue coefficients."
+closest = "D378 TREE-DISK-AUDIT and WARD-SOURCE, D379 TILT and BOUNDARY §6, 1503.02077 §2."
+searched = "31 December 2026. G49 mixed soft and threshold literature in D378 and D379 PRIOR. No general full-amplitude tilt relation at this order established here."
+notes = "explorations/five-track-audit/g49-subleading/d379/TILT.md"
+
+[[direction]]
+id = "D385"
+title = "Can the actual open-closed superstring ghost-dilaton sewing establish the projected D3 background identity?"
+status = "idea"
+question = "Does the NSNS ghost-dilaton horizontal, PCO and vertical completion on the D(−1)/D3 marked BCC disk/annulus, together with the RR potential and retained translation conversion, supply the ordered physical source identity E=0 or a genuine nonzero term?"
+why = "D379 reduced the full physical half-order to E. D383 excludes a universal hard fugacity and the regular marked escaping regions, leaving actual ghost-dilaton/source sewing. Recent Dec 23 papers make the missing completion specific."
+first = "Read Fırat 2612.39791 eq21 and Mamade 2612.39804 §4, check scope. Compute actual BCC disk/annulus ghost-dilaton PCO collision and common vertical companions at the target grade, including potential conversion and complete regulated source."
+kill = "A complete matched physical projected identity or a demonstrable surviving physical contact. A formal bosonic Euler count or hypothetical nonanalytic scalar factor does not decide."
+from = ["R1095","R1097"]
+spark = "D383 identified recent explicit ghost-dilaton horizontal primitive and incomplete PCO/vertical completion during Andrew's autonomous sprint."
+closest = "D379 COMPARISON and SEWING; D383 BV-BACKGROUND, DILATON-BACKGROUND, RR-ORDERED, MARKED-UNIFORM; Fırat and Mamade Dec 23 2026."
+searched = "31 December 2026: recent arXiv dilaton theorem, D383 source readback and repo related searches. No complete mixed superstring projected proof found."
+notes = "explorations/five-track-audit/g49-subleading/d383/README.md"

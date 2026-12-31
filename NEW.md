@@ -241,6 +241,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N322](#n322) | The leading one-instanton D⁶F⁴ coefficient on a D3-brane | 🔗 Conditional | 🔍 Light search | Maybe a paper |
 | [N323](#n323) | A weighted Euler integral and a charge-by-charge D⁶F⁴ test | 🔗 Conditional | 🔍 Light search | Worth a paper |
 | [N324](#n324) | How many mixed D3 contact amplitudes survive a Goldstino soft test? | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N326](#n326) | A transverse brane scalar tests the mixed D⁴F⁴ D-term after a physical pole comparison | 🔗 Conditional | 🔍 Light search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -4681,6 +4682,18 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R1078](RESULTS.md#r1078)
 - **The full record:** [C27](CLAIMS.md#c27)
 
+<a id="n326"></a>
+### N326 · A transverse brane scalar tests the mixed D⁴F⁴ D-term after a physical pole comparison
+
+🔗 Conditional · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** Researchers testing D3 instanton amplitudes can look for an explicit surviving lower source or a failure of the ordered background identity.
+- **Closest earlier work:** Lin, Shao, Wang and Yin (1503.02077) (2.47), §§2–3 and Scheinpflug, Wang and Yin (2602.21281v1) §5. D375 and D377 supply the polynomial classification.
+- **What we add:** One displacement detects the entire p⁸ projection. A frozen disk comparison and ordered scalar limits give a conditional Poisson equation and a sharp microscopic test. The proposed modular answer itself is known.
+- **What we searched:** 31 December 2026. D379 PRIOR, primary papers, recent indexed arXiv, GitHub and Zenodo, followed by brane translation, displacement, logarithm and background-independence searches. No earlier example of this specific comparison found. Coverage incomplete.
+- **Paper:** The physical premises and the distinction from a linear D-term argument need independent string-theory scrutiny before treating this as a protection theorem.
+- **The full record:** [R1094](RESULTS.md#r1094), [R1095](RESULTS.md#r1095), [R1096](RESULTS.md#r1096)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -4765,7 +4778,47 @@ Every result that still stands is either above or here.
 | [R1080](RESULTS.md#r1080) | D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion. |
 | [R1081](RESULTS.md#r1081) | D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion. |
 | [R1082](RESULTS.md#r1082) | Restricted explicit family and finite-field diagnostic, not a full characteristic-zero classification or physical result. |
+| [R1083](RESULTS.md#r1083) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1084](RESULTS.md#r1084) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1085](RESULTS.md#r1085) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1086](RESULTS.md#r1086) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1087](RESULTS.md#r1087) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1088](RESULTS.md#r1088) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1089](RESULTS.md#r1089) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1090](RESULTS.md#r1090) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1091](RESULTS.md#r1091) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1092](RESULTS.md#r1092) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1093](RESULTS.md#r1093) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1097](RESULTS.md#r1097) | A retained-sector transport check for the same comparison, with no independent priority claim. |
+| [R1098](RESULTS.md#r1098) | Higher-derivative test of N326 in a restricted pole class. The physical scope and priority of the mixed source relation need separate checks. |
+| [R1099](RESULTS.md#r1099) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
 | [R11](RESULTS.md#r11) | The maths has a very close precedent (Makarov and Poltoratski), Mohsenvand gets the same integral another way, and our review couldn't show the formula was unpublished. |
+| [R1100](RESULTS.md#r1100) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
+| [R1101](RESULTS.md#r1101) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
+| [R1102](RESULTS.md#r1102) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
+| [R1103](RESULTS.md#r1103) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
+| [R1104](RESULTS.md#r1104) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
+| [R1105](RESULTS.md#r1105) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
+| [R1106](RESULTS.md#r1106) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
+| [R1107](RESULTS.md#r1107) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
+| [R1108](RESULTS.md#r1108) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
+| [R1109](RESULTS.md#r1109) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
+| [R1110](RESULTS.md#r1110) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1111](RESULTS.md#r1111) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1112](RESULTS.md#r1112) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1113](RESULTS.md#r1113) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1114](RESULTS.md#r1114) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1115](RESULTS.md#r1115) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1116](RESULTS.md#r1116) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1117](RESULTS.md#r1117) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1118](RESULTS.md#r1118) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1119](RESULTS.md#r1119) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1120](RESULTS.md#r1120) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1121](RESULTS.md#r1121) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1122](RESULTS.md#r1122) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1123](RESULTS.md#r1123) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1124](RESULTS.md#r1124) | Restricted ghost-dilaton source or topology diagnostic. No priority or complete physical claim. |
+| [R1125](RESULTS.md#r1125) | Restricted ghost-dilaton source or topology diagnostic. No priority or complete physical claim. |
 | [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |

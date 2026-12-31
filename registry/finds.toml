@@ -3552,7 +3552,6 @@ why = "The input nearly contains the answer. Useful as a warning about what 'the
 result = "R463"
 why = "Mostly the spectrum condition and zero-temperature fluctuation-dissipation, which are known, and the proof has no referee. Look again if D202 removes the single-point assumption."
 
-
 [[find]]
 id = "N238"
 title = "Letting a wave's mass change on a random spacetime"
@@ -4406,7 +4405,6 @@ why = "A numerical check of the known charge rule for broken scale symmetry."
 result = "R643"
 why = "The sum rule is Reisenegger's from 1994 and the link to inertia is in Chan and others 2014."
 
-
 [[find]]
 id = "N284"
 title = "How much can two observers learn about a hidden influence if their records are locked?"
@@ -4578,7 +4576,6 @@ searched = "29 December 2026. SEARCH-REFERENCE.md. An unlabelled lemma in the in
 paper = "no"
 paper_note = "A short lemma. It could be a section in a paper on N291."
 notes = "explorations/shared-past/round2/REFERENCE.md"
-
 
 [[write]]
 title = "When a black hole and a uniform acceleration cost a split charge the same coherence"
@@ -6154,3 +6151,176 @@ tell = "Authors of the paper could use a concise verified note; Andrew has not c
 [[skip]]
 result = "R1082"
 why = "Restricted explicit family and finite-field diagnostic, not a full characteristic-zero classification or physical result."
+
+[[skip]]
+result = "R1083"
+why = "D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim."
+
+[[skip]]
+result = "R1084"
+why = "D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim."
+
+[[skip]]
+result = "R1085"
+why = "D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim."
+
+[[skip]]
+result = "R1086"
+why = "D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim."
+
+[[skip]]
+result = "R1087"
+why = "D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim."
+
+[[skip]]
+result = "R1088"
+why = "D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim."
+
+[[skip]]
+result = "R1089"
+why = "D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim."
+
+[[skip]]
+result = "R1090"
+why = "D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim."
+
+[[skip]]
+result = "R1091"
+why = "D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim."
+
+[[skip]]
+result = "R1092"
+why = "D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim."
+
+[[skip]]
+result = "R1093"
+why = "D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim."
+
+[[skip]]
+result = "R1099"
+why = "Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination."
+
+[[skip]]
+result = "R1100"
+why = "Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination."
+
+[[skip]]
+result = "R1101"
+why = "Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination."
+
+[[skip]]
+result = "R1102"
+why = "Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination."
+
+[[skip]]
+result = "R1103"
+why = "Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination."
+
+[[skip]]
+result = "R1104"
+why = "Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination."
+
+[[skip]]
+result = "R1105"
+why = "Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination."
+
+[[skip]]
+result = "R1106"
+why = "Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination."
+
+[[skip]]
+result = "R1107"
+why = "Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination."
+
+[[skip]]
+result = "R1108"
+why = "Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination."
+
+[[skip]]
+result = "R1109"
+why = "Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination."
+
+[[find]]
+id = "N326"
+title = "A transverse brane scalar tests the mixed D⁴F⁴ D-term after a physical pole comparison"
+use = "Researchers testing D3 instanton amplitudes can look for an explicit surviving lower source or a failure of the ordered background identity."
+size = "useful"
+results = ["R1094","R1095","R1096"]
+closest = "Lin, Shao, Wang and Yin (1503.02077) (2.47), §§2–3 and Scheinpflug, Wang and Yin (2602.21281v1) §5. D375 and D377 supply the polynomial classification."
+ours = "One displacement detects the entire p⁸ projection. A frozen disk comparison and ordered scalar limits give a conditional Poisson equation and a sharp microscopic test. The proposed modular answer itself is known."
+search = "light"
+searched = "31 December 2026. D379 PRIOR, primary papers, recent indexed arXiv, GitHub and Zenodo, followed by brane translation, displacement, logarithm and background-independence searches. No earlier example of this specific comparison found. Coverage incomplete."
+paper = "maybe"
+paper_note = "The physical premises and the distinction from a linear D-term argument need independent string-theory scrutiny before treating this as a protection theorem."
+
+[[skip]]
+result = "R1097"
+why = "A retained-sector transport check for the same comparison, with no independent priority claim."
+
+[[skip]]
+result = "R1098"
+why = "Higher-derivative test of N326 in a restricted pole class. The physical scope and priority of the mixed source relation need separate checks."
+
+[[skip]]
+result = "R1110"
+why = "D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim."
+
+[[skip]]
+result = "R1111"
+why = "D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim."
+
+[[skip]]
+result = "R1112"
+why = "D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim."
+
+[[skip]]
+result = "R1113"
+why = "D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim."
+
+[[skip]]
+result = "R1114"
+why = "D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim."
+
+[[skip]]
+result = "R1115"
+why = "D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim."
+
+[[skip]]
+result = "R1116"
+why = "D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim."
+
+[[skip]]
+result = "R1117"
+why = "D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim."
+
+[[skip]]
+result = "R1118"
+why = "D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim."
+
+[[skip]]
+result = "R1119"
+why = "D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim."
+
+[[skip]]
+result = "R1120"
+why = "D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim."
+
+[[skip]]
+result = "R1121"
+why = "D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim."
+
+[[skip]]
+result = "R1122"
+why = "D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim."
+
+[[skip]]
+result = "R1123"
+why = "D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim."
+
+[[skip]]
+result = "R1124"
+why = "Restricted ghost-dilaton source or topology diagnostic. No priority or complete physical claim."
+
+[[skip]]
+result = "R1125"
+why = "Restricted ghost-dilaton source or topology diagnostic. No priority or complete physical claim."
