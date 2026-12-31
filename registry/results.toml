@@ -7417,3 +7417,39 @@ checked = "again"
 claim = "The saturated monomial collar index is at least 3+2n after adding its scaled cost under the ordinary sewing hypotheses. Compact localised vector-pair kernels with the stated stubs admit a trace-norm bound, also after a six-transverse-dimensional free exchange. A fourth momentum derivative of the latter need not be bounded."
 why = "Independent integration orders, negative-grade and nine-kernel checks, exact compact radii, Fourier rank-one bound, transverse integral and independent review."
 weak = "The actual uniform physical remainder, projected collars, noncompact exterior and common hard local subtraction are unproved. The stationary and curvature tests both leave physical inputs undetermined."
+
+[[result]]
+id = "R884"
+exploration = "explorations/five-track-audit/g49-subleading/d350/ANNULUS.md"
+status = "conditional"
+checked = "again"
+claim = "One coincident marked horizontal NS ground self-sew has a nonzero chiral integrand reducing to two endpoint primitives. Reciprocal open cuts give pi-squared on each angular half and, for the common conserved dotted charge in the symmetric representative, cancel between halves. Nonreciprocal cuts give a signed logarithmic shift."
+why = "Actual selected spin/ghost correlator, independent primitive, BRST weight/picture and leading parameter tests, and exact endpoint-coordinate finite shifts."
+weak = "Full covariant BPZ tower, coupled corners, quantum corrected parameter, companion cells and source-antifield transport not evaluated."
+
+[[result]]
+id = "R885"
+exploration = "explorations/five-track-audit/g49-subleading/d350/NEUTRAL-REF.md"
+status = "conditional"
+checked = "again"
+claim = "The completed fixed-h positive-separation vacuum calibrated by physical pure tree probes and the Haar period has zero h slope at Euler-zero in standard SFT normalization. Pure-boundary tree sectors cannot communicate via an even mixed-edge forest; an extra independent unmarked annulus factor would double count the completed spin-summed cylinder."
+why = "Primary SWY normalisation, Sen connected-worldsheet counting, CP forest theorem and independent calibration/source review."
+weak = "Completed vacuum, not arbitrary finite effective body, marked quantum Ward or joint threshold and hard restriction."
+
+[[result]]
+id = "R886"
+exploration = "explorations/five-track-audit/g49-subleading/d350/FLUX.md"
+status = "conditional"
+checked = "again"
+claim = "In the stated regular reflected tree projection the opposite-arc four-R and chi-linear two-NS/two-R mixed ordinary gaugino normal derivatives have only signed endpoint pole primitives; their finite contacts equal L times matched sewn residues. The geometric tree representative recovers zero singular flux rows including the normal derivative."
+why = "Actual spin-weight exponent enumeration in both chirality conventions, independent cocycle fusion and plumbing check, CP and relative-source calibration, with full displaced pole subtraction required."
+weak = "Does not derive the interacting projected quantum Ward map, source transport or exterior."
+
+[[result]]
+id = "R887"
+exploration = "explorations/five-track-audit/g49-subleading/d350/CONVERSION.md"
+status = "conditional"
+checked = "again"
+claim = "The two horizontal mixed Ramond conversion PCO choices at coincidence give opposite longitudinal finite singlet contacts after the off-shell propagator, with the same triplet. Their equal reflected average cancels the singlet; in the common regular comparison even an individual radial term is affine."
+why = "Twisted derivative endpoint signs, spin reversal, Weyl propagator cancellation and independent phase/grade/PCO check."
+weak = "Fixed horizontal external contour and prescribed average, not the full external-state BV and vertical representative."

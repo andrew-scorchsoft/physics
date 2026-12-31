@@ -4811,3 +4811,7 @@ Every result that still stands is either above or here.
 | [R881](RESULTS.md#r881) | Restricted Gaussian transport and endpoint theorem in a previously studied leading integral. No external physical matching. |
 | [R882](RESULTS.md#r882) | Calibrated diagnostic in a specified source block. The actual annulus contraction remains to be computed. |
 | [R883](RESULTS.md#r883) | Sufficient weighted and trace estimates with explicit regularity assumptions. No identified full physical hard remainder. |
+| [R884](RESULTS.md#r884) | Restricted marked horizontal endpoint test rather than completed physical quantum annulus. |
+| [R885](RESULTS.md#r885) | Known mixed vacuum character plus restricted topology/calibration argument, not the marked hard result. |
+| [R886](RESULTS.md#r886) | Specific mixed tree contact benchmark and conditional geometric frame, no absolute quantum claim. |
+| [R887](RESULTS.md#r887) | Restricted local off-shell source conversion benchmark; no full physical amplitude or priority claim. |

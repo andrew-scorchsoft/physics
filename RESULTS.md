@@ -855,6 +855,10 @@ None of this says whether a result matters, or whether specialists already know 
 | [R881](#r881) | At fixed physical labels the finite Gaussian split of the retained mixed propagator in the leading real charge-one integral preserves every source… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d349/STRIP.md) |
 | [R882](#r882) | Two one-photon singular Ward rows give d_a=P₂−3P₃ and d_b=−P₂+2P₃ in the specified separated log. Two regular neutral rescalings imitate both. With a… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d349/NEUTRAL.md) |
 | [R883](#r883) | The saturated monomial collar index is at least 3+2n after adding its scaled cost under the ordinary sewing hypotheses. Compact localised vector-pair… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d349/README.md) |
+| [R884](#r884) | One coincident marked horizontal NS ground self-sew has a nonzero chiral integrand reducing to two endpoint primitives. Reciprocal open cuts give… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d350/ANNULUS.md) |
+| [R885](#r885) | The completed fixed-h positive-separation vacuum calibrated by physical pure tree probes and the Haar period has zero h slope at Euler-zero in standard… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d350/NEUTRAL-REF.md) |
+| [R886](#r886) | In the stated regular reflected tree projection the opposite-arc four-R and chi-linear two-NS/two-R mixed ordinary gaugino normal derivatives have only… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d350/FLUX.md) |
+| [R887](#r887) | The two horizontal mixed Ramond conversion PCO choices at coincidence give opposite longitudinal finite singlet contacts after the off-shell… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d350/CONVERSION.md) |
 
 ## Details
 
@@ -9407,3 +9411,47 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** The actual uniform physical remainder, projected collars, noncompact exterior and common hard local subtraction are unproved. The stationary and curvature tests both leave physical inputs undetermined.
 - **Used in:** [D350](DIRECTIONS.md#d350)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d349/README.md)
+
+<a id="r884"></a>
+### R884 · 🔗 Conditional
+
+**One coincident marked horizontal NS ground self-sew has a nonzero chiral integrand reducing to two endpoint primitives. Reciprocal open cuts give pi-squared on each angular half and, for the common conserved dotted charge in the symmetric representative, cancel between halves. Nonreciprocal cuts give a signed logarithmic shift.**
+
+- **Why:** Actual selected spin/ghost correlator, independent primitive, BRST weight/picture and leading parameter tests, and exact endpoint-coordinate finite shifts.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Full covariant BPZ tower, coupled corners, quantum corrected parameter, companion cells and source-antifield transport not evaluated.
+- **Used in:** [D351](DIRECTIONS.md#d351)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d350/ANNULUS.md)
+
+<a id="r885"></a>
+### R885 · 🔗 Conditional
+
+**The completed fixed-h positive-separation vacuum calibrated by physical pure tree probes and the Haar period has zero h slope at Euler-zero in standard SFT normalization. Pure-boundary tree sectors cannot communicate via an even mixed-edge forest; an extra independent unmarked annulus factor would double count the completed spin-summed cylinder.**
+
+- **Why:** Primary SWY normalisation, Sen connected-worldsheet counting, CP forest theorem and independent calibration/source review.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Completed vacuum, not arbitrary finite effective body, marked quantum Ward or joint threshold and hard restriction.
+- **Used in:** [D351](DIRECTIONS.md#d351)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d350/NEUTRAL-REF.md)
+
+<a id="r886"></a>
+### R886 · 🔗 Conditional
+
+**In the stated regular reflected tree projection the opposite-arc four-R and chi-linear two-NS/two-R mixed ordinary gaugino normal derivatives have only signed endpoint pole primitives; their finite contacts equal L times matched sewn residues. The geometric tree representative recovers zero singular flux rows including the normal derivative.**
+
+- **Why:** Actual spin-weight exponent enumeration in both chirality conventions, independent cocycle fusion and plumbing check, CP and relative-source calibration, with full displaced pole subtraction required.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Does not derive the interacting projected quantum Ward map, source transport or exterior.
+- **Used in:** [D351](DIRECTIONS.md#d351)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d350/FLUX.md)
+
+<a id="r887"></a>
+### R887 · 🔗 Conditional
+
+**The two horizontal mixed Ramond conversion PCO choices at coincidence give opposite longitudinal finite singlet contacts after the off-shell propagator, with the same triplet. Their equal reflected average cancels the singlet; in the common regular comparison even an individual radial term is affine.**
+
+- **Why:** Twisted derivative endpoint signs, spin reversal, Weyl propagator cancellation and independent phase/grade/PCO check.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Fixed horizontal external contour and prescribed average, not the full external-state BV and vertical representative.
+- **Used in:** [D351](DIRECTIONS.md#d351)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d350/CONVERSION.md)

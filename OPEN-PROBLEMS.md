@@ -261,7 +261,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D303 · Can a measured structure factor constrain the two combs and their force noise?](DIRECTIONS.md#d303) 🌱 Ours | [Q0941 · Do rival quantum gravity theories predict different entanglement in tabletop tests?](explorations/open-problems/areas/gravity-quantum-tests.md#q0941) |
 | [D304 · How strong is the exclusion for identical spherical grains?](DIRECTIONS.md#d304) 🌱 Ours | [Q0941 · Do rival quantum gravity theories predict different entanglement in tabletop tests?](explorations/open-problems/areas/gravity-quantum-tests.md#q0941) |
 | [D331 · Can the stabilized rectangular tachyon core be treated with its full supersymmetric boundary evolution?](DIRECTIONS.md#d331) 🌱 Ours | Not linked to one yet |
-| [D350 · What is the calibrated dotted annulus divergence with one displacement and one lifted fermion?](DIRECTIONS.md#d350) 🌱 Ours | Not linked to one yet |
+| [D351 · Can the full marked annulus endpoint and quantum parameter be matched in admissible physical sections?](DIRECTIONS.md#d351) 🌱 Ours | Not linked to one yet |
 
 ## By area
 
