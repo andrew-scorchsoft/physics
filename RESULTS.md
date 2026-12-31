@@ -29,7 +29,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0401-0600](RESULTS-0401-0600.md) (198 records)
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
-- [R1001-1200](RESULTS-1001-1200.md) (82 records)
+- [R1001-1200](RESULTS-1001-1200.md) (93 records)
 
 ## Index
 
@@ -1056,6 +1056,17 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1080"></a> [R1080](RESULTS-1001-1200.md#r1080) | D375's two-direction projector eliminates the direct bulk action also in the ordinary p10 mixed Ward problem. A local B2,2 p8 lower contact cannot by… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d378/WARD-SOURCE.md) |
 | <a id="r1081"></a> [R1081](RESULTS-1001-1200.md#r1081) | The ordinary mixed two-scalar Maxwell/WZ transport contributes an antisymmetric helicity curvature term removed by symmetric extraction. If the… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d378/WARD-SOURCE.md) |
 | <a id="r1082"></a> [R1082](RESULTS-1001-1200.md#r1082) | Seven additional local polynomial divided-bilinear F-type combinations broaden the transverse lower-four family; sampled finite-field soft equations… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d378/COHOMOLOGY.md) |
+| <a id="r1083"></a> [R1083](RESULTS-1001-1200.md#r1083) | Trace-resolved BRY physical double-box colour and independent oriented boundary traversal fix the relative minus between handle and planar for the… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d380/PRIOR-PHYSICAL.md) |
+| <a id="r1084"></a> [R1084](RESULTS-1001-1200.md#r1084) | The local identical D3 BPS reflection lift has M²=−I with reverse seam M⁻¹, and the ordinary nonminimal pure-spinor radial tip cutoff at fixed smooth… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d380/PRIOR-PHYSICAL.md) |
+| <a id="r1085"></a> [R1085](RESULTS-1001-1200.md#r1085) | The actual free long-strip signed image kernel is analytic near z=0 with J′(0)=π/2, quadratic coefficient 7ζ(3)/(4π), and finite strip covariance… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d380/FINITE-MOMENTUM.md) |
+| <a id="r1086"></a> [R1086](RESULTS-1001-1200.md#r1086) | In the stated matched reflected-cap scalar chiral cover, odd-cap endpoint remainders are beyond degree ten for polynomially all-long lengths, including… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d380/FINITE-MOMENTUM.md) |
+| <a id="r1087"></a> [R1087](RESULTS-1001-1200.md#r1087) | For fixed-cap long-strip plumbing the relative massive DtN transmission change is exponentially small after reflection; the inverse energy estimate is… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d380/WORLD-SHEET-UNIFORM.md) |
+| <a id="r1088"></a> [R1088](RESULTS-1001-1200.md#r1088) | Canonical unit-derivative deep theta plumbing has no arbitrary real constant period shift, and a common-density support discrepancy bounded by the… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d380/HOSTILE-ENDPOINT.md) |
+| <a id="r1089"></a> [R1089](RESULTS-1001-1200.md#r1089) | A nonuniform analytic escaping endpoint can produce a degree-three local invariant despite vanishing fixed Taylor through degree three and no threshold… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d380/HOSTILE-ENDPOINT.md) |
+| <a id="r1090"></a> [R1090](RESULTS-1001-1200.md#r1090) | The free NS longitudinal pullback shift has the exact interacting covariance partition +1,−2,+1; a nonzero same-disk DBI sextic trace is compensated by… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d380/PHYSICAL-FOREST.md) |
+| <a id="r1091"></a> [R1091](RESULTS-1001-1200.md#r1091) | In the stated longitudinal cut representative an incomplete long-open-stub allocation gives limiting derivative +11 K0/[36(4π)²]; restoring all allocations cancels algebraically. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d380/PHYSICAL-FOREST.md) |
+| <a id="r1092"></a> [R1092](RESULTS-1001-1200.md#r1092) | A positive real-analytic incomplete Eisenstein series shifts y^−1/2 while leaving every other ordinary algebraic and conventional linearly exponential… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d380/DUAL-ORDINARY.md) |
+| <a id="r1093"></a> [R1093](RESULTS-1001-1200.md#r1093) | Exact knowledge of every nonzero Fourier function of a continuous modular invariant determines its zero mode up to a constant; an exact homogeneous… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d380/DUAL-ORDINARY.md) |
 
 ## Details
 

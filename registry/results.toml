@@ -9119,3 +9119,102 @@ checked = "read"
 claim = "Seven additional local polynomial divided-bilinear F-type combinations broaden the transverse lower-four family; sampled finite-field soft equations have rank six in the expanded twelve-column set."
 why = "Polynomial divisibility by the brane minor, exact finite-field contractions at unequal and noncollinear normal spinor frames, and augmented source-row rank test."
 weak = "Equal augmented ranks mod one prime do not imply a characteristic-zero or general cohomology no-go; full nonlinear source is open."
+
+[[result]]
+id = "R1083"
+exploration = "explorations/five-track-audit/g49-subleading/d380/PRIOR-PHYSICAL.md"
+status = "conditional"
+checked = "again"
+claim = "Trace-resolved BRY physical double-box colour and independent oriented boundary traversal fix the relative minus between handle and planar for the stated common oriented chiral representative at the ordered factorisation boundary."
+why = "Explicit fixed trace-word sums and independent dart enumeration; actual primary colour decomposition."
+weak = "Global transport onto complete compact string density is not established."
+
+[[result]]
+id = "R1084"
+exploration = "explorations/five-track-audit/g49-subleading/d380/PRIOR-PHYSICAL.md"
+status = "conditional"
+checked = "read"
+claim = "The local identical D3 BPS reflection lift has M²=−I with reverse seam M⁻¹, and the ordinary nonminimal pure-spinor radial tip cutoff at fixed smooth moduli is O(ε⁸)."
+why = "Exact Clifford construction and radial regulator degree count from cited primary worldsheet prescription."
+weak = "Not a proof of global bordered pure-spinor sewing, degeneration uniformity or mixed-source transport."
+
+[[result]]
+id = "R1085"
+exploration = "explorations/five-track-audit/g49-subleading/d380/FINITE-MOMENTUM.md"
+status = "proved"
+checked = "again"
+claim = "The actual free long-strip signed image kernel is analytic near z=0 with J′(0)=π/2, quadratic coefficient 7ζ(3)/(4π), and finite strip covariance deficit 7α′ζ(3)/(2π²); the theta graph resistance follows by cycle-current minimization."
+why = "Image integrals, independent resistor-network inversions, exact channel graph exponent and review."
+weak = "Free bosonic collar only; allocation of deficit to full physical caps remains part of matching."
+
+[[result]]
+id = "R1086"
+exploration = "explorations/five-track-audit/g49-subleading/d380/FINITE-MOMENTUM.md"
+status = "conditional"
+checked = "again"
+claim = "In the stated matched reflected-cap scalar chiral cover, odd-cap endpoint remainders are beyond degree ten for polynomially all-long lengths, including disparate ratios t_min≥λ^δ."
+why = "Independent channel resistance and mixed finite differences, cutoff bounds and explicit singleton cap assumptions."
+weak = "Crossed-channel continuation, compact short corners, actual full chiral and source lift not established."
+
+[[result]]
+id = "R1087"
+exploration = "explorations/five-track-audit/g49-subleading/d380/WORLD-SHEET-UNIFORM.md"
+status = "conditional"
+checked = "again"
+claim = "For fixed-cap long-strip plumbing the relative massive DtN transmission change is exponentially small after reflection; the inverse energy estimate is independent of rail length ratio, and common local insertions can be separated by an empty seam."
+why = "Explicit transverse Fourier DtN blocks, positive quadratic form bound and graph sewing estimates."
+weak = "Bound for the specified scalar fixed-cap setting; physical insertion, ghost and short/closed cap completion still required."
+
+[[result]]
+id = "R1088"
+exploration = "explorations/five-track-audit/g49-subleading/d380/HOSTILE-ENDPOINT.md"
+status = "conditional"
+checked = "again"
+claim = "Canonical unit-derivative deep theta plumbing has no arbitrary real constant period shift, and a common-density support discrepancy bounded by the stated logarithmic short-rail envelope contributes a vanishing O(log R/R) shell."
+why = "Stable trinion primitive, primary plumbing period expansion, independent shell integration and asymptotic."
+weak = "Actual short-complement support and marked source density not proved globally."
+
+[[result]]
+id = "R1089"
+exploration = "explorations/five-track-audit/g49-subleading/d380/HOSTILE-ENDPOINT.md"
+status = "proved"
+checked = "again"
+claim = "A nonuniform analytic escaping endpoint can produce a degree-three local invariant despite vanishing fixed Taylor through degree three and no threshold logarithm; an explicit Mellin moment is (44log2−27log3)/2."
+why = "Exact positive cube integral and independent entire continuation with fixed-modulus Taylor test."
+weak = "Mathematical countermodel only; violates sufficient physical matched degree-twelve soft condition."
+
+[[result]]
+id = "R1090"
+exploration = "explorations/five-track-audit/g49-subleading/d380/PHYSICAL-FOREST.md"
+status = "conditional"
+checked = "again"
+claim = "The free NS longitudinal pullback shift has the exact interacting covariance partition +1,−2,+1; a nonzero same-disk DBI sextic trace is compensated by its full gauge partners."
+why = "Gaussian block inversion, independently derived exact nonlinear heat identity and sextic trace."
+weak = "Requires regulated integration space closed under pullback or transported regulator and observable; not full RR/PCO/BRST matching."
+
+[[result]]
+id = "R1091"
+exploration = "explorations/five-track-audit/g49-subleading/d380/PHYSICAL-FOREST.md"
+status = "proved"
+checked = "again"
+claim = "In the stated longitudinal cut representative an incomplete long-open-stub allocation gives limiting derivative +11 K0/[36(4π)²]; restoring all allocations cancels algebraically."
+why = "Independent Gaussian radial integration and actual regulated scalar kernel derivative limit."
+weak = "Gauge-dependent diagnostic, not a physical degree-ten coefficient or normalization for a full multiplet."
+
+[[result]]
+id = "R1092"
+exploration = "explorations/five-track-audit/g49-subleading/d380/DUAL-ORDINARY.md"
+status = "proved"
+checked = "again"
+claim = "A positive real-analytic incomplete Eisenstein series shifts y^−1/2 while leaving every other ordinary algebraic and conventional linearly exponential weak-coupling asymptotic sector unchanged, including the fixed-charge harmonics; it is orthogonal to Maass cusp forms."
+why = "Normal convergence and uniform derivative cusp estimates, exact Fourier unfolding and independent numerical transform checks."
+weak = "Mathematical modular ambiguity, not a competing unitary string amplitude or claim of novelty."
+
+[[result]]
+id = "R1093"
+exploration = "explorations/five-track-audit/g49-subleading/d380/DUAL-ORDINARY.md"
+status = "proved"
+checked = "again"
+claim = "Exact knowledge of every nonzero Fourier function of a continuous modular invariant determines its zero mode up to a constant; an exact homogeneous positive-eigenvalue equation has no nonzero square-integrable difference."
+why = "Modular inversion and Fourier uniqueness; self-adjoint negative Laplacian energy estimate."
+weak = "Exact functions or exact operator/source equation required; matching all conventional asymptotic data is insufficient."

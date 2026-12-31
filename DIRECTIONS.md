@@ -324,6 +324,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D378 · Can the physical two-open/two-bulk p8 source decide the broken-Ward curvature row?](#d378) | Done | What is the canonically matched ordinary Euler-minus-one two-open/two-bulk lower source in the precise bulk spectator and photon projections of D377, including the broken-charge action and nonlocal pole companions? |
 | Not yet | [D379 · Does the projected Goldstino current at enhanced one-instanton order equal the covariant mixed scalar response?](#d379) | Idea | Evaluate the source-labelled, amputated broken-supercurrent identity in the two noncollinear D375 soft directions, including the finite mixed scalar contact and parallel external conversion. |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
+| Not yet | [D380 · Can the full two-loop open D3 endpoint matching certify the independent modular test?](#d380) | Done | Do the complete simultaneous degeneration and contact terms leave a finite degree-ten shift of the oriented two-loop four-photon amplitude in the common frame? |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
@@ -4952,6 +4953,22 @@ Can rare sprinklings alone explain the growth of the mean square in G13? Check S
 - **What we saw:** Section 7 of double-check/does-weak-noise-grow.md, flagged for review in the final checks.
 - **Closest published work:** Kaneko, Zenodo 23091783, sections 6 and 7, measures a different statistic over a finite time. Searched: See the G13 searches for R100 and R101. A separate search on 27 December 2026 covered arXiv, GitHub, indexed Zenodo records and the web. See PRIOR.md for scope and limits.
 - **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
+
+<a id="d380"></a>
+### D380 · Can the full two-loop open D3 endpoint matching certify the independent modular test?
+
+**Not scored yet · Done**
+
+Do the complete simultaneous degeneration and contact terms leave a finite degree-ten shift of the oriented two-loop four-photon amplitude in the common frame?
+
+- **Why it matters:** An independent ordinary-sector determination tests the same modular completion as the instanton calculation, without duplicating D379's enhanced current.
+- **First step:** Use actual bordered open factorisation, pure-spinor four-point numerator and compact graph/closed degeneration estimates to close or disprove the uniform matched endpoint criterion in D376 and D377.
+- **What would kill it:** A definite matched finite remainder or a uniform vanishing bound. A new conditional scalar example alone is insufficient.
+- **How it ended:** Independent ordered colour sign and smooth D3 spin gluing; actual signed strip/resistance and conditional all-long bounds; exact canonical cutoff and Mellin countermodel; interacting longitudinal gauge forest; modular ambiguity flat beyond conventional instanton sectors. Global physical source matching and ordinary coefficient remain open.
+- **Grows from:** [R1043](RESULTS.md#r1043), [R1046](RESULTS.md#r1046), [R1052](RESULTS.md#r1052)
+- **What we saw:** Andrew asked for continued parallel research alongside D379, directed at the strongest coherent Harvard-facing result.
+- **Closest published work:** D376 MATCHING and THRESHOLDS; D377 UNIFORM, MEASURE, EOM-TRANSPORT and FOREST-CLASSIFICATION; D378 MIXED-THRESHOLDS. Searched: 31 December 2026: related.py two-loop and open sewing; D379 active and excluded.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d380/README.md](explorations/five-track-audit/g49-subleading/d380/README.md)
 
 <a id="d39"></a>
 ### D39 · How fast does a typical signed point response grow?

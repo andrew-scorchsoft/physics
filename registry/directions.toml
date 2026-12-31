@@ -5609,7 +5609,7 @@ notes = "explorations/five-track-audit/g49-subleading/d375/SOURCE-TEST.md"
 [[direction]]
 id = "D380"
 title = "Can the full two-loop open D3 endpoint matching certify the independent modular test?"
-status = "active"
+status = "done"
 question = "Do the complete simultaneous degeneration and contact terms leave a finite degree-ten shift of the oriented two-loop four-photon amplitude in the common frame?"
 why = "An independent ordinary-sector determination tests the same modular completion as the instanton calculation, without duplicating D379's enhanced current."
 first = "Use actual bordered open factorisation, pure-spinor four-point numerator and compact graph/closed degeneration estimates to close or disprove the uniform matched endpoint criterion in D376 and D377."
@@ -5619,3 +5619,6 @@ spark = "Andrew asked for continued parallel research alongside D379, directed a
 closest = "D376 MATCHING and THRESHOLDS; D377 UNIFORM, MEASURE, EOM-TRANSPORT and FOREST-CLASSIFICATION; D378 MIXED-THRESHOLDS."
 searched = "31 December 2026: related.py two-loop and open sewing; D379 active and excluded."
 notes = "explorations/five-track-audit/g49-subleading/d380/README.md"
+
+outcome = "Independent ordered colour sign and smooth D3 spin gluing; actual signed strip/resistance and conditional all-long bounds; exact canonical cutoff and Mellin countermodel; interacting longitudinal gauge forest; modular ambiguity flat beyond conventional instanton sectors. Global physical source matching and ordinary coefficient remain open."
+verdict = "partial"

@@ -4765,6 +4765,17 @@ Every result that still stands is either above or here.
 | [R1080](RESULTS.md#r1080) | D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion. |
 | [R1081](RESULTS.md#r1081) | D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion. |
 | [R1082](RESULTS.md#r1082) | Restricted explicit family and finite-field diagnostic, not a full characteristic-zero classification or physical result. |
+| [R1083](RESULTS.md#r1083) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1084](RESULTS.md#r1084) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1085](RESULTS.md#r1085) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1086](RESULTS.md#r1086) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1087](RESULTS.md#r1087) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1088](RESULTS.md#r1088) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1089](RESULTS.md#r1089) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1090](RESULTS.md#r1090) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1091](RESULTS.md#r1091) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1092](RESULTS.md#r1092) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1093](RESULTS.md#r1093) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
 | [R11](RESULTS.md#r11) | The maths has a very close precedent (Makarov and Poltoratski), Mohsenvand gets the same integral another way, and our review couldn't show the formula was unpublished. |
 | [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
