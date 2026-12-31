@@ -5304,3 +5304,17 @@ notes = "explorations/five-track-audit/g49-subleading/d361/README.md"
 
 outcome = "Independent tree spectral, modular crossing toy, Gram and operational tests show why positivity and leading data alone do not decide the physical half-order. Conditional signed dispersion defines an alternate physical target. No physical value; D360 remains separate."
 verdict = "partial"
+
+[[direction]]
+id = "D362"
+title = "Can quantum regulator and local subgraph effects spoil the fixed-area tensor two-loop cancellation?"
+status = "active"
+question = "Do evanescent numerators, supersymmetric local counterterms, chiral measure effects or LSZ/contact matching introduce a shear-dependent degree-eight coefficient invisible to the D360 six-dimensional cut representative, and can an independent physical matching condition eliminate it?"
+why = "The active D360 branch's preliminary eight-tree and compact lattice checks isolate a finite-area cancellation in one representative; missing quantum regulator and UV completion must be controlled before inferring the IIB coefficient."
+first = "Independently analyse compact dimensional reduction, evanescent times UV-pole terms, one-loop local subgraph and external residue inventory, chiral Ward/anomaly conditions and the omitted spectrum. Preserve the live D360 branch and avoid redoing its actual octic or lattice calculation."
+kill = "A matched finite charge-one contribution, or an explicit cancellation/complete local counterterm classification including regulator and external residues; otherwise state the exact missing physical input."
+from = ["R919", "R922", "R925", "R929", "R934", "R937"]
+spark = "Andrew asked to inspect the running Pro calculation and guide complementary work; its preliminary fixed-area cancellation shifts attention to regulator and short-distance matching."
+closest = "Live D360 SEW, LATTICE and SCOPE; D359 CONTACT and TILT; Carrasco–Pavao 2307.16812; Wen–Zhang 2004.02735; HSW 1710.02170."
+searched = "31 December 2026 repo search evanescent, counterterm and wrapped M2, read live D360 scope. Independent literature review to follow."
+notes = "explorations/five-track-audit/g49-subleading/d362/README.md"
