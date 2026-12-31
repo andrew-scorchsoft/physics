@@ -8707,7 +8707,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Bose symmetric little-group invariant exterior seed, polynomial momentum-conserving soft path, exact 768 exterior coefficient extended to each scalar subset and sixteen finite checks.
 - **How it was checked:** ♻️ Rerunnable (see check legend above)
 - **Weak point:** Preserved linear Ward identities only; nonlinear broken symmetries, factorisation across multiplicities and exact UV matching may impose further constraints. No specialist check or novelty claim.
-- **Used in:** [D311](DIRECTIONS.md#d311), [D364](DIRECTIONS.md#d364), [D365](DIRECTIONS.md#d365)
+- **Used in:** [D311](DIRECTIONS.md#d311), [D364](DIRECTIONS.md#d364), [D365](DIRECTIONS.md#d365), [D367](DIRECTIONS.md#d367)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d310/SOFT.md)
 
 <a id="r765"></a>
@@ -10309,7 +10309,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Cyclic resolvents, neutral denominator, virtual insertions, direct tensor normalisation, noncommuting finite spectra, the curvature check and an independent inverse-Laplace audit.
 - **How it was checked:** ✍️ Worked out again (see check legend above)
 - **Weak point:** The interacting matrix elements, the continuum and the short-circle limit are missing. The threshold test does not identify the response with an index.
-- **Used in:** [D366](DIRECTIONS.md#d366)
+- **Used in:** [D367](DIRECTIONS.md#d367), [D366](DIRECTIONS.md#d366)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d363/TRANSFER.md)
 
 <a id="r955"></a>
@@ -10342,7 +10342,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Exact crossed positive kernel, Fatou and domination, a second proof of the sharp phase bound, two-triple reconstruction and an independently checked Tauberian limit.
 - **How it was checked:** ✍️ Worked out again (see check legend above)
 - **Weak point:** No pointwise forward Regge estimate is used, but endpoint analyticity and matching still need physical justification. The bound reaches the required weak-coupling precision only at an exponentially high cutoff.
-- **Used in:** [D366](DIRECTIONS.md#d366)
+- **Used in:** [D367](DIRECTIONS.md#d367), [D366](DIRECTIONS.md#d366)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d363/FORWARD.md)
 
 <a id="r958"></a>
