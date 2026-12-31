@@ -28,7 +28,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0201-0400](RESULTS-0201-0400.md) (197 records)
 - [R0401-0600](RESULTS-0401-0600.md) (198 records)
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
-- [R0801-1000](RESULTS-0801-1000.md) (146 records)
+- [R0801-1000](RESULTS-0801-1000.md) (153 records)
 
 ## Index
 
@@ -962,6 +962,13 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r987"></a> [R987](RESULTS-0801-1000.md#r987) | The projected canonical mixed RNS current square closes modulo the stretched Ramond EOM with a rank-two defect; paired auxiliaries restore leading… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d369/OPEN-CHARGE.md) |
 | <a id="r988"></a> [R988](RESULTS-0801-1000.md#r988) | A strictly closed parent BV charge can induce a nonnilpotent effective antifield-linear charge with a compensating quadratic antifield vertex; a naive… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d369/BV-CHARGE.md) |
 | <a id="r989"></a> [R989](RESULTS-0801-1000.md#r989) | For the specified real log h/log r class the doublet homotopy gives a convergent polynomial-log primitive without inverse powers; an explicit singular… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d369/HOSTILE-COHOMOLOGY.md) |
+| <a id="r990"></a> [R990](RESULTS-0801-1000.md#r990) | The central IIB parity preserves D(-1) and D3 RR charges and makes the zero-flux constant relative quantum fermion shift and corresponding contracted… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d370/ANNULUS-CHARGE.md) |
+| <a id="r991"></a> [R991](RESULTS-0801-1000.md#r991) | The actual mixed NS two-rigid-ghost disk fixed-map horizontal four-form vanishes, but antifield-radius descents give an explicit nonzero decorated… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d370/MIXED-DISK-TRACE.md) |
+| <a id="r992"></a> [R992](RESULTS-0801-1000.md#r992) | The actual mixed Ramond raised ghost dual has a nonzero allowed horizontal Wick component at coincidence despite vanishing raised matter numerator. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d370/TRACE-INVENTORY.md) |
+| <a id="r993"></a> [R993](RESULTS-0801-1000.md#r993) | In the isolated translation-adapted pure-DD tree, the zero-momentum Cartesian displacement entry of the marked trace is the vanishing common… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d370/TRANSLATED-DISK.md) |
+| <a id="r994"></a> [R994](RESULTS-0801-1000.md#r994) | The matched leading relative scalar loop gives an apparent half-order overlap pole but no new distributional auxiliary contact; its marked cutoff edge… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d370/REGULAR-SOURCE.md) |
+| <a id="r995"></a> [R995](RESULTS-0801-1000.md#r995) | The actual leading retained SWY auxiliary Gaussian produces a quadratic antifield covariance with vanishing trace, while a first-order one-ghost… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d370/EFFECTIVE-TRACE.md) |
+| <a id="r996"></a> [R996](RESULTS-0801-1000.md#r996) | The exact local saturated SWY scalar curvature combination B−C+4D is invariant under the tested joint mixed/Cartesian coordinate and density… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d370/INVARIANT-RESPONSE.md) |
 
 ## Details
 
