@@ -238,6 +238,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N314](#n314) | How much high angular momentum must a soft scattering amplitude carry? | ✅ Proved | 🔎 Full search | In [G50](PAPERS.md#g50) |
 | [N316](#n316) | A sharp geometric exclusion for mass that moves in separate grains | ✅ Proved | 🔎 Full search | In [G51](PAPERS.md#g51) |
 | [N319](#n319) | A proof of the D-instanton divisor sum for every k, and the factor of i it needs | 🔗 Conditional | 🔍 Light search | Maybe a paper |
+| [N322](#n322) | The leading one-instanton D⁶F⁴ coefficient on a D3-brane | 🔗 Conditional | 🔍 Light search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -4620,6 +4621,20 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R938](RESULTS.md#r938)
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d360/README.md](explorations/five-track-audit/g49-subleading/d360/README.md)
 
+<a id="n322"></a>
+### N322 · The leading one-instanton D⁶F⁴ coefficient on a D3-brane
+
+🔗 Conditional · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** Anyone testing the modular completion of D3-brane photon couplings gets a second charge-one number, 32π⁴, and a predicted two-instanton value to check next.
+- **Closest earlier work:** Garousi 1108.4782 (32) conjectures the completion that implies the number. Scheinpflug, Wang and Yin 2602.21281 compute D⁴F⁴ and supply the measure.
+- **What we add:** We found no earlier direct instanton calculation of D⁶F⁴. The value was already implied by a conjecture, so the calculation is the addition, not the number.
+- **What we searched:** 31 December 2026: arXiv, INSPIRE and web searches, all four papers citing 2602.21281, and a GitHub repository search. Several Zenodo searches were refused by its rate limit. The four that ran found nothing relevant.
+- **Weak point:** Takes the published instanton measure and fermion dressing as given. It matches a completion conjectured in 2011 but does not prove it.
+- **Paper:** A section beside D⁴F⁴ in a later version of Gravity 49. The two-instanton term should come first.
+- **The full record:** [R1001](RESULTS.md#r1001)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d367-d6f4/D6F4.md](explorations/five-track-audit/g49-subleading/d367-d6f4/D6F4.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -4633,6 +4648,9 @@ Every result that still stands is either above or here.
 | [R07](RESULTS.md#r07) | It's an energy test for our own toy model, using a known method (Dowling et al., quant-ph/0408086), and the paper itself gives a simpler test. |
 | [R08](RESULTS.md#r08) | The small-sphere result rederives established work by Jacobson and others, and the paper says its own examples are there so each step can be checked. |
 | [R09](RESULTS.md#r09) | It's a conditional reworking of well-studied links between energy and gravity. The paper claims no priority and records no search. |
+| [R1000](RESULTS.md#r1000) | The second-difference form was already in D347 and D370. Conditional. |
+| [R1002](RESULTS.md#r1002) | Closes one of our own routes, using published superfields and coefficients. |
+| [R1003](RESULTS.md#r1003) | A warning about our own argument. The freedom was already noted in SYMMETRY.md. |
 | [R11](RESULTS.md#r11) | The maths has a very close precedent (Makarov and Poltoratski), Mohsenvand gets the same integral another way, and our review couldn't show the formula was unpublished. |
 | [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
@@ -4928,3 +4946,6 @@ Every result that still stands is either above or here.
 | [R994](RESULTS.md#r994) | D370 restricted physical selection or control using established ingredients; no settled novelty or complete physical correction. |
 | [R995](RESULTS.md#r995) | D370 restricted physical selection or control using established ingredients; no settled novelty or complete physical correction. |
 | [R996](RESULTS.md#r996) | D370 restricted physical selection or control using established ingredients; no settled novelty or complete physical correction. |
+| [R997](RESULTS.md#r997) | A restricted repair of our own argument built on D368 and D369, with a standard homotopy. No claim of priority. |
+| [R998](RESULTS.md#r998) | Completes our own D309 classification. Useful inside this problem only. |
+| [R999](RESULTS.md#r999) | A finite check of the reduced action. The string measure it is meant for is not covered. |
