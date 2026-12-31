@@ -5475,7 +5475,7 @@ notes = "explorations/five-track-audit/g49-subleading/d367-d6f4/D6F4.md"
 [[direction]]
 id = "D372"
 title = "Does the one-pair D(−1)–D3 annulus in constant flux contain a non-polynomial term?"
-status = "active"
+status = "done"
 question = "With one stretched pair kept, does the order-√g density contain a function of χ²/(g w̄w), and are its χ² slope and |F|³ coefficient zero in the four-photon subtraction?"
 why = "Within D367 this is the one string calculation that decides the D3 four-photon half-order. Every other input is protected, checked or shown to drop out."
 first = "Take the D370 scalar loop as the template: keep w, use one stub, and do the photon and massive-string parts of the annulus with one pair. Check that integrating w out reproduces the known vanishing displaced annulus."
@@ -5484,4 +5484,7 @@ from = ["R998", "R1000", "R1006"]
 spark = "The referee of the on-shell route found that log(χ²/(g w̄w)) passes every protected test we have and still moves the answer."
 closest = "D370 REGULAR-SOURCE, D345 NEUTRAL and D356 RESIDUAL; Scheinpflug, Wang and Yin 2602.21281 Appendix B."
 searched = "31 December 2026: repository searches and the D367 literature note. No published one-pair annulus in constant flux found."
-notes = "explorations/five-track-audit/g49-subleading/d367/README.md"
+notes = "explorations/five-track-audit/g49-subleading/d372/README.md"
+
+outcome = "Actual mixed-ground photon/scalar two-puncture sewings with retained projection exclude the specified joint denominator and fixed-fraction logarithm; the known leading ordinary source block is polynomial or analytic. Exact auxiliary one-ghost trace primitive can be nonzero, flux charge norm has uniform analytic limit, and calibrated log rows sharpen the remaining obstruction. Full compact excited-twist annulus, quantum marked source and hard matched effective q remain uncomputed; physical half-order open."
+verdict = "partial"

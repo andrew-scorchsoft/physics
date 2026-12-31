@@ -29,7 +29,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0401-0600](RESULTS-0401-0600.md) (198 records)
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
-- [R1001-1200](RESULTS-1001-1200.md) (6 records)
+- [R1001-1200](RESULTS-1001-1200.md) (14 records)
 
 ## Index
 
@@ -980,6 +980,14 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1004"></a> [R1004](RESULTS-1001-1200.md#r1004) | Smoothness in the flux together with an expansion about the dissolved instanton removes every half-order term. | ❌ False |  | [notes](explorations/five-track-audit/g49-subleading/d367/PROOF.md) |
 | <a id="r1005"></a> [R1005](RESULTS-1001-1200.md#r1005) | Exact support at D=F with integer-power polynomial vertices forces integer powers of g after integration. | ❌ False |  | [notes](explorations/five-track-audit/g49-subleading/d367/PROOF.md) |
 | <a id="r1006"></a> [R1006](RESULTS-1001-1200.md#r1006) | An even flux energy and the protected R² and D²RF² rows are enough to make the four-photon half-order vanish. | ❌ False |  | [notes](explorations/five-track-audit/g49-subleading/d367-onshell/ONSHELL.md) |
+| <a id="r1007"></a> [R1007](RESULTS-1001-1200.md#r1007) | The leading matched Green–Gutperle relative scalar, lifted-gaugino, ordinary photon and abelian ghost block gives no mixed-ratio logarithm or new first… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d372/MASSLESS.md) |
+| <a id="r1008"></a> [R1008](RESULTS-1001-1200.md#r1008) | The actual leading two-photon mixed-ground sew with an external stretched pair has ordering sum (3h I−Jσ₃)/(h²−J²); complementary short-strip… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d372/WORLDSHEET.md) |
+| <a id="r1009"></a> [R1009](RESULTS-1001-1200.md#r1009) | The true two-boundary-changing annulus scalar ground sew separates the discrete mixed gap from four-dimensional ordinary momentum; the apparent… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d372/PRIOR-DENSITY.md) |
+| <a id="r1010"></a> [R1010](RESULTS-1001-1200.md#r1010) | In the seven-pair SWY leading auxiliary chart the action-induced even one-ghost trace of analytic Q-closed weight-six V=QΨ is Q-exact with an… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d372/EVEN-BV.md) |
+| <a id="r1011"></a> [R1011](RESULTS-1001-1200.md#r1011) | The compact BPS central-charge defect has a uniform complex analytic disk in the active flux across the decompactification limit; regular long tree… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d372/FLUX.md) |
+| <a id="r1012"></a> [R1012](RESULTS-1001-1200.md#r1012) | In the actual leading radial measure, mixed-log density multipliers R L and H L have calibrated two-row curvatures −1/6 and +1/6; the matched scalar… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d372/MIXED-LOG.md) |
+| <a id="r1013"></a> [R1013](RESULTS-1001-1200.md#r1013) | The finite Q homotopy can include a simple mixed logarithm log(h/(g r)) times polynomial coefficients without changing the subtracted source-dependent… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d372/MIXED-LOG.md) |
+| <a id="r1014"></a> [R1014](RESULTS-1001-1200.md#r1014) | The actual retained SWY mixed Hessian would generate a mixed-ratio logarithm if improperly Gaussian-eliminated; fixed-stub projected mixed and ordinary… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d372/NONUNIFORM.md) |
 
 ## Details
 
