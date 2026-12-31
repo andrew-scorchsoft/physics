@@ -5555,3 +5555,17 @@ notes = "explorations/five-track-audit/g49-subleading/d376/README.md"
 
 outcome = "Exact compact planar and handle boundary moments and real-period integrals give a convergent paired Taylor candidate +16π⁵/3 under the separately motivated opposite topology orientation and open normalization. Corrected a determinant basis sign; unsummed ordered ribbon cut motivates the physical relative sign. Long-soft matching criterion, dual UV obstruction and restricted nonlinear-soft rank check leave global finite-momentum sewing and full physical coefficient unproved."
 verdict = "partial"
+
+[[direction]]
+id = "D377"
+title = "Can the physically normalised oriented two-loop D3 amplitude validate the paired Taylor coefficient?"
+status = "active"
+question = "Does an independently calibrated full bordered supermoduli measure with finite-momentum matching yield the D376 paired local K stu coefficient, and do nonlinear soft relations independently constrain it?"
+why = "D376's conditional exact match is an ordinary perturbative test of the same duality prediction examined at fixed instanton charge by D375. Removing its physical assumptions would give a genuinely independent check."
+first = "Compare actual bordered supermoduli and ordered cuts, quotient weights and closed-channel matching; prove or falsify a uniform small-momentum expansion and investigate nonlinear Ward sources without importing the target modular value."
+kill = "An independent physical orientation or quotient mismatch, an additional finite local contact or an uncontrolled endpoint surviving at degree ten. Agreement with modularity alone cannot decide."
+from = ["R1041", "R1043", "R1044"]
+spark = "Andrew asked for a complementary Dot swarm while D375 Pro runs, focused on the D376 physical gaps rather than another instanton calculation."
+closest = "D376 PERIOD-CONE, MATCHING, WARD and AUDIT-NORMALIZATION; D371 COMPARISONS; primary two-loop open superstring and soft-supervertex literature."
+searched = "31 December 2026: related.py supermoduli and two-loop; D376 complete, D375 live and excluded."
+notes = "explorations/five-track-audit/g49-subleading/d377/README.md"
