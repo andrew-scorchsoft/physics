@@ -39,6 +39,14 @@ assert s.expand(L-4*T[2]**2*sum(norm(s.trace(B*h)) for B in (X,Y)))==0
 assert s.expand(L-T[2]**2*(P[0,:].T-eta[2]*P[1,:].T).dot(P[0,:].T-eta[2]*P[1,:].T))==0
 print('Exact polynomial square and two trace identities passed')
 
+# Colour-free form in the trace frame. Z = J a I is any complex vector.
+rX=vec(s.symbols('r0:4',real=True))
+iX=vec(s.symbols('z0:4',real=True))
+Z=rX+I*iX
+assert (dot(rX,rX)+dot(iX,iX)+2*(rX.T*eta[2]*iX)[0]
+        -norm(Z[3]+I*Z[2])-norm(Z[1]-I*Z[0])).expand()==0
+print('Colour-independent square passed.')
+
 # Rotate back to SWY axes for the null-spinor calculation.
 eta=[R[i]*s.diag(1,1,1,-1)*e*s.diag(1,1,1,-1) for i,e in enumerate(eta)]
 Matrix,zeros,symbols=vec,s.zeros,s.symbols

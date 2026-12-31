@@ -25,7 +25,7 @@ Thus 24(g₁−g₂)=⟨A−B⟩ and 24(h₁+4h₂)=⟨P⟩. For null dotted pho
 
     L^a=η̄^a_{μν}k_iμ k_jν = d_ij(v_i×v_j)^a/v_ij.
 
-Indeed L is orthogonal to both null v_i and v_j. The sign follows from k₁=(1,i,0,0), k₂=(1,−i,0,0), e₁=(0,0,1,i), e₂=(0,0,1,−i) with A.6. By generic complex Lorentz covariance and scaling this covers every pair, extending the polynomial result to v_ij=0. The Gram determinant gives
+Indeed L is orthogonal to both null v_i and v_j. Writing H(v)=v_a η̄^a, one has H(v_i)k_i=0 and H(v_i)H(v_j)=−v_ij 1−H(v_i×v_j). Contracting between k_i and k_j gives L·(v_i×v_j)=−d_ij v_ij. This fixes the sign since (v_i×v_j)²=−v_ij². The cleared equation extends polynomially to v_ij=0. The Gram determinant gives
     ((v_i×v_j)·v_k)((v_i×v_j)·v_l)/v_ij = −v_ij v_kl + v_ik v_jl + v_il v_jk.
 Since Σ_{i<j} d_ij=0, the total projected coefficient is g₁−g₂−h₁−4h₂=⟨F⟩/24. Pairing d_ij with its complement produces −s_ij. Thus the conditional replacement in the leading amplitude is
 
@@ -56,4 +56,4 @@ On each compact chart the normal Gaussian exp(−||δM||²/(16C)) gives variance
     lim_{C↓0} ⟨y⟩_{M₀,C}/r₀ = 5/3,
     lim_{C↓0} ⟨r² y⟩_{M₀,C}/r₀³ = 5/3.
 
-The pointwise bound absorbs ||δM||²/C by Gaussian slack, so within the fixed tube the previous tail changes R^{−9} to R^{−7}. Outside the tube the previous exponentially small estimate still applies using the improved fixed-C bound and slack for any w powers. These limits thus use the entire noncompact level. They do not prove the conjectural fixed-r identity ⟨y | T⟩=5r/3.
+The pointwise bound absorbs ||δM||²/C by Gaussian slack, so within the fixed tube the previous tail changes R^{−9} to R^{−7}. Outside the tube the previous exponentially small estimate still applies using the improved fixed-C bound and slack for any w powers. These limits thus use the entire noncompact level. To obtain ⟨y | T⟩=5r/3 at finite width also use [the Ward transfers](DESCENT.md) and [the convolution argument](BOUNDARY.md).
