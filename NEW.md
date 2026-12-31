@@ -4803,3 +4803,7 @@ Every result that still stands is either above or here.
 | [R873](RESULTS.md#r873) | Explicit restricted implementation of known BRST descent, extending the prior Möbius comparison; physical quantum source still open. |
 | [R874](RESULTS.md#r874) | Formal disk reconstruction of a BPS-compatible response. The physical action comparison remains conditional. |
 | [R875](RESULTS.md#r875) | Threshold diagnostic in a prescribed geometric probe. No matched physical observable or priority claim. |
+| [R876](RESULTS.md#r876) | Refinement of known Wilsonian projection and previous conditional weighted estimates; the physical marked measure remains missing. |
+| [R877](RESULTS.md#r877) | Explicit mathematical negative control only; not an identified physical interaction. |
+| [R878](RESULTS.md#r878) | Independently derived local source benchmark for the open D313 comparison; no priority claim or full-amplitude result. See D348 SEARCH. |
+| [R879](RESULTS.md#r879) | Restricted continuum and reflected abelian disk check; full hard matching not established. |

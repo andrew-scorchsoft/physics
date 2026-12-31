@@ -288,7 +288,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D345 · Can one compute the fully saturated three-slope test in a common physical D3 source frame?](#d345) | Done | For the actual cyclic projected single-instanton prescription, what is the weighted relative h coefficient 5S₀−7S₁+3S₂ after integrating all eight lifted modes, and does the common joined-source finite part preserve it? |
 | Not yet | [D346 · Can the geometric saturated cylinder be transferred to the covariant quantum source without a half-order contact?](#d346) | Done | Does the exact geometric D(-1)/D3 source oscillator cancellation extend to the common physical cyclic off-shell BV chart, including all-source and neutral measure maps, exceptional states, covariant independent momentum sewings and joined finite contacts? |
 | Not yet | [D347 · Can the physical fixed-charge soft Ward remainder and cubic stationary value be matched through half-order?](#d347) | Done | In the same SWY projected local D3 amplitude, do the complete finite-momentum soft axion-dilaton vertex and background modulus derivative agree through relative sqrt(g), and does the fixed-flux physical stationary E−Z norm exclude cubic excess? |
-| Not yet | [D348 · Does the physical mixed-threshold integral preserve the protected comparison?](#d348) | Idea | At charge one, what is the weighted sum of the projected measure and finite source mismatch on h of order √a and |W₀| of order 1/√a in the same hard D3 prescription? |
+| Not yet | [D348 · Does the physical mixed-threshold integral preserve the protected comparison?](#d348) | Done | At charge one, what is the weighted sum of the projected measure and finite source mismatch on h of order √a and |W₀| of order 1/√a in the same hard D3 prescription? |
+| Not yet | [D349 · Can the actual marked compact BV jet and joined hard source be evaluated in one physical projection?](#d349) | Idea | At charge one, can the compact source-dependent neutral determinant, mixed two-photon disk, quantum canonical source-antifield transport and complementary hard finite cells be combined to compute the one weighted half-order number? |
 | Not yet | [D35 · Can scalar stability alone force finitely many areas?](#d35) | Done | In a fixed analytic theory with the boundary conditions of G14, does nonnegativity of the homogeneous scalar form suffice for finite area sets at fixed mass, charge and chemical potential without the pointwise radial inequality? |
 | Not yet | [D36 · Test the charged sequence at nonzero momentum](#d36) | Done | Can a fixed analytic theory still have infinitely many areas at the same three inputs if the states are required to have no growing modes at any spatial momentum? |
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Done | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
@@ -4351,17 +4352,33 @@ In the same SWY projected local D3 amplitude, do the complete finite-momentum so
 <a id="d348"></a>
 ### D348 · Does the physical mixed-threshold integral preserve the protected comparison?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 At charge one, what is the weighted sum of the projected measure and finite source mismatch on h of order √a and |W₀| of order 1/√a in the same hard D3 prescription?
 
 - **Why it matters:** A bounded smooth density family can evade every fixed-separation power and all 21 spectator increments. The physical light push-forward could settle both the geometric transfer and the finite Ward comparison.
 - **First step:** Retain the entire mixed ground complex in the SWY external-state prescription. Derive the first joint differential of the heavy BV push-forward including source antifields, then integrate the scaled mismatch with the complementary hard cell and bound the exterior on the same cycle. Use the two-form mark as a cross-check.
 - **What would kill it:** A complete physical weighted value or o(√g_B) remainder with the two hard calibrations. An isolated disk, another regular model or agreement of separated slopes cannot settle it.
+- **How it ended:** The leading retained complex owns the closing Hessian; analytic charged local remainder and exact source-jet weights are controlled under explicit hypotheses. Stronger rational/stationary controls delimit those assumptions. Two independent RR disk derivations agree on the finite-momentum scalar form factor. Regular ordinary open continuum narrowed to a cancelling abelian cubic and affine channels.
 - **Grows from:** [R874](RESULTS.md#r874), [R875](RESULTS.md#r875)
 - **What we saw:** D347 recovers a leading contact distribution missed by pointwise integration. Its joint referee constructed an undetectable change of the next coefficient which fails a specific smoothness test in physical variables.
 - **Closest published work:** SWY 2602.21281v1 (2.12–27), (3.3–16); MSV 1907.10632v2 §§1,5; Sen 2407.06278v2; LSWY 1503.02077v3 §2.5. Searched: 31 December 2026 D347 source ledger and follow-up on fermionic displacement, mixed-source threshold, disk rank, D3 amplitude and later SWY citations. No complete physical weighted calculation located.
-- **Working notes:** [explorations/five-track-audit/g49-subleading/d347/README.md](explorations/five-track-audit/g49-subleading/d347/README.md)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d348/README.md](explorations/five-track-audit/g49-subleading/d348/README.md)
+
+<a id="d349"></a>
+### D349 · Can the actual marked compact BV jet and joined hard source be evaluated in one physical projection?
+
+**Not scored yet · Idea**
+
+At charge one, can the compact source-dependent neutral determinant, mixed two-photon disk, quantum canonical source-antifield transport and complementary hard finite cells be combined to compute the one weighted half-order number?
+
+- **Why it matters:** D348 excludes an extra closing Gaussian in the leading retained complex and supplies a directly cross-checked RR scalar source. The analyticity and regular ordinary open continuum tests narrow the missing physical inputs to marked compact coefficients, full grade/cycle exhaustion and the common hard restriction.
+- **First step:** Use the actual marked connected BV derivative in D348 BV and GRAPH-REVIEW, test two fixed cuts with all vertical/exceptional contacts, explicitly evaluate the compact mixed two-photon and neutral source jets, and match remaining bulk/hard finite cells at generic momenta. Audit the RR calibration independently and use nine source kernels for the integrated remainder.
+- **What would kill it:** A completed physical weighted half-order or a real string contribution obstructing cancellation. A background saddle, scalar-only regularity or another nonphysical countermodel is insufficient.
+- **Grows from:** [R876](RESULTS.md#r876), [R877](RESULTS.md#r877), [R878](RESULTS.md#r878), [R879](RESULTS.md#r879)
+- **What we saw:** D348 isolated physical ownership of the apparent threshold pole; matching the quantum marked source and compact disk now dominates.
+- **Closest published work:** SWY 2602.21281v1; MSV 1907.10632v2; Sen 1609.00459v1 and 2407.06278v2; Agmon 2205.00609v1; LSWY 1503.02077v3; D348 SEARCH. Searched: 31 December 2026: D348 fixed-cut Wilsonian source construction, D3 localised continuum, scalar RR/NS disk and boundary-changing literature. The complete physical marked comparison was not found.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d348/README.md](explorations/five-track-audit/g49-subleading/d348/README.md)
 
 <a id="d35"></a>
 ### D35 · Can scalar stability alone force finitely many areas?

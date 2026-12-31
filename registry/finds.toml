@@ -5335,3 +5335,19 @@ why = "Formal disk reconstruction of a BPS-compatible response. The physical act
 [[skip]]
 result = "R875"
 why = "Threshold diagnostic in a prescribed geometric probe. No matched physical observable or priority claim."
+
+[[skip]]
+result = "R876"
+why = "Refinement of known Wilsonian projection and previous conditional weighted estimates; the physical marked measure remains missing."
+
+[[skip]]
+result = "R877"
+why = "Explicit mathematical negative control only; not an identified physical interaction."
+
+[[skip]]
+result = "R878"
+why = "Independently derived local source benchmark for the open D313 comparison; no priority claim or full-amplitude result. See D348 SEARCH."
+
+[[skip]]
+result = "R879"
+why = "Restricted continuum and reflected abelian disk check; full hard matching not established."

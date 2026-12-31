@@ -7345,3 +7345,39 @@ checked = "again"
 claim = "On the common geometric triplet cycle the integrated eight-fermion top is π⁵δ³(ξ)/8. Pointwise integration misses the leading answer."
 why = "Displacement identity, oscillator bounds, Fourier and independent Mellin tests. Shifting only the light source preserves the geometric half-order."
 weak = "The physical measure, source contact and cycle may differ. The fixed-momentum spectator comparison also needs graded exhaustion."
+
+[[result]]
+id = "R876"
+exploration = "explorations/five-track-audit/g49-subleading/d348/README.md"
+status = "conditional"
+checked = "again"
+claim = "The leading retained SWY discrete complex already owns the h+const·rho closing Hessian. Its radial Hessian determinant vanishes at h=2c rho although its joint quartic potential is positive. Fixed-cut finite-valence heavy graphs with the stated free sewing bounds have regular source-antifield jets. The analytic charged local model admits uniform integrated O(t²) remainder on compact complex source balls; exact gamma collar weights and nine rotational source kernels expose what is still required."
+why = "Independent primary-source state count, exact Hessian/Pfaffian and ghost tower checks, independent angular and weighted remainder calculations, and hostile graph review."
+weak = "Actual marked compact coefficients, post-Berezin grading exhaustion, global physical cycle and hard finite continuum projection are not supplied."
+
+[[result]]
+id = "R877"
+exploration = "explorations/five-track-audit/g49-subleading/d348/HOSTILE.md"
+status = "proved"
+checked = "again"
+claim = "A bounded rational light-profile control with v=rho/(rho+κh) can preserve the two protected moments and exact stationary envelope while changing the third normalized moment by λ/252. Cubic homogeneous degree and exact classical envelope are insufficient to force the third moment."
+why = "Exact Beta moments, independent stationary controls, positivity and direct integration."
+weak = "Mathematical control only, not jointly analytic at the origin and not a physical string vertex. The regular charged uniform Taylor hypothesis excludes it."
+
+[[result]]
+id = "R878"
+exploration = "explorations/five-track-audit/g49-subleading/d348/RR-DISK.md"
+status = "conditional"
+checked = "blind"
+claim = "The coincident ordinary mixed RR scalar field-strength disk gives g_B Q H(Q)/(8π) per unscaled mixed NS pair relative to its pure RR one-point; H(Q)=Γ((1−Q)/2)/(√πΓ(1−Q/2)). Its angular integral is finite near Q=0. The same normalized form factor as the local symmetric NSNS disk implies the opposite scalar combination cancels in this tree comparison."
+why = "Two independently derived signed twist/spin and ghost factors, reconciliation of cut branches and relative reflection, pure two-labelled displacement reference, Clifford/cocycle and independent beta checks."
+weak = "Coincident tree on-shell comparison; symmetric NSNS finite prescription. Does not prove finite hard source transport, global uniformity or the physical half-order. No specialist review."
+
+[[result]]
+id = "R879"
+exploration = "explorations/five-track-audit/g49-subleading/d348/OPEN-CONTINUUM.md"
+status = "conditional"
+checked = "software"
+claim = "In the regular common one-triplet graded model the sole ordinary D3 open tree capable of the two-hard-photon curvature channel couples a leading mixed photon current to an abelian pure cubic. Its reflected three-puncture transverse numerator cancels between the two oriented U(1) orderings even with virtual edge momentum. Other ordinary open trees/loops and the allowed conjugate-representation Ramond sewing contribute only affine normalized moments in that class."
+why = "Explicit reflected disk correlator, enumeration of regular weights, exact Pauli/Hopf and propagator trace checks."
+weak = "One symmetric representative and assumed regular grading; general hard source projection and matched contacts, compact mixed two-photon disk and bulk continuum remain open."
