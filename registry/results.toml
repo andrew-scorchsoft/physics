@@ -8885,3 +8885,237 @@ checked = "read"
 claim = "An explicit local preserved-supersymmetry p8 two-open/two-bulk Spin(8)-invariant D-term has nonzero parallel-slice photon and bulk-state component and is distinct from LSWY's protected one-bulk/two-open coupling."
 why = "Exact component calculation and primary lower-vertex comparison; identifies a lower source measurement rather than setting it to zero."
 weak = "The exhibited vertex fails standalone homogeneous transverse Goldstino-soft test; not an exclusion of all completions. Need physical source and nonlocal terms."
+
+[[result]]
+id = "R1057"
+exploration = "explorations/five-track-audit/g49-subleading/d375/FLAG.md"
+status = "proved"
+checked = "blind"
+claim = "On the parallel-null G⁴H⁺H⁻ projection all active-degree-twelve polynomial Ward solutions are polynomial D-term images. The brane-symmetric dimensions are one at p⁸ and three at p¹⁰. The D376 homogeneous soft tests separate the entire outputs."
+why = "Independent flag and stabiliser proofs, Jacobi–Trudi character extraction, exact exterior and polarised component calculations and distinct invertible three-seed matrices."
+weak = "Polynomial output on the stated spectator and momentum slice only. No claim of a bulk lift or a homogeneous physical current."
+
+[[result]]
+id = "R1058"
+exploration = "explorations/five-track-audit/g49-subleading/d375/SOURCE-TEST.md"
+status = "proved"
+checked = "again"
+claim = "After eliminating every finite direct dotted bulk action [15]L, the local mixed soft map remains injective at both orders. The order-eight ratio of the double-bulk-soft row to the projected Goldstino row is −31/3330."
+why = "Two noncollinear directions, a second hard chart at p¹⁰, independent three-column and full seed computations and exact row inversions."
+weak = "A pole subtraction or a different current term may survive the projection."
+
+[[result]]
+id = "R1059"
+exploration = "explorations/five-track-audit/g49-subleading/d375/SOURCE-TEST.md"
+status = "conditional"
+checked = "read"
+claim = "In a common regular covariant restriction the charge-one relative square-root term equals −J/(852480π) for one normalised enhanced soft projection. The specified ordinary pole channels cannot supply the missing response."
+why = "Four- and five-point Ward weights, explicit B1,1 spectator count, ordinary residue and continuum screening, mixed scalar Hessian and finite Maxwell leg check."
+weak = "Global soft-current and finite source matching unproved. A transport shift modifies the inferred J. No physical zero."
+
+[[result]]
+id = "R1060"
+exploration = "explorations/five-track-audit/g49-subleading/d375/DISK.md"
+status = "conditional"
+checked = "read"
+claim = "The two mixed orderings give equal converted singlet slopes −2π²α′b² at common θ degrees zero, four and eight on the specified local tree sections."
+why = "ND Green function, currents, analytically continued integral, Clifford and picture budget checks, whole retained exchange and independent Ward comparison."
+weak = "Factorising cap routing and physical common orbit required. No global off-shell section theorem."
+
+[[result]]
+id = "R1061"
+exploration = "explorations/five-track-audit/g49-subleading/d375/WEIGHT.md"
+status = "proved"
+checked = "read"
+claim = "The real H1 insertion has the same signed mean |T|σ₂/σ₁ at every tilt for almost every T. Its absolute separation tail is O(R⁻⁶), sharp already at k=2."
+why = "Central traceless suppression, normal covariance, D371 width and Euler transfer, dyadic weighted bounds and independent three-body curvature integral."
+weak = "Fixed charge, H1 cycle and stated sharp tube. No uniform estimate on the unexpanded string measure."
+
+[[result]]
+id = "R1062"
+exploration = "explorations/five-track-audit/g49-subleading/d375/TRANSFER.md"
+status = "conditional"
+checked = "again"
+claim = "The mixed two-photon two-graviton s slope at fixed transverse momenta is H_k=α′σ₂/(√(ky)σ₁). The predicted four-open ratio is 8H_k."
+why = "Tilted insertion and trace moments, independent soft component and undotted-index counts, noncommuting colour fixtures."
+weak = "Assumes common source and cycle, no negative vacuum grade and no extra integrated complement. Common amplitude shifts evade the comparison."
+
+[[result]]
+id = "R1063"
+exploration = "explorations/five-track-audit/g49-subleading/d375/RAMOND.md"
+status = "conditional"
+checked = "again"
+claim = "At arbitrary separation the signed free mixed Ramond ground sewing pair is BRST closed, including the −E/4 ghost companion in the BPZ frame."
+why = "SWY OPE and ghost pole, two independent sign checks, six symbolic Clifford components and negative controls."
+weak = "Free ground pair only. Interacting projection and absolute chain remain open."
+
+[[result]]
+id = "R1064"
+exploration = "explorations/five-track-audit/g49-subleading/d375/QUOTIENT.md"
+status = "conditional"
+checked = "read"
+claim = "The regular charge-one exceptional interactions listed through weight six give zero calibrated second difference in a common stationary chart."
+why = "Imaginary Gaussian covariance and marked derivatives, pure reference subtraction, Haar conversion, odd saturation and radial moments."
+weak = "No calculation of every induced base transformation or physical source contact. A regular h-dependent mixed photon term can evade the table."
+
+[[result]]
+id = "R1065"
+exploration = "explorations/five-track-audit/g49-subleading/d375/MATCH.md"
+status = "proved"
+checked = "author"
+claim = "The signed calibration kernel of a common two-scale residual is W(x)=12x²(x²−3x+1)/(1+x)^7 with absolute mass 12√5/125."
+why = "SWY rescaling, beta-prime integrals, symbolic Mellin moments and explicit root split."
+weak = "Diagnostic under the stated common radial form. Does not produce a string-theory residual."
+
+[[result]]
+id = "R1066"
+exploration = "explorations/five-track-audit/g49-subleading/d375/BUBBLE.md"
+status = "proved"
+checked = "read"
+claim = "Distinct finite raw charge harmonics of the p¹⁰ slope require at least inverse-area total variation in a common proper-time reweighting of the wrapped M5 scalar bubble."
+why = "Explicit winding ratio inequality and signed inversion-odd example attaining the rate without changing any lower harmonic."
+weak = "Common label- and momentum-independent weights only. Additional diagrams or momentum dependence evade the bound."
+
+[[result]]
+id = "R1067"
+exploration = "explorations/five-track-audit/g49-subleading/d375/AFTER-199.md"
+status = "conditional"
+checked = "again"
+claim = "The projected local D377 lower-five amplitudes have dimensions zero at p⁷ and one at p⁹. Matching the latter by the direct bulk actions alone requires g₄₀=2g₃₁ in the specified order-eight basis."
+why = "Five-leg character extraction, independent alternating tensor, exact symbolic momentum identity and six-column fixture comparison."
+weak = "Additional soft-current and nonlocal terms can compensate the mismatch of the isolated (6,0) vertex. No physical determination of the lower source."
+
+[[result]]
+id = "R1068"
+exploration = "explorations/five-track-audit/g49-subleading/d375/AFTER-199.md"
+status = "proved"
+checked = "read"
+claim = "In the charge-one leading density the complete mixed radial field change cancels row by row. Omitting just the moving-split Jacobian derivative for A=1/(1+x) gives a false calibrated curvature −3κ/(280π^(3/2))."
+why = "Four-real Jacobian, saturated Yukawa and photon marks, shifted exceptional Gaussian and explicit tilted beta moments."
+weak = "Tests a specified transformation of the actual leading integral. Does not prove that the complete physical correction is such a transformation."
+
+[[result]]
+id = "R1069"
+exploration = "explorations/five-track-audit/g49-subleading/d378/PARALLEL.md"
+status = "proved"
+checked = "again"
+claim = "The relaxed parallel-null four-leg two-open/two-bulk p8 preserved Ward sector at total spectator degree four has four Bose-symmetric polynomial outputs, with dimensions 1,1,2 for the 4/0,3/1,2/2 spectator sectors."
+why = "Four-leg flag fibre and exact multidegree Plücker reduction, bracket permutations and independent audit."
+weak = "Only the relaxed parallel-null projection; not full ten-dimensional local cohomology or a physical amplitude."
+
+[[result]]
+id = "R1070"
+exploration = "explorations/five-track-audit/g49-subleading/d378/COMPANION.md"
+status = "conditional"
+checked = "again"
+claim = "A full-spinor local preserved-charge polynomial formed from the sum of the two dotted-bulk invariant X combinations supplies a split spectator companion with g40:g31=24:12 in D375's conventions."
+why = "Clifford contraction and brane derivative cancel Qbar, exact exterior polynomial and little-group checks; independent source-sign audit."
+weak = "Preserved supercharges only, not full transverse nonlinear soft invariance or physical coefficient."
+
+[[result]]
+id = "R1071"
+exploration = "explorations/five-track-audit/g49-subleading/d378/COHOMOLOGY.md"
+status = "conditional"
+checked = "read"
+claim = "In the explicit X-orbit and momentum-free D-term family, a transverse Goldstino test odd under normal momentum inversion forces the g31 contribution to vanish for a homogeneous local deformation."
+why = "Structural spectator-empty parity and exact nonzero modular spinor fixture; direct lower matching then requires g40=0 in that family."
+weak = "Other transverse polynomial representatives and actual lower-source/nonlocal terms need separate classification; not a physical no-go."
+
+[[result]]
+id = "R1072"
+exploration = "explorations/five-track-audit/g49-subleading/d378/TREE-BENCHMARK.md"
+status = "proved"
+checked = "again"
+claim = "On the specified parallel-null slice the physical leading two-photon, tangent helicity-two graviton and axiodilaton tree has stripped rational kinematic form ⟨12⟩⁴[13]²[23]²/(stu)."
+why = "Explicit DBI/Einstein axiodilaton and Maxwell vertices, scalar and open exchanges, gauge Ward and reference checks, symbolic all-momentum derivation and independent mixed disk leading check."
+weak = "Leading tree with stated state/helicity and canonical-amplitude conventions, not Euler-minus-one coefficient."
+
+[[result]]
+id = "R1073"
+exploration = "explorations/five-track-audit/g49-subleading/d378/PRIOR.md"
+status = "conditional"
+checked = "again"
+claim = "The mixed disk collinear six-open projection gives a relative p8 to leading p2 term +ζ(3)(α′/2)^3 stu in the stated physical negative-square Mandelstam conventions."
+why = "Exact CSW Laurent computation in a generic four-point invariant family, independent rational fixtures, leading EFT benchmark and source state/reflection checks."
+weak = "Full state and common mixed-disk monodromy convention must be calibrated; tree result only."
+
+[[result]]
+id = "R1074"
+exploration = "explorations/five-track-audit/g49-subleading/d378/MIXED-THRESHOLDS.md"
+status = "conditional"
+checked = "again"
+claim = "For the selected mixed parallel-null sector the local lower amplitudes on open two-particle cut sides begin at p8 or p7 according to bulk assignment; the leading split-bulk B1,3 disk p3 term is excluded by Grassmann degree."
+why = "Independent little-group component degree counts, actual LSWY leading B1,3 degree, protected lower open/pair source and pole grading."
+weak = "Requires completed analytic lower sources and matched pole/leg subtraction; not full transverse amplitude."
+
+[[result]]
+id = "R1075"
+exploration = "explorations/five-track-audit/g49-subleading/d378/MIXED-THRESHOLDS.md"
+status = "conditional"
+checked = "read"
+claim = "The generic parallel-null symmetric single-bulk cut for the selected mixed spectator projection vanishes in each 2+2 channel by complementary Ward rank and unequal helicity of two external null states paired with an internal scalar."
+why = "Generic massive-parallel internal bulk spinor invertibility, active degree-eight Ward fibre and coefficient of the internal scalar component with unequal little-group weights."
+weak = "Exact selected slice only at generic channel invariant; external normal momentum continuation and endpoint contact terms remain."
+
+[[result]]
+id = "R1076"
+exploration = "explorations/five-track-audit/g49-subleading/d378/MIXED-THRESHOLDS.md"
+status = "conditional"
+checked = "read"
+claim = "Mixed open/bulk phase moments and nested residue suppressions yield a sufficient degree-ten threshold bound for the lower mixed amplitude; leading external single-state moving conversion is absent on the specified transverse tangent-graviton/axiodilaton path."
+why = "Exact phase integration including inverse nested denominators, physical small-normal B1,1 and real collinear source conditions, pole and torus census."
+weak = "Full gauge-invariant all-state sewing and comparable-scale source contacts not proved."
+
+[[result]]
+id = "R1077"
+exploration = "explorations/five-track-audit/g49-subleading/d378/MIXED-WORLDSHEET.md"
+status = "conditional"
+checked = "read"
+claim = "The doubled mixed two-open/two-bulk worldsheet has six chiral vertex factors and 49 candidate labelled d-mode saturation patterns; a restricted computed compact four-W moment has nonzero scalar period factor but vanishing target p6 helicity polynomial."
+why = "Actual genus-two regulator prescription and d-mode count, exact boundary/bulk Gram integrals and collinear little-group selection."
+weak = "Does not evaluate all six-chiral amplitudes, contact or RR/meromorphic ghost contributions."
+
+[[result]]
+id = "R1078"
+exploration = "explorations/five-track-audit/g49-subleading/d378/SPIN-MEASURE-ERRATUM-CHECK.md"
+status = "proved"
+checked = "again"
+claim = "As printed in DHS arXiv:2211.09069v2 and JHEP 05 (2023) 073, Eq. (I.20) is degree 18 rather than the degree 24 required by the theta product and fails its stated A/B symmetry; the complementary triple factors supply the missing product of (a3−bk)^2 in each cyclic term."
+why = "Rendered published equation readback, direct signed Thomae product factor count and independently reproduced exact A/B and ten-partition sum counterexamples."
+weak = "Apparent transcription issue; no evidence the authors used the erroneous formula for downstream spin sums. No specialist confirmation or outreach."
+
+[[result]]
+id = "R1079"
+exploration = "explorations/five-track-audit/g49-subleading/d378/MIXED-NUMERATOR.md"
+status = "conditional"
+checked = "read"
+claim = "The raw selected NSNS six-fermion-bilinear scalar trace vanishes, whereas a restricted five-bilinear current insertion has a nonzero spin-summed chiral subprojection at momentum degree six."
+why = "Primary genus-two hyperelliptic spin sums, signed corrected weights, exact Lorentz Pfaffian polynomial and paired planar point test."
+weak = "Bare disconnected even-spin sector; other PCO, RR, vertical and endpoint terms not computed, no physical p8 coefficient."
+
+[[result]]
+id = "R1080"
+exploration = "explorations/five-track-audit/g49-subleading/d378/WARD-SOURCE.md"
+status = "conditional"
+checked = "again"
+claim = "D375's two-direction projector eliminates the direct bulk action also in the ordinary p10 mixed Ward problem. A local B2,2 p8 lower contact cannot by itself supply the projected soft residue; ordinary inverse-kinetic and other current terms remain."
+why = "Independent exact Π matrix and lower-four relation, polynomial soft and pole residue checks with mixed external bulk leaves."
+weak = "Physical finite current and common subtraction not computed; no proof ordinary coefficient vanishes."
+
+[[result]]
+id = "R1081"
+exploration = "explorations/five-track-audit/g49-subleading/d378/WARD-SOURCE.md"
+status = "conditional"
+checked = "read"
+claim = "The ordinary mixed two-scalar Maxwell/WZ transport contributes an antisymmetric helicity curvature term removed by symmetric extraction. If the covariant mixed Hessian is unshifted, D376's candidate requires projected residual −30720π⁵ y^−1/2 in the given fixture."
+why = "Explicit sequential leg transport and independent exact six-point three-row witness with Δ(y^−1/2)=3/4 y^−1/2."
+weak = "Mixed graviton, non-enhanced transport, full current and finite scalar amputation shift remain undetermined."
+
+[[result]]
+id = "R1082"
+exploration = "explorations/five-track-audit/g49-subleading/d378/COHOMOLOGY.md"
+status = "conditional"
+checked = "read"
+claim = "Seven additional local polynomial divided-bilinear F-type combinations broaden the transverse lower-four family; sampled finite-field soft equations have rank six in the expanded twelve-column set."
+why = "Polynomial divisibility by the brane minor, exact finite-field contractions at unequal and noncollinear normal spinor frames, and augmented source-row rank test."
+weak = "Equal augmented ranks mod one prime do not imply a characteristic-zero or general cohomology no-go; full nonlinear source is open."

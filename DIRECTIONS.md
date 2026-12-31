@@ -318,10 +318,11 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D372 · Does the one-pair D(−1)–D3 annulus in constant flux contain a non-polynomial term?](#d372) | Done | With one stretched pair kept, does the order-√g density contain a function of χ²/(g w̄w), and are its χ² slope and |F|³ coefficient zero in the four-photon subtraction? |
 | Not yet | [D373 · Can the compact two-boundary-changing D(-1)–D3 annulus and its marked completion determine the remaining half-order density?](#d373) | Done | Evaluate the finite two-BCC annulus with the stretched pair retained, using actual ND4 fluxed BCFT, spin structures, excited twists and canonical ghost/PCO sewing, and test the matched radial and hard-source projection. |
 | Not yet | [D374 · Can the nonzero compact marked vertical face be closed into the physical even quantum source?](#d374) | Done | Complete or constrain the actual χλ one-ghost marked chain with both CP/RNS BPZ placements, PCO horizontal/vertical companions, exceptional projections and matched sewing, and derive the invariant source response. |
-| Not yet | [D375 · Does the complete hard D⁶F⁴ source reduce uniformly to the two D371 trees?](#d375) | Idea | At k=2, does transporting the common broken supersymmetry through the retained and exceptional-state subtractions leave a finite stu contact or a contribution at large relative separation? |
+| Not yet | [D375 · Does the complete hard D⁶F⁴ source reduce uniformly to the two D371 trees?](#d375) | Done | At k=2, does transporting the common broken supersymmetry through the retained and exceptional-state subtractions leave a finite stu contact or a contribution at large relative separation? |
 | Not yet | [D376 · Does the two-loop perturbative D3 D⁶F⁴ coefficient match the instanton-tested modular prediction?](#d376) | Done | Compute the perturbative Euler-characteristic minus-one local K stu coefficient on a single D3, summing oriented genus-zero three-boundary and genus-one one-boundary surfaces in the same hard subtraction. |
 | Not yet | [D377 · Can the physically normalised oriented two-loop D3 amplitude validate the paired Taylor coefficient?](#d377) | Done | Does an independently calibrated full bordered supermoduli measure with finite-momentum matching yield the D376 paired local K stu coefficient, and do nonlinear soft relations independently constrain it? |
-| Not yet | [D378 · Can the physical two-open/two-bulk p8 source decide the broken-Ward curvature row?](#d378) | Idea | What is the canonically matched ordinary Euler-minus-one two-open/two-bulk lower source in the precise bulk spectator and photon projections of D377, including the broken-charge action and nonlocal pole companions? |
+| Not yet | [D378 · Can the physical two-open/two-bulk p8 source decide the broken-Ward curvature row?](#d378) | Done | What is the canonically matched ordinary Euler-minus-one two-open/two-bulk lower source in the precise bulk spectator and photon projections of D377, including the broken-charge action and nonlocal pole companions? |
+| Not yet | [D379 · Does the projected Goldstino current at enhanced one-instanton order equal the covariant mixed scalar response?](#d379) | Idea | Evaluate the source-labelled, amputated broken-supercurrent identity in the two noncollinear D375 soft directions, including the finite mixed scalar contact and parallel external conversion. |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
@@ -4860,17 +4861,18 @@ Complete or constrain the actual χλ one-ghost marked chain with both CP/RNS BP
 <a id="d375"></a>
 ### D375 · Does the complete hard D⁶F⁴ source reduce uniformly to the two D371 trees?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 At k=2, does transporting the common broken supersymmetry through the retained and exceptional-state subtractions leave a finite stu contact or a contribution at large relative separation?
 
 - **Why it matters:** The marked H1 integral is now available. A surviving contact or boundary would shift its physical interpretation without changing the unmarked count.
 - **First step:** Compare the two-photon disk with one retained mixed pair at orders zero, four and eight in the common odd coordinates in one factorising string-field section. Subtract the whole ground exchanges before shrinking collars and bound the complementary large-separation region with the same cutoff.
 - **What would kill it:** A nonzero matched projected contact, or a remainder that vanishes uniformly through the first momentum slope. An arbitrary change of an isolated stub constant cannot decide it.
+- **How it ended:** Classified the full parallel mixed polynomial Ward space at orders eight and ten and eliminated the direct bulk variation. Computed local converted tree slopes, displaced Ramond pair, tilted signed insertion, conditional two-open ratio and calibrated exceptional cancellation. Neither global source transport nor a uniform physical all-charge contour follows.
 - **Grows from:** [R1023](RESULTS.md#r1023), [R1026](RESULTS.md#r1026)
 - **What we saw:** The D371 contour works on a complete tree. Universal caps pass the elementary spin tests, while SWY distinguish the deformed on-shell boundary from an off-shell vertex.
 - **Closest published work:** SWY 2602.21281v1 (2.12), (3.6), D368 WORLD-SHEET, D372 WORLDSHEET, D373 MARKED and D371 CENTRE. Searched: 31 December 2026. Repository searches for mixed disk and Goldstino, D3 ADHM and worldsheet primary searches in D371 COMPARISONS. No full matched multi-instanton slope found.
-- **Working notes:** [explorations/five-track-audit/g49-subleading/d371/CENTRE.md](explorations/five-track-audit/g49-subleading/d371/CENTRE.md)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d375/README.md](explorations/five-track-audit/g49-subleading/d375/README.md)
 
 <a id="d376"></a>
 ### D376 · Does the two-loop perturbative D3 D⁶F⁴ coefficient match the instanton-tested modular prediction?
@@ -4907,17 +4909,33 @@ Does an independently calibrated full bordered supermoduli measure with finite-m
 <a id="d378"></a>
 ### D378 · Can the physical two-open/two-bulk p8 source decide the broken-Ward curvature row?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 What is the canonically matched ordinary Euler-minus-one two-open/two-bulk lower source in the precise bulk spectator and photon projections of D377, including the broken-charge action and nonlocal pole companions?
 
 - **Why it matters:** The homogeneous polynomial six-point and lower-five soft rank tests narrow the possible independent deformation; the physical inhomogeneous source now requires a lower mixed amplitude distinct from the protected one-bulk/two-open vertex.
 - **First step:** Open the primary LSWY lower amplitude construction and mixed tree disk relations, enumerate actual two-open/two-bulk sources and hard subtraction, test the p8 local contact and determine its soft transport before claiming a modular differential equation.
 - **What would kill it:** A genuine independent source contact or nonlocal contribution that shifts the witness, or exact source transport fixing it. The preserved-charge contact alone is not the actual amplitude.
+- **How it ended:** Independent physical leading mixed tree and conditional exact string p8 disk benchmark, complete relaxed parallel source polynomial multidegrees, full preserved polynomial split companion and restricted transverse soft obstructions. Ordinary projected six-point residual and mixed soft transport sharpened, leading cuts bounded under matched assumptions, actual six-chiral smooth subprojections isolated. A separate reproducible printed spin-measure factor inconsistency found. Complete Euler-minus-one physical matching remains open.
 - **Grows from:** [R1054](RESULTS.md#r1054), [R1055](RESULTS.md#r1055), [R1056](RESULTS.md#r1056)
 - **What we saw:** D377 flag-bundle classification excludes exceptional local polynomial escape on the parallel-null slice, but the actual lower mixed source may be nonzero.
 - **Closest published work:** LSWY 1503.02077v3 §2–3.2 (one bulk and two open), Stieberger–Taylor 1510.01774 mixed disk; D376 WARD and D377 SOFT. Searched: 31 December 2026: D377 primary literature and repository search on mixed supervertices. No assertion of novelty for the lower physical amplitude.
-- **Working notes:** [explorations/five-track-audit/g49-subleading/d377/SOFT.md](explorations/five-track-audit/g49-subleading/d377/SOFT.md)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d378/README.md](explorations/five-track-audit/g49-subleading/d378/README.md)
+
+<a id="d379"></a>
+### D379 · Does the projected Goldstino current at enhanced one-instanton order equal the covariant mixed scalar response?
+
+**Not scored yet · Idea**
+
+Evaluate the source-labelled, amputated broken-supercurrent identity in the two noncollinear D375 soft directions, including the finite mixed scalar contact and parallel external conversion.
+
+- **Why it matters:** A single projected residual fixes the square-root correction in the common regular class. Direct bulk variation vanishes in this combination even for a finite rational lower amplitude.
+- **First step:** Take the soft limit before and after restricting bulk momenta to the brane. Compute the finite difference in the current insertion and its scalar transport using one set of sewing coordinates. Check the enhanced Fourier power only.
+- **What would kill it:** A matched residual, or a demonstrable loss of the regular polynomial restriction with its explicit surviving contribution. A separated pole count is insufficient.
+- **Grows from:** [R1057](RESULTS.md#r1057), [R1058](RESULTS.md#r1058), [R1059](RESULTS.md#r1059)
+- **What we saw:** Andrew drew attention to D376. D375 finds no exceptional polynomial output on the projected slice, but a soft subtraction can still act as an inhomogeneous source.
+- **Closest published work:** D375 FLAG and SOURCE-TEST, D365 SOFT-CUTS, D376 WARD and LSWY 1503.02077. Searched: 31 December 2026. Repository, arXiv Ward, broken supersymmetry, DBI and instanton primary searches in D375 SOURCES. D377 treats the ordinary sector. D378 targets the lower four-point source.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d375/SOURCE-TEST.md](explorations/five-track-audit/g49-subleading/d375/SOURCE-TEST.md)
 
 <a id="d38"></a>
 ### D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?

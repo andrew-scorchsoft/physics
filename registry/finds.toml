@@ -6027,3 +6027,130 @@ why = "D377 mathematical/source-matching controls and known primary ingredients;
 [[skip]]
 result = "R1056"
 why = "D377 mathematical/source-matching controls and known primary ingredients; physical calculation and priority not settled."
+
+[[find]]
+id = "N324"
+title = "How many mixed D3 contact amplitudes survive a Goldstino soft test?"
+use = "Amplitude researchers can replace a search over mixed local representatives by one soft projection at degree eight and three at degree ten. These probes remove the direct bulk variation."
+size = "useful"
+results = ["R1057","R1058"]
+closest = "D376 tests 23 seeds. D377 independently closes the parallel p¹⁰ polynomial spanning question and studies the lower-five source. Elvang–Freedman–Kiermaier 0911.3169 give generic Ward structures, El Maazouz et al. 2406.17331 the spinor flag, Huang et al. 2610.02124 the quotient."
+ours = "We found no earlier example of the paired fixed-degree brane-symmetric counts and the two-chart direct-source elimination in the papers searched. The physical inhomogeneous matching remains open."
+search = "full"
+searched = "31 December 2026. Multiple arXiv and literature searches on superamplitudes, flag varieties, NMHV, harmonic and tableau bases, brane soft charges and bulk projections. Over twenty candidates screened and closest primary comparisons recorded in D375 SOURCES and FLAG."
+paper = "worth writing"
+paper_note = "The on-shell classification stands apart from the conditional application. Review extending the supersymmetry argument beyond the projection before making any physical claim."
+notes = "explorations/five-track-audit/g49-subleading/d375/FLAG.md"
+
+[[write]]
+title = "Polynomial mixed Ward solutions and a source test on the parallel D3 slice"
+finds = ["N324"]
+why = "Separates a complete local contact classification from the actual broken current at two derivative orders."
+needs = "Independent specialist check of the projected states and soft transport. Keep the conditional instanton calculation distinct."
+
+[[skip]]
+result = "R1059"
+why = "Supporting calculation or conditional application in D375. We have not settled physical matching or established separate priority."
+
+[[skip]]
+result = "R1060"
+why = "Supporting calculation or conditional application in D375. We have not settled physical matching or established separate priority."
+
+[[skip]]
+result = "R1061"
+why = "Supporting calculation or conditional application in D375. We have not settled physical matching or established separate priority."
+
+[[skip]]
+result = "R1062"
+why = "Supporting calculation or conditional application in D375. We have not settled physical matching or established separate priority."
+
+[[skip]]
+result = "R1063"
+why = "Supporting calculation or conditional application in D375. We have not settled physical matching or established separate priority."
+
+[[skip]]
+result = "R1064"
+why = "Supporting calculation or conditional application in D375. We have not settled physical matching or established separate priority."
+
+[[skip]]
+result = "R1065"
+why = "Supporting calculation or conditional application in D375. We have not settled physical matching or established separate priority."
+
+[[skip]]
+result = "R1066"
+why = "Supporting calculation or conditional application in D375. We have not settled physical matching or established separate priority."
+
+[[skip]]
+result = "R1067"
+why = "Lower-source diagnostic for D377 and the separate D378 investigation. Physical completion and priority remain open."
+
+[[skip]]
+result = "R1068"
+why = "Concrete check of a redundant field change in the D375 integral, extending the D374 and D377 cutoff tests."
+
+[[skip]]
+result = "R1069"
+why = "D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion."
+
+[[skip]]
+result = "R1070"
+why = "D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion."
+
+[[skip]]
+result = "R1071"
+why = "D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion."
+
+[[skip]]
+result = "R1072"
+why = "D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion."
+
+[[skip]]
+result = "R1073"
+why = "D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion."
+
+[[skip]]
+result = "R1074"
+why = "D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion."
+
+[[skip]]
+result = "R1075"
+why = "D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion."
+
+[[skip]]
+result = "R1076"
+why = "D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion."
+
+[[skip]]
+result = "R1077"
+why = "D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion."
+
+[[skip]]
+result = "R1079"
+why = "D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion."
+
+[[skip]]
+result = "R1080"
+why = "D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion."
+
+[[skip]]
+result = "R1081"
+why = "D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion."
+
+[[find]]
+id = "N325"
+title = "The printed hyperelliptic genus-two spin measure misses a complementary-triple factor."
+use = "D'Hoker, Hidding and Schlotterer and anyone implementing the genus-two spin-structure sums from the printed expression."
+size = "small"
+results = ["R1078"]
+claims = ["C27"]
+closest = "D'Hoker, Hidding and Schlotterer arXiv:2211.09069v2 and JHEP 05 (2023) 073 Appendix I.15, I.18, I.20."
+ours = "Independent factor count and exact exchange counterexamples show an apparent typo; the missing factor is the product of (a3−bk)^2 for the three b labels, with overall sign checked separately. This is not a claim of an error in the authors' downstream results."
+search = "light"
+searched = "31 December 2026: official arXiv v2, journal-format PDF archived by INSPIRE, and limited web search for erratum or existing correction."
+paper = "no"
+paper_note = "A compact reproducible formula correction is sufficient; no specialist has checked it."
+tell = "Authors of the paper could use a concise verified note; Andrew has not contacted them."
+
+[[skip]]
+result = "R1082"
+why = "Restricted explicit family and finite-field diagnostic, not a full characteristic-zero classification or physical result."

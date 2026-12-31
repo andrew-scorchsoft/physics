@@ -5528,7 +5528,7 @@ verdict = "partial"
 [[direction]]
 id = "D375"
 title = "Does the complete hard D⁶F⁴ source reduce uniformly to the two D371 trees?"
-status = "idea"
+status = "done"
 question = "At k=2, does transporting the common broken supersymmetry through the retained and exceptional-state subtractions leave a finite stu contact or a contribution at large relative separation?"
 why = "The marked H1 integral is now available. A surviving contact or boundary would shift its physical interpretation without changing the unmarked count."
 first = "Compare the two-photon disk with one retained mixed pair at orders zero, four and eight in the common odd coordinates in one factorising string-field section. Subtract the whole ground exchanges before shrinking collars and bound the complementary large-separation region with the same cutoff."
@@ -5537,7 +5537,10 @@ from = ["R1023", "R1026"]
 spark = "The D371 contour works on a complete tree. Universal caps pass the elementary spin tests, while SWY distinguish the deformed on-shell boundary from an off-shell vertex."
 closest = "SWY 2602.21281v1 (2.12), (3.6), D368 WORLD-SHEET, D372 WORLDSHEET, D373 MARKED and D371 CENTRE."
 searched = "31 December 2026. Repository searches for mixed disk and Goldstino, D3 ADHM and worldsheet primary searches in D371 COMPARISONS. No full matched multi-instanton slope found."
-notes = "explorations/five-track-audit/g49-subleading/d371/CENTRE.md"
+notes = "explorations/five-track-audit/g49-subleading/d375/README.md"
+
+outcome = "Classified the full parallel mixed polynomial Ward space at orders eight and ten and eliminated the direct bulk variation. Computed local converted tree slopes, displaced Ramond pair, tilted signed insertion, conditional two-open ratio and calibrated exceptional cancellation. Neither global source transport nor a uniform physical all-charge contour follows."
+verdict = "partial"
 
 [[direction]]
 id = "D376"
@@ -5576,7 +5579,7 @@ verdict = "partial"
 [[direction]]
 id = "D378"
 title = "Can the physical two-open/two-bulk p8 source decide the broken-Ward curvature row?"
-status = "active"
+status = "done"
 question = "What is the canonically matched ordinary Euler-minus-one two-open/two-bulk lower source in the precise bulk spectator and photon projections of D377, including the broken-charge action and nonlocal pole companions?"
 why = "The homogeneous polynomial six-point and lower-five soft rank tests narrow the possible independent deformation; the physical inhomogeneous source now requires a lower mixed amplitude distinct from the protected one-bulk/two-open vertex."
 first = "Open the primary LSWY lower amplitude construction and mixed tree disk relations, enumerate actual two-open/two-bulk sources and hard subtraction, test the p8 local contact and determine its soft transport before claiming a modular differential equation."
@@ -5585,4 +5588,20 @@ from = ["R1054", "R1055", "R1056"]
 spark = "D377 flag-bundle classification excludes exceptional local polynomial escape on the parallel-null slice, but the actual lower mixed source may be nonzero."
 closest = "LSWY 1503.02077v3 §2–3.2 (one bulk and two open), Stieberger–Taylor 1510.01774 mixed disk; D376 WARD and D377 SOFT."
 searched = "31 December 2026: D377 primary literature and repository search on mixed supervertices. No assertion of novelty for the lower physical amplitude."
-notes = "explorations/five-track-audit/g49-subleading/d377/SOFT.md"
+notes = "explorations/five-track-audit/g49-subleading/d378/README.md"
+outcome = "Independent physical leading mixed tree and conditional exact string p8 disk benchmark, complete relaxed parallel source polynomial multidegrees, full preserved polynomial split companion and restricted transverse soft obstructions. Ordinary projected six-point residual and mixed soft transport sharpened, leading cuts bounded under matched assumptions, actual six-chiral smooth subprojections isolated. A separate reproducible printed spin-measure factor inconsistency found. Complete Euler-minus-one physical matching remains open."
+verdict = "partial"
+
+[[direction]]
+id = "D379"
+title = "Does the projected Goldstino current at enhanced one-instanton order equal the covariant mixed scalar response?"
+status = "idea"
+question = "Evaluate the source-labelled, amputated broken-supercurrent identity in the two noncollinear D375 soft directions, including the finite mixed scalar contact and parallel external conversion."
+why = "A single projected residual fixes the square-root correction in the common regular class. Direct bulk variation vanishes in this combination even for a finite rational lower amplitude."
+first = "Take the soft limit before and after restricting bulk momenta to the brane. Compute the finite difference in the current insertion and its scalar transport using one set of sewing coordinates. Check the enhanced Fourier power only."
+kill = "A matched residual, or a demonstrable loss of the regular polynomial restriction with its explicit surviving contribution. A separated pole count is insufficient."
+from = ["R1057","R1058","R1059"]
+spark = "Andrew drew attention to D376. D375 finds no exceptional polynomial output on the projected slice, but a soft subtraction can still act as an inhomogeneous source."
+closest = "D375 FLAG and SOURCE-TEST, D365 SOFT-CUTS, D376 WARD and LSWY 1503.02077."
+searched = "31 December 2026. Repository, arXiv Ward, broken supersymmetry, DBI and instanton primary searches in D375 SOURCES. D377 treats the ordinary sector. D378 targets the lower four-point source."
+notes = "explorations/five-track-audit/g49-subleading/d375/SOURCE-TEST.md"
