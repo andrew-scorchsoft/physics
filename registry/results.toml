@@ -8584,6 +8584,51 @@ weak = "Coordinate-specific face with stripped orientations, not the complete BV
 
 [[result]]
 id = "R1023"
+exploration = "explorations/five-track-audit/g49-subleading/d371/REDUCTION.md"
+status = "conditional"
+checked = "again"
+claim = "At leading p¹⁰ on a single D3 in the specified tree prescription the two-photon disk and two linear relative displacements project onto r²[U+(|JXI|²+|JYI|²)/(4C)] at every fixed instanton charge."
+why = "The two ordered mixed endpoints give a regulated beta integral. Independent helicity projections retain the antisymmetric rotation tensor. A colour-independent square fixes the sign. At k>1 the D372 ordinary and matched quartics have different sewing factors."
+weak = "Uses the common centre orbit, regular factorising local cap maps, the matched light subtraction and fixed-moduli expansion. The on-shell checks do not supply a full string-field measure theorem."
+
+[[result]]
+id = "R1024"
+exploration = "explorations/five-track-audit/g49-subleading/d371/DESCENT.md"
+status = "proved"
+checked = "read"
+claim = "In the H1 real integral at fixed positive trace width and any central FI shift, the normalised mean of U+(|JXI|²+|JYI|²)/(4g) is independent of the positive traceless vector width g for any fixed spin frame and k."
+why = "Auxiliary covariance removes the adjoint norm. Four odd Ward transfers and two even changes of variables cancel the width derivative. A rational cyclic-word certificate checks the identities in all ranks and dyadic estimates control the transferred currents."
+weak = "Uses R749 cluster estimates for the specified supersymmetric action. Independent checks of the signs and the boundary argument are AI checks."
+
+[[result]]
+id = "R1025"
+exploration = "explorations/five-track-audit/g49-subleading/d371/GEOMETRY.md"
+status = "proved"
+checked = "read"
+claim = "For the centred rank-one Hilbert scheme at positive real level ζ with flat quotient metric, the integral of Tr(XX†+YY†) against its Euler form is ζ times the sum of d(d−1) over divisors of k."
+why = "The equivariant transgression has a summable weighted boundary. After separating the free centre the connected fixed-ideal sum has no multiblock term to first order in the confining parameter. An independent derivation recovered the formula, and separate readers checked the mixed-scale and Stokes arguments. At two the Eguchi–Hanson radial integral gives 2ζ."
+weak = "Uses the R748 chart estimates. No analogous second derivative rule is established."
+
+[[result]]
+id = "R1026"
+exploration = "explorations/five-track-audit/g49-subleading/d371/README.md"
+status = "conditional"
+checked = "again"
+claim = "With G49's H1 cycle and measure, the stated complete tree matching and uniform expansion, the leading charge-k D⁶F⁴ amplitude on one D3 is 32π⁴ α′⁵ τ₂^(−5/2) exp(2πikτ) K stu times σ₂(k)/k^(3/2). At k=2 the numerical factor including π⁴ is 40√2 π⁴."
+why = "R1024 transfers the projected integral to the resolved level while retaining its normal variance. R1025 gives the trace-conditioned mean r σ₂(k)/σ₁(k). Exact radial and gauge factors and independent arithmetic through k=28 reproduce the proposed leading Fourier modes."
+weak = "Inherits G49's absolute measure. The physical contour, exceptional-state matching and absence of a nonuniform contribution remain assumptions. The agreement does not establish the modular completion or the D372 half-order."
+
+[[result]]
+id = "R1027"
+exploration = "explorations/five-track-audit/g49-subleading/d371/COMPARISONS.md"
+status = "conditional"
+checked = "again"
+claim = "A local p¹⁰ D-term with four brane and two bulk legs passes the 16 preserved supersymmetries and has a nonzero double-soft mixed-scalar projection proportional to K stu. The signed four-photon annulus has zero finite cubic part under the stated power subtraction."
+why = "Independent exact exterior algebra verifies all 24 permutations of the seed. Boundary sign averaging and Fourier orthogonality leave only pure powers at cubic order, with separate endpoint tests."
+weak = "No complete nonlinear symmetry analysis or evaluation at Euler characteristic −1. The finite part requires the specified matching prescription."
+
+[[result]]
+id = "R1028"
 exploration = "explorations/five-track-audit/g49-subleading/d374/CHAIN.md"
 status = "conditional"
 checked = "again"
@@ -8592,7 +8637,7 @@ why = "Explicit Wick and ND current kernel formulas, all four finite base/fibre 
 weak = "Local source chart, no full physical moduli integration. Displaced individual NS BRST mark and interacting R complement require matched projector and source."
 
 [[result]]
-id = "R1024"
+id = "R1029"
 exploration = "explorations/five-track-audit/g49-subleading/d374/FIBRE-SQUARE.md"
 status = "proved"
 checked = "again"
@@ -8601,7 +8646,7 @@ why = "Rational R identity and ten NS symmetric polynomial coefficient identitie
 weak = "Ordinary ground projection, regular PCO patch, no absolute source or gluing amplitude. Raw exceptional numerical cross-check separate."
 
 [[result]]
-id = "R1025"
+id = "R1030"
 exploration = "explorations/five-track-audit/g49-subleading/d374/ORIENTATION.md"
 status = "conditional"
 checked = "read"
@@ -8610,7 +8655,7 @@ why = "SWY cocycles and BPZ relative grading, actual all-coordinate inversion an
 weak = "Complete cross-sector normalization, source map and cycle orientation needed; raw sum is not physical coefficient."
 
 [[result]]
-id = "R1026"
+id = "R1031"
 exploration = "explorations/five-track-audit/g49-subleading/d374/PROJECTOR.md"
 status = "conditional"
 checked = "again"
@@ -8619,7 +8664,7 @@ why = "Actual E,Z,Y,H states, inverse BPZ norms, complete ordered bc and ηξ Wi
 weak = "Not the SWY rotated Gaussian or physical gauge quotient. The completed raw local chain is checked separately."
 
 [[result]]
-id = "R1027"
+id = "R1032"
 exploration = "explorations/five-track-audit/g49-subleading/d374/EXCEPTIONAL-PRISM.md"
 status = "conditional"
 checked = "again"
@@ -8628,7 +8673,7 @@ why = "All six actual horizontal allocations, three restored primitives, all thr
 weak = "Raw unquotiented local chart. Does not prove the common integral zero or the full exceptional/rigid-gauge source pushforward."
 
 [[result]]
-id = "R1028"
+id = "R1033"
 exploration = "explorations/five-track-audit/g49-subleading/d374/CLOSED-SOURCE.md"
 status = "conditional"
 checked = "read"
@@ -8637,7 +8682,7 @@ why = "Modular theta/prime factor cancellation, explicit residue and angular pri
 weak = "Relative horizontal normalization, uncomputed contact and complete off-shell marked source; not full physical amplitude."
 
 [[result]]
-id = "R1029"
+id = "R1034"
 exploration = "explorations/five-track-audit/g49-subleading/d374/INVARIANT.md"
 status = "proved"
 checked = "again"
@@ -8646,7 +8691,7 @@ why = "Exact radial integration by parts; threshold L=H/q and t=Tq profiles with
 weak = "Counterexample to incomplete cutoff/source transfer, not a physical string anomaly. Uniform gapped or exactly matched retained complement needed."
 
 [[result]]
-id = "R1030"
+id = "R1035"
 exploration = "explorations/five-track-audit/g49-subleading/d374/INVARIANT.md"
 status = "conditional"
 checked = "read"

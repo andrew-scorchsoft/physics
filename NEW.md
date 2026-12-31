@@ -239,6 +239,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N316](#n316) | A sharp geometric exclusion for mass that moves in separate grains | ✅ Proved | 🔎 Full search | In [G51](PAPERS.md#g51) |
 | [N319](#n319) | A proof of the D-instanton divisor sum for every k, and the factor of i it needs | 🔗 Conditional | 🔍 Light search | Maybe a paper |
 | [N322](#n322) | The leading one-instanton D⁶F⁴ coefficient on a D3-brane | 🔗 Conditional | 🔍 Light search | Maybe a paper |
+| [N323](#n323) | A weighted Euler integral and a charge-by-charge D⁶F⁴ test | 🔗 Conditional | 🔍 Light search | Worth a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -375,6 +376,7 @@ The strongest case comes first. None of these is ready yet.
 | **The probability of small balls at one growing radius in connected regular graphs** | [N254](#n254) | Matching leading growth cost with partial coverage and connected lower examples, plus an application to separate records. | Check for a general counting theorem with these hypotheses, review the connected constructions and distinguish the standard purity bound. Commission a fresh read of the complete manuscript before any publication decision. |
 | **One finite reference for two timing tests** | [N260](#n260) | An exact finite optimum and sharp crossover separate phase control from disturbance of neighbouring clocks. | Check the spectral priority with a specialist, identify a concrete restricted analyser and give finite onset examples. Keep universal gravitational claims out. |
 | **When a black hole and a uniform acceleration cost a split charge the same coherence** | [N292](#n292) | One reason covers scalar fields, light and trace-free tides at every radius, and says where the match ends. A blind calculation and a hostile referee agree with it. | Credit Teukolsky's 1973 thesis first. Say openly that Gal'tsov (1982) and Hartle (1973) could not be read. Use a turned bar and not a split mass for gravity. A fresh read of the complete manuscript. |
+| **A weighted bulk Euler integral for D-instanton photon amplitudes** | [N323](#n323) | The extra position moment supplies a charge-dependent test beyond the unmarked count, including a direct charge-two evaluation. | Full priority check and independent mathematical review. Keep any string application conditional pending the physical matching test. |
 
 ## Details
 
@@ -4635,6 +4637,19 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R1001](RESULTS.md#r1001)
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d367-d6f4/D6F4.md](explorations/five-track-audit/g49-subleading/d367-d6f4/D6F4.md)
 
+<a id="n323"></a>
+### N323 · A weighted Euler integral and a charge-by-charge D⁶F⁴ test
+
+🔗 Conditional · 🔍 Light search · Worth a paper
+
+- **Who could use it:** Instanton and brane amplitude calculations can test the relative-position insertion independently of the overall measure. Geometers can check a second moment of the noncompact bulk Euler form.
+- **Closest earlier work:** Garousi 1108.4782 predicts the modular function. SWY 2602.21281v1 and DHK hep-th/0011247 concern lower derivative or unmarked integrals. G49 gives the unweighted real integral. D367 gives the charge-one calibration.
+- **What we add:** We found no earlier example of the marked Ward transfer or this weighted integral. They give the leading charge factors without imposing modularity. Their physical interpretation still assumes a cycle, complete source matching and uniformity.
+- **What we searched:** 31 December 2026. Repository, arXiv full text, INSPIRE citations, web and GitHub under D3 instanton multipoles, ADHM observables, weighted Euler integrals, Hilbert schemes and S-duality. Public archive coverage incomplete.
+- **Paper:** Separate the mathematical result from the conditional string application. Obtain specialist scrutiny of the weighted boundary estimates and physical matching before any submission.
+- **The full record:** [R1023](RESULTS.md#r1023), [R1024](RESULTS.md#r1024), [R1025](RESULTS.md#r1025), [R1026](RESULTS.md#r1026)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d371/README.md](explorations/five-track-audit/g49-subleading/d371/README.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -4667,14 +4682,15 @@ Every result that still stands is either above or here.
 | [R1020](RESULTS.md#r1020) | D373 restricted worldsheet or source calculation and calibration; primary BCC literature overlaps and no settled priority or complete physical correction. |
 | [R1021](RESULTS.md#r1021) | D373 restricted worldsheet or source calculation and calibration; primary BCC literature overlaps and no settled priority or complete physical correction. |
 | [R1022](RESULTS.md#r1022) | D373 restricted worldsheet or source calculation and calibration; primary BCC literature overlaps and no settled priority or complete physical correction. |
-| [R1023](RESULTS.md#r1023) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
-| [R1024](RESULTS.md#r1024) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
-| [R1025](RESULTS.md#r1025) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
-| [R1026](RESULTS.md#r1026) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
-| [R1027](RESULTS.md#r1027) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
+| [R1027](RESULTS.md#r1027) | Checks and limitations on the modular inference. The supervertex is an explicit application of the known D-term construction and the annulus moment extends D367. |
 | [R1028](RESULTS.md#r1028) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
 | [R1029](RESULTS.md#r1029) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
 | [R1030](RESULTS.md#r1030) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
+| [R1031](RESULTS.md#r1031) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
+| [R1032](RESULTS.md#r1032) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
+| [R1033](RESULTS.md#r1033) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
+| [R1034](RESULTS.md#r1034) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
+| [R1035](RESULTS.md#r1035) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
 | [R11](RESULTS.md#r11) | The maths has a very close precedent (Makarov and Poltoratski), Mohsenvand gets the same integral another way, and our review couldn't show the formula was unpublished. |
 | [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |

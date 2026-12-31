@@ -707,6 +707,8 @@ Red outline: failed. Dashed outline: superseded.
 | [R1014](RESULTS.md#r1014) The actual retained SWY mixed Hessian would generate a mixed-ratio logarithm if improperly Gaussian-eliminated; fixed-stub projected mixed and ordinary ground propagators and the scalar determinant exclude that specific mechanism. | None | [D373](DIRECTIONS.md#d373) |
 | [R1018](RESULTS.md#r1018) In the flat spectator-matched horizontal two-X0 two-BCC NS section the internal excited-pair spin numerator is exactly 2θ₁(z/2)²θ₁(Jz)², vanishing pointwise at J=0 with zero first angle derivative. | None | [D374](DIRECTIONS.md#d374) |
 | [R1022](RESULTS.md#r1022) An explicit compact vertical ghost-only face of the actual ordinary NS/R χλ marked ground projection has nonzero finite primitive with the inverse-picture Y left unattached. | None | [D374](DIRECTIONS.md#d374) |
+| [R1023](RESULTS.md#r1023) At leading p¹⁰ on a single D3 in the specified tree prescription the two-photon disk and two linear relative displacements project onto r²[U+(|JXI|²+|JYI|²)/(4C)] at every fixed instanton charge. | None | [D375](DIRECTIONS.md#d375) |
+| [R1026](RESULTS.md#r1026) With G49's H1 cycle and measure, the stated complete tree matching and uniform expansion, the leading charge-k D⁶F⁴ amplitude on one D3 is 32π⁴ α′⁵ τ₂^(−5/2) exp(2πikτ) K stu times σ₂(k)/k^(3/2). At k=2 the numerical factor including π⁴ is 40√2 π⁴. | None | [D375](DIRECTIONS.md#d375) |
 
 ## The thread running through it
 
