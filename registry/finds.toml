@@ -5287,3 +5287,7 @@ why = "Explicit extension of an established contemporary disk-action test; no pr
 [[skip]]
 result = "R863"
 why = "Elementary Fourier transform of the previously derived finite tachyon representative."
+
+[[skip]]
+result = "R864"
+why = "Conditional rearrangement of the D312 and D315 inputs. The physical transfers are not established."

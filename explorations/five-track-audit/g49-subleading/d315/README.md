@@ -1,6 +1,6 @@
 # Can separated D-instanton amplitudes fix the first D3 correction?
 
-**D315 · 31 December 2026 · charge one · research note.** Andrew Ward set the question and audit brief. OpenAI Codex carried out the calculations, code and parallel AI checks. No specialist validation. [Audit ledger](AUDIT.md) · [Reproduction](RUN.md) · [Independent brief](CLAUDE-AUDIT.md).
+**D315 · 31 December 2026 · charge one · research note.** Andrew Ward set the question and audit brief. OpenAI Codex carried out the calculations, code and parallel AI checks. No specialist validation. [Audit ledger](AUDIT.md) · [Reproduction](RUN.md) · [Independent brief](CLAUDE-AUDIT.md) · [Claude audit](CLAUDE-REPORT.md).
 
 ## Specialist summary
 
@@ -128,3 +128,5 @@ The resolved index of [Dorey, Hollowood and Khoze v2](https://arxiv.org/pdf/hep-
 ## Decision
 
 A complete physical calculation must still extract the weighted saturated combination in a common physical source and neutral frame, or independently certify that the physical gluing calculation computes it, and bound or compute $\mathcal E$ with the same long-region subtraction and cycle. A nonzero contribution to either part alone is inconclusive. The sign and value of their sum decide the question. We have an exact reduction in a specified class, an explicit failure outside it and independent sector tests. We have no physical zero, nonzero coefficient, or general obstruction to one. Hold further correspondence.
+
+**Note added after the [Claude audit](CLAUDE-REPORT.md), 31 December 2026.** The word "must" above is too strong. If the stationary comparison of §5 also holds at half order, then p₂=B+2C+4E=0 and the two protected zeros give c_(1/2)=−2c m₂/3 in the local class, without the separated slopes. The soft-modulus relation would set c=0. Both transfers are unproved, so the physical coefficient is still open.

@@ -11,7 +11,7 @@ do
 done
 ```
 
-[Recorded standard output](outputs.txt) includes the 13 D315 checks and the successful predecessor commands. These are algebraic calculations, finite examples and quadrature. They do not run a superstring field theory solver.
+[Recorded standard output](outputs.txt) includes the 13 D315 checks and the successful predecessor commands. These are algebraic calculations, finite examples and quadrature. They do not run a superstring field theory solver. The four check_claude_*.py scripts were added later by the [Claude audit](CLAUDE-REPORT.md), also need NumPy, and are not in the recorded output.
 
 | Question | Independent calculation |
 |---|---|

@@ -4791,3 +4791,4 @@ Every result that still stands is either above or here.
 | [R861](RESULTS.md#r861) | Exact scoped Gaussian identities and power-counting, physical uniformity remains open. |
 | [R862](RESULTS.md#r862) | Explicit extension of an established contemporary disk-action test; no priority claim. |
 | [R863](RESULTS.md#r863) | Elementary Fourier transform of the previously derived finite tachyon representative. |
+| [R864](RESULTS.md#r864) | Conditional rearrangement of the D312 and D315 inputs. The physical transfers are not established. |

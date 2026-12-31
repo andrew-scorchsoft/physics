@@ -835,6 +835,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R861](#r861) | The leading spectator-free relative D3 scalar/gaugino shifts cancel exactly on the shared translated cycle, with affine correction for a regular Gaussian seagull mismatch. Direct analytic higher-spin heavy vertices are suppressed beyond the slope while exact light determinant sewing is required. | 🔗 Conditional | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-subleading/d345/UNIFORM.md) |
 | [R862](#r862) | The Compagnin–Schachner 2026 derivative quartic disk representative vanishes pointwise on each closed free-Maxwell selfdual or anti-selfdual first jet and has nonzero mixed helicity response; its contraction sum is 16 tr(A+)tr(A−)+32 tr(A+A−). | ✅ Proved | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-subleading/d345/DUAL-DISK.md) |
 | [R863](#r863) | The finite D330 coalesced classical RR representative has a momentum-dependent Fourier kernel including an exponential-integral term with a logarithmic expansion, despite constant total charge. The exterior line has finite second and logarithmically divergent fourth moment. | ✅ Proved | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-subleading/d345/UNIFORM.md) |
+| [R864](#r864) | In the D315 reduced class with its two protected zeros, the half-order is c½/m₂=(2p₂+3e₂−4e₁+e₀)/3 with p₂=B+2C+4E, without the separated slopes. If the BPS saddle fixes p₂=0 and a soft modulus acts as a τ derivative, it vanishes and 5S₀−7S₁+3S₂=0. | 🔗 Conditional | ⚪ No separate check | [notes](explorations/five-track-audit/g49-subleading/d315/CLAUDE-REPORT.md) |
 
 ## Details
 
@@ -9170,3 +9171,13 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** 🤖 Software-checked, meaning a proof checker confirmed every step
 - **Weak point:** Finite tachyon tangent coordinates, not transverse χ separation or the actual quantum physical soft source.
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d345/UNIFORM.md)
+
+<a id="r864"></a>
+### R864 · 🔗 Conditional
+
+**In the D315 reduced class with its two protected zeros, the half-order is c½/m₂=(2p₂+3e₂−4e₁+e₀)/3 with p₂=B+2C+4E, without the separated slopes. If the BPS saddle fixes p₂=0 and a soft modulus acts as a τ derivative, it vanishes and 5S₀−7S₁+3S₂=0.**
+
+- **Why:** Exact elimination for arbitrary A to F and eₙ. The geometric slopes in D345 are zero too, reached from a different input.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** Extends the 2p₂/3 form already in D312. The BPS transfer to the projected action, the soft relation in one subtraction and uniformity are assumed. No physical coefficient follows.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d315/CLAUDE-REPORT.md)
