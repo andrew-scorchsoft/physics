@@ -4956,7 +4956,7 @@ verdict = "PARTIAL. Strong conditional physical calibration theorem, exact indep
 [[direction]]
 id = "D313"
 title = "Can protected D3 gravitational and mixed couplings calibrate the complete first subleading D4F4 instanton coefficient?"
-status = "idea"
+status = "active"
 question = "Do protected R² and D²RF² local Fourier coefficients probe precisely the same reduced n=0 and n=1 moments, with p2 fixed by the physical BPS minimum, thereby proving half-order cancellation?"
 why = "The three protected calibration equations fix the entire reduced quotient if matched physically; this avoids equating individual chart-dependent ghost and auxiliary coefficients to zero."
 first = "Run independent Pro parallel proof/refutation of D312 protected calibration, including exact true-Goldstino orbit/soft closed probe, D9 source normal form, BV and IR uniformity. If established, compute ordinary gs correction."
