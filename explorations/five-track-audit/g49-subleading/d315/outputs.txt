@@ -1,0 +1,165 @@
+=== check_attack.py ===
+parity, q, (weight size, highest multiplicity) 0 2 [(0, 0), (4, 0)]
+parity, q, (weight size, highest multiplicity) 0 4 [(40, 0), (0, 0), (6, 0)]
+parity, q, (weight size, highest multiplicity) 0 6 [(0, 0), (72, 0), (0, 0), (4, 0)]
+parity, q, (weight size, highest multiplicity) 0 8 [(140, 0), (0, 0), (40, 0), (0, 0), (1, 1)]
+parity, q, (weight size, highest multiplicity) 1 2 [(0, 0), (4, 0)]
+parity, q, (weight size, highest multiplicity) 1 4 [(40, 0), (0, 0), (6, 0)]
+parity, q, (weight size, highest multiplicity) 1 6 [(0, 0), (72, 0), (0, 0), (4, 0)]
+parity, q, (weight size, highest multiplicity) 1 8 [(140, 0), (0, 0), (40, 0), (0, 0), (1, 1)]
+Mixed null momentum and transverse sign lifts OK
+Analytic neutral density shifts [3, 3/2, 1]
+Regular block dimension, cokernel 5 3
+Negative-grade loophole moment ratio 4/3
+
+=== check_bridge.py ===
+saturated density [-4*C + Q, -8*B/7 - 20*C/7 - 6*P/7 + Q, -16*B/9 - 20*C/9 - 20*P/9 + Q] kernel [0, 1/4, 1/4, 1]
+m2=16/(5 sqrt(pi)); two-point error in L with P1 unfixed: 8*P
+two protected projections alone permit 2/3 in m2 units
+
+=== check_cell.py ===
+DD finite difference / pure matter = (B*u - 1)/(4*a*u) contour constant B/(4a)
+a=3 B=2: matched 0, unmatched sew 1/6
+Screen symmetry, Beta recursion, I'(0)=4π, Gamma normalisation OK
+isolated transverse-pole finite phase passes
+
+=== check_final.py ===
+Vacuum and photon character tests passed
+All-bottom unit spinor mean 14/15 mass response 224/(75*sqrt(pi))
+Eight-lambda response, columns P1 P2 P3 q [[0, 0, -4, 1], [-6/7, -8/7, -20/7, 1], [-20/9, -16/9, -20/9, 1]]
+Weighted invariant and two failure controls passed
+Ungraded control, lower Ward, hard and extra-radius tests 0 0 -1/80
+
+=== check_ghost_reduction.py ===
+A (-2*p**4*q**2*u**2 + p**4*q**2*u - p**4*q**2 + 3*p**4*q*u**2 + p**4*q*u - 2*p**4*u**2 + 4*p**3*q**3*u**2 - 2*p**3*q**3*u + 2*p**3*q**3 + 2*p**3*q**2*u**3 - 7*p**3*q**2*u**2 - p**3*q**2*u - 3*p**3*q*u**3 + 3*p**3*q*u**2 + 2*p**3*u**3 - 2*p**2*q**4*u**2 + p**2*q**4*u - p**2*q**4 + 2*p**2*q**3*u**3 - 7*p**2*q**3*u**2 - p**2*q**3*u - 4*p**2*q**2*u**4 + 2*p**2*q**2*u**3 + 22*p**2*q**2*u**2 + 6*p**2*q*u**4 - 8*p**2*q*u**3 - 12*p**2*q*u**2 - 4*p**2*u**4 + 6*p**2*u**3 + 3*p*q**4*u**2 + p*q**4*u - 3*p*q**3*u**3 + 3*p*q**3*u**2 + 6*p*q**2*u**4 - 8*p*q**2*u**3 - 12*p*q**2*u**2 - 4*p*q*u**4 + 8*p*q*u**3 + 8*p*q*u**2 + 2*p*u**4 - 4*p*u**3 - 2*q**4*u**2 + 2*q**3*u**3 - 4*q**2*u**4 + 6*q**2*u**3 + 2*q*u**4 - 4*q*u**3)/(16*p*q*(p - q)**2*(p - u)*(q - u)*(u - 1))
+u (-2*p**4*q**2*u**2 + 2*p**4*q**2*u - p**4*q**2 + p**4*q*u**3 + p**4*q*u - p**4*u**2 + 4*p**3*q**3*u**2 - 4*p**3*q**3*u + 2*p**3*q**3 - 2*p**3*q**2*u**2 - p**3*q**2*u - p**3*q*u**4 + p**3*q*u**2 + p**3*u**3 - 2*p**2*q**4*u**2 + 2*p**2*q**4*u - p**2*q**4 - 2*p**2*q**3*u**2 - p**2*q**3*u - 2*p**2*q**2*u**4 + 2*p**2*q**2*u**3 + 12*p**2*q**2*u**2 + p**2*q*u**5 + 4*p**2*q*u**4 - 10*p**2*q*u**3 - 6*p**2*q*u**2 - 3*p**2*u**4 + 6*p**2*u**3 + p*q**4*u**3 + p*q**4*u - p*q**3*u**4 + p*q**3*u**2 + p*q**2*u**5 + 4*p*q**2*u**4 - 10*p*q**2*u**3 - 6*p*q**2*u**2 - 6*p*q*u**5 + 6*p*q*u**4 + 10*p*q*u**3 + 4*p*q*u**2 + 3*p*u**5 - 4*p*u**4 - 4*p*u**3 - q**4*u**2 + q**3*u**3 - 3*q**2*u**4 + 6*q**2*u**3 + 3*q*u**5 - 4*q*u**4 - 4*q*u**3 - 2*u**5 + 4*u**4)/(8*p*q*u*(p - q)**2*(p - u)*(q - u)*(u - 1)**2)
+X 1/16
+p/q exchange, X and section limit checks passed.
+PASS (1/3, 1/6, 2/3) [-517/864, 467/192, 1/16]
+PASS (1/3, 1/9, 7/9) [-1153/2016, 401/224, 1/16]
+PASS (1/3, -1/2, 3/2) [65/576, -7439/13440, 1/16]
+PASS (2/5, 1/5, 7/10) [-9013/14000, 3491/1680, 1/16]
+PASS (2/5, 2/15, 4/5) [-14069/24000, 1099/720, 1/16]
+PASS (2/5, -1/2, 3/2) [1063/7920, -851/1584, 1/16]
+PASS (5/7, 5/14, 6/7) [-26881/32928, 6803/6720, 1/16]
+PASS (5/7, 5/21, 19/21) [-133727/208544, 18019/21280, 1/16]
+PASS (5/7, -1/2, 3/2) [93883/251328, -409307/359040, 1/16]
+PASS (7/11, 3/17, -1/5) [-985524521/133681152, -51796816889/170139648, 1/16]
+PASS (-2/3, 7/5, 11/3) [50929147/717436720, 710593209/3587183600, 1/16]
+All 33 exact coefficients matched the full determinant.
+
+=== check_ir.py ===
+P79 position 1/(1536*pi**3*(S + T)**3) at 3,5 1/(786432*pi**3)
+moving cuts 1/(12288*pi**3) times t^6 times 1 -15/2 t +O(t^2)
+t 0.125 long-long 4.428241738277e-12 sum 4.100994673818e-8
+t 0.125 long-long 2.373260806608e-11 sum 4.100994673818e-8
+t 0.0625 long-long 1.012031536587e-13 sum 4.100994673818e-8
+t 0.0625 long-long 4.591871314134e-13 sum 4.100994673818e-8
+SWY-normalised massless products through u^4 [15/4, 35/4, 63/8]
+pair threshold pi**3/12288 times (p²)^3 log(p²)
+D3 photon tensor transverse, scalar exchange and seagull cancel
+uniform local remainder powers 3/2, 2 and 3 checked
+scalar mismatch per m_n 3*sqrt(pi)*alpha*t/(2*L)
+finite form-factor mismatch and derivative contact checked
+
+=== check_negative.py ===
+all-bottom pairings [4, 1, 1] radial ratio 16/(5*sqrt(pi)) two-photon minimum theta 4
+
+=== check_ordinary.py ===
+Transfer 1 [5, -7, 3]
+Transfer 2 [525/128, -735/64, 567/32, -825/64, 455/128]
+Extremal monomials compared 29
+Connected upper lists 18 44 before saturation and spin projection
+k=2 Tr H and Tr H² 1 1
+k=2 Tr H and Tr H² 1 1/2
+BPS normalisation, massive scaling and curvature checks passed
+
+=== check_poles.py ===
+rank(P), rank(Q), P Q 3 5 Matrix([[0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0]])
+L response to the eight cells Matrix([[6, -2, -12, 12, -8, 12, -8, -20]]) stub term Matrix([[0]])
+opposite BPZ and momentum reversals preserve the same ordered numerator
+three collar coefficients=0, finite pole remainder=2 log(alpha)
+physical active strengths: each null, mixed trace=8
+
+=== check_quantum.py ===
+odd frames: inverse determinant and defect identity pass; 3 nonzero closure contractions
+fixed physical source Jacobian: pass; +10y and -10y cancel
+SU(4) singlets by degree and twice left weight: {0: [0], 4: [-4, -2, 0, 2, 4], 8: [0]}
+Spin(10) scalar disk traceless harmonics: {2: [0, 0], 4: [0, 0, 0], 6: [0, 0, 0, 0], 8: [0, 0, 0, 0, 1]}
+PCO exponent, disk position cancellation and conditional rank 8: pass
+
+=== check_theta_tensor.py ===
+SWY (3.10), all 81 Grassmann tensor entries including sign and coefficient 1536 pass
+
+=== check_transfer_independent.py ===
+Checked extreme moments 1 7
+Checked extreme moments 2 22
+Relative h coefficient density - (2*P*n*(2*n + 1) + 8*Q*n + 20*S)/(2*n + 5)
+BPS via highest two n powers passed
+Spin products via Laplacian passed
+Two unequal cuts and phase threshold passed
+Connected insertions and unsaturated pairs passed
+Heat derivative, scalar boundary, unequal seagull and source rescaling passed
+
+=== check_wall.py ===
+Exterior average and interior control, stripped: (B**2*q + 2*B*alpha + a**2*q)/(8*a*alpha) -(B*q + 2*alpha)/(4*a*q)
+Two real boundary insertions and both contour windings pass
+Angular derivative FP 12.566370614359 normalised slope 1/(8*pi)
+Protected slopes independently inferred 0.0397887 0.0397887
+Tangential current zero. Transverse component -2*I RR ranks [2, 4, 6] spin rank 8+8
+
+=== Predecessor commands with exit status zero ===
+0 check.py
+0 ../g49-physical-action/d307/check.py
+0 d309/check.py
+0 d309/check_fermion.py
+0 d309/check_referee.py
+0 d309/check_shift.py
+0 d309/check_source_ward.py
+0 d310/check_finite_source.py
+0 d310/check_heat_bps.py
+0 d310/check_heat_numeric.py
+0 d310/check_soft.py
+0 d310/check_theta.py
+0 d311/check_annulus_massive.py
+0 d311/check_elliptic.py
+0 d311/check_fermion.py
+0 d311/check_formfactor_tail.py
+0 d311/check_ghost.py
+0 d311/check_ghost_edges.py
+0 d311/check_ghost_edges_second.py
+0 d311/check_index.py
+0 d311/check_source_map.py
+0 d311/check_vertical_edge.py
+0 d312/check_component_ward.py
+0 d312/check_cyclic_aux4.py
+0 d312/check_cyclic_vertical.py
+0 d312/check_four_ghost.py
+0 d312/check_fp_descent.py
+0 d312/check_goldstino.py
+0 d312/check_metric_bv.py
+0 d313/check_calibration.py
+0 d313/check_cylinder.py
+0 d313/check_lambert.py
+0 d313/check_r2.py
+0 d313/check_rf2.py
+0 d313/check_scalar.py
+0 d313/check_tree.py
+0 d313/check_uniform.py
+0 d314/check_blind_soft.py
+0 d314/check_contact.py
+0 d314/check_moment_ladder.py
+0 d314/check_nsns_glue_review.py
+0 d314/check_nsns_local.py
+0 d314/check_odd_orbit.py
+0 d314/check_projected_block.py
+0 d314/check_residues.py
+0 d314/check_soft_contact.py
+0 d314/check_spectators.py
+0 d314/check_uniform_limits.py
+0 explorations/five-track-audit/g49-subleading/../g49-physical-action/d308/check_bound_d308.py
+0 explorations/five-track-audit/g49-subleading/../g49-physical-action/d308/check_d308_cycle_referee.py
+0 explorations/five-track-audit/g49-subleading/../g49-physical-action/d308/check_d308_normal.py
+0 explorations/five-track-audit/g49-subleading/../g49-physical-action/d308/check_d308_specialist.py
+0 explorations/five-track-audit/g49-subleading/../g49-physical-action/d308/check_valley_family.py
+0 explorations/five-track-audit/g49-subleading/../g49-physical-action/d308/d308_check_tachyon.py

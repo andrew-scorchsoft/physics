@@ -33,7 +33,7 @@ unchanged on interchanging Z,T in the path. The old average is −(Z+T)/8. The m
     lim_{q→0} 2i/(Z−T) [−ZT/(4Y)+(Z+T)/8]
        = (B−1/u)/(4a) = G(y)/2.
 
-This is a nonzero endpoint check, including the puncture pole, for every admissible fixed u. For an averaged pair on the two closed halves the difference is zero. For the contour, its finite part is B/(4a). In the oriented gluing convention with increasing coordinate from central cell **to** DD, the vertical integral of ∂ξ gives end minus start, the negative of the primitive defined above. The compensating sew has precisely the opposite value in units with the common 1/C removed. The formal choice a=3, B=2 gives a spurious +1/6 if only the sew is changed (use a sufficiently small coordinate patch). The rational identity and this matched prescription are the result. It is not an independent calculation of the full real cyclic string-field orientation or a licence to put a PCO on an excised node. The common symmetric zero needs no absolute sign choice.
+This is a nonzero endpoint check, including the puncture pole, for every admissible fixed u. For an averaged pair on the two closed halves the difference is zero. For the contour, its finite part is B/(4a). In the oriented gluing convention with increasing coordinate from central cell **to** DD, the vertical integral of ∂ξ gives end minus start, the negative of the primitive defined above. The compensating sew has precisely the opposite value in units with the common 1/C removed. The formal choice a=3, B=2 gives a spurious +1/6 if only the sew is changed (use a sufficiently small coordinate patch). The rational identity and this matched prescription are the result. It is not an independent calculation of the full real cyclic string-field orientation or a licence to put a PCO on an excised node. The common symmetric zero needs no absolute sign choice. [An independent check](WALL-REVIEW.md) supplies real placements, a wrong-contour control and the limitations of an orientation comparison with Agmon et al. (D.24).
 
 ## 3. Continuation and the local limit
 
@@ -46,7 +46,7 @@ For h>0 subtract the whole light propagator before the soft expansion. The symme
     ⟨(χ·k⊥/k∥²) exp(i d k⊥·χ)⟩_{χ|r₀}
       = −i d/(2r₀) exp(−d² k⊥²/(4r₀)),
 
-using k∥²=−k⊥². With the g r₀ spectator factor it costs g. This includes a finite term lost by just setting the numerator to zero. A different hard phase K replaces d k⊥² in the numerator before division by d k⊥²+K·k⊥ and can leave a soft pole. Subtract at nonzero momentum. We have not fixed every restored pole.
+using k∥²=−k⊥². With the g r₀ spectator factor it costs g. This includes a finite term lost by just setting the numerator to zero. An extra phase exp(i K·χ) gives −i(d k⊥²+K·k⊥) exp[−(d k⊥+K)²/(4r₀)]/(2r₀ k⊥²) and can leave a soft pole. Subtract at nonzero momentum. We have not fixed every restored pole.
 
 For two off-shell external mixed states the Ward variation contains Q_B W terms. At fixed collars the NS primary mass-shell defect is O(h). Linear χ terms can carry momentum, but the derivative-free analytic scalar has only powers of h. If the massive sum converges with a bounded first derivative and the symmetric continuation is used, |C(h)|≤Kh. The six-dimensional Gaussian gives r₀⟨h⟩=3, hence a local absolute bound 3Kg with the full leading normalisation for every n. This argument fails if an inverse light eigenvalue remains. The full h>0 PCO chains and general ordered soft subtraction are open.
 
