@@ -278,7 +278,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D311 · Can the exact BPS fluctuation prefactor fix the remaining D3 instanton correction?](#d311) | Done | Does a full normalised physical linear-source partition agree with a BPS trace or exact Ward identity in a uniform large-rescaled-source, small-field limit, fixing p0 and p1? |
 | Not yet | [D312 · Do the remaining projected auxiliary and ghost boundaries exhaust the finite D3 instanton half-order?](#d312) | Done | Can a single cyclic sewing and BV subtraction prescription fix the remaining ξW4, ξ²W², six-W and spectator gauge measure finite combinations and prove the physical coefficient or an obstruction? |
 | Not yet | [D313 · Can protected D3 gravitational and mixed couplings calibrate the complete first subleading D4F4 instanton coefficient?](#d313) | Done | Do protected R² and D²RF² local Fourier coefficients probe precisely the same reduced n=0 and n=1 moments, with p2 fixed by the physical BPS minimum, thereby proving half-order cancellation? |
-| Not yet | [D314 · Does one projected mixed Hessian reproduce both the separated spin poles and the physical photon sources?](#d314) | Idea | In one cyclic background-field prescription, does the weighted combination of three separated residues and the second difference of the chiral spectator discrepancies vanish uniformly? |
+| Not yet | [D314 · Does one projected mixed Hessian reproduce both the separated spin poles and the physical photon sources?](#d314) | Done | In one cyclic background-field prescription, does the weighted combination of three separated residues and the second difference of the chiral spectator discrepancies vanish uniformly? |
+| Not yet | [D315 · Can one symmetry-adapted projected soft cell close the charge-one physical D3 matching?](#d315) | Idea | Does a common open–closed BV prescription give the same finite chiral soft insertion, projected Hessian and true Goldstino density after all ξ, Ramond, PCO, and retained pole partners are included? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
 | Not yet | [D34 · Keep the gravity law fixed as precision improves](#d34) | Done | Can one fixed analytic action realise the noisy shear lower bounds at arbitrarily many error scales with the same measured mass, charge and chemical potential? |
@@ -4186,17 +4187,33 @@ Do protected R² and D²RF² local Fourier coefficients probe precisely the same
 <a id="d314"></a>
 ### D314 · Does one projected mixed Hessian reproduce both the separated spin poles and the physical photon sources?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 In one cyclic background-field prescription, does the weighted combination of three separated residues and the second difference of the chiral spectator discrepancies vanish uniformly?
 
 - **Why it matters:** This would decide the charge-one D3 half-order without a full high-point tree reconstruction or an isolated gauge Jacobian.
 - **First step:** Keep h positive, compare gluing variations to two actual photon insertions in the mixed NS and Ramond Hessian, and compute the weighted residual of D313. Include the eight- and nine-bulk-state soft comparison.
 - **What would kill it:** An uncompensated matched residue, boundary or nonuniform layer, or a proof of the common transfer including coincident separation. A change of one local coordinate alone is inconclusive.
+- **How it ended:** Finite-regulator bottom-photon/flux equivalence and canonical collar-invariant spin-pole check; common projected block completion, radial residual and coercivity bounds. Constant NSNS/RR local scalar zero in specified schemes, explicit off-Siegel ghost contact and classical broken-orbit candidate. True regulated source transfer, neutral chart and outer cycle not established.
 - **Grows from:** [R776](RESULTS.md#r776), [R777](RESULTS.md#r777), [R778](RESULTS.md#r778), [R779](RESULTS.md#r779), [R780](RESULTS.md#r780)
 - **What we saw:** The moment combination F−2D+2E removes the high-valence radial sectors, and common affine scalar discrepancies drop out.
 - **Closest published work:** SWY 2602.21281v1, LSWY 1503.02077, Green and Gutperle hep-th/9604091, Morales et al. hep-th/9801183. Searched: 31 December 2026 D313 primary screen and follow-up searches for D3 subleading mixed disks, bulk dilatinos and flux or spin cylinders. No common regulated comparison located.
-- **Working notes:** [explorations/five-track-audit/g49-subleading/d313/TRANSFER.md](explorations/five-track-audit/g49-subleading/d313/TRANSFER.md)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d314/README.md](explorations/five-track-audit/g49-subleading/d314/README.md)
+
+<a id="d315"></a>
+### D315 · Can one symmetry-adapted projected soft cell close the charge-one physical D3 matching?
+
+**Not scored yet · Idea**
+
+Does a common open–closed BV prescription give the same finite chiral soft insertion, projected Hessian and true Goldstino density after all ξ, Ramond, PCO, and retained pole partners are included?
+
+- **Why it matters:** D314 fixes the three pole tests in a common quadratic representation and isolates a concrete chart-dependent scalar contact. A matched physical source and uniform remainder could prove or falsify the entire remaining half-order, without repeating high-valence radial calculations.
+- **First step:** Extend the matched coincident symmetric B.1/DD scalar–ξ–WW cell to h>0 and the true odd orbit; compare the full chiral soft sources and projected null module in that same prescription. Audit fixed IR subtraction, annulus transport and physical cycle.
+- **What would kill it:** A matched regulator-independent non-affine source discrepancy or nonzero weighted residue, or complete common physical matching and uniformity with zero residual. A scheme-dependent bare contact alone is inconclusive.
+- **Grows from:** [R781](RESULTS.md#r781), [R782](RESULTS.md#r782), [R783](RESULTS.md#r783), [R784](RESULTS.md#r784), [R785](RESULTS.md#r785), [R786](RESULTS.md#r786), [R787](RESULTS.md#r787)
+- **What we saw:** D314 explicit ghost coordinate jet, NSNS/RR constant background checks, and full projected W/R block reconstruction.
+- **Closest published work:** SWY 2602.21281v1; Maccaferri–Vošmera 2103.04921; Moosavian–Sen–Verma 1907.10632; Alexandrov–Sen–Stefański 2110.06949; Sen 2002.04043. Searched: 31 December 2026: D314 independent prior screen, primary open–closed SFT and localised NS mass calculations. No regulator-complete physical matching found.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d314/README.md](explorations/five-track-audit/g49-subleading/d314/README.md)
 
 <a id="d32"></a>
 ### D32 · How accurately can noisy shear spectra reveal a horizon?

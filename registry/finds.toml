@@ -5143,3 +5143,31 @@ why = "Local component restriction used in a matching calculation. Independent p
 [[skip]]
 result = "R780"
 why = "Specialised elementary asymptotic estimate and diagnostic counterexample."
+
+[[skip]]
+result = "R781"
+why = "Subtraction and source-transfer diagnostic; the whole physical matching is still conditional and boundary Wilson variation is established physics."
+
+[[skip]]
+result = "R782"
+why = "Elementary weighted Gamma difference identity and a specialised mathematical falsification example."
+
+[[skip]]
+result = "R783"
+why = "Useful sufficient asymptotic estimate for this calculation; actual physical regularity and the global cycle remain open."
+
+[[skip]]
+result = "R784"
+why = "Elementary null-module transport theorem; the novel physical application has not been completed."
+
+[[skip]]
+result = "R785"
+why = "Application of established localisation and doubled SFT structure to the precise background test; finite-momentum transfer remains open."
+
+[[skip]]
+result = "R786"
+why = "Explicit scheme-dependent soft contact calculation, without an invariant physical coefficient."
+
+[[skip]]
+result = "R787"
+why = "A proposed application of known open–closed gauge transformations to the mixed null module, with physical transport still conditional."

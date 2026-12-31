@@ -4755,3 +4755,10 @@ Every result that still stands is either above or here.
 | [R778](RESULTS.md#r778) | Specific cell and cross-check of protected amplitudes. No priority claim for the disk form factor or full complex source. |
 | [R779](RESULTS.md#r779) | Local component restriction used in a matching calculation. Independent priority as a supervertex classification has not been established. |
 | [R780](RESULTS.md#r780) | Specialised elementary asymptotic estimate and diagnostic counterexample. |
+| [R781](RESULTS.md#r781) | Subtraction and source-transfer diagnostic; the whole physical matching is still conditional and boundary Wilson variation is established physics. |
+| [R782](RESULTS.md#r782) | Elementary weighted Gamma difference identity and a specialised mathematical falsification example. |
+| [R783](RESULTS.md#r783) | Useful sufficient asymptotic estimate for this calculation; actual physical regularity and the global cycle remain open. |
+| [R784](RESULTS.md#r784) | Elementary null-module transport theorem; the novel physical application has not been completed. |
+| [R785](RESULTS.md#r785) | Application of established localisation and doubled SFT structure to the precise background test; finite-momentum transfer remains open. |
+| [R786](RESULTS.md#r786) | Explicit scheme-dependent soft contact calculation, without an invariant physical coefficient. |
+| [R787](RESULTS.md#r787) | A proposed application of known open–closed gauge transformations to the mixed null module, with physical transport still conditional. |

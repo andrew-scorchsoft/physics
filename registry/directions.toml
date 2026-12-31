@@ -4972,7 +4972,7 @@ verdict = "PARTIAL. The analytic test is stronger. The actual square-root coeffi
 [[direction]]
 id = "D314"
 title = "Does one projected mixed Hessian reproduce both the separated spin poles and the physical photon sources?"
-status = "active"
+status = "done"
 question = "In one cyclic background-field prescription, does the weighted combination of three separated residues and the second difference of the chiral spectator discrepancies vanish uniformly?"
 why = "This would decide the charge-one D3 half-order without a full high-point tree reconstruction or an isolated gauge Jacobian."
 first = "Keep h positive, compare gluing variations to two actual photon insertions in the mixed NS and Ramond Hessian, and compute the weighted residual of D313. Include the eight- and nine-bulk-state soft comparison."
@@ -4981,4 +4981,20 @@ from = ["R776", "R777", "R778", "R779", "R780"]
 spark = "The moment combination F−2D+2E removes the high-valence radial sectors, and common affine scalar discrepancies drop out."
 closest = "SWY 2602.21281v1, LSWY 1503.02077, Green and Gutperle hep-th/9604091, Morales et al. hep-th/9801183."
 searched = "31 December 2026 D313 primary screen and follow-up searches for D3 subleading mixed disks, bulk dilatinos and flux or spin cylinders. No common regulated comparison located."
-notes = "explorations/five-track-audit/g49-subleading/d313/TRANSFER.md"
+notes = "explorations/five-track-audit/g49-subleading/d314/README.md"
+outcome = "Finite-regulator bottom-photon/flux equivalence and canonical collar-invariant spin-pole check; common projected block completion, radial residual and coercivity bounds. Constant NSNS/RR local scalar zero in specified schemes, explicit off-Siegel ghost contact and classical broken-orbit candidate. True regulated source transfer, neutral chart and outer cycle not established."
+verdict = "PARTIAL. Stronger explicit projected tests; the physical half-order is not calculated."
+
+[[direction]]
+id = "D315"
+title = "Can one symmetry-adapted projected soft cell close the charge-one physical D3 matching?"
+status = "idea"
+question = "Does a common open–closed BV prescription give the same finite chiral soft insertion, projected Hessian and true Goldstino density after all ξ, Ramond, PCO, and retained pole partners are included?"
+why = "D314 fixes the three pole tests in a common quadratic representation and isolates a concrete chart-dependent scalar contact. A matched physical source and uniform remainder could prove or falsify the entire remaining half-order, without repeating high-valence radial calculations."
+first = "Extend the matched coincident symmetric B.1/DD scalar–ξ–WW cell to h>0 and the true odd orbit; compare the full chiral soft sources and projected null module in that same prescription. Audit fixed IR subtraction, annulus transport and physical cycle."
+kill = "A matched regulator-independent non-affine source discrepancy or nonzero weighted residue, or complete common physical matching and uniformity with zero residual. A scheme-dependent bare contact alone is inconclusive."
+from = ["R781", "R782", "R783", "R784", "R785", "R786", "R787"]
+spark = "D314 explicit ghost coordinate jet, NSNS/RR constant background checks, and full projected W/R block reconstruction."
+closest = "SWY 2602.21281v1; Maccaferri–Vošmera 2103.04921; Moosavian–Sen–Verma 1907.10632; Alexandrov–Sen–Stefański 2110.06949; Sen 2002.04043."
+searched = "31 December 2026: D314 independent prior screen, primary open–closed SFT and localised NS mass calculations. No regulator-complete physical matching found."
+notes = "explorations/five-track-audit/g49-subleading/d314/README.md"
