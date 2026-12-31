@@ -8437,3 +8437,75 @@ exploration = "explorations/five-track-audit/g49-subleading/d367-onshell/ONSHELL
 status = "false"
 claim = "An even flux energy and the protected R² and D²RF² rows are enough to make the four-photon half-order vanish."
 why = "A correction c on each closed-string leg passes all three and leaves −2c/3."
+
+[[result]]
+id = "R1007"
+exploration = "explorations/five-track-audit/g49-subleading/d372/MASSLESS.md"
+status = "conditional"
+checked = "again"
+claim = "The leading matched Green–Gutperle relative scalar, lifted-gaugino, ordinary photon and abelian ghost block gives no mixed-ratio logarithm or new first half-order curvature."
+why = "Exact shifted mixed action with transported marks; finite point-scalar rank-six determinant and analytic fixed-stub derivative covariances. Independent checks of the Gaussian and spinor selection."
+weak = "Restricted leading-source chart; nonrelative vertices, full finite quantum contact and source matching remain unknown."
+
+[[result]]
+id = "R1008"
+exploration = "explorations/five-track-audit/g49-subleading/d372/WORLDSHEET.md"
+status = "conditional"
+checked = "again"
+claim = "The actual leading two-photon mixed-ground sew with an external stretched pair has ordering sum (3h I−Jσ₃)/(h²−J²); complementary short-strip subtraction is entire and its leading half-order term is radial."
+why = "Both Pauli orderings with the physical SWY current and canceled ordinary momentum pole, exact finite strip factor and identity-descendant contact."
+weak = "Does not evaluate finite compact two-boundary-changing oscillator, complete ghost and vertical chain."
+
+[[result]]
+id = "R1009"
+exploration = "explorations/five-track-audit/g49-subleading/d372/PRIOR-DENSITY.md"
+status = "conditional"
+checked = "again"
+claim = "The true two-boundary-changing annulus scalar ground sew separates the discrete mixed gap from four-dimensional ordinary momentum; the apparent fixed-fraction logarithm cancels against the endpoint wedges."
+why = "Primary Coudarchet–Partouche and Abel–Goodsell annulus measure and actual SWY scalar three-point residue, exact independent positive-stub integrals and two numerical wedges."
+weak = "Only the specified long/cap chart. No transfer of their compact on-shell calculation to the full noncompact fluxed off-shell vertex."
+
+[[result]]
+id = "R1010"
+exploration = "explorations/five-track-audit/g49-subleading/d372/EVEN-BV.md"
+status = "conditional"
+checked = "again"
+claim = "In the seven-pair SWY leading auxiliary chart the action-induced even one-ghost trace of analytic Q-closed weight-six V=QΨ is Q-exact with an explicitly flux-independent primitive; it need not vanish."
+why = "Exact anticommutator of the Gaussian contraction and Q, independent sign and grade audit, 213 exterior fixtures and a nonzero allowed reference deformation."
+weak = "The nonzero deformation is a model, not a computed string vertex; full quantum BV trace and marked source uncomputed."
+
+[[result]]
+id = "R1011"
+exploration = "explorations/five-track-audit/g49-subleading/d372/FLUX.md"
+status = "conditional"
+checked = "again"
+claim = "The compact BPS central-charge defect has a uniform complex analytic disk in the active flux across the decompactification limit; regular long tree profiles have cutoff-uniform cubic estimates."
+why = "Explicit branch roots and rationalization, disk lift energy bound on compact moduli, dyadic infrared convolution bounds and independent checks."
+weak = "Not a construction of the stationary string branch or proof of physical hard source transfer; parity alone admits |F|³."
+
+[[result]]
+id = "R1012"
+exploration = "explorations/five-track-audit/g49-subleading/d372/MIXED-LOG.md"
+status = "proved"
+checked = "again"
+claim = "In the actual leading radial measure, mixed-log density multipliers R L and H L have calibrated two-row curvatures −1/6 and +1/6; the matched scalar divergence times L has zero curvature."
+why = "Independent Gamma/digamma derivations and quadrature; both adjustable counterterms versus fixed-q second difference kept distinct."
+weak = "Dimensionless row calibration with both R,H counterterms adjustable; no claim physical log coefficient or equality of its two multipliers."
+
+[[result]]
+id = "R1013"
+exploration = "explorations/five-track-audit/g49-subleading/d372/MIXED-LOG.md"
+status = "conditional"
+checked = "again"
+claim = "The finite Q homotopy can include a simple mixed logarithm log(h/(g r)) times polynomial coefficients without changing the subtracted source-dependent quartic response under matched source-difference boundary conditions."
+why = "K annihilates h and r; paired scaling yields logarithmic majorants, marginal primitive gains two powers in the source difference. Independent flux reviewer checks boundary condition."
+weak = "Exact flattened charge, symmetries, lower Laurent bound and common source subtraction assumed. No arbitrary ratio functions or extra singular support."
+
+[[result]]
+id = "R1014"
+exploration = "explorations/five-track-audit/g49-subleading/d372/NONUNIFORM.md"
+status = "conditional"
+checked = "again"
+claim = "The actual retained SWY mixed Hessian would generate a mixed-ratio logarithm if improperly Gaussian-eliminated; fixed-stub projected mixed and ordinary ground propagators and the scalar determinant exclude that specific mechanism."
+why = "Actual Hessian eigenvalues, rank-six point-source determinant and explicit weak-coupling remainder; two-number Route B audit distinguishes matched effective q from bare separated slope."
+weak = "Remaining nonuniform compact/marked seam and effective physical q transfer are open."

@@ -5827,3 +5827,35 @@ why = "Closes one of our own routes, using published superfields and coefficient
 [[skip]]
 result = "R1003"
 why = "A warning about our own argument. The freedom was already noted in SYMMETRY.md."
+
+[[skip]]
+result = "R1007"
+why = "D372 restricted extension or calibration using published ingredients; no settled priority or complete physical coefficient."
+
+[[skip]]
+result = "R1008"
+why = "D372 restricted extension or calibration using published ingredients; no settled priority or complete physical coefficient."
+
+[[skip]]
+result = "R1009"
+why = "D372 restricted extension or calibration using published ingredients; no settled priority or complete physical coefficient."
+
+[[skip]]
+result = "R1010"
+why = "D372 restricted extension or calibration using published ingredients; no settled priority or complete physical coefficient."
+
+[[skip]]
+result = "R1011"
+why = "D372 restricted extension or calibration using published ingredients; no settled priority or complete physical coefficient."
+
+[[skip]]
+result = "R1012"
+why = "D372 restricted extension or calibration using published ingredients; no settled priority or complete physical coefficient."
+
+[[skip]]
+result = "R1013"
+why = "D372 restricted extension or calibration using published ingredients; no settled priority or complete physical coefficient."
+
+[[skip]]
+result = "R1014"
+why = "D372 restricted extension or calibration using published ingredients; no settled priority or complete physical coefficient."

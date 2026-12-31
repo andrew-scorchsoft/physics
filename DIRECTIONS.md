@@ -315,7 +315,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Done | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
 | Not yet | [D370 · Can the first actual quantum rigid-supercharge BV trace and physical marked-source companion be evaluated?](#d370) | Done | Can one compute or exclude the charge-one weight-seven effective disk two-rigid-ghost/neutral-scalar-antifield/field-antifield trace and its matched source and annulus companions, rather than assume the exact reduced charge? |
 | Not yet | [D371 · Does the two-instanton D⁶F⁴ coefficient on a D3-brane follow E₃/₂?](#d371) | Idea | Is the charge-two D⁶F⁴ coefficient 32π⁴·√2·5/4 in the normalisation where charge one gives 32π⁴? |
-| Not yet | [D372 · Does the one-pair D(−1)–D3 annulus in constant flux contain a non-polynomial term?](#d372) | Idea | With one stretched pair kept, does the order-√g density contain a function of χ²/(g w̄w), and are its χ² slope and |F|³ coefficient zero in the four-photon subtraction? |
+| Not yet | [D372 · Does the one-pair D(−1)–D3 annulus in constant flux contain a non-polynomial term?](#d372) | Done | With one stretched pair kept, does the order-√g density contain a function of χ²/(g w̄w), and are its χ² slope and |F|³ coefficient zero in the four-photon subtraction? |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
@@ -4805,17 +4805,18 @@ Is the charge-two D⁶F⁴ coefficient 32π⁴·√2·5/4 in the normalisation w
 <a id="d372"></a>
 ### D372 · Does the one-pair D(−1)–D3 annulus in constant flux contain a non-polynomial term?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 With one stretched pair kept, does the order-√g density contain a function of χ²/(g w̄w), and are its χ² slope and |F|³ coefficient zero in the four-photon subtraction?
 
 - **Why it matters:** Within D367 this is the one string calculation that decides the D3 four-photon half-order. Every other input is protected, checked or shown to drop out.
 - **First step:** Take the D370 scalar loop as the template: keep w, use one stub, and do the photon and massive-string parts of the annulus with one pair. Check that integrating w out reproduces the known vanishing displaced annulus.
 - **What would kill it:** A nonzero χ² slope, a |F|³ term or a mixed logarithm in the common subtraction. Any of these gives a nonzero half-order.
+- **How it ended:** Actual mixed-ground photon/scalar two-puncture sewings with retained projection exclude the specified joint denominator and fixed-fraction logarithm; the known leading ordinary source block is polynomial or analytic. Exact auxiliary one-ghost trace primitive can be nonzero, flux charge norm has uniform analytic limit, and calibrated log rows sharpen the remaining obstruction. Full compact excited-twist annulus, quantum marked source and hard matched effective q remain uncomputed; physical half-order open.
 - **Grows from:** [R998](RESULTS.md#r998), [R1000](RESULTS.md#r1000), [R1006](RESULTS.md#r1006)
 - **What we saw:** The referee of the on-shell route found that log(χ²/(g w̄w)) passes every protected test we have and still moves the answer.
 - **Closest published work:** D370 REGULAR-SOURCE, D345 NEUTRAL and D356 RESIDUAL; Scheinpflug, Wang and Yin 2602.21281 Appendix B. Searched: 31 December 2026: repository searches and the D367 literature note. No published one-pair annulus in constant flux found.
-- **Working notes:** [explorations/five-track-audit/g49-subleading/d367/README.md](explorations/five-track-audit/g49-subleading/d367/README.md)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d372/README.md](explorations/five-track-audit/g49-subleading/d372/README.md)
 
 <a id="d38"></a>
 ### D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?

@@ -4651,6 +4651,14 @@ Every result that still stands is either above or here.
 | [R1000](RESULTS.md#r1000) | The second-difference form was already in D347 and D370. Conditional. |
 | [R1002](RESULTS.md#r1002) | Closes one of our own routes, using published superfields and coefficients. |
 | [R1003](RESULTS.md#r1003) | A warning about our own argument. The freedom was already noted in SYMMETRY.md. |
+| [R1007](RESULTS.md#r1007) | D372 restricted extension or calibration using published ingredients; no settled priority or complete physical coefficient. |
+| [R1008](RESULTS.md#r1008) | D372 restricted extension or calibration using published ingredients; no settled priority or complete physical coefficient. |
+| [R1009](RESULTS.md#r1009) | D372 restricted extension or calibration using published ingredients; no settled priority or complete physical coefficient. |
+| [R1010](RESULTS.md#r1010) | D372 restricted extension or calibration using published ingredients; no settled priority or complete physical coefficient. |
+| [R1011](RESULTS.md#r1011) | D372 restricted extension or calibration using published ingredients; no settled priority or complete physical coefficient. |
+| [R1012](RESULTS.md#r1012) | D372 restricted extension or calibration using published ingredients; no settled priority or complete physical coefficient. |
+| [R1013](RESULTS.md#r1013) | D372 restricted extension or calibration using published ingredients; no settled priority or complete physical coefficient. |
+| [R1014](RESULTS.md#r1014) | D372 restricted extension or calibration using published ingredients; no settled priority or complete physical coefficient. |
 | [R11](RESULTS.md#r11) | The maths has a very close precedent (Makarov and Poltoratski), Mohsenvand gets the same integral another way, and our review couldn't show the formula was unpublished. |
 | [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
