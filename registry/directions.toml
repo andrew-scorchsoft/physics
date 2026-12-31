@@ -4972,7 +4972,7 @@ verdict = "PARTIAL. The analytic test is stronger. The actual square-root coeffi
 [[direction]]
 id = "D314"
 title = "Does one projected mixed Hessian reproduce both the separated spin poles and the physical photon sources?"
-status = "idea"
+status = "active"
 question = "In one cyclic background-field prescription, does the weighted combination of three separated residues and the second difference of the chiral spectator discrepancies vanish uniformly?"
 why = "This would decide the charge-one D3 half-order without a full high-point tree reconstruction or an isolated gauge Jacobian."
 first = "Keep h positive, compare gluing variations to two actual photon insertions in the mixed NS and Ramond Hessian, and compute the weighted residual of D313. Include the eight- and nine-bulk-state soft comparison."
