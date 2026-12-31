@@ -5157,3 +5157,17 @@ spark = "D351 WARD and SEAM distinguish a zero ground projection, exact translat
 closest = "MSV 1907.10632v2 (5.5), Sen 1501.00988v2 §6, SWY 2602.21281v1 (A.22–31), Barman et al. 2606.06596v1 §6.8.4."
 searched = "31 December 2026 D351 SEARCH including the closing literature and public code screen. No matching calculation found."
 notes = "explorations/five-track-audit/g49-subleading/d351/README.md"
+
+[[direction]]
+id = "D353"
+title = "Do the linear-flux rows and the ordered hard comparison add anything beyond one zero-flux number?"
+status = "active"
+question = "In the charge-one D^4F^4 half-order, does I_J=P1-P2+P3 vanish once every regular change of generator, chart and source map is allowed, and does the ordered hard mismatch v2-2v1+v0 receive any contribution at relative order sqrt(g_B) from the exterior or from lower cylinder cuts?"
+why = "D349-D351 leave three unknowns, I_q, I_J and the hard second difference. If the last two are fixed by structure, one zero-flux calculation decides the coefficient."
+first = "Solve every row of the dotted Ward identity on the light charged block with the most general regular covariant first correction to the generator, including ordinary gaugino normal terms and a quantum anomaly. Separately count and match the exterior expansion with the actual source insertions."
+kill = "A regular covariant solution with I_J nonzero, or an allowed source insertion with a nonzero second difference that is not already counted."
+from = ["R880", "R882", "R885", "R891", "R892"]
+spark = "D349 found two chart-invariant rows and D350 a tree value for one of them, but neither said which regular quantum terms could move I_J."
+closest = "SWY 2602.21281v1 (2.14-26), (3.3-16), MSV 1907.10632v2 (5.5), Green-Gutperle hep-th/0002011v2 sections 3-4, D349 DESCENT and WARD-REF."
+searched = "31 December 2026 repository search and D349-D351 literature screens. A fresh search is part of this direction."
+notes = "explorations/five-track-audit/g49-subleading/d353/START.md"

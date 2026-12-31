@@ -294,6 +294,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D350 · What is the calibrated dotted annulus divergence with one displacement and one lifted fermion?](#d350) | Done | Does the χλ row of the zero-flux quantum Ward identity, with two mixed sew ends, agree with the sixteen-probe neutral slope in the very same physical hard prescription? |
 | Not yet | [D351 · Can the full marked annulus endpoint and quantum parameter be matched in admissible physical sections?](#d351) | Done | Does the leading chiral marked ground cancellation survive actual coupled plumbing corners, full mixed BPZ tower, quantum supersymmetry parameter and companion source/closed partitions, with physical hard marks? |
 | Not yet | [D352 · Does the finite DD Ramond seam cancel after the physical external derivative?](#d352) | Idea | For the chi-lambda annulus test does the finite hard logarithmic density agree with the completed one after restoring the same external probes, period and retained exchanges? |
+| Not yet | [D353 · Do the linear-flux rows and the ordered hard comparison add anything beyond one zero-flux number?](#d353) | Active | In the charge-one D^4F^4 half-order, does I_J=P1-P2+P3 vanish once every regular change of generator, chart and source map is allowed, and does the ordered hard mismatch v2-2v1+v0 receive any contribution at relative order sqrt(g_B) from the exterior or from lower cylinder cuts? |
 | Not yet | [D36 · Test the charged sequence at nonzero momentum](#d36) | Done | Can a fixed analytic theory still have infinitely many areas at the same three inputs if the states are required to have no growing modes at any spatial momentum? |
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Done | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
@@ -4446,6 +4447,21 @@ For the chi-lambda annulus test does the finite hard logarithmic density agree w
 - **What we saw:** D351 WARD and SEAM distinguish a zero ground projection, exact translation bra and a nonzero finite marked matrix element in the same local bubble.
 - **Closest published work:** MSV 1907.10632v2 (5.5), Sen 1501.00988v2 §6, SWY 2602.21281v1 (A.22–31), Barman et al. 2606.06596v1 §6.8.4. Searched: 31 December 2026 D351 SEARCH including the closing literature and public code screen. No matching calculation found.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d351/README.md](explorations/five-track-audit/g49-subleading/d351/README.md)
+
+<a id="d353"></a>
+### D353 · Do the linear-flux rows and the ordered hard comparison add anything beyond one zero-flux number?
+
+**Not scored yet · Active**
+
+In the charge-one D^4F^4 half-order, does I_J=P1-P2+P3 vanish once every regular change of generator, chart and source map is allowed, and does the ordered hard mismatch v2-2v1+v0 receive any contribution at relative order sqrt(g_B) from the exterior or from lower cylinder cuts?
+
+- **Why it matters:** D349-D351 leave three unknowns, I_q, I_J and the hard second difference. If the last two are fixed by structure, one zero-flux calculation decides the coefficient.
+- **First step:** Solve every row of the dotted Ward identity on the light charged block with the most general regular covariant first correction to the generator, including ordinary gaugino normal terms and a quantum anomaly. Separately count and match the exterior expansion with the actual source insertions.
+- **What would kill it:** A regular covariant solution with I_J nonzero, or an allowed source insertion with a nonzero second difference that is not already counted.
+- **Grows from:** [R880](RESULTS.md#r880), [R882](RESULTS.md#r882), [R885](RESULTS.md#r885), [R891](RESULTS.md#r891), [R892](RESULTS.md#r892)
+- **What we saw:** D349 found two chart-invariant rows and D350 a tree value for one of them, but neither said which regular quantum terms could move I_J.
+- **Closest published work:** SWY 2602.21281v1 (2.14-26), (3.3-16), MSV 1907.10632v2 (5.5), Green-Gutperle hep-th/0002011v2 sections 3-4, D349 DESCENT and WARD-REF. Searched: 31 December 2026 repository search and D349-D351 literature screens. A fresh search is part of this direction.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d353/START.md](explorations/five-track-audit/g49-subleading/d353/START.md)
 
 <a id="d36"></a>
 ### D36 · Test the charged sequence at nonzero momentum

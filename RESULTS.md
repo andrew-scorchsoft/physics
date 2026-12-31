@@ -9381,7 +9381,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Two finite cut tests including vertical terms, a separate pure translation check, explicit displaced bounds and independent reflection and radii checks. The digamma piece replicates D313. A separate blind scalar derivation reproduces R878.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** This is a selected tree representative. Other source, ghost and antifield contacts still require joint transport.
-- **Used in:** [D350](DIRECTIONS.md#d350)
+- **Used in:** [D350](DIRECTIONS.md#d350), [D353](DIRECTIONS.md#d353)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d349/DISK.md)
 
 <a id="r881"></a>
@@ -9403,7 +9403,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Independent alternating-form calculation, both Jacobians and an independent ten-dimensional Clifford rank test. A source change gives a nonzero control before compensation.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Physical symmetry on the reduced chart, the χλ row of the annulus identity and the external-antifield and finite hard comparison remain open.
-- **Used in:** [D350](DIRECTIONS.md#d350)
+- **Used in:** [D350](DIRECTIONS.md#d350), [D353](DIRECTIONS.md#d353)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d349/NEUTRAL.md)
 
 <a id="r883"></a>
@@ -9436,7 +9436,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Primary SWY normalisation, Sen connected-worldsheet counting, CP forest theorem and independent calibration/source review.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Completed vacuum, not arbitrary finite effective body, marked quantum Ward or joint threshold and hard restriction.
-- **Used in:** [D351](DIRECTIONS.md#d351)
+- **Used in:** [D351](DIRECTIONS.md#d351), [D353](DIRECTIONS.md#d353)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d350/NEUTRAL-REF.md)
 
 <a id="r886"></a>
@@ -9502,7 +9502,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Twist and superghost powers, contour, cyclic and independent sewing checks, two finite cut comparisons retaining the entire displaced unit strip.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** A difference at a specified level and a regular tree normal derivative. Neither fixes the absolute interacting source.
-- **Used in:** [D352](DIRECTIONS.md#d352)
+- **Used in:** [D352](DIRECTIONS.md#d352), [D353](DIRECTIONS.md#d353)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d351/SOURCE.md)
 
 <a id="r892"></a>
@@ -9513,4 +9513,5 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Complementary on-shell multiplet pairing, independent open factorisation test, generic pole estimates and both Schwinger and position-space threshold checks.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Only separated maximal cuts and the stated Euclidean bounds. Cancelled propagators, lower cuts and absolute local terms are outside the result.
+- **Used in:** [D353](DIRECTIONS.md#d353)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d351/HARD.md)
