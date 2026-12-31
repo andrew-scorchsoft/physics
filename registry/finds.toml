@@ -6324,3 +6324,95 @@ why = "Restricted ghost-dilaton source or topology diagnostic. No priority or co
 [[skip]]
 result = "R1125"
 why = "Restricted ghost-dilaton source or topology diagnostic. No priority or complete physical claim."
+
+[[skip]]
+result = "R1126"
+why = "Actual restricted string-source or exact component check; not a complete physical E or priority conclusion."
+
+[[skip]]
+result = "R1127"
+why = "Actual restricted string-source or exact component check; not a complete physical E or priority conclusion."
+
+[[skip]]
+result = "R1128"
+why = "Actual restricted string-source or exact component check; not a complete physical E or priority conclusion."
+
+[[skip]]
+result = "R1129"
+why = "Actual restricted string-source or exact component check; not a complete physical E or priority conclusion."
+
+[[skip]]
+result = "R1130"
+why = "Actual restricted string-source or exact component check; not a complete physical E or priority conclusion."
+
+[[skip]]
+result = "R1131"
+why = "Actual restricted string-source or exact component check; not a complete physical E or priority conclusion."
+
+[[skip]]
+result = "R1132"
+why = "Actual restricted string-source or exact component check; not a complete physical E or priority conclusion."
+
+[[skip]]
+result = "R1133"
+why = "Actual restricted string-source or exact component check; not a complete physical E or priority conclusion."
+
+[[skip]]
+result = "R1134"
+why = "Actual restricted string-source or exact component check; not a complete physical E or priority conclusion."
+
+[[skip]]
+result = "R1135"
+why = "Actual restricted string-source or exact component check; not a complete physical E or priority conclusion."
+
+[[skip]]
+result = "R1136"
+why = "Actual restricted string-source or exact component check; not a complete physical E or priority conclusion."
+
+[[skip]]
+result = "R1137"
+why = "Actual restricted physical compact source selection, not complete E."
+
+[[skip]]
+result = "R1138"
+why = "Restricted actual compact representative transport, not complete physical E."
+
+[[find]]
+id = "N327"
+title = "The marked one-D3 integral from an undeformed pure D-instanton boundary"
+use = "Matrix-integral researchers can check the pure ten-matrix divisor sum against a finite-width ADHM surface calculation. String amplitude calculations can compare two local photon coefficients against the same mixed three-point experiment."
+size = "useful"
+results = ["R1139", "R1140", "R1142", "R1143", "R1148"]
+closest = "DHK hep-th/0011247 §§2–3, Akhmedov hep-th/9812038, MNS hep-th/9803265 §7, Sen 2104.15110, SWY 2602.21281v1, LSWY 1503.02077 and D371."
+ours = "We found no earlier example of the all-charge marked finite-width surface relation with one D3 and controlled split ends. The known IKKT value follows using the weighted Euler integral. The on-shell transfer remains conditional."
+search = "full"
+searched = "31 December 2026. Independent arXiv, full-text, INSPIRE citation, repository, GitHub and public Zenodo metadata searches, including DataCite. D381 SOURCES records overlaps and limitations."
+paper = "worth writing"
+paper_note = "Present the real-integral argument independently of the physical extrapolation. Check the geometric and supersymmetric boundaries with specialists before relying on the result."
+notes = "explorations/five-track-audit/g49-subleading/d381/README.md"
+
+[[write]]
+title = "A marked ADHM boundary formula for the real ten-matrix integral"
+finds = ["N327"]
+why = "The pure integral can be evaluated without postulating that its deformed residue contour has the same period. The physical comparison supplies independent normalisation tests."
+needs = "Independent specialist review of the weighted Euler limit, central Ward transfers, orientations and split estimates. Keep the hard-source and global-cycle questions distinct."
+
+[[skip]]
+result = "R1141"
+why = "D381 matches a known interaction and standard soft theorems. The use as a boundary check accompanies N327."
+
+[[skip]]
+result = "R1144"
+why = "Sufficient local regularity and tail hypotheses for N327. No separate priority claim."
+
+[[skip]]
+result = "R1145"
+why = "A specified cut of the separated twist calculation and a hard-graph estimate, with uniform sewing still open."
+
+[[skip]]
+result = "R1146"
+why = "Regulator and subtraction diagnostics in a restricted family, separate from the physical prescription."
+
+[[skip]]
+result = "R1147"
+why = "An obstruction for a specific simultaneous continuation only. No independent priority claim on oscillatory contours."

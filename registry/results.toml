@@ -9493,3 +9493,210 @@ checked = "read"
 claim = "A specific stable mixed three-open D(−1)/D3 disk with two boundary-changing waves and neutral DD displacement has a nonzero local marked PCO-transport residue although its hard matter-ghost amplitude is PCO-independent."
 why = "Explicit stretched-pair matter contraction, superghost and bc factors, one-PCO decomposition and exact contour-residue difference."
 weak = "Bare local component only; full vertical compensation and the physical two-BCC annulus/exceptional source are not computed."
+
+[[result]]
+id = "R1126"
+exploration = "explorations/five-track-audit/g49-subleading/d385/ANNULUS-GHOST.md"
+status = "conditional"
+checked = "again"
+claim = "The specified actual even-spin mixed two-BCC matter PCO sum has S(0)=S′(0)=0 and S″(0)=2θ₁(x)²θ₁′(0)²; its marked ∂φ current has a required harmonic theta term and linear departure dK."
+why = "Independent Riemann/Fay and heat-equation derivations, actual torus constrained charge correlator and checked numerical fixtures."
+weak = "Separate free-PCO horizontal component, not an integrated physical invariant."
+
+[[result]]
+id = "R1127"
+exploration = "explorations/five-track-audit/g49-subleading/d385/ANNULUS-GHOST.md"
+status = "conditional"
+checked = "again"
+claim = "The regular stretched normal branch has an extra exact h factor at compact fixed chart, and the actual SWY average of g_B Rh is 3g_B, below the enhanced half-order after the single allowed pure y wave."
+why = "Actual common-DD matter contraction and Riemann slope identity, Gamma moment and prior chiral pure U disk exclusion."
+weak = "Cannot exclude inverse h from unmatched propagation or singular collar, and not a global source theorem."
+
+[[result]]
+id = "R1128"
+exploration = "explorations/five-track-audit/g49-subleading/d385/VERTICAL-DILATON.md"
+status = "conditional"
+checked = "again"
+claim = "The actual ordinary even-spin W vertical fiber primitive with two-BCC ghost branch is an elliptic Szegő ratio product from conditioned commuting βγ; the second Wick contraction is essential and generic finite endpoint difference is nonzero."
+why = "Exact rank-one and independent rank-two neutral-pair Gaussian, finite quadrature, periods and corrected removable a=p limit."
+weak = "Specified one-PCO fiber projection only; spurious loci and all other source components require matched chart."
+
+[[result]]
+id = "R1129"
+exploration = "explorations/five-track-audit/g49-subleading/d385/VERTICAL-DILATON.md"
+status = "conditional"
+checked = "again"
+claim = "The selected compact co-moving ghost W horizontal X₀=c∂ξ and its own vertical −da∂ξ contribution cancel exactly on a=v+d at fixed relative offset; the GSO derivative at a=v is −K and missing companion creates a nonzero false limit."
+why = "Independent Riemann coefficient and bc zero-mode/graded sign checks, same bottom ghost factors."
+weak = "Opposite stripped matter slope +K has different excited covariance and normalization; no global physical QW or source cancellation."
+
+[[result]]
+id = "R1130"
+exploration = "explorations/five-track-audit/g49-subleading/d385/DISK-EXCEPTIONAL.md"
+status = "conditional"
+checked = "again"
+claim = "The specified actual separated NSNS two-BCC screen disk is I(Q,h)=4πZ_h(Q−2h)H(Q). The regular normalized h term matches fixed-Planck-scale mass variation and averages to ordinary O(g_B)."
+why = "Actual DD reflection/contractions, physical zero-momentum limit and independent projection/normalization comparison."
+weak = "Fixed off-shell coordinate and regular symmetric chart; full ghost/potential sewing and exceptional source not established."
+
+[[result]]
+id = "R1131"
+exploration = "explorations/five-track-audit/g49-subleading/d385/DISK-EXCEPTIONAL.md"
+status = "conditional"
+checked = "again"
+claim = "The selected off-shell two-BCC vertical W-defect combination has double zeros at the remaining PCO fused with either closed vertex, so its local finite contour transfer vanishes."
+why = "Independent exact b Wick recursion, local X2 superghost primitive and section-tangent charge test."
+weak = "Fixed interior angle/finite endpoint; simultaneous q, PCO and BCC collisions and all exceptional pictures not covered."
+
+[[result]]
+id = "R1132"
+exploration = "explorations/five-track-audit/g49-subleading/d385/DISK-EXCEPTIONAL.md"
+status = "conditional"
+checked = "read"
+claim = "Already-raised ghost D0 direct top form and primitive vanish in the linear mixed one-modulus disk chart with two hard open vertices."
+why = "Exact bc count and derivative of linear puncture correlator, relative ghost primitive."
+weak = "No inference about full original picture-raising or unstable sewn node transfer."
+
+[[result]]
+id = "R1133"
+exploration = "explorations/five-track-audit/g49-subleading/d385/CLOSED-DILATON.md"
+status = "conditional"
+checked = "again"
+claim = "The actual distinct exceptional closed spectator disk has finite local horizontal representative discrepancy, normalized −2/5 versus +2/5, canceled by the exact W endpoint collar primitive."
+why = "Independent b/c derivative and contour residue, CKV normalization and λ coordinate pullback."
+weak = "Exceptional spectator chart only; not glued to complete physical mixed annulus."
+
+[[result]]
+id = "R1134"
+exploration = "explorations/five-track-audit/g49-subleading/d385/CLOSED-DILATON.md"
+status = "conditional"
+checked = "again"
+claim = "The NSNS boundary-state ghost overlap is +2 relative to the matter trace in the stated ket convention, giving D3 zero total and D-instanton −8 raw. The compact full odd spin structure cannot saturate DD6 zero modes for these ghost and symmetric NSNS components."
+why = "Independent physical transverse polarization and boundary-state oscillator checks, exterior zero-mode count."
+weak = "Not a statement about BPZ norm, internal odd spin labels, extra exceptional matter sources or singular ghost determinant."
+
+[[result]]
+id = "R1135"
+exploration = "explorations/five-track-audit/g49-subleading/d385/ANNULUS-UNIFORM.md"
+status = "conditional"
+checked = "again"
+claim = "Choosing common local radii r₁r₂≤e^−L (2sinπx)² bounds the actual normal BCC factor uniformly in separation and marked collision, with controlled multiplicative first/two variations; the identified ordinary marked fixed-other-position NS/R collider powers are nonnegative."
+why = "Actual harmonic product, confluent determinant and independent prior graded/tail checks."
+weak = "Simultaneous overlapping PCO/collar, inverse kinetic and RR potential contact transport remains open."
+
+[[result]]
+id = "R1136"
+exploration = "explorations/five-track-audit/g49-subleading/d385/CHANNEL-TEST.md"
+status = "conditional"
+checked = "again"
+claim = "The normalized actual mixed cubic −χ/√2 equals the SWY mass derivative; its restricted separating neutral-translation residue vanishes against the entire unmarked BPS mixed annulus tadpole. The paired nonseparating scalar/seagull half-order moments and constant marks cancel."
+why = "Explicit CP/cocycle normalization and independent exact gamma/seagull source check."
+weak = "Partial spin or independently marked tadpole does not share this result; other mixed and exceptional boundaries still needed."
+
+[[result]]
+id = "R1137"
+exploration = "explorations/five-track-audit/g49-subleading/d385/ANNULUS-GHOST.md"
+status = "conditional"
+checked = "read"
+claim = "The actual ordinary compact attached NSNS (0,0) physical soft bosonic term multiplies the vanishing tangent spin sum; the regular normal term has an additional h, and ordinary compact RR field strength is O(q)."
+why = "Primary physical NSNS vertex, phi charge selection of both attached PCOs, exact spin sum and regular compact finite soft kinematics."
+weak = "No claim about a finite RR potential/exceptional inverse-momentum source, forced PCO moves on all sewn strata, or full nonlinear physical transport."
+
+[[result]]
+id = "R1138"
+exploration = "explorations/five-track-audit/g49-subleading/d385/VERTICAL-DILATON.md"
+status = "conditional"
+checked = "again"
+claim = "The selected ordinary compact W three-form vanishes in every basis wedge in the specified fixed linear co-moving attached chart; local QW four-form representative difference tends to zero by BRST descent for closed external BCCs."
+why = "Independent b,c zero-mode and basis wedge census, exact constrained ghost primitive and regular attached matter limit, uniform first compact derivatives."
+weak = "Local representative difference at h=J=0 only; not the physical Euler source, off-shell BRST defects, or globally glued/exceptional boundary sum."
+
+[[result]]
+id = "R1139"
+exploration = "explorations/five-track-audit/g49-subleading/d381/SURFACE.md"
+status = "proved"
+checked = "read"
+claim = "At fixed positive k on the real H1 plane the unnormalised marked trace density is π²(64π²)^k U_k |T|/64, with U_k the pure traceless IKKT integral. The transverse mean square has the same coefficient times 3/|T|."
+why = "Eight central Ward transfers, a compensated Fourier test killing the constant end term, and dyadic control of every split escape. A separate audit checked the trace factors and bounds."
+weak = "Uses G49 absolute estimates, D371 descent and the displayed real measures. Does not identify an OSFT relative cycle."
+
+[[result]]
+id = "R1140"
+exploration = "explorations/five-track-audit/g49-subleading/d381/REAL-IKKT.md"
+status = "proved"
+checked = "read"
+claim = "The real surface identity and the positive-level marked Euler integral imply U_k/[(8π^(9/2))^(k²−1) Vol(SU(k)/ℤ_k)]=σ₋₂(k) for traceless Hermitian variables without a mass or residue prescription."
+why = "Match the same shifted insertion to kζ+D in the normal tube. Two independent real Gram calculations give Pf=256 det(G)^4 and ratio 5/4 at charge two."
+weak = "The value is known. The proof depends on the noncompact G49 and D371 estimates, particularly weighted transgression. The calculation cannot serve as an independent check of its own inputs."
+
+[[result]]
+id = "R1141"
+exploration = "explorations/five-track-audit/g49-subleading/d381/CHANNEL.md"
+status = "conditional"
+checked = "again"
+claim = "The surviving mixed quadratic term matches the physical separated cylinder and the labelled soft bulk pole per pure R⁴ and active F₁·F₂, equal to 256π⁸ k g_B α′⁴. The retained closed cut loses the pole before removal."
+why = "Independent angle, supergravity probe and scalar soft-factor calculations. The explicit on-shell kinematics and oscillator expansion through level 256 check the factors and chirality."
+weak = "Uses physical on-shell factorisation and soft theorems. The pole does not fix a local four-photon polynomial or the integrated weight of the end."
+
+[[result]]
+id = "R1142"
+exploration = "explorations/five-track-audit/g49-subleading/d381/MIXED.md"
+status = "conditional"
+checked = "again"
+claim = "At each charge the dimensionless leading D⁴F⁴ and D⁶F⁴ coefficients are b₁/π and b₂/(4π) in the matched source model, with b₁,b₂ from one bulk scalar and two photons."
+why = "Two distinct translation terms, the joined disk and a weighted traceless Ward identity give a three-point slope of 2H. The extra scalar leg contributes 4H/3−H/3."
+weak = "The four-photon comparison needs the same signed measure and converted on-shell source, including the one-body scalar response, and control of boundary terms."
+
+[[result]]
+id = "R1143"
+exploration = "explorations/five-track-audit/g49-subleading/d381/TRACE.md"
+status = "conditional"
+checked = "read"
+claim = "In a common leading prescription the four-photon slope is eight times the GG++ slope and minus eight times the normal dot-product derivative of the two-graviton ratio. The GG++ normal derivative instead has factor −2/3."
+why = "A trace quadratic preimage gives the mean transverse square. Independent spin-two extraction checks all 25 tangent matrix elements and the absolute R² magnitude."
+weak = "The graviton magnitude tests |N₂/N₁|=3/8 under leading exhaustion. A phase and a separate hard remainder are not determined."
+
+[[result]]
+id = "R1144"
+exploration = "explorations/five-track-audit/g49-subleading/d381/LOCAL.md"
+status = "conditional"
+checked = "read"
+claim = "For the specified smooth disk reduction the projected marked collision integral converges uniformly on a fixed small physical ball with O(L⁻²) tails at rescaled radius L. Extra translated pure jets suffice for the transverse square."
+why = "Weaker costs on relative trace fermions, a Spin(9) exterior-power calculation, telescoping colour paths and a real body bound. ODD-TAIL checks a triangular odd shear."
+weak = "Requires uniform regularity of the reduced chart and source coefficients. It proves no theorem on the full string truncation or multiplicity."
+
+[[result]]
+id = "R1145"
+exploration = "explorations/five-track-audit/g49-subleading/d381/EXTERIOR.md"
+status = "conditional"
+checked = "author"
+claim = "A separated four-twist disk has a vanishing full cross quartic, but its D3 cut tends to zero pointwise with a linearly growing second position moment. Under translated hard-chart assumptions p near and q far centres cost ε^(4(p+q−1)+2q) before the mark."
+why = "The elliptic derivative gives the exact rectangle kernel. Gaussian moments and the near and far odd-centre powers are checked symbolically."
+weak = "The hard bound holds at fixed cutoff with decaying connected vertices. The displayed channel cancellation cannot be extended to arbitrary sewn graphs without proof."
+
+[[result]]
+id = "R1146"
+exploration = "explorations/five-track-audit/g49-subleading/d381/RAMOND.md"
+status = "conditional"
+checked = "read"
+claim = "The printed free Ramond square following SWY v1 (2.4) leaves h^(4k²) in the gauge-stack Gaussian. A specified projected chiral lift can keep the leading integral and shift the two slopes in ratio 6 to 1. Equal lifts on all centres remove that shift in the connected translation test."
+why = "Free Pfaffian and Chan–Paton check, cluster limit, labelled translation derivatives, direct odd algebra and logarithmic subtraction in PHASES and CONN."
+weak = "The projected lift is not a physical spectator deformation. The tests do not establish an extra physical term."
+
+[[result]]
+id = "R1147"
+exploration = "explorations/five-track-audit/g49-subleading/d381/IKKT-TWO.md"
+status = "proved"
+checked = "author"
+claim = "In the simultaneous ten-matrix rotation tested in D381 the Euclidean mixed fibre at k=2 transports absolutely through t=π/12. Beyond this angle through π/8 absolute convergence fails for each k≥2 even after the mixed and odd integrations."
+why = "A rank-two singular-value bound, a mixed saddle with nonzero projected Gaussian moments and an independent finite-rank test of the full adjoint fermion pencil."
+weak = "Restricted rotation and fibre class. Does not exclude joint deformations, oscillatory prescriptions or a string-level contour."
+
+[[result]]
+id = "R1148"
+exploration = "explorations/five-track-audit/g49-subleading/d381/SUM.md"
+status = "conditional"
+checked = "author"
+claim = "One polynomially weighted transverse size moment tests the calibrated transfer at the original Gaussian width. The finite Ward and source errors enter A₁₀−√k J with explicit coefficients."
+why = "Six Gaussian Euler insertions, two trace transfers and a compensated shell. A logarithmically growing real domain allows a simultaneous smooth-chart limit."
+weak = "The remaining signed transfers and common end class are tests for the physical calculation. Their joint vanishing is not established."
