@@ -8,6 +8,8 @@ Andrew Ward asked for a hostile review of our earlier checks ([#151](../g49-fini
 
 **Independent follow-up (31 December):** [native OpenAI Dot review and proposed proof repairs](DOT-REVIEW-2026-12-31.md). The previously unread Wuebben paper is distinct, and the local Wick/gauge phase cancels in SWY's prescription. The geometry review passed conditionally; the full off-level localisation and physical action still require validation. No specialist has checked the result.
 
+**Later native follow-up:** [explicit proof supplements and independent checks](native/README.md) address the four remaining mathematical estimates under H1 and the stated real-cycle measure. The actual physical cubic/quartic action and physical measure orientation remain separate; no specialist has checked the work.
+
 ## What we found
 
 1. **For two instantons the earlier 3/2 stands**, for the action our code uses. A separate exact calculation reproduces every step we tried. [Full review](REVIEW.md)
@@ -23,7 +25,7 @@ So the conflict with Green and Gutperle goes away at this order, **if** the cond
 - The four-fermion argument for the factor of i. It uses standard string rules, which already contain supersymmetry. It is a separate route, not a separate principle.
 - SWY's external photon amplitudes and measures, apart from the power of k.
 - A common global integration-cycle multiplier and full fermion orientation. The local Wick/gauge phase is exactly common to all k in SWY (4.5),(4.14); this does not prove the global cycle.
-- One published estimate, by [Carron](https://arxiv.org/abs/0811.3870), for the shape of the instanton space at large distances.
+- The positive-level ADHM setup and standard local analytic estimates. The [expanded chart argument](native/A3-A4-CHARTS.md) supplies the flexible version of Carron's asymptotic comparison.
 
 ## What isn't ours
 

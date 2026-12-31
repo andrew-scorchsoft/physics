@@ -2,6 +2,8 @@
 
 **Status.** Written proof by Claude agents. Three separate AI referees attacked the first version ([reports](reviews/)). This version writes in their repairs. A fourth referee then read it cold and asked for [eleven corrections](reviews/proof-final-read.md), made here. The same referee checked the edits and asked for one more sentence in B5, now added. No specialist has checked it.
 
+**31 December, later review.** [Explicit native proof supplements](native/README.md) supply the flexible-chart estimates, auxiliary-first Ward argument, uniform off-level localisation and all-k canonical spinor/Euler normalization requested after PR #154. Five native investigators and fresh cross-reviewers found no fatal defect under the stated corrected H1 and mathematical measure. See the supplements for remaining assumptions. The complete physical action has not been independently established by this mathematical work.
+
 Write σ(k) = Σ_{d|k} 1/d = σ₁(k)/k. The number is not ours. Dorey, Hollowood and Khoze stated it in 2001 ([hep-th/0011247](https://arxiv.org/abs/hep-th/0011247) (1.12), [hep-th/0105090](https://arxiv.org/abs/hep-th/0105090) (4.8)) by indirect arguments. What follows is a direct proof under stated hypotheses.
 
 ## 1. Statements
@@ -218,6 +220,6 @@ SWY deform by ε₁, ε₂ and a mass m, and get p(k), the Euler number of Hilb�
 
 ## 6. What the proof relies on
 
-- Carron's order-zero estimate for Nakajima's metric, from §4.1(i) of his paper, with a general separation constant in place of the one he prints (see A3). We checked that his argument allows this but did not re-prove the estimate. The rest of A3 is standard elliptic theory.
+- The [native A3/A4 supplement](native/A3-A4-CHARTS.md) directly expands the variable-separation Carron construction and exact tree bounds. The derivative upgrade uses standard local elliptic theory, not a new theorem about regularity.
 - H1, for the action.
 - Written arguments read by AI only. The constant in B6 was also checked numerically at k = 2, 3 and 4.
