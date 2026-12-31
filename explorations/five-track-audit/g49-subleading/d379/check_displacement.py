@@ -45,3 +45,11 @@ assert C.det()!=0 and (B*v)[0]==-1698969600 and (T10*v)[0]==22118400
 print('p10 leading rows, tilt row:',C,'det',C.det())
 print('T/tilt on leading kernel', (T10*v)[0]/(B*v)[0])
 print('T in these three rows:',T10*C.inv())
+
+# Independent closed form at a soft scalar on leg 0.
+for chart in (one,two):
+    l,d=close(chart)
+    closed=4*bracket(l,1,4)**2*bracket(d,3,5)**2*sum(
+        bracket(d,i,4)**2*bracket(l,i,5)**2 for i in range(1,4))
+    assert polarise(l,d,Y)==closed
+    print('Scalar from hard minors:',closed)

@@ -18,6 +18,12 @@ On the unique symmetric degree-eight polynomial, in FLAG's normalisation, the fo
 
 For each input (i,j,4) and output (r,s,4), sum over the common surviving leg. Multiply the square minor on the remaining input by the angle minor on the remaining output and the two cofactor signs. Multiply the four flavour factors, signed in flavour-major order, then sum the three brane metric pairings. [check_displacement.py](check_displacement.py) checks the value by the full exterior action and by polarisation of the metric contractions.
 
+An independent hard-momentum simplification gives
+
+    X = 4 ⟨14⟩² [35]² Σ_{i=1}³ [i4]² ⟨i5⟩².
+
+In the two-form notation of D375, block 01 has only 0j entries ⟨14⟩[j4]. On hard momentum conservation block 12 has (12,13,23) entries [35](⟨35⟩,−⟨25⟩,⟨15⟩). The three pairing squares in the quartic each use two copies of each block. Polarisation gives 24/6=4. The script also checks this formula on the second chart.
+
 By the one-dimensional result these are identities of linear functionals on **every** such polynomial. With the same overall normalisation of the whole multiplet,
 
     (S₀(e₁), S₀(e₂)) = (75/296, 765/592) X,
