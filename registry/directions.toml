@@ -5406,3 +5406,20 @@ notes = "explorations/five-track-audit/g49-subleading/d368/README.md"
 
 outcome = "The isolated geometric eight-spin heavy-minus-light remainder vanishes against the flat transverse measure and its retained-quartic dressing enters well beyond half-order. The six-twist balanced ordinary disk is explicitly nonzero in one horizontal section; a separate joined-photon coincident section has equal helicity finite parts. All leading scalar translation soft recursions admit a local tower; two exact nonuniform countermodels show why separated perturbation and fixed-energy tests alone cannot decide the full physical correction. The read-only D367 crosscheck finds a missing unpaired-modulus assumption in the generic localization parity inference and offers a conditional cohomology/rotation repair."
 verdict = "partial"
+
+[[direction]]
+id = "D369"
+title = "Does the actual IIB equivariant supercharge and its BV measure eliminate the first half-order polynomial sector?"
+status = "done"
+question = "Can the unpaired-modulus cohomology and transverse phase symmetry proposed in D368 be established in the real D(-1)/D3 charged complex through first relative square-root order, including the necessary ghost and noncompact Ward identities?"
+why = "D367's candidate flux localization and leading tests leave its exact off-shell charge and the unpaired modulus subtle. A physical proof or obstruction to the specific cohomology repair would materially address the first half-order without repeating the live D4 response."
+first = "Derive actual charged and neutral Q pairings from source, classify gauge-invariant polynomial and logarithmic representatives, check open/closed string field BV pushforward, and examine Q-exact boundary estimates for the relevant insertion class. Test real source/ghost normalization, not just toy delta support."
+kill = "A genuine symmetry-preserving weight-two physical contribution, nonvanishing matched boundary term, or a complete convergent cohomology identity eliminating the physical first-order class."
+from = ["R773", "R784", "R976", "R980", "R982"]
+spark = "Andrew asked for another complementary Dot swarm after D368, while D367 remains live."
+closest = "D308, D309, D315, D347, D356, D364–365, D368 D367-CROSSCHECK; D367 live BOUNDARY, SOURCE, RESPONSE at 91087bdc."
+searched = "31 December 2026 related search on equivariant doublet cohomology, gauge fermion, boundary Ward, goldstino and BV; inspect live D367 before work."
+notes = "explorations/five-track-audit/g49-subleading/d369/README.md"
+
+outcome = "The actual centred leading SWY off-shell auxiliary complex and invariant polynomial cohomology support the transverse phase repair independently adopted by Claude. Quantitative primitive cutoffs give a boundary-free subclass; logarithmic and singular support tests limit its extension. A matched FI example closes the Q-exact moment cancellation, but untransported sources fail. Mixed canonical RNS closure needs auxiliary partners and exact physical marked transport; BV pushforward and Cartan lift controls identify a remaining two-ghost effective antifield trace. No full physical coefficient."
+verdict = "partial"

@@ -28,7 +28,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0201-0400](RESULTS-0201-0400.md) (197 records)
 - [R0401-0600](RESULTS-0401-0600.md) (198 records)
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
-- [R0801-1000](RESULTS-0801-1000.md) (140 records)
+- [R0801-1000](RESULTS-0801-1000.md) (146 records)
 
 ## Index
 
@@ -956,6 +956,12 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r981"></a> [R981](RESULTS-0801-1000.md#r981) | An analytic moving infrared continuum hides arbitrary half shifts from fixed positive energies despite protected mass and finite threshold checks. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d368/HOSTILE.md) |
 | <a id="r982"></a> [R982](RESULTS-0801-1000.md#r982) | An exact-Q neutral toy with delta support and polynomial vertices has a square-root quartic response from an unpaired scalar integral. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d368/D367-CROSSCHECK.md) |
 | <a id="r983"></a> [R983](RESULTS-0801-1000.md#r983) | The restricted leading displacement ladder has a nonzero subleading scalar-soft coefficient versus an isolated geometric contact. | 🔗 Conditional | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-subleading/d368/LORENTZ-TEST.md) |
+| <a id="r984"></a> [R984](RESULTS-0801-1000.md#r984) | The actual centred SWY charge-one gauge-equivariant polynomial complex admits a doublet homotopy and transverse phase removing the unpaired φ; no… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d369/COHOMOLOGY.md) |
+| <a id="r985"></a> [R985](RESULTS-0801-1000.md#r985) | The leading k=1 auxiliary action reproduces the physical mixed kinetic and Yukawa structure. A Q-exact deformation shifts untransported radial moments,… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d369/COMPLEX.md) |
+| <a id="r986"></a> [R986](RESULTS-0801-1000.md#r986) | For explicit strict primitive exponent η>0 in the retained SWY light measure, auxiliary Gaussian integration gives reciprocal displacement-infinity and… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d369/INTEGRATED-WARD.md) |
+| <a id="r987"></a> [R987](RESULTS-0801-1000.md#r987) | The projected canonical mixed RNS current square closes modulo the stretched Ramond EOM with a rank-two defect; paired auxiliaries restore leading… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d369/OPEN-CHARGE.md) |
+| <a id="r988"></a> [R988](RESULTS-0801-1000.md#r988) | A strictly closed parent BV charge can induce a nonnilpotent effective antifield-linear charge with a compensating quadratic antifield vertex; a naive… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d369/BV-CHARGE.md) |
+| <a id="r989"></a> [R989](RESULTS-0801-1000.md#r989) | For the specified real log h/log r class the doublet homotopy gives a convergent polynomial-log primitive without inverse powers; an explicit singular… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d369/HOSTILE-COHOMOLOGY.md) |
 
 ## Details
 
