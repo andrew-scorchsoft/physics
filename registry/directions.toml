@@ -5461,7 +5461,7 @@ verdict = "partial"
 [[direction]]
 id = "D371"
 title = "Does the two-instanton D⁶F⁴ coefficient on a D3-brane follow E₃/₂?"
-status = "idea"
+status = "active"
 question = "Is the charge-two D⁶F⁴ coefficient 32π⁴·√2·5/4 in the normalisation where charge one gives 32π⁴?"
 why = "The charge-one value agrees with the completion Garousi conjectured in 2011. For D⁴F⁴ the higher charges are disputed: SWY report a failure and G49 argues for a miscounted power of k. The same measure enters here, so D⁶F⁴ tests both the conjecture and that count."
 first = "Extend the two-photon, one-pair disk to U(2) matrices with both colour orderings (N320 warns about cutoffs), insert it in the published charge-two matrix integral, and compare with the D⁴F⁴ charge-two calculation as a control."
