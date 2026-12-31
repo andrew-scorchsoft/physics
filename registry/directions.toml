@@ -5052,7 +5052,7 @@ verdict = "PARTIAL. Strong geometric cylinder result and physical finite-sector 
 [[direction]]
 id = "D346"
 title = "Can the geometric saturated cylinder be transferred to the covariant quantum source without a half-order contact?"
-status = "idea"
+status = "active"
 question = "Does the exact geometric D(-1)/D3 source oscillator cancellation extend to the common physical cyclic off-shell BV chart, including all-source and neutral measure maps, exceptional states, covariant independent momentum sewings and joined finite contacts?"
 why = "D345 obtains the geometric full eight-source zero-flux trace and a finite-angle parity test; the remaining physical issue is now focused on the off-shell map and contacts, not the source-only oscillator tower."
 first = "Construct a common gluing/PCO and source-differentiated BV transfer between the GS geometric supersymmetry orbit and the actual SWY RNS vertices at positive separation. Derive q-dependent covariant tensor and inverse-propagator contact terms before saturation; match them to joined hard vertices and density, keeping the exact light Gaussian and uniform grade estimates."
