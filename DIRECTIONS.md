@@ -289,8 +289,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D346 · Can the geometric saturated cylinder be transferred to the covariant quantum source without a half-order contact?](#d346) | Done | Does the exact geometric D(-1)/D3 source oscillator cancellation extend to the common physical cyclic off-shell BV chart, including all-source and neutral measure maps, exceptional states, covariant independent momentum sewings and joined finite contacts? |
 | Not yet | [D347 · Can the physical fixed-charge soft Ward remainder and cubic stationary value be matched through half-order?](#d347) | Done | In the same SWY projected local D3 amplitude, do the complete finite-momentum soft axion-dilaton vertex and background modulus derivative agree through relative sqrt(g), and does the fixed-flux physical stationary E−Z norm exclude cubic excess? |
 | Not yet | [D348 · Does the physical mixed-threshold integral preserve the protected comparison?](#d348) | Done | At charge one, what is the weighted sum of the projected measure and finite source mismatch on h of order √a and |W₀| of order 1/√a in the same hard D3 prescription? |
-| Not yet | [D349 · Can the actual marked compact BV jet and joined hard source be evaluated in one physical projection?](#d349) | Idea | At charge one, can the compact source-dependent neutral determinant, mixed two-photon disk, quantum canonical source-antifield transport and complementary hard finite cells be combined to compute the one weighted half-order number? |
+| Not yet | [D349 · Can the actual marked compact BV jet and joined hard source be evaluated in one physical projection?](#d349) | Done | At charge one, can the compact source-dependent neutral determinant, mixed two-photon disk, quantum canonical source-antifield transport and complementary hard finite cells be combined to compute the one weighted half-order number? |
 | Not yet | [D35 · Can scalar stability alone force finitely many areas?](#d35) | Done | In a fixed analytic theory with the boundary conditions of G14, does nonnegativity of the homogeneous scalar form suffice for finite area sets at fixed mass, charge and chemical potential without the pointwise radial inequality? |
+| Not yet | [D350 · What is the calibrated dotted annulus divergence with one displacement and one lifted fermion?](#d350) | Idea | Does the χλ row of the zero-flux quantum Ward identity, with two mixed sew ends, agree with the sixteen-probe neutral slope in the very same physical hard prescription? |
 | Not yet | [D36 · Test the charged sequence at nonzero momentum](#d36) | Done | Can a fixed analytic theory still have infinitely many areas at the same three inputs if the states are required to have no growing modes at any spatial momentum? |
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Done | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
@@ -4368,17 +4369,18 @@ At charge one, what is the weighted sum of the projected measure and finite sour
 <a id="d349"></a>
 ### D349 · Can the actual marked compact BV jet and joined hard source be evaluated in one physical projection?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 At charge one, can the compact source-dependent neutral determinant, mixed two-photon disk, quantum canonical source-antifield transport and complementary hard finite cells be combined to compute the one weighted half-order number?
 
 - **Why it matters:** D348 excludes an extra closing Gaussian in the leading retained complex and supplies a directly cross-checked RR scalar source. The analyticity and regular ordinary open continuum tests narrow the missing physical inputs to marked compact coefficients, full grade/cycle exhaustion and the common hard restriction.
 - **First step:** Use the actual marked connected BV derivative in D348 BV and GRAPH-REVIEW, test two fixed cuts with all vertical/exceptional contacts, explicitly evaluate the compact mixed two-photon and neutral source jets, and match remaining bulk/hard finite cells at generic momenta. Audit the RR calibration independently and use nine source kernels for the integrated remainder.
 - **What would kill it:** A completed physical weighted half-order or a real string contribution obstructing cancellation. A background saddle, scalar-only regularity or another nonphysical countermodel is insufficient.
+- **How it ended:** The mixed two-photon contact and finite ground strip were evaluated in a cyclic prescription. The integrated change vanishes with a uniform endpoint bound. Two singular spin rows and sixteen labelled probes separate neutral coordinate changes from an absolute quantum density. The projected annulus and common hard marks remain unmeasured.
 - **Grows from:** [R876](RESULTS.md#r876), [R877](RESULTS.md#r877), [R878](RESULTS.md#r878), [R879](RESULTS.md#r879)
 - **What we saw:** D348 isolated physical ownership of the apparent threshold pole; matching the quantum marked source and compact disk now dominates.
 - **Closest published work:** SWY 2602.21281v1; MSV 1907.10632v2; Sen 1609.00459v1 and 2407.06278v2; Agmon 2205.00609v1; LSWY 1503.02077v3; D348 SEARCH. Searched: 31 December 2026: D348 fixed-cut Wilsonian source construction, D3 localised continuum, scalar RR/NS disk and boundary-changing literature. The complete physical marked comparison was not found.
-- **Working notes:** [explorations/five-track-audit/g49-subleading/d348/README.md](explorations/five-track-audit/g49-subleading/d348/README.md)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d349/README.md](explorations/five-track-audit/g49-subleading/d349/README.md)
 
 <a id="d35"></a>
 ### D35 · Can scalar stability alone force finitely many areas?
@@ -4395,6 +4397,21 @@ In a fixed analytic theory with the boundary conditions of G14, does nonnegativi
 - **What we saw:** The scalar form controls optical distance in G14, Section 8. The matching proof uses a stronger local bound to keep the shooting data compact.
 - **Closest published work:** Promsiri et al. (2302.04654) find several branches by numerical shooting. The analytic matching result in G14 still needs the radial inequality. Searched: 27 December 2026. Searches for fixed-action finiteness, scalar stability, analytic shooting and scalarised branches in the G14 prior work record.
 - **Working notes:** [papers/gravity/gravity-15](papers/gravity/gravity-15)
+
+<a id="d350"></a>
+### D350 · What is the calibrated dotted annulus divergence with one displacement and one lifted fermion?
+
+**Not scored yet · Idea**
+
+Does the χλ row of the zero-flux quantum Ward identity, with two mixed sew ends, agree with the sixteen-probe neutral slope in the very same physical hard prescription?
+
+- **Why it matters:** The two linear-flux singular rows can both be manufactured by neutral field changes. A fixed-cut change with no external-antifield component is blind to an absolute common defect.
+- **First step:** Project MSV (5.5) on the dotted parameter, χ and λ, including the retained and complementary pairings, closed partition, auxiliary and ghost compensation, rigid period and external BV divergence. Use phase-stripped translations and the two-sign odd response matrix to calibrate the frame. Then measure the two one-photon rows in the same section.
+- **What would kill it:** A matched projected divergence and hard restriction, or an explicit additional physical vertex spoiling the calibration. A zero vacuum character or equality of cut changes alone is insufficient.
+- **Grows from:** [R880](RESULTS.md#r880), [R881](RESULTS.md#r881), [R882](RESULTS.md#r882), [R883](RESULTS.md#r883)
+- **What we saw:** D349 found two independent singular readings, two neutral chart changes of full rank and a separated determinant that can distinguish the frames.
+- **Closest published work:** SWY 2602.21281v1 (2.8–18), MSV 1907.10632v2 (5.5), Agmon et al. 2205.00609v1 (C.16–18), LSWY 1503.02077v3 §2.5 and Sen 2407.06278v2. Searched: 31 December 2026 D349 SEARCH and closing screen on mixed annulus Ward identities, two-sign fermion sources, rigid gauge conversion and complementary hard cells. No such joint contraction identified.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d349/NEUTRAL.md](explorations/five-track-audit/g49-subleading/d349/NEUTRAL.md)
 
 <a id="d36"></a>
 ### D36 · Test the charged sequence at nonzero momentum

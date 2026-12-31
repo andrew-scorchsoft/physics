@@ -5100,7 +5100,7 @@ verdict = "PARTIAL. Actual local RR source result and restricted regularity/cont
 [[direction]]
 id = "D349"
 title = "Can the actual marked compact BV jet and joined hard source be evaluated in one physical projection?"
-status = "active"
+status = "done"
 question = "At charge one, can the compact source-dependent neutral determinant, mixed two-photon disk, quantum canonical source-antifield transport and complementary hard finite cells be combined to compute the one weighted half-order number?"
 why = "D348 excludes an extra closing Gaussian in the leading retained complex and supplies a directly cross-checked RR scalar source. The analyticity and regular ordinary open continuum tests narrow the missing physical inputs to marked compact coefficients, full grade/cycle exhaustion and the common hard restriction."
 first = "Use the actual marked connected BV derivative in D348 BV and GRAPH-REVIEW, test two fixed cuts with all vertical/exceptional contacts, explicitly evaluate the compact mixed two-photon and neutral source jets, and match remaining bulk/hard finite cells at generic momenta. Audit the RR calibration independently and use nine source kernels for the integrated remainder."
@@ -5109,4 +5109,20 @@ from = ["R876", "R877", "R878", "R879"]
 spark = "D348 isolated physical ownership of the apparent threshold pole; matching the quantum marked source and compact disk now dominates."
 closest = "SWY 2602.21281v1; MSV 1907.10632v2; Sen 1609.00459v1 and 2407.06278v2; Agmon 2205.00609v1; LSWY 1503.02077v3; D348 SEARCH."
 searched = "31 December 2026: D348 fixed-cut Wilsonian source construction, D3 localised continuum, scalar RR/NS disk and boundary-changing literature. The complete physical marked comparison was not found."
-notes = "explorations/five-track-audit/g49-subleading/d348/README.md"
+notes = "explorations/five-track-audit/g49-subleading/d349/README.md"
+outcome = "The mixed two-photon contact and finite ground strip were evaluated in a cyclic prescription. The integrated change vanishes with a uniform endpoint bound. Two singular spin rows and sixteen labelled probes separate neutral coordinate changes from an absolute quantum density. The projected annulus and common hard marks remain unmeasured."
+verdict = "PARTIAL. No physical value for the relative half-order, no physical counterexample and no specialist validation."
+
+[[direction]]
+id = "D350"
+title = "What is the calibrated dotted annulus divergence with one displacement and one lifted fermion?"
+status = "idea"
+question = "Does the χλ row of the zero-flux quantum Ward identity, with two mixed sew ends, agree with the sixteen-probe neutral slope in the very same physical hard prescription?"
+why = "The two linear-flux singular rows can both be manufactured by neutral field changes. A fixed-cut change with no external-antifield component is blind to an absolute common defect."
+first = "Project MSV (5.5) on the dotted parameter, χ and λ, including the retained and complementary pairings, closed partition, auxiliary and ghost compensation, rigid period and external BV divergence. Use phase-stripped translations and the two-sign odd response matrix to calibrate the frame. Then measure the two one-photon rows in the same section."
+kill = "A matched projected divergence and hard restriction, or an explicit additional physical vertex spoiling the calibration. A zero vacuum character or equality of cut changes alone is insufficient."
+from = ["R880", "R881", "R882", "R883"]
+spark = "D349 found two independent singular readings, two neutral chart changes of full rank and a separated determinant that can distinguish the frames."
+closest = "SWY 2602.21281v1 (2.8–18), MSV 1907.10632v2 (5.5), Agmon et al. 2205.00609v1 (C.16–18), LSWY 1503.02077v3 §2.5 and Sen 2407.06278v2."
+searched = "31 December 2026 D349 SEARCH and closing screen on mixed annulus Ward identities, two-sign fermion sources, rigid gauge conversion and complementary hard cells. No such joint contraction identified."
+notes = "explorations/five-track-audit/g49-subleading/d349/NEUTRAL.md"
