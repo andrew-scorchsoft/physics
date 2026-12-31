@@ -4801,3 +4801,5 @@ Every result that still stands is either above or here.
 | [R871](RESULTS.md#r871) | Explicit restricted real ghost and collar checks, not the complete physical quantum BV matching. |
 | [R872](RESULTS.md#r872) | Known fixed-charge/soft Ward structure and explicit D3 mass/transport diagnostic, not a physical half-order result. |
 | [R873](RESULTS.md#r873) | Explicit restricted implementation of known BRST descent, extending the prior Möbius comparison; physical quantum source still open. |
+| [R874](RESULTS.md#r874) | Formal disk reconstruction of a BPS-compatible response. The physical action comparison remains conditional. |
+| [R875](RESULTS.md#r875) | Threshold diagnostic in a prescribed geometric probe. No matched physical observable or priority claim. |

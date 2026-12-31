@@ -7327,3 +7327,21 @@ checked = "again"
 claim = "The actual coincident SWY auxiliary state A=c∂c e^(-2φ)∂ξ has BRST image −cη/2. The derivative of its NSNS vertex under arbitrary regular PCO contour-germ changes at fixed base equals the vertical primitive on this partner. In the matched local tree prescription the complementary contact cancels the otherwise half-order b/(2a²) jet term."
 why = "Actual current residue, independent vertical Wick contraction, analytic jet and contractible-pair descent with physical retained-current selection."
 weak = "Fixed-base matched coincident tree cell only, not arbitrary conformal welding, finite-q hard/soft background generator, or full physical quantum transport."
+
+[[result]]
+id = "R874"
+exploration = "explorations/five-track-audit/g49-subleading/d347/RESPONSE.md"
+status = "conditional"
+checked = "again"
+claim = "The formal small-flux disk Ward map has an eight-dimensional kernel. Its subtracted two-form response has no quadratic term."
+why = "Two Ramond rank bounds, both closed Ward rows, the separate RR functional and independent Clifford and infrared checks."
+weak = "The stationary cubic requires matched open and closed insertions. No quantum projection follows."
+
+[[result]]
+id = "R875"
+exploration = "explorations/five-track-audit/g49-subleading/d347/README.md"
+status = "conditional"
+checked = "again"
+claim = "On the common geometric triplet cycle the integrated eight-fermion top is π⁵δ³(ξ)/8. Pointwise integration misses the leading answer."
+why = "Displacement identity, oscillator bounds, Fourier and independent Mellin tests. Shifting only the light source preserves the geometric half-order."
+weak = "The physical measure, source contact and cycle may differ. The fixed-momentum spectator comparison also needs graded exhaustion."

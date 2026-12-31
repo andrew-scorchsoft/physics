@@ -5327,3 +5327,11 @@ why = "Known fixed-charge/soft Ward structure and explicit D3 mass/transport dia
 [[skip]]
 result = "R873"
 why = "Explicit restricted implementation of known BRST descent, extending the prior Möbius comparison; physical quantum source still open."
+
+[[skip]]
+result = "R874"
+why = "Formal disk reconstruction of a BPS-compatible response. The physical action comparison remains conditional."
+
+[[skip]]
+result = "R875"
+why = "Threshold diagnostic in a prescribed geometric probe. No matched physical observable or priority claim."

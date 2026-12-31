@@ -1,0 +1,20 @@
+# D347 · Primary-source ledger
+
+31 December 2026. Use the equation numbers of these versions. The last column fingerprints the PDF copies consulted in the working session. These are file hashes, so regenerated PDFs may differ. The [search record](SEARCH.md) covers other papers, later citations, related calculations and inaccessible items. The detailed notes separate what each source supplies from our calculations.
+
+| Paper | Passage | Use or limitation | PDF SHA-256 |
+|---|---|---|---|
+| [2602.21281v1](https://arxiv.org/pdf/2602.21281v1) | §2, (2.11–13), (2.26–27), (3.3–16), App. A, B | Light measure, Yukawa minor, quartic, leading source. Off-shell prescription is qualified after (2.12). | `ea1d1bf5319d024cd40d3b8528e9226fdb786b6a63c622149eb556d7d9641631` |
+| [1503.02077v3](https://arxiv.org/pdf/1503.02077v3) | (2.1–12), §2.5, (3.6–16) | Ward rank, local-action convention, two protected comparisons. No four-photon protection used. | `20480803eaf6e4db9b006ab6a122f71fc89c16321472bcfcf97d59b323f52087` |
+| [1907.10632v2](https://arxiv.org/pdf/1907.10632v2) | (1.5), (1.13–23), (2.1–3), §5, (A.11) | Open and closed identities, separate RR one-point term, descent and Ramond propagator. A matched finite projection must still be constructed. | `7f8bef931335c1629cd0a806ed4c9f6428f04708e400b053f65ca964d39899df` |
+| [2110.06949v1](https://arxiv.org/pdf/2110.06949v1) | (E.1–10), (E.21–23) | Complementary RR picture and field-strength map. No inversion at zero momentum. | `c332b371f332bb787eca7bf24700dc42f93fecb3d412c8f8408c2941ae4f8e18` |
+| [2607.12031v2](https://arxiv.org/pdf/2607.12031v2) | (2.1–3) and footnote 1 | Ghost-dilaton state. The mixed disk calculation here does not follow from the torus computation there. | `4cdb4778a02496f287c44b140f77db059a5afb97576f019ed749d48bad6816fb` |
+| [2205.00609v1](https://arxiv.org/pdf/2205.00609v1) | §§2.2–2.3, (3.9–11), App. A, C.3 | Bulk wavefunctions, scalar phases and instanton soft comparison. Does not include the D3 projection. | `efb531541dede4c885066bbe4587fd552cd4e6fc92b15625f5a9e00c467f2509` |
+| [hep-th/9908142v3](https://arxiv.org/pdf/hep-th/9908142v3) | (2.1–6), (2.49–55), (5.5–13) | Boundary variation, twist moding and ground-state splitting, with active plane orientation specified in STATIONARY. | `a2cc15a3ac5964e28af6b9ac7bbffc16d187160f62eb8532cc5fb9070ebcfddf` |
+| [2103.04921v2](https://arxiv.org/pdf/2103.04921v2) | (4.11–22), footnote 8 | Quadratic mass defect and exact BPS comparator. Does not establish the stationary cubic in this prescription. | `6370260699222d1bbe08d1b2d5159876069863913c23bc65d99bfc474ffd0eb0` |
+| [hep-th/9604091v1](https://arxiv.org/pdf/hep-th/9604091v1) | (13–22), (47–57), (86–88) | Elementary spin reflections and conserved supercharges. The geometric mixed translation is derived separately. | `f47a81f91aa4c635017b84231eeb701efe9387b1ca3192c03bd2f5a08a7782d7` |
+| [hep-th/9912275v1](https://arxiv.org/pdf/hep-th/9912275v1) | (3.62–69), (3.74–76), (3.90) | Vector and spin gluing and flux normalisation for elementary constituents. | `be22a191ed7ea5280a07570f1d17a4414da5b565a6998e6b6bb0a4a7e76cf33e` |
+| [hep-th/0002011v2](https://arxiv.org/pdf/hep-th/0002011v2) | (7.7–13) | Minimal Dirichlet source multiplet. The leading mixed-disk correction is a distinct calculation. | `6f55988996e45858c6b79afd9436954bc2f387f35dd91db8c01c8dbd1ae15307` |
+| [1508.02481v2](https://arxiv.org/pdf/1508.02481v2) | (4.25–26) | Separating external transformations from propagating terms in a Ward identity. | `cacfc32a94440b41e7e5fface70e8662b9abfaf5b38df556325d8bc00222ba8f` |
+| [2002.04043v2](https://arxiv.org/pdf/2002.04043v2) | §§3.1–3.3 | Exceptional fields, coordinates and gauge volume. | `35ddd8d8c611c4668bfbbd706c8cba1734fcd9356e3d5474d2f708c779184efd` |
+| [2407.06278v2](https://arxiv.org/pdf/2407.06278v2) | §1 | Quantum master equation after eliminating transient fields. This alone does not fix the measure on our retained coordinates. | `2a0c4854481dada0581cef6d9eaacfbed2604b1a0afdcfde8e9732ecdd01a3e3` |
