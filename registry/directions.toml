@@ -4908,7 +4908,7 @@ verdict = "PARTIAL. Invariant quotient and conditional reductions, not a full ph
 [[direction]]
 id = "D310"
 title = "Can the physical first subleading D3 instanton source satisfy the exact Gaussian Ward identity?"
-status = "idea"
+status = "active"
 question = "Can physical OSFT matching fix the reduced partition normalization and exact source Ward identity or all remaining invariant combinations in the half-order amplitude?"
 why = "D309 constrains a bosonic invariant under a compact BPS matching hypothesis but neither the reduced normalization nor source moment is protected by lower on-shell physical amplitudes."
 first = "Independently reconstruct the matched off-shell charge, measure and constant-source limit; alternatively compute p0+2p1+4p2 in the same regulator including all other allowed sectors."
