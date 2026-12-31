@@ -5669,3 +5669,39 @@ why = "Restricted mathematical source identity or actual selected-cell benchmark
 [[skip]]
 result = "R975"
 why = "Restricted mathematical source identity or actual selected-cell benchmark using published ingredients; priority not established and no physical IIB half-order result claimed."
+
+[[skip]]
+result = "R952"
+why = "D363 conditional matching result or mathematical control built from known ingredients. No priority determination or UV-complete physical coefficient."
+
+[[skip]]
+result = "R953"
+why = "D363 conditional matching result or mathematical control built from known ingredients. No priority determination or UV-complete physical coefficient."
+
+[[skip]]
+result = "R954"
+why = "D363 conditional matching result or mathematical control built from known ingredients. No priority determination or UV-complete physical coefficient."
+
+[[skip]]
+result = "R955"
+why = "D363 conditional matching result or mathematical control built from known ingredients. No priority determination or UV-complete physical coefficient."
+
+[[skip]]
+result = "R956"
+why = "D363 conditional matching result or mathematical control built from known ingredients. No priority determination or UV-complete physical coefficient."
+
+[[skip]]
+result = "R957"
+why = "D363 conditional matching result or mathematical control built from known ingredients. No priority determination or UV-complete physical coefficient."
+
+[[skip]]
+result = "R958"
+why = "D363 conditional matching result or mathematical control built from known ingredients. No priority determination or UV-complete physical coefficient."
+
+[[skip]]
+result = "R959"
+why = "D363 conditional matching result or mathematical control built from known ingredients. No priority determination or UV-complete physical coefficient."
+
+[[skip]]
+result = "R960"
+why = "Finite-difference application of the D364 and D365 Hessian to the D363 measurement. No novelty or physical value claimed."

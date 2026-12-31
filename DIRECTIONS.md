@@ -305,8 +305,10 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D360 · Does the actual leading M5 eight-point tree cancel the p8 double-forward contact?](#d360) | Done | In the two-forward compactified six-dimensional tensor construction, does the complete HSW eight-point tree, including its actual nonlinear contact, yield an analytic p8 four-open amplitude after all singular channels, tadpoles and collapsed denominators are matched? |
 | Not yet | [D361 · Can dispersive positivity or a calibrated scattering measurement distinguish the missing D3 instanton coefficient?](#d361) | Done | Can forward or nonforward photon spectral positivity, cross-charge unitarity and measured lower coefficients constrain the relative square-root coefficient, independently of the D360 M5 eight-particle calculation? |
 | Not yet | [D362 · Can quantum regulator and local subgraph effects spoil the fixed-area tensor two-loop cancellation?](#d362) | Done | Do evanescent numerators, supersymmetric local counterterms, chiral measure effects or LSZ/contact matching introduce a shear-dependent degree-eight coefficient invisible to the D360 six-dimensional cut representative, and can an independent physical matching condition eliminate it? |
+| Not yet | [D363 · Can the ultraviolet completion of the wrapped M5 fix the D3 four-photon half-order?](#d363) | Done | Which marked mixed states and quantum contact terms survive decompactification before weak coupling, and can their charge-one coefficient be fixed or bounded in the same finite subtraction as SWY? |
 | Not yet | [D364 · Can a direct IIB pair insertion and relative supersymmetry test fix the omitted-state contribution?](#d364) | Done | In a compact Dirichlet D3 description, what is the lowest allowed physical two-closed winding-pair and four-open photon amplitude or cut, including endpoint contact companions and full relative graded state sum? Can its charge-one half-order be determined or excluded without the M5 quantum matching? |
 | Not yet | [D365 · Can the physical opposite-chirality double-soft bulk source directly read the D3 instanton square-root correction?](#d365) | Done | Can a completed four-photon plus two top axiodilaton source amplitude, in one canonical Einstein-frame hard subtraction, determine the D364 covariant Hessian of the physical charge-one D4F4 coefficient through relative square-root order, including logs? |
+| Not yet | [D366 · Can the charge-one D3 inclusive absorption be matched at moving string energy?](#d366) | Parked | Does a physical first-harmonic absorption or connected D4 displacement calculation give the required order-y⁻¹ᐟ² remainder in the common hard subtraction, including the low-energy endpoint? |
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Done | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
@@ -4636,6 +4638,22 @@ Do evanescent numerators, supersymmetric local counterterms, chiral measure effe
 - **Closest published work:** Live D360 SEW, LATTICE and SCOPE; D359 CONTACT and TILT; Carrasco–Pavao 2307.16812; Wen–Zhang 2004.02735; HSW 1710.02170. Searched: 31 December 2026 repo search evanescent, counterterm and wrapped M2, read live D360 scope. Independent source review in REGULATOR, SUBGRAPH and WRAPPED-MIXED; no novelty assertion.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d362/README.md](explorations/five-track-audit/g49-subleading/d362/README.md)
 
+<a id="d363"></a>
+### D363 · Can the ultraviolet completion of the wrapped M5 fix the D3 four-photon half-order?
+
+**Not scored yet · Done**
+
+Which marked mixed states and quantum contact terms survive decompactification before weak coupling, and can their charge-one coefficient be fixed or bounded in the same finite subtraction as SWY?
+
+- **Why it matters:** The D360 cancellation at finite area and D362 local tests leave physical winding weights and quantum matching undetermined. Brane amplitude specialists need an independent physical probe of the missing coefficient.
+- **First step:** Check the actual neutral brane coupling, spectrum, chiral subtraction and dual marked observable. Test the order of limits. Leave the direct IIB and relative supersymmetry investigation to D364.
+- **What would kill it:** An independent absolute coefficient or controlled exclusion decides it. Missing brane form factors, unfixed compact terms or a nonuniform endpoint defeat inference from bulk indices or fixed-area graphs.
+- **How it ended:** The full unitary partial-wave estimate excludes escaping real heavy production from a transfer average. With endpoint analyticity and matched infrared inputs there is a sharp inclusive signed moment and a necessary weak-coupling norm test. The physical finite-energy probabilities, chiral Ward restoration and half-order remain open.
+- **Grows from:** [R916](RESULTS.md#r916), [R920](RESULTS.md#r920), [R934](RESULTS.md#r934), [R940](RESULTS.md#r940), [R941](RESULTS.md#r941), [R942](RESULTS.md#r942)
+- **What we saw:** Andrew asked for the ultraviolet-complete M5 route in parallel with the separate D364 direct calculation.
+- **Closest published work:** D358 D0-DUAL and CUTOFF, D360 SCOPE, D361 UNITARITY and D362 WRAPPED-MIXED and EVANESCENT. Searched: 31 December 2026, related searches on M5/KKB/winding and D0/D4/supertrace/wrapped. The protected curvature response calibrates the lattice but lacks photon transition weights.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d363/README.md](explorations/five-track-audit/g49-subleading/d363/README.md)
+
 <a id="d364"></a>
 ### D364 · Can a direct IIB pair insertion and relative supersymmetry test fix the omitted-state contribution?
 
@@ -4667,6 +4685,21 @@ Can a completed four-photon plus two top axiodilaton source amplitude, in one ca
 - **What we saw:** Andrew asked whether another native Dot swarm would be useful during the D363 Pro job. D364 produced a covariant double-top detector that offers a sharply different target.
 - **Closest published work:** SWY 2602.21281v1; LSWY 1503.02077v3 §2,3; D356 TWO-WAVE and RESIDUAL; D364 SOFT-HESSIAN and CUTS. Searched: 31 December 2026: repo related searches for top scalar, axiodilaton and anti-MRV; prior R764 linear soft D-term obstruction and R949 exact detector. Primary literature and physical contact search planned.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d365/README.md](explorations/five-track-audit/g49-subleading/d365/README.md)
+
+<a id="d366"></a>
+### D366 · Can the charge-one D3 inclusive absorption be matched at moving string energy?
+
+**Not scored yet · Parked**
+
+Does a physical first-harmonic absorption or connected D4 displacement calculation give the required order-y⁻¹ᐟ² remainder in the common hard subtraction, including the low-energy endpoint?
+
+- **Why it matters:** A real production threshold leaving the spectrum at fixed coupling makes no contribution to the smeared test. The leading instanton itself requires nonuniform spectral behaviour in the subsequent weak-coupling limit under the stated finite-energy hypothesis.
+- **First step:** Reopen with actual axion-dependent finite-energy transition data, a controlled dispersion theorem for the defect, or the interacting four-displacement trace. Test the finite imaginary-energy identity first. Do not duplicate D365's double-top source.
+- **What would kill it:** A normalised upper or lower estimate through the half-order, or a violation of the endpoint or growth assumptions with an explicit matched contribution. Another choice of scalar spectral weights cannot decide it.
+- **Grows from:** [R954](RESULTS.md#r954), [R955](RESULTS.md#r955), [R956](RESULTS.md#r956), [R957](RESULTS.md#r957), [R958](RESULTS.md#r958)
+- **What we saw:** In D363 the physical absorptive measure has a protected budget, yet rescaling to the first instanton action may force unbounded variation. The two orders of limits distinguish two different ultraviolet questions.
+- **Closest published work:** D361 UNITARITY, D364 CUTS, D363 FORWARD and ESCAPE, SWY (3.15) and (3.16), 2612.25308 App. D. Searched: 31 December 2026, D363 source and endpoint surveys, related searches on Stieltjes transforms, Chebyshev extrapolation and signed variation. No physical first-harmonic transition measure identified.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d363/FORWARD.md](explorations/five-track-audit/g49-subleading/d363/FORWARD.md)
 
 <a id="d37"></a>
 ### D37 · Bound the potential below in the finite-area question
