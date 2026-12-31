@@ -5705,3 +5705,35 @@ why = "D363 conditional matching result or mathematical control built from known
 [[skip]]
 result = "R960"
 why = "Finite-difference application of the D364 and D365 Hessian to the D363 measurement. No novelty or physical value claimed."
+
+[[skip]]
+result = "R976"
+why = "D368 restricted matching calculation or mathematical control using established ingredients; no settled novelty or complete physical amplitude."
+
+[[skip]]
+result = "R977"
+why = "D368 restricted matching calculation or mathematical control using established ingredients; no settled novelty or complete physical amplitude."
+
+[[skip]]
+result = "R978"
+why = "D368 restricted matching calculation or mathematical control using established ingredients; no settled novelty or complete physical amplitude."
+
+[[skip]]
+result = "R979"
+why = "D368 restricted matching calculation or mathematical control using established ingredients; no settled novelty or complete physical amplitude."
+
+[[skip]]
+result = "R980"
+why = "D368 restricted matching calculation or mathematical control using established ingredients; no settled novelty or complete physical amplitude."
+
+[[skip]]
+result = "R981"
+why = "D368 restricted matching calculation or mathematical control using established ingredients; no settled novelty or complete physical amplitude."
+
+[[skip]]
+result = "R982"
+why = "Mathematical neutral Q-doublet diagnostic and conditional rescue, no physical priority or completed source."
+
+[[skip]]
+result = "R983"
+why = "Restricted local contact diagnostic, full nonlinear matching and independent review absent."

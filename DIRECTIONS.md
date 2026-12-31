@@ -309,6 +309,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D364 · Can a direct IIB pair insertion and relative supersymmetry test fix the omitted-state contribution?](#d364) | Done | In a compact Dirichlet D3 description, what is the lowest allowed physical two-closed winding-pair and four-open photon amplitude or cut, including endpoint contact companions and full relative graded state sum? Can its charge-one half-order be determined or excluded without the M5 quantum matching? |
 | Not yet | [D365 · Can the physical opposite-chirality double-soft bulk source directly read the D3 instanton square-root correction?](#d365) | Done | Can a completed four-photon plus two top axiodilaton source amplitude, in one canonical Einstein-frame hard subtraction, determine the D364 covariant Hessian of the physical charge-one D4F4 coefficient through relative square-root order, including logs? |
 | Not yet | [D366 · Can the charge-one D3 inclusive absorption be matched at moving string energy?](#d366) | Parked | Does a physical first-harmonic absorption or connected D4 displacement calculation give the required order-y⁻¹ᐟ² remainder in the common hard subtraction, including the low-energy endpoint? |
+| Not yet | [D368 · Can actual direct instanton asymptotics exclude the fractional hard remainder independently of D4?](#d368) | Done | Can a uniform weak-coupling saddle/region analysis in the direct type-IIB D(-1)/D3 description fix the physical relative square-root correction or isolate a genuine surviving term? |
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Done | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
@@ -4700,6 +4701,22 @@ Does a physical first-harmonic absorption or connected D4 displacement calculati
 - **What we saw:** In D363 the physical absorptive measure has a protected budget, yet rescaling to the first instanton action may force unbounded variation. The two orders of limits distinguish two different ultraviolet questions.
 - **Closest published work:** D361 UNITARITY, D364 CUTS, D363 FORWARD and ESCAPE, SWY (3.15) and (3.16), 2612.25308 App. D. Searched: 31 December 2026, D363 source and endpoint surveys, related searches on Stieltjes transforms, Chebyshev extrapolation and signed variation. No physical first-harmonic transition measure identified.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d363/FORWARD.md](explorations/five-track-audit/g49-subleading/d363/FORWARD.md)
+
+<a id="d368"></a>
+### D368 · Can actual direct instanton asymptotics exclude the fractional hard remainder independently of D4?
+
+**Not scored yet · Done**
+
+Can a uniform weak-coupling saddle/region analysis in the direct type-IIB D(-1)/D3 description fix the physical relative square-root correction or isolate a genuine surviving term?
+
+- **Why it matters:** D363 identifies a signed inclusive measurement, but the actual physical remainder is unknown. A direct instanton analysis independent of the live D367 D4 displacement calculation could resolve the same coefficient.
+- **First step:** Search for exact physical source vertices and degenerate-saddle asymptotic controls, test the actual charge-one radial endpoint and missing moduli domain, inspect parity and nonlinear Ward constraints, and require independent hostile checks.
+- **What would kill it:** A physical matched half-order coefficient or an explicit genuine fractional contribution; otherwise identify the smallest unproved uniformity or contact assumption.
+- **How it ended:** The isolated geometric eight-spin heavy-minus-light remainder vanishes against the flat transverse measure and its retained-quartic dressing enters well beyond half-order. The six-twist balanced ordinary disk is explicitly nonzero in one horizontal section; a separate joined-photon coincident section has equal helicity finite parts. All leading scalar translation soft recursions admit a local tower; two exact nonuniform countermodels show why separated perturbation and fixed-energy tests alone cannot decide the full physical correction. The read-only D367 crosscheck finds a missing unpaired-modulus assumption in the generic localization parity inference and offers a conditional cohomology/rotation repair.
+- **Grows from:** [R757](RESULTS.md#r757), [R776](RESULTS.md#r776), [R897](RESULTS.md#r897), [R956](RESULTS.md#r956)
+- **What we saw:** Andrew asked for parallel Dot agents while Claude works on D4; keep the direct instanton route separate.
+- **Closest published work:** D295, D309, D315, D345, D347, D356, D363, D364, D365; SWY 2602.21281v1. Searched: 31 Dec 2026 repo related search: half-order, nonuniform, degenerate saddle, threshold, Mellin. Primary literature search underway.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d368/README.md](explorations/five-track-audit/g49-subleading/d368/README.md)
 
 <a id="d37"></a>
 ### D37 · Bound the potential below in the finite-area question
