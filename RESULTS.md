@@ -859,6 +859,11 @@ None of this says whether a result matters, or whether specialists already know 
 | [R885](#r885) | The completed fixed-h positive-separation vacuum calibrated by physical pure tree probes and the Haar period has zero h slope at Euler-zero in standard… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d350/NEUTRAL-REF.md) |
 | [R886](#r886) | In the stated regular reflected tree projection the opposite-arc four-R and chi-linear two-NS/two-R mixed ordinary gaugino normal derivatives have only… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d350/FLUX.md) |
 | [R887](#r887) | The two horizontal mixed Ramond conversion PCO choices at coincidence give opposite longitudinal finite singlet contacts after the off-shell… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d350/CONVERSION.md) |
+| [R888](#r888) | The two mixed NS ground dual placements of the free dotted marked disk cancel at constant product of map slopes. With one mobile picture the difference… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d351/BPZ.md) |
+| [R889](#r889) | For the two local nested NS sections the shift of a Ramond wall cancels against the picture and angular interfaces. With identical three-NS vertices… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d351/CAP.md) |
+| [R890](#r890) | The pure DD Ramond bubble of the preserved free parameter has zero ground output. Its picture displacement is invisible to the zero-momentum… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d351/SEAM.md) |
+| [R891](#r891) | On the ordinary D3 massless Ramond strip a compact asymmetric change of mixed disk picture gives a nonzero longitudinal finite change cancelled by its… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d351/SOURCE.md) |
+| [R892](#r892) | In the isolated simultaneous physical massless cuts with one centre the dotted degree budget is 4m0+2m1=8. The exceptional three-cylinder four-photon… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d351/HARD.md) |
 
 ## Details
 
@@ -9455,3 +9460,57 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Fixed horizontal external contour and prescribed average, not the full external-state BV and vertical representative.
 - **Used in:** [D351](DIRECTIONS.md#d351)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d350/CONVERSION.md)
+
+<a id="r888"></a>
+### R888 · 🔗 Conditional
+
+**The two mixed NS ground dual placements of the free dotted marked disk cancel at constant product of map slopes. With one mobile picture the difference is a wedge of the log slope derivative, a current differential and the exact derivative of v/(y-v).**
+
+- **Why:** Independent BPZ and ghost determinants, both dummy orders, direct Wick contractions including the moving-picture term, symbolic checks on the full patch.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** One traced ground sector with two attached pictures. Local exactness does not settle the boundaries.
+- **Used in:** [D352](DIRECTIONS.md#d352)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d351/BPZ.md)
+
+<a id="r889"></a>
+### R889 · 🔗 Conditional
+
+**For the two local nested NS sections the shift of a Ramond wall cancels against the picture and angular interfaces. With identical three-NS vertices the specified formal full-arc completion leaves 4 pi i log(1-b) in stripped units.**
+
+- **Why:** Explicit wall, inner corner and angular integrals, independent sign and vertex relabelling review and direct finite-radius comparisons.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** A finite primitive on a restricted band with a formal angular continuation. The other cells and global picture assignments are absent.
+- **Used in:** [D352](DIRECTIONS.md#d352)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d351/CAP.md)
+
+<a id="r890"></a>
+### R890 · 🔗 Conditional
+
+**The pure DD Ramond bubble of the preserved free parameter has zero ground output. Its picture displacement is invisible to the zero-momentum translation bra but has a nonzero cubic-order matrix element on a compact mixed NS marked self-sew.**
+
+- **Why:** Two derivations of the cubic state, separated-PCO translation test, independent reconstruction of the reflected rational form up to a common sign, and numerical integration with the analytic edge primitive.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Local comparison at finite radius. Overall amplitude normalisation, the nested cells and the quantum source derivative have not been matched. The extending-domain bound was checked by the author.
+- **Used in:** [D352](DIRECTIONS.md#d352)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d351/SEAM.md)
+
+<a id="r891"></a>
+### R891 · 🔗 Conditional
+
+**On the ordinary D3 massless Ramond strip a compact asymmetric change of mixed disk picture gives a nonzero longitudinal finite change cancelled by its ghost wall. The displaced dotted two-end derivatives in the indicated charts give L times the signed residues.**
+
+- **Why:** Twist and superghost powers, contour, cyclic and independent sewing checks, two finite cut comparisons retaining the entire displaced unit strip.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** A difference at a specified level and a regular tree normal derivative. Neither fixes the absolute interacting source.
+- **Used in:** [D352](DIRECTIONS.md#d352)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d351/SOURCE.md)
+
+<a id="r892"></a>
+### R892 · 🔗 Conditional
+
+**In the isolated simultaneous physical massless cuts with one centre the dotted degree budget is 4m0+2m1=8. The exceptional three-cylinder four-photon coefficient vanishes at zero total spectator transfer on the generic specified rays. Scalar convolutions are bounded at fixed positive unequal stubs.**
+
+- **Why:** Complementary on-shell multiplet pairing, independent open factorisation test, generic pole estimates and both Schwinger and position-space threshold checks.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Only separated maximal cuts and the stated Euclidean bounds. Cancelled propagators, lower cuts and absolute local terms are outside the result.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d351/HARD.md)
