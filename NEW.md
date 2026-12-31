@@ -4830,3 +4830,10 @@ Every result that still stands is either above or here.
 | [R900](RESULTS.md#r900) | Invariant bookkeeping for the same block, with one useful test left to compute. |
 | [R901](RESULTS.md#r901) | Conditional power count that narrows where the half-order can come from, not a coefficient. |
 | [R902](RESULTS.md#r902) | Countermodels to an inference in our own earlier notes. |
+| [R904](RESULTS.md#r904) | Specialised direct conditional four-disk matching, not a complete physical coefficient or priority claim. |
+| [R905](RESULTS.md#r905) | Characteristic-zero verification of the existing D353 parametrised Ward block, not independent novelty. |
+| [R906](RESULTS.md#r906) | Finite-level mixed ground state pairing and derivative tower diagnostic; complete physical sum remains unresolved. |
+| [R907](RESULTS.md#r907) | Exact source-coordinate and saturated algebra diagnostic, not an identified physical correction. |
+| [R908](RESULTS.md#r908) | Sufficient matching criterion and analytic bookkeeping for the same unresolved physical comparison. |
+| [R909](RESULTS.md#r909) | Physical scalar kernel bounds and matching formulae in a restricted channel; no claimed new amplitude. |
+| [R910](RESULTS.md#r910) | Restricted source-map kinematic exclusion and coordinate countermodel, not a physical coefficient. |
