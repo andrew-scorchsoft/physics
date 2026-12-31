@@ -59,13 +59,14 @@ def page_papers():
     return "\n".join(o)
 
 def page_results():
-    o = [NOTE.format("results") + "# Our results\n", "Every main claim we've made, including the ones that turned out to be wrong.\n",
+    o = [NOTE.format("results") + "# Our results\n", "Every main claim we've made, including the ones that turned out to be wrong. The index gives short previews; select an ID for the full unabridged claim and checks.\n",
          "**Don't go by who approved a result. Ask what would have caught it if it were wrong.** So every proof also says how it was checked, strongest first:\n",
          "\n".join(f"- {n}: {d}." for n, d in CHK.values()) + "\n", "None of this says whether a result matters, or whether specialists already know it.\n\n## What the statuses mean\n",
          "- ✅ **Proved:** there's a written proof. Only AI has checked it so far.\n- 🔢 **Numerical:** calculations show it, but there's no proof.\n- 🔗 **Conditional:** it follows if a stated assumption holds.\n- ❌ **False:** we claimed it or tested it, and it failed.\n",
-         "| ID | Claim | Status | How it was checked | From |", "| --- | --- | --- | --- | --- |"]
+         "| ID | Claim preview | Status | How it was checked | From |", "| --- | --- | --- | --- | --- |"]
     src = lambda r: ref(r["paper"]) if "paper" in r else f'[notes]({r["exploration"]})'
-    o += [f'| [{r["id"]}](#{r["id"].lower()}) | {r["claim"]} | {RES[r["status"]]} | {CHK.get(r["checked"], ("Unknown label", "it needs fixing"))[0] if "checked" in r else ""} | {src(r)} |' for r in results]
+    preview = lambda claim: claim if len(claim) <= 155 or any(c in claim for c in "[`$") else claim[:152].rsplit(" ", 1)[0] + "…"
+    o += [f'| [{r["id"]}](#{r["id"].lower()}) | {preview(r["claim"])} | {RES[r["status"]]} | {CHK.get(r["checked"], ("Unknown label", "it needs fixing"))[0] if "checked" in r else ""} | {src(r)} |' for r in results]
     o.append("\n## Details\n")
     for r in results:
         o += [anchor(r["id"]), f'### {r["id"]} · {RES[r["status"]]}\n', f'**{r["claim"]}**\n', f'- **Why:** {r["why"]}']
