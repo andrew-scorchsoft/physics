@@ -68,3 +68,25 @@ k=s.symbols('k',integer=True,positive=True)
 assert s.simplify(lap(q**k))==0
 print('Cuts',open_log,closed_log,'source',source,'flux',source*pi/3)
 
+
+# Test a multiplicative change held fixed under wave insertions.
+beta=s.symbols('beta')
+h=1+beta/s.sqrt(y)
+def weight(r0,s0): return h**(r0+s0)
+for r0 in range(4):
+    for s0 in range(4):
+        assert s.simplify(weight(r0,s0)*weight(2,1)-weight(r0+2,s0+1))==0
+defect=s.simplify((h*lap(q)-lap(h*q))/(q*s.sqrt(y)))
+assert s.simplify(defect+beta*(2*pi+s.Rational(3,4)/y))==0
+assert s.simplify(-s.limit(defect,y,s.oo)/(2*pi))==beta
+print('Frozen fugacity defect / (Q sqrt(y)):',defect)
+
+# Signed correction from a measured residual in D375 or SWY normalisation.
+def correction(X,delta,sw=False):
+    return s.cancel((s.Rational(31,222)*X-delta)/((992 if sw else 3968)*2*pi))
+for j in [0,1,-1,s.Rational(7,11)]:
+    for offset in [0,s.Rational(3,8),-2]:
+        X=(7936*pi*j+offset)*s.Rational(222,31)
+        assert correction(X,offset)==j==correction(X/4,offset/4,True)
+        assert s.simplify(-(-15*X+s.Rational(3330,31)*offset)/(852480*pi)-j)==0
+assert s.simplify(correction(0,3968*(-2*pi*beta))-beta)==0

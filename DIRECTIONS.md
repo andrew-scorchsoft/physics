@@ -322,8 +322,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D376 · Does the two-loop perturbative D3 D⁶F⁴ coefficient match the instanton-tested modular prediction?](#d376) | Done | Compute the perturbative Euler-characteristic minus-one local K stu coefficient on a single D3, summing oriented genus-zero three-boundary and genus-one one-boundary surfaces in the same hard subtraction. |
 | Not yet | [D377 · Can the physically normalised oriented two-loop D3 amplitude validate the paired Taylor coefficient?](#d377) | Done | Does an independently calibrated full bordered supermoduli measure with finite-momentum matching yield the D376 paired local K stu coefficient, and do nonlinear soft relations independently constrain it? |
 | Not yet | [D378 · Can the physical two-open/two-bulk p8 source decide the broken-Ward curvature row?](#d378) | Done | What is the canonically matched ordinary Euler-minus-one two-open/two-bulk lower source in the precise bulk spectator and photon projections of D377, including the broken-charge action and nonlocal pole companions? |
-| Not yet | [D379 · Does the projected Goldstino current at enhanced one-instanton order equal the covariant mixed scalar response?](#d379) | Idea | Evaluate the source-labelled, amputated broken-supercurrent identity in the two noncollinear D375 soft directions, including the finite mixed scalar contact and parallel external conversion. |
+| Not yet | [D379 · Does the projected Goldstino current at enhanced one-instanton order equal the covariant mixed scalar response?](#d379) | Done | Evaluate the source-labelled, amputated broken-supercurrent identity in the two noncollinear D375 soft directions, including the finite mixed scalar contact and parallel external conversion. |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
+| Not yet | [D383 · Can the ordered axiodilaton variation be derived on the complete instanton integration cycle?](#d383) | Idea | Does the mixed soft wave minus the covariant background derivative have a Q₁√y term in a direct D(−1)/D3 calculation with one finite subtraction? |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
@@ -4925,17 +4926,18 @@ What is the canonically matched ordinary Euler-minus-one two-open/two-bulk lower
 <a id="d379"></a>
 ### D379 · Does the projected Goldstino current at enhanced one-instanton order equal the covariant mixed scalar response?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Evaluate the source-labelled, amputated broken-supercurrent identity in the two noncollinear D375 soft directions, including the finite mixed scalar contact and parallel external conversion.
 
 - **Why it matters:** A single projected residual fixes the square-root correction in the common regular class. Direct bulk variation vanishes in this combination even for a finite rational lower amplitude.
 - **First step:** Take the soft limit before and after restricting bulk momenta to the brane. Compute the finite difference in the current insertion and its scalar transport using one set of sewing coordinates. Check the enhanced Fourier power only.
 - **What would kill it:** A matched residual, or a demonstrable loss of the regular polynomial restriction with its explicit surviving contribution. A separated pole count is insufficient.
+- **How it ended:** The transverse displacement and full disk comparison force the enhanced response and half-order to vanish in a common local S-matrix. A stronger two-background comparison gives a conditional Poisson equation. The light strip partners cancel explicitly. The microscopic background identity remains open. R1083–R1086.
 - **Grows from:** [R1057](RESULTS.md#r1057), [R1058](RESULTS.md#r1058), [R1059](RESULTS.md#r1059)
 - **What we saw:** Andrew drew attention to D376. D375 finds no exceptional polynomial output on the projected slice, but a soft subtraction can still act as an inhomogeneous source.
 - **Closest published work:** D375 FLAG and SOURCE-TEST, D365 SOFT-CUTS, D376 WARD and LSWY 1503.02077. Searched: 31 December 2026. Repository, arXiv Ward, broken supersymmetry, DBI and instanton primary searches in D375 SOURCES. D377 treats the ordinary sector. D378 targets the lower four-point source.
-- **Working notes:** [explorations/five-track-audit/g49-subleading/d375/SOURCE-TEST.md](explorations/five-track-audit/g49-subleading/d375/SOURCE-TEST.md)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d379/README.md](explorations/five-track-audit/g49-subleading/d379/README.md)
 
 <a id="d38"></a>
 ### D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?
@@ -4952,6 +4954,21 @@ Can rare sprinklings alone explain the growth of the mean square in G13? Check S
 - **What we saw:** Section 7 of double-check/does-weak-noise-grow.md, flagged for review in the final checks.
 - **Closest published work:** Kaneko, Zenodo 23091783, sections 6 and 7, measures a different statistic over a finite time. Searched: See the G13 searches for R100 and R101. A separate search on 27 December 2026 covered arXiv, GitHub, indexed Zenodo records and the web. See PRIOR.md for scope and limits.
 - **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
+
+<a id="d383"></a>
+### D383 · Can the ordered axiodilaton variation be derived on the complete instanton integration cycle?
+
+**Not scored yet · Idea**
+
+Does the mixed soft wave minus the covariant background derivative have a Q₁√y term in a direct D(−1)/D3 calculation with one finite subtraction?
+
+- **Why it matters:** This tests the background premise of the D379 comparison independently of fitting any four-photon coefficient or imposing inversion symmetry.
+- **First step:** Differentiate a source-labelled regulated action twice, including the constant RR potential, ghost dilaton, instanton weight and moving cycle. Compare with U soft first at fixed generic V, then V soft. Test E in D379 COMPARISON §6.
+- **What would kill it:** An actual nonzero defect or a complete common-action identity. Rescaling sectors by a numerical fugacity at each vacuum shows why factorisation alone cannot settle this.
+- **Grows from:** [R1084](RESULTS.md#r1084), [R1086](RESULTS.md#r1086)
+- **What we saw:** The transverse scalar closes the projected polynomial Ward test, but a fixed-vacuum family can evade the differential conclusion.
+- **Closest published work:** D346 AXION, D365 SOFT-CUTS, D379 COMPARISON, 1907.10632 §1, 2205.00609 §§2–3 and 2407.06278 §§3–4. Searched: 31 December 2026. Mixed brane open-closed background independence and soft instanton literature in D379 PRIOR and COMPARISON. No direct calculation of this defect found.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d379/COMPARISON.md](explorations/five-track-audit/g49-subleading/d379/COMPARISON.md)
 
 <a id="d39"></a>
 ### D39 · How fast does a typical signed point response grow?

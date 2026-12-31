@@ -29,7 +29,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0401-0600](RESULTS-0401-0600.md) (198 records)
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
-- [R1001-1200](RESULTS-1001-1200.md) (82 records)
+- [R1001-1200](RESULTS-1001-1200.md) (86 records)
 
 ## Index
 
@@ -1056,6 +1056,10 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1080"></a> [R1080](RESULTS-1001-1200.md#r1080) | D375's two-direction projector eliminates the direct bulk action also in the ordinary p10 mixed Ward problem. A local B2,2 p8 lower contact cannot by… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d378/WARD-SOURCE.md) |
 | <a id="r1081"></a> [R1081](RESULTS-1001-1200.md#r1081) | The ordinary mixed two-scalar Maxwell/WZ transport contributes an antisymmetric helicity curvature term removed by symmetric extraction. If the… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d378/WARD-SOURCE.md) |
 | <a id="r1082"></a> [R1082](RESULTS-1001-1200.md#r1082) | Seven additional local polynomial divided-bilinear F-type combinations broaden the transverse lower-four family; sampled finite-field soft equations… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d378/COHOMOLOGY.md) |
+| <a id="r1083"></a> [R1083](RESULTS-1001-1200.md#r1083) | On the D375 parallel polynomial projection, one transverse brane scalar measures X with T=(31/222)X and J=−15X at p⁸. At p¹⁰ the leading scalar kernel… | ✅ Proved | ♻️ Rerunnable | [notes](explorations/five-track-audit/g49-subleading/d379/DISPLACEMENT.md) |
+| <a id="r1084"></a> [R1084](RESULTS-1001-1200.md#r1084) | With ordinary local D3/IIB matching in one smooth dynamical background, the physical nonzero Fourier modes of the degree-eight four-photon coefficient… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d379/COMPARISON.md) |
+| <a id="r1085"></a> [R1085](RESULTS-1001-1200.md#r1085) | Comparing affine-related leading actions and including both annulus channels gives ΔF=2π⁴ in the fixed-Planck full amplitude under the comparison and… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d379/SOURCE.md) |
+| <a id="r1086"></a> [R1086](RESULTS-1001-1200.md#r1086) | In the leading retained SWY interaction a short NS strip induces a two-photon contact and a short Ramond strip a lifted-fermion bilinear. The… | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d379/SEWING.md) |
 
 ## Details
 

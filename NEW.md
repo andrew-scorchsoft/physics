@@ -241,6 +241,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N322](#n322) | The leading one-instanton D⁶F⁴ coefficient on a D3-brane | 🔗 Conditional | 🔍 Light search | Maybe a paper |
 | [N323](#n323) | A weighted Euler integral and a charge-by-charge D⁶F⁴ test | 🔗 Conditional | 🔍 Light search | Worth a paper |
 | [N324](#n324) | How many mixed D3 contact amplitudes survive a Goldstino soft test? | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N326](#n326) | A transverse brane scalar tests the mixed D⁴F⁴ D-term after a physical pole comparison | 🔗 Conditional | 🔍 Light search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -4681,6 +4682,18 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R1078](RESULTS.md#r1078)
 - **The full record:** [C27](CLAIMS.md#c27)
 
+<a id="n326"></a>
+### N326 · A transverse brane scalar tests the mixed D⁴F⁴ D-term after a physical pole comparison
+
+🔗 Conditional · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** Researchers testing D3 instanton amplitudes can look for an explicit surviving lower source or a failure of the ordered background identity.
+- **Closest earlier work:** Lin, Shao, Wang and Yin (1503.02077) (2.47), §§2–3 and Scheinpflug, Wang and Yin (2602.21281v1) §5. D375 and D377 supply the polynomial classification.
+- **What we add:** One displacement detects the entire p⁸ projection. A frozen disk comparison and ordered scalar limits give a conditional Poisson equation and a sharp microscopic test. The proposed modular answer itself is known.
+- **What we searched:** 31 December 2026. D379 PRIOR, primary papers, recent indexed arXiv, GitHub and Zenodo, followed by brane translation, displacement, logarithm and background-independence searches. No earlier example of this specific comparison found. Coverage incomplete.
+- **Paper:** The physical premises and the distinction from a linear D-term argument need independent string-theory scrutiny before treating this as a protection theorem.
+- **The full record:** [R1083](RESULTS.md#r1083), [R1084](RESULTS.md#r1084), [R1085](RESULTS.md#r1085)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -4765,6 +4778,7 @@ Every result that still stands is either above or here.
 | [R1080](RESULTS.md#r1080) | D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion. |
 | [R1081](RESULTS.md#r1081) | D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion. |
 | [R1082](RESULTS.md#r1082) | Restricted explicit family and finite-field diagnostic, not a full characteristic-zero classification or physical result. |
+| [R1086](RESULTS.md#r1086) | A retained-sector transport check for the same comparison, with no independent priority claim. |
 | [R11](RESULTS.md#r11) | The maths has a very close precedent (Makarov and Poltoratski), Mohsenvand gets the same integral another way, and our review couldn't show the formula was unpublished. |
 | [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |

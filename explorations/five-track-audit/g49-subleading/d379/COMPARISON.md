@@ -94,3 +94,23 @@ At nonzero k the solutions are exp(2πikx) times a linear combination of exp(±2
     X = J = δ = c_half = 0.
 
 Here only the enhanced rows are meant. Nothing sets the compact annulus, the lower five-point function or an individual vertical correction to zero. The local strip calculation in [SEWING](SEWING.md) supplies an independent test of this distinction. The result does not require guessing the inhomogeneous hard-fermion transformation. It fixes the sum which that transformation and all other terms in the amputated current equation must reproduce.
+
+## 6. What common background matching excludes
+
+The fixed-background counterexample can be made multiplicative. In a formal instanton sum at y∞ multiply a sector of r instantons and s anti-instantons by h(y∞)^(r+s), with h=1+β/√y∞ real. Keep h fixed under local scalar insertions. Factorisation graded by additive numbers (r,s) preserves this weight, as does conjugation. The same observation follows for formal fugacities in [Sen](https://arxiv.org/pdf/2407.06278) (3.9–10),(4.1–4). This freedom of a graded identity does not show that changing the fugacity preserves the physical bulk theory, with its measured or protected normalisations. It certainly changes those amplitudes too.
+
+A harmonic one-instanton term Q₁ in such a fixed-background family becomes h Q₁. Its waves still have zero mixed response where the unweighted response was zero. But now Δ(h Q₁)=β Q₁(2π√y+3/(4√y)). This breaks inference from factorisation alone. The extra dependence on an independent y∞ is absent from an ordinary Wilsonian coefficient built from the dynamical massless fields. Replacing it by h(y_field) requires scalar vertices and fails the displacement test if no other input changes.
+
+One physical argument for using local matching is to change the vacuum over a very large neighbourhood of a finite experiment. Following [Sen §2.3](https://arxiv.org/pdf/2506.13876), a thick transition of small proper scalar distance ε over scale L in ten dimensions costs energy of order M⁸ ε² L⁷. Its gravitational radius divided by L is O(ε^(2/7)). One can use local Einstein rulers with small curvature and take the walls far away. A coefficient sensitive to the distant boundary in two locally identical experiments would require extra information beyond the local fields. This is physical support for the premise. It is not a microscopic theorem for brane amplitudes.
+
+The leading transverse tail alone cannot cause such a defect. For the four-photon row of [SWY](https://arxiv.org/pdf/2602.21281v1) (3.9), write R=|χ|, u=|w|. Its absolute radial weight is bounded by a constant times
+
+    R⁵ ∫₀^∞ u¹⁹ exp(−a u⁴−R²u²) du ≤ Γ(10)/(2R¹⁵).
+
+Two derivatives of the smooth coefficients on a compact y interval do not worsen the large-R bound. Factors of R²u² are harmless after substitution v=Ru. This agrees with the R⁻¹⁴ integrated bound of [BOUNDARY](BOUNDARY.md) §5. It is a check on the leading weight only. The zero-momentum RR potential needs special care, as in [D346](../d346/AXION.md) and the bulk calculation of [Agmon et al.](https://arxiv.org/pdf/2205.00609) (2.39–42),(3.9–11). [Moosavian, Sen and Verma](https://arxiv.org/pdf/1907.10632) §1 item 9 discuss open-closed background independence as a further problem.
+
+**Microscopic test.** If challenging precisely input 2 while keeping the pole and translation hypotheses, normalise by the leading k=1 coefficient and the hard photon tensor. Let G be the mixed ordered wave insertion, U soft first, at one common subtraction. Form the single matrix element
+
+    E = [Q₁√y] ( G − (U−i)V F_normalised ).
+
+Compute both derivatives on the same labelled measure including the integration cycle, with the constant RR potential coupling and external conversion. Under the other hypotheses (3) fixes [Q₁√y] G=0, so c_half=−E/(2π). A change of fugacity as above gives E=−2πβ. [check_comparison.py](check_comparison.py) tests this normalisation and an explicit failure of the trace-only calculation. It does not supply uncomputed microscopic string data. For the physical EFT the single-functional assumption enforces E=0 after the transport in §4. A string calculation that finds E≠0 would have to explain which step fails.

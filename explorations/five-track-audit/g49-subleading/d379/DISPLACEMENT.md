@@ -22,7 +22,7 @@ An independent hard-momentum simplification gives
 
     X = 4 ⟨14⟩² [35]² Σ_{i=1}³ [i4]² ⟨i5⟩².
 
-In the two-form notation of D375, block 01 has only 0j entries ⟨14⟩[j4]. On hard momentum conservation block 12 has (12,13,23) entries [35](⟨35⟩,−⟨25⟩,⟨15⟩). The three pairing squares in the quartic each use two copies of each block. Polarisation gives 24/6=4. The script also checks this formula on the second chart.
+In the two-form notation of D375, block 01 has only 0j entries ⟨14⟩[j4]. On hard momentum conservation block 12 has (12,13,23) entries [35] (⟨35⟩,−⟨25⟩,⟨15⟩). The three pairing squares in the quartic each use two copies of each block. Polarisation gives 24/6=4. The script also checks this formula on the second chart.
 
 By the one-dimensional result these are identities of linear functionals on **every** such polynomial. With the same overall normalisation of the whole multiplet,
 
@@ -32,6 +32,8 @@ By the one-dimensional result these are identities of linear functionals on **ev
 Thus a nonzero enhanced correction would have a bosonic signature in an ordinary brane Goldstone theorem. In the units and scalar orientation of [SOURCE-TEST](../d375/SOURCE-TEST.md),
 
     c_half = X/(56832π) − δ/(7936π).
+
+In this formula use H=⟨01⟩²[23]²=4 on the T fixture, the quantity called K in FLAG. Thus H Σs²=3968. In [COMPARISON](COMPARISON.md) we use SWY's K=H/4, with K Σs²=992. The displayed X, J and δ for the normalised experiment divide the physical response by the charge-one coefficient in H units (π⁴ after stripping M⁻⁸ and wave factors). If dividing instead by 4π⁴ in K units, divide all three rows by four and the two denominators become 14208π and 1984π. This does not change the raw polynomial table or its row ratios.
 
 Here δ means the shift in T itself. A possible nonpolynomial part must be taken out of all rows together before using this formula. The two fermion entries refer to the whole regular output. A separately defined current with an explicit direct lower action moved to the other side of its equation can differ by [04]L in individual entries.
 
