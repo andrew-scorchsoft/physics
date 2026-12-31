@@ -1,6 +1,6 @@
 # The string amplitude fixes the disputed factor of i
 
-**Status: conditional.** Two Claude agents derived this separately, one without seeing the other's answer. No specialist has checked it. We found no earlier example, but only one search covered it (30 December 2026).
+**Status: conditional.** Two Claude agents derived this separately, one without seeing the other's answer. No specialist has checked it. We found no earlier example in a short search on 31 December 2026.
 
 ## The question
 

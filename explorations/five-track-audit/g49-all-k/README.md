@@ -29,7 +29,7 @@ So the conflict with Green and Gutperle goes away at this order, **if** the cond
 - **The value 3/2 for two instantons**, which is classical for the Eguchi–Hanson space.
 - **The comparison with a compact space** was proposed in G49 without the estimates.
 
-We found no earlier proof for all k. [The search](reviews/prior-work.md) covered INSPIRE, arXiv, OpenAlex, Zenodo and the web on 30 December 2026. **One close paper is unread:** B. J. Wuebben, [Zenodo 25582954](https://doi.org/10.5281/zenodo.25582954), 23 December 2026. Its abstract describes a similar two-scale argument about clusters on the same spaces. Zenodo refused our downloads with "too many requests" on 30 and 31 December. It might already contain part of this proof. Read it before anyone calls the proof new.
+We found no earlier proof for all k. [The search](reviews/prior-work.md) covered INSPIRE, arXiv, OpenAlex, Zenodo and the web on 30 December 2026. We also searched for the factorisation argument on 31 December. The nearest papers, [Billò et al.](https://arxiv.org/abs/hep-th/0211250), [Billò et al. on fluxes](https://arxiv.org/abs/0807.1666) and [Ito et al.](https://arxiv.org/abs/1111.6709), compute the couplings one disk at a time. A word search of their text found no two-channel test. **One close paper is unread:** B. J. Wuebben, [Zenodo 25582954](https://doi.org/10.5281/zenodo.25582954), 23 December 2026. Its abstract describes a similar two-scale argument about clusters on the same spaces. Zenodo refused our downloads with "too many requests" on 30 and 31 December. It might already contain part of this proof. Read it before anyone calls the proof new.
 
 ## Numerical checks
 
@@ -38,6 +38,8 @@ We found no earlier proof for all k. [The search](reviews/prior-work.md) covered
 | 2 | 1.50006 | 1.5 |
 | 3 | 1.334 ± 0.003 | 1.3333 |
 | 4 | 1.773 ± 0.053 | 1.75 |
+
+The error at k = 3 is the scatter between eight blocks of an evenly spread sample, not a guarantee.
 
 For two instantons the full matrix integral gave 1.602 ± 0.073 and 1.513 ± 0.028 in two sets of runs. Nobody has run the full matrix integral for three.
 

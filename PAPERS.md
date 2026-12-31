@@ -1175,7 +1175,7 @@ A theory with only a massive graviton is thought to fail near 30 graviton masses
 
 Does a 2026 multi-instanton calculation exclude Green and Gutperle’s proposed formula? We find a question about the measure and another about the regulator limit.
 
-**Verdict:** The measure gives k^(−5/2) in the stated conventions. At k = 2 numerics favour 3/2 for the stripped integral. The general divisor sum depends on unproved identifications and bounds. No specialist has checked it.
+**Verdict:** The measure gives k^(−5/2) in the stated conventions. At k = 2 numerics favour 3/2 for the stripped integral. The general divisor sum depends on unproved identifications and bounds. A later [note](explorations/five-track-audit/g49-all-k/README.md) gives a proof for every k, under conditions. No specialist has checked either.
 
 - **Results:** [R739](RESULTS.md#r739), [R740](RESULTS.md#r740)
 - **What it leaves open:** Does the first string-coupling correction around one D-instanton vanish, as the formula says (D295)? Is there a hidden reason for agreement beyond leading order? Can the argued steps be proved?

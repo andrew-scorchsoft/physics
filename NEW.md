@@ -237,6 +237,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N312](#n312) | How much gravitational coupling can a two-branch test keep while excluding entanglement from minimal DP? | ✅ Proved | 🔎 Full search | In [G51](PAPERS.md#g51) |
 | [N314](#n314) | How much high angular momentum must a soft scattering amplitude carry? | ✅ Proved | 🔎 Full search | In [G50](PAPERS.md#g50) |
 | [N316](#n316) | A sharp geometric exclusion for mass that moves in separate grains | ✅ Proved | 🔎 Full search | In [G51](PAPERS.md#g51) |
+| [N319](#n319) | A proof of the D-instanton divisor sum for every k, and the factor of i it needs | 🔗 Conditional | 🔍 Light search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -4574,6 +4575,20 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** Keep as a technical extension of G51 pending a measured structure factor and a joint noise estimate.
 - **The full record:** [R747](RESULTS.md#r747)
 - **Working notes:** [explorations/finite-combs/MATERIAL.md](explorations/finite-combs/MATERIAL.md)
+
+<a id="n319"></a>
+### N319 · A proof of the D-instanton divisor sum for every k, and the factor of i it needs
+
+🔗 Conditional · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** Anyone using the 2026 D3-brane instanton result can check one four-fermion disk and one power of k. Geometers get the bulk Euler integral of the centred Hilbert scheme for every k.
+- **Closest earlier work:** Dorey, Hollowood and Khoze (hep-th/0011247 (1.12), hep-th/0105090 (4.8)) state the number for all k by indirect arguments. Carron (0811.3870) proves that Nakajima’s metric is quasi-asymptotically locally Euclidean. Wuebben (Zenodo 25582954, 23 December 2026) uses a two-scale cluster argument on the same spaces. We have read only its abstract.
+- **What we add:** We found no earlier proof of the bulk integral for all k, and no earlier derivation of the phases from factorisation. We do not claim the number. The Wuebben paper must be read before the proof is called new.
+- **What we searched:** 30 December 2026: INSPIRE citations and full text, arXiv, OpenAlex, Zenodo and the web for the integral. The factorisation argument had a short web search on 31 December, and a word search of hep-th/0211250, 0807.1666 and 1111.6709. See explorations/five-track-audit/g49-all-k/reviews/prior-work.md.
+- **Paper:** It could become version 5 of Gravity 49 or a short paper of its own. First read Wuebben, search fully for the factorisation argument and get a fresh read.
+- **Who might want to know:** The authors of 2602.21281 can check the factor of i in (4.11) and the power of k in (4.14) directly. Hold any email until the unread paper has been read.
+- **The full record:** [R748](RESULTS.md#r748), [R749](RESULTS.md#r749), [R750](RESULTS.md#r750), [R751](RESULTS.md#r751)
+- **Working notes:** [explorations/five-track-audit/g49-all-k/README.md](explorations/five-track-audit/g49-all-k/README.md)
 
 ## What we left out, and why
 
