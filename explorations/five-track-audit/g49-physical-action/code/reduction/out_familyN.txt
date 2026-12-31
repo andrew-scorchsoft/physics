@@ -1,0 +1,15 @@
+k=2 N=1 null dim 2 gap 0.07383877931704681
+    {'Tr W^c E^c': (1+0j), 'disk Tr_N M0^2': (-0.75+0j), 'Tr[a,a]^2': (1-0j), 'dlam W^c': (-4+0j), 'dlam TrW^c 1': (-2+0j), 'dlam E^c': (4-0j)}
+    {'disk Tr_k W0^2': (1-0j), 'disk Tr_N M0^2': (-0.5-0j), 'dlam TrW^c 1': (4+0j)}
+k=3 N=1 null dim 2 gap 0.27718584781079175
+    {'Tr W^c E^c': (1+0j), 'disk Tr_N M0^2': (-0.75+0j), 'Tr[a,a]^2': (1-0j), 'dlam W^c': (-4+0j), 'dlam TrW^c 1': (-2-0j), 'dlam E^c': (4-0j)}
+    {'disk Tr_k W0^2': (1-0j), 'disk Tr_N M0^2': (-0.5+0j), 'dlam TrW^c 1': (4+0j)}
+k=2 N=2 null dim 2 gap 0.06551110189055549
+    {'Tr W^c E^c': (1+0j), 'disk Tr_k W0^2': (0.5-0j), 'disk Tr_N M0^2': (-1+0j), 'Tr[a,a]^2': (1-0j), 'dlam W^c': (-4+0j), 'dlam E^c': (4-0j)}
+    {'2bdy (Tr W^c)^2': (1-0j), 'dlam TrW^c 1': (8-0j)}
+k=3 N=2 null dim 2 gap 0.10096954692710941
+    {'Tr W^c E^c': (1-0j), 'disk Tr_k W0^2': (0.5-0j), 'disk Tr_N M0^2': (-1-0j), 'Tr[a,a]^2': (1-0j), 'dlam W^c': (-4+0j), 'dlam E^c': (4-0j)}
+    {'2bdy (Tr W^c)^2': (1+0j), 'dlam TrW^c 1': (8+0j)}
+k=3 N=3 null dim 2 gap 0.10753838007535454
+    {'Tr W^c E^c': (1-0j), 'disk Tr_k W0^2': (0.5-0j), 'disk Tr_N M0^2': (-1-0j), 'Tr[a,a]^2': (1-0j), 'dlam W^c': (-4+0j), 'dlam E^c': (4-0j)}
+    {'2bdy (Tr W^c)^2': (1+0j), 'dlam TrW^c 1': (8-0j)}
