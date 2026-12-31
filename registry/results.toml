@@ -6913,3 +6913,66 @@ checked = "again"
 claim = "A uniform quadratic remainder in s=max(√g,h), h=χ², gives O(g) in the rescaled projected integral. Fixed-h and fixed-h/√g expansions alone can miss a contribution at relative √g."
 why = "Direct two-region bound and an explicit exponentially localised layer at h=g^(3/8) with limiting coefficient 2K₃(2). Independent algebra and numerical rescaling."
 weak = "Sufficient analytical condition and a counterexample to endpoint-only inference. The true string integrand has not been shown to obey the bound or to contain this layer."
+
+[[result]]
+id = "R781"
+exploration = "explorations/five-track-audit/g49-subleading/d314/RESIDUES.md"
+status = "conditional"
+checked = "again"
+claim = "At finite common boundary regulator the Abelian one-derivative bottom photon insertion is the constant-flux variation, and the three separated spin Laurent pole tests are invariant under regular heavy complements and finite collars. In the common projected quadratic representation they imply L=F−2D+2E=0. The selected B.1 pure-pole completion also gives all three cancellations by an explicit block Schur identity."
+why = "Two independent boundary derivations, fixed-collar and closed-channel threshold estimates, regular Gaussian congruence, and a noncommuting block expansion with the canonical mixed-R numerator."
+weak = "The full interacting SWY projected source and true λ chart have not been matched to that representation. An on-shell pole-only subtraction can leave a finite contact."
+
+[[result]]
+id = "R782"
+exploration = "explorations/five-track-audit/g49-subleading/d314/SPECTATORS.md"
+status = "proved"
+checked = "again"
+claim = "For a common radial correction f(r) with q(x)=f(√x)/√x, its normalised target second difference is one sixth the Gamma-weighted integral of x³e^(−x)q″(x), assuming endpoint flux vanishes. A separate smooth radial counterexample with both protected moments zero shifts the target by 1/(5√π)."
+why = "Exact Gamma-moment finite differences, weighted integration by parts and independent symbolic and radial quadrature checks; extended in MOMENT-LADDER.md."
+weak = "Common scalar profile only. The counterexample is not a generated string interaction or a proof of a nonzero physical coefficient."
+
+[[result]]
+id = "R783"
+exploration = "explorations/five-track-audit/g49-subleading/d314/UNIFORM.md"
+status = "conditional"
+checked = "author"
+claim = "Fixed projected heavy gaps, regular analytic vertices and a coercive local real chart give an integrable common majorant for the mixed saddle. A uniform O(s^(1+ε)) remainder contributes O(t^(1+ε)); a coupling-dependent massless cutoff can instead add a spurious O(t) term."
+why = "Elementary local potential bound, Schwinger estimates, exact source-only oscillator derivative bound, overlap integration and exact six-dimensional short-tube mass check."
+weak = "The true full string pushforward and global physical integration cycle have not been proved to meet the chart, source and outer-tail hypotheses."
+
+[[result]]
+id = "R784"
+exploration = "explorations/five-track-audit/g49-subleading/d314/ODD-ORBIT.md"
+status = "proved"
+checked = "author"
+claim = "If an invertible equivariant transport of the full charged Hessian null module exists over the Grassmann parameter ring, its mixed light Schur complement vanishes along the orbit, not just on the body; neither a nilpotent NS nor R mass can evade that criterion."
+why = "Stationary graded congruence, lift of the full null vectors and invertibility of the body using a finite nilpotent inverse; exact ring fixture."
+weak = "The actual string-field symmetry and its physical projected interpretation require separate verification; no quantum neutral measure or higher source matching theorem follows from this algebra."
+
+[[result]]
+id = "R785"
+exploration = "explorations/five-track-audit/g49-subleading/d314/NSNS-LOCAL.md"
+status = "conditional"
+checked = "again"
+claim = "The coincident derivative-free mixed NS mass correction for the physical symmetric dilaton is zero in the localised NS prescription; a constant BRST-closed complementary RR potential shift changes only the fixed disk tadpole in doubled open–closed SFT."
+why = "Explicit null physical polarisation, gluing and N=2 mixed-state charge checks, vanishing localised auxiliary fields, independent reconstruction and exact complementary RR state."
+weak = "The finite-momentum ordered soft physical coefficient and its exceptional ghost/PCO matching are not thereby fixed."
+
+[[result]]
+id = "R786"
+exploration = "explorations/five-track-audit/g49-subleading/d314/SOFT-CONTACT.md"
+status = "conditional"
+checked = "again"
+claim = "The pure boundary NSNS scalar–off-Siegel ξ ghost PCO correlator has a finite local-coordinate jet term proportional to (x−z)(x−t)b/(2a²). In a common reflection-symmetric B.1 coincident section the averaged ξ and DD vertical finite parts vanish; the local NSNS/RR scalar–WW constant is zero with the stated zero-level sewings and soft subtraction. An analytic fixed-cut continuation C(h)=O(h) then contributes at most O(g), not √g, in this isolated insertion."
+why = "Explicit bc, eta–xi and superghost contraction, exact Laurent check, symmetric Möbius collar and vertical-chain calculation, RR Clifford selection, and known ξ WW sewing normalization in SWY."
+weak = "Coincident local disk in the specified projection, and an isolated fixed-cut analytic insertion bound only; full displaced/odd source transport and global physical subtraction remain unproved."
+
+[[result]]
+id = "R787"
+exploration = "explorations/five-track-audit/g49-subleading/d314/ODD-REVIEW.md"
+status = "conditional"
+checked = "again"
+claim = "The open–closed classical gauge formula admits a candidate broken supersymmetry flow using a zero-momentum closed Ramond/NS gauge parameter, with explicit nonzero ghost-dependent disk overlap; a compatible regular mixed projection would exclude the negative-grade nilpotent Hessian masses."
+why = "Primary open–closed action/gauge formula, ghost/picture and spin pairing and disk versus annulus grading, followed by the R784 null-module theorem. Independent review includes formal heavy Siegel restoration."
+weak = "Actual relative gluing phases, global charge representative, regular gauge restoration and quantum measure have not been verified in SWY."

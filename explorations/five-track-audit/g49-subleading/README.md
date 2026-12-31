@@ -60,3 +60,7 @@ Independent finite checks: modular S/T via lattice sum, Fourier coefficients app
 ## Next audit
 
 Try to falsify the modular and conditional metric arguments. Then either match **all remaining** order-sqrt(g_s) terms in one consistent OSFT/BV/IR scheme, or prove they reduce to the protected metric class with no independent source terms, or show a nonzero complete coefficient. Only after resolving this order attack the ordinary g_s correction. Do not present an isolated surviving term as the physical amplitude. [Detailed Claude handoff](CLAUDE-AUDIT.md).
+
+## Follow-up after independent Pro
+
+The [D313 test](d313/README.md) reduced the half-order to a three-pole and second-difference comparison. The [D314 native follow-on](d314/README.md) uses the full boundary soft identity, explicit projected mixed block, neutral-source and uniformity tests. These narrow the unresolved physical matching rather than computing the complete coefficient. The leading results and their global contour qualification remain unchanged.

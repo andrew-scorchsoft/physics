@@ -799,6 +799,13 @@ None of this says whether a result matters, or whether specialists already know 
 | [R778](#r778) | The specified mixed NSNS angular trace equals 4Q√π Γ((1−Q)/2)/Γ(1−Q/2). The displacement-normalised slope multiplying g(bar w w)Q is 1/(8π), matching the number required by two higher-derivative protected comparisons if the complex source transfers. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d313/SCALAR.md) |
 | [R779](#r779) | For polynomial component-local on-shell differences with the stated gauge and common SUSY Ward identities, no independent degree-two four-point vertex couples two mixed hypers to two gauge legs chosen from D5 vectors and physical D9 multiplets. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d313/TREE.md) |
 | [R780](#r780) | A uniform quadratic remainder in s=max(√g,h), h=χ², gives O(g) in the rescaled projected integral. Fixed-h and fixed-h/√g expansions alone can miss a contribution at relative √g. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d313/UNIFORM.md) |
+| [R781](#r781) | At finite common boundary regulator the Abelian one-derivative bottom photon insertion is the constant-flux variation, and the three separated spin Laurent pole tests are invariant under regular heavy complements and finite collars. In the common projected quadratic representation they imply L=F−2D+2E=0. The selected B.1 pure-pole completion also gives all three cancellations by an explicit block Schur identity. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d314/RESIDUES.md) |
+| [R782](#r782) | For a common radial correction f(r) with q(x)=f(√x)/√x, its normalised target second difference is one sixth the Gamma-weighted integral of x³e^(−x)q″(x), assuming endpoint flux vanishes. A separate smooth radial counterexample with both protected moments zero shifts the target by 1/(5√π). | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d314/SPECTATORS.md) |
+| [R783](#r783) | Fixed projected heavy gaps, regular analytic vertices and a coercive local real chart give an integrable common majorant for the mixed saddle. A uniform O(s^(1+ε)) remainder contributes O(t^(1+ε)); a coupling-dependent massless cutoff can instead add a spurious O(t) term. | 🔗 Conditional | ⚪ No separate check | [notes](explorations/five-track-audit/g49-subleading/d314/UNIFORM.md) |
+| [R784](#r784) | If an invertible equivariant transport of the full charged Hessian null module exists over the Grassmann parameter ring, its mixed light Schur complement vanishes along the orbit, not just on the body; neither a nilpotent NS nor R mass can evade that criterion. | ✅ Proved | ⚪ No separate check | [notes](explorations/five-track-audit/g49-subleading/d314/ODD-ORBIT.md) |
+| [R785](#r785) | The coincident derivative-free mixed NS mass correction for the physical symmetric dilaton is zero in the localised NS prescription; a constant BRST-closed complementary RR potential shift changes only the fixed disk tadpole in doubled open–closed SFT. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d314/NSNS-LOCAL.md) |
+| [R786](#r786) | The pure boundary NSNS scalar–off-Siegel ξ ghost PCO correlator has a finite local-coordinate jet term proportional to (x−z)(x−t)b/(2a²). In a common reflection-symmetric B.1 coincident section the averaged ξ and DD vertical finite parts vanish; the local NSNS/RR scalar–WW constant is zero with the stated zero-level sewings and soft subtraction. An analytic fixed-cut continuation C(h)=O(h) then contributes at most O(g), not √g, in this isolated insertion. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d314/SOFT-CONTACT.md) |
+| [R787](#r787) | The open–closed classical gauge formula admits a candidate broken supersymmetry flow using a zero-momentum closed Ramond/NS gauge parameter, with explicit nonzero ghost-dependent disk overlap; a compatible regular mixed projection would exclude the negative-grade nilpotent Hessian masses. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d314/ODD-REVIEW.md) |
 
 ## Details
 
@@ -8744,3 +8751,80 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Sufficient analytical condition and a counterexample to endpoint-only inference. The true string integrand has not been shown to obey the bound or to contain this layer.
 - **Used in:** [D314](DIRECTIONS.md#d314)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d313/UNIFORM.md)
+
+<a id="r781"></a>
+### R781 · 🔗 Conditional
+
+**At finite common boundary regulator the Abelian one-derivative bottom photon insertion is the constant-flux variation, and the three separated spin Laurent pole tests are invariant under regular heavy complements and finite collars. In the common projected quadratic representation they imply L=F−2D+2E=0. The selected B.1 pure-pole completion also gives all three cancellations by an explicit block Schur identity.**
+
+- **Why:** Two independent boundary derivations, fixed-collar and closed-channel threshold estimates, regular Gaussian congruence, and a noncommuting block expansion with the canonical mixed-R numerator.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The full interacting SWY projected source and true λ chart have not been matched to that representation. An on-shell pole-only subtraction can leave a finite contact.
+- **Used in:** [D315](DIRECTIONS.md#d315)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d314/RESIDUES.md)
+
+<a id="r782"></a>
+### R782 · ✅ Proved
+
+**For a common radial correction f(r) with q(x)=f(√x)/√x, its normalised target second difference is one sixth the Gamma-weighted integral of x³e^(−x)q″(x), assuming endpoint flux vanishes. A separate smooth radial counterexample with both protected moments zero shifts the target by 1/(5√π).**
+
+- **Why:** Exact Gamma-moment finite differences, weighted integration by parts and independent symbolic and radial quadrature checks; extended in MOMENT-LADDER.md.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Common scalar profile only. The counterexample is not a generated string interaction or a proof of a nonzero physical coefficient.
+- **Used in:** [D315](DIRECTIONS.md#d315)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d314/SPECTATORS.md)
+
+<a id="r783"></a>
+### R783 · 🔗 Conditional
+
+**Fixed projected heavy gaps, regular analytic vertices and a coercive local real chart give an integrable common majorant for the mixed saddle. A uniform O(s^(1+ε)) remainder contributes O(t^(1+ε)); a coupling-dependent massless cutoff can instead add a spurious O(t) term.**
+
+- **Why:** Elementary local potential bound, Schwinger estimates, exact source-only oscillator derivative bound, overlap integration and exact six-dimensional short-tube mass check.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** The true full string pushforward and global physical integration cycle have not been proved to meet the chart, source and outer-tail hypotheses.
+- **Used in:** [D315](DIRECTIONS.md#d315)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d314/UNIFORM.md)
+
+<a id="r784"></a>
+### R784 · ✅ Proved
+
+**If an invertible equivariant transport of the full charged Hessian null module exists over the Grassmann parameter ring, its mixed light Schur complement vanishes along the orbit, not just on the body; neither a nilpotent NS nor R mass can evade that criterion.**
+
+- **Why:** Stationary graded congruence, lift of the full null vectors and invertibility of the body using a finite nilpotent inverse; exact ring fixture.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** The actual string-field symmetry and its physical projected interpretation require separate verification; no quantum neutral measure or higher source matching theorem follows from this algebra.
+- **Used in:** [D315](DIRECTIONS.md#d315)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d314/ODD-ORBIT.md)
+
+<a id="r785"></a>
+### R785 · 🔗 Conditional
+
+**The coincident derivative-free mixed NS mass correction for the physical symmetric dilaton is zero in the localised NS prescription; a constant BRST-closed complementary RR potential shift changes only the fixed disk tadpole in doubled open–closed SFT.**
+
+- **Why:** Explicit null physical polarisation, gluing and N=2 mixed-state charge checks, vanishing localised auxiliary fields, independent reconstruction and exact complementary RR state.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The finite-momentum ordered soft physical coefficient and its exceptional ghost/PCO matching are not thereby fixed.
+- **Used in:** [D315](DIRECTIONS.md#d315)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d314/NSNS-LOCAL.md)
+
+<a id="r786"></a>
+### R786 · 🔗 Conditional
+
+**The pure boundary NSNS scalar–off-Siegel ξ ghost PCO correlator has a finite local-coordinate jet term proportional to (x−z)(x−t)b/(2a²). In a common reflection-symmetric B.1 coincident section the averaged ξ and DD vertical finite parts vanish; the local NSNS/RR scalar–WW constant is zero with the stated zero-level sewings and soft subtraction. An analytic fixed-cut continuation C(h)=O(h) then contributes at most O(g), not √g, in this isolated insertion.**
+
+- **Why:** Explicit bc, eta–xi and superghost contraction, exact Laurent check, symmetric Möbius collar and vertical-chain calculation, RR Clifford selection, and known ξ WW sewing normalization in SWY.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Coincident local disk in the specified projection, and an isolated fixed-cut analytic insertion bound only; full displaced/odd source transport and global physical subtraction remain unproved.
+- **Used in:** [D315](DIRECTIONS.md#d315)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d314/SOFT-CONTACT.md)
+
+<a id="r787"></a>
+### R787 · 🔗 Conditional
+
+**The open–closed classical gauge formula admits a candidate broken supersymmetry flow using a zero-momentum closed Ramond/NS gauge parameter, with explicit nonzero ghost-dependent disk overlap; a compatible regular mixed projection would exclude the negative-grade nilpotent Hessian masses.**
+
+- **Why:** Primary open–closed action/gauge formula, ghost/picture and spin pairing and disk versus annulus grading, followed by the R784 null-module theorem. Independent review includes formal heavy Siegel restoration.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Actual relative gluing phases, global charge representative, regular gauge restoration and quantum measure have not been verified in SWY.
+- **Used in:** [D315](DIRECTIONS.md#d315)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d314/ODD-REVIEW.md)
