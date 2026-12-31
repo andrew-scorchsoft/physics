@@ -5291,3 +5291,39 @@ why = "Elementary Fourier transform of the previously derived finite tachyon rep
 [[skip]]
 result = "R864"
 why = "Conditional rearrangement of the D312 and D315 inputs. The physical transfers are not established."
+
+[[skip]]
+result = "R865"
+why = "Independent refinement of the earlier reduced Gaussian and conditional physical matching criteria."
+
+[[skip]]
+result = "R866"
+why = "Elementary heat-transform and uniformity estimate, with an explicit nonphysical moving-stub control."
+
+[[skip]]
+result = "R867"
+why = "Exact scoped differential and known background-spectrum identity; physical soft transfer open."
+
+[[skip]]
+result = "R868"
+why = "Physical spectrum readback and conditional threshold/weighted bound; not complete projected BV control."
+
+[[skip]]
+result = "R869"
+why = "An explicit extension of the prior geometric oscillator and known lightcone spectral construction; physical off-shell transfer unproved."
+
+[[skip]]
+result = "R870"
+why = "Exact local Gaussian stationary comparison and conditional supersymmetry argument; not an established physical BPS energy transfer."
+
+[[skip]]
+result = "R871"
+why = "Explicit restricted real ghost and collar checks, not the complete physical quantum BV matching."
+
+[[skip]]
+result = "R872"
+why = "Known fixed-charge/soft Ward structure and explicit D3 mass/transport diagnostic, not a physical half-order result."
+
+[[skip]]
+result = "R873"
+why = "Explicit restricted implementation of known BRST descent, extending the prior Möbius comparison; physical quantum source still open."

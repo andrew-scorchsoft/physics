@@ -7242,7 +7242,88 @@ weak = "Finite tachyon tangent coordinates, not transverse χ separation or the 
 id = "R864"
 exploration = "explorations/five-track-audit/g49-subleading/d315/CLAUDE-REPORT.md"
 status = "conditional"
-checked = "author"
+checked = "again"
 claim = "In the D315 reduced class with its two protected zeros, the half-order is c½/m₂=(2p₂+3e₂−4e₁+e₀)/3 with p₂=B+2C+4E, without the separated slopes. If the BPS saddle fixes p₂=0 and a soft modulus acts as a τ derivative, it vanishes and 5S₀−7S₁+3S₂=0."
 why = "Exact elimination for arbitrary A to F and eₙ. The geometric slopes in D345 are zero too, reached from a different input."
 weak = "Extends the 2p₂/3 form already in D312. The BPS transfer to the projected action, the soft relation in one subtraction and uniformity are assumed. No physical coefficient follows."
+
+[[result]]
+id = "R865"
+exploration = "explorations/five-track-audit/g49-subleading/d346/INVARIANT.md"
+status = "conditional"
+checked = "again"
+claim = "Independent reduction confirms R864. The stationary cubic p₂ is invariant under analytic equivalent single-triplet source charts and regular dynamical field changes. For the soft route, commutation of the physical finite local projection and covariant modulus derivative modulo relative ordinary order suffices in place of a complete off-shell coordinate map."
+why = "Blind Gaussian integral, polynomial elimination, equivariant source Taylor argument and filtered derivative estimate, with explicit nonuniform controls."
+weak = "Two protected-zero Ward projections, on-shell tree stationary value, actual soft subtraction and differentiated uniformity still must match."
+
+[[result]]
+id = "R866"
+exploration = "explorations/five-track-audit/g49-subleading/d346/CONTACT-SUPPORT.md"
+status = "proved"
+checked = "again"
+claim = "A positive fixed-stub inverse-propagator difference with polynomial or finite momentum-derivative numerator is entire in Cartesian separation, uniformly for a subexponentially bounded oscillator tower. A shrinking-stub six-dimensional example can instead contribute h⁻⁶ and h⁻⁵."
+why = "Exact Fourier heat kernel, normal convergence on complex compact sets, symbolic and numerical fixed-stub and four-Laplacian moving-stub test. Independent power-count review."
+weak = "Actual off-shell numerator, level bounds and matched physical stubs must meet the hypotheses; example is not a string amplitude."
+
+[[result]]
+id = "R867"
+exploration = "explorations/five-track-audit/g49-subleading/d346/SOFT.md"
+status = "conditional"
+checked = "again"
+claim = "A smooth modulus-induced scaling of positive mixed-light mass h and cutoff L changes its split propagator at relative O(g) uniformly in Lh. Constant-background ND4 mixed-light Hessian has zero coincident slope; a physical ordered soft insertion that agrees with its covariant derivative through half-order has c=0."
+why = "Actual SWY mass and frame, exact moving-window differential, Schur complement and normalized hard phase derivative, independent D315 reduction and physical soft issue."
+weak = "The physical ordered soft vs background transfer and unphysical auxiliary/closed contact with the common hard subtraction remain to be derived."
+
+[[result]]
+id = "R868"
+exploration = "explorations/five-track-audit/g49-subleading/d346/EXCEPTIONAL.md"
+status = "conditional"
+checked = "software"
+claim = "The fictitious SWY neutral DD ghost regulator is independent of physical D(-1)/D3 separation. The actual rank-one D3 translated scalar seagull has positive 1+b and no threshold resonance. Fixed-cut variation raises the absolute infrared radial exponent by two in its affected subgraph; sufficient weighted bounds exclude a moving half-order shell."
+why = "Source-checked kinetic spectrum and auxiliary, rank-one localized free resolvent, exact finite cut and radial thresholds, weighted separation test."
+weak = "Other retained sectors, actual common numerator, uniform Hessian norm and full physical integration class are not fixed."
+
+[[result]]
+id = "R869"
+exploration = "explorations/five-track-audit/g49-subleading/d346/COVARIANT.md"
+status = "conditional"
+checked = "again"
+claim = "A single separation-aligned DD lightcone plane, longitudinal physical pole residue and four DD Gaussian moments handle every dynamical zero-mode shift of the geometric finite-angle cylinder in one lifted-source chart. The scaled connected and exponentiated geometric coefficients have no relative h term; remainder O(h²(1+|log h|²))."
+why = "Primary Green–Gutperle and DDF physical pole construction, unit source Berezinian, exact exponent accounting and independent lightcone/heat/Bessel integrations and hostile algebra review."
+weak = "Geometric physical-pole continuation, not common off-shell RNS BV source, measure, exceptional and hard joined subtraction. Zero lightcone momentum distribution requires care."
+
+[[result]]
+id = "R870"
+exploration = "explorations/five-track-audit/g49-subleading/d346/BPS.md"
+status = "conditional"
+checked = "again"
+claim = "The stationary cubic B+2aC+4a²E is exactly preserved by a matched Gaussian photon-source completion shifting the quartic a to a−σ/2. A regular positive central-charge norm and full stationary light/heavy branch with the stated centre selection would exclude a cubic energy excess without assuming exact all-order BPS saturation."
+why = "Exact stationary completion and group selection, central-charge even expansion, heavy-field slaving and soft-kernel estimate, independent stationary invariance check."
+weak = "The actual physical stationary branch, positive norm, uniform infinite-volume limit and common string vertex/contact matching are not established."
+
+[[result]]
+id = "R871"
+exploration = "explorations/five-track-audit/g49-subleading/d346/MEASURE.md"
+status = "conditional"
+checked = "software"
+claim = "In the stated displaced RNS picture section, rigid NS and R ghost attenuation is an analytic trivial BV equation-of-motion term with ΔF=0. The mixed ghost/λ local-coordinate collar has exact magnitude 2 logα in SWY plumbing, both mixed orientations have zero off-diagonal charged trace, and the regular charged congruence has a unit-measure canonical lift."
+why = "Actual normalized ghost and picture-raised R dual OPE, local b insertion and exact near/far log-radius endpoint, explicit analytic BV generator and determinant identity."
+weak = "Complete signs/cyclic gluing, exceptional contributions, outgoing-source and neutral collective quantum Ward map remain uncomputed; no physical E or q asserted."
+
+[[result]]
+id = "R872"
+exploration = "explorations/five-track-audit/g49-subleading/d346/AXION.md"
+status = "conditional"
+checked = "software"
+claim = "Fixed total Page charge fixes the transported constant axion derivative. The D3 WZ parabolic shift reduces exactly to the total-derivative F∧F term, and the constant axion and dilaton mixed NS ground-state Hessian derivatives have no coincident additive mass. The normalized covariant charged soft derivative contains no relative half-order even for an arbitrary hard half-order."
+why = "Actual WZ and mixed spectrum, fixed-charge Fourier identity, canonical derivatives and primary pure-bulk instanton soft recursion, symbolic checks."
+weak = "RR potential vs finite-momentum physical insertion and open-closed current Ward boundary, exceptional cells and common differentiated finite part remain unestablished."
+
+[[result]]
+id = "R873"
+exploration = "explorations/five-track-audit/g49-subleading/d346/SOFT-CONTACT.md"
+status = "conditional"
+checked = "again"
+claim = "The actual coincident SWY auxiliary state A=c∂c e^(-2φ)∂ξ has BRST image −cη/2. The derivative of its NSNS vertex under arbitrary regular PCO contour-germ changes at fixed base equals the vertical primitive on this partner. In the matched local tree prescription the complementary contact cancels the otherwise half-order b/(2a²) jet term."
+why = "Actual current residue, independent vertical Wick contraction, analytic jet and contractible-pair descent with physical retained-current selection."
+weak = "Fixed-base matched coincident tree cell only, not arbitrary conformal welding, finite-q hard/soft background generator, or full physical quantum transport."

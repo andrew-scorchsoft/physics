@@ -286,7 +286,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D331 · Can the stabilized rectangular tachyon core be treated with its full supersymmetric boundary evolution?](#d331) | Idea | Can the exact rectangular-to-square finite-profile homotopy be implemented with all light Chan–Paton channels and derivative/fermion insertions in the worldsheet and matched quantum BV measure, producing a uniform physical leading contour argument? |
 | Not yet | [D34 · Keep the gravity law fixed as precision improves](#d34) | Done | Can one fixed analytic action realise the noisy shear lower bounds at arbitrarily many error scales with the same measured mass, charge and chemical potential? |
 | Not yet | [D345 · Can one compute the fully saturated three-slope test in a common physical D3 source frame?](#d345) | Done | For the actual cyclic projected single-instanton prescription, what is the weighted relative h coefficient 5S₀−7S₁+3S₂ after integrating all eight lifted modes, and does the common joined-source finite part preserve it? |
-| Not yet | [D346 · Can the geometric saturated cylinder be transferred to the covariant quantum source without a half-order contact?](#d346) | Idea | Does the exact geometric D(-1)/D3 source oscillator cancellation extend to the common physical cyclic off-shell BV chart, including all-source and neutral measure maps, exceptional states, covariant independent momentum sewings and joined finite contacts? |
+| Not yet | [D346 · Can the geometric saturated cylinder be transferred to the covariant quantum source without a half-order contact?](#d346) | Done | Does the exact geometric D(-1)/D3 source oscillator cancellation extend to the common physical cyclic off-shell BV chart, including all-source and neutral measure maps, exceptional states, covariant independent momentum sewings and joined finite contacts? |
+| Not yet | [D347 · Can the physical fixed-charge soft Ward remainder and cubic stationary value be matched through half-order?](#d347) | Idea | In the same SWY projected local D3 amplitude, do the complete finite-momentum soft axion-dilaton vertex and background modulus derivative agree through relative sqrt(g), and does the fixed-flux physical stationary E−Z norm exclude cubic excess? |
 | Not yet | [D35 · Can scalar stability alone force finitely many areas?](#d35) | Done | In a fixed analytic theory with the boundary conditions of G14, does nonnegativity of the homogeneous scalar form suffice for finite area sets at fixed mass, charge and chemical potential without the pointwise radial inequality? |
 | Not yet | [D36 · Test the charged sequence at nonzero momentum](#d36) | Done | Can a fixed analytic theory still have infinitely many areas at the same three inputs if the states are required to have no growing modes at any spatial momentum? |
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Done | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
@@ -4317,17 +4318,33 @@ For the actual cyclic projected single-instanton prescription, what is the weigh
 <a id="d346"></a>
 ### D346 · Can the geometric saturated cylinder be transferred to the covariant quantum source without a half-order contact?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Does the exact geometric D(-1)/D3 source oscillator cancellation extend to the common physical cyclic off-shell BV chart, including all-source and neutral measure maps, exceptional states, covariant independent momentum sewings and joined finite contacts?
 
 - **Why it matters:** D345 obtains the geometric full eight-source zero-flux trace and a finite-angle parity test; the remaining physical issue is now focused on the off-shell map and contacts, not the source-only oscillator tower.
 - **First step:** Construct a common gluing/PCO and source-differentiated BV transfer between the GS geometric supersymmetry orbit and the actual SWY RNS vertices at positive separation. Derive q-dependent covariant tensor and inverse-propagator contact terms before saturation; match them to joined hard vertices and density, keeping the exact light Gaussian and uniform grade estimates.
 - **What would kill it:** A verified complete source and measure transfer with matched local contacts and global uniform bound, or an explicit physical mismatch that changes the weighted S or E. A mere lightcone frame rotation or another conditional regular-block cancellation is insufficient.
+- **How it ended:** Common separation-aligned geometric pole continuation including all zero-mode shifts; independent #169 reduction, exact matched stationary Gaussian cubic, actual rigid-ghost collar and auxiliary BRST/PCO compensation in the fixed coincident cell, quantitative soft-background and threshold estimates. Physical hard/soft Ward matching, stationary charge norm and global bounds remain open.
 - **Grows from:** [R855](RESULTS.md#r855), [R856](RESULTS.md#r856), [R858](RESULTS.md#r858), [R859](RESULTS.md#r859), [R860](RESULTS.md#r860), [R861](RESULTS.md#r861)
 - **What we saw:** The odd-winding Mellin pole cancels in the dynamical geometric trace; finite-angle oscillator and charged physical spectrum agree in the specified sectors, but q-dependent lightcone/off-shell BV mapping persists.
 - **Closest published work:** Green–Gutperle hep-th/9604091v1; Morales–Scrucca–Serone hep-th/9801183v3; SWY 2602.21281v1 §§2–3; Sen 2002.04043; LSWY 1503.02077v3; Compagnin–Schachner 2612.31208v1. Searched: 31 December 2026: D345 primary-source mixed cylinder, flux, charged disk, covariant BV, joined source and contemporary D3 amplitude screen. No complete common physical map located.
-- **Working notes:** [explorations/five-track-audit/g49-subleading/d345/README.md](explorations/five-track-audit/g49-subleading/d345/README.md)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d346/README.md](explorations/five-track-audit/g49-subleading/d346/README.md)
+
+<a id="d347"></a>
+### D347 · Can the physical fixed-charge soft Ward remainder and cubic stationary value be matched through half-order?
+
+**Not scored yet · Idea**
+
+In the same SWY projected local D3 amplitude, do the complete finite-momentum soft axion-dilaton vertex and background modulus derivative agree through relative sqrt(g), and does the fixed-flux physical stationary E−Z norm exclude cubic excess?
+
+- **Why it matters:** D346 removes the common geometric source-frame obstacle, independently confirms Claude R864, closes one restricted auxiliary PCO-jet ambiguity, and rules out a regular background additive mixed mass. The remaining Ward source and hard complement are not fixed by geometric physical poles or a constant derivative alone.
+- **First step:** Compute the actual ordered one-soft current and complementary hard BV/source antifield matrix elements after preserving RR potential and exact retained mixed Gaussian. Verify the physical local eight-bulk Ward calibration and differentiated weighted remainder. In parallel derive the physical projected static conserved charge bracket or full cubic fixed-flux saddle with matched pure-D3 relaxation.
+- **What would kill it:** A matched physical finite-part zero/nonzero together with both protected calibrations and uniform integral control, or a concrete physical boundary/source term changing it. Another toy countermodel, conditional positivity statement, or an assumed background derivative identity is insufficient.
+- **Grows from:** [R865](RESULTS.md#r865), [R867](RESULTS.md#r867), [R869](RESULTS.md#r869), [R870](RESULTS.md#r870), [R871](RESULTS.md#r871), [R872](RESULTS.md#r872), [R873](RESULTS.md#r873)
+- **What we saw:** Both the independent geometric cylinder and the BPS plus soft comparison predict zero; the exact BRST auxiliary pair and fixed-charge axion Ward identity localize possible discrepancies to the true common projected source and hard contact.
+- **Closest published work:** SWY 2602.21281v1; LSWY 1503.02077v3; MSV 1907.10632v2; Agmon–Balthazar–Cho–Rodriguez–Yin 2205.00609; Maccaferri–Vošmera 2103.04921v2; Sen 2002.04043v2. Searched: 31 December 2026 D346 geometric, background, soft dilaton/axion, rigid-gauge and stationary BPS primary sources; no complete physical common D3 finite-part Ward and cubic verification located.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d346/README.md](explorations/five-track-audit/g49-subleading/d346/README.md)
 
 <a id="d35"></a>
 ### D35 · Can scalar stability alone force finitely many areas?
