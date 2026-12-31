@@ -299,6 +299,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D355 · Do four finite disk constants show whether the linear-flux row vanishes, without supersymmetry?](#d355) | Done | In the section and subtraction used for the hard four-photon amplitude, is F_gg - F_gl - F_lg + F_ll zero, where F_XY is the finite constant left by sewing two mixed cubic vertices with a photon (g) or lifted fermion (l) on each side? |
 | Not yet | [D356 · Can the physical source-normal beta-cubic projection and hard long numerator jets be computed together?](#d356) | Done | In the same charge-one hard section and subtraction, does the complete external ordinary gaugino/photon antifield derivative at fixed scalar position and asymptotic flux cancel the beta-cubic term after eight lifted integrations? Does the complete marked remainder have the required uniform bound? |
 | Not yet | [D357 · Does the marked two-graviton comparison survive physical four-photon amputation?](#d357) | Parked | In a common marked open–closed construction, does the two-scalar plus four-photon coefficient after removal of both scalar responses at zero total transfer agree through relative square-root order with the independently amputated four-photon coefficient? |
+| Not yet | [D358 · Can wrapped M5 and D0/D4 responses independently determine the D3 four-photon instanton correction?](#d358) | Done | Can the protected wrapped-M5 proper-time calculation be extended to the neutral four-open D4F4 response, or a T-dual D0/D4 wrapped-particle response, with a controlled decompactification and the actual string matching? |
+| Not yet | [D359 · Can the complete mixed massive M5 tensor one-loop response close the two-loop four-photon matching?](#d359) | Idea | At finite torus volume, does the full four-tensor one-loop amplitude with two zero-mode photons and two massive KK tensor legs have a nonzero delta8Q M(q)^4 term in the ordinary soft limit, including rational, tadpole and inverse-propagator contacts? Can the corresponding two-loop Fourier asymptotic and UV completion decide the physical half-order? |
 | Not yet | [D36 · Test the charged sequence at nonzero momentum](#d36) | Done | Can a fixed analytic theory still have infinitely many areas at the same three inputs if the states are required to have no growing modes at any spatial momentum? |
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Done | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
@@ -4532,6 +4534,37 @@ In a common marked open–closed construction, does the two-scalar plus four-pho
 - **What we saw:** The crossed helicity term is proportional to the leading polynomial at four-open conservation but linearly independent at generic transfer.
 - **Closest published work:** SWY 2602.21281v1 (3.16), Lin et al. 1503.02077v3 sections 2 and 3, MSV 1907.10632v2 (5.5) and D356 TWO-WAVE and RESIDUAL. Searched: 31 December 2026 D356 SEARCH and review of related work on mixed bulk and brane supervertices, quantum BV transfer, two gravitons and D4F4. No direct finite matching found in the limited search.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d356/README.md](explorations/five-track-audit/g49-subleading/d356/README.md)
+
+<a id="d358"></a>
+### D358 · Can wrapped M5 and D0/D4 responses independently determine the D3 four-photon instanton correction?
+
+**Not scored yet · Done**
+
+Can the protected wrapped-M5 proper-time calculation be extended to the neutral four-open D4F4 response, or a T-dual D0/D4 wrapped-particle response, with a controlled decompactification and the actual string matching?
+
+- **Why it matters:** An independent dual description could determine the missing half-order term without assuming the D356 marked source equality; a demonstrated obstruction would prevent further unproductive work.
+- **First step:** Reproduce the known protected R2 benchmark, derive the M5 four-field source and loop grading, independently check the D0/D4 map and attack higher-order matching and half-power ambiguities.
+- **What would kill it:** An unconstrained same-order interaction or nonuniform limiting contribution not fixed by the duality, or a complete independent matched computation.
+- **How it ended:** The independent formal compactified M5 leading tensor bubble exactly matches the SWY charge-one coefficient, corrected divisor sum and tree coefficient, with a local on-shell six-dimensional tensor lift. A proper-time bound excludes naive low-energy uniformity, and a two-loop cut/massive-response test isolates new matching gaps. No physical half-order decision.
+- **Grows from:** [R752](RESULTS.md#r752), [R753](RESULTS.md#r753), [R755](RESULTS.md#r755), [R855](RESULTS.md#r855), [R862](RESULTS.md#r862), [R911](RESULTS.md#r911), [R915](RESULTS.md#r915)
+- **What we saw:** Andrew asked whether the wider repo could supply a genuinely different M-theory route rather than continue D357; the December wrapped-M5 paper explicitly proposes higher-loop generalisations.
+- **Closest published work:** Compagnin et al. 2612.27028v1 sections 3.2 and 6; companion 2612.31208v1 equation 3.21; D345 DUAL-DISK and ANNULUS; G49 all-k, D306 and D356. Searched: 31 December 2026: D356 SEARCH and direct primary-source scope review; D358 primary-source checks and targeted arXiv, GitHub and Zenodo indexed search.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d358/README.md](explorations/five-track-audit/g49-subleading/d358/README.md)
+
+<a id="d359"></a>
+### D359 · Can the complete mixed massive M5 tensor one-loop response close the two-loop four-photon matching?
+
+**Not scored yet · Idea**
+
+At finite torus volume, does the full four-tensor one-loop amplitude with two zero-mode photons and two massive KK tensor legs have a nonzero delta8Q M(q)^4 term in the ordinary soft limit, including rational, tadpole and inverse-propagator contacts? Can the corresponding two-loop Fourier asymptotic and UV completion decide the physical half-order?
+
+- **Why it matters:** The formally exact one-loop bubble independently matches the known leading D3 amplitude, but massless external data cannot test the additional compact response. Controlling it would test higher-loop contamination of the proposed modular answer.
+- **First step:** Compute the massive single-forward six-point tensor state sum from 1710.02170v3 (101), including six- and eight-point contact companions, using independent massive external states and a common finite subtraction. Evaluate charge-one boundary contributions and test the shrinking-torus limit or supply a UV-complete construction.
+- **What would kill it:** A real surviving same-order matched term, or a full cancellation including the massive vertex, boundary contacts and a uniform UV completion; no conclusion from purely massless cuts or a formal determinant.
+- **Grows from:** [R916](RESULTS.md#r916), [R917](RESULTS.md#r917), [R918](RESULTS.md#r918), [R919](RESULTS.md#r919), [R920](RESULTS.md#r920), [R921](RESULTS.md#r921), [R922](RESULTS.md#r922), [R923](RESULTS.md#r923)
+- **What we saw:** D358 formal one-loop M5 prediction agrees absolutely with SWY; two-loop maximal cuts start too high in external derivative degree but a compact massive-source supervertex diagnostic shows why the missing single-cut contact may matter.
+- **Closest published work:** Wen and Zhang 2004.02735v2 (65-68,77-80), Heydeman et al. 1710.02170v3 (101,133-143), Carrasco and Pavao 2307.16812 (4.84,4.87-88), CKS 2612.27028v1 and D358 TWO-LOOP. Searched: 31 December 2026 D358 primary and related literature search; no complete finite torus mixed massive external unprotected response found in limited search.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d358/TWO-LOOP.md](explorations/five-track-audit/g49-subleading/d358/TWO-LOOP.md)
 
 <a id="d36"></a>
 ### D36 · Test the charged sequence at nonzero momentum

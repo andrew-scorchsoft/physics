@@ -887,6 +887,14 @@ None of this says whether a result matters, or whether specialists already know 
 | [R913](#r913) | At fixed positive separation a boundary-free BV integration of the complete mixed sector on a solved family leaves a tree open action on the connected… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d356/RESIDUAL.md) |
 | [R914](#r914) | A fixed-centre localised quadratic ordinary tensor kernel with the stated compact regularity and sufficiently long positive stubs has trace norm O(rho)… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d356/UNIFORM.md) |
 | [R915](#r915) | Under the regular graded hypotheses two spin-two bulk waves compare all three hard rows. At independent transfer the crossed four-photon polynomial is… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d356/TWO-WAVE.md) |
+| [R916](#r916) | The compactified leading M5 tensor worldvolume one-loop KK bubble gives 4π⁴ M_pl^-8 K(s²+t²+u²) E0, E0=πy/6−log(y)/2+D0. It exactly reproduces SWY… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d358/BLIND-BUBBLE.md) |
+| [R917](#r917) | A quartic of differentiated six-dimensional chiral three-form H reduces to eight times the D345 mixed Maxwell first-jet quartic; its on-shell four-wave… | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d358/VERTEX.md) |
+| [R918](#r918) | For a finite neutral polynomial one-loop Gaussian lattice-moment class with integer-spaced external weights the fixed-charge E(s) Fourier expansion… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d358/M5-BENCHMARK.md) |
+| [R919](#r919) | For fixed nonzero charge the positive neutral logarithmic KK Fourier coefficient has proper-time saddle T=v0 |d/n|/(2π); the fraction above Tcut tends… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d358/CUTOFF.md) |
+| [R920](#r920) | The wrapped D0/D4 map gives action 2π/g_B and the formal 1/d winding weight kinematically. The compact mixed ground determinant has no relative… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d358/D0-DUAL.md) |
+| [R921](#r921) | At fixed charge and full-rank interior stationary map a smooth compact torus Schwinger Gaussian patch has integer relative powers after the instanton… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d358/THETA.md) |
+| [R922](#r922) | Restricted leading chiral M5 four-propagator two-loop double bubble and doubled-edge triangle supersums begin at p^12 and p^10 in analytic fixed… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d358/TWO-LOOP.md) |
+| [R923](#r923) | The formal neutral KK analytic logarithm and ordinary open-channel massless threshold share the canonical two-F4 bubble normalisation. A separate… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d358/OPEN-THRESHOLD.md) |
 
 ## Details
 
@@ -8525,7 +8533,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** For k > 1 the two orderings of SWY’s contact term carry different colour and don’t cancel. Each integrates to −1. Two blind disk calculations and a referee’s third gave the same quartic without assuming supersymmetry. Blind fermion disks and a blind reduction give the same action at k = 2 and 3 on random backgrounds, and it has eight supercharges.
 - **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
 - **Weak point:** The zero-momentum disk is taken as a limit from small momenta. All three quartic calculations share that regulator. The absence of other couplings rests on power counting. The referee checked the fermions by supersymmetry only. The integration cycle is not derived. No specialist has checked it.
-- **Used in:** [D307](DIRECTIONS.md#d307)
+- **Used in:** [D307](DIRECTIONS.md#d307), [D358](DIRECTIONS.md#d358)
 - **Source:** [notes](explorations/five-track-audit/g49-physical-action/README.md)
 
 <a id="r753"></a>
@@ -8535,6 +8543,7 @@ None of this says whether a result matters, or whether specialists already know 
 
 - **Why:** This is the D3-brane’s own D-term, which is known to drop out at infinite volume. The volume dependence comes from the winding sum in the four-boson disk. The factor follows from the Ward identity for the trace of the moment map, and a k = 2 simulation agrees with its v dependence.
 - **Weak point:** It leaves out the D3-brane’s own zero modes and momentum states, which also matter on a compact brane. The boundary term in the Ward identity was only power counted.
+- **Used in:** [D358](DIRECTIONS.md#d358)
 - **Source:** [notes](explorations/five-track-audit/g49-physical-action/README.md)
 
 <a id="r754"></a>
@@ -8556,7 +8565,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Lattice modularity and positivity of Eisenstein denominator; weighted Fourier convolution bounds; explicit mixed-scalar local D-term Grassmann certificate. Independent cold review and finite Fourier checks pass.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** This is mathematical underdetermination, not a claim that H_r is physically realised or admits nonlinear string-theory completion. Linearised SUSY alone does not fix it. Earlier SWY notes generic Maass cusp ambiguity.
-- **Used in:** [D309](DIRECTIONS.md#d309)
+- **Used in:** [D309](DIRECTIONS.md#d309), [D358](DIRECTIONS.md#d358)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/SYMMETRY.md)
 
 <a id="r756"></a>
@@ -9135,7 +9144,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Actual GS oscillator charge representation and relative triality, independent Clifford trace and Eisenstein derivative, Mellin cancellation and direct quadrature; separate hostile check of the oscillator algebra.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** The geometric boundary-state source and physical covariant off-shell projected BV prescription have not been identified; no physical S0 or complete amplitude claim.
-- **Used in:** [D346](DIRECTIONS.md#d346)
+- **Used in:** [D346](DIRECTIONS.md#d346), [D358](DIRECTIONS.md#d358)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d345/ANNULUS.md)
 
 <a id="r856"></a>
@@ -9211,6 +9220,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Exact all 3876 quartic coefficients, harmonic closed first-jet construction, independent conserved-null-wave calibration to their amplitude formula.
 - **How it was checked:** 🤖 Software-checked, meaning a proof checker confirmed every step
 - **Weak point:** A tree disk identity, not a value of G49 physical instanton correction; one-chirality constraints cannot fix the local mixed interaction.
+- **Used in:** [D358](DIRECTIONS.md#d358)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d345/DUAL-DISK.md)
 
 <a id="r863"></a>
@@ -9738,7 +9748,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Finite-chart NS and Ramond Wick contractions, exact rational and integrated primitive checks, independent low-order expansion and quadrature.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** One lifted fermion on one marked patch. Other mixed states, the global cap and the higher marked physical projection remain open.
-- **Used in:** [D357](DIRECTIONS.md#d357)
+- **Used in:** [D357](DIRECTIONS.md#d357), [D358](DIRECTIONS.md#d358)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d356/SEW.md)
 
 <a id="r912"></a>
@@ -9782,5 +9792,93 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Independent spin and helicity derivation, exact multiplicity and polynomial rank checks, radial identities, finite change of coordinates and final adversarial review.
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** The projected six-leg continuation after removing the scalar responses has not been equated to the physical four-open amplitude with a uniform integrated remainder. No unconditional half-order result.
-- **Used in:** [D357](DIRECTIONS.md#d357)
+- **Used in:** [D357](DIRECTIONS.md#d357), [D358](DIRECTIONS.md#d358)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d356/TWO-WAVE.md)
+
+<a id="r916"></a>
+### R916 · 🔗 Conditional
+
+**The compactified leading M5 tensor worldvolume one-loop KK bubble gives 4π⁴ M_pl^-8 K(s²+t²+u²) E0, E0=πy/6−log(y)/2+D0. It exactly reproduces SWY charge-one, the conditional corrected all-k divisor sum and the D4F4 tree coefficient; the formal coefficient has no relative half-power.**
+
+- **Why:** Independent DBI and t8 spinor normalisations, physical two-state gluings, graph factor 1/2, independent log-product and Poisson lattice transforms, open-cut check and exact coefficients.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** This is a leading EFT lattice continuation, not the complete physical amplitude. Small-torus ultraviolet completion, other states and higher loops are not controlled.
+- **Used in:** [D359](DIRECTIONS.md#d359)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d358/BLIND-BUBBLE.md)
+
+<a id="r917"></a>
+### R917 · ✅ Proved
+
+**A quartic of differentiated six-dimensional chiral three-form H reduces to eight times the D345 mixed Maxwell first-jet quartic; its on-shell four-wave component is the symmetric Mandelstam-square dressing of the leading quartic tensor.**
+
+- **Why:** 10,000 chiral 3-form quartic pairings and all permutations, exact 24-variable jet polynomial and helicity normalisation.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Algebraic lift and linear on-shell supervertex; nonlinear M5 action and physical matching unknown.
+- **Used in:** [D359](DIRECTIONS.md#d359)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d358/VERTEX.md)
+
+<a id="r918"></a>
+### R918 · ✅ Proved
+
+**For a finite neutral polynomial one-loop Gaussian lattice-moment class with integer-spaced external weights the fixed-charge E(s) Fourier expansion contains only integer relative inverse-y powers; the protected R² benchmark E0 has none at all.**
+
+- **Why:** Direct Poisson/Mellin transform, exact half-integer Bessel polynomials, independent heat-trace Fourier quadrature and source readback.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Known Eisenstein/Bessel mathematics applied to the formal ansatz, not a selection theorem for the unprotected amplitude.
+- **Used in:** [D359](DIRECTIONS.md#d359)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d358/M5-BENCHMARK.md)
+
+<a id="r919"></a>
+### R919 · ✅ Proved
+
+**For fixed nonzero charge the positive neutral logarithmic KK Fourier coefficient has proper-time saddle T=v0 |d/n|/(2π); the fraction above Tcut tends exponentially to zero as Tcut/v0→∞.**
+
+- **Why:** Exact elementary Bessel integral and positive tail bound, two independent scaled quadratures.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** This diagnoses the nonuniform shrinking-torus EFT approximation; it does not invalidate the protected coefficient or prove a physical missing term.
+- **Used in:** [D359](DIRECTIONS.md#d359)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d358/CUTOFF.md)
+
+<a id="r920"></a>
+### R920 · 🔗 Conditional
+
+**The wrapped D0/D4 map gives action 2π/g_B and the formal 1/d winding weight kinematically. The compact mixed ground determinant has no relative half-order at fixed radius but an explicit joint-radius/coupling path restores one.**
+
+- **Why:** Exact periodic product determinant, image expansion, Bessel worldline identity, independent quadrature and divisor checks.
+- **How it was checked:** 👀 Read only, meaning other agents read the argument and couldn't break it
+- **Weak point:** Restricted constant-flux/Gaussian response, not full marked D0 source. The joint path is not physical IIB decompactification.
+- **Used in:** [D359](DIRECTIONS.md#d359)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d358/D0-DUAL.md)
+
+<a id="r921"></a>
+### R921 · ✅ Proved
+
+**At fixed charge and full-rank interior stationary map a smooth compact torus Schwinger Gaussian patch has integer relative powers after the instanton exponential. A two-loop theta boundary at charge one has an explicit half-power test density even with symmetric edge polynomial.**
+
+- **Why:** Poisson square completion and rank minors, uniform boundary expansion, independent Gauss-Legendre and polar/Simpson integration and symmetric-edge variant.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Scalar test weights only; actual tensor amplitude and other boundary companions may cancel.
+- **Used in:** [D359](DIRECTIONS.md#d359)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d358/THETA.md)
+
+<a id="r922"></a>
+### R922 · 🔗 Conditional
+
+**Restricted leading chiral M5 four-propagator two-loop double bubble and doubled-edge triangle supersums begin at p^12 and p^10 in analytic fixed massive sectors, not p^8. A compact massive-only linear-SUSY test supervertex can feed a p^8 cut with an E(3) lattice Fourier function while vanishing on all massless external four-point tests.**
+
+- **Why:** Seven 1PI topologies including tadpoles, exact Grassmann determinant gluing and Epstein identity, comparison to Carrasco–Pavao cuts.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Test vertex not an established M5 coupling. Single-cut massive tadpoles, collapsed propagators, external source contacts and UV completion remain open.
+- **Used in:** [D359](DIRECTIONS.md#d359)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d358/TWO-LOOP.md)
+
+<a id="r923"></a>
+### R923 · 🔗 Conditional
+
+**The formal neutral KK analytic logarithm and ordinary open-channel massless threshold share the canonical two-F4 bubble normalisation. A separate reducible bulk axion/dilaton cut is not part of that open bubble or evidence for physical 1PI matching.**
+
+- **Why:** Independent optical theorem in forward helicities, direct scalar massive and massless bubble limits, radial transverse phase-space and supersymmetric cut normalisation checked.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** A forward-channel comparison in specified conventions, not the complete string annulus or globally matched local subtraction.
+- **Used in:** [D359](DIRECTIONS.md#d359)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d358/OPEN-THRESHOLD.md)

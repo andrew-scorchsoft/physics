@@ -5491,3 +5491,35 @@ why = "Standard trace estimates applied to selected kernels in this comparison."
 [[skip]]
 result = "R915"
 why = "Internal matching test conditional on a common regular expansion and physical continuation. No priority or physical amplitude claim."
+
+[[skip]]
+result = "R916"
+why = "Formal cross-method comparison using published tensor tree, loop and lattice ingredients; no asserted novel physical amplitude."
+
+[[skip]]
+result = "R917"
+why = "Exact tensor benchmark of existing derivative representative, not new physical coupling."
+
+[[skip]]
+result = "R918"
+why = "Known special-function identities and conditional screening class."
+
+[[skip]]
+result = "R919"
+why = "Restricted ultraviolet support diagnostic, not physical correction."
+
+[[skip]]
+result = "R920"
+why = "Known duality and restricted determinant diagnostics."
+
+[[skip]]
+result = "R921"
+why = "Counterexample for mathematical scalar patch, not a physical prediction."
+
+[[skip]]
+result = "R922"
+why = "Restricted cut check and hypothetical compact-response matching diagnostic."
+
+[[skip]]
+result = "R923"
+why = "Known optical theorem and separate channel normalisation, not complete physical matching."

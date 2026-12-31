@@ -4842,3 +4842,11 @@ Every result that still stands is either above or here.
 | [R913](RESULTS.md#r913) | Conditional application of BV integration, with the physical marked reduction outstanding. |
 | [R914](RESULTS.md#r914) | Standard trace estimates applied to selected kernels in this comparison. |
 | [R915](RESULTS.md#r915) | Internal matching test conditional on a common regular expansion and physical continuation. No priority or physical amplitude claim. |
+| [R916](RESULTS.md#r916) | Formal cross-method comparison using published tensor tree, loop and lattice ingredients; no asserted novel physical amplitude. |
+| [R917](RESULTS.md#r917) | Exact tensor benchmark of existing derivative representative, not new physical coupling. |
+| [R918](RESULTS.md#r918) | Known special-function identities and conditional screening class. |
+| [R919](RESULTS.md#r919) | Restricted ultraviolet support diagnostic, not physical correction. |
+| [R920](RESULTS.md#r920) | Known duality and restricted determinant diagnostics. |
+| [R921](RESULTS.md#r921) | Counterexample for mathematical scalar patch, not a physical prediction. |
+| [R922](RESULTS.md#r922) | Restricted cut check and hypothetical compact-response matching diagnostic. |
+| [R923](RESULTS.md#r923) | Known optical theorem and separate channel normalisation, not complete physical matching. |
