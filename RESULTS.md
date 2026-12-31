@@ -813,6 +813,14 @@ None of this says whether a result matters, or whether specialists already know 
 | [R824](#r824) | A compact-group-equivariant finite Nicolai map A→A+A³ admits three oriented rapid-decay sheets with equal Gaussian periods at arbitrary matrix rank; including the nonreal conjugate sheets preserves reality and nilpotent symmetry but changes the total. | ✅ Proved | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-physical-action/d308/CYCLE-REFEREE.md) |
 | [R825](#r825) | In the SWY equivariant residue normalisation the all-charge polynomial F_k(c)/c has endpoints σ_-1(k) and p(k), strictly distinct for k≥2. The centre-of-mass correction is a separate factor of k. | ✅ Proved | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-physical-action/d308/SPECIALIST-LEDGER.md) |
 | [R826](#r826) | Even uniformly positive heavy Gaussian Hessians do not alone permit interchanging the level limit and weak-coupling limit: a field-dependent determinant gives different finite scaled limits when the number of heavy modes grows like g^(-1/2). | ✅ Proved | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-physical-action/d308/NORMAL-FORM.md) |
+| [R827](#r827) | For the specified one-D3 finite RR superconnection representative, a simple rank defect contributes minus half its signed degree to the weak core, and the surviving line curvature supplies the other half. The full integrated charge k is fixed. | ✅ Proved | 👥 Found twice | [notes](explorations/five-track-audit/g49-physical-action/d330/RR-TRANSFER.md) |
+| [R828](#r828) | For k coincident centers with nonzero H, the retained homogeneous core Chern character has exact radial density and total k−|p|²/2; the exterior rank-one line contributes |p|²/2, with p the reduced spin Bloch vector. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-physical-action/d330/COALESCED-RADIAL.md) |
+| [R829](#r829) | At a simple finite tachyon rank defect the positive heat core has weight π²/(a²|det_R A|), with the corresponding right-kernel and left-cokernel matrix weights. A fixed charge-two off-shell affine family has total normalized weight 4+2/|t|². | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-physical-action/d330/HEAT-DEFECT.md) |
+| [R830](#r830) | For the specified restricted complex coefficient slice of the charge-two finite tachyon family, scaled positive heat integration has a logarithmic lower bound in u and no uniform integrable domination by a flat positive coefficient density. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-physical-action/d330/HEAT-SLICE.md) |
+| [R831](#r831) | A smooth local retained spectral block has sizes (r+1)×r at nullity r. In an explicit two-center family with free coefficient gauge action the scaled bare heat mass crosses from 2 to 3 as separation shrinks, following 2+exp(−a c²/4) when ud→c. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-physical-action/d330/PATCH.md) |
+| [R832](#r832) | In the finite rectangular rapid-rotation model the moving-basis off-diagonal connection stays order one on a scaled defect core. An explicit stabilized rectangular-to-square homotopy acquires a second light channel whose integrated positive heat has a Gaussian joint-endpoint factor. | ✅ Proved | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-physical-action/d330/STRING-DISK.md) |
+| [R833](#r833) | A fixed-stub paired heavy determinant admits a uniform trace-norm mismatch bound; the sharp oscillator estimate controls certain shrinking-stub rates. A critical shrinking-stub toy keeps a finite multiplier exp(1/√2) despite operator-small mismatch and uniform gap. | 🔗 Conditional | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-physical-action/d330/BV-DETERMINANT.md) |
+| [R834](#r834) | An oriented Q-exact Gaussian quartet with mass parameter a has normalized factor a/√(a²+h), exhibiting a sign change across rank failure despite equal squared spectra. | ✅ Proved | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-physical-action/d330/BV-DETERMINANT.md) |
 
 ## Details
 
@@ -8911,3 +8919,90 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Finite-level counterexample only; supersymmetric matter and ghost determinant cancellations in physical OSFT may avoid it.
 - **Used in:** [D330](DIRECTIONS.md#d330)
 - **Source:** [notes](explorations/five-track-audit/g49-physical-action/d308/NORMAL-FORM.md)
+
+<a id="r827"></a>
+### R827 · ✅ Proved
+
+**For the specified one-D3 finite RR superconnection representative, a simple rank defect contributes minus half its signed degree to the weak core, and the surviving line curvature supplies the other half. The full integrated charge k is fixed.**
+
+- **Why:** Independent graded Duhamel/exterior calculations with ABS calibration, local spectral splitting and dominated transgression; topological boundary flux and primary WZ source check.
+- **How it was checked:** 👥 Found twice, meaning a second agent got there without being told our answer
+- **Weak point:** Representative-dependent RR charge partition, not fractional physical instantons, NS tension or the global physical OSFT contour.
+- **Used in:** [D331](DIRECTIONS.md#d331)
+- **Source:** [notes](explorations/five-track-audit/g49-physical-action/d330/RR-TRANSFER.md)
+
+<a id="r828"></a>
+### R828 · ✅ Proved
+
+**For k coincident centers with nonzero H, the retained homogeneous core Chern character has exact radial density and total k−|p|²/2; the exterior rank-one line contributes |p|²/2, with p the reduced spin Bloch vector.**
+
+- **Why:** Two independent transgression derivations; exact symbolic graded projector traces and independent 17-point Gaussian-integer polynomial certification; finite exterior-algebra and Berry checks.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Specific finite coalesced profile and classical RR representative. No quantum measure or physical amplitude determined.
+- **Used in:** [D331](DIRECTIONS.md#d331)
+- **Source:** [notes](explorations/five-track-audit/g49-physical-action/d330/COALESCED-RADIAL.md)
+
+<a id="r829"></a>
+### R829 · ✅ Proved
+
+**At a simple finite tachyon rank defect the positive heat core has weight π²/(a²|det_R A|), with the corresponding right-kernel and left-cokernel matrix weights. A fixed charge-two off-shell affine family has total normalized weight 4+2/|t|².**
+
+- **Why:** Independent local Schur complement and Gaussian integration, exact rank/normal derivative computations, eigenvalue tests and hostile independent recomputation.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Positive heat trace is not the full NS action, RR charge, or quantum BV measure; estimates are only uniform on compact regular profiles.
+- **Used in:** [D331](DIRECTIONS.md#d331)
+- **Source:** [notes](explorations/five-track-audit/g49-physical-action/d330/HEAT-DEFECT.md)
+
+<a id="r830"></a>
+### R830 · ✅ Proved
+
+**For the specified restricted complex coefficient slice of the charge-two finite tachyon family, scaled positive heat integration has a logarithmic lower bound in u and no uniform integrable domination by a flat positive coefficient density.**
+
+- **Why:** Exact defect weights, Fatou, and a trial vector with uniform heavy-block inverse bounding the heat on a coefficient-dependent box; fresh independent review.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Restricted coefficient slice, not a claim of physical BV divergence or an exact growth exponent.
+- **Source:** [notes](explorations/five-track-audit/g49-physical-action/d330/HEAT-SLICE.md)
+
+<a id="r831"></a>
+### R831 · ✅ Proved
+
+**A smooth local retained spectral block has sizes (r+1)×r at nullity r. In an explicit two-center family with free coefficient gauge action the scaled bare heat mass crosses from 2 to 3 as separation shrinks, following 2+exp(−a c²/4) when ud→c.**
+
+- **Why:** Exact spectral projectors and derivative estimates, independent commuting matrix eigenvalues and convergent rescaled Gaussian integral.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Finite tachyon heat trace only, not complete string-field heavy Hessian or NS tension.
+- **Used in:** [D331](DIRECTIONS.md#d331)
+- **Source:** [notes](explorations/five-track-audit/g49-physical-action/d330/PATCH.md)
+
+<a id="r832"></a>
+### R832 · ✅ Proved
+
+**In the finite rectangular rapid-rotation model the moving-basis off-diagonal connection stays order one on a scaled defect core. An explicit stabilized rectangular-to-square homotopy acquires a second light channel whose integrated positive heat has a Gaussian joint-endpoint factor.**
+
+- **Why:** Primary BSFT rectangular ordering obstruction, exact rectangular gauge norm and ordered two-segment matrix path, manifestly orthogonal stable homotopy columns and Gaussian integral.
+- **How it was checked:** 🤖 Software-checked, meaning a proof checker confirmed every step
+- **Weak point:** Actual full NS supersymmetric worldsheet and quantum equivalence of stabilized configurations are not established.
+- **Used in:** [D331](DIRECTIONS.md#d331)
+- **Source:** [notes](explorations/five-track-audit/g49-physical-action/d330/STRING-DISK.md)
+
+<a id="r833"></a>
+### R833 · 🔗 Conditional
+
+**A fixed-stub paired heavy determinant admits a uniform trace-norm mismatch bound; the sharp oscillator estimate controls certain shrinking-stub rates. A critical shrinking-stub toy keeps a finite multiplier exp(1/√2) despite operator-small mismatch and uniform gap.**
+
+- **Why:** Trace-log identity, trace-class sandwich, oscillator Riemann sums/Euler–Maclaurin, exact toy and finite numerical checks.
+- **How it was checked:** 🤖 Software-checked, meaning a proof checker confirmed every step
+- **Weak point:** No actual paired physical oscillator kernel or level-uniform interacting BV pushforward proved.
+- **Used in:** [D331](DIRECTIONS.md#d331)
+- **Source:** [notes](explorations/five-track-audit/g49-physical-action/d330/BV-DETERMINANT.md)
+
+<a id="r834"></a>
+### R834 · ✅ Proved
+
+**An oriented Q-exact Gaussian quartet with mass parameter a has normalized factor a/√(a²+h), exhibiting a sign change across rank failure despite equal squared spectra.**
+
+- **Why:** Exact Gaussian and Berezin integral with positive regulator; checks of complex trace-log and signed Schur matching.
+- **How it was checked:** 🤖 Software-checked, meaning a proof checker confirmed every step
+- **Weak point:** Finite Gaussian diagnostic, not a demonstration of physical OSFT contour change.
+- **Used in:** [D331](DIRECTIONS.md#d331)
+- **Source:** [notes](explorations/five-track-audit/g49-physical-action/d330/BV-DETERMINANT.md)

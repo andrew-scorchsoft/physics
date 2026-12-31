@@ -5199,3 +5199,35 @@ why = "Known equivariant arithmetic, and a source-checked previously identified 
 [[skip]]
 result = "R826"
 why = "Elementary nonuniform determinant countermodel."
+
+[[skip]]
+result = "R827"
+why = "Explicit finite application of standard superconnection and Hopf/Chern\u2013Simons transgression; priority not established."
+
+[[skip]]
+result = "R828"
+why = "Specific coalesced superconnection representative: explicit confirmed calculation, not a claimed new invariant or physical charge spectrum."
+
+[[skip]]
+result = "R829"
+why = "Local heat-kernel asymptotic and concrete affine diagnostics; no independent priority claim."
+
+[[skip]]
+result = "R830"
+why = "Restricted mathematical nonuniformity diagnostic, not physical divergence."
+
+[[skip]]
+result = "R831"
+why = "Finite spectral perturbation and explicit Gaussian crossover."
+
+[[skip]]
+result = "R832"
+why = "Known matrix boundary ordering problem and a concrete stabilized finite-profile example; full physical equivalence open."
+
+[[skip]]
+result = "R833"
+why = "Conditional standard trace-norm estimate and explicit oscillator-limit diagnostic."
+
+[[skip]]
+result = "R834"
+why = "Finite illustrative signed-Gaussian example of the established orientation problem."
