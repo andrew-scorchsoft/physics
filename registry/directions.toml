@@ -5147,7 +5147,7 @@ outcome = "Physical half-order undetermined. Mixed NS dual placements cancel at 
 [[direction]]
 id = "D352"
 title = "Does the finite DD Ramond seam cancel after the physical external derivative?"
-status = "idea"
+status = "done"
 question = "For the chi-lambda annulus test does the finite hard logarithmic density agree with the completed one after restoring the same external probes, period and retained exchanges?"
 why = "The preserved parameter emits no R ground state on the pure DD bubble, yet its vertical difference has a nonzero compact matrix element on the mixed marked disk. A physical projection could still cancel it."
 first = "Match the finite-state test in D351 SEAM (1) on both sides of the DD Ramond degeneration. Transport the two moving pictures into the adjacent lambda-chi and bulk-plus-lambda cells and compute the external BV derivative before restricting sources. Use WARD (4) to check cut variation and measure the constant in (5)."
@@ -5157,3 +5157,19 @@ spark = "D351 WARD and SEAM distinguish a zero ground projection, exact translat
 closest = "MSV 1907.10632v2 (5.5), Sen 1501.00988v2 §6, SWY 2602.21281v1 (A.22–31), Barman et al. 2606.06596v1 §6.8.4."
 searched = "31 December 2026 D351 SEARCH including the closing literature and public code screen. No matching calculation found."
 notes = "explorations/five-track-audit/g49-subleading/d351/README.md"
+verdict = "partial"
+outcome = "Specified genuine ground corners and ordinary strip residues narrowed; the level-one exterior ghost descendant explicitly survives its selected trace; actual scalar probe promotion and matched normal-term cancellation checked. Composite physical source pushforward, full finite massive/corner pairing and uniform light matching remain open; no physical half-order result."
+
+[[direction]]
+id = "D354"
+title = "Does the first excited ghost in the marked DD neck have a compensating inner contraction?"
+status = "idea"
+question = "On a single transported composite physical-source insertion, does the level-one c d^2xi exp(-2phi) exterior trace pair nontrivially with the inner three-mark state and its adjacent vertical partners?"
+why = "D352 excludes the specified ground residues but finds a nonzero exterior level-one ghost test; higher-level cancellation cannot be inferred from ground weights."
+first = "Use the two nonzero outer and inner level-one representatives to compute the complete inverse BPZ-dual contraction with the actual vertical picture changes and ordinary external antifields, then use the calibrated closure projection in D352 SEARCH to include the rest of the state sum under the same cut."
+kill = "A matched inner and companion cancellation, a genuine nonzero finite projection, or an explicit retained cohomology or uniformity obstruction; do not count one excited component as the final amplitude."
+from = ["R894", "R898"]
+spark = "The two superghost-derivative Wick tests in D352 CORNER agree for the ground but differ at the first excited level."
+closest = "SWY 2602.21281v1 A.28, MSV 1907.10632v2 5.5, Barman et al. 2606.06596v1 Appendix B, Cattaneo and Mnev 2605.30558v2 theorem 5.1."
+searched = "31 December 2026 D352 SEARCH: primary quantum BV and explicit vertical-cell comparators; no claim of novelty for this component."
+notes = "explorations/five-track-audit/g49-subleading/d352/CORNER.md"

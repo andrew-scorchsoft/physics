@@ -864,6 +864,12 @@ None of this says whether a result matters, or whether specialists already know 
 | [R890](#r890) | The pure DD Ramond bubble of the preserved free parameter has zero ground output. Its picture displacement is invisible to the zero-momentum… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d351/SEAM.md) |
 | [R891](#r891) | On the ordinary D3 massless Ramond strip a compact asymmetric change of mixed disk picture gives a nonzero longitudinal finite change cancelled by its… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d351/SOURCE.md) |
 | [R892](#r892) | In the isolated simultaneous physical massless cuts with one centre the dotted degree budget is 4m0+2m1=8. The exceptional three-cylinder four-photon… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d351/HARD.md) |
+| [R893](#r893) | In the specified nested DD collars the bulk-lambda cap has only the translation ground projection, the bulk-chi raised ground output and exceptional… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d352/SEAM.md) |
+| [R894](#r894) | The outer three-puncture mixed NS and R ground trace through a pure DD NS neck vanishes at coincidence in the specified genuine all-mark cluster,… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d352/CORNER.md) |
+| [R895](#r895) | The actual generic-momentum scalar form factor gives relative g_B Q H(Q)/(4 pi h) from one long retained NS sewing. With a common translation endpoint… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d352/PROBES.md) |
+| [R896](#r896) | For the common body power h^p in the real leading radial measure, divided by each m_n, the curvature and stationary weights are respectively… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d352/THRESHOLD.md) |
+| [R897](#r897) | A scalar profile g h^3/(h^2+g)^2 has zero fixed-g first derivative at h=0 and zero separated leading difference but nonzero joint half-order curvature,… | ✅ Proved | ⚪ No separate check | [notes](explorations/five-track-audit/g49-subleading/d352/HOSTILE.md) |
+| [R898](#r898) | On the same outer three-puncture NS disk a level-one GSO ghost descendant Z=c d^2xi exp(-2phi) gives a nonzero two-placement difference proportional to -(u-v)/[(u-a)(v-a)], even though the ground test Y cancels. The allowed c dη inner vertical test also has a nonzero reflected rational shape with O(epsilon^(5/2)) collar bound. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d352/CORNER.md) |
 
 ## Details
 
@@ -9514,3 +9520,65 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Only separated maximal cuts and the stated Euclidean bounds. Cancelled propagators, lower cuts and absolute local terms are outside the result.
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d351/HARD.md)
+
+<a id="r893"></a>
+### R893 · 🔗 Conditional
+
+**In the specified nested DD collars the bulk-lambda cap has only the translation ground projection, the bulk-chi raised ground output and exceptional ghost test vanish at zero DD momentum, and genuine chi-lambda Ramond ground propagation has no logarithmic residue. The allowed same-side separated seam also has an O(delta^3) bound.**
+
+- **Why:** Explicit zero-level picture and ghost inventory, angular normalization and integral, and separate hostile check of negative-picture and raised dual closure.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Local specified retained sectors and compact shapes only; no full massive sum, simultaneous corner or quantum exterior source matching.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d352/SEAM.md)
+
+<a id="r894"></a>
+### R894 · 🔗 Conditional
+
+**The outer three-puncture mixed NS and R ground trace through a pure DD NS neck vanishes at coincidence in the specified genuine all-mark cluster, including the active raised R ghost partner. The fixed free displaced Wick continuation has the same paired cancellation in the stated section.**
+
+- **Why:** Independent BPZ, opposite GSO spin and parity counting, zero-modulus BRST transport and direct free Wick selection reviewed independently.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Only the specified outer ground contraction; actual exceptional algebraic contacts, higher levels and raw master identity are not a Siegel propagator. BRST transport does not extend to positive h.
+- **Used in:** [D354](DIRECTIONS.md#d354)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d352/CORNER.md)
+
+<a id="r895"></a>
+### R895 · 🔗 Conditional
+
+**The actual generic-momentum scalar form factor gives relative g_B Q H(Q)/(4 pi h) from one long retained NS sewing. With a common translation endpoint normalization the mixed R normal angular term cancels the NS normal term; the remaining restricted RR phase coefficient is strictly momentum-dependent.**
+
+- **Why:** Independent scalar Gaussian normalization, finite angular quadrature and Ramond spin-charge count with opposite determinant derivatives.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Component only, counted once in the joint quartic integral. Absolute physical scalar phase, lifted probe rows, other seams and ordinary external antifields remain open.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d352/PROBES.md)
+
+<a id="r896"></a>
+### R896 · ✅ Proved
+
+**For the common body power h^p in the real leading radial measure, divided by each m_n, the curvature and stationary weights are respectively (p+1)(p+3)/24 and (p-1)(p+1)/24 times the common Mellin factor. For h log h the curvature log coefficient is four times the finite stationary coefficient.**
+
+- **Why:** Exact gamma moments and derivative, independent derivations and numerical quadrature, with explicit bounded exterior and uniform remainder conditions.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Conditional application to a physical density; no actual nonanalytic correction identified.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d352/THRESHOLD.md)
+
+<a id="r897"></a>
+### R897 · ✅ Proved
+
+**A scalar profile g h^3/(h^2+g)^2 has zero fixed-g first derivative at h=0 and zero separated leading difference but nonzero joint half-order curvature, with an exact positive integral. A regular retained radial term instead gives a common divided moment.**
+
+- **Why:** Explicit threshold scaling, gamma and positive Laplace integral, independent numerical methods in one author check; algebraic protected-zero control.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** Mathematical nonuniform profile, not a string vertex or evidence of a physical anomaly.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d352/HOSTILE.md)
+
+<a id="r898"></a>
+### R898 · 🔗 Conditional
+
+**On the same outer three-puncture NS disk a level-one GSO ghost descendant Z=c d^2xi exp(-2phi) gives a nonzero two-placement difference proportional to -(u-v)/[(u-a)(v-a)], even though the ground test Y cancels. The allowed c dη inner vertical test also has a nonzero reflected rational shape with O(epsilon^(5/2)) collar bound.**
+
+- **Why:** Direct b-ghost determinant and two superghost derivative terms, with independent charge and shape reconstruction. Explicit example at fixed finite coordinates.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Both representatives have separate stripped factors; no complete inverse BPZ contraction or physical finite remainder. An excited test is not itself BRST closed.
+- **Used in:** [D354](DIRECTIONS.md#d354)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d352/CORNER.md)
