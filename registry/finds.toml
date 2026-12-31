@@ -5039,3 +5039,15 @@ why = "The squared trace and its volume dependence are known physics. This recor
 [[skip]]
 result = "R754"
 why = "Technical strengthening and limitation of the R749 calculation; general thimble and regulator arguments are standard, and separate novelty of this application has not been established."
+
+[[skip]]
+result = "R755"
+why = "Explicit strengthening of SWY's known modular ambiguity; priority for this construction not established, and no physical completion claimed."
+
+[[skip]]
+result = "R756"
+why = "Useful conditional matching theorem; Gibbons–Hawking and supersymmetric gauging are known and priority of this application is unverified."
+
+[[skip]]
+result = "R757"
+why = "Partial technical power count and matching checklist, not a completed physical amplitude or novelty claim."

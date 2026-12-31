@@ -256,12 +256,12 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D292 · Which sets of charges allow a causal multi-centre solution at all?](DIRECTIONS.md#d292) 🌱 Ours | Not linked to one yet |
 | [D293 · What do loops put back when SO(10) hides proton decay?](DIRECTIONS.md#d293) 🌱 Ours | [Q0367 · Would the ways a proton decays tell us which unified theory is right?](explorations/open-problems/areas/unification.md#q0367) |
 | [D294 · Can small momentum transfers alone rule out a massive graviton?](DIRECTIONS.md#d294) 🌱 Ours | [Q0433 · Exactly how light can a massive graviton be before its theory fails?](explorations/open-problems/areas/quantum-gravity.md#q0433) |
-| [D295 · Does the first correction around one D-instanton on a D3-brane vanish?](DIRECTIONS.md#d295) 🌱 Ours | Not linked to one yet |
 | [D297 · Can a hot early universe with extra matter magnetise itself in equilibrium?](DIRECTIONS.md#d297) 🌱 Ours | Not linked to one yet |
 | [D302 · Does the large-distance phase of a neutral channel bound the forward cone?](DIRECTIONS.md#d302) 🌱 Ours | [Q0847 · Can gravity emerge from something simpler and still treat everything equally?](explorations/open-problems/areas/quantum-gravity.md#q0847) |
 | [D303 · Can a measured structure factor constrain the two combs and their force noise?](DIRECTIONS.md#d303) 🌱 Ours | [Q0941 · Do rival quantum gravity theories predict different entanglement in tabletop tests?](explorations/open-problems/areas/gravity-quantum-tests.md#q0941) |
 | [D304 · How strong is the exclusion for identical spherical grains?](DIRECTIONS.md#d304) 🌱 Ours | [Q0941 · Do rival quantum gravity theories predict different entanglement in tabletop tests?](explorations/open-problems/areas/gravity-quantum-tests.md#q0941) |
 | [D308 · Does the D3-coupled OSFT cycle push forward to the real zero-mode thimble?](DIRECTIONS.md#d308) 🌱 Ours | Not linked to one yet |
+| [D309 · Can the full first half-order D3 one-instanton correction be reduced to the protected metric class?](DIRECTIONS.md#d309) 🌱 Ours | Not linked to one yet |
 
 ## By area
 
