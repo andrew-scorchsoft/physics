@@ -4691,6 +4691,15 @@ Every result that still stands is either above or here.
 | [R1033](RESULTS.md#r1033) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
 | [R1034](RESULTS.md#r1034) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
 | [R1035](RESULTS.md#r1035) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
+| [R1036](RESULTS.md#r1036) | D376 exact conditionally matched ordinary two-loop tests and restricted control using primary ingredients; physical calculation and priority not settled. |
+| [R1037](RESULTS.md#r1037) | D376 exact conditionally matched ordinary two-loop tests and restricted control using primary ingredients; physical calculation and priority not settled. |
+| [R1038](RESULTS.md#r1038) | D376 exact conditionally matched ordinary two-loop tests and restricted control using primary ingredients; physical calculation and priority not settled. |
+| [R1040](RESULTS.md#r1040) | D376 exact conditionally matched ordinary two-loop tests and restricted control using primary ingredients; physical calculation and priority not settled. |
+| [R1041](RESULTS.md#r1041) | D376 exact conditionally matched ordinary two-loop tests and restricted control using primary ingredients; physical calculation and priority not settled. |
+| [R1042](RESULTS.md#r1042) | D376 exact conditionally matched ordinary two-loop tests and restricted control using primary ingredients; physical calculation and priority not settled. |
+| [R1043](RESULTS.md#r1043) | D376 exact conditionally matched ordinary two-loop tests and restricted control using primary ingredients; physical calculation and priority not settled. |
+| [R1044](RESULTS.md#r1044) | D376 exact conditionally matched ordinary two-loop tests and restricted control using primary ingredients; physical calculation and priority not settled. |
+| [R1045](RESULTS.md#r1045) | D376 exact conditionally matched ordinary two-loop tests and restricted control using primary ingredients; physical calculation and priority not settled. |
 | [R11](RESULTS.md#r11) | The maths has a very close precedent (Makarov and Poltoratski), Mohsenvand gets the same integral another way, and our review couldn't show the formula was unpublished. |
 | [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |

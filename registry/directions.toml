@@ -5538,3 +5538,20 @@ spark = "The D371 contour works on a complete tree. Universal caps pass the elem
 closest = "SWY 2602.21281v1 (2.12), (3.6), D368 WORLD-SHEET, D372 WORLDSHEET, D373 MARKED and D371 CENTRE."
 searched = "31 December 2026. Repository searches for mixed disk and Goldstino, D3 ADHM and worldsheet primary searches in D371 COMPARISONS. No full matched multi-instanton slope found."
 notes = "explorations/five-track-audit/g49-subleading/d371/CENTRE.md"
+
+[[direction]]
+id = "D376"
+title = "Does the two-loop perturbative D3 D⁶F⁴ coefficient match the instanton-tested modular prediction?"
+status = "done"
+question = "Compute the perturbative Euler-characteristic minus-one local K stu coefficient on a single D3, summing oriented genus-zero three-boundary and genus-one one-boundary surfaces in the same hard subtraction."
+why = "D371 derived leading charge factors conditionally without modular input; a separate perturbative calculation would test the proposed completion from a distinct sector rather than repeat the instanton matching of D375."
+first = "Read two-loop open-superstring four-point primary measures and monodromy, distinguish both oriented topologies/abelian permutations, extract compact low-energy K stu and its massless/closed-channel finite subtraction, test independent effective and dual descriptions."
+kill = "A physical matched coefficient agreeing or disagreeing with the proposed modular value, or precise missing topology/finite term. Do not use modularity as normalization input or equate planar SU(N) result with U(1)."
+from = ["R1001", "R1026", "R1027"]
+spark = "Andrew initiated Pro D375 and requested a separate Dot swarm; D371 COMPARISONS explicitly lists the untested ordinary perturbative coefficient."
+closest = "D371 COMPARISONS, D367 D6F4, D358–362 M5, Garousi 1108.4782, Tourkine–Vanhove 1608.01665, D'Hoker–Phong hep-th/0501197."
+searched = "31 December 2026: related two-loop and perturbative searches; primary open genus-two and D3 modular literature; D375 reserved."
+notes = "explorations/five-track-audit/g49-subleading/d376/README.md"
+
+outcome = "Exact compact planar and handle boundary moments and real-period integrals give a convergent paired Taylor candidate +16π⁵/3 under the separately motivated opposite topology orientation and open normalization. Corrected a determinant basis sign; unsummed ordered ribbon cut motivates the physical relative sign. Long-soft matching criterion, dual UV obstruction and restricted nonlinear-soft rank check leave global finite-momentum sewing and full physical coefficient unproved."
+verdict = "partial"

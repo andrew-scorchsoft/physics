@@ -29,7 +29,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0401-0600](RESULTS-0401-0600.md) (198 records)
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
-- [R1001-1200](RESULTS-1001-1200.md) (35 records)
+- [R1001-1200](RESULTS-1001-1200.md) (45 records)
 
 ## Index
 
@@ -1009,6 +1009,16 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1033"></a> [R1033](RESULTS-1001-1200.md#r1033) | The horizontal compact two-BCC spin residue has a nonzero quadratic-angle closed massless contribution with the correct six-/ten-dimensional… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d374/CLOSED-SOURCE.md) |
 | <a id="r1034"></a> [R1034](RESULTS-1001-1200.md#r1034) | An actual SWY leading pure relative-χ coordinate change preserving the literal photon marks can yield nonzero calibrated curvature if its sharp or… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d374/INVARIANT.md) |
 | <a id="r1035"></a> [R1035](RESULTS-1001-1200.md#r1035) | A common source-labelled relative BV pushforward would remove projected PCO and canonical artifacts from integrated hard responses only when the… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d374/INVARIANT.md) |
+| <a id="r1036"></a> [R1036](RESULTS-1001-1200.md#r1036) | For the standard real open genus-two chiral lift, the complete abelian planar degree-ten compact insertion reduces to disjoint Green matchings, with… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d376/PLANAR.md) |
+| <a id="r1037"></a> [R1037](RESULTS-1001-1200.md#r1037) | The one-handle one-boundary compact abelian degree-ten insertion has a nonzero disjoint-pair Green determinant fixed by real half periods. The scalar… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d376/HANDLE.md) |
+| <a id="r1038"></a> [R1038](RESULTS-1001-1200.md#r1038) | The planar projective period-cone integral is 4 Cl₂(π/3)/√3 and the handle scalar finite part is −8π³/9 in three specified cutoffs. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d376/PERIOD-CONE.md) |
+| <a id="r1039"></a> [R1039](RESULTS-1001-1200.md#r1039) | The basis conversion of the positive real handle Green determinant to the open-adapted chart contributes a net minus sign. | ❌ False |  | [notes](explorations/five-track-audit/g49-subleading/d376/PLANAR.md) |
+| <a id="r1040"></a> [R1040](RESULTS-1001-1200.md#r1040) | Unsummed ordered theta double-box ribbon cuts with the same external trace give opposite core commutator signs for the planar three-boundary and handle… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d376/PLANAR.md) |
+| <a id="r1041"></a> [R1041](RESULTS-1001-1200.md#r1041) | With that relative orientation and quotient, the planar and handle degree-ten Taylor moments pair into the absolutely convergent common cone integral… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d376/PERIOD-CONE.md) |
+| <a id="r1042"></a> [R1042](RESULTS-1001-1200.md#r1042) | The paired fixed-Taylor cone has absolute tail O(log R/R); matched physical soft forest estimates give a sufficient long-collar criterion for vanishing… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d376/MATCHING.md) |
+| <a id="r1043"></a> [R1043](RESULTS-1001-1200.md#r1043) | Actual leading two-loop massless maximal-multiplet cut has a nonzero cutoff-dependent local degree-ten coefficient but massless nonanalytic term starts… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d376/THRESHOLDS.md) |
+| <a id="r1044"></a> [R1044](RESULTS-1001-1200.md#r1044) | In an enlarged 23-dimensional parallel-null-bulk polynomial D-term seed class, every homogeneous broken-Goldstino-soft-compatible direction has zero… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d376/WARD.md) |
+| <a id="r1045"></a> [R1045](RESULTS-1001-1200.md#r1045) | The actual regulated wrapped-M5 p10 partial winding suborbit has a shape-dependent subdivergence and logarithmic E3-type term; the one-loop neutral… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d376/DUAL.md) |
 
 ## Details
 

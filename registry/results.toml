@@ -8698,3 +8698,91 @@ checked = "read"
 claim = "A common source-labelled relative BV pushforward would remove projected PCO and canonical artifacts from integrated hard responses only when the relative chain and retained cutoff are transported together."
 why = "BV source/Stokes relation from Sen/MSV, actual SWY cutoff counterexample and sufficient uniform gapped complement bound."
 weak = "Physical glue, interacting source and exceptional reduction not proven, no half-order decision."
+
+[[result]]
+id = "R1036"
+exploration = "explorations/five-track-audit/g49-subleading/d376/PLANAR.md"
+status = "conditional"
+checked = "again"
+claim = "For the standard real open genus-two chiral lift, the complete abelian planar degree-ten compact insertion reduces to disjoint Green matchings, with moment determinant proportional to det Y and a homogeneous period-cone integral."
+why = "Exact boundary harmonic energy and kinematic contractions, actual oriented boundary assignments, capacity and real Torelli cone and theta-null tests."
+weak = "Physical open chiral lift normalization and uniform momentum-expanded endpoints still need proof."
+
+[[result]]
+id = "R1037"
+exploration = "explorations/five-track-audit/g49-subleading/d376/HANDLE.md"
+status = "conditional"
+checked = "again"
+claim = "The one-handle one-boundary compact abelian degree-ten insertion has a nonzero disjoint-pair Green determinant fixed by real half periods. The scalar density has finite candidate −8π³/9 before kinematic and normalization factors."
+why = "Independent Hodge/Neumann and Stokes relative-period calculations, Antoniadis–Taylor real domain and NN/DD weights, exact integral and independent checks."
+weak = "Fixed-Taylor chiral representation conditional; determinant is positive in real/adapted chart and no relative physical phase implied."
+
+[[result]]
+id = "R1038"
+exploration = "explorations/five-track-audit/g49-subleading/d376/PERIOD-CONE.md"
+status = "proved"
+checked = "again"
+claim = "The planar projective period-cone integral is 4 Cl₂(π/3)/√3 and the handle scalar finite part is −8π³/9 in three specified cutoffs."
+why = "Exact radial and shape integration, theta domain and symmetry reduction, independent basis and cutoff audit."
+weak = "Finite parts of specified candidate integrals only, not arbitrary scheme or physical coefficient."
+
+[[result]]
+id = "R1039"
+exploration = "explorations/five-track-audit/g49-subleading/d376/PLANAR.md"
+status = "false"
+claim = "The basis conversion of the positive real handle Green determinant to the open-adapted chart contributes a net minus sign."
+why = "The initial arithmetic omitted the minus of changing the real η basis to the complex ω basis. The second transformation minus cancels the first; the adapted determinant is positive. Relative physical orientation requires independent matching."
+
+[[result]]
+id = "R1040"
+exploration = "explorations/five-track-audit/g49-subleading/d376/PLANAR.md"
+status = "conditional"
+checked = "again"
+claim = "Unsummed ordered theta double-box ribbon cuts with the same external trace give opposite core commutator signs for the planar three-boundary and handle one-boundary topologies. Open-sewing candidate prefactor magnitude is 8π² g_B³ α′³ K."
+why = "Actual face permutations for fixed attachments, BRY nonabelian double-box normalization, SWY single-trace tree and cycle Jacobian; independent hostile audit."
+weak = "Assumes the standard real chiral lift inherits the cut relative normalization without additional orientation/contact measure contributions."
+
+[[result]]
+id = "R1041"
+exploration = "explorations/five-track-audit/g49-subleading/d376/PERIOD-CONE.md"
+status = "conditional"
+checked = "again"
+claim = "With that relative orientation and quotient, the planar and handle degree-ten Taylor moments pair into the absolutely convergent common cone integral 4π³α′²/9. It gives candidate +(16π⁵/3) M_pl^−10 τ₂^−1/2 K stu."
+why = "Two independent exact paired integrations in period and simplex variables; leading determinant density cancels, no independent FP choices; ordered-cut sign and normalization not fitted."
+weak = "Full bordered supermoduli lift and uniform finite-momentum hard matching not established. Same-sign raw candidate is opposite; no full physical coefficient or modular theorem."
+
+[[result]]
+id = "R1042"
+exploration = "explorations/five-track-audit/g49-subleading/d376/MATCHING.md"
+status = "conditional"
+checked = "again"
+claim = "The paired fixed-Taylor cone has absolute tail O(log R/R); matched physical soft forest estimates give a sufficient long-collar criterion for vanishing additional degree-ten contributions."
+why = "Exact simplex integral and tail, ribbon orientation enumeration, actual oscillator image L1 and abelian tree short-cap cancellations; known physical cut powers."
+weak = "No exhaustive uniform source/ghost/sewing forest identity for the full finite-momentum amplitude."
+
+[[result]]
+id = "R1043"
+exploration = "explorations/five-track-audit/g49-subleading/d376/THRESHOLDS.md"
+status = "conditional"
+checked = "again"
+claim = "Actual leading two-loop massless maximal-multiplet cut has a nonzero cutoff-dependent local degree-ten coefficient but massless nonanalytic term starts at degree twelve in the matched class."
+why = "Two independent log2/R integral derivations, actual mixed open/bulk phase-space moments and protected lower-vertex threshold estimates."
+weak = "Massive matched Euler −1 part and remaining intersections cannot be inferred from these cuts."
+
+[[result]]
+id = "R1044"
+exploration = "explorations/five-track-audit/g49-subleading/d376/WARD.md"
+status = "conditional"
+checked = "again"
+claim = "In an enlarged 23-dimensional parallel-null-bulk polynomial D-term seed class, every homogeneous broken-Goldstino-soft-compatible direction has zero double-soft four-photon p10 coefficient."
+why = "Exact integer rank and rational row certificate with three soft components spanning target, including bulk spinor labels; original D371 seed fails homogeneous soft test."
+weak = "Restricted polynomial class and homogeneous soft inputs, not full exceptional F-term classification or proof of a modular differential equation."
+
+[[result]]
+id = "R1045"
+exploration = "explorations/five-track-audit/g49-subleading/d376/DUAL.md"
+status = "conditional"
+checked = "read"
+claim = "The actual regulated wrapped-M5 p10 partial winding suborbit has a shape-dependent subdivergence and logarithmic E3-type term; the one-loop neutral coefficient has FP E1 rather than E3/2."
+why = "Explicit integrated two-loop derivative under actual D362 Poisson representation and independent series checks."
+weak = "Not a UV-complete small-torus dual matching; does not determine ordinary two-loop physical D3 coefficient."
