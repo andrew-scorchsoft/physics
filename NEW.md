@@ -4746,3 +4746,7 @@ Every result that still stands is either above or here.
 | [R769](RESULTS.md#r769) | Projected ghost boundary reduction incomplete; no physical coefficient. |
 | [R770](RESULTS.md#r770) | Exact restricted oscillator character and Mellin evaluation; prior art on this specific source-only subtraction not exhaustively established, and no global physical amplitude claimed. |
 | [R771](RESULTS.md#r771) | Exact finite-dimensional estimates, no claim of mathematical priority. |
+| [R772](RESULTS.md#r772) | Local on-shell Ward exclusion supporting D5/D9 matching; independent mathematical priority not established. |
+| [R773](RESULTS.md#r773) | Specific illustration of established quantum BV canonical transformation; not a new physical invariant. |
+| [R774](RESULTS.md#r774) | Promising conditional physical relation to known protected amplitudes; full transfer still requires independent verification before a finding claim. |
+| [R775](RESULTS.md#r775) | Partial offshell scheme diagnostics and exact change-of-coordinate relation; finite invariant not established. |

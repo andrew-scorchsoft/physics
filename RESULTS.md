@@ -790,6 +790,10 @@ None of this says whether a result matters, or whether specialists already know 
 | [R769](#r769) | A projected spectator ghost five-open disk ratio T2/T0 contributes +g_s r T2/T0. Horizontal two-form in the indicated chart is exact, reducing to sewing-edge terms; codimension-one vertical form has explicit rational projection while codimension-two fails φ charge. | 🔗 Conditional | ⚪ No separate check | [notes](explorations/five-track-audit/g49-subleading/d311/GHOST.md) |
 | [R770](#r770) | For the specified canonical two-angle mixed source-only annulus after exact ground-state subtraction, the massive quadratic coefficient is zero, every higher even Taylor coefficient is strictly positive, and the integrated massive character is analytic near J=0 (|J|<1/4). | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d311/ANNULUS.md) |
 | [R771](#r771) | The isolated exact cubic form-factor subset admits a bounded first-order radial expansion and first nonuniform Taylor order N+3; leading and specified polynomial separation tails have explicit Gaussian bounds suppressed beyond relative half-order for fixed cutoff. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d311/README.md) |
+| [R772](#r772) | In the stated polynomial local on-shell class with physical 10D D9 multiplet and four mixed hyper legs, an independent homogeneous momentum-degree-one supervertex W4F is excluded by component gauge and preserved supersymmetry Ward identities. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d312/VERTICES.md) |
+| [R773](#r773) | A graded BV antifield-quadratic generator can remove a tree-trivial supersymmetry and produce a nonzero constant quantum gaugino shift via ΔG, paired with a radial residual Ward correction; strict off-shell closure cannot be assumed after that transformation. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d312/QUANTUM-WARD.md) |
+| [R774](#r774) | Protected physical R² and D²RF² Fourier coefficients can calibrate reduced n=0 and n=1 half-order moments if true Goldstino orbit, local soft scalar, source and measure transfers hold. With BPS cubic calibration p2=0 these three independent equations would force every reduced half-order moment to vanish. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d312/README.md) |
+| [R775](#r775) | Specified cyclic midpoint ghost five-disk projection reduces to explicit rational vertical, auxiliary and BRST-descent boundary pieces, and a quantum canonical gauge-coordinate rescaling shifts q,f identically leaving q−f invariant. | 🔗 Conditional | ⚪ No separate check | [notes](explorations/five-track-audit/g49-subleading/d312/GHOST.md) |
 
 ## Details
 
@@ -8636,3 +8640,47 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Does not control arbitrary nonpolynomial full string action or all source/ghost normalization.
 - **Used in:** [D312](DIRECTIONS.md#d312)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d311/README.md)
+
+<a id="r772"></a>
+### R772 · ✅ Proved
+
+**In the stated polynomial local on-shell class with physical 10D D9 multiplet and four mixed hyper legs, an independent homogeneous momentum-degree-one supervertex W4F is excluded by component gauge and preserved supersymmetry Ward identities.**
+
+- **Why:** Generic complex common-momentum Gram independence, ND little-group and fermion counting, invertible common-vector chiral SUSY variation, final scalar Ward. Independent hostile review and symbolic algebra checks. Actual linear D9 source maps to restricted 6D vector component representation using 10D Dirac.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** After matching lower on-shell amplitudes and factorization; does not set individual off-shell disk contact zero or prove full local BV equivalence, source measure, or nonlocal/zero-momentum limit.
+- **Used in:** [D313](DIRECTIONS.md#d313)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d312/VERTICES.md)
+
+<a id="r773"></a>
+### R773 · ✅ Proved
+
+**A graded BV antifield-quadratic generator can remove a tree-trivial supersymmetry and produce a nonzero constant quantum gaugino shift via ΔG, paired with a radial residual Ward correction; strict off-shell closure cannot be assumed after that transformation.**
+
+- **Why:** Explicit G proportional to SUSY ghost λ* times Euler w antifield, ΔG proportional to λ*, compatible polynomial symmetries and weighted Ward relation; independent referee correction.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Logical BV example, not assertion actual SWY generator or shift is nonzero. Extended quantum matching required.
+- **Used in:** [D313](DIRECTIONS.md#d313)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d312/QUANTUM-WARD.md)
+
+<a id="r774"></a>
+### R774 · 🔗 Conditional
+
+**Protected physical R² and D²RF² Fourier coefficients can calibrate reduced n=0 and n=1 half-order moments if true Goldstino orbit, local soft scalar, source and measure transfers hold. With BPS cubic calibration p2=0 these three independent equations would force every reduced half-order moment to vanish.**
+
+- **Why:** GG minimal gravity source, exact protected Lin coefficients, same-chiral degree-eight Ward, topology/derivative counting, derivative of identically zero mixed mass Hessian, exact moment quotient rank-three algebra. Multiple independent primary-based checks.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Physical regulated common-amplitude transfer, exceptional zero-mode contacts, tree/source equivalence and all nonanalytic/tail effects not completely established. Do not claim complete physical D4F4 coefficient.
+- **Used in:** [D313](DIRECTIONS.md#d313)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d312/README.md)
+
+<a id="r775"></a>
+### R775 · 🔗 Conditional
+
+**Specified cyclic midpoint ghost five-disk projection reduces to explicit rational vertical, auxiliary and BRST-descent boundary pieces, and a quantum canonical gauge-coordinate rescaling shifts q,f identically leaving q−f invariant.**
+
+- **Why:** Standard-picture projected ghost inventory, rational four-ghost and BRST-exact FP descent, actual cyclic numerical fixtures and exact odd semidensity Jacobian. D312 auxiliary edge invariants independently constrain linked sextic and measure shifts.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** Cyclic fixture not full finite invariant; auxiliary offshell/log-stub contribution and absolute signs/retained projectors must match. Physical coefficient still unresolved.
+- **Used in:** [D313](DIRECTIONS.md#d313)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d312/GHOST.md)

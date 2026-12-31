@@ -5107,3 +5107,19 @@ why = "Exact restricted oscillator character and Mellin evaluation; prior art on
 [[skip]]
 result = "R771"
 why = "Exact finite-dimensional estimates, no claim of mathematical priority."
+
+[[skip]]
+result = "R772"
+why = "Local on-shell Ward exclusion supporting D5/D9 matching; independent mathematical priority not established."
+
+[[skip]]
+result = "R773"
+why = "Specific illustration of established quantum BV canonical transformation; not a new physical invariant."
+
+[[skip]]
+result = "R774"
+why = "Promising conditional physical relation to known protected amplitudes; full transfer still requires independent verification before a finding claim."
+
+[[skip]]
+result = "R775"
+why = "Partial offshell scheme diagnostics and exact change-of-coordinate relation; finite invariant not established."

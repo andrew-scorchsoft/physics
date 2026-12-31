@@ -276,7 +276,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D310 · Can the physical first subleading D3 instanton source satisfy the exact Gaussian Ward identity?](#d310) | Done | Can physical OSFT matching fix the reduced partition normalization and exact source Ward identity or all remaining invariant combinations in the half-order amplitude? |
 | Not yet | [D311 · Can the exact BPS fluctuation prefactor fix the remaining D3 instanton correction?](#d311) | Done | Does a full normalised physical linear-source partition agree with a BPS trace or exact Ward identity in a uniform large-rescaled-source, small-field limit, fixing p0 and p1? |
-| Not yet | [D312 · Do the remaining projected auxiliary and ghost boundaries exhaust the finite D3 instanton half-order?](#d312) | Idea | Can a single cyclic sewing and BV subtraction prescription fix the remaining ξW4, ξ²W², six-W and spectator gauge measure finite combinations and prove the physical coefficient or an obstruction? |
+| Not yet | [D312 · Do the remaining projected auxiliary and ghost boundaries exhaust the finite D3 instanton half-order?](#d312) | Done | Can a single cyclic sewing and BV subtraction prescription fix the remaining ξW4, ξ²W², six-W and spectator gauge measure finite combinations and prove the physical coefficient or an obstruction? |
+| Not yet | [D313 · Can protected D3 gravitational and mixed couplings calibrate the complete first subleading D4F4 instanton coefficient?](#d313) | Idea | Do protected R² and D²RF² local Fourier coefficients probe precisely the same reduced n=0 and n=1 moments, with p2 fixed by the physical BPS minimum, thereby proving half-order cancellation? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
 | Not yet | [D34 · Keep the gravity law fixed as precision improves](#d34) | Done | Can one fixed analytic action realise the noisy shear lower bounds at arbitrarily many error scales with the same measured mass, charge and chemical potential? |
@@ -4152,17 +4153,33 @@ Does a full normalised physical linear-source partition agree with a BPS trace o
 <a id="d312"></a>
 ### D312 · Do the remaining projected auxiliary and ghost boundaries exhaust the finite D3 instanton half-order?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Can a single cyclic sewing and BV subtraction prescription fix the remaining ξW4, ξ²W², six-W and spectator gauge measure finite combinations and prove the physical coefficient or an obstruction?
 
 - **Why it matters:** D311 computes projected disk residues and the complete common kinetic-aware variation; auxiliary and ghost bare finite terms are demonstrably coordinate dependent. The local analytic defect normal form cancels but its physical exhaustiveness remains to be shown.
 - **First step:** Complete an explicit common local-coordinate/PCO cell and BV projector match or prove a physical off-shell invariant classification including Jacobian and source, then evaluate p0 and p1.
 - **What would kill it:** Complete matched coefficient or a physical noncancelling independent contribution; do not infer cancellation from scheme variation or protected raw amplitudes.
+- **How it ended:** Physical D9 restricted SUSY representation and independent local W4F p1 supervertex excluded; explicit auxiliary/ghost and Goldstino matching diagnostics. Candidate complete half-order analytic cancellation using three protected/BPS calibrations n0 R2, n1 D2RF2, cubic BPS; alternate one-density route. Needs fully regulated physical source and measure transfer, IR control. Pro audit prepared.
 - **Grows from:** [R766](RESULTS.md#r766), [R767](RESULTS.md#r767), [R768](RESULTS.md#r768), [R769](RESULTS.md#r769), [R770](RESULTS.md#r770), [R771](RESULTS.md#r771)
 - **What we saw:** D311 explicitly reduces ghost and auxiliary matter integrands to rational/elliptic boundary primitives and confirms a source-only massive annulus theorem.
 - **Closest published work:** SWY 2602.21281 Appendix B, Sen 2012.11624 Appendix D, Sen–Witten 1504.00609, Di Vecchia et al. 1101.0120. Searched: 31 Dec 2026 D311 primary-source direct matching and two additional waves; no complete physical half-order located.
-- **Working notes:** [explorations/five-track-audit/g49-subleading/d311/README.md](explorations/five-track-audit/g49-subleading/d311/README.md)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d312/README.md](explorations/five-track-audit/g49-subleading/d312/README.md)
+
+<a id="d313"></a>
+### D313 · Can protected D3 gravitational and mixed couplings calibrate the complete first subleading D4F4 instanton coefficient?
+
+**Not scored yet · Idea**
+
+Do protected R² and D²RF² local Fourier coefficients probe precisely the same reduced n=0 and n=1 moments, with p2 fixed by the physical BPS minimum, thereby proving half-order cancellation?
+
+- **Why it matters:** The three protected calibration equations fix the entire reduced quotient if matched physically; this avoids equating individual chart-dependent ghost and auxiliary coefficients to zero.
+- **First step:** Run independent Pro parallel proof/refutation of D312 protected calibration, including exact true-Goldstino orbit/soft closed probe, D9 source normal form, BV and IR uniformity. If established, compute ordinary gs correction.
+- **What would kill it:** A verified same-scheme transfer of all three probes or a concrete additional contribution invalidating a calibration; do not promote conditional local theorem to full string amplitude without matching.
+- **Grows from:** [R772](RESULTS.md#r772), [R773](RESULTS.md#r773), [R774](RESULTS.md#r774), [R775](RESULTS.md#r775)
+- **What we saw:** Green–Gutperle minimal R² no-W source and Lin–Shao–Wang–Yin protected R²/D²RF² yield independent physical normalisations.
+- **Closest published work:** Green–Gutperle hep-th/0002011 §7; Lin–Shao–Wang–Yin 1503.02077 §§3.2–3.3; hep-th/9903210; SWY 2602.21281; Arvanitakis 2511.00144 and 2511.01810. Searched: 31 December 2026 D312 primary-source protected calibration exploration; full regulated physical transfer not established.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d312/README.md](explorations/five-track-audit/g49-subleading/d312/README.md)
 
 <a id="d32"></a>
 ### D32 · How accurately can noisy shear spectra reveal a horizon?

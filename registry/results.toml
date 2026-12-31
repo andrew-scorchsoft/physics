@@ -6832,3 +6832,39 @@ checked = "again"
 claim = "The isolated exact cubic form-factor subset admits a bounded first-order radial expansion and first nonuniform Taylor order N+3; leading and specified polynomial separation tails have explicit Gaussian bounds suppressed beyond relative half-order for fixed cutoff."
 why = "Positive radial integrals, Gamma recursion, exact incomplete-Gamma expression and direct quadrature; independent index-track tail bound."
 weak = "Does not control arbitrary nonpolynomial full string action or all source/ghost normalization."
+
+[[result]]
+id = "R772"
+exploration = "explorations/five-track-audit/g49-subleading/d312/VERTICES.md"
+status = "proved"
+checked = "again"
+claim = "In the stated polynomial local on-shell class with physical 10D D9 multiplet and four mixed hyper legs, an independent homogeneous momentum-degree-one supervertex W4F is excluded by component gauge and preserved supersymmetry Ward identities."
+why = "Generic complex common-momentum Gram independence, ND little-group and fermion counting, invertible common-vector chiral SUSY variation, final scalar Ward. Independent hostile review and symbolic algebra checks. Actual linear D9 source maps to restricted 6D vector component representation using 10D Dirac."
+weak = "After matching lower on-shell amplitudes and factorization; does not set individual off-shell disk contact zero or prove full local BV equivalence, source measure, or nonlocal/zero-momentum limit."
+
+[[result]]
+id = "R773"
+exploration = "explorations/five-track-audit/g49-subleading/d312/QUANTUM-WARD.md"
+status = "proved"
+checked = "again"
+claim = "A graded BV antifield-quadratic generator can remove a tree-trivial supersymmetry and produce a nonzero constant quantum gaugino shift via ΔG, paired with a radial residual Ward correction; strict off-shell closure cannot be assumed after that transformation."
+why = "Explicit G proportional to SUSY ghost λ* times Euler w antifield, ΔG proportional to λ*, compatible polynomial symmetries and weighted Ward relation; independent referee correction."
+weak = "Logical BV example, not assertion actual SWY generator or shift is nonzero. Extended quantum matching required."
+
+[[result]]
+id = "R774"
+exploration = "explorations/five-track-audit/g49-subleading/d312/README.md"
+status = "conditional"
+checked = "again"
+claim = "Protected physical R² and D²RF² Fourier coefficients can calibrate reduced n=0 and n=1 half-order moments if true Goldstino orbit, local soft scalar, source and measure transfers hold. With BPS cubic calibration p2=0 these three independent equations would force every reduced half-order moment to vanish."
+why = "GG minimal gravity source, exact protected Lin coefficients, same-chiral degree-eight Ward, topology/derivative counting, derivative of identically zero mixed mass Hessian, exact moment quotient rank-three algebra. Multiple independent primary-based checks."
+weak = "Physical regulated common-amplitude transfer, exceptional zero-mode contacts, tree/source equivalence and all nonanalytic/tail effects not completely established. Do not claim complete physical D4F4 coefficient."
+
+[[result]]
+id = "R775"
+exploration = "explorations/five-track-audit/g49-subleading/d312/GHOST.md"
+status = "conditional"
+checked = "author"
+claim = "Specified cyclic midpoint ghost five-disk projection reduces to explicit rational vertical, auxiliary and BRST-descent boundary pieces, and a quantum canonical gauge-coordinate rescaling shifts q,f identically leaving q−f invariant."
+why = "Standard-picture projected ghost inventory, rational four-ghost and BRST-exact FP descent, actual cyclic numerical fixtures and exact odd semidensity Jacobian. D312 auxiliary edge invariants independently constrain linked sextic and measure shifts."
+weak = "Cyclic fixture not full finite invariant; auxiliary offshell/log-stub contribution and absolute signs/retained projectors must match. Physical coefficient still unresolved."
