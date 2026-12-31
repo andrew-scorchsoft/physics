@@ -96,6 +96,8 @@ In the physical position and flux coordinates this is \(I_q=S_0\). \(S_0\) is th
 
 This is not \(q_{16}\). The body density alone gives \(I_q=q_{16}-4P_3\) in the calibrated frame. A calculation of \(q_{16}\) also needs the eight lifted probe rows, which [D352 PROBES](../d352/PROBES.md) could not take from the undotted orbit. \(S_0\) avoids them.
 
+The same blind agent found a stronger statement numerically, by one method only. Suppose the corrected dotted charges also anticommute as before without using equations of motion, the only anomaly is the divergence of the corrected charge, and the photon source isn't transformed at this order. Then \(I_q=0\) as well. Neither extra premise is expected to be automatic in string field theory, where the algebra closes only up to equations of motion and gauge changes. So this is a remark about what a non-zero \(I_q\) needs, not evidence that it vanishes.
+
 ## 5. A gap the rows can't see, and why it is harmless here
 
 In the region \(h\sim\sqrt{g_B}\) the light triplet couples to \(J\) plus the instanton's own auxiliary triplet \(D\). Contacts with \(D\) legs could have constants \(F_{DD},F_{DJ},F_{Dv},F_{hD}\) unrelated to those in (3). Integrating \(D\) with its Gaussian weight gives
@@ -105,6 +107,8 @@ In the region \(h\sim\sqrt{g_B}\) the light triplet couples to \(J\) plus the in
 \]
 
 after the odd and displacement integrals. These fill only D315's \(A,B,C\) profiles. Their \(y_n\) are linear in \(n\), so they have no curvature. This extends [D347 TRANSFER §3](../d347/TRANSFER.md) from the leading pair to arbitrary constants at this order.
+
+A blind agent, given only the question, found the same and named the exceptions. Terms with an explicit \(hD^2\) or \(D\cdot(\chi L)\) in the pure instanton density would have second differences \(-6\) and \(-8\) per unit coefficient. The isolated D(−1) disk forbids both, because it depends on \(\chi\) only through its translation phase. An annulus version costs a further power of \(g_B\).
 
 ## 6. First unsupported identification
 
