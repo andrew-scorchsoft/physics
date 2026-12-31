@@ -1,0 +1,17 @@
+E^c_{mn} real antisym, |E|^2= 12.0 ; c=3 comp:
+ [[ 0.  0.  0.  1.]
+ [ 0.  0.  1.  0.]
+ [ 0. -1.  0.  0.]
+ [-1.  0.  0.  0.]]
+C Gamma^M symmetric for all M: [True, True, True, True, True, True, True, True, True, True]
+form 0 lambda-raise sign 1 c_ll,c_tt,c_a = [ 0.+1.7j -0.+1.j   0.+1.j ] (C=1.7; printed (4.11): -C,-1,-1) resid 4.696742574299584e-13
+    SUSY with printed c_m=-2i, c1=-1*i, c2=i, kappa=-1, wbar sign=1 : 1.0e-14
+    SUSY with printed c_m=-2i, c1=1*i, c2=i, kappa=-1, wbar sign=-1 : 1.2e-14
+form 0 lambda-raise sign -1 c_ll,c_tt,c_a = [-0.+1.7j  0.+1.j  -0.-1.j ] (C=1.7; printed (4.11): -C,-1,-1) resid 3.460423938237189e-13
+    SUSY with printed c_m=-2i, c1=-1*i, c2=i, kappa=-1, wbar sign=1 : 1.0e-14
+    SUSY with printed c_m=-2i, c1=1*i, c2=i, kappa=-1, wbar sign=-1 : 2.6e-14
+form 1 lambda-raise sign 1 c_ll,c_tt,c_a = [0.01316-0.34975j 0.05022-0.03458j 0.07685-0.86881j] (C=1.7; printed (4.11): -C,-1,-1) resid 607.7993921792748
+form 1 lambda-raise sign -1 c_ll,c_tt,c_a = [0.19824+0.11686j 1.16688-1.02726j 0.34216-0.04985j] (C=1.7; printed (4.11): -C,-1,-1) resid 688.9013135781815
+k,N 1 1 i-corrected: 0.0 0.0  printed best over all signs: 0.0
+k,N 2 2 i-corrected: 7.901627169131559e-15 8.53881830440889e-15  printed best over all signs: 0.041930728854440914
+k,N 3 1 i-corrected: 1.2753218371444664e-14 9.584373126518624e-15  printed best over all signs: 0.023413475306172504
