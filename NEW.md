@@ -341,6 +341,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N317](#n317) | Two sharp width tests for a soft forward amplitude | ✅ Proved | 🔎 Full search | Maybe a paper |
 | [N318](#n318) | A finite crystal error bound for the two-angle comb comparison | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 | [N320](#n320) | The four-boson disk for several D-instantons on a D3-brane, one colour ordering at a time | 🔗 Conditional | 🔎 Full search | Maybe a paper |
+| [N321](#n321) | How a compact tadpole cancels the M5 two-loop four-photon contribution | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 
 ## Papers worth writing next
 
@@ -4604,6 +4605,20 @@ The strongest case comes first. None of these is ready yet.
 - **Paper:** A section of a possible version 5 of Gravity 49. The integration cycle (D307) stays an assumption.
 - **The full record:** [R752](RESULTS.md#r752)
 - **Working notes:** [explorations/five-track-audit/g49-physical-action/README.md](explorations/five-track-audit/g49-physical-action/README.md)
+
+<a id="n321"></a>
+### N321 · How a compact tadpole cancels the M5 two-loop four-photon contribution
+
+🔗 Conditional · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Brane amplitude calculations can check the term missed by dropping compact tadpoles or continuing only the maximal cuts.
+- **Closest earlier work:** Heydeman, Schwarz and Wen 1710.02170v3 (101), (143)–(144) supply the tree. Wen–Zhang 2004.02735v2 give forward gluing and the one-loop D3 test. Carrasco–Pavao 2307.16812 give related uncompactified cuts.
+- **What we add:** We found no earlier example of this explicit two-pair tensor trace with its fixed polynomial in the stated lift and the compact degree-eight cancellation, including the charged cutoff subgraph.
+- **What we searched:** 31 December 2026. Separate initial and final searches for rational maps, scalar and soft recursion, compact M5 and DBIVA loops, forward limits and tadpoles, including arXiv, recent work and indexed GitHub and Zenodo records. Closest primary papers and limits in D360 SCOPE.
+- **Weak point:** Fixed area and specified sewing, currents and external residues. The quantum measure, extra spectrum and small-torus matching remain open.
+- **Paper:** Consider a technical note only after independent quantum matching and review. No physical IIB half-order claim.
+- **The full record:** [R938](RESULTS.md#r938)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d360/README.md](explorations/five-track-audit/g49-subleading/d360/README.md)
 
 ## What we left out, and why
 

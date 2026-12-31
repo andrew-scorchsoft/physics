@@ -909,6 +909,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R935](#r935) | At fixed E/Ms=ξ, a half-order D4F4 deformation changes the model dimensionless scattering amplitude by order ξ⁸g_B^(5/2)exp(−2π/g_B). In an idealised… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d361/OPERATIONAL.md) |
 | [R936](#r936) | For the specified angular shape and uniform sampling, bounded nuisance-cancelling expectation contrast is maximised by a median threshold giving a²/8;… | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d361/OPTIMAL-CONTRAST.md) |
 | [R937](#r937) | A real-analytic modular convex orbit of complete Abelian open-string tree amplitudes at slopes a, a/5 and a/7 gives a fixed tree pole-location family… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d361/HOSTILE.md) |
+| [R938](#r938) | The leading M5 double-forward trace is H − 8(s²+t²+u²) in the stated lift. With graph weights the polynomial cancels the compact two-loop triangle at… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d360/README.md) |
 
 ## Details
 
@@ -10042,3 +10043,13 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
 - **Weak point:** Tree-level toy orbit, not actual finite-coupling D3 spectrum or nonlinear bulk/all-loop unitarity; shared low residues are model data, and no arbitrary near-real aggregate Regge arc or exact physical matching is claimed.
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d361/HOSTILE.md)
+
+<a id="r938"></a>
+### R938 · 🔗 Conditional
+
+**The leading M5 double-forward trace is H − 8(s²+t²+u²) in the stated lift. With graph weights the polynomial cancels the compact two-loop triangle at four-photon degree eight.**
+
+- **Why:** Soft tree reconstruction, independent scalar determinant and exact polynomial division, complete lower cuts and two subtracted lattice prescriptions.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Fixed area and specified sewing, currents and external residues. The quantum measure, extra spectrum and small-torus matching remain open.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d360/README.md)
