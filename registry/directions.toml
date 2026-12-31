@@ -5509,7 +5509,7 @@ verdict = "partial"
 [[direction]]
 id = "D374"
 title = "Can the nonzero compact marked vertical face be closed into the physical even quantum source?"
-status = "active"
+status = "done"
 question = "Complete or constrain the actual χλ one-ghost marked chain with both CP/RNS BPZ placements, PCO horizontal/vertical companions, exceptional projections and matched sewing, and derive the invariant source response."
 why = "D373 computes the compact annulus horizontal spin cancellation and nonzero individual vertical face; the full covariant source is the essential remaining distinction between a local artifact and a physical half-order."
 first = "Use D373 MARKED, D351, D370, D372 EVEN-BV and actual Sen/MSV vertical integration. Calculate closed-cell/face combinations and actual source/ghost transport, including closed-channel check; look sideways for transferable OSFT and operational calibration methods."
@@ -5519,3 +5519,6 @@ spark = "Andrew asked for another swarm while D371 runs, after D373's compact or
 closest = "D350, D351, D354–356, D369, D370, D372, D373; Sen and MSV open/closed SFT."
 searched = "31 December 2026: repository related searches on vertical and sewing, prior compact annulus primary literature; D371 live separate."
 notes = "explorations/five-track-audit/g49-subleading/d374/README.md"
+
+outcome = "Actual ordinary mixed NS/R compact change-of-section prism closes in all four placements, independent exact fibre path-order identities, and raw exceptional quartet closure including explicit nonclosed BRST mark. Central reflection even, closed heat seam and cutoff counterexample show why local closure is not a global hard-source solution. Physical displaced R/exceptional gauge pushforward and global source-labelled sewing remain open."
+verdict = "partial"

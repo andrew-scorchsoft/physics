@@ -317,6 +317,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D371 · Does the two-instanton D⁶F⁴ coefficient on a D3-brane follow E₃/₂?](#d371) | Idea | Is the charge-two D⁶F⁴ coefficient 32π⁴·√2·5/4 in the normalisation where charge one gives 32π⁴? |
 | Not yet | [D372 · Does the one-pair D(−1)–D3 annulus in constant flux contain a non-polynomial term?](#d372) | Done | With one stretched pair kept, does the order-√g density contain a function of χ²/(g w̄w), and are its χ² slope and |F|³ coefficient zero in the four-photon subtraction? |
 | Not yet | [D373 · Can the compact two-boundary-changing D(-1)–D3 annulus and its marked completion determine the remaining half-order density?](#d373) | Done | Evaluate the finite two-BCC annulus with the stretched pair retained, using actual ND4 fluxed BCFT, spin structures, excited twists and canonical ghost/PCO sewing, and test the matched radial and hard-source projection. |
+| Not yet | [D374 · Can the nonzero compact marked vertical face be closed into the physical even quantum source?](#d374) | Done | Complete or constrain the actual χλ one-ghost marked chain with both CP/RNS BPZ placements, PCO horizontal/vertical companions, exceptional projections and matched sewing, and derive the invariant source response. |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
@@ -4834,6 +4835,22 @@ Evaluate the finite two-BCC annulus with the stretched pair retained, using actu
 - **What we saw:** Andrew asked for another Dot swarm while D371 proceeds; D372 discovers the actual two-BCC correlator.
 - **Closest published work:** D372 PRIOR-DENSITY, WORLDSHEET, EVEN-BV; D310 annulus; D368 six-twist; Coudarchet–Partouche 2011.13725, Abel–Goodsell hep-th/0512072. Searched: 31 December 2026: related annulus and twist searches; primary two-BCC papers identified in D372, live D371 distinct.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d373/README.md](explorations/five-track-audit/g49-subleading/d373/README.md)
+
+<a id="d374"></a>
+### D374 · Can the nonzero compact marked vertical face be closed into the physical even quantum source?
+
+**Not scored yet · Done**
+
+Complete or constrain the actual χλ one-ghost marked chain with both CP/RNS BPZ placements, PCO horizontal/vertical companions, exceptional projections and matched sewing, and derive the invariant source response.
+
+- **Why it matters:** D373 computes the compact annulus horizontal spin cancellation and nonzero individual vertical face; the full covariant source is the essential remaining distinction between a local artifact and a physical half-order.
+- **First step:** Use D373 MARKED, D351, D370, D372 EVEN-BV and actual Sen/MSV vertical integration. Calculate closed-cell/face combinations and actual source/ghost transport, including closed-channel check; look sideways for transferable OSFT and operational calibration methods.
+- **What would kill it:** A complete matched invariant nonzero or exact zero; a bare section-dependent face or a topological Ward identity without the physical projector is insufficient.
+- **How it ended:** Actual ordinary mixed NS/R compact change-of-section prism closes in all four placements, independent exact fibre path-order identities, and raw exceptional quartet closure including explicit nonclosed BRST mark. Central reflection even, closed heat seam and cutoff counterexample show why local closure is not a global hard-source solution. Physical displaced R/exceptional gauge pushforward and global source-labelled sewing remain open.
+- **Grows from:** [R1008](RESULTS.md#r1008), [R1010](RESULTS.md#r1010), [R1018](RESULTS.md#r1018), [R1022](RESULTS.md#r1022)
+- **What we saw:** Andrew asked for another swarm while D371 runs, after D373's compact ordinary cancellation.
+- **Closest published work:** D350, D351, D354–356, D369, D370, D372, D373; Sen and MSV open/closed SFT. Searched: 31 December 2026: repository related searches on vertical and sewing, prior compact annulus primary literature; D371 live separate.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d374/README.md](explorations/five-track-audit/g49-subleading/d374/README.md)
 
 <a id="d38"></a>
 ### D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?

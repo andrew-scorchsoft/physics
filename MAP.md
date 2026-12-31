@@ -701,10 +701,12 @@ Red outline: failed. Dashed outline: superseded.
 | [R1001](RESULTS.md#r1001) The leading one-instanton D⁶F⁴ coefficient on a D3-brane is 32π⁴ α′⁵τ₂^(−5/2)e^(2πiτ) K stu. | None | [D371](DIRECTIONS.md#d371) |
 | [R1006](RESULTS.md#r1006) An even flux energy and the protected R² and D²RF² rows are enough to make the four-photon half-order vanish. | None | [D372](DIRECTIONS.md#d372) |
 | [R1007](RESULTS.md#r1007) The leading matched Green–Gutperle relative scalar, lifted-gaugino, ordinary photon and abelian ghost block gives no mixed-ratio logarithm or new first half-order curvature. | None | [D373](DIRECTIONS.md#d373) |
-| [R1008](RESULTS.md#r1008) The actual leading two-photon mixed-ground sew with an external stretched pair has ordering sum (3h I−Jσ₃)/(h²−J²); complementary short-strip subtraction is entire and its leading half-order term is radial. | None | [D373](DIRECTIONS.md#d373) |
+| [R1008](RESULTS.md#r1008) The actual leading two-photon mixed-ground sew with an external stretched pair has ordering sum (3h I−Jσ₃)/(h²−J²); complementary short-strip subtraction is entire and its leading half-order term is radial. | None | [D373](DIRECTIONS.md#d373), [D374](DIRECTIONS.md#d374) |
 | [R1009](RESULTS.md#r1009) The true two-boundary-changing annulus scalar ground sew separates the discrete mixed gap from four-dimensional ordinary momentum; the apparent fixed-fraction logarithm cancels against the endpoint wedges. | None | [D373](DIRECTIONS.md#d373) |
-| [R1010](RESULTS.md#r1010) In the seven-pair SWY leading auxiliary chart the action-induced even one-ghost trace of analytic Q-closed weight-six V=QΨ is Q-exact with an explicitly flux-independent primitive; it need not vanish. | None | [D373](DIRECTIONS.md#d373) |
+| [R1010](RESULTS.md#r1010) In the seven-pair SWY leading auxiliary chart the action-induced even one-ghost trace of analytic Q-closed weight-six V=QΨ is Q-exact with an explicitly flux-independent primitive; it need not vanish. | None | [D373](DIRECTIONS.md#d373), [D374](DIRECTIONS.md#d374) |
 | [R1014](RESULTS.md#r1014) The actual retained SWY mixed Hessian would generate a mixed-ratio logarithm if improperly Gaussian-eliminated; fixed-stub projected mixed and ordinary ground propagators and the scalar determinant exclude that specific mechanism. | None | [D373](DIRECTIONS.md#d373) |
+| [R1018](RESULTS.md#r1018) In the flat spectator-matched horizontal two-X0 two-BCC NS section the internal excited-pair spin numerator is exactly 2θ₁(z/2)²θ₁(Jz)², vanishing pointwise at J=0 with zero first angle derivative. | None | [D374](DIRECTIONS.md#d374) |
+| [R1022](RESULTS.md#r1022) An explicit compact vertical ghost-only face of the actual ordinary NS/R χλ marked ground projection has nonzero finite primitive with the inverse-picture Y left unattached. | None | [D374](DIRECTIONS.md#d374) |
 
 ## The thread running through it
 

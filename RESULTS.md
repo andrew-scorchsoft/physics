@@ -29,7 +29,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0401-0600](RESULTS-0401-0600.md) (198 records)
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
-- [R1001-1200](RESULTS-1001-1200.md) (22 records)
+- [R1001-1200](RESULTS-1001-1200.md) (30 records)
 
 ## Index
 
@@ -996,6 +996,14 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1020"></a> [R1020](RESULTS-1001-1200.md#r1020) | A specified massive NS Fock matter subtrace of actual three-string mixed-state transitions has generating function q f′(q)f(q), f=2K(q)/π, and an exact… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d373/SPECTRAL.md) |
 | <a id="r1021"></a> [R1021](RESULTS-1001-1200.md#r1021) | The compact Coudarchet–Partouche supersymmetric mass spin cancellation coexists with a nonzero kinetic coefficient; its external branch is not the flat… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d373/HARD-MATCH.md) |
 | <a id="r1022"></a> [R1022](RESULTS-1001-1200.md#r1022) | An explicit compact vertical ghost-only face of the actual ordinary NS/R χλ marked ground projection has nonzero finite primitive with the… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d373/MARKED.md) |
+| <a id="r1023"></a> [R1023](RESULTS-1001-1200.md#r1023) | The actual ordinary mixed NS/R ground-pair marked disk at coincidence has local change-of-PCO-section closure with all horizontal allocations and three… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d374/CHAIN.md) |
+| <a id="r1024"></a> [R1024](RESULTS-1001-1200.md#r1024) | The ordinary mixed NS/R projected vertical primitives of D373 have exactly zero two-PCO fibre-square curvature at fixed base, despite nonzero… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d374/FIBRE-SQUARE.md) |
+| <a id="r1025"></a> [R1025](RESULTS-1001-1200.md#r1025) | The physical χλ one-ghost mark is even under the central reflection; consistently reflected CP and fibre face contributions are not forced to cancel by… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d374/ORIENTATION.md) |
+| <a id="r1026"></a> [R1026](RESULTS-1001-1200.md#r1026) | The raw pure-DD exceptional and rigid ghost quartet has a nonzero signed compact vertical face on the unattached-Y section. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d374/PROJECTOR.md) |
+| <a id="r1027"></a> [R1027](RESULTS-1001-1200.md#r1027) | In the raw exceptional quartet the two nonclosed E/Z placements have equal local prism defects, each given by the explicitly computed half-strength Z⊗Z… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d374/EXCEPTIONAL-PRISM.md) |
+| <a id="r1028"></a> [R1028](RESULTS-1001-1200.md#r1028) | The horizontal compact two-BCC spin residue has a nonzero quadratic-angle closed massless contribution with the correct six-/ten-dimensional… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d374/CLOSED-SOURCE.md) |
+| <a id="r1029"></a> [R1029](RESULTS-1001-1200.md#r1029) | An actual SWY leading pure relative-χ coordinate change preserving the literal photon marks can yield nonzero calibrated curvature if its sharp or… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d374/INVARIANT.md) |
+| <a id="r1030"></a> [R1030](RESULTS-1001-1200.md#r1030) | A common source-labelled relative BV pushforward would remove projected PCO and canonical artifacts from integrated hard responses only when the… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d374/INVARIANT.md) |
 
 ## Details
 

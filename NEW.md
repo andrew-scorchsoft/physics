@@ -4667,6 +4667,14 @@ Every result that still stands is either above or here.
 | [R1020](RESULTS.md#r1020) | D373 restricted worldsheet or source calculation and calibration; primary BCC literature overlaps and no settled priority or complete physical correction. |
 | [R1021](RESULTS.md#r1021) | D373 restricted worldsheet or source calculation and calibration; primary BCC literature overlaps and no settled priority or complete physical correction. |
 | [R1022](RESULTS.md#r1022) | D373 restricted worldsheet or source calculation and calibration; primary BCC literature overlaps and no settled priority or complete physical correction. |
+| [R1023](RESULTS.md#r1023) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
+| [R1024](RESULTS.md#r1024) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
+| [R1025](RESULTS.md#r1025) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
+| [R1026](RESULTS.md#r1026) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
+| [R1027](RESULTS.md#r1027) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
+| [R1028](RESULTS.md#r1028) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
+| [R1029](RESULTS.md#r1029) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
+| [R1030](RESULTS.md#r1030) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
 | [R11](RESULTS.md#r11) | The maths has a very close precedent (Makarov and Poltoratski), Mohsenvand gets the same integral another way, and our review couldn't show the formula was unpublished. |
 | [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
