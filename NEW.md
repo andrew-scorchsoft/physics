@@ -4762,3 +4762,10 @@ Every result that still stands is either above or here.
 | [R785](RESULTS.md#r785) | Application of established localisation and doubled SFT structure to the precise background test; finite-momentum transfer remains open. |
 | [R786](RESULTS.md#r786) | Explicit scheme-dependent soft contact calculation, without an invariant physical coefficient. |
 | [R787](RESULTS.md#r787) | A proposed application of known open–closed gauge transformations to the mixed null module, with physical transport still conditional. |
+| [R820](RESULTS.md#r820) | Known topological mechanism, explicit finite-chart application. |
+| [R821](RESULTS.md#r821) | Specialised off-shell application of standard transversality and topological degree; no independent priority claim. |
+| [R822](RESULTS.md#r822) | Explicit weighted-asymptotic countermodels, not a physical H1 counterexample. |
+| [R823](RESULTS.md#r823) | Conditional extension of existing dyadic estimates; physical transfer still open. |
+| [R824](RESULTS.md#r824) | Specialised example of known Nicolai and complex-cycle mechanisms. |
+| [R825](RESULTS.md#r825) | Known equivariant arithmetic, and a source-checked previously identified normalisation correction. |
+| [R826](RESULTS.md#r826) | Elementary nonuniform determinant countermodel. |

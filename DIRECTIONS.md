@@ -271,7 +271,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D305 · Does the time contour give every instanton number the same phase?](#d305) | Done | In the string field theory treatment of k D-instantons on a D3-brane, does rotating the k² time-like modes and ghost zero modes give the same overall phase for every k? |
 | Not yet | [D306 · Does the string disk force the exact quartic couplings of k D-instantons on a D3-brane?](#d306) | Done | For k D-instantons on one D3-brane, do the string disks themselves fix every leading coupling of the zero modes, including the coefficient of a double-trace term |Tr W|², without assuming the supersymmetric matrix model? |
 | Not yet | [D307 · Does string field theory integrate two D-instantons over the ordinary real cycle, once?](#d307) | Done | For two D-instantons on a D3-brane, does the string field theory contour become the Hermitian matrix integral with weight one, or does it pick up another cycle when the instantons come close together? |
-| Not yet | [D308 · Does the D3-coupled OSFT cycle push forward to the real zero-mode thimble?](#d308) | Idea | Can one derive a controlled real gauge-fixed normal form and a uniform scaling-limit tail bound for the actual D(-1)/D3 string-field integral, excluding additional leading cycles? |
+| Not yet | [D308 · Does the D3-coupled OSFT cycle push forward to the real zero-mode thimble?](#d308) | Done | Can one derive a controlled real gauge-fixed normal form and a uniform scaling-limit tail bound for the actual D(-1)/D3 string-field integral, excluding additional leading cycles? |
 | Not yet | [D309 · Can the full first half-order D3 one-instanton correction be reduced to the protected metric class?](#d309) | Done | Do all physical O(√g_s) source, vacuum and measure terms cancel with matched OSFT/BV subtractions, or does a nonzero complete local eight-derivative coefficient survive? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D310 · Can the physical first subleading D3 instanton source satisfy the exact Gaussian Ward identity?](#d310) | Done | Can physical OSFT matching fix the reduced partition normalization and exact source Ward identity or all remaining invariant combinations in the half-order amplitude? |
@@ -282,6 +282,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D315 · Can one symmetry-adapted projected soft cell close the charge-one physical D3 matching?](#d315) | Idea | Does a common open–closed BV prescription give the same finite chiral soft insertion, projected Hessian and true Goldstino density after all ξ, Ramond, PCO, and retained pole partners are included? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
+| Not yet | [D330 · Can a defect-retaining, level-uniform BV normal form fix the leading D3 integration class?](#d330) | Idea | For the full physical D(-1)/D3 integration prescription, can one retain the rank-defect modes and control the effective odd row weights and normalised heavy superdeterminant uniformly at every separation and field level, then certify the rapid-decay class and multiplicity? |
 | Not yet | [D34 · Keep the gravity law fixed as precision improves](#d34) | Done | Can one fixed analytic action realise the noisy shear lower bounds at arbitrarily many error scales with the same measured mass, charge and chemical potential? |
 | Not yet | [D35 · Can scalar stability alone force finitely many areas?](#d35) | Done | In a fixed analytic theory with the boundary conditions of G14, does nonnegativity of the homogeneous scalar form suffice for finite area sets at fixed mass, charge and chemical potential without the pointwise radial inequality? |
 | Not yet | [D36 · Test the charged sequence at nonzero momentum](#d36) | Done | Can a fixed analytic theory still have infinitely many areas at the same three inputs if the states are required to have no growing modes at any spatial momentum? |
@@ -4077,17 +4078,18 @@ For two D-instantons on a D3-brane, does the string field theory contour become 
 <a id="d308"></a>
 ### D308 · Does the D3-coupled OSFT cycle push forward to the real zero-mode thimble?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Can one derive a controlled real gauge-fixed normal form and a uniform scaling-limit tail bound for the actual D(-1)/D3 string-field integral, excluding additional leading cycles?
 
 - **Why it matters:** The finite-dimensional prescribed integral is well defined; the remaining global physical claim requires information about eliminated string fields and the actual contour at infinity.
 - **First step:** Identify an explicit regulated BV integration prescription or finite-level real tachyon chart, including couplings to massless D3 modes and its uniform asymptotic bounds.
 - **What would kill it:** A global cycle derivation or a demonstrated additional leading period would settle the issue. Merely checking finite poles or k=2 is not enough.
+- **How it ended:** Finite one-D3 polar chart obstruction and generic charge-dependent defect-core bound; explicit flat-valley, field-dependent mass, level-limit and equivariant Nicolai-cycle countermodels; strengthened weighted sufficient transfer criterion. Actual global OSFT integration class still not obtained.
 - **Grows from:** [R754](RESULTS.md#r754)
 - **What we saw:** D307 disproved the naive fixed-action Wick rotation and proved real-cycle regulator robustness, isolating the missing global input.
 - **Closest published work:** Sen 2104.11109 and 2012.00041; Asakawa, Matsuura and Ohta hep-th/0604104; Vošmera 1910.00538. Searched: 31 December 2026, D307 physical-route source review; broader OSFT search needed if restarted.
-- **Working notes:** [explorations/five-track-audit/g49-physical-action/d307/PHYSICAL-ROUTE.md](explorations/five-track-audit/g49-physical-action/d307/PHYSICAL-ROUTE.md)
+- **Working notes:** [explorations/five-track-audit/g49-physical-action/d308/README.md](explorations/five-track-audit/g49-physical-action/d308/README.md)
 
 <a id="d309"></a>
 ### D309 · Can the full first half-order D3 one-instanton correction be reduced to the protected metric class?
@@ -4244,6 +4246,21 @@ How accurately can a finite set of strain ramps recover the area with a fixed to
 - **Grows from:** [G14](PAPERS.md#g14), [R80](RESULTS.md#r80), [R117](RESULTS.md#r117), [R119](RESULTS.md#r119)
 - **What we saw:** The third harmonic improves the normalised gap but shrinks the raw one at the same duration and net strain.
 - **Closest published work:** Mohsenvand (2612.01537v2, Section XXV) asks about trial counts and precision for optimised work in a finite band. These would be prescribed ramps. Searched: 27 December 2026, arXiv, web, indexed GitHub and Zenodo. See the D32 search record.
+
+<a id="d330"></a>
+### D330 · Can a defect-retaining, level-uniform BV normal form fix the leading D3 integration class?
+
+**Not scored yet · Idea**
+
+For the full physical D(-1)/D3 integration prescription, can one retain the rank-defect modes and control the effective odd row weights and normalised heavy superdeterminant uniformly at every separation and field level, then certify the rapid-decay class and multiplicity?
+
+- **Why it matters:** This is the remaining global input needed to identify the earlier real-cycle result with the complete nonperturbative leading coefficient; D308 excludes several otherwise tempting shortcuts.
+- **First step:** Specify a regulated patched tachyon/BV slice that keeps the defect modes, prove its common weighted B1 envelope and level-uniform determinant bounds, and derive or disprove the global relative-homology prescription. Separate this leading all-charge question from the D315 subleading charge-one matching.
+- **What would kill it:** An independently derived additional leading period or a full explicit pushforward with tightness and degree one; compact local matching is not enough.
+- **Grows from:** [R820](RESULTS.md#r820), [R821](RESULTS.md#r821), [R822](RESULTS.md#r822), [R823](RESULTS.md#r823), [R824](RESULTS.md#r824), [R826](RESULTS.md#r826)
+- **What we saw:** D308 finds rank-changing core layers in the finite AMO chart and exact finite-model failures of real/compact/positive-gap reasoning.
+- **Closest published work:** SWY 2602.21281v1; Sen 2104.11109; AMO hep-th/0604104; Maccaferri et al. 2403.10471; Sen–Zwiebach 2405.19421v2; Alexandrov–Kaushik 2509.03293v2 (different theory). Searched: 31 December 2026: D308 primary-source study of finite tachyon charts, open–closed BV transfer and contour multipliers; no full physical D3 global pushforward located.
+- **Working notes:** [explorations/five-track-audit/g49-physical-action/d308/README.md](explorations/five-track-audit/g49-physical-action/d308/README.md)
 
 <a id="d34"></a>
 ### D34 · Keep the gravity law fixed as precision improves

@@ -4878,7 +4878,7 @@ notes = "explorations/five-track-audit/g49-physical-action/d307/README.md"
 [[direction]]
 id = "D308"
 title = "Does the D3-coupled OSFT cycle push forward to the real zero-mode thimble?"
-status = "active"
+status = "done"
 question = "Can one derive a controlled real gauge-fixed normal form and a uniform scaling-limit tail bound for the actual D(-1)/D3 string-field integral, excluding additional leading cycles?"
 why = "The finite-dimensional prescribed integral is well defined; the remaining global physical claim requires information about eliminated string fields and the actual contour at infinity."
 first = "Identify an explicit regulated BV integration prescription or finite-level real tachyon chart, including couplings to massless D3 modes and its uniform asymptotic bounds."
@@ -4887,7 +4887,9 @@ from = ["R754"]
 spark = "D307 disproved the naive fixed-action Wick rotation and proved real-cycle regulator robustness, isolating the missing global input."
 closest = "Sen 2104.11109 and 2012.00041; Asakawa, Matsuura and Ohta hep-th/0604104; Vošmera 1910.00538."
 searched = "31 December 2026, D307 physical-route source review; broader OSFT search needed if restarted."
-notes = "explorations/five-track-audit/g49-physical-action/d307/PHYSICAL-ROUTE.md"
+notes = "explorations/five-track-audit/g49-physical-action/d308/README.md"
+outcome = "Finite one-D3 polar chart obstruction and generic charge-dependent defect-core bound; explicit flat-valley, field-dependent mass, level-limit and equivariant Nicolai-cycle countermodels; strengthened weighted sufficient transfer criterion. Actual global OSFT integration class still not obtained."
+verdict = "PARTIAL. Exact finite-profile diagnostics and conditional normal-form bounds; global physical all-charge cycle remains open."
 
 [[direction]]
 id = "D309"
@@ -4998,3 +5000,17 @@ spark = "D314 explicit ghost coordinate jet, NSNS/RR constant background checks,
 closest = "SWY 2602.21281v1; Maccaferri–Vošmera 2103.04921; Moosavian–Sen–Verma 1907.10632; Alexandrov–Sen–Stefański 2110.06949; Sen 2002.04043."
 searched = "31 December 2026: D314 independent prior screen, primary open–closed SFT and localised NS mass calculations. No regulator-complete physical matching found."
 notes = "explorations/five-track-audit/g49-subleading/d314/README.md"
+
+[[direction]]
+id = "D330"
+title = "Can a defect-retaining, level-uniform BV normal form fix the leading D3 integration class?"
+status = "idea"
+question = "For the full physical D(-1)/D3 integration prescription, can one retain the rank-defect modes and control the effective odd row weights and normalised heavy superdeterminant uniformly at every separation and field level, then certify the rapid-decay class and multiplicity?"
+why = "This is the remaining global input needed to identify the earlier real-cycle result with the complete nonperturbative leading coefficient; D308 excludes several otherwise tempting shortcuts."
+first = "Specify a regulated patched tachyon/BV slice that keeps the defect modes, prove its common weighted B1 envelope and level-uniform determinant bounds, and derive or disprove the global relative-homology prescription. Separate this leading all-charge question from the D315 subleading charge-one matching."
+kill = "An independently derived additional leading period or a full explicit pushforward with tightness and degree one; compact local matching is not enough."
+from = ["R820", "R821", "R822", "R823", "R824", "R826"]
+spark = "D308 finds rank-changing core layers in the finite AMO chart and exact finite-model failures of real/compact/positive-gap reasoning."
+closest = "SWY 2602.21281v1; Sen 2104.11109; AMO hep-th/0604104; Maccaferri et al. 2403.10471; Sen–Zwiebach 2405.19421v2; Alexandrov–Kaushik 2509.03293v2 (different theory)."
+searched = "31 December 2026: D308 primary-source study of finite tachyon charts, open–closed BV transfer and contour multipliers; no full physical D3 global pushforward located."
+notes = "explorations/five-track-audit/g49-physical-action/d308/README.md"
