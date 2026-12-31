@@ -5642,7 +5642,7 @@ notes = "explorations/five-track-audit/g49-subleading/d379/TILT.md"
 [[direction]]
 id = "D385"
 title = "Can the actual open-closed superstring ghost-dilaton sewing establish the projected D3 background identity?"
-status = "idea"
+status = "active"
 question = "Does the NSNS ghost-dilaton horizontal, PCO and vertical completion on the D(−1)/D3 marked BCC disk/annulus, together with the RR potential and retained translation conversion, supply the ordered physical source identity E=0 or a genuine nonzero term?"
 why = "D379 reduced the full physical half-order to E. D383 excludes a universal hard fugacity and the regular marked escaping regions, leaving actual ghost-dilaton/source sewing. Recent Dec 23 papers make the missing completion specific."
 first = "Read Fırat 2612.39791 eq21 and Mamade 2612.39804 §4, check scope. Compute actual BCC disk/annulus ghost-dilaton PCO collision and common vertical companions at the target grade, including potential conversion and complete regulated source."
