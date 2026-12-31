@@ -29,7 +29,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0401-0600](RESULTS-0401-0600.md) (198 records)
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
-- [R1001-1200](RESULTS-1001-1200.md) (82 records)
+- [R1001-1200](RESULTS-1001-1200.md) (92 records)
 
 ## Index
 
@@ -1056,6 +1056,16 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1080"></a> [R1080](RESULTS-1001-1200.md#r1080) | D375's two-direction projector eliminates the direct bulk action also in the ordinary p10 mixed Ward problem. A local B2,2 p8 lower contact cannot by… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d378/WARD-SOURCE.md) |
 | <a id="r1081"></a> [R1081](RESULTS-1001-1200.md#r1081) | The ordinary mixed two-scalar Maxwell/WZ transport contributes an antisymmetric helicity curvature term removed by symmetric extraction. If the… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d378/WARD-SOURCE.md) |
 | <a id="r1082"></a> [R1082](RESULTS-1001-1200.md#r1082) | Seven additional local polynomial divided-bilinear F-type combinations broaden the transverse lower-four family; sampled finite-field soft equations… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d378/COHOMOLOGY.md) |
+| <a id="r1126"></a> [R1126](RESULTS-1001-1200.md#r1126) | At fixed positive k on the real H1 plane the unnormalised marked trace density is π²(64π²)^k U_k |T|/64, with U_k the pure traceless IKKT integral. The… | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d381/SURFACE.md) |
+| <a id="r1127"></a> [R1127](RESULTS-1001-1200.md#r1127) | The real surface identity and the positive-level marked Euler integral imply U_k/[(8π^(9/2))^(k²−1) Vol(SU(k)/ℤ_k)]=σ₋₂(k) for traceless Hermitian variables without a mass or residue prescription. | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d381/REAL-IKKT.md) |
+| <a id="r1128"></a> [R1128](RESULTS-1001-1200.md#r1128) | The surviving mixed quadratic term matches the physical separated cylinder and the labelled soft bulk pole per pure R⁴ and active F₁·F₂, equal to 256π⁸… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d381/CHANNEL.md) |
+| <a id="r1129"></a> [R1129](RESULTS-1001-1200.md#r1129) | At each charge the dimensionless leading D⁴F⁴ and D⁶F⁴ coefficients are b₁/π and b₂/(4π) in the matched source model, with b₁,b₂ from one bulk scalar… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d381/MIXED.md) |
+| <a id="r1130"></a> [R1130](RESULTS-1001-1200.md#r1130) | In a common leading prescription the four-photon slope is eight times the GG++ slope and minus eight times the normal dot-product derivative of the… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d381/TRACE.md) |
+| <a id="r1131"></a> [R1131](RESULTS-1001-1200.md#r1131) | For the specified smooth disk reduction the projected marked collision integral converges uniformly on a fixed small physical ball with O(L⁻²) tails at… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d381/LOCAL.md) |
+| <a id="r1132"></a> [R1132](RESULTS-1001-1200.md#r1132) | A separated four-twist disk has a vanishing full cross quartic, but its D3 cut tends to zero pointwise with a linearly growing second position moment.… | 🔗 Conditional | ⚪ No separate check | [notes](explorations/five-track-audit/g49-subleading/d381/EXTERIOR.md) |
+| <a id="r1133"></a> [R1133](RESULTS-1001-1200.md#r1133) | The printed free Ramond square following SWY v1 (2.4) leaves h^(4k²) in the gauge-stack Gaussian. A specified projected chiral lift can keep the… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d381/RAMOND.md) |
+| <a id="r1134"></a> [R1134](RESULTS-1001-1200.md#r1134) | In the simultaneous ten-matrix rotation tested in D381 the Euclidean mixed fibre at k=2 transports absolutely through t=π/12. Beyond this angle through… | ✅ Proved | ⚪ No separate check | [notes](explorations/five-track-audit/g49-subleading/d381/IKKT-TWO.md) |
+| <a id="r1135"></a> [R1135](RESULTS-1001-1200.md#r1135) | One polynomially weighted transverse size moment tests the calibrated transfer at the original Gaussian width. The finite Ward and source errors enter… | 🔗 Conditional | ⚪ No separate check | [notes](explorations/five-track-audit/g49-subleading/d381/SUM.md) |
 
 ## Details
 

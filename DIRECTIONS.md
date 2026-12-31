@@ -324,6 +324,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D378 · Can the physical two-open/two-bulk p8 source decide the broken-Ward curvature row?](#d378) | Done | What is the canonically matched ordinary Euler-minus-one two-open/two-bulk lower source in the precise bulk spectator and photon projections of D377, including the broken-charge action and nonlocal pole companions? |
 | Not yet | [D379 · Does the projected Goldstino current at enhanced one-instanton order equal the covariant mixed scalar response?](#d379) | Idea | Evaluate the source-labelled, amputated broken-supercurrent identity in the two noncollinear D375 soft directions, including the finite mixed scalar contact and parallel external conversion. |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
+| Not yet | [D381 · Does a common physical cycle give both the unmarked and marked D3 instanton integrals?](#d381) | Done | What does the physical relative OSFT contour and its removal prescription do to the two leading four-photon moments at fixed positive charge? |
+| Not yet | [D386 · Does the physical eight-trace Ward test have exactly the separated scalar-pole flux?](#d386) | Idea | After full open and closed sewing on the charge-two integration class, does the compensated transverse test in D381 SUM (2) have any extra boundary or change of weight? |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
@@ -4952,6 +4954,37 @@ Can rare sprinklings alone explain the growth of the mean square in G13? Check S
 - **What we saw:** Section 7 of double-check/does-weak-noise-grow.md, flagged for review in the final checks.
 - **Closest published work:** Kaneko, Zenodo 23091783, sections 6 and 7, measures a different statistic over a finite time. Searched: See the G13 searches for R100 and R101. A separate search on 27 December 2026 covered arXiv, GitHub, indexed Zenodo records and the web. See PRIOR.md for scope and limits.
 - **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
+
+<a id="d381"></a>
+### D381 · Does a common physical cycle give both the unmarked and marked D3 instanton integrals?
+
+**Not scored yet · Done**
+
+What does the physical relative OSFT contour and its removal prescription do to the two leading four-photon moments at fixed positive charge?
+
+- **Why it matters:** The authors of arXiv:2602.21281 could use a direct discriminator between a physical coefficient and an equivariant matrix integral.
+- **First step:** Compare the actual sourced prescription to the reduced measure, testing charge two, odd regulators, cluster limits and source transport together.
+- **What would kill it:** A different finite term on a physically prescribed contour, or an unbounded surviving face of the proposed identification. A formal second cycle or a fixed-level residue is insufficient.
+- **How it ended:** Matched the physical separated quadratic source to a scalar pole and a real all-charge surface term. Recovered the known pure IKKT divisor sum via the weighted positive-level integral. Derived a second conditional transfer through the mixed three-point amplitude, and explicit obstructions to uniform cut and rotation arguments. The complete signed OSFT transfer remains open.
+- **Grows from:** [R749](RESULTS.md#r749), [R752](RESULTS.md#r752), [R1024](RESULTS.md#r1024), [R1026](RESULTS.md#r1026)
+- **What we saw:** Andrew Ward asked for an independent all-charge test of the leading and marked coefficients, outside the enhanced charge-one current and ordinary two-loop projects.
+- **Closest published work:** SWY 2602.21281v1 §§2–4, G49, D307–308, D371 CENTRE and D375 MATCH. Searched: 31 December 2026. Internal related searches on ADHM, relative cycles, marked moments, Hilbert schemes, D0/D4 and wrapped M5. D307 branch matches main on the contour audit. The separate enhanced current, ghost-dilaton and ordinary two-loop work is excluded. D381 SOURCES covers the primary literature.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d381/README.md](explorations/five-track-audit/g49-subleading/d381/README.md)
+
+<a id="d386"></a>
+### D386 · Does the physical eight-trace Ward test have exactly the separated scalar-pole flux?
+
+**Not scored yet · Idea**
+
+After full open and closed sewing on the charge-two integration class, does the compensated transverse test in D381 SUM (2) have any extra boundary or change of weight?
+
+- **Why it matters:** The pole coefficient is fixed independently by two photon and four graviton factorisation. An extra term changes the local prediction even with the unmarked normalisation calibrated.
+- **First step:** Transport the single polynomial P of SUM and the eight lifted trace rows with one gauge quotient. Keep the closed propagator and its complementary vertex together, and similarly the separated D3 strip. Evaluate the remaining signed term in (4).
+- **What would kill it:** A nonzero matched residual with its sign, or a joint bound and orientation argument forcing its absence. A further formal cycle is insufficient.
+- **Grows from:** [R1126](RESULTS.md#r1126), [R1128](RESULTS.md#r1128), [R1132](RESULTS.md#r1132), [R1135](RESULTS.md#r1135)
+- **What we saw:** The marked D3 integral reduces to one transverse end. Both cut kernels can miss its required uniformity in different ways.
+- **Closest published work:** D381 CHANNEL, EXTERIOR and SUM. D307–308 on integration classes. Sen 2104.11109 §5 and SWY 2602.21281v1 §§2–4. Searched: 31 December 2026. D381 SOURCES and the final mixed and contour searches. No joint OSFT transfer of the compensated test found.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d381/SUM.md](explorations/five-track-audit/g49-subleading/d381/SUM.md)
 
 <a id="d39"></a>
 ### D39 · How fast does a typical signed point response grow?

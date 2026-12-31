@@ -241,6 +241,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N322](#n322) | The leading one-instanton D⁶F⁴ coefficient on a D3-brane | 🔗 Conditional | 🔍 Light search | Maybe a paper |
 | [N323](#n323) | A weighted Euler integral and a charge-by-charge D⁶F⁴ test | 🔗 Conditional | 🔍 Light search | Worth a paper |
 | [N324](#n324) | How many mixed D3 contact amplitudes survive a Goldstino soft test? | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N327](#n327) | The marked one-D3 integral from an undeformed pure D-instanton boundary | 🔗 Conditional | 🔎 Full search | Worth a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -380,6 +381,7 @@ The strongest case comes first. None of these is ready yet.
 | **When a black hole and a uniform acceleration cost a split charge the same coherence** | [N292](#n292) | One reason covers scalar fields, light and trace-free tides at every radius, and says where the match ends. A blind calculation and a hostile referee agree with it. | Credit Teukolsky's 1973 thesis first. Say openly that Gal'tsov (1982) and Hartle (1973) could not be read. Use a turned bar and not a split mass for gravity. A fresh read of the complete manuscript. |
 | **A weighted bulk Euler integral for D-instanton photon amplitudes** | [N323](#n323) | The extra position moment supplies a charge-dependent test beyond the unmarked count, including a direct charge-two evaluation. | Full priority check and independent mathematical review. Keep any string application conditional pending the physical matching test. |
 | **Polynomial mixed Ward solutions and a source test on the parallel D3 slice** | [N324](#n324) | Separates a complete local contact classification from the actual broken current at two derivative orders. | Independent specialist check of the projected states and soft transport. Keep the conditional instanton calculation distinct. |
+| **A marked ADHM boundary formula for the real ten-matrix integral** | [N327](#n327) | The pure integral can be evaluated without postulating that its deformed residue contour has the same period. The physical comparison supplies independent normalisation tests. | Independent specialist review of the weighted Euler limit, central Ward transfers, orientations and split estimates. Keep the hard-source and global-cycle questions distinct. |
 
 ## Details
 
@@ -4681,6 +4683,19 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R1078](RESULTS.md#r1078)
 - **The full record:** [C27](CLAIMS.md#c27)
 
+<a id="n327"></a>
+### N327 · The marked one-D3 integral from an undeformed pure D-instanton boundary
+
+🔗 Conditional · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Matrix-integral researchers can check the pure ten-matrix divisor sum against a finite-width ADHM surface calculation. String amplitude calculations can compare two local photon coefficients against the same mixed three-point experiment.
+- **Closest earlier work:** DHK hep-th/0011247 §§2–3, Akhmedov hep-th/9812038, MNS hep-th/9803265 §7, Sen 2104.15110, SWY 2602.21281v1, LSWY 1503.02077 and D371.
+- **What we add:** We found no earlier example of the all-charge marked finite-width surface relation with one D3 and controlled split ends. The known IKKT value follows using the weighted Euler integral. The on-shell transfer remains conditional.
+- **What we searched:** 31 December 2026. Independent arXiv, full-text, INSPIRE citation, repository, GitHub and public Zenodo metadata searches, including DataCite. D381 SOURCES records overlaps and limitations.
+- **Paper:** Present the real-integral argument independently of the physical extrapolation. Check the geometric and supersymmetric boundaries with specialists before relying on the result.
+- **The full record:** [R1126](RESULTS.md#r1126), [R1127](RESULTS.md#r1127), [R1129](RESULTS.md#r1129), [R1130](RESULTS.md#r1130), [R1135](RESULTS.md#r1135)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d381/README.md](explorations/five-track-audit/g49-subleading/d381/README.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -4766,6 +4781,11 @@ Every result that still stands is either above or here.
 | [R1081](RESULTS.md#r1081) | D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion. |
 | [R1082](RESULTS.md#r1082) | Restricted explicit family and finite-field diagnostic, not a full characteristic-zero classification or physical result. |
 | [R11](RESULTS.md#r11) | The maths has a very close precedent (Makarov and Poltoratski), Mohsenvand gets the same integral another way, and our review couldn't show the formula was unpublished. |
+| [R1128](RESULTS.md#r1128) | D381 matches a known interaction and standard soft theorems. The use as a boundary check accompanies N327. |
+| [R1131](RESULTS.md#r1131) | Sufficient local regularity and tail hypotheses for N327. No separate priority claim. |
+| [R1132](RESULTS.md#r1132) | A specified cut of the separated twist calculation and a hard-graph estimate, with uniform sewing still open. |
+| [R1133](RESULTS.md#r1133) | Regulator and subtraction diagnostics in a restricted family, separate from the physical prescription. |
+| [R1134](RESULTS.md#r1134) | An obstruction for a specific simultaneous continuation only. No independent priority claim on oscillatory contours. |
 | [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |

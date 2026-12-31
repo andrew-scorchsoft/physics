@@ -5609,7 +5609,7 @@ notes = "explorations/five-track-audit/g49-subleading/d375/SOURCE-TEST.md"
 [[direction]]
 id = "D381"
 title = "Does a common physical cycle give both the unmarked and marked D3 instanton integrals?"
-status = "active"
+status = "done"
 question = "What does the physical relative OSFT contour and its removal prescription do to the two leading four-photon moments at fixed positive charge?"
 why = "The authors of arXiv:2602.21281 could use a direct discriminator between a physical coefficient and an equivariant matrix integral."
 first = "Compare the actual sourced prescription to the reduced measure, testing charge two, odd regulators, cluster limits and source transport together."
@@ -5617,5 +5617,21 @@ kill = "A different finite term on a physically prescribed contour, or an unboun
 from = ["R749", "R752", "R1024", "R1026"]
 spark = "Andrew Ward asked for an independent all-charge test of the leading and marked coefficients, outside the enhanced charge-one current and ordinary two-loop projects."
 closest = "SWY 2602.21281v1 §§2–4, G49, D307–308, D371 CENTRE and D375 MATCH."
-searched = "31 December 2026. Internal related searches on ADHM, relative cycles, marked moments, Hilbert schemes, D0/D4 and wrapped M5. D307 branch matches main on the contour audit. D379 and D380 active and excluded."
+searched = "31 December 2026. Internal related searches on ADHM, relative cycles, marked moments, Hilbert schemes, D0/D4 and wrapped M5. D307 branch matches main on the contour audit. The separate enhanced current, ghost-dilaton and ordinary two-loop work is excluded. D381 SOURCES covers the primary literature."
 notes = "explorations/five-track-audit/g49-subleading/d381/README.md"
+outcome = "Matched the physical separated quadratic source to a scalar pole and a real all-charge surface term. Recovered the known pure IKKT divisor sum via the weighted positive-level integral. Derived a second conditional transfer through the mixed three-point amplitude, and explicit obstructions to uniform cut and rotation arguments. The complete signed OSFT transfer remains open."
+verdict = "partial"
+
+[[direction]]
+id = "D386"
+title = "Does the physical eight-trace Ward test have exactly the separated scalar-pole flux?"
+status = "idea"
+question = "After full open and closed sewing on the charge-two integration class, does the compensated transverse test in D381 SUM (2) have any extra boundary or change of weight?"
+why = "The pole coefficient is fixed independently by two photon and four graviton factorisation. An extra term changes the local prediction even with the unmarked normalisation calibrated."
+first = "Transport the single polynomial P of SUM and the eight lifted trace rows with one gauge quotient. Keep the closed propagator and its complementary vertex together, and similarly the separated D3 strip. Evaluate the remaining signed term in (4)."
+kill = "A nonzero matched residual with its sign, or a joint bound and orientation argument forcing its absence. A further formal cycle is insufficient."
+from = ["R1126", "R1128", "R1132", "R1135"]
+spark = "The marked D3 integral reduces to one transverse end. Both cut kernels can miss its required uniformity in different ways."
+closest = "D381 CHANNEL, EXTERIOR and SUM. D307–308 on integration classes. Sen 2104.11109 §5 and SWY 2602.21281v1 §§2–4."
+searched = "31 December 2026. D381 SOURCES and the final mixed and contour searches. No joint OSFT transfer of the compensated test found."
+notes = "explorations/five-track-audit/g49-subleading/d381/SUM.md"

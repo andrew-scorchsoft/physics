@@ -9119,3 +9119,93 @@ checked = "read"
 claim = "Seven additional local polynomial divided-bilinear F-type combinations broaden the transverse lower-four family; sampled finite-field soft equations have rank six in the expanded twelve-column set."
 why = "Polynomial divisibility by the brane minor, exact finite-field contractions at unequal and noncollinear normal spinor frames, and augmented source-row rank test."
 weak = "Equal augmented ranks mod one prime do not imply a characteristic-zero or general cohomology no-go; full nonlinear source is open."
+
+[[result]]
+id = "R1126"
+exploration = "explorations/five-track-audit/g49-subleading/d381/SURFACE.md"
+status = "proved"
+checked = "read"
+claim = "At fixed positive k on the real H1 plane the unnormalised marked trace density is π²(64π²)^k U_k |T|/64, with U_k the pure traceless IKKT integral. The transverse mean square has the same coefficient times 3/|T|."
+why = "Eight central Ward transfers, a compensated Fourier test killing the constant end term, and dyadic control of every split escape. A separate audit checked the trace factors and bounds."
+weak = "Uses G49 absolute estimates, D371 descent and the displayed real measures. Does not identify an OSFT relative cycle."
+
+[[result]]
+id = "R1127"
+exploration = "explorations/five-track-audit/g49-subleading/d381/REAL-IKKT.md"
+status = "proved"
+checked = "read"
+claim = "The real surface identity and the positive-level marked Euler integral imply U_k/[(8π^(9/2))^(k²−1) Vol(SU(k)/ℤ_k)]=σ₋₂(k) for traceless Hermitian variables without a mass or residue prescription."
+why = "Match the same shifted insertion to kζ+D in the normal tube. Two independent real Gram calculations give Pf=256 det(G)^4 and ratio 5/4 at charge two."
+weak = "The value is known. The proof depends on the noncompact G49 and D371 estimates, particularly weighted transgression. The calculation cannot serve as an independent check of its own inputs."
+
+[[result]]
+id = "R1128"
+exploration = "explorations/five-track-audit/g49-subleading/d381/CHANNEL.md"
+status = "conditional"
+checked = "again"
+claim = "The surviving mixed quadratic term matches the physical separated cylinder and the labelled soft bulk pole per pure R⁴ and active F₁·F₂, equal to 256π⁸ k g_B α′⁴. The retained closed cut loses the pole before removal."
+why = "Independent angle, supergravity probe and scalar soft-factor calculations. The explicit on-shell kinematics and oscillator expansion through level 256 check the factors and chirality."
+weak = "Uses physical on-shell factorisation and soft theorems. The pole does not fix a local four-photon polynomial or the integrated weight of the end."
+
+[[result]]
+id = "R1129"
+exploration = "explorations/five-track-audit/g49-subleading/d381/MIXED.md"
+status = "conditional"
+checked = "again"
+claim = "At each charge the dimensionless leading D⁴F⁴ and D⁶F⁴ coefficients are b₁/π and b₂/(4π) in the matched source model, with b₁,b₂ from one bulk scalar and two photons."
+why = "Two distinct translation terms, the joined disk and a weighted traceless Ward identity give a three-point slope of 2H. The extra scalar leg contributes 4H/3−H/3."
+weak = "The four-photon comparison needs the same signed measure and converted on-shell source, including the one-body scalar response, and control of boundary terms."
+
+[[result]]
+id = "R1130"
+exploration = "explorations/five-track-audit/g49-subleading/d381/TRACE.md"
+status = "conditional"
+checked = "read"
+claim = "In a common leading prescription the four-photon slope is eight times the GG++ slope and minus eight times the normal dot-product derivative of the two-graviton ratio. The GG++ normal derivative instead has factor −2/3."
+why = "A trace quadratic preimage gives the mean transverse square. Independent spin-two extraction checks all 25 tangent matrix elements and the absolute R² magnitude."
+weak = "The graviton magnitude tests |N₂/N₁|=3/8 under leading exhaustion. A phase and a separate hard remainder are not determined."
+
+[[result]]
+id = "R1131"
+exploration = "explorations/five-track-audit/g49-subleading/d381/LOCAL.md"
+status = "conditional"
+checked = "read"
+claim = "For the specified smooth disk reduction the projected marked collision integral converges uniformly on a fixed small physical ball with O(L⁻²) tails at rescaled radius L. Extra translated pure jets suffice for the transverse square."
+why = "Weaker costs on relative trace fermions, a Spin(9) exterior-power calculation, telescoping colour paths and a real body bound. ODD-TAIL checks a triangular odd shear."
+weak = "Requires uniform regularity of the reduced chart and source coefficients. It proves no theorem on the full string truncation or multiplicity."
+
+[[result]]
+id = "R1132"
+exploration = "explorations/five-track-audit/g49-subleading/d381/EXTERIOR.md"
+status = "conditional"
+checked = "author"
+claim = "A separated four-twist disk has a vanishing full cross quartic, but its D3 cut tends to zero pointwise with a linearly growing second position moment. Under translated hard-chart assumptions p near and q far centres cost ε^(4(p+q−1)+2q) before the mark."
+why = "The elliptic derivative gives the exact rectangle kernel. Gaussian moments and the near and far odd-centre powers are checked symbolically."
+weak = "The hard bound holds at fixed cutoff with decaying connected vertices. The displayed channel cancellation cannot be extended to arbitrary sewn graphs without proof."
+
+[[result]]
+id = "R1133"
+exploration = "explorations/five-track-audit/g49-subleading/d381/RAMOND.md"
+status = "conditional"
+checked = "read"
+claim = "The printed free Ramond square following SWY v1 (2.4) leaves h^(4k²) in the gauge-stack Gaussian. A specified projected chiral lift can keep the leading integral and shift the two slopes in ratio 6 to 1. Equal lifts on all centres remove that shift in the connected translation test."
+why = "Free Pfaffian and Chan–Paton check, cluster limit, labelled translation derivatives, direct odd algebra and logarithmic subtraction in PHASES and CONN."
+weak = "The projected lift is not a physical spectator deformation. The tests do not establish an extra physical term."
+
+[[result]]
+id = "R1134"
+exploration = "explorations/five-track-audit/g49-subleading/d381/IKKT-TWO.md"
+status = "proved"
+checked = "author"
+claim = "In the simultaneous ten-matrix rotation tested in D381 the Euclidean mixed fibre at k=2 transports absolutely through t=π/12. Beyond this angle through π/8 absolute convergence fails for each k≥2 even after the mixed and odd integrations."
+why = "A rank-two singular-value bound, a mixed saddle with nonzero projected Gaussian moments and an independent finite-rank test of the full adjoint fermion pencil."
+weak = "Restricted rotation and fibre class. Does not exclude joint deformations, oscillatory prescriptions or a string-level contour."
+
+[[result]]
+id = "R1135"
+exploration = "explorations/five-track-audit/g49-subleading/d381/SUM.md"
+status = "conditional"
+checked = "author"
+claim = "One polynomially weighted transverse size moment tests the calibrated transfer at the original Gaussian width. The finite Ward and source errors enter A₁₀−√k J with explicit coefficients."
+why = "Six Gaussian Euler insertions, two trace transfers and a compensated shell. A logarithmically growing real domain allows a simultaneous smooth-chart limit."
+weak = "The remaining signed transfers and common end class are tests for the physical calculation. Their joint vanishing is not established."
