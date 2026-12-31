@@ -5277,7 +5277,7 @@ verdict = "partial"
 [[direction]]
 id = "D360"
 title = "Does the actual leading M5 eight-point tree cancel the p8 double-forward contact?"
-status = "idea"
+status = "active"
 question = "In the two-forward compactified six-dimensional tensor construction, does the complete HSW eight-point tree, including its actual nonlinear contact, yield an analytic p8 four-open amplitude after all singular channels, tadpoles and collapsed denominators are matched?"
 why = "D359 removes the leading mixed one-loop source constant yet a linear-SUSY octic contact can carry nonzero p8 double-forward trace. Computing the actual octic response is needed to test the one-loop modular prediction beyond its leading EFT calculation."
 first = "Compute the full eight-point superamplitude using HSW (101),(143),(145), complete factorisation and nonlinearly realised supersymmetry or a forward tree calculation. Compare the explicit octic D-term diagnostic, regulate both forward pairs and check actual lattice finite contacts and boundary limits."
