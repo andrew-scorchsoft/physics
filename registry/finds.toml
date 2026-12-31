@@ -5035,3 +5035,7 @@ notes = "explorations/five-track-audit/g49-physical-action/README.md"
 [[skip]]
 result = "R753"
 why = "The squared trace and its volume dependence are known physics. This records when the divisor sum stops applying."
+
+[[skip]]
+result = "R754"
+why = "Technical strengthening and limitation of the R749 calculation; general thimble and regulator arguments are standard, and separate novelty of this application has not been established."

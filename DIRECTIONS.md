@@ -270,7 +270,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D304 · How strong is the exclusion for identical spherical grains?](#d304) | Idea | For equal uniform balls at a prescribed positive displacement divided by radius, what is the maximal correlation at fixed enlarged clearance? |
 | Not yet | [D305 · Does the time contour give every instanton number the same phase?](#d305) | Done | In the string field theory treatment of k D-instantons on a D3-brane, does rotating the k² time-like modes and ghost zero modes give the same overall phase for every k? |
 | Not yet | [D306 · Does the string disk force the exact quartic couplings of k D-instantons on a D3-brane?](#d306) | Done | For k D-instantons on one D3-brane, do the string disks themselves fix every leading coupling of the zero modes, including the coefficient of a double-trace term |Tr W|², without assuming the supersymmetric matrix model? |
-| Not yet | [D307 · Does string field theory integrate two D-instantons over the ordinary real cycle, once?](#d307) | Idea | For two D-instantons on a D3-brane, does the string field theory contour become the Hermitian matrix integral with weight one, or does it pick up another cycle when the instantons come close together? |
+| Not yet | [D307 · Does string field theory integrate two D-instantons over the ordinary real cycle, once?](#d307) | Done | For two D-instantons on a D3-brane, does the string field theory contour become the Hermitian matrix integral with weight one, or does it pick up another cycle when the instantons come close together? |
+| Not yet | [D308 · Does the D3-coupled OSFT cycle push forward to the real zero-mode thimble?](#d308) | Idea | Can one derive a controlled real gauge-fixed normal form and a uniform scaling-limit tail bound for the actual D(-1)/D3 string-field integral, excluding additional leading cycles? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
@@ -4052,17 +4053,33 @@ For k D-instantons on one D3-brane, do the string disks themselves fix every lea
 <a id="d307"></a>
 ### D307 · Does string field theory integrate two D-instantons over the ordinary real cycle, once?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 For two D-instantons on a D3-brane, does the string field theory contour become the Hermitian matrix integral with weight one, or does it pick up another cycle when the instantons come close together?
 
 - **Why it matters:** It is the last input between the proved divisor sum and the leading string amplitude. Two distant instantons cannot detect a cycle that never reaches large real separation, and an extra one would change 3/2.
 - **First step:** Take k = 2 with the small kinetic term h kept. Rotate the relative time-like and ghost modes to the real cycle, send h to zero, and look for a singularity on the way, from large separation down to none.
-- **What would kill it:** No singularity is crossed at any separation. Then the real cycle appears once and the assumption holds at k = 2.
+- **What would kill it:** A proposed finite-pole-free rotation fails if its ends enter a growth sector. A proof of full cycle equivalence must also control infinity.
+- **How it ended:** On the given real Euclidean cycle the positive regulator gives a single real thimble for all k, and the dyadic bounds control removal even with bounded O(h) odd masses. A straight fixed-action rotation of relative time fails at k=2 by quartic growth at infinity. The physical OSFT global class is still unproved; see D308.
 - **Grows from:** [R749](RESULTS.md#r749), [R752](RESULTS.md#r752)
 - **What we saw:** Multiplying every centred boson by i leaves the bosonic action unchanged and gives a second cycle that factorisation at large separation cannot see.
-- **Closest published work:** Sen 2104.15110 on multi-instantons in type IIB, which argues for the single-instanton multiplier by reality, and Scheinpflug, Wang and Yin 2602.21281 §4. Searched: 31 December 2026: contour passages of Sen 2104.11109, 2104.15110, 2101.08566, 2002.04043 and 2012.00041, the last three by keyword only. A full search is needed before starting.
-- **Working notes:** [explorations/five-track-audit/g49-physical-action/README.md](explorations/five-track-audit/g49-physical-action/README.md)
+- **Closest published work:** Sen 2104.15110 on multi-instantons in type IIB, which argues for the single-instanton multiplier by reality, and Scheinpflug, Wang and Yin 2602.21281 §4. Searched: 31 December 2026: contour passages of Sen 2104.11109, 2104.15110, 2101.08566, 2002.04043 and 2012.00041, the last three by keyword only. Native follow-up read those primary contour arguments and the tachyon and marginal-deformation literature; see D307 audit for scope.
+- **Working notes:** [explorations/five-track-audit/g49-physical-action/d307/README.md](explorations/five-track-audit/g49-physical-action/d307/README.md)
+
+<a id="d308"></a>
+### D308 · Does the D3-coupled OSFT cycle push forward to the real zero-mode thimble?
+
+**Not scored yet · Idea**
+
+Can one derive a controlled real gauge-fixed normal form and a uniform scaling-limit tail bound for the actual D(-1)/D3 string-field integral, excluding additional leading cycles?
+
+- **Why it matters:** The finite-dimensional prescribed integral is well defined; the remaining global physical claim requires information about eliminated string fields and the actual contour at infinity.
+- **First step:** Identify an explicit regulated BV integration prescription or finite-level real tachyon chart, including couplings to massless D3 modes and its uniform asymptotic bounds.
+- **What would kill it:** A global cycle derivation or a demonstrated additional leading period would settle the issue. Merely checking finite poles or k=2 is not enough.
+- **Grows from:** [R754](RESULTS.md#r754)
+- **What we saw:** D307 disproved the naive fixed-action Wick rotation and proved real-cycle regulator robustness, isolating the missing global input.
+- **Closest published work:** Sen 2104.11109 and 2012.00041; Asakawa, Matsuura and Ohta hep-th/0604104; Vošmera 1910.00538. Searched: 31 December 2026, D307 physical-route source review; broader OSFT search needed if restarted.
+- **Working notes:** [explorations/five-track-audit/g49-physical-action/d307/PHYSICAL-ROUTE.md](explorations/five-track-audit/g49-physical-action/d307/PHYSICAL-ROUTE.md)
 
 <a id="d31"></a>
 ### D31 · Does noise break up a bound state on a typical random spacetime?

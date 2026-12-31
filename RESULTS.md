@@ -772,6 +772,7 @@ None of this says whether a result matters, or whether specialists already know 
 | [R751](#r751) | At zero Fayet–Iliopoulos parameter, the two-instanton integral with SWY’s (4.11) phases as printed is about 0.28 or 0.03 times the supersymmetric integral in size, depending on how spinor indices are raised. It has an imaginary part in both cases. | 🔢 Numerical |  | [notes](explorations/five-track-audit/g49-all-k/REVIEW.md) |
 | [R752](#r752) | For k D-instantons on one D3-brane of infinite volume, the string disks give the supersymmetric zero-mode action at leading order. The quartic is Tr WᶜWᶜ/(16C) with no squared trace, for every k. The relative sign in the moment map and all six fermion couplings, up to field redefinition, are those needed for the divisor sum. | 🔗 Conditional | 👥 Found twice | [notes](explorations/five-track-audit/g49-physical-action/README.md) |
 | [R753](#r753) | If the D3-brane has finite volume V₄, the disk also gives a squared trace of the moment map, with relative size v = (2π)⁴α′²/V₄. The k-instanton coefficient relative to k = 1 is then multiplied by ((1+v)/(1+kv))^(7/2), so the divisor sum holds only at infinite volume. | 🔗 Conditional |  | [notes](explorations/five-track-audit/g49-physical-action/README.md) |
+| [R754](#r754) | For corrected H1 at fixed k on the real Euclidean prequotient matrix cycle, a positive definite quadratic regulator makes the real plane the single stable thimble of the origin. Under R749's dyadic bounds, its removal with bounded order-h fermion mass recovers the original integral. A straight fixed-action relative-time Wick rotation is obstructed by exponential growth at infinity already at k = 2. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-physical-action/d307/README.md) |
 
 ## Details
 
@@ -8421,3 +8422,14 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** This is the D3-brane’s own D-term, which is known to drop out at infinite volume. The volume dependence comes from the winding sum in the four-boson disk. The factor follows from the Ward identity for the trace of the moment map, and a k = 2 simulation agrees with its v dependence.
 - **Weak point:** It leaves out the D3-brane’s own zero modes and momentum states, which also matter on a compact brane. The boundary term in the Ward identity was only power counted.
 - **Source:** [notes](explorations/five-track-audit/g49-physical-action/README.md)
+
+<a id="r754"></a>
+### R754 · 🔗 Conditional
+
+**For corrected H1 at fixed k on the real Euclidean prequotient matrix cycle, a positive definite quadratic regulator makes the real plane the single stable thimble of the origin. Under R749's dyadic bounds, its removal with bounded order-h fermion mass recovers the original integral. A straight fixed-action relative-time Wick rotation is obstructed by exponential growth at infinity already at k = 2.**
+
+- **Why:** Euler homogeneity and the stable manifold theorem identify the real thimble. Pfaffian deletion counts leave strictly positive regulator powers at all cluster nodes. An embedded noncommuting SU(2) pair exhibits the growth cone. Fresh independent reviewers challenged both proofs.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** The regulator must damp all tree scales and have no uncancelled inverse-h normalization. Physical spectator separation h is not established to do this. This does not fix the full D3-coupled OSFT integration class or exclude additional independent leading cycles. No specialist review.
+- **Used in:** [D308](DIRECTIONS.md#d308)
+- **Source:** [notes](explorations/five-track-audit/g49-physical-action/d307/README.md)

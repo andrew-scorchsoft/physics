@@ -4728,3 +4728,4 @@ Every result that still stands is either above or here.
 | [R711](RESULTS.md#r711) | A synthetic illustration and control on R707–708, with no independent experimental data. |
 | [R712](RESULTS.md#r712) | One controlled negative test of the growing-lead proposal. The general refocusing question and a full specialist priority check remain open. |
 | [R753](RESULTS.md#r753) | The squared trace and its volume dependence are known physics. This records when the divisor sum stops applying. |
+| [R754](RESULTS.md#r754) | Technical strengthening and limitation of the R749 calculation; general thimble and regulator arguments are standard, and separate novelty of this application has not been established. |

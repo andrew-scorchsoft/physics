@@ -4,6 +4,8 @@
 
 The [proof of the divisor sum for every k](../g49-all-k/PROOF.md) assumes a particular action and measure, called H1. This page asks whether the string really gives them. It leaves the mathematical proof alone.
 
+**Final native follow-up:** [D307 contour and independent measure audit](d307/README.md) proves robustness of the specified reduced real cycle under a broad auxiliary regulator for all k, and finds an obstruction to the naive fixed-action Wick rotation at infinity. It does not prove the full physical cycle. The independent measure auditor reproduced the corrected constants.
+
 ## Answer
 
 **For an infinite D3-brane, at leading order, yes for the action.** Two groups of agents who couldn't see each other's work got the same action, and it is the one in H1. The measure has the right power of k and the same phase for every k. **One assumption is left:** that the string integral runs over the ordinary real cycle, once, and nothing else.
@@ -104,7 +106,7 @@ We found no earlier example of the four-boson disk for general k with the orderi
 
 ## What it leaves open
 
-**The smallest remaining test.** Take k = 2 in string field theory, with the small kinetic term h still switched on. Rotate the relative time-like modes and the ghost modes to the real cycle, then let h go to zero, from large separation down to none. Does the path cross a singularity? If not, the real cycle appears once and condition (e) holds at k = 2. If it does, the extra cycle's weight changes 3/2. Logged as D307.
+**The smallest remaining test.** Take k = 2 in string field theory, with the small kinetic term h still switched on. Rotate the relative time-like modes and the ghost modes to the real cycle, then let h go to zero, from large separation down to none. The key is the actual relative integration class, including decay at infinity; no finite singularity crossing is insufficient. The [native D307 audit](d307/README.md) disproves a straight fixed-action time rotation by an explicit growth cone already at k=2, but proves robust removal on the specified real Euclidean cycle. A full physical transport must control infinity and extra cycles. Logged as D307.
 
 A k = 3 simulation wouldn't settle this. It would test the integral, which already has a proof.
 
