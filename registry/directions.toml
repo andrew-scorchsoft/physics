@@ -5036,7 +5036,7 @@ notes = "explorations/five-track-audit/g49-physical-action/d330/README.md"
 [[direction]]
 id = "D345"
 title = "Can one compute the fully saturated three-slope test in a common physical D3 source frame?"
-status = "idea"
+status = "active"
 question = "For the actual cyclic projected single-instanton prescription, what is the weighted relative h coefficient 5S₀−7S₁+3S₂ after integrating all eight lifted modes, and does the common joined-source finite part preserve it?"
 why = "One combination decides the unprotected charge-one half-order if the physical local source comparison holds. The lower-order Ward test still needs a uniform remainder."
 first = "At positive separation take source derivatives of the physical mixed cylinder including the neutral Berezinian, exceptional and ghost partners. Compare the saturated result with one common hard amplitude subtraction including inverse-propagator contacts and varying both window splits."
