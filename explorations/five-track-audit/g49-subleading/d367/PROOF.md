@@ -1,6 +1,6 @@
 # The argument, stated so that it can be broken
 
-**Status, 31 December 2026: conditional.** The live argument is §§1, 2 and **4c**, at first order in the string correction only. §4 is FALSE. The last step of §4b is FALSE. Both are kept below with what broke them. The physical inputs are listed in §6 and are not proved. No specialist has checked this. Notation: y=1/g, g=g_B. F is a constant flux on the D3-brane in the one triplet (indices α̇β̇) that couples to w̄σw. Its dimensionless size is f.
+**Status, 31 December 2026: conditional.** The live argument is §§1, 2 and **4c**, at first order in the string correction only. §4 is FALSE. The last step of §4b is FALSE. The first wording of §4c was also FALSE, and is corrected here. All are kept below with what broke them. The physical inputs are listed in §6 and are not proved. No specialist has checked this. Notation: y=1/g, g=g_B. F is a constant flux on the D3-brane in the one triplet (indices α̇β̇) that couples to w̄σw. Its dimensionless size is f.
 
 ## 1. Four photons at degree eight see only constant flux (I1)
 
@@ -55,7 +55,7 @@ A constant term in φ would need a term in log 𝓕 of order √g f⁰. (2) has 
 Read this for the support statement (4) at first order. Two claims in it are **FALSE**:
 
 * *"polynomial in F·F at each power of g, so C_n=0 for odd n."* Vertices with integer powers of g do not give an integrated C with integer powers of g. OpenAI Dot's [D368 cross-check](../d368/D367-CROSSCHECK.md) built an exact counterexample: an unpaired real modulus φ with weight e^(−φ⁴/g) and the vertex φ²F²/g gives ⟨φ²⟩∝√g and a half-order −2εm√g/κ in the quartic response. The [independent audit](../d368/AUDIT-FLUX-LOCALIZATION.md) confirms it, and so do we. §4c replaces this step.
-* *"to all orders in α′" and "every odd n".* The surface term scales as R^(2n−6). It vanishes for n=1 and n=2 and is allowed from n=3, at relative order g^(3/2). See [ATTACK](ATTACK.md) §2.
+* *"to all orders in α′" and "every odd n".* The surface term scales as R^(2n−6). That count, from [ATTACK](ATTACK.md) §2, covers powers of χ² only. With odd fields and a 1/g a constant surface term is possible already at n=1, as §4c explains. So (4) is exact at first order only for the part that depends on F.
 
 One misprint: μ has weight −1/2, not 1/2.
 
@@ -89,19 +89,28 @@ Constant flux only shifts D by F, and QF=0. The leading density is ρ₀.
 
 **The rotation.** Turning the X₉–X₁₀ plane is an ordinary transverse rotation. Constant flux on the D3 respects it. It gives Q charge 1, φ charge 2, φ̄ charge −2, η, ζ and μ_K charge −1, the other odd fields charge 1, and D, F, g charge 0. The measure is neutral. The six χ are real, so φ̄ is the conjugate of φ on the contour. A second symmetry survives the choice of Q: the diagonal of SU(2)_R and an SU(2) inside SO(4)⊂SO(6). Q and φ are singlets. ξ^c, ζ^c and F^c are vectors.
 
-**Claim.** Let V be a first-order insertion in ρ₀, after the change of variables of §4b. Suppose it is gauge invariant, neutral, a rotation scalar, Q-closed, and a sum of polynomials in the fields, D and F with *integer* powers of g, or such polynomials times log(χ²/scale) with integer powers of g. Suppose it has weight 2 (relative order √g) and grows no faster than χ² log χ² at large χ. Then ∫ρ₀V=0 for every F.
+**Claim.** Let V be a first-order insertion in ρ₀, after the change of variables of §4b. Suppose it is gauge invariant, neutral, a rotation scalar, Q-closed, and a sum of polynomials in the fields, D and F with *integer* powers of g, or such polynomials times log(χ²/scale) with integer powers of g. Suppose it has weight 2 (relative order √g) and no power of g below g⁻¹, with w normalised as in SWY (2.26). Then
+
+* the part of ∫ρ₀V that depends on F is zero;
+* if V has no negative power of g, ∫ρ₀V is zero altogether.
+
+So no such V changes the quartic response.
+
+**The first wording was FALSE.** It asked only that V grow no faster than χ² log χ², and claimed ∫ρ₀V=0. The [referee](REFEREE.md) found V_A=Q(φζ¹ζ²ζ³)/g, which met every condition and gives (√g/4√π)∫ρ₀ at F=0. It is the same for every F, so it does not move c_half.
 
 **Proof.** Let K send the second member of each pair back to the first, and kill first members, φ and F. On gauge invariants {Q,K}=N, the number of paired factors. Let V_t be V with every paired field multiplied by t. Since QV_t=0,
 
     V = V₀ + Q∫₀¹ (dt/t) K V_t.
 
-V₀ depends on φ, F and g only. A neutral monomial with no paired factor has no φ, because φ̄ is paired. So V₀ is a scalar polynomial in F with integer powers of g. A monomial F^a g^m has weight 2a+4m=2 only for odd a, and an odd number of copies of one vector makes no scalar. So V₀=0. For the logarithm the same count says that every monomial multiplying it has a paired factor, so the t integral converges at t=0. What is left is ∫ρ₀QΨ. It is a surface term on R⁶ falling as R^(−4), up to a logarithm. It vanishes. ∎
+V₀ depends on φ, F and g only. A neutral monomial with no paired factor has no φ, because φ̄ is paired. So V₀ is a scalar polynomial in F with integer powers of g. A monomial F^a g^m has weight 2a+4m=2 only for odd a, and an odd number of copies of one vector makes no scalar. So V₀=0. For the logarithm the same count says that every monomial multiplying it has a paired factor, so the t integral converges at t=0. What is left is the surface term ∫ρ₀QΨ. Do the integral at fixed w≠0, where χ, D and K are Gaussian. The only boundary is |w|=ε→0, which is the same corner as χ→∞. A term of Ψ with g^k and n′ factors of D or F gives a flux of order ε^(4+2n′+4k), up to logarithms. For k≥0 it vanishes. For k=−1 only n′=0 survives. That term contains no F, and D is integrated over its own Gaussian, so the constant it leaves is independent of F. ∎
+
+*How this was checked.* The referee derived the power, and tested five other closed insertions, four with charged fields, smeared through D=F. [D369](../d369/INTEGRATED-WARD.md) had already derived the same exponent, η=4+2e+2f+4k, at the χ→∞ end without seeing this. D369's [cohomology note](../d369/COHOMOLOGY.md) also reaches the pairing, the charges and V₀=0 from SWY's Appendix C independently. The corrected wording has had no fresh referee of its own.
 
 **Why the D368 toy does not carry over.** Its vertex φ²F² needs φ to be real, neutral and closed. Here φφ̄F² is neutral but not closed, since Qφ̄=η. The closed vertex that contains φφ̄F is
 
     Q(φφ̄ F·ζ)/g = [φφ̄ F·(D−F) + φη F·ζ]/g,
 
-which vanishes at D=F. [check_pairs.py](check_pairs.py) integrates it over the actual multiplet at D≠F. The two parts are −36.7308 and +36.7308 and cancel to one part in 10⁸, while a bare χ² insertion does not vanish.
+whose bosonic part vanishes at D=F. [check_pairs.py](check_pairs.py) integrates it over the actual multiplet at D≠F. The two parts are −36.7308 and +36.7308 and cancel to one part in 10⁸, while a bare χ² insertion does not vanish.
 
 **What this proves and what it does not.** It is a statement about finite integrals. It turns "is c_half zero?" into three questions about the string (§6). It does not derive the insertion V from string field theory.
 
@@ -112,9 +121,11 @@ T-duality turns 𝓕 into the charge-one signed trace of the D4 with constant fl
 ## 6. Inputs that carry the weight
 
 * **I1.** Four-point on-shell supersymmetry with reducible graphs subtracted, and commuting small momentum with small g. [SOURCE](SOURCE.md) and D368's [separate audit](../d368/AUDIT-FLUX-I1.md) both uphold the tensor algebra. The transfer to the full canonical contact, with one common subtraction, is still an assumption. (Q̄ annihilates the density only up to total translations, which δ⁸(q)δ⁴(P) removes.)
-* **I2, the charge.** The reduced one-instanton integral at order √g has one exact charge that preserves the measure and closes off shell on a gauge rotation. SWY's complex has it at leading order. The full string measure is checked only for the geometric annulus ([BOUNDARY](BOUNDARY.md)). [ATTACK](ATTACK.md) sketches a master-equation version. It is not refereed.
-* **I3, no flux at infinity.** Holds for the exponentiated annulus. The growth bound in §4c is assumed for V.
-* **I4, regular vertices.** Every vertex of the reduced action in the region F~√g has integer powers of g and polynomial F, *including* the vertices made by integrating out massless D3 and bulk modes. This is as strong an input as I2. Supersymmetry cannot supply it: the term ε√g(F·F)²/g² contains no integration variable, is invariant under any charge and changes c_half by 2ε/κ². D368's [power counting](../d368/POWER-COUNT.md) shows how integer powers at fixed separation could fail to be uniform.
+* **I2, the charge.** The reduced one-instanton integral at order √g has one exact charge that preserves the measure and closes off shell on a gauge rotation. SWY's complex has it at leading order. The full string measure is checked only for the geometric annulus ([BOUNDARY](BOUNDARY.md)). [ATTACK](ATTACK.md) sketches a master-equation version. D369's [BV note](../d369/BV-CHARGE.md) shows that sketch is not a proof: integrating out heavy modes can produce quadratic antifield terms even from a strict charge. [ONSHELL](../d367-onshell/ONSHELL.md) §2 does the finite calculation with those terms included and finds no class at this order. That covers the reduced light theory, given its master equation. It does not derive the master equation from the string.
+* **I3, powers of g.** No vertex has a power below g⁻¹. A disk has 1/g and each w̄w pair adds a power of g, so this is ordinary counting, but it is an input. With g⁻² allowed the argument fails: (F·F)²V_A/g² meets every other condition and moves the quartic response. A V_A-type term needs a disk with only a D(−1) boundary that depends on constant χ. Constant χ and λ should decouple there. We have not derived that for the changed variables, and c_half does not need it.
+* **I3b, symmetry of V.** The transverse rotation and the diagonal SU(2) must survive the regulator, the corrected charge and the change of variables.
+* **I3c, one transported source.** F must sit in the charge, the action and the measure together. [D369](../d369/COMPLEX.md) §4 shows the cost of forgetting this: a Q-exact change of the bulk action with an untransported source shifts row n by −n⟨r⟩. Transporting the source cancels it for every n.
+* **I4, regular vertices.** Every vertex of the reduced action in the region F~√g has integer powers of g and is polynomial in F **and D**, with no inverse powers of χ² and no logarithm except log χ², *including* the vertices made by integrating out massless D3 and bulk modes. This is as strong an input as I2. Supersymmetry cannot supply it: the term ε√g(F·F)²/g² contains no integration variable, is invariant under any charge and changes c_half by 2ε/κ². D368's [power counting](../d368/POWER-COUNT.md) shows how integer powers at fixed separation could fail to be uniform.
 * **I5, everything outside the light sector.** The old wording, "integer relative powers only", is FALSE: mixed annuli and exchange between the D-instanton and the D3 carry √g. They belong inside V and must satisfy I2 and I4.
 
 What would refute the physical claim: a term in F alone at order √g from the massless D3 or bulk modes, a one-loop anomaly in the charge at the same order, or a nonzero flux at infinity.
