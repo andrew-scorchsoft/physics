@@ -5116,7 +5116,7 @@ verdict = "PARTIAL. No physical value for the relative half-order, no physical c
 [[direction]]
 id = "D350"
 title = "What is the calibrated dotted annulus divergence with one displacement and one lifted fermion?"
-status = "idea"
+status = "active"
 question = "Does the χλ row of the zero-flux quantum Ward identity, with two mixed sew ends, agree with the sixteen-probe neutral slope in the very same physical hard prescription?"
 why = "The two linear-flux singular rows can both be manufactured by neutral field changes. A fixed-cut change with no external-antifield component is blind to an absolute common defect."
 first = "Project MSV (5.5) on the dotted parameter, χ and λ, including the retained and complementary pairings, closed partition, auxiliary and ghost compensation, rigid period and external BV divergence. Use phase-stripped translations and the two-sign odd response matrix to calibrate the frame. Then measure the two one-photon rows in the same section."
