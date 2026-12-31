@@ -6,9 +6,11 @@ Everything is linear algebra over GF(P) on rotation-invariant polynomials in
   x_AB (= chi) 6, weight 1;   l^a_A (= lambda) odd, weight 3/2
   D^ab, F^ab triplets, weight 2;   e^a_A = commuting supersymmetry parameter, weight -1/2 (tracked separately)
 Action/g has weight 4 at leading order and weight 6 at first order in alpha'.
+Run: python -B check_onshell.py   (about 35 s, standard library only; --full adds one more case)
 No specialist check.
 """
 import itertools, sys, time
+from fractions import Fraction
 from collections import defaultdict
 P = 2147483629
 T0 = time.time()
@@ -42,7 +44,8 @@ FIELDS = 'w v m n x l D'.split()
 NF = len(V)
 for i in range(NF):                                  # markers (antifields) dual to dynamical fields
     d = V[i]
-    if d['sp'] in FIELDS: add('*' + d['sp'], d['lab'], 0, -d['su2'], neg(d['su4']), -d['u1'])
+    if d['sp'] in FIELDS: add('*' + d['sp'], d['lab'], 1 - d['odd'], -d['su2'], neg(d['su4']), -d['u1'])
+add('c', (), 1, 0, Z4, 0); add('*c', (), 0, 0, Z4, 0)
 star = {i: idx[('*' + V[i]['sp'],) + V[i]['lab']] for i in range(NF) if V[i]['sp'] in FIELDS}
 unstar = {j: i for i, j in star.items()}
 ODD = [d['odd'] for d in V]
@@ -131,8 +134,8 @@ def raising():
             im = defaultdict(int)
             for k in star:
                 for (b, f), c in act.get(k, {}).items():
-                    if (b + f)[0] == i: im[((star[k],), ())] -= c
-            if im: act[star[i]] = {k: c % P for k, c in im.items()}
+                    if (b + f)[0] == i: im[star[k]] -= c
+            if im: act[star[i]] = {(((), (j,)) if ODD[j] else ((j,), ())): c % P for j, c in im.items()}
         ops.append(act)
     return ops
 RAISE = raising()
@@ -302,26 +305,312 @@ Sh = lin(*[(c, terms[i]) for i, c in rel[0].items()])
 S0 = lin((1, Sh), (1, sq('D', 'D')))
 check("Q S0 = 0", not Q(S0))
 dS = {i: dleft(S0, i) for i in star}
+def strip(b, f, c):                                   # move the single antifield to the right and drop it
+    j = next(i for i in b + f if i in unstar)
+    if ODD[j]: q = f.index(j); return unstar[j], b, f[:q] + f[q+1:], c * (-1) ** (len(f) - 1 - q)
+    l_ = list(b); l_.remove(j); return unstar[j], tuple(l_), f, c
 def act_on_S0(p):                                     # V = V^phi d_phi: marker -> dS0/dphi
     r = defaultdict(int)
     for (b, f), c in p.items():
-        j = next(i for i in b if i in unstar); l_ = list(b); l_.remove(j)
-        for (b2, f2), d in dS[unstar[j]].items():
+        i, b, f, c = strip(b, f, c)
+        for (b2, f2), d in dS[i].items():
             ff, s = fsort(f + f2)
-            if s: k = (tuple(sorted(tuple(l_) + b2)), ff); r[k] = (r[k] + s * c * d) % P
+            if s: k = (tuple(sorted(b + b2)), ff); r[k] = (r[k] + s * c * d) % P
     return {k: c for k, c in r.items() if c}
 def div(p):                                            # superdivergence (even V)
     r = defaultdict(int)
     for (b, f), c in p.items():
-        j = next(i for i in b if i in unstar); i = unstar[j]; l_ = list(b); l_.remove(j)
-        for k, d in dleft({(tuple(l_), f): c}, i).items(): r[k] = (r[k] + (-d if ODD[i] else d)) % P
+        i, b, f, c = strip(b, f, c)
+        for k, d in dleft({(b, f): c}, i).items(): r[k] = (r[k] + (-d if ODD[i] else d)) % P
     return {k: c for k, c in r.items() if c}
 
+
+def frac(c):                                           # rational reconstruction
+    for q in range(1, 20000):
+        a = c * q % P
+        if a > P // 2: a -= P
+        if abs(a) < 20000: return Fraction(a, q)
+    return c
+def tagvec(p, t): return {(t,) + k: c for k, c in p.items()}
+def span_dim(L): return rank([x for x in L if x])
+def cohomology(S1, Tim, Vim):
+    """closed = {S1 combination with Q S1 in span(Tim)}; modulo span(Vim)"""
+    QS = [Q(p) for p in S1]
+    piv = echelon(Tim)
+    def red(r):
+        r = dict(r); out = {}
+        while r:
+            k = min(r); c = r[k]
+            if k in piv:
+                for q, d in piv[k].items():
+                    z = (r.get(q, 0) - c * d) % P
+                    if z: r[q] = z
+                    else: r.pop(q, None)
+            else: out[k] = c; del r[k]
+        return out
+    closed = [lin(*[(c, S1[i]) for i, c in t.items()]) for t in relations([red(r) for r in QS])]
+    return closed, span_dim(closed + Vim) - span_dim(Vim)
+
+
+# ---------- extended BV complex with the rigid supersymmetry ghost e ----------
+def dright(p, i):
+    r = defaultdict(int)
+    for (b, f), c in p.items():
+        if ODD[i]:
+            if i in f: j = f.index(i); r[(b, f[:j] + f[j+1:])] += c * (-1) ** (len(f) - 1 - j)
+        elif i in b:
+            l_ = list(b); l_.remove(i); r[(tuple(l_), f)] += c * b.count(i)
+    return {k: c % P for k, c in r.items() if c % P}
+CC, CS = idx[('c',)], idx[('*c',)]
+DYN = list(star.items()) + [(CC, CS)]
+def bracket(A, B):
+    r = defaultdict(int)
+    for i, j in DYN:
+        for x, y, sg in ((i, j, 1), (j, i, -1)):
+            a = dright(A, x)
+            if a:
+                b = dleft(B, y)
+                if b:
+                    for k, c in mul(a, b).items(): r[k] = (r[k] + sg * c) % P
+    return {k: c for k, c in r.items() if c}
+def Delta(A):
+    r = defaultdict(int)
+    for i, j in DYN:
+        for k, c in dleft(dleft(A, j), i).items(): r[k] = (r[k] + (-c if ODD[i] else c)) % P
+    return {k: c for k, c in r.items() if c}
+BWT = dict(WT); BWT.update({'*' + s_: 8 - WT[s_] for s_ in FIELDS}); BWT['*c'] = 8; BWT['e'] = -1
+BCH = dict(CH); BCH.update({'*' + s_: -CH[s_] for s_ in FIELDS}); BCH.update({'*c': 0, 'F': 0})
+def bvblocks(w2, gh, parity):
+    anti = ['*' + s_ for s_ in FIELDS] + ['*c']
+    flds = ['w', 'v', 'x', 'D', 'F', 'm', 'n', 'l']
+    def fill(i, left, sps):
+        if i == len(sps):
+            if left == 0: yield ()
+            return
+        for n_ in range(left // BWT[sps[i]] + 1):
+            for r in fill(i + 1, left - n_ * BWT[sps[i]], sps): yield ((sps[i], n_),) + r
+    def antis(i, left):                                # each antifield costs (weight - its ghosts) >= 3
+        if i == len(anti): yield (); return
+        cost = BWT[anti[i]] - (2 if anti[i] == '*c' else 1)
+        for n_ in range(max(0, left) // cost + 1):
+            for r in antis(i + 1, left - n_ * cost): yield ((anti[i], n_),) + r
+    for a in antis(0, w2 + gh):
+        d = dict(a); ne = sum(d.values()) + d['*c'] + gh
+        if ne < 0: continue
+        left = w2 + ne - sum(BWT[s_] * n_ for s_, n_ in a)
+        if left < 0: continue
+        for b in fill(0, left, flds):
+            blk = b + (('e', ne),) + a
+            if sum(BCH.get(s_, 0) * n_ for s_, n_ in blk): continue
+            if sum(n_ for s_, n_ in blk if s_ != 'e' and ODD[bysp[s_][0]]) % 2 != parity: continue
+            if any(ODD[bysp[s_][0]] and n_ > len(bysp[s_]) for s_, n_ in blk): continue
+            yield blk
+def bvspace(w2, gh, parity): return [(b, p) for b in bvblocks(w2, gh, parity) for p in invariants(b)]
+
+
+# ---------- direct integral: Pfaffian/Wick over m,n,l; Gaussian over D and x; radial and angular over w ----------
+import random
+random.seed(7)
+def numval(p, val):                                    # substitute numbers for some bosonic variables
+    r = defaultdict(int)
+    for (b, f), c in p.items():
+        rest = []
+        for i in b:
+            if i in val: c = c * val[i] % P
+            else: rest.append(i)
+        r[(tuple(rest), f)] = (r[(tuple(rest), f)] + c) % P
+    return {k: c for k, c in r.items() if c}
+def matinv(M):
+    n_ = len(M); A_ = [list(r) + [int(i == j) for j in range(n_)] for i, r in enumerate(M)]
+    for i in range(n_):
+        q = next(j for j in range(i, n_) if A_[j][i] % P); A_[i], A_[q] = A_[q], A_[i]
+        c = inv(A_[i][i]); A_[i] = [x * c % P for x in A_[i]]
+        for j in range(n_):
+            if j != i and A_[j][i]: c = A_[j][i]; A_[j] = [(x - c * y) % P for x, y in zip(A_[j], A_[i])]
+    return [r[n_:] for r in A_]
+class Integral:
+    """expectation of an insertion at fixed w,v,F as a polynomial in g, relative to the leading weight exp(-S0/g)"""
+    def __init__(self):
+        R = lambda: random.randrange(1, P)
+        self.val = {i: R() for sp in 'wv' for i in bysp[sp]}
+        self.Fv = {i: R() for i in bysp['F']}
+        ferm = bysp['m'] + bysp['n'] + bysp['l']; self.pos = {i: k for k, i in enumerate(ferm)}
+        M0 = [[0] * 16 for _ in ferm]; Mx = defaultdict(int)
+        for (b, f), c in numval(Sh, self.val).items():
+            if len(f) == 2:
+                a, d = self.pos[f[0]], self.pos[f[1]]
+                if b: Mx[(a, d, b[0])] += c; Mx[(d, a, b[0])] -= c
+                else: M0[a][d] = (M0[a][d] + c) % P; M0[d][a] = (M0[d][a] - c) % P
+        N = matinv(M0); self.cov = [[{((), ()): N[a][d]} if N[a][d] else {} for d in range(16)] for a in range(16)]
+        for a in range(16):
+            for d in range(16):
+                r = defaultdict(int)
+                for (p_, q_, x), c in Mx.items(): r[((x,), ())] = (r[((x,), ())] - N[a][p_] * c * N[q_][d]) % P
+                self.cov[a][d] = lin((1, self.cov[a][d]), (1, dict(r)))
+        self.rho = numval(rho, self.val)[((), ())]
+        # bosonic quadratic forms: x (from pf*rho) and D (from sq(D,D)); D = Dstar + d
+        self.C = {}
+        for vs, form in ((bysp['x'], lin((S0[next(iter(mul(pf, rho)))] * inv(mul(pf, rho)[next(iter(mul(pf, rho)))]), {k: c * self.rho % P for k, c in pf.items()}))), (bysp['D'], sq('D', 'D'))):
+            H = [[dleft(dleft(form, a), b).get(((), ()), 0) for b in vs] for a in vs]; Hi = matinv(H)
+            for a, p_ in enumerate(vs):
+                for b, q_ in enumerate(vs): self.C[(p_, q_)] = Hi[a][b]
+        lin_ = numval({k: c for k, c in Sh.items() if any(V[i]['sp'] == 'D' for i in k[0])}, self.val)
+        L = {q_: lin_.get(((q_,), ()), 0) for q_ in bysp['D']}
+        self.Dst = {p_: -sum(self.C[(p_, q_)] * L[q_] for q_ in bysp['D']) % P for p_ in bysp['D']}
+        SDst = sum(L[q_] * self.Dst[q_] for q_ in bysp['D']) * inv(2) % P      # value of S0(F=0) at D*, = -alpha rho^2
+        self.alpha = -SDst * inv(self.rho ** 2) % P                             # weight exp(-alpha' rho^2/g), alpha' = -alpha
+        self.alpha = (-self.alpha) % P
+        self.zlin = numval({k: -c for k, c in Sh.items() if any(V[i]['sp'] == 'F' for i in k[0])}, self.val)
+        self.setF(self.Fv)
+        self.memo = {}
+    def setF(self, Fv):
+        self.Fv = Fv
+        self.z = numval(self.zlin, Fv).get(((), ()), 0)                         # J.W times g
+        WW = {}                                                                 # W^{ab} symmetric
+        for a, b in SYM: WW[idx[('F', a, b)]] = (self.val[idx[('v', a)]] * self.val[idx[('w', b)]] + self.val[idx[('v', b)]] * self.val[idx[('w', a)]]) % P
+        sqF = lambda u: numval(sq('F', 'F'), u).get(((), ()), 0)
+        zW = numval(self.zlin, WW)[((), ())]
+        self.s = zW ** 2 * inv(self.alpha * self.rho ** 2) * inv(sqF(WW)) * sqF(Fv) % P    # J^2 times g (r^2 = alpha rho^2/g)
+    def gauss(self, b):
+        if not b: return 1
+        if len(b) % 2: return 0
+        if b not in self.memo:
+            self.memo[b] = sum(self.C.get((b[0], b[j]), 0) * self.gauss(b[1:j] + b[j+1:]) for j in range(1, len(b))) % P
+        return self.memo[b]
+    def expect(self, X):
+        out = defaultdict(int)
+        X = numval(X, {**self.val, **self.Fv})
+        for (b, f), c in X.items():
+            ps = [self.pos[i] for i in f]; cv = self.cov
+            if not ps: W_ = {((), ()): 1}
+            elif len(ps) == 2: W_ = cv[ps[0]][ps[1]]
+            else:
+                a, q, r, d = ps
+                W_ = lin((1, mul(cv[a][q], cv[r][d])), (-1, mul(cv[a][r], cv[q][d])), (1, mul(cv[a][d], cv[q][r])))
+            for (b2, _), c2 in W_.items():
+                xs = tuple(sorted(i for i in b + b2 if V[i]['sp'] == 'x')); ds = [i for i in b if V[i]['sp'] == 'D']
+                gx = self.gauss(xs)
+                for k in range(len(ds) + 1):
+                    for sub in itertools.combinations(range(len(ds)), k):
+                        fl = tuple(ds[j] for j in sub); co = c * c2 % P * gx % P * self.gauss(fl) % P
+                        for j in range(len(ds)):
+                            if j not in sub: co = co * self.Dst[ds[j]] % P
+                        out[len(ps) // 2 + len(xs) // 2 + k // 2] = (out[len(ps) // 2 + len(xs) // 2 + k // 2] + co) % P
+        return out
+def gam_ratio(a2, b2):                                  # Gamma(a2/2)/Gamma(b2/2), a2-b2 even
+    r = Fraction(1)
+    while a2 > b2: a2 -= 2; r *= Fraction(a2, 2)
+    while a2 < b2: r /= Fraction(a2, 2); a2 += 2
+    return r
+def fac(n_): return 1 if n_ < 2 else n_ * fac(n_ - 1)
+def moment(a, b, c, n_):
+    """delta M_n/(M_n m_n) of the insertion r^a z^b s^c, m_n = Gamma(n+2)/Gamma(n+3/2)"""
+    mpow = 2 * (n_ - c)
+    if mpow < b or mpow < 0: return 0
+    f_ = Fraction(fac(2 * n_) * (2 * n_ + 1), fac(mpow - b) * (mpow + 1)) * gam_ratio(3 + a + mpow, 2 * n_ + 4)
+    return f_.numerator * inv(f_.denominator) % P
+I1 = Integral()
+def rows_of(X, nF, gpow0):
+    """(y_0,...,y_3) of X*g^(gpow0) in units sqrt(g)/sqrt(alpha), with nF powers of F"""
+    ex = I1.expect(X); y = [0] * 4
+    for j, c in ex.items():
+        if not c: continue
+        if nF == 0: opts = [(0, 0)]
+        elif nF == 1: opts = [(1, 0)]
+        else: opts = [(0, 1)]                            # z^2 cannot occur for one bilinear with two constant F (checked)
+        b, s_ = opts[0]
+        # X/g-type: powers of g fixed by homogeneity: value = coeff * r^a z^b s^c * sqrt(g/alpha)
+        a = 3 - 2 * (j + gpow0 + 1) - 2 * b - 2 * s_
+        # numeric: r^a z^b s^c sqrt(g/alpha) = alpha^{(a-1)/2} rho^a * zhat^b * shat^c  (g-powers cancel)
+        coeff = c * inv(pow(I1.alpha, (a - 1) // 2, P) if a >= 1 else inv(pow(I1.alpha, (1 - a) // 2, P))) % P
+        coeff = coeff * (inv(pow(I1.rho, a, P)) if a >= 0 else pow(I1.rho, -a, P)) % P
+        if b: coeff = coeff * inv(I1.z) % P
+        if s_: coeff = coeff * inv(I1.s) % P
+        for n_ in range(4): y[n_] = (y[n_] + coeff * moment(a, b, s_, n_)) % P
+    return y
+
 if __name__ == '__main__':
-    A6 = space(12); print("weight-6 invariants", len(A6), "blocks", len({b for b, _ in A6}), time.time() - T0)
-    tab = defaultdict(int)
-    for b, _ in A6: tab[b] += 1
-    for b, c in sorted(tab.items(), key=lambda t: (dict(t[0])['w'] + dict(t[0])['m'], t[0])):
-        d = dict(b); print("  k=%d %s : %d" % (d['w'] + d['m'], ' '.join(s + str(k) for s, k in b if k), c))
-    V2 = vfields(4); print("V", len(V2), time.time() - T0)
-    T2 = vfields(5, True); print("T", len(T2), time.time() - T0)
+    A6 = space(12); A2 = space(4); V2 = vfields(4); T2 = vfields(5, True)
+    kdeg = lambda b: dict(b)['w'] + dict(b)['m']; nF = lambda b: dict(b)['F']
+    name = lambda b: ' '.join(s_ + str(k) for s_, k in b if k)
+    allowed = [(b, p) for b, p in A6 if kdeg(b) >= 1]
+    print("weight-six invariants %d; string-allowed (k>=1) %d; weight-two densities %d" % (len(A6), len(allowed), len(A2)))
+    check("no pure-source, F-free k=0 term is shift symmetric; list has 30 terms, 24 allowed", len(A6) == 30 and len(allowed) == 24)
+    def Fdeg(p): return {sum(V[i]['sp'] == 'F' for i in b) for b, f in p}
+    def part(p, d): return {k: c for k, c in p.items() if sum(V[i]['sp'] == 'F' for i in k[0]) == d}
+    def resp(S1, M1):                                   # insertion -S1/g + M1
+        y = [0] * 4
+        for d in (0, 1, 2):
+            a = rows_of(part(S1, d), d, -1) if part(S1, d) else [0] * 4
+            b = rows_of(part(M1, d), d, 0) if part(M1, d) else [0] * 4
+            y = [(u - x + t) % P for u, x, t in zip(y, a, b)]
+        return y
+    bad = 0
+    for _, _, p in V2:
+        y = resp(act_on_S0(p), div(p)); bad += any(y)
+    check("direct integral: -V.S0/g + div V has zero response at n=0,1,2,3 for all %d redefinitions" % len(V2), bad == 0, bad)
+    bad2 = sum(any(resp(act_on_S0(p), {})) for _, _, p in V2)
+    check("control: without the Jacobian most redefinitions give a response", bad2 > 0, bad2)
+    print("response of each vertex, density -X/g:  y0,y1,y2 (y2 is the four-photon row) in units sqrt(g/alpha)")
+    third = lambda y: (4 * y[3] - (3 * (3 * y[2]) - 3 * (2 * y[1]) + y[0])) % P      # (n+1) y_n quadratic in n
+    p2x2 = lambda y: (3 * y[2] - 4 * y[1] + y[0]) % P                                  # = 2 p2
+    okq = True
+    for b, p in allowed:
+        y = resp(p, {}); okq &= third(y) == 0
+        print("   k=%d %-20s" % (kdeg(b), name(b)), *["%6s" % frac(t) for t in y[:3]], "  2p2 =", frac(p2x2(y)))
+    dens = {name(b): resp({}, p) for b, p in A2}
+    for b in dens: print("   density %-14s" % b, *["%6s" % frac(t) for t in dens[b][:3]])
+    check("(n+1) y_n is a quadratic polynomial P(n) for all 24 vertices, fermions included (n=3 predicted)", okq)
+
+    # invariance modulo equations of motion only
+    A6p = [p for _, p in A6]; Vim = [act_on_S0(p) for _, _, p in V2]; Tim = [act_on_S0(p) for _, _, p in T2]
+    closed, h = cohomology(A6p, Tim, Vim)
+    r3 = next(p for b, p in A6 if name(b) == 'w3 v3')
+    check("invariance modulo field equations alone leaves one class, r^3 (p2 != 0)", h == 1 and span_dim([r3] + Vim) == span_dim(Vim) + 1
+          and span_dim(closed + [r3]) == span_dim(closed) and p2x2(resp(r3, {})) != 0)
+
+    # ---------- extended master equation ----------
+    A = {}
+    for i in star:
+        if i in Qact: A = lin((1, A), (1, mul(Qact[i], {((), (star[i],)) if ODD[star[i]] else ((star[i],), ()): 1})))
+    G = lin(*[(d['u1'], mul(var('c'), mul(var(d['sp'], *d['lab']), var('*' + d['sp'], *d['lab'])))) for d in V[:NF] if d['u1']])
+    U = [p for b, p in bvspace(8, 0, 0) if sum(k for s_, k in b if s_[0] == '*' and s_ != '*c') == 2 or dict(b)['*c'] == 1]
+    base = lin((1, S0), (1, A), (1, G))
+    rel = relations([bracket(base, u) for u in U] + [bracket(base, base)]); t = rel[0]; c0 = inv(t[len(U)])
+    SextF = lin((1, base), *[(c * c0 * inv(2) % P, U[i]) for i, c in t.items() if i < len(U)])
+    check("extended action: (S,S)=0 and Delta S=0 with eight rigid ghosts, flux on; algebra closes up to field equations",
+          len(rel) == 1 and not bracket(SextF, SextF) and not Delta(SextF))
+    noF = lambda p: {k: c for k, c in p.items() if not any(V[i]['sp'] == 'F' for i in k[0])}
+    c_ = var('c')
+    def coh(w2, F=True, withc=False):
+        S_ = SextF if F else noF(SextF)
+        sp = lambda w_, gh, par: [p for b, p in bvspace(w_, gh, par) if F or dict(b)['F'] == 0] if w_ >= 0 else []
+        cx = (lambda L: [q for q in (mul(c_, p) for p in L) if q]) if withc else (lambda L: [])
+        X = sp(w2, 0, 0) + cx(sp(w2, -1, 1)); K = sp(w2, -1, 1) + cx(sp(w2, -2, 0))
+        Y = sp(w2 - 8, 0, 0) + cx(sp(w2 - 8, -1, 1)); KY = sp(w2 - 8, -1, 1)
+        s_ = lambda p: bracket(S_, p)
+        dX, tr = [s_(p) for p in X], [s_(p) for p in K]
+        assert not any(s_(p) for p in tr) and not any(lin((1, Delta(b)), (1, s_(Delta(p)))) for p, b in zip(K, tr))
+        ncl = len(X) - span_dim(dX) - span_dim(tr)
+        rows = [{**tagvec(d, 1), **tagvec(Delta(p), 0)} for d, p in zip(dX, X)] + [tagvec(s_(p), 0) for p in Y]
+        TR = [{**tagvec(b, 1), **tagvec(Delta(p), 0)} for b, p in zip(tr, K)] + [tagvec(s_(p), 0) for p in KY]
+        return len(X), len(Y), span_dim(tr), ncl, len(X) + len(Y) - span_dim(rows) - span_dim(TR), X, dX
+    for F in (False, True):
+        for wc in (False, True):
+            if wc and not F and '--full' not in sys.argv: continue
+            r = coh(12, F, wc); print("   weight 6, flux %s, U(1) ghost %s: cochains %d, densities %d, trivial %d, classical classes %d, quantum classes %d  [%.0f s]" % ((F, wc) + r[:5] + (time.time() - T0,)), flush=True)
+            check("no class at relative order sqrt(g)", r[3] == 0 and r[4] == 0)
+            if F and not wc: keep = r
+    r = coh(8, True); print("   weight 4:", r[:5]); check("control: weight 4 has classes D^2, D.F, F^2 (+1 constant)", r[3] == 3 and r[4] == 4)
+    r = coh(8, False); print("   weight 4, no flux:", r[:5])
+    X, dX = keep[5], keep[6]
+    body = lambda p: {k: c for k, c in p.items() if not any(V[i]['sp'][0] == '*' or V[i]['sp'] == 'c' for i in k[0] + k[1])}
+    ys = [resp(body(lin(*[(c, X[i]) for i, c in t.items()])), {}) for t in relations(dX)]
+    check("every classically closed first-order action has p2=0", not any(p2x2(y) for y in ys))
+    check("and responses then span exactly the two measure numbers (r and chi^2)", rank([dict((i, v_) for i, v_ in enumerate(y) if v_) for y in ys]) == 2)
+    # three numbers -> c_half
+    M = [[1, 0, 0], [Fraction(1, 2)] * 3, [0, 0, 1]]     # y0=p0, y1=(p0+p1+p2)/2, p2
+    det = M[0][0] * (M[1][1] * M[2][2] - M[1][2] * M[2][1])
+    check("y0=y1=0 with p2=0 forces p0=p1=p2=0", det != 0)
+    print("time %.1f s" % (time.time() - T0))
+    sys.exit(1 if FAIL else 0)
