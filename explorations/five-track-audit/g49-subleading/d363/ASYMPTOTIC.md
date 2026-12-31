@@ -75,7 +75,7 @@ Here is a distinct conditional statement. Assume a fixed-transfer dispersive rep
     K₂(z,a') = z²/[a'²(a'−z)] ,
     a'=v on the right,     a'=εr−v on the left (with a minus sign).
 
-For fixed nonreal z these converge by (1), since the weights, including their first four r derivatives, are O_z(v⁻³) at infinity. Changing from any larger finite subtraction count to this one changes only a polynomial: all required moments starting at v⁻³ converge by (1). Any finite subtraction points can equally be moved off the cuts, adjusting the polynomial. This manipulation concerns the high-energy piece only.
+For fixed nonreal z these converge by (1), since the weights, including their first four r derivatives, are O_z(v⁻³) at infinity. Changing from any larger finite subtraction count to this one changes only a polynomial: all required moments starting at v⁻³ converge by (1). Any finite subtraction points can equally be moved off the cuts, adjusting the polynomial. If initially given fewer than two subtractions, subtract the affine interpolant through two nonreal nodes at finite high-energy cutoff. This makes the high kernels converge absolutely with two denominators in addition to the original Cauchy denominator. Take the cutoff limit on this difference. No one-subtraction moment needs to converge separately. This manipulation concerns the high-energy piece only.
 
 To control the boundary value on the right cut take a smooth, nonnegative, nonzero χ supported in 1<u<2 and integrate the upper boundary at z=R u+i0 against χ(u) du. The boundary of the **full** transfer average is O_ψ,χ(R/ε) by (1) with g_v=ψ, using |f_J|≤1 and no estimate on the negative-energy boundary. The averaged K₂ equals
 
