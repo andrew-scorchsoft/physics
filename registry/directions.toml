@@ -5100,7 +5100,7 @@ verdict = "PARTIAL. Actual local RR source result and restricted regularity/cont
 [[direction]]
 id = "D349"
 title = "Can the actual marked compact BV jet and joined hard source be evaluated in one physical projection?"
-status = "idea"
+status = "active"
 question = "At charge one, can the compact source-dependent neutral determinant, mixed two-photon disk, quantum canonical source-antifield transport and complementary hard finite cells be combined to compute the one weighted half-order number?"
 why = "D348 excludes an extra closing Gaussian in the leading retained complex and supplies a directly cross-checked RR scalar source. The analyticity and regular ordinary open continuum tests narrow the missing physical inputs to marked compact coefficients, full grade/cycle exhaustion and the common hard restriction."
 first = "Use the actual marked connected BV derivative in D348 BV and GRAPH-REVIEW, test two fixed cuts with all vertical/exceptional contacts, explicitly evaluate the compact mixed two-photon and neutral source jets, and match remaining bulk/hard finite cells at generic momenta. Audit the RR calibration independently and use nine source kernels for the integrated remainder."
