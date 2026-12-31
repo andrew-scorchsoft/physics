@@ -7705,3 +7705,75 @@ checked = "again"
 claim = "Under the regular graded hypotheses two spin-two bulk waves compare all three hard rows. At independent transfer the crossed four-photon polynomial is 6u+3z against a constant 6, forcing its net coefficient to vanish in this class. The four- and six-leg comparisons give D=d and C+2d=b_G-c_B. With common zero-transfer matching only three scalar additions are needed, giving zero hard second difference."
 why = "Independent spin and helicity derivation, exact multiplicity and polynomial rank checks, radial identities, finite change of coordinates and final adversarial review."
 weak = "The projected six-leg continuation after removing the scalar responses has not been equated to the physical four-open amplitude with a uniform integrated remainder. No unconditional half-order result."
+
+[[result]]
+id = "R916"
+exploration = "explorations/five-track-audit/g49-subleading/d358/BLIND-BUBBLE.md"
+status = "conditional"
+checked = "again"
+claim = "The compactified leading M5 tensor worldvolume one-loop KK bubble gives 4π⁴ M_pl^-8 K(s²+t²+u²) E0, E0=πy/6−log(y)/2+D0. It exactly reproduces SWY charge-one, the conditional corrected all-k divisor sum and the D4F4 tree coefficient; the formal coefficient has no relative half-power."
+why = "Independent DBI and t8 spinor normalisations, physical two-state gluings, graph factor 1/2, independent log-product and Poisson lattice transforms, open-cut check and exact coefficients."
+weak = "This is a leading EFT lattice continuation, not the complete physical amplitude. Small-torus ultraviolet completion, other states and higher loops are not controlled."
+
+[[result]]
+id = "R917"
+exploration = "explorations/five-track-audit/g49-subleading/d358/VERTEX.md"
+status = "proved"
+checked = "read"
+claim = "A quartic of differentiated six-dimensional chiral three-form H reduces to eight times the D345 mixed Maxwell first-jet quartic; its on-shell four-wave component is the symmetric Mandelstam-square dressing of the leading quartic tensor."
+why = "10,000 chiral 3-form quartic pairings and all permutations, exact 24-variable jet polynomial and helicity normalisation."
+weak = "Algebraic lift and linear on-shell supervertex; nonlinear M5 action and physical matching unknown."
+
+[[result]]
+id = "R918"
+exploration = "explorations/five-track-audit/g49-subleading/d358/M5-BENCHMARK.md"
+status = "proved"
+checked = "again"
+claim = "For a finite neutral polynomial one-loop Gaussian lattice-moment class with integer-spaced external weights the fixed-charge E(s) Fourier expansion contains only integer relative inverse-y powers; the protected R² benchmark E0 has none at all."
+why = "Direct Poisson/Mellin transform, exact half-integer Bessel polynomials, independent heat-trace Fourier quadrature and source readback."
+weak = "Known Eisenstein/Bessel mathematics applied to the formal ansatz, not a selection theorem for the unprotected amplitude."
+
+[[result]]
+id = "R919"
+exploration = "explorations/five-track-audit/g49-subleading/d358/CUTOFF.md"
+status = "proved"
+checked = "again"
+claim = "For fixed nonzero charge the positive neutral logarithmic KK Fourier coefficient has proper-time saddle T=v0 |d/n|/(2π); the fraction above Tcut tends exponentially to zero as Tcut/v0→∞."
+why = "Exact elementary Bessel integral and positive tail bound, two independent scaled quadratures."
+weak = "This diagnoses the nonuniform shrinking-torus EFT approximation; it does not invalidate the protected coefficient or prove a physical missing term."
+
+[[result]]
+id = "R920"
+exploration = "explorations/five-track-audit/g49-subleading/d358/D0-DUAL.md"
+status = "conditional"
+checked = "read"
+claim = "The wrapped D0/D4 map gives action 2π/g_B and the formal 1/d winding weight kinematically. The compact mixed ground determinant has no relative half-order at fixed radius but an explicit joint-radius/coupling path restores one."
+why = "Exact periodic product determinant, image expansion, Bessel worldline identity, independent quadrature and divisor checks."
+weak = "Restricted constant-flux/Gaussian response, not full marked D0 source. The joint path is not physical IIB decompactification."
+
+[[result]]
+id = "R921"
+exploration = "explorations/five-track-audit/g49-subleading/d358/THETA.md"
+status = "proved"
+checked = "again"
+claim = "At fixed charge and full-rank interior stationary map a smooth compact torus Schwinger Gaussian patch has integer relative powers after the instanton exponential. A two-loop theta boundary at charge one has an explicit half-power test density even with symmetric edge polynomial."
+why = "Poisson square completion and rank minors, uniform boundary expansion, independent Gauss-Legendre and polar/Simpson integration and symmetric-edge variant."
+weak = "Scalar test weights only; actual tensor amplitude and other boundary companions may cancel."
+
+[[result]]
+id = "R922"
+exploration = "explorations/five-track-audit/g49-subleading/d358/TWO-LOOP.md"
+status = "conditional"
+checked = "again"
+claim = "Restricted leading chiral M5 four-propagator two-loop double bubble and doubled-edge triangle supersums begin at p^12 and p^10 in analytic fixed massive sectors, not p^8. A compact massive-only linear-SUSY test supervertex can feed a p^8 cut with an E(3) lattice Fourier function while vanishing on all massless external four-point tests."
+why = "Seven 1PI topologies including tadpoles, exact Grassmann determinant gluing and Epstein identity, comparison to Carrasco–Pavao cuts."
+weak = "Test vertex not an established M5 coupling. Single-cut massive tadpoles, collapsed propagators, external source contacts and UV completion remain open."
+
+[[result]]
+id = "R923"
+exploration = "explorations/five-track-audit/g49-subleading/d358/OPEN-THRESHOLD.md"
+status = "conditional"
+checked = "again"
+claim = "The formal neutral KK analytic logarithm and ordinary open-channel massless threshold share the canonical two-F4 bubble normalisation. A separate reducible bulk axion/dilaton cut is not part of that open bubble or evidence for physical 1PI matching."
+why = "Independent optical theorem in forward helicities, direct scalar massive and massless bubble limits, radial transverse phase-space and supersymmetric cut normalisation checked."
+weak = "A forward-channel comparison in specified conventions, not the complete string annulus or globally matched local subtraction."

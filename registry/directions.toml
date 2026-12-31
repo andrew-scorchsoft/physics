@@ -5243,13 +5243,30 @@ verdict = "Park until a physical marked source or independent hard amplitude is 
 [[direction]]
 id = "D358"
 title = "Can wrapped M5 and D0/D4 responses independently determine the D3 four-photon instanton correction?"
-status = "active"
+status = "done"
 question = "Can the protected wrapped-M5 proper-time calculation be extended to the neutral four-open D4F4 response, or a T-dual D0/D4 wrapped-particle response, with a controlled decompactification and the actual string matching?"
 why = "An independent dual description could determine the missing half-order term without assuming the D356 marked source equality; a demonstrated obstruction would prevent further unproductive work."
 first = "Reproduce the known protected R2 benchmark, derive the M5 four-field source and loop grading, independently check the D0/D4 map and attack higher-order matching and half-power ambiguities."
 kill = "An unconstrained same-order interaction or nonuniform limiting contribution not fixed by the duality, or a complete independent matched computation."
-from = ["R752", "R753", "R755", "R911", "R915"]
+from = ["R752", "R753", "R755", "R855", "R862", "R911", "R915"]
 spark = "Andrew asked whether the wider repo could supply a genuinely different M-theory route rather than continue D357; the December wrapped-M5 paper explicitly proposes higher-loop generalisations."
 closest = "Compagnin et al. 2612.27028v1 sections 3.2 and 6; companion 2612.31208v1 equation 3.21; D345 DUAL-DISK and ANNULUS; G49 all-k, D306 and D356."
-searched = "31 December 2026: D356 SEARCH and direct primary-source scope review; additional search in progress."
+searched = "31 December 2026: D356 SEARCH and direct primary-source scope review; D358 primary-source checks and targeted arXiv, GitHub and Zenodo indexed search."
 notes = "explorations/five-track-audit/g49-subleading/d358/README.md"
+
+outcome = "The independent formal compactified M5 leading tensor bubble exactly matches the SWY charge-one coefficient, corrected divisor sum and tree coefficient, with a local on-shell six-dimensional tensor lift. A proper-time bound excludes naive low-energy uniformity, and a two-loop cut/massive-response test isolates new matching gaps. No physical half-order decision."
+verdict = "partial"
+
+[[direction]]
+id = "D359"
+title = "Can the complete mixed massive M5 tensor one-loop response close the two-loop four-photon matching?"
+status = "idea"
+question = "At finite torus volume, does the full four-tensor one-loop amplitude with two zero-mode photons and two massive KK tensor legs have a nonzero delta8Q M(q)^4 term in the ordinary soft limit, including rational, tadpole and inverse-propagator contacts? Can the corresponding two-loop Fourier asymptotic and UV completion decide the physical half-order?"
+why = "The formally exact one-loop bubble independently matches the known leading D3 amplitude, but massless external data cannot test the additional compact response. Controlling it would test higher-loop contamination of the proposed modular answer."
+first = "Compute the massive single-forward six-point tensor state sum from 1710.02170v3 (101), including six- and eight-point contact companions, using independent massive external states and a common finite subtraction. Evaluate charge-one boundary contributions and test the shrinking-torus limit or supply a UV-complete construction."
+kill = "A real surviving same-order matched term, or a full cancellation including the massive vertex, boundary contacts and a uniform UV completion; no conclusion from purely massless cuts or a formal determinant."
+from = ["R916", "R917", "R918", "R919", "R920", "R921", "R922", "R923"]
+spark = "D358 formal one-loop M5 prediction agrees absolutely with SWY; two-loop maximal cuts start too high in external derivative degree but a compact massive-source supervertex diagnostic shows why the missing single-cut contact may matter."
+closest = "Wen and Zhang 2004.02735v2 (65-68,77-80), Heydeman et al. 1710.02170v3 (101,133-143), Carrasco and Pavao 2307.16812 (4.84,4.87-88), CKS 2612.27028v1 and D358 TWO-LOOP."
+searched = "31 December 2026 D358 primary and related literature search; no complete finite torus mixed massive external unprotected response found in limited search."
+notes = "explorations/five-track-audit/g49-subleading/d358/TWO-LOOP.md"
