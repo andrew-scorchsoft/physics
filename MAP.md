@@ -705,6 +705,8 @@ Red outline: failed. Dashed outline: superseded.
 | [R1009](RESULTS.md#r1009) The true two-boundary-changing annulus scalar ground sew separates the discrete mixed gap from four-dimensional ordinary momentum; the apparent fixed-fraction logarithm cancels against the endpoint wedges. | None | [D373](DIRECTIONS.md#d373) |
 | [R1010](RESULTS.md#r1010) In the seven-pair SWY leading auxiliary chart the action-induced even one-ghost trace of analytic Q-closed weight-six V=QΨ is Q-exact with an explicitly flux-independent primitive; it need not vanish. | None | [D373](DIRECTIONS.md#d373) |
 | [R1014](RESULTS.md#r1014) The actual retained SWY mixed Hessian would generate a mixed-ratio logarithm if improperly Gaussian-eliminated; fixed-stub projected mixed and ordinary ground propagators and the scalar determinant exclude that specific mechanism. | None | [D373](DIRECTIONS.md#d373) |
+| [R1023](RESULTS.md#r1023) At leading p¹⁰ on a single D3 in the specified tree prescription the two-photon disk and two linear relative displacements project onto r²[U+(|JXI|²+|JYI|²)/(4C)] at every fixed instanton charge. | None | [D374](DIRECTIONS.md#d374) |
+| [R1026](RESULTS.md#r1026) With G49's H1 cycle and measure, the stated complete tree matching and uniform expansion, the leading charge-k D⁶F⁴ amplitude on one D3 is 32π⁴ α′⁵ τ₂^(−5/2) exp(2πikτ) K stu times σ₂(k)/k^(3/2). At k=2 the numerical factor including π⁴ is 40√2 π⁴. | None | [D374](DIRECTIONS.md#d374) |
 
 ## The thread running through it
 

@@ -8581,3 +8581,48 @@ checked = "again"
 claim = "An explicit compact vertical ghost-only face of the actual ordinary NS/R χλ marked ground projection has nonzero finite primitive with the inverse-picture Y left unattached."
 why = "Both BPZ placements, chiral images, exact η–ξ derivatives and independent ghost contraction recursion and D351 spin benchmark; convergent finite box check and fresh audit."
 weak = "Coordinate-specific face with stripped orientations, not the complete BV tower/exceptional projection or a physical anomaly."
+
+[[result]]
+id = "R1023"
+exploration = "explorations/five-track-audit/g49-subleading/d371/REDUCTION.md"
+status = "conditional"
+checked = "again"
+claim = "At leading p¹⁰ on a single D3 in the specified tree prescription the two-photon disk and two linear relative displacements project onto r²[U+(|JXI|²+|JYI|²)/(4C)] at every fixed instanton charge."
+why = "The two ordered mixed endpoints give a regulated beta integral. Independent helicity projections retain the antisymmetric rotation tensor. A colour-independent square fixes the sign. At k>1 the D372 ordinary and matched quartics have different sewing factors."
+weak = "Uses the common centre orbit, regular factorising local cap maps, the matched light subtraction and fixed-moduli expansion. The on-shell checks do not supply a full string-field measure theorem."
+
+[[result]]
+id = "R1024"
+exploration = "explorations/five-track-audit/g49-subleading/d371/DESCENT.md"
+status = "proved"
+checked = "read"
+claim = "In the H1 real integral at fixed positive trace width and any central FI shift, the normalised mean of U+(|JXI|²+|JYI|²)/(4g) is independent of the positive traceless vector width g for any fixed spin frame and k."
+why = "Auxiliary covariance removes the adjoint norm. Four odd Ward transfers and two even changes of variables cancel the width derivative. A rational cyclic-word certificate checks the identities in all ranks and dyadic estimates control the transferred currents."
+weak = "Uses R749 cluster estimates for the specified supersymmetric action. Independent checks of the signs and the boundary argument are AI checks."
+
+[[result]]
+id = "R1025"
+exploration = "explorations/five-track-audit/g49-subleading/d371/GEOMETRY.md"
+status = "proved"
+checked = "read"
+claim = "For the centred rank-one Hilbert scheme at positive real level ζ with flat quotient metric, the integral of Tr(XX†+YY†) against its Euler form is ζ times the sum of d(d−1) over divisors of k."
+why = "The equivariant transgression has a summable weighted boundary. After separating the free centre the connected fixed-ideal sum has no multiblock term to first order in the confining parameter. An independent derivation recovered the formula, and separate readers checked the mixed-scale and Stokes arguments. At two the Eguchi–Hanson radial integral gives 2ζ."
+weak = "Uses the R748 chart estimates. No analogous second derivative rule is established."
+
+[[result]]
+id = "R1026"
+exploration = "explorations/five-track-audit/g49-subleading/d371/README.md"
+status = "conditional"
+checked = "again"
+claim = "With G49's H1 cycle and measure, the stated complete tree matching and uniform expansion, the leading charge-k D⁶F⁴ amplitude on one D3 is 32π⁴ α′⁵ τ₂^(−5/2) exp(2πikτ) K stu times σ₂(k)/k^(3/2). At k=2 the numerical factor including π⁴ is 40√2 π⁴."
+why = "R1024 transfers the projected integral to the resolved level while retaining its normal variance. R1025 gives the trace-conditioned mean r σ₂(k)/σ₁(k). Exact radial and gauge factors and independent arithmetic through k=28 reproduce the proposed leading Fourier modes."
+weak = "Inherits G49's absolute measure. The physical contour, exceptional-state matching and absence of a nonuniform contribution remain assumptions. The agreement does not establish the modular completion or the D372 half-order."
+
+[[result]]
+id = "R1027"
+exploration = "explorations/five-track-audit/g49-subleading/d371/COMPARISONS.md"
+status = "conditional"
+checked = "again"
+claim = "A local p¹⁰ D-term with four brane and two bulk legs passes the 16 preserved supersymmetries and has a nonzero double-soft mixed-scalar projection proportional to K stu. The signed four-photon annulus has zero finite cubic part under the stated power subtraction."
+why = "Independent exact exterior algebra verifies all 24 permutations of the seed. Boundary sign averaging and Fourier orthogonality leave only pure powers at cubic order, with separate endpoint tests."
+weak = "No complete nonlinear symmetry analysis or evaluation at Euler characteristic −1. The finite part requires the specified matching prescription."

@@ -5891,3 +5891,27 @@ why = "D373 restricted worldsheet or source calculation and calibration; primary
 [[skip]]
 result = "R1022"
 why = "D373 restricted worldsheet or source calculation and calibration; primary BCC literature overlaps and no settled priority or complete physical correction."
+
+[[find]]
+id = "N323"
+title = "A weighted Euler integral and a charge-by-charge D⁶F⁴ test"
+use = "Instanton and brane amplitude calculations can test the relative-position insertion independently of the overall measure. Geometers can check a second moment of the noncompact bulk Euler form."
+size = "useful"
+results = ["R1023", "R1024", "R1025", "R1026"]
+closest = "Garousi 1108.4782 predicts the modular function. SWY 2602.21281v1 and DHK hep-th/0011247 concern lower derivative or unmarked integrals. G49 gives the unweighted real integral. D367 gives the charge-one calibration."
+ours = "We found no earlier example of the marked Ward transfer or this weighted integral. They give the leading charge factors without imposing modularity. Their physical interpretation still assumes a cycle, complete source matching and uniformity."
+search = "light"
+searched = "31 December 2026. Repository, arXiv full text, INSPIRE citations, web and GitHub under D3 instanton multipoles, ADHM observables, weighted Euler integrals, Hilbert schemes and S-duality. Public archive coverage incomplete."
+paper = "worth writing"
+paper_note = "Separate the mathematical result from the conditional string application. Obtain specialist scrutiny of the weighted boundary estimates and physical matching before any submission."
+notes = "explorations/five-track-audit/g49-subleading/d371/README.md"
+
+[[write]]
+title = "A weighted bulk Euler integral for D-instanton photon amplitudes"
+finds = ["N323"]
+why = "The extra position moment supplies a charge-dependent test beyond the unmarked count, including a direct charge-two evaluation."
+needs = "Full priority check and independent mathematical review. Keep any string application conditional pending the physical matching test."
+
+[[skip]]
+result = "R1027"
+why = "Checks and limitations on the modular inference. The supervertex is an explicit application of the known D-term construction and the annulus moment extends D367."
