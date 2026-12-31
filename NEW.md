@@ -4683,6 +4683,14 @@ Every result that still stands is either above or here.
 | [R1021](RESULTS.md#r1021) | D373 restricted worldsheet or source calculation and calibration; primary BCC literature overlaps and no settled priority or complete physical correction. |
 | [R1022](RESULTS.md#r1022) | D373 restricted worldsheet or source calculation and calibration; primary BCC literature overlaps and no settled priority or complete physical correction. |
 | [R1027](RESULTS.md#r1027) | Checks and limitations on the modular inference. The supervertex is an explicit application of the known D-term construction and the annulus moment extends D367. |
+| [R1028](RESULTS.md#r1028) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
+| [R1029](RESULTS.md#r1029) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
+| [R1030](RESULTS.md#r1030) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
+| [R1031](RESULTS.md#r1031) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
+| [R1032](RESULTS.md#r1032) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
+| [R1033](RESULTS.md#r1033) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
+| [R1034](RESULTS.md#r1034) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
+| [R1035](RESULTS.md#r1035) | D374 explicit restricted marked-chain or source-matching control using established BV ingredients; no settled priority or complete physical correction. |
 | [R11](RESULTS.md#r11) | The maths has a very close precedent (Makarov and Poltoratski), Mohsenvand gets the same integral another way, and our review couldn't show the formula was unpublished. |
 | [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
