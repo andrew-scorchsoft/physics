@@ -80,3 +80,27 @@ deposits, is incomplete.
 **Left open.** Can one exhibit the same projected source, physical static
 charge and finite soft contact in the local four-photon amplitude and its
 calibration amplitudes, with bounds through removal of the infrared cut?
+
+## Follow-up on two more specific formulations
+
+I repeated the search for a fermionic displacement, spin-dependent cylinder,
+supertranslation and Grassmann boundary-state interaction, including the
+D0/D4 description, GitHub and Zenodo. The **method is known**. [Barbón
+hep-th/9701075v2](https://arxiv.org/pdf/hep-th/9701075v2) §3, especially
+(3.3)–(3.4), and [Barbón and Vázquez-Mozo hep-th/9701142v2](https://arxiv.org/pdf/hep-th/9701142v2)
+(A.3) reduce an instanton–anti-instanton overlap to displacement derivatives.
+The former states the moduli-boundary qualification. [Green and Gutperle
+hep-th/9604091v1](https://arxiv.org/pdf/hep-th/9604091v1) (13)–(18), (47)–(57),
+[Gutperle hep-th/9611135v1](https://arxiv.org/pdf/hep-th/9611135v1) (20)–(21)
+and [Morales, Scrucca and Serone hep-th/9801183v3](https://arxiv.org/pdf/hep-th/9801183v3)
+§§III,V supply the charge, boundary and leading spin constructions. I did
+not find the particular all-eight D(−1)/fluxed-D3 formula and matching
+test in those texts. The [local four-source calculation](../d313/BV.md)
+is a direct antecedent.
+
+For the three-bulk-scalar question I also searched for brane supervertices,
+the CPT conjugate, two top scalar legs, the axio-dilaton cubic and instanton
+mass insertion. Lin et al. (3.15) includes the conjugate Ward construction.
+Compagnin et al. (E.30) gives the purely axio-dilaton cubic tensor in
+their light-cone polarisations. Neither passage identifies a mixed retained
+two-open-state coefficient by the proposed momentum-polynomial comparison.
