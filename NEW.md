@@ -4915,3 +4915,9 @@ Every result that still stands is either above or here.
 | [R981](RESULTS.md#r981) | D368 restricted matching calculation or mathematical control using established ingredients; no settled novelty or complete physical amplitude. |
 | [R982](RESULTS.md#r982) | Mathematical neutral Q-doublet diagnostic and conditional rescue, no physical priority or completed source. |
 | [R983](RESULTS.md#r983) | Restricted local contact diagnostic, full nonlinear matching and independent review absent. |
+| [R984](RESULTS.md#r984) | D369 restricted leading algebra, matching condition or mathematical control using known ingredients. No physical coefficient or settled novelty. |
+| [R985](RESULTS.md#r985) | D369 restricted leading algebra, matching condition or mathematical control using known ingredients. No physical coefficient or settled novelty. |
+| [R986](RESULTS.md#r986) | D369 restricted leading algebra, matching condition or mathematical control using known ingredients. No physical coefficient or settled novelty. |
+| [R987](RESULTS.md#r987) | D369 restricted leading algebra, matching condition or mathematical control using known ingredients. No physical coefficient or settled novelty. |
+| [R988](RESULTS.md#r988) | D369 restricted leading algebra, matching condition or mathematical control using known ingredients. No physical coefficient or settled novelty. |
+| [R989](RESULTS.md#r989) | D369 restricted leading algebra, matching condition or mathematical control using known ingredients. No physical coefficient or settled novelty. |

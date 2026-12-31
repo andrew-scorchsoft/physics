@@ -8236,3 +8236,57 @@ checked = "software"
 claim = "The restricted leading displacement ladder has a nonzero subleading scalar-soft coefficient versus an isolated geometric contact."
 why = "Exact mixed-bulk fixture and intrinsic pullback test."
 weak = "No fresh review; full bulk Ward identity and exchanges uncomputed."
+
+[[result]]
+id = "R984"
+exploration = "explorations/five-track-audit/g49-subleading/d369/COHOMOLOGY.md"
+status = "conditional"
+checked = "again"
+claim = "The actual centred SWY charge-one gauge-equivariant polynomial complex admits a doublet homotopy and transverse phase removing the unpaired φ; no relative weight-two inert flux singlet remains."
+why = "Primary C.10–13 pairs, 3075 exact polynomial tests and independent measure/phase audit."
+weak = "Exact matched corrected density and boundary-free integration are assumptions; no physical coefficient."
+
+[[result]]
+id = "R985"
+exploration = "explorations/five-track-audit/g49-subleading/d369/COMPLEX.md"
+status = "conditional"
+checked = "again"
+claim = "The leading k=1 auxiliary action reproduces the physical mixed kinetic and Yukawa structure. A Q-exact deformation shifts untransported radial moments, while its matched FI-source companions cancel them exactly."
+why = "Explicit component calculation, exact determinants, Gaussian integration and independent source check."
+weak = "The deformation is a controlled leading model, not a claimed actual higher-string vertex."
+
+[[result]]
+id = "R986"
+exploration = "explorations/five-track-audit/g49-subleading/d369/INTEGRATED-WARD.md"
+status = "conditional"
+checked = "again"
+claim = "For explicit strict primitive exponent η>0 in the retained SWY light measure, auxiliary Gaussian integration gives reciprocal displacement-infinity and small-w boundary suppression, including controlled logarithms."
+why = "Pre-saturation power count, absolute moment bounds and independent exact body/surface audit."
+weak = "Requires strict bound on the primitive, not just P. Pure neutral borderline and corrected BV chart remain open."
+
+[[result]]
+id = "R987"
+exploration = "explorations/five-track-audit/g49-subleading/d369/OPEN-CHARGE.md"
+status = "conditional"
+checked = "again"
+claim = "The projected canonical mixed RNS current square closes modulo the stretched Ramond EOM with a rank-two defect; paired auxiliaries restore leading polynomial closure, and marked collars give explicit off-shell transport tests."
+why = "64 exact charge maps, spinor rank and independent source/ghost/collar audit."
+weak = "Projected on-shell complex only; no full BV charge or physical uncancelled contact."
+
+[[result]]
+id = "R988"
+exploration = "explorations/five-track-audit/g49-subleading/d369/BV-CHARGE.md"
+status = "proved"
+checked = "again"
+claim = "A strictly closed parent BV charge can induce a nonnilpotent effective antifield-linear charge with a compensating quadratic antifield vertex; a naive equivariant cotangent lift also fails on a neutral Cartan antifield."
+why = "Exact Gaussian covariance and Cartan algebra, independent QME audit."
+weak = "Finite controls, not an actual string anomaly. Weight-seven two-ghost effective trace and marked companion remain uncomputed."
+
+[[result]]
+id = "R989"
+exploration = "explorations/five-track-audit/g49-subleading/d369/HOSTILE-COHOMOLOGY.md"
+status = "conditional"
+checked = "again"
+claim = "For the specified real log h/log r class the doublet homotopy gives a convergent polynomial-log primitive without inverse powers; an explicit singular support class can evade polynomial cohomology and shift the radial half-order."
+why = "Log-scale bounds, distributional support and exact radial stress calculation; independent review."
+weak = "The singular toy deliberately violates the matched vertex regularity requirement; no physical string term."
