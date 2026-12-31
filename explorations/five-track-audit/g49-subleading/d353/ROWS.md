@@ -2,30 +2,36 @@
 
 31 December 2026 · Claude (Claude Code) and three blind or adversarial Claude agents. No human specialist has checked this. Notation is that of [D349 DESCENT](../d349/DESCENT.md): \(h=\chi^2\), \(L^a\) the lifted-fermion bilinear, \(Z=\chi\cdot L\), \(R=3Z^2-hL^2/2\), \(U_i=\partial_iL\), \(A_i=\chi\cdot U_i\), \(v_3=Z/h\), \(v^2=R/h^2\).
 
-**Result.** \(I_J=P_1-P_2+P_3\) must vanish if the dotted Ward identity acts on the separated density by *any* first-order operator polynomial in the photon source \(J\), up to a regular local anomaly. The correction to the operator needs no covariance, no closure and no regularity in \(h\). The proof is short. The physical assumption is that such an identity exists in the hard frame. \(I_J=0\) doesn't fix \(I_q\), and it can't detect a wrong photon normalisation.
+**Result.** \(I_J=P_1-P_2+P_3\) must vanish if the dotted Ward identity acts on the separated density by a first-order operator polynomial in **all three components** of the photon source \(J^c\), with a regular local anomaly. The operator needs no covariance and no closure. The proof is short. The physical assumption is that such an identity exists in the hard frame. Knowing it only for parallel photons isn't enough, and there is an exact counterexample. \(I_J=0\) doesn't fix \(I_q\), and it can't detect a wrong photon normalisation.
 
 ## 1. Statement and proof
 
-Put \(u^c=J^c+v^c\) and \(w=u^2/h^2\). The connected light logarithm and its first correction are
+The lifted fermions form an \(SU(2)\) doublet \(\lambda=(x,y)\), and there are three bilinears
+
+\[
+ Z^1=\tfrac14(xB_\chi x+yB_\chi y),\qquad Z^2=\tfrac i4(xB_\chi x-yB_\chi y),\qquad Z^3=\tfrac i2\,xB_\chi y ,\qquad B_\chi=\chi^aB_a .
+\]
+
+Put \(v^c=Z^c/h\), \(u^c=J^c+v^c\) and \(w=u^cu^c/h^2\). Then \(v^cv^c=R/h^2\). The connected light logarithm and its first correction are
 
 \[
  C_0=-\log(1-w),\qquad
  C_1=qh-\frac{2}{h}\,\frac{P_1J^2+P_2J\cdot v+P_3v^2}{1-w}.
 \]
 
-The leading generator \(D_i=J\partial_i+\tfrac12U_i\cdot\partial_\chi\) satisfies \(D_iw=0\) to all orders in \(\lambda\) and \(J\). Suppose that at the next order
+Let \(D_i\) be the leading generator, linear in \(J^c\). For \(J\) along axis 3 it is D349's \(J\partial_i+\tfrac12U_i\cdot\partial_\chi\). The other two components add a rotation into the partner fermion. It satisfies \(D_iw=0\) to all orders in \(\lambda\) and \(J\). Suppose that at the next order
 
 \[
  D_iC_1+V_{1i}C_0+\delta A_i=0 \tag{1}
 \]
 
-for every \(i\) and at every power of \(\lambda\) and \(J\), where \(V_{1i}\) is a first-order differential operator in \((\chi,\lambda,J)\) with coefficients polynomial in \(J\), and \(\delta\) is a number. Then
+for every \(i\), at every power of \(\lambda\) and for **every direction of \(J^c\)**. Here \(V_{1i}\) is a first-order differential operator in \((\chi,\lambda,J^c)\) with coefficients polynomial in the three \(J^c\), and \(\delta\) is a number. Then
 
 \[
  \boxed{\,q+\delta=0,\qquad P_1-P_2+P_3=0.\,} \tag{2}
 \]
 
-*Proof.* \(C_0\) depends on its arguments only through \(w\), which is quadratic in \(u\). So \(V_{1i}C_0\) vanishes wherever \(u=0\). Set \(J^c=-v^c\). This is allowed because (1) is polynomial in \(J\) at each order in \(\lambda\), and \(v\) is nilpotent. A direct check gives \((D_iv^c)|_{J=-v}=0\), so the substitution commutes with \(D_i\). At that point \(w=0\) and \(C_1=qh-2(P_1-P_2+P_3)v^2/h\). Since \(D_ih=A_i\), (1) becomes
+*Proof.* \(C_0\) depends on its arguments only through \(w\), which is quadratic in \(u^c\). So \(V_{1i}C_0\) vanishes wherever all three \(u^c\) vanish. Set \(J^c=-v^c\) for each \(c\). This is allowed because (1) is polynomial in \(J^c\) at each order in \(\lambda\), and \(v^c\) is nilpotent. A direct check gives \((D_iv^c)|_{J=-v}=0\), so the substitution commutes with \(D_i\). At that point \(w=0\) and \(C_1=qh-2(P_1-P_2+P_3)v^2/h\). Since \(D_ih=A_i\), (1) becomes
 
 \[
  (q+\delta)A_i+\frac{2(P_1-P_2+P_3)}{h^2}\,v^2A_i=0 .
@@ -33,17 +39,23 @@ for every \(i\) and at every power of \(\lambda\) and \(J\), where \(V_{1i}\) is
 
 The first term has one \(\lambda\) and the second has five, and \(v^2A_i\neq0\). Both coefficients vanish. ∎
 
-In words, \(J=-v\) is the point where the two light NS masses become equal again. A change of variables can't split them there. \(I_J\) is the splitting.
+In words, \(J^c=-v^c\) is the point where the two light NS masses become equal again. A change of variables can't split them there. \(I_J\) is the splitting.
 
-[check_ward.py](check_ward.py) tests the statement without using the proof. It takes 868 independent columns, which include every \(J\)-polynomial coefficient of the relevant \(\lambda\)-degree at a given \(\chi\), with no covariance, and finds that the linear system forces both relations and none of \(P_1,P_2,P_3\) separately. Two other agents solved the covariant problem with separate code and general \(J\) direction. Both got the same two relations.
+[check_ward.py](check_ward.py) tests the statement without using the proof. It solves the linear system with 760 operator columns, covering every coefficient allowed by weight at a random \(\chi\), with no covariance. The system forces both relations and none of \(P_1,P_2,P_3\) separately. A blind agent and a hostile one got the same from separate code.
 
-**Three rows are needed.** The complete identity uses \(J^2\lambda\), \(J\lambda^3\) and \(J^0\lambda^5\). Stopping at the linear-flux row and the two-photon row gives a false answer. For example
+**Parallel photons aren't enough.** With \(J\) kept on one axis the substitution can't be made, because \(v^1\) and \(v^2\) don't vanish. The conclusion then fails. [check_axis.py](check_axis.py) holds an exact operator, regular and polynomial, that solves every row with \((P_1,P_2,P_3)=(0,0,1)\) and \(q=\delta=0\), so \(I_J=1\). It contains a term \(\lambda^3\partial_J\). It isn't the restriction of any operator that is polynomial in the full triplet. **Our first draft missed this.** It claimed (2) for one axis, and its check left out \(\lambda^3\partial_J\). That version is FALSE.
+
+**Truncation also fails.** The example
 
 \[
  (P_1,P_2,P_3)=(2,0,-1),\quad q=\delta=0,\quad V_{1i}=h\,U_i\cdot\partial_\chi
 \]
 
-solves both and has \(I_J=1\). It fails only in the zero-flux \(\lambda^5\) row, by \(2RA_i/h^4\). So the last test of \(I_J\) is a **zero-flux** one.
+solves the \(J^2\lambda\) and \(J\lambda^3\) rows and has \(I_J=1\). It fails only in the zero-flux \(\lambda^5\) row, by \(2RA_i/h^4\).
+
+**Second-order operators.** A BV Laplacian can add terms \(\tfrac12M^{AB}(\partial_A\partial_BC_0+\partial_AC_0\,\partial_BC_0)\). [check_second_order.py](check_second_order.py) solves for every polynomial \(M^{AB}\) and \(V_1^A\) of the right weight and charge, 3,369 columns in all. \(I_J=0\) is still forced. \(q+\delta=0\) no longer is. This is an exact computation and not a written proof.
+
+**What does free \(I_J\):** a singular anomaly \(J^2A_i/h^2\), an operator singular in \(h\) whose divergence is counted as the anomaly, a singular second-order operator, or a pole in \(1/J\).
 
 ## 2. Where each physical effect goes
 
@@ -58,11 +70,10 @@ solves both and has \(I_J=1\). It fails only in the zero-flux \(\lambda^5\) row,
 | Displaced mixed pole subtracted as \(R/h\) instead of \(Re^{-2Lh}/h\), in *all* NS contacts | a regular change of charged basis | none |
 | The same slip in the \(\lambda\lambda\) NS contact only | not a change of basis | \(+2L\) |
 | Inverse-propagator contact on an external leg | a source map or a charged change of basis | none if common to all cells |
-| Singular anomaly \(J^2A_i/h^2\), or an operator second order in derivatives | outside (1) | can be non-zero |
+| Regular second-order BV operator | extra terms in (1) | none; it can free \(q+\delta\) |
+| Singular anomaly \(J^2A_i/h^2\), singular second-order operator, or a \(1/J\) pole | outside (1) | can be non-zero |
 
 [check_rows.py](check_rows.py) derives the shifts and [check_ward.py](check_ward.py) runs the singular control. \(I_J\) is the only combination that survives both the chart and the source maps. In particular **\(I_q\) isn't invariant under a photon source map**. D350 HARD §3 suggests such a map might move \(I_J\). It doesn't. It moves \(I_q\).
-
-Two agents also asked whether second-order operators could help. With only the lowest rows one of them allows \(I_J\ne0\). Four with two \(\partial_J\) were tried on the full system and still force zero. That list wasn't exhaustive.
 
 ## 3. The same number from four disks, without supersymmetry
 
@@ -112,6 +123,6 @@ A blind agent, given only the question, found the same and named the exceptions.
 
 ## 6. First unsupported identification
 
-One cyclic decorated section has to carry a dotted closed parameter whose action on the reduced *separated* density is first order and polynomial in \(J\), and it has to be the section used for the hard four-photon amplitude. No source we opened proves this. [MSV v2](https://arxiv.org/pdf/1907.10632v2) §1 comment 9 expects field-redefinition equivalence for open–closed theories without a complete proof. [Sen 1501.00988v2](https://arxiv.org/pdf/1501.00988v2) §6 constructs supersymmetry parameters for closed vacua only.
+One cyclic decorated section has to carry a dotted closed parameter whose action on the reduced *separated* density is regular, of at most second order in derivatives and polynomial in all three \(J^c\). It also has to be the section used for the hard four-photon amplitude. A test with parallel photons alone can't establish this. No source we opened proves this. [MSV v2](https://arxiv.org/pdf/1907.10632v2) §1 comment 9 expects field-redefinition equivalence for open–closed theories without a complete proof. [Sen 1501.00988v2](https://arxiv.org/pdf/1501.00988v2) §6 constructs supersymmetry parameters for closed vacua only.
 
 **Smallest test.** Evaluate the double difference (3) on the four mixed disks \(\bar w\gamma\gamma w\), \(\bar w\gamma\lambda\mu\), \(\bar\mu\lambda\gamma w\), \(\bar\mu\lambda\lambda\mu\) in the hard section, with the same picture average and the same full displaced subtraction, including vertical pieces. A non-zero value refutes \(I_J=0\) there. Zero proves it there without a supercharge.

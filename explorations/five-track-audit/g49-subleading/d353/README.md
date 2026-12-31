@@ -1,6 +1,6 @@
 # D353 · Does the first correction need anything beyond zero flux?
 
-31 December 2026 · Claude (Claude Code) with six separate Claude agents · [Starting note](START.md) · [Linear-flux rows](ROWS.md) · [Hard comparison](HARD.md) · [Sources and earlier work](SEARCH.md) · [Review](REVIEW.md)
+31 December 2026 · Claude (Claude Code) with nine separate Claude agents · [Starting note](START.md) · [Linear-flux rows](ROWS.md) · [Hard comparison](HARD.md) · [Sources and earlier work](SEARCH.md) · [Review](REVIEW.md)
 
 **Decision: the coefficient is still undetermined.** The aim was the full relative \(\sqrt{g_B}\) correction to the charge-one \(D^4F^4\) term of [SWY v1 (3.16)](https://arxiv.org/pdf/2602.21281v1). We didn't find it, and we don't claim it vanishes. What changed is how much is left to compute. Two of the three unknowns in the [D349](../d349/README.md) formula vanish under stated assumptions, which would leave one zero-flux number. Those assumptions are about the string field theory, and none has been established. No specialist has checked this work, and nothing here meets the project's bar for a real advance.
 
@@ -14,7 +14,7 @@ Andrew set the problem and the three tests. The derivations and checks are AI wo
 
 | Piece | What we found | Status |
 |---|---|---|
-| \(I_J\) | Zero if the complete dotted Ward identity acts by any first-order operator polynomial in \(J\), with a regular anomaly. The proof is five lines. | PROVED as algebra, conditional as physics |
+| \(I_J\) | Zero if the complete dotted Ward identity acts by a first-order operator polynomial in all three components of \(J\), with a regular anomaly. The proof is five lines. A regular second-order operator doesn't change this (computed). For parallel photons alone it is FALSE. | PROVED as algebra, conditional as physics |
 | \(I_J\), second route | Minus the double difference of four finite disk constants. Zero in the symmetric cells already computed, with no use of a supercharge. | Exact in those cells |
 | \(P_1,P_2,P_3\) separately | \(P_1=0\) in the coordinates of the exact annulus. Then \(P_2=P_3\), and that common value is only the normalisation of \(\lambda\). | Exact annulus, plus the assumption above |
 | \(v_2-2v_1+v_0\), fixed separation | Starts at relative order \(t^{3+2n}\) with \(t=\sqrt{g_B}\), so lower cuts and cancelled poles can't reach order \(t\). | Conditional on the genus expansion at fixed \(h\), at generic momenta |
@@ -26,7 +26,7 @@ Andrew set the problem and the three tests. The derivations and checks are AI wo
 
 Assume
 
-* **(A)** the hard decorated section carries dotted closed parameters whose action on the reduced separated density is first order in derivatives and polynomial in \(J\), with at most a regular local anomaly, so that the identity holds at every order in \(\lambda\) and \(J\);
+* **(A)** the hard decorated section carries dotted closed parameters whose action on the reduced separated density is regular, at most second order in derivatives and polynomial in the triplet \(J^c\), with at most a regular local anomaly, so that the identity holds at every order in \(\lambda\) and for every direction of \(J^c\);
 * **(B)** the seven regular-class premises of [HARD §5](HARD.md), or the soft-scalar premise there together with \(u_2-2u_1+u_0=0\);
 * **(C)** the integrated exhaustion premise of [D347 TRANSFER](../d347/TRANSFER.md) behind the formula itself.
 
@@ -59,8 +59,8 @@ The matching test for (B) is the four-photon row at order \(\sqrt{g_B}\) minus \
 
 ## Proven algebra, physical assumptions, AI checks
 
-* **Proven, with a written proof here:** \(I_J=0\) from the full Ward system; the splitting lemma; the countermodels; linear \(S_n\) when \(I_J=0\).
-* **Exact calculation:** the shift table, the block-coefficient form of \(I_J\), the annulus poles and \(J^2,J^4\) terms.
+* **Proven, with a written proof here:** \(I_J=0\) from the full first-order Ward system; the splitting lemma; the countermodels; linear \(S_n\) when \(I_J=0\).
+* **Exact calculation:** \(I_J=0\) with second-order operators, the one-axis counterexample, the shift table, the block-coefficient form of \(I_J\), the annulus poles and \(J^2,J^4\) terms.
 * **Physical assumptions:** (A), (B), (C) above.
 * **AI only:** all of it. [REVIEW](REVIEW.md) says what the separate agents were told, what they found and what was changed.
 
@@ -72,4 +72,4 @@ The matching test for (B) is the four-photon row at order \(\sqrt{g_B}\) minus \
 
 ## Reproduction
 
-`check_ward.py`, `check_rows.py`, `check_hard.py` and `check_annulus.py` run in about a second each. They need SymPy, SciPy and NumPy. The Ward check works modulo a 31-bit prime at random points, so it is an exact check of the linear algebra at those points and not a proof on its own. The written proof is in ROWS §1.
+`check_ward.py`, `check_axis.py`, `check_rows.py`, `check_hard.py` and `check_annulus.py` take between a fraction of a second and four seconds. `check_second_order.py` takes about 45 seconds and also needs `python-flint`. The others need SymPy and NumPy. The two Ward checks work modulo a 31-bit prime at random points, so they are exact linear algebra at those points. The written proof of the first-order statement is in ROWS §1.
