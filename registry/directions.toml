@@ -4924,7 +4924,7 @@ verdict = "PARTIAL. Scheme cancellation and new physical matching constraints; i
 [[direction]]
 id = "D311"
 title = "Can the exact BPS fluctuation prefactor fix the remaining D3 instanton correction?"
-status = "active"
+status = "done"
 question = "Does a full normalised physical linear-source partition agree with a BPS trace or exact Ward identity in a uniform large-rescaled-source, small-field limit, fixing p0 and p1?"
 why = "D310 isolates a common scheme-null shift and gives an exact finite-source response; the classical BPS saddle does not control the quantum prefactor and has a nonzero ordinary-order quartic constraint."
 first = "Independently audit D310; match absolute ghost/Goldstino and physical source factors in the exact BPS background or compute intrinsic finite residue after eliminating common strip variation."
@@ -4933,4 +4933,20 @@ from = ["R761", "R762", "R763", "R764"]
 spark = "Finite-source invariant response separates cubic saddle from linear fluctuation term; exact Q toy distinguishes protected FI partition and physical source."
 closest = "Green–Gutperle hep-th/0002011; SWY 2602.21281; Hollowood–Khoze hep-th/0011247; Maccaferri–Vošmera 2103.04921; Coudarchet–Partouche 2011.13725."
 searched = "31 December 2026 D310 primary-source review; exact physical trace matching not located."
-notes = "explorations/five-track-audit/g49-subleading/d310/README.md"
+notes = "explorations/five-track-audit/g49-subleading/d311/README.md"
+outcome = "Explicit mixed ND disk trace, exact sewn source logarithm and kinetic-aware null vector, finite auxiliary/ghost primitives and elliptic reductions, conditional defect normal form, and exact all-power ground-excised mixed source-only annulus positive massive coefficients (including J4 through J10). Remaining full physical half-order finite source/measure matching not proved."
+verdict = "PARTIAL. Actual finite integrals and all-power restricted oscillator theorem; intrinsic matched half-order still unresolved."
+
+[[direction]]
+id = "D312"
+title = "Do the remaining projected auxiliary and ghost boundaries exhaust the finite D3 instanton half-order?"
+status = "idea"
+question = "Can a single cyclic sewing and BV subtraction prescription fix the remaining ξW4, ξ²W², six-W and spectator gauge measure finite combinations and prove the physical coefficient or an obstruction?"
+why = "D311 computes projected disk residues and the complete common kinetic-aware variation; auxiliary and ghost bare finite terms are demonstrably coordinate dependent. The local analytic defect normal form cancels but its physical exhaustiveness remains to be shown."
+first = "Complete an explicit common local-coordinate/PCO cell and BV projector match or prove a physical off-shell invariant classification including Jacobian and source, then evaluate p0 and p1."
+kill = "Complete matched coefficient or a physical noncancelling independent contribution; do not infer cancellation from scheme variation or protected raw amplitudes."
+from = ["R766", "R767", "R768", "R769", "R770", "R771"]
+spark = "D311 explicitly reduces ghost and auxiliary matter integrands to rational/elliptic boundary primitives and confirms a source-only massive annulus theorem."
+closest = "SWY 2602.21281 Appendix B, Sen 2012.11624 Appendix D, Sen–Witten 1504.00609, Di Vecchia et al. 1101.0120."
+searched = "31 Dec 2026 D311 primary-source direct matching and two additional waves; no complete physical half-order located."
+notes = "explorations/five-track-audit/g49-subleading/d311/README.md"

@@ -275,7 +275,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D309 · Can the full first half-order D3 one-instanton correction be reduced to the protected metric class?](#d309) | Done | Do all physical O(√g_s) source, vacuum and measure terms cancel with matched OSFT/BV subtractions, or does a nonzero complete local eight-derivative coefficient survive? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
 | Not yet | [D310 · Can the physical first subleading D3 instanton source satisfy the exact Gaussian Ward identity?](#d310) | Done | Can physical OSFT matching fix the reduced partition normalization and exact source Ward identity or all remaining invariant combinations in the half-order amplitude? |
-| Not yet | [D311 · Can the exact BPS fluctuation prefactor fix the remaining D3 instanton correction?](#d311) | Idea | Does a full normalised physical linear-source partition agree with a BPS trace or exact Ward identity in a uniform large-rescaled-source, small-field limit, fixing p0 and p1? |
+| Not yet | [D311 · Can the exact BPS fluctuation prefactor fix the remaining D3 instanton correction?](#d311) | Done | Does a full normalised physical linear-source partition agree with a BPS trace or exact Ward identity in a uniform large-rescaled-source, small-field limit, fixing p0 and p1? |
+| Not yet | [D312 · Do the remaining projected auxiliary and ghost boundaries exhaust the finite D3 instanton half-order?](#d312) | Idea | Can a single cyclic sewing and BV subtraction prescription fix the remaining ξW4, ξ²W², six-W and spectator gauge measure finite combinations and prove the physical coefficient or an obstruction? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
 | Not yet | [D34 · Keep the gravity law fixed as precision improves](#d34) | Done | Can one fixed analytic action realise the noisy shear lower bounds at arbitrarily many error scales with the same measured mass, charge and chemical potential? |
@@ -4135,17 +4136,33 @@ Can physical OSFT matching fix the reduced partition normalization and exact sou
 <a id="d311"></a>
 ### D311 · Can the exact BPS fluctuation prefactor fix the remaining D3 instanton correction?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Does a full normalised physical linear-source partition agree with a BPS trace or exact Ward identity in a uniform large-rescaled-source, small-field limit, fixing p0 and p1?
 
 - **Why it matters:** D310 isolates a common scheme-null shift and gives an exact finite-source response; the classical BPS saddle does not control the quantum prefactor and has a nonzero ordinary-order quartic constraint.
 - **First step:** Independently audit D310; match absolute ghost/Goldstino and physical source factors in the exact BPS background or compute intrinsic finite residue after eliminating common strip variation.
 - **What would kill it:** A fully matched physical half-order coefficient or demonstrated obstruction to the physical trace equality; no inference from BPS vacuum alone.
+- **How it ended:** Explicit mixed ND disk trace, exact sewn source logarithm and kinetic-aware null vector, finite auxiliary/ghost primitives and elliptic reductions, conditional defect normal form, and exact all-power ground-excised mixed source-only annulus positive massive coefficients (including J4 through J10). Remaining full physical half-order finite source/measure matching not proved.
 - **Grows from:** [R761](RESULTS.md#r761), [R762](RESULTS.md#r762), [R763](RESULTS.md#r763), [R764](RESULTS.md#r764)
 - **What we saw:** Finite-source invariant response separates cubic saddle from linear fluctuation term; exact Q toy distinguishes protected FI partition and physical source.
 - **Closest published work:** Green–Gutperle hep-th/0002011; SWY 2602.21281; Hollowood–Khoze hep-th/0011247; Maccaferri–Vošmera 2103.04921; Coudarchet–Partouche 2011.13725. Searched: 31 December 2026 D310 primary-source review; exact physical trace matching not located.
-- **Working notes:** [explorations/five-track-audit/g49-subleading/d310/README.md](explorations/five-track-audit/g49-subleading/d310/README.md)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d311/README.md](explorations/five-track-audit/g49-subleading/d311/README.md)
+
+<a id="d312"></a>
+### D312 · Do the remaining projected auxiliary and ghost boundaries exhaust the finite D3 instanton half-order?
+
+**Not scored yet · Idea**
+
+Can a single cyclic sewing and BV subtraction prescription fix the remaining ξW4, ξ²W², six-W and spectator gauge measure finite combinations and prove the physical coefficient or an obstruction?
+
+- **Why it matters:** D311 computes projected disk residues and the complete common kinetic-aware variation; auxiliary and ghost bare finite terms are demonstrably coordinate dependent. The local analytic defect normal form cancels but its physical exhaustiveness remains to be shown.
+- **First step:** Complete an explicit common local-coordinate/PCO cell and BV projector match or prove a physical off-shell invariant classification including Jacobian and source, then evaluate p0 and p1.
+- **What would kill it:** Complete matched coefficient or a physical noncancelling independent contribution; do not infer cancellation from scheme variation or protected raw amplitudes.
+- **Grows from:** [R766](RESULTS.md#r766), [R767](RESULTS.md#r767), [R768](RESULTS.md#r768), [R769](RESULTS.md#r769), [R770](RESULTS.md#r770), [R771](RESULTS.md#r771)
+- **What we saw:** D311 explicitly reduces ghost and auxiliary matter integrands to rational/elliptic boundary primitives and confirms a source-only massive annulus theorem.
+- **Closest published work:** SWY 2602.21281 Appendix B, Sen 2012.11624 Appendix D, Sen–Witten 1504.00609, Di Vecchia et al. 1101.0120. Searched: 31 Dec 2026 D311 primary-source direct matching and two additional waves; no complete physical half-order located.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d311/README.md](explorations/five-track-audit/g49-subleading/d311/README.md)
 
 <a id="d32"></a>
 ### D32 · How accurately can noisy shear spectra reveal a horizon?

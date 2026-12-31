@@ -5083,3 +5083,27 @@ why = "Explicit arbitrary-multiplicity extension of known D-term freedom, not fu
 [[skip]]
 result = "R765"
 why = "Primary literature already proves mass spin-sum cancellation in its compact setting; noncompact transfer partial."
+
+[[skip]]
+result = "R766"
+why = "Explicit projected amplitude computation in specified subtraction, no priority established or verified full physical coupling."
+
+[[skip]]
+result = "R767"
+why = "Technical geometric scheme-independence specialization; no claim of new physical amplitude."
+
+[[skip]]
+result = "R768"
+why = "Chart-dependent auxiliary integrals, not invariant matching."
+
+[[skip]]
+result = "R769"
+why = "Projected ghost boundary reduction incomplete; no physical coefficient."
+
+[[skip]]
+result = "R770"
+why = "Exact restricted oscillator character and Mellin evaluation; prior art on this specific source-only subtraction not exhaustively established, and no global physical amplitude claimed."
+
+[[skip]]
+result = "R771"
+why = "Exact finite-dimensional estimates, no claim of mathematical priority."

@@ -784,6 +784,12 @@ None of this says whether a result matters, or whether specialists already know 
 | [R763](#r763) | The six-monomial invariant reduced Gaussian response has an exact finite-source expression separating reduced normalization p0, cubic saddle p2 and linear fluctuation term p1. A smooth Q-exact O(3) toy preserves its BPS bosonic action and FI-completed partition while physical linear source has nonzero p1. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d310/WARD.md) |
 | [R764](#r764) | At arbitrary numbers of soft bulk axiodilatons the specified local eight-derivative D-term construction obeys the linearly preserved D3 supercharges and has a nonzero simultaneous soft four-open component. Merely extending the missing-supervertex argument to arbitrarily many soft scalars cannot fix the coupling. | 🔗 Conditional | ♻️ Rerunnable | [notes](explorations/five-track-audit/g49-subleading/d310/SOFT.md) |
 | [R765](#r765) | Supersymmetric ND/DN annulus ordinary on-shell zero-momentum mass spin sums vanish in the primary compact analogue; the two relevant theta identities hold. In a properly matched measure-preserving scheme this supports absence of independent charged mass, not zero off-shell normalization shift. | 🔗 Conditional | ♻️ Rerunnable | [notes](explorations/five-track-audit/g49-subleading/d310/README.md) |
+| [R766](#r766) | The projected same-helicity mixed two-photon ND disk has exact pole-subtracted scalar contact α' p[ψ((1+p)/2)−ψ(1/2)] in t-minimal subtraction; no minimal p-linear finite constant, next term α'π²p²/4. In the specified SWY mixed plumbing the additional pole log is −α'p log α. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d311/MIXED-DISK.md) |
+| [R767](#r767) | For the stated leading displaced action, the kinetic-aware mixed NS/R interaction-gradient field change pairs known external stub factors and canonical residues into exact all-source null vector (-16,4,-4,5,1,8). | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d311/FERMION.md) |
+| [R768](#r768) | Specified auxiliary ξ²W² and ξW⁴ horizontal cell projections reduce to rational and elliptic primitives; a local scale interpolation changes bare finite contacts without changing endpoints. Paired auxiliary Gaussian fixes linked sextic and determinant response for any actual matched coefficient. | 🔗 Conditional | ⚪ No separate check | [notes](explorations/five-track-audit/g49-subleading/d311/AUXILIARY.md) |
+| [R769](#r769) | A projected spectator ghost five-open disk ratio T2/T0 contributes +g_s r T2/T0. Horizontal two-form in the indicated chart is exact, reducing to sewing-edge terms; codimension-one vertical form has explicit rational projection while codimension-two fails φ charge. | 🔗 Conditional | ⚪ No separate check | [notes](explorations/five-track-audit/g49-subleading/d311/GHOST.md) |
+| [R770](#r770) | For the specified canonical two-angle mixed source-only annulus after exact ground-state subtraction, the massive quadratic coefficient is zero, every higher even Taylor coefficient is strictly positive, and the integrated massive character is analytic near J=0 (|J|<1/4). | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d311/ANNULUS.md) |
+| [R771](#r771) | The isolated exact cubic form-factor subset admits a bounded first-order radial expansion and first nonuniform Taylor order N+3; leading and specified polynomial separation tails have explicit Gaussian bounds suppressed beyond relative half-order for fixed cutoff. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d311/README.md) |
 
 ## Details
 
@@ -8564,3 +8570,69 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** ♻️ Rerunnable, meaning an exact calculation, or one with every rounding error bounded, decides it, and anyone can run it
 - **Weak point:** Compact analogue not complete noncompact D(-1)/D3 BV computation. Retained poles, nonlinear Q divergence, source and ghost normalization still require matching.
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d310/README.md)
+
+<a id="r766"></a>
+### R766 · 🔗 Conditional
+
+**The projected same-helicity mixed two-photon ND disk has exact pole-subtracted scalar contact α' p[ψ((1+p)/2)−ψ(1/2)] in t-minimal subtraction; no minimal p-linear finite constant, next term α'π²p²/4. In the specified SWY mixed plumbing the additional pole log is −α'p log α.**
+
+- **Why:** ND image Green, spin-current trace, Bose ordering, analytic beta/digamma integrals, exact q/t map and relative factorized residue normalization. Independent analytic check and numerical quadrature.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Projected on-shell source, specific sewing prescription; other finite off-shell/vertical contact, auxiliary and measure terms may contribute. Not full D4F4 or D6F4 correction.
+- **Used in:** [D312](DIRECTIONS.md#d312)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d311/MIXED-DISK.md)
+
+<a id="r767"></a>
+### R767 · ✅ Proved
+
+**For the stated leading displaced action, the kinetic-aware mixed NS/R interaction-gradient field change pairs known external stub factors and canonical residues into exact all-source null vector (-16,4,-4,5,1,8).**
+
+- **Why:** Explicit conformal α^(-2χ²) cubics, canonical Ramond residue and kinetic cross terms, nilpotent coordinate shifts and Gaussian radial identity; same-source contact map independent check.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Restricted shared geometric variation, not proof of full OSFT vertex equivalence. Unmatched independent regular disk and BV normalization terms remain.
+- **Used in:** [D312](DIRECTIONS.md#d312)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d311/FERMION.md)
+
+<a id="r768"></a>
+### R768 · 🔗 Conditional
+
+**Specified auxiliary ξ²W² and ξW⁴ horizontal cell projections reduce to rational and elliptic primitives; a local scale interpolation changes bare finite contacts without changing endpoints. Paired auxiliary Gaussian fixes linked sextic and determinant response for any actual matched coefficient.**
+
+- **Why:** Ghost charge, explicit scales and local b-line, four-twist Green/elliptic nome identity and exact Gaussian. Numerical and symbolic checks; bare constant and relative orientation carefully distinguished.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** Chosen bare charts not full projected/vertical common-scheme couplings. No physical B, β or half-order value established.
+- **Used in:** [D312](DIRECTIONS.md#d312)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d311/AUXILIARY.md)
+
+<a id="r769"></a>
+### R769 · 🔗 Conditional
+
+**A projected spectator ghost five-open disk ratio T2/T0 contributes +g_s r T2/T0. Horizontal two-form in the indicated chart is exact, reducing to sewing-edge terms; codimension-one vertical form has explicit rational projection while codimension-two fails φ charge.**
+
+- **Why:** Gauge-parameter Berezin ratio, SWY ghost basis and exterior determinant, boundary primitive and local antifield b0 calculation. Explicit edge examples.
+- **How it was checked:** ⚪ No separate check, meaning we have no record of anyone but the author checking it
+- **Weak point:** Requires exact same cyclic PCO and local-coordinate scheme across both allowed CP orders plus retained ghost projector; finite projected ratio not evaluated.
+- **Used in:** [D312](DIRECTIONS.md#d312)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d311/GHOST.md)
+
+<a id="r770"></a>
+### R770 · 🔗 Conditional
+
+**For the specified canonical two-angle mixed source-only annulus after exact ground-state subtraction, the massive quadratic coefficient is zero, every higher even Taylor coefficient is strictly positive, and the integrated massive character is analytic near J=0 (|J|<1/4).**
+
+- **Why:** Exact GSO character, theta and Jacobi sn² Fourier weights, comparison to exact light determinant and uniform modulus bounds. Independent oscillator product, theta and quadrature checks. J4=28π⁴ζ(3)/15, J6=2600ζ(6)ζ(3), J8=32004ζ(8)ζ(3); J10 involves level-two cusp L-value.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Constant-background source-only sector, canonical fixed-average angle and ground subtraction; no full connected scattering or four-source coefficient at any unspecified string coupling order inferred.
+- **Used in:** [D312](DIRECTIONS.md#d312)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d311/ANNULUS.md)
+
+<a id="r771"></a>
+### R771 · ✅ Proved
+
+**The isolated exact cubic form-factor subset admits a bounded first-order radial expansion and first nonuniform Taylor order N+3; leading and specified polynomial separation tails have explicit Gaussian bounds suppressed beyond relative half-order for fixed cutoff.**
+
+- **Why:** Positive radial integrals, Gamma recursion, exact incomplete-Gamma expression and direct quadrature; independent index-track tail bound.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Does not control arbitrary nonpolynomial full string action or all source/ghost normalization.
+- **Used in:** [D312](DIRECTIONS.md#d312)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d311/README.md)
