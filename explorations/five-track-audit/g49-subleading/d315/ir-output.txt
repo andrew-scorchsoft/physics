@@ -1,0 +1,12 @@
+P79 position 1/(1536*pi**3*(S + T)**3) at 3,5 1/(786432*pi**3)
+moving cuts 1/(12288*pi**3) times t^6 times 1 -15/2 t +O(t^2)
+t 0.125 long-long 4.428241738277e-12 sum 4.100994673818e-8
+t 0.125 long-long 2.373260806608e-11 sum 4.100994673818e-8
+t 0.0625 long-long 1.012031536587e-13 sum 4.100994673818e-8
+t 0.0625 long-long 4.591871314134e-13 sum 4.100994673818e-8
+SWY-normalised massless products through u^4 [15/4, 35/4, 63/8]
+pair threshold pi**3/12288 times (p²)^3 log(p²)
+D3 photon tensor transverse, scalar exchange and seagull cancel
+uniform local remainder powers 3/2, 2 and 3 checked
+scalar mismatch per m_n 3*sqrt(pi)*alpha*t/(2*L)
+finite form-factor mismatch and derivative contact checked
