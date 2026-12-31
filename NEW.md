@@ -4892,3 +4892,11 @@ Every result that still stands is either above or here.
 | [R949](RESULTS.md#r949) | Restricted benchmark, mathematical construction or conditional physical selection from published ingredients; priority not established and no physical IIB half-order result claimed. |
 | [R950](RESULTS.md#r950) | Restricted benchmark, mathematical construction or conditional physical selection from published ingredients; priority not established and no physical IIB half-order result claimed. |
 | [R951](RESULTS.md#r951) | Restricted physical source test and matching obstruction; priority not established and no physical half-order result claimed. |
+| [R952](RESULTS.md#r952) | D363 conditional matching result or mathematical control built from known ingredients. No priority determination or UV-complete physical coefficient. |
+| [R953](RESULTS.md#r953) | D363 conditional matching result or mathematical control built from known ingredients. No priority determination or UV-complete physical coefficient. |
+| [R954](RESULTS.md#r954) | D363 conditional matching result or mathematical control built from known ingredients. No priority determination or UV-complete physical coefficient. |
+| [R955](RESULTS.md#r955) | D363 conditional matching result or mathematical control built from known ingredients. No priority determination or UV-complete physical coefficient. |
+| [R956](RESULTS.md#r956) | D363 conditional matching result or mathematical control built from known ingredients. No priority determination or UV-complete physical coefficient. |
+| [R957](RESULTS.md#r957) | D363 conditional matching result or mathematical control built from known ingredients. No priority determination or UV-complete physical coefficient. |
+| [R958](RESULTS.md#r958) | D363 conditional matching result or mathematical control built from known ingredients. No priority determination or UV-complete physical coefficient. |
+| [R959](RESULTS.md#r959) | D363 conditional matching result or mathematical control built from known ingredients. No priority determination or UV-complete physical coefficient. |

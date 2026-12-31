@@ -5345,7 +5345,7 @@ verdict = "partial"
 [[direction]]
 id = "D363"
 title = "Can the ultraviolet completion of the wrapped M5 fix the D3 four-photon half-order?"
-status = "active"
+status = "done"
 question = "Which marked mixed states and quantum contact terms survive decompactification before weak coupling, and can their charge-one coefficient be fixed or bounded in the same finite subtraction as SWY?"
 why = "The D360 cancellation at finite area and D362 local tests leave physical winding weights and quantum matching undetermined. Brane amplitude specialists need an independent physical probe of the missing coefficient."
 first = "Check the actual neutral brane coupling, spectrum, chiral subtraction and dual marked observable. Test the order of limits. Leave the direct IIB and relative supersymmetry investigation to D364."
@@ -5355,3 +5355,20 @@ spark = "Andrew asked for the ultraviolet-complete M5 route in parallel with the
 closest = "D358 D0-DUAL and CUTOFF, D360 SCOPE, D361 UNITARITY and D362 WRAPPED-MIXED and EVANESCENT."
 searched = "31 December 2026, related searches on M5/KKB/winding and D0/D4/supertrace/wrapped. The protected curvature response calibrates the lattice but lacks photon transition weights."
 notes = "explorations/five-track-audit/g49-subleading/d363/README.md"
+
+outcome = "The full unitary partial-wave estimate excludes escaping real heavy production from a transfer average. With endpoint analyticity and matched infrared inputs there is a sharp inclusive signed moment and a necessary weak-coupling norm test. The physical finite-energy probabilities, chiral Ward restoration and half-order remain open."
+verdict = "partial"
+
+[[direction]]
+id = "D366"
+title = "Can the charge-one D3 inclusive absorption be matched at moving string energy?"
+status = "parked"
+question = "Does a physical first-harmonic absorption or connected D4 displacement calculation give the required order-y⁻¹ᐟ² remainder in the common hard subtraction, including the low-energy endpoint?"
+why = "A real production threshold leaving the spectrum at fixed coupling makes no contribution to the smeared test. The leading instanton itself requires nonuniform spectral behaviour in the subsequent weak-coupling limit under the stated finite-energy hypothesis."
+first = "Reopen with actual axion-dependent finite-energy transition data, a controlled dispersion theorem for the defect, or the interacting four-displacement trace. Test the finite imaginary-energy identity first. Do not duplicate D365's double-top source."
+kill = "A normalised upper or lower estimate through the half-order, or a violation of the endpoint or growth assumptions with an explicit matched contribution. Another choice of scalar spectral weights cannot decide it."
+from = ["R954", "R955", "R956", "R957", "R958"]
+spark = "In D363 the physical absorptive measure has a protected budget, yet rescaling to the first instanton action may force unbounded variation. The two orders of limits distinguish two different ultraviolet questions."
+closest = "D361 UNITARITY, D364 CUTS, D363 FORWARD and ESCAPE, SWY (3.15) and (3.16), 2612.25308 App. D."
+searched = "31 December 2026, D363 source and endpoint surveys, related searches on Stieltjes transforms, Chebyshev extrapolation and signed variation. No physical first-harmonic transition measure identified."
+notes = "explorations/five-track-audit/g49-subleading/d363/FORWARD.md"

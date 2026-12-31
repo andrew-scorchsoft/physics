@@ -62,7 +62,7 @@ In particular [P] has mass dimension −10. This quantity fails even dimensional
 
 Define the nonzero Fourier harmonics of the p sum for q=1 by periodising tempered distributions, discarding the zero-frequency support of polynomials. Equivalently differentiate five times in x, periodise the resulting integrable derivative, and divide by (2πik)⁵ for k≠0. This is an algebraic projection of residue data, not a regularisation of the full physical state sum. At k>0 only 2Wm³ contributes, since m² and m⁴ are polynomials in u. In the transform with phase exp(2πiku),
 
-    FT[(u²+y²)^(n/2)](k)
+    FT[(u²+y²)^(n/2)] at k
       = 2√π (πk/y)^(-(n+1)/2) K_{(n+1)/2}(2πky) / Γ(−n/2) .
 
 A Gaussian integral proves the formula for Re n < −1. Continuation as tempered distributions away from zero frequency gives n=1,3. In particular the transform for n=3 is 3y² K₂(2πky)/(2π² k²). Substitution gives, for **one** q orientation, one w and one polarisation,

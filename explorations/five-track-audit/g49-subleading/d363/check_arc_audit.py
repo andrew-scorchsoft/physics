@@ -80,4 +80,3 @@ if __name__ == "__main__":
     check_window()
     check_disk()
     print("IR multiplicities, normalisation, overlap, 12 levels, 8 Mellin tests and moments pass")
-

@@ -923,6 +923,14 @@ None of this says whether a result matters, or whether specialists already know 
 | [R949](#r949) | For a neutral Einstein-frame charge-one coefficient e^{2πiτ} y^-r the covariant double-top scalar derivative B1B0 multiplies it by r(r−1)/4, removing r=0 and 1 and retaining r=1/2 with −1/16. Log polynomial P(log y) transforms by [P″+(1−2r)P′+r(r−1)P]/4. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d364/SOFT-HESSIAN.md) |
 | [R950](#r950) | A real-analytic radial primitive modular orbit can preserve every fixed leading charged Fourier coefficient and all algebraic perturbative data, add no… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d364/ALL-CHARGE.md) |
 | [R951](#r951) | Actual integrated Dirichlet displacement zero modes at opposite transverse transfer obey the constant shift Ward identity. A fixed-gap on-shell… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d364/FLUX-SOFT.md) |
+| [R952](#r952) | In the crossed soft limit the equal-chirality two-photon shape residue on a regular mixed BPS particle is κ₉² y(∂y−iσ∂x)M² per polarisation. The… | 🔗 Conditional | ⚪ No separate check | [notes](explorations/five-track-audit/g49-subleading/d363/BULK.md) |
+| [R953](#r953) | Both crossed triangles in the D362 scalar forest have evanescent poles but no surviving physical winding after full minimal subtraction. For the… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d363/CHIRAL.md) |
+| [R954](#r954) | A connected static D4 displacement response has charge-one normalisation V² exp(−2πy)/(128π² T₃²) after canonical amputation. With the stated transfer… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d363/TRANSFER.md) |
+| [R955](#r955) | In the exact unitary scalar channel the smeared fourth cut tail above energy squared Λ is O(1/(εΛ³)) uniformly over physical final-state subsets. All… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d363/ASYMPTOTIC.md) |
+| [R956](#r956) | In the matched massless D3 and IIB expansion the only continuum cuts through p⁸ are the protected brane-pair and single-bulk cuts. Their first Fourier… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d363/PHYSICAL.md) |
+| [R957](#r957) | With endpoint dispersion and the protected second coefficient, positive transfer smearing gives a forward probability with flat axion marginal. Every… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d363/FORWARD.md) |
+| [R958](#r958) | Approximating one on a fixed positive interval by a Stieltjes transform of a signed zero-mass measure to uniform error E requires and permits variation… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d363/ESCAPE.md) |
+| [R959](#r959) | Crossing, identical-scalar elastic disks, the canonical tree and full leading logarithm still admit a finite-exponential-type analytic control with an… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d363/AUDIT-EXAMPLE.md) |
 
 ## Details
 
@@ -9831,7 +9839,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Independent DBI and t8 spinor normalisations, physical two-state gluings, graph factor 1/2, independent log-product and Poisson lattice transforms, open-cut check and exact coefficients.
 - **How it was checked:** ✍️ Worked out again (see check legend above)
 - **Weak point:** This is a leading EFT lattice continuation, not the complete physical amplitude. Small-torus ultraviolet completion, other states and higher loops are not controlled.
-- **Used in:** [D359](DIRECTIONS.md#d359), [D360](DIRECTIONS.md#d360), [D361](DIRECTIONS.md#d361)
+- **Used in:** [D359](DIRECTIONS.md#d359), [D360](DIRECTIONS.md#d360), [D361](DIRECTIONS.md#d361), [D363](DIRECTIONS.md#d363)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d358/BLIND-BUBBLE.md)
 
 <a id="r917"></a>
@@ -9875,7 +9883,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Exact periodic product determinant, image expansion, Bessel worldline identity, independent quadrature and divisor checks.
 - **How it was checked:** 👀 Read only (see check legend above)
 - **Weak point:** Restricted constant-flux/Gaussian response, not full marked D0 source. The joint path is not physical IIB decompactification.
-- **Used in:** [D359](DIRECTIONS.md#d359)
+- **Used in:** [D359](DIRECTIONS.md#d359), [D363](DIRECTIONS.md#d363)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d358/D0-DUAL.md)
 
 <a id="r921"></a>
@@ -10025,7 +10033,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Primary photon/brane dispersion and D-instanton cut sources; protected open and leading bulk power count and codimension-six phase measure.
 - **How it was checked:** 👀 Read only (see check legend above)
 - **Weak point:** Full massless cut exhaustion, arc, inclusive-to-local matching and higher energy absorptive data not established.
-- **Used in:** [D362](DIRECTIONS.md#d362)
+- **Used in:** [D362](DIRECTIONS.md#d362), [D363](DIRECTIONS.md#d363)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d361/SEARCH.md)
 
 <a id="r935"></a>
@@ -10089,6 +10097,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Independent source cone and projector check, exact winding differentiation, matched endpoint/LSZ algebra and cold audit.
 - **How it was checked:** ✍️ Worked out again (see check legend above)
 - **Weak point:** Canonical physical oscillator prescription, not general off-shell PST/Sen measure or actual UV normalization.
+- **Used in:** [D363](DIRECTIONS.md#d363)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d362/MATCHING.md)
 
 <a id="r941"></a>
@@ -10099,6 +10108,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Independent direct Schwinger beta integral and nested subgraph dimension shift, cross-check of physical SUSY companion requirement.
 - **How it was checked:** ✍️ Worked out again (see check legend above)
 - **Weak point:** Toy not physical M5; covariant local SUSY matched subvertices are constrained by R939; no physical half-order.
+- **Used in:** [D363](DIRECTIONS.md#d363)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d362/EVANESCENT.md)
 
 <a id="r942"></a>
@@ -10109,7 +10119,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Independent exact resolvent and real-axis Fourier derivation, uniform concavity inequality, mass/projector checks and numerical tests.
 - **How it was checked:** ✍️ Worked out again (see check legend above)
 - **Weak point:** Mass formula physical, scalar log and weights not established for four-open brane response; mixed states not excluded by the protected bulk trace alone.
-- **Used in:** [D364](DIRECTIONS.md#d364)
+- **Used in:** [D364](DIRECTIONS.md#d364), [D363](DIRECTIONS.md#d363)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d362/WRAPPED-MIXED.md)
 
 <a id="r943"></a>
@@ -10201,3 +10211,88 @@ None of this says whether a result matters, or whether specialists already know 
 - **How it was checked:** ✍️ Worked out again (see check legend above)
 - **Weak point:** Not a canonical BV/quantum hard subtraction or uniform infinite tower proof; finite exchange reassignments, unphysical states and sewing weights not controlled.
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d364/FLUX-SOFT.md)
+
+<a id="r952"></a>
+### R952 · 🔗 Conditional
+
+**In the crossed soft limit the equal-chirality two-photon shape residue on a regular mixed BPS particle is κ₉² y(∂y−iσ∂x)M² per polarisation. The minimal oscillator pair has a nonzero ordinary pole norm and zero identity supertrace.**
+
+- **Why:** Canonical torus reduction, relativistic on-shell mass variation, spin counting and explicit tensor and Fourier checks. The spectrum note separately computes the level arithmetic and shear projection.
+- **How it was checked:** ⚪ No separate check (see check legend above)
+- **Weak point:** Requires a regular elastic pole at a marginal threshold. Neither the timelike regular part nor the marked four-open response follows.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d363/BULK.md)
+
+<a id="r953"></a>
+### R953 · 🔗 Conditional
+
+**Both crossed triangles in the D362 scalar forest have evanescent poles but no surviving physical winding after full minimal subtraction. For the leading local tensor sector a matched marked-edge forest and the restored physical six-leg Ward identity suffice for the fixed-area cancellation.**
+
+- **Why:** Residues by two parameter calculations, a separate chiral audit, forward scaling and opening the last propagator after subgraph matching.
+- **How it was checked:** 👀 Read only (see check legend above)
+- **Weak point:** The scalar example is a regulator control. The nonlinear quantum measure, Ward restoration, inflow and nonlocal completion are not derived.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d363/CHIRAL.md)
+
+<a id="r954"></a>
+### R954 · 🔗 Conditional
+
+**A connected static D4 displacement response has charge-one normalisation V² exp(−2πy)/(128π² T₃²) after canonical amputation. With the stated transfer and edge conditions a completed density 1+a√e gives the relative half coefficient a/(2√2).**
+
+- **Why:** Cyclic resolvents, neutral denominator, virtual insertions, direct tensor normalisation, noncommuting finite spectra, the curvature check and an independent inverse-Laplace audit.
+- **How it was checked:** ✍️ Worked out again (see check legend above)
+- **Weak point:** The interacting matrix elements, the continuum and the short-circle limit are missing. The threshold test does not identify the response with an index.
+- **Used in:** [D366](DIRECTIONS.md#d366)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d363/TRANSFER.md)
+
+<a id="r955"></a>
+### R955 · 🔗 Conditional
+
+**In the exact unitary scalar channel the smeared fourth cut tail above energy squared Λ is O(1/(εΛ³)) uniformly over physical final-state subsets. All production thresholds above c(y)/A therefore disappear at fixed transfer scale before the soft limit.**
+
+- **Why:** Two Legendre integrations, change of crossed physical energy before smearing, independent cut reconstruction, sharp angular controls. The arc note excludes an entire quartic under additional subexponential growth.
+- **How it was checked:** ✍️ Worked out again (see check legend above)
+- **Weak point:** A bound on real production cannot exclude virtual shifts in light transitions. No exact analytic growth theorem for the string defect.
+- **Used in:** [D366](DIRECTIONS.md#d366)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d363/ASYMPTOTIC.md)
+
+<a id="r956"></a>
+### R956 · 🔗 Conditional
+
+**In the matched massless D3 and IIB expansion the only continuum cuts through p⁸ are the protected brane-pair and single-bulk cuts. Their first Fourier jump vanishes. A shrinking-window fourth difference then needs only physical-angle interference data.**
+
+- **Why:** Independent graph and final-state multiplicity counting, compact jump identity and exact finite-angle Mellin reconstruction of the disk pole weights.
+- **How it was checked:** ✍️ Worked out again (see check legend above)
+- **Weak point:** Requires the distributional infrared expansion, physical crossing, the stated dispersion and common hard subtraction. No full energy-dependent instanton transitions computed.
+- **Used in:** [D366](DIRECTIONS.md#d366)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d363/PHYSICAL.md)
+
+<a id="r957"></a>
+### R957 · 🔗 Conditional
+
+**With endpoint dispersion and the protected second coefficient, positive transfer smearing gives a forward probability with flat axion marginal. Every nonzero harmonic of a fourth production tail is bounded by 1/(2πT₃Λ²). A single neutral log and regular charged Euclidean expansion give a sharp signed infrared moment.**
+
+- **Why:** Exact crossed positive kernel, Fatou and domination, a second proof of the sharp phase bound, two-triple reconstruction and an independently checked Tauberian limit.
+- **How it was checked:** ✍️ Worked out again (see check legend above)
+- **Weak point:** No pointwise forward Regge estimate is used, but endpoint analyticity and matching still need physical justification. The bound reaches the required weak-coupling precision only at an exponentially high cutoff.
+- **Used in:** [D366](DIRECTIONS.md#d366)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d363/FORWARD.md)
+
+<a id="r958"></a>
+### R958 · 🔗 Conditional
+
+**Approximating one on a fixed positive interval by a Stieltjes transform of a signed zero-mass measure to uniform error E requires and permits variation of order log²(1/E). In the forward representation a power-rate fixed-string-energy leading instanton therefore requires at least log² y rescaled variation.**
+
+- **Why:** Chebyshev rational test and Lagrange extrapolation, separate examination of the lower bound, paired finite-measure construction and exact residue checks.
+- **How it was checked:** 👀 Read only (see check legend above)
+- **Weak point:** The fixed-energy hypothesis is stronger than a local coefficient. The matching upper bound is for measures only, with no physical string completion. No inference of the actual half-order.
+- **Used in:** [D366](DIRECTIONS.md#d366)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d363/ESCAPE.md)
+
+<a id="r959"></a>
+### R959 · 🔗 Conditional
+
+**Crossing, identical-scalar elastic disks, the canonical tree and full leading logarithm still admit a finite-exponential-type analytic control with an arbitrary charge-one half shift and unchanged jumps.**
+
+- **Why:** The first profile fails the physical zeroth disk. A modified positive Stieltjes profile has uniform slack, checked independently against both infrared cuts and the entire addition.
+- **How it was checked:** ✍️ Worked out again (see check legend above)
+- **Weak point:** No common inelastic analytic completion, higher infrared matching or modular string amplitude. It tests a proposed weakening of the growth hypothesis only.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d363/AUDIT-EXAMPLE.md)
