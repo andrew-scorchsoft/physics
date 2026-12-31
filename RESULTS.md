@@ -923,6 +923,12 @@ None of this says whether a result matters, or whether specialists already know 
 | [R949](#r949) | For a neutral Einstein-frame charge-one coefficient e^{2πiτ} y^-r the covariant double-top scalar derivative B1B0 multiplies it by r(r−1)/4, removing r=0 and 1 and retaining r=1/2 with −1/16. Log polynomial P(log y) transforms by [P″+(1−2r)P′+r(r−1)P]/4. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d364/SOFT-HESSIAN.md) |
 | [R950](#r950) | A real-analytic radial primitive modular orbit can preserve every fixed leading charged Fourier coefficient and all algebraic perturbative data, add no… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d364/ALL-CHARGE.md) |
 | [R951](#r951) | Actual integrated Dirichlet displacement zero modes at opposite transverse transfer obey the constant shift Ward identity. A fixed-gap on-shell… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d364/FLUX-SOFT.md) |
+| [R970](#r970) | The ordinary canonical coordinate scalar cubic sew for two on-shell same-top soft waves has a finite inverse-pole term which converts the direct source… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d365/TOP-SOURCE.md) |
+| [R971](#r971) | Within the actual leading SWY saturated collective measure with fixed Einstein displacement, the double-top source cumulants cancel. Direct/product… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d365/MEASURE-TOP.md) |
+| [R972](#r972) | The known displaced ξW fixed-stub cell gives nonzero normalized double-top response −3m₂ ε/16+O(ε³), ε=4 log(α_stub)√a. Exact invertible coordinate… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d365/MEASURE-TOP.md) |
+| [R973](#r973) | In canonical local D3 Maxwell/axion and IIB scalar theory the simultaneous same-top soft external-leg sequential and quadratic cancelled propagators… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d365/SOFT-CUTS.md) |
+| [R974](#r974) | An exact complex canonical same-top τ-fixed geodesic makes g_B affine. A pure-DD two-NSNS dilaton screen disk gives distinct finite cap constants under… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d365/TRANSPORT.md) |
+| [R975](#r975) | For generic local on-shell p8 four-open two-top anti-MRV kinematics there is a unique nonzero polynomial up to overall normalization. Explicit p9 and… | ✅ Proved | ♻️ Rerunnable | [notes](explorations/five-track-audit/g49-subleading/d365/ANTIMRV.md) |
 
 ## Details
 
@@ -8692,7 +8698,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Bose symmetric little-group invariant exterior seed, polynomial momentum-conserving soft path, exact 768 exterior coefficient extended to each scalar subset and sixteen finite checks.
 - **How it was checked:** ♻️ Rerunnable (see check legend above)
 - **Weak point:** Preserved linear Ward identities only; nonlinear broken symmetries, factorisation across multiplicities and exact UV matching may impose further constraints. No specialist check or novelty claim.
-- **Used in:** [D311](DIRECTIONS.md#d311), [D364](DIRECTIONS.md#d364)
+- **Used in:** [D311](DIRECTIONS.md#d311), [D364](DIRECTIONS.md#d364), [D365](DIRECTIONS.md#d365)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d310/SOFT.md)
 
 <a id="r765"></a>
@@ -9172,7 +9178,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Actual GS oscillator charge representation and relative triality, independent Clifford trace and Eisenstein derivative, Mellin cancellation and direct quadrature; separate hostile check of the oscillator algebra.
 - **How it was checked:** ✍️ Worked out again (see check legend above)
 - **Weak point:** The geometric boundary-state source and physical covariant off-shell projected BV prescription have not been identified; no physical S0 or complete amplitude claim.
-- **Used in:** [D346](DIRECTIONS.md#d346), [D358](DIRECTIONS.md#d358), [D364](DIRECTIONS.md#d364)
+- **Used in:** [D346](DIRECTIONS.md#d346), [D358](DIRECTIONS.md#d358), [D364](DIRECTIONS.md#d364), [D365](DIRECTIONS.md#d365)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d345/ANNULUS.md)
 
 <a id="r856"></a>
@@ -9183,7 +9189,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Exact even/odd trace algebra, vanishing weighted nested commutator and independent triality and Mellin referee. With homogeneous Fourier continuation and matching measure this predicts zero linear saturated h slopes.
 - **How it was checked:** ✍️ Worked out again (see check legend above)
 - **Weak point:** Covariant continuation to a common source chart, independently integrated momenta, and local inverse-propagator contacts remain unproved.
-- **Used in:** [D346](DIRECTIONS.md#d346), [D364](DIRECTIONS.md#d364)
+- **Used in:** [D346](DIRECTIONS.md#d346), [D364](DIRECTIONS.md#d364), [D365](DIRECTIONS.md#d365)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d345/ANNULUS.md)
 
 <a id="r857"></a>
@@ -9776,7 +9782,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Finite-chart NS and Ramond Wick contractions, exact rational and integrated primitive checks, independent low-order expansion and quadrature.
 - **How it was checked:** ✍️ Worked out again (see check legend above)
 - **Weak point:** One lifted fermion on one marked patch. Other mixed states, the global cap and the higher marked physical projection remain open.
-- **Used in:** [D357](DIRECTIONS.md#d357), [D358](DIRECTIONS.md#d358)
+- **Used in:** [D357](DIRECTIONS.md#d357), [D358](DIRECTIONS.md#d358), [D365](DIRECTIONS.md#d365)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d356/SEW.md)
 
 <a id="r912"></a>
@@ -10180,6 +10186,7 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Independent modular weight and geodesic normal-coordinate derivations; symbolic chirality and logarithm checks.
 - **How it was checked:** ✍️ Worked out again (see check legend above)
 - **Weak point:** Only a conditional physical soft detector after matching canonical sources and finite soft thresholds; not a Ward identity requiring the unknown term to vanish.
+- **Used in:** [D365](DIRECTIONS.md#d365)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d364/SOFT-HESSIAN.md)
 
 <a id="r950"></a>
@@ -10200,4 +10207,65 @@ None of this says whether a result matters, or whether specialists already know 
 - **Why:** Exact contour current and position derivative, analytic long projector, moving pole kinematics and independent cutoff/weighted-trace counterexamples.
 - **How it was checked:** ✍️ Worked out again (see check legend above)
 - **Weak point:** Not a canonical BV/quantum hard subtraction or uniform infinite tower proof; finite exchange reassignments, unphysical states and sewing weights not controlled.
+- **Used in:** [D365](DIRECTIONS.md#d365)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d364/FLUX-SOFT.md)
+
+<a id="r970"></a>
+### R970 · ✅ Proved
+
+**The ordinary canonical coordinate scalar cubic sew for two on-shell same-top soft waves has a finite inverse-pole term which converts the direct source Taylor variation into its covariant Hessian; for the classical holomorphic D-instanton factor the two terms cancel exactly.**
+
+- **Why:** Actual IIB scalar sigma-model cubic contractions, closed TT sewing, normal-coordinate derivative, independent cold algebra check.
+- **How it was checked:** ✍️ Worked out again (see check legend above)
+- **Weak point:** Ordinary local scalar sector; not the completed physical mixed disk/annulus soft matching or full coefficient.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d365/TOP-SOURCE.md)
+
+<a id="r971"></a>
+### R971 · ✅ Proved
+
+**Within the actual leading SWY saturated collective measure with fixed Einstein displacement, the double-top source cumulants cancel. Direct/product contributions in raw auxiliary, post-auxiliary and integrated displacement charts are respectively ±9/16, ∓17/16 and ∓7/8, with zero total. A regular relative half contribution is not killed by this filter.**
+
+- **Why:** Independent auxiliary contour Gaussian and mixed radial gamma integrals; exact chart scaling, Jacobian and shifted shape checks.
+- **How it was checked:** ✍️ Worked out again (see check legend above)
+- **Weak point:** Leading action and prescribed measure only; does not establish other interacting quantum source contributions.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d365/MEASURE-TOP.md)
+
+<a id="r972"></a>
+### R972 · 🔗 Conditional
+
+**The known displaced ξW fixed-stub cell gives nonzero normalized double-top response −3m₂ ε/16+O(ε³), ε=4 log(α_stub)√a. Exact invertible coordinate transport moves the same half term into a measure/source Jacobian; variable-stub detector shift determines necessary opposite compensation.**
+
+- **Why:** Exact displaced coefficient derivative, uniform one-sided radial bound, two coordinate quadratures and independent Taylor moment check.
+- **How it was checked:** ✍️ Worked out again (see check legend above)
+- **Weak point:** Actual specified cell and regular local displacement chart only. Physical complementary finite contact/measure and boundary matching not computed; not a physical nonzero half.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d365/MEASURE-TOP.md)
+
+<a id="r973"></a>
+### R973 · 🔗 Conditional
+
+**In canonical local D3 Maxwell/axion and IIB scalar theory the simultaneous same-top soft external-leg sequential and quadratic cancelled propagators cancel raw photon normalization; the scalar merge is the sigma connection and TT graviton cubic vanishes. Regular protected lower source sewings have integer coupling powers.**
+
+- **Why:** Exact generic soft-current two helicities and recoil paths, scalar/graviton contractions and radial IR bound, independent cold audit.
+- **How it was checked:** ✍️ Worked out again (see check legend above)
+- **Weak point:** Matched local source and generic soft chart; does not prove common finite mixed DD/ND quantum hard matching or uniform full tower.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d365/SOFT-CUTS.md)
+
+<a id="r974"></a>
+### R974 · 🔗 Conditional
+
+**An exact complex canonical same-top τ-fixed geodesic makes g_B affine. A pure-DD two-NSNS dilaton screen disk gives distinct finite cap constants under incomplete power-edge subtraction, and the symmetric zero-momentum RR representative loses constant C0. Completing finite source/LSZ/exceptional phase transport is essential.**
+
+- **Why:** Geodesic, exact matter Beta relation and total-derivative edge, RR primary-source comparison and independent transport audit.
+- **How it was checked:** ✍️ Worked out again (see check legend above)
+- **Weak point:** Fixed incomplete cap prescription, not an ambiguity of fully matched physical string amplitude; full BRST/ghost/vertical cells uncomputed.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d365/TRANSPORT.md)
+
+<a id="r975"></a>
+### R975 · ✅ Proved
+
+**For generic local on-shell p8 four-open two-top anti-MRV kinematics there is a unique nonzero polynomial up to overall normalization. Explicit p9 and p10 local seven- and eight-point seeds satisfy the first two transverse scalar soft Ward recursions in the stated class.**
+
+- **Why:** Polynomial denominator exclusion, little-group/Bose constraints, exact Grassmann computations and 7584 generic interpolation coefficient tests for the second recursion.
+- **How it was checked:** ♻️ Rerunnable (see check legend above)
+- **Weak point:** Not the full nonlinear broken supersymmetry completion or physical charged coupling; protected residues alone do not fix it.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d365/ANTIMRV.md)

@@ -4892,3 +4892,9 @@ Every result that still stands is either above or here.
 | [R949](RESULTS.md#r949) | Restricted benchmark, mathematical construction or conditional physical selection from published ingredients; priority not established and no physical IIB half-order result claimed. |
 | [R950](RESULTS.md#r950) | Restricted benchmark, mathematical construction or conditional physical selection from published ingredients; priority not established and no physical IIB half-order result claimed. |
 | [R951](RESULTS.md#r951) | Restricted physical source test and matching obstruction; priority not established and no physical half-order result claimed. |
+| [R970](RESULTS.md#r970) | Restricted mathematical source identity or actual selected-cell benchmark using published ingredients; priority not established and no physical IIB half-order result claimed. |
+| [R971](RESULTS.md#r971) | Restricted mathematical source identity or actual selected-cell benchmark using published ingredients; priority not established and no physical IIB half-order result claimed. |
+| [R972](RESULTS.md#r972) | Restricted mathematical source identity or actual selected-cell benchmark using published ingredients; priority not established and no physical IIB half-order result claimed. |
+| [R973](RESULTS.md#r973) | Restricted mathematical source identity or actual selected-cell benchmark using published ingredients; priority not established and no physical IIB half-order result claimed. |
+| [R974](RESULTS.md#r974) | Restricted mathematical source identity or actual selected-cell benchmark using published ingredients; priority not established and no physical IIB half-order result claimed. |
+| [R975](RESULTS.md#r975) | Restricted mathematical source identity or actual selected-cell benchmark using published ingredients; priority not established and no physical IIB half-order result claimed. |

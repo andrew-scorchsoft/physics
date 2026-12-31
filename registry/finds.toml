@@ -5645,3 +5645,27 @@ why = "Restricted benchmark, mathematical construction or conditional physical s
 [[skip]]
 result = "R951"
 why = "Restricted physical source test and matching obstruction; priority not established and no physical half-order result claimed."
+
+[[skip]]
+result = "R970"
+why = "Restricted mathematical source identity or actual selected-cell benchmark using published ingredients; priority not established and no physical IIB half-order result claimed."
+
+[[skip]]
+result = "R971"
+why = "Restricted mathematical source identity or actual selected-cell benchmark using published ingredients; priority not established and no physical IIB half-order result claimed."
+
+[[skip]]
+result = "R972"
+why = "Restricted mathematical source identity or actual selected-cell benchmark using published ingredients; priority not established and no physical IIB half-order result claimed."
+
+[[skip]]
+result = "R973"
+why = "Restricted mathematical source identity or actual selected-cell benchmark using published ingredients; priority not established and no physical IIB half-order result claimed."
+
+[[skip]]
+result = "R974"
+why = "Restricted mathematical source identity or actual selected-cell benchmark using published ingredients; priority not established and no physical IIB half-order result claimed."
+
+[[skip]]
+result = "R975"
+why = "Restricted mathematical source identity or actual selected-cell benchmark using published ingredients; priority not established and no physical IIB half-order result claimed."
