@@ -6,7 +6,8 @@ Use t=log y and F(t)=R(exp t) with the instanton exponential removed as in [PROB
 
 Choose any one fixed L>0. Put r=exp(−L/2), and form the positive kernel and integral
 
-    K_L = 1_[0,L] * (exp(u−L) 1_[0,L](u)),
+    I_L(u) = 1 for 0 ≤ u ≤ L, and 0 otherwise,
+    K_L = I_L * (exp(u−L) I_L(u)),
     B(t) = 4 ∫₀^(2L) K_L(u) Q(t+u) du .
 
 Here * denotes convolution. Require only that integrating 4Q−F″−F′ against this kernel gives o(exp(−t/2)). Use locally absolutely continuous F′, or a distributional version for which the endpoint differences are well defined. With EF(t)=F(t+L), integration on the first interval takes ∂t to E−1, and on the second takes ∂t+1 to E−r². Hence
