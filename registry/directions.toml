@@ -5084,7 +5084,7 @@ verdict = "PARTIAL. Both restricted routes favour zero. The common quantum proje
 [[direction]]
 id = "D348"
 title = "Does the physical mixed-threshold integral preserve the protected comparison?"
-status = "idea"
+status = "active"
 question = "At charge one, what is the weighted sum of the projected measure and finite source mismatch on h of order √a and |W₀| of order 1/√a in the same hard D3 prescription?"
 why = "A bounded smooth density family can evade every fixed-separation power and all 21 spectator increments. The physical light push-forward could settle both the geometric transfer and the finite Ward comparison."
 first = "Retain the entire mixed ground complex in the SWY external-state prescription. Derive the first joint differential of the heavy BV push-forward including source antifields, then integrate the scaled mismatch with the complementary hard cell and bound the exterior on the same cycle. Use the two-form mark as a cross-check."
