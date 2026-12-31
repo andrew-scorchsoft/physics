@@ -7237,3 +7237,12 @@ checked = "software"
 claim = "The finite D330 coalesced classical RR representative has a momentum-dependent Fourier kernel including an exponential-integral term with a logarithmic expansion, despite constant total charge. The exterior line has finite second and logarithmically divergent fourth moment."
 why = "Exact Gaussian mixture transform and independent radial/Bessel integrations, matched D330 Chern-character coefficients."
 weak = "Finite tachyon tangent coordinates, not transverse χ separation or the actual quantum physical soft source."
+
+[[result]]
+id = "R864"
+exploration = "explorations/five-track-audit/g49-subleading/d315/CLAUDE-REPORT.md"
+status = "conditional"
+checked = "author"
+claim = "In the D315 reduced class with its two protected zeros, the half-order is c½/m₂=(2p₂+3e₂−4e₁+e₀)/3 with p₂=B+2C+4E, without the separated slopes. If the BPS saddle fixes p₂=0 and a soft modulus acts as a τ derivative, it vanishes and 5S₀−7S₁+3S₂=0."
+why = "Exact elimination for arbitrary A to F and eₙ. The geometric slopes in D345 are zero too, reached from a different input."
+weak = "Extends the 2p₂/3 form already in D312. The BPS transfer to the projected action, the soft relation in one subtraction and uniformity are assumed. No physical coefficient follows."
