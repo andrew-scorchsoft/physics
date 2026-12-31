@@ -113,6 +113,7 @@ We used these for one search and stored only small results. Each list says who m
 - [data-anomalies/precision-numbers](explorations/data-anomalies/precision-numbers/SOURCES.md)
 - [data-anomalies/pulsars-and-microwave-sky](explorations/data-anomalies/pulsars-and-microwave-sky/SOURCES.md)
 - [fat-graviton](explorations/fat-graviton/SOURCES.md)
+- [five-track-audit/g49-subleading/d348](explorations/five-track-audit/g49-subleading/d348/SOURCES.md)
 - [one-force](explorations/one-force/SOURCES.md)
 - [records-complexity-spacetime-synthesis](explorations/records-complexity-spacetime-synthesis/SOURCES.md)
 

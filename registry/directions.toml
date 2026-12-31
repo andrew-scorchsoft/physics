@@ -5084,7 +5084,7 @@ verdict = "PARTIAL. Both restricted routes favour zero. The common quantum proje
 [[direction]]
 id = "D348"
 title = "Does the physical mixed-threshold integral preserve the protected comparison?"
-status = "idea"
+status = "done"
 question = "At charge one, what is the weighted sum of the projected measure and finite source mismatch on h of order √a and |W₀| of order 1/√a in the same hard D3 prescription?"
 why = "A bounded smooth density family can evade every fixed-separation power and all 21 spectator increments. The physical light push-forward could settle both the geometric transfer and the finite Ward comparison."
 first = "Retain the entire mixed ground complex in the SWY external-state prescription. Derive the first joint differential of the heavy BV push-forward including source antifields, then integrate the scaled mismatch with the complementary hard cell and bound the exterior on the same cycle. Use the two-form mark as a cross-check."
@@ -5093,4 +5093,20 @@ from = ["R874", "R875"]
 spark = "D347 recovers a leading contact distribution missed by pointwise integration. Its joint referee constructed an undetectable change of the next coefficient which fails a specific smoothness test in physical variables."
 closest = "SWY 2602.21281v1 (2.12–27), (3.3–16); MSV 1907.10632v2 §§1,5; Sen 2407.06278v2; LSWY 1503.02077v3 §2.5."
 searched = "31 December 2026 D347 source ledger and follow-up on fermionic displacement, mixed-source threshold, disk rank, D3 amplitude and later SWY citations. No complete physical weighted calculation located."
-notes = "explorations/five-track-audit/g49-subleading/d347/README.md"
+notes = "explorations/five-track-audit/g49-subleading/d348/README.md"
+outcome = "The leading retained complex owns the closing Hessian; analytic charged local remainder and exact source-jet weights are controlled under explicit hypotheses. Stronger rational/stationary controls delimit those assumptions. Two independent RR disk derivations agree on the finite-momentum scalar form factor. Regular ordinary open continuum narrowed to a cancelling abelian cubic and affine channels."
+verdict = "PARTIAL. Actual local RR source result and restricted regularity/continuum exclusions; no complete physical half-order or physical counterexample."
+
+[[direction]]
+id = "D349"
+title = "Can the actual marked compact BV jet and joined hard source be evaluated in one physical projection?"
+status = "idea"
+question = "At charge one, can the compact source-dependent neutral determinant, mixed two-photon disk, quantum canonical source-antifield transport and complementary hard finite cells be combined to compute the one weighted half-order number?"
+why = "D348 excludes an extra closing Gaussian in the leading retained complex and supplies a directly cross-checked RR scalar source. The analyticity and regular ordinary open continuum tests narrow the missing physical inputs to marked compact coefficients, full grade/cycle exhaustion and the common hard restriction."
+first = "Use the actual marked connected BV derivative in D348 BV and GRAPH-REVIEW, test two fixed cuts with all vertical/exceptional contacts, explicitly evaluate the compact mixed two-photon and neutral source jets, and match remaining bulk/hard finite cells at generic momenta. Audit the RR calibration independently and use nine source kernels for the integrated remainder."
+kill = "A completed physical weighted half-order or a real string contribution obstructing cancellation. A background saddle, scalar-only regularity or another nonphysical countermodel is insufficient."
+from = ["R876", "R877", "R878", "R879"]
+spark = "D348 isolated physical ownership of the apparent threshold pole; matching the quantum marked source and compact disk now dominates."
+closest = "SWY 2602.21281v1; MSV 1907.10632v2; Sen 1609.00459v1 and 2407.06278v2; Agmon 2205.00609v1; LSWY 1503.02077v3; D348 SEARCH."
+searched = "31 December 2026: D348 fixed-cut Wilsonian source construction, D3 localised continuum, scalar RR/NS disk and boundary-changing literature. The complete physical marked comparison was not found."
+notes = "explorations/five-track-audit/g49-subleading/d348/README.md"
