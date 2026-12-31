@@ -4908,7 +4908,7 @@ verdict = "PARTIAL. Invariant quotient and conditional reductions, not a full ph
 [[direction]]
 id = "D310"
 title = "Can the physical first subleading D3 instanton source satisfy the exact Gaussian Ward identity?"
-status = "idea"
+status = "done"
 question = "Can physical OSFT matching fix the reduced partition normalization and exact source Ward identity or all remaining invariant combinations in the half-order amplitude?"
 why = "D309 constrains a bosonic invariant under a compact BPS matching hypothesis but neither the reduced normalization nor source moment is protected by lower on-shell physical amplitudes."
 first = "Independently reconstruct the matched off-shell charge, measure and constant-source limit; alternatively compute p0+2p1+4p2 in the same regulator including all other allowed sectors."
@@ -4917,4 +4917,20 @@ from = ["R758", "R759", "R760"]
 spark = "D309 source quotient and conditional BPS reduction leave two invariant components even if the BPS bridge holds."
 closest = "Green–Gutperle hep-th/0002011 §§3–5; Hollowood–Khoze hep-th/0011247 §4; SWY 2602.21281; Maccaferri–Vošmera 2103.04921."
 searched = "31 December 2026: D309 primary-source follow-up; no complete physical matching found."
-notes = "explorations/five-track-audit/g49-subleading/d309/README.md"
+notes = "explorations/five-track-audit/g49-subleading/d310/README.md"
+outcome = "Exact common mixed NS propagator tree and loop/measure shift cancels for every source moment; positive heat flow preserves all moments of the reduced density, but third derivative cannot be integrated absolutely before chi removal. Infinite-volume BPS saddle and finite-source response narrow remaining physical p0,p1. Linearised arbitrary-soft Ward no-go and raw annulus mass evidence; full physical coefficient not calculated."
+verdict = "PARTIAL. Scheme cancellation and new physical matching constraints; intrinsic finite corrections unresolved."
+
+[[direction]]
+id = "D311"
+title = "Can the exact BPS fluctuation prefactor fix the remaining D3 instanton correction?"
+status = "idea"
+question = "Does a full normalised physical linear-source partition agree with a BPS trace or exact Ward identity in a uniform large-rescaled-source, small-field limit, fixing p0 and p1?"
+why = "D310 isolates a common scheme-null shift and gives an exact finite-source response; the classical BPS saddle does not control the quantum prefactor and has a nonzero ordinary-order quartic constraint."
+first = "Independently audit D310; match absolute ghost/Goldstino and physical source factors in the exact BPS background or compute intrinsic finite residue after eliminating common strip variation."
+kill = "A fully matched physical half-order coefficient or demonstrated obstruction to the physical trace equality; no inference from BPS vacuum alone."
+from = ["R761", "R762", "R763", "R764"]
+spark = "Finite-source invariant response separates cubic saddle from linear fluctuation term; exact Q toy distinguishes protected FI partition and physical source."
+closest = "Green–Gutperle hep-th/0002011; SWY 2602.21281; Hollowood–Khoze hep-th/0011247; Maccaferri–Vošmera 2103.04921; Coudarchet–Partouche 2011.13725."
+searched = "31 December 2026 D310 primary-source review; exact physical trace matching not located."
+notes = "explorations/five-track-audit/g49-subleading/d310/README.md"

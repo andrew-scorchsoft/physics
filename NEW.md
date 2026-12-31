@@ -4735,3 +4735,8 @@ Every result that still stands is either above or here.
 | [R758](RESULTS.md#r758) | Exact technical Gaussian matching quotient; general Gaussian integration by parts is standard, novelty of this application not established. |
 | [R759](RESULTS.md#r759) | Conditional combination of known BPS mass defect and local coordinate analysis; physical matching not established. |
 | [R760](RESULTS.md#r760) | Partial disk and subtraction diagnostic; lacks independent full worldsheet audit and physical result. |
+| [R761](RESULTS.md#r761) | Explicit zero-mode specialization of established quantum scheme independence, with finite heat and integrability diagnostics; no priority claim. |
+| [R762](RESULTS.md#r762) | Conditional expansion and normalization check based on published BPS central charge; no complete physical amplitude. |
+| [R763](RESULTS.md#r763) | Mathematical quotient and illustrative Q-exact counterexample, not established new physical result. |
+| [R764](RESULTS.md#r764) | Explicit arbitrary-multiplicity extension of known D-term freedom, not full nonlinear completion; priority not established. |
+| [R765](RESULTS.md#r765) | Primary literature already proves mass spin-sum cancellation in its compact setting; noncompact transfer partial. |

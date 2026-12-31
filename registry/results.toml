@@ -6733,3 +6733,48 @@ checked = "author"
 claim = "In the stated projected mixed four-Ramond and WML photon components, minimal worldsheet cross-ratio integrands reduce to massless endpoint poles. Pure K/y with retained SWY plumbing subtraction leaves 2K log(alpha), not a zero Wilsonian vertex."
 why = "Bosonised spin and superghost weights, spin-current Ward identity, CP ordering and direct plumbing integral; Gaussian contractions identify nonzero mixed Ramond response."
 weak = "Partial projections and linear source limit, relative phase/normalisation and full consistent BV sewing and measure still require independent audit. Physical coefficient not calculated."
+
+[[result]]
+id = "R761"
+exploration = "explorations/five-track-audit/g49-subleading/d310/README.md"
+status = "proved"
+checked = "again"
+claim = "In the leading single-instanton reduced model the common mixed-NS propagator derivative, with both tree and self-contraction terms, is an exact Gaussian quotient null direction for all source moments. Positive heat flow conserves the full reduced generating integral, but the third unreduced vacuum derivative fails absolute Fubini."
+why = "Explicit expansion and Gaussian reduction give Δ_W(r F_J); Hopf Laplacian and finite normalised heat kernel, independent direct derivation, exact symbolic checks and finite-flow quadrature. Third derivative near hr=0 has nonzero coefficient 1440."
+weak = "Model strip variation and its paired terms, not full geometric OSFT stub change. Does not compute scheme-independent finite vertices or physical amplitude. Positive heat only; no general termwise regulator removal."
+
+[[result]]
+id = "R762"
+exploration = "explorations/five-track-audit/g49-subleading/d310/BPS.md"
+status = "conditional"
+checked = "again"
+claim = "Exact central-charge large-volume D(-1)/D3 defect matches SWY leading canonical twist source normalisation and has a necessary fixed-source next-order quartic saddle shift +g_s j⁴/(192π). It cannot be represented by a purely quadratic bosonic potential at all orders solely by changing integration coordinates."
+why = "Rationalised compact brane mass defect, analytic large-tension ratio limit, exact twist spectrum and series check. Distinct literal-flux source expansion gives different quartic factor."
+weak = "BPS background saddle must match the actual noncompact Wilsonian source scheme. Source-only contacts or other finite interactions can compensate; not four-photon quantum coefficient."
+
+[[result]]
+id = "R763"
+exploration = "explorations/five-track-audit/g49-subleading/d310/WARD.md"
+status = "proved"
+checked = "again"
+claim = "The six-monomial invariant reduced Gaussian response has an exact finite-source expression separating reduced normalization p0, cubic saddle p2 and linear fluctuation term p1. A smooth Q-exact O(3) toy preserves its BPS bosonic action and FI-completed partition while physical linear source has nonzero p1."
+why = "Noncentral Gaussian radial moments and nilpotent fixed-cycle integral with exact exterior algebra. First-order regulator limit dominated, direct checks of moment formulae."
+weak = "Toy not an eight-supercharge string action. Actual physical normalization and source completion remain to be matched, including uniform limits."
+
+[[result]]
+id = "R764"
+exploration = "explorations/five-track-audit/g49-subleading/d310/SOFT.md"
+status = "conditional"
+checked = "rerun"
+claim = "At arbitrary numbers of soft bulk axiodilatons the specified local eight-derivative D-term construction obeys the linearly preserved D3 supercharges and has a nonzero simultaneous soft four-open component. Merely extending the missing-supervertex argument to arbitrarily many soft scalars cannot fix the coupling."
+why = "Bose symmetric little-group invariant exterior seed, polynomial momentum-conserving soft path, exact 768 exterior coefficient extended to each scalar subset and sixteen finite checks."
+weak = "Preserved linear Ward identities only; nonlinear broken symmetries, factorisation across multiplicities and exact UV matching may impose further constraints. No specialist check or novelty claim."
+
+[[result]]
+id = "R765"
+exploration = "explorations/five-track-audit/g49-subleading/d310/README.md"
+status = "conditional"
+checked = "rerun"
+claim = "Supersymmetric ND/DN annulus ordinary on-shell zero-momentum mass spin sums vanish in the primary compact analogue; the two relevant theta identities hold. In a properly matched measure-preserving scheme this supports absence of independent charged mass, not zero off-shell normalization shift."
+why = "Primary 2011.13725 eq (5.23), checked both identities at 80 digits, ordinary SUSY variation and explicit ghost-coordinate half-order shift distinguish mass and measure."
+weak = "Compact analogue not complete noncompact D(-1)/D3 BV computation. Retained poles, nonlinear Q divergence, source and ghost normalization still require matching."

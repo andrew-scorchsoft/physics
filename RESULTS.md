@@ -779,6 +779,11 @@ None of this says whether a result matters, or whether specialists already know 
 | [R758](#r758) | For the specified reduced Gaussian polynomial half-order class of six scalar coefficients, all even source moments depend on three invariant linear combinations; three explicit integration-by-parts directions span the kernel. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d309/README.md) |
 | [R759](#r759) | An analytic local single-hyper cubic constant-background potential matching the even exact compact D(-1)/D3 BPS binding energy is removable through that order by two source-dependent coordinate directions. The four-source quantum response still has two independent invariant components. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d309/README.md) |
 | [R760](#r760) | In the stated projected mixed four-Ramond and WML photon components, minimal worldsheet cross-ratio integrands reduce to massless endpoint poles. Pure K/y with retained SWY plumbing subtraction leaves 2K log(alpha), not a zero Wilsonian vertex. | 🔗 Conditional | ⚪ No separate check | [notes](explorations/five-track-audit/g49-subleading/d309/RAMOND.md) |
+| [R761](#r761) | In the leading single-instanton reduced model the common mixed-NS propagator derivative, with both tree and self-contraction terms, is an exact Gaussian quotient null direction for all source moments. Positive heat flow conserves the full reduced generating integral, but the third unreduced vacuum derivative fails absolute Fubini. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d310/README.md) |
+| [R762](#r762) | Exact central-charge large-volume D(-1)/D3 defect matches SWY leading canonical twist source normalisation and has a necessary fixed-source next-order quartic saddle shift +g_s j⁴/(192π). It cannot be represented by a purely quadratic bosonic potential at all orders solely by changing integration coordinates. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d310/BPS.md) |
+| [R763](#r763) | The six-monomial invariant reduced Gaussian response has an exact finite-source expression separating reduced normalization p0, cubic saddle p2 and linear fluctuation term p1. A smooth Q-exact O(3) toy preserves its BPS bosonic action and FI-completed partition while physical linear source has nonzero p1. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d310/WARD.md) |
+| [R764](#r764) | At arbitrary numbers of soft bulk axiodilatons the specified local eight-derivative D-term construction obeys the linearly preserved D3 supercharges and has a nonzero simultaneous soft four-open component. Merely extending the missing-supervertex argument to arbitrarily many soft scalars cannot fix the coupling. | 🔗 Conditional | ♻️ Rerunnable | [notes](explorations/five-track-audit/g49-subleading/d310/SOFT.md) |
+| [R765](#r765) | Supersymmetric ND/DN annulus ordinary on-shell zero-momentum mass spin sums vanish in the primary compact analogue; the two relevant theta identities hold. In a properly matched measure-preserving scheme this supports absence of independent charged mass, not zero off-shell normalization shift. | 🔗 Conditional | ♻️ Rerunnable | [notes](explorations/five-track-audit/g49-subleading/d310/README.md) |
 
 ## Details
 
@@ -8505,3 +8510,57 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Partial projections and linear source limit, relative phase/normalisation and full consistent BV sewing and measure still require independent audit. Physical coefficient not calculated.
 - **Used in:** [D310](DIRECTIONS.md#d310)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d309/RAMOND.md)
+
+<a id="r761"></a>
+### R761 · ✅ Proved
+
+**In the leading single-instanton reduced model the common mixed-NS propagator derivative, with both tree and self-contraction terms, is an exact Gaussian quotient null direction for all source moments. Positive heat flow conserves the full reduced generating integral, but the third unreduced vacuum derivative fails absolute Fubini.**
+
+- **Why:** Explicit expansion and Gaussian reduction give Δ_W(r F_J); Hopf Laplacian and finite normalised heat kernel, independent direct derivation, exact symbolic checks and finite-flow quadrature. Third derivative near hr=0 has nonzero coefficient 1440.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Model strip variation and its paired terms, not full geometric OSFT stub change. Does not compute scheme-independent finite vertices or physical amplitude. Positive heat only; no general termwise regulator removal.
+- **Used in:** [D311](DIRECTIONS.md#d311)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d310/README.md)
+
+<a id="r762"></a>
+### R762 · 🔗 Conditional
+
+**Exact central-charge large-volume D(-1)/D3 defect matches SWY leading canonical twist source normalisation and has a necessary fixed-source next-order quartic saddle shift +g_s j⁴/(192π). It cannot be represented by a purely quadratic bosonic potential at all orders solely by changing integration coordinates.**
+
+- **Why:** Rationalised compact brane mass defect, analytic large-tension ratio limit, exact twist spectrum and series check. Distinct literal-flux source expansion gives different quartic factor.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** BPS background saddle must match the actual noncompact Wilsonian source scheme. Source-only contacts or other finite interactions can compensate; not four-photon quantum coefficient.
+- **Used in:** [D311](DIRECTIONS.md#d311)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d310/BPS.md)
+
+<a id="r763"></a>
+### R763 · ✅ Proved
+
+**The six-monomial invariant reduced Gaussian response has an exact finite-source expression separating reduced normalization p0, cubic saddle p2 and linear fluctuation term p1. A smooth Q-exact O(3) toy preserves its BPS bosonic action and FI-completed partition while physical linear source has nonzero p1.**
+
+- **Why:** Noncentral Gaussian radial moments and nilpotent fixed-cycle integral with exact exterior algebra. First-order regulator limit dominated, direct checks of moment formulae.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Toy not an eight-supercharge string action. Actual physical normalization and source completion remain to be matched, including uniform limits.
+- **Used in:** [D311](DIRECTIONS.md#d311)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d310/WARD.md)
+
+<a id="r764"></a>
+### R764 · 🔗 Conditional
+
+**At arbitrary numbers of soft bulk axiodilatons the specified local eight-derivative D-term construction obeys the linearly preserved D3 supercharges and has a nonzero simultaneous soft four-open component. Merely extending the missing-supervertex argument to arbitrarily many soft scalars cannot fix the coupling.**
+
+- **Why:** Bose symmetric little-group invariant exterior seed, polynomial momentum-conserving soft path, exact 768 exterior coefficient extended to each scalar subset and sixteen finite checks.
+- **How it was checked:** ♻️ Rerunnable, meaning an exact calculation, or one with every rounding error bounded, decides it, and anyone can run it
+- **Weak point:** Preserved linear Ward identities only; nonlinear broken symmetries, factorisation across multiplicities and exact UV matching may impose further constraints. No specialist check or novelty claim.
+- **Used in:** [D311](DIRECTIONS.md#d311)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d310/SOFT.md)
+
+<a id="r765"></a>
+### R765 · 🔗 Conditional
+
+**Supersymmetric ND/DN annulus ordinary on-shell zero-momentum mass spin sums vanish in the primary compact analogue; the two relevant theta identities hold. In a properly matched measure-preserving scheme this supports absence of independent charged mass, not zero off-shell normalization shift.**
+
+- **Why:** Primary 2011.13725 eq (5.23), checked both identities at 80 digits, ordinary SUSY variation and explicit ghost-coordinate half-order shift distinguish mass and measure.
+- **How it was checked:** ♻️ Rerunnable, meaning an exact calculation, or one with every rounding error bounded, decides it, and anyone can run it
+- **Weak point:** Compact analogue not complete noncompact D(-1)/D3 BV computation. Retained poles, nonlinear Q divergence, source and ghost normalization still require matching.
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d310/README.md)
