@@ -305,6 +305,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D360 · Does the actual leading M5 eight-point tree cancel the p8 double-forward contact?](#d360) | Done | In the two-forward compactified six-dimensional tensor construction, does the complete HSW eight-point tree, including its actual nonlinear contact, yield an analytic p8 four-open amplitude after all singular channels, tadpoles and collapsed denominators are matched? |
 | Not yet | [D361 · Can dispersive positivity or a calibrated scattering measurement distinguish the missing D3 instanton coefficient?](#d361) | Done | Can forward or nonforward photon spectral positivity, cross-charge unitarity and measured lower coefficients constrain the relative square-root coefficient, independently of the D360 M5 eight-particle calculation? |
 | Not yet | [D362 · Can quantum regulator and local subgraph effects spoil the fixed-area tensor two-loop cancellation?](#d362) | Done | Do evanescent numerators, supersymmetric local counterterms, chiral measure effects or LSZ/contact matching introduce a shear-dependent degree-eight coefficient invisible to the D360 six-dimensional cut representative, and can an independent physical matching condition eliminate it? |
+| Not yet | [D364 · Can a direct IIB pair insertion and relative supersymmetry test fix the omitted-state contribution?](#d364) | Done | In a compact Dirichlet D3 description, what is the lowest allowed physical two-closed winding-pair and four-open photon amplitude or cut, including endpoint contact companions and full relative graded state sum? Can its charge-one half-order be determined or excluded without the M5 quantum matching? |
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Done | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
@@ -4633,6 +4634,22 @@ Do evanescent numerators, supersymmetric local counterterms, chiral measure effe
 - **What we saw:** Andrew asked to inspect the running Pro calculation and guide complementary work; its preliminary fixed-area cancellation shifts attention to regulator and short-distance matching.
 - **Closest published work:** Live D360 SEW, LATTICE and SCOPE; D359 CONTACT and TILT; Carrasco–Pavao 2307.16812; Wen–Zhang 2004.02735; HSW 1710.02170. Searched: 31 December 2026 repo search evanescent, counterterm and wrapped M2, read live D360 scope. Independent source review in REGULATOR, SUBGRAPH and WRAPPED-MIXED; no novelty assertion.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d362/README.md](explorations/five-track-audit/g49-subleading/d362/README.md)
+
+<a id="d364"></a>
+### D364 · Can a direct IIB pair insertion and relative supersymmetry test fix the omitted-state contribution?
+
+**Not scored yet · Done**
+
+In a compact Dirichlet D3 description, what is the lowest allowed physical two-closed winding-pair and four-open photon amplitude or cut, including endpoint contact companions and full relative graded state sum? Can its charge-one half-order be determined or excluded without the M5 quantum matching?
+
+- **Why it matters:** D360 and D362 leave the omitted-spectrum weights and compact nonlocal remainder open. An independent equivalent IIB calculation could fix or falsify the crucial matching input for D363.
+- **First step:** Read actual IIB disk/annulus and supervertex primary sources, derive winding pair selection, relative Ward and projector constraints, absolute photon/background calibration and physical momentum degree; attack exact finite hard pair kernel and independent signed-channel cuts. Do not duplicate D363 M5 vertices, chiral measure, or tower resummation.
+- **What would kill it:** A physical matched nonzero half-term or rigorous selection/normalisation result excluding it; otherwise isolate an actual independent amplitude and distinguish known facts from unproved transfer.
+- **How it ended:** Exact pure and mixed fundamental winding-pair disk benchmarks, matched polar Gamma kernel, fixed-long homogeneous graded p8 selection using a single-leg homotopy, signed cut grading, double-top soft detector and a radial all-charge ambiguity. Finite physical exchange/measure weights and ordered uniform IIB limit remain open.
+- **Grows from:** [R764](RESULTS.md#r764), [R772](RESULTS.md#r772), [R855](RESULTS.md#r855), [R856](RESULTS.md#r856), [R938](RESULTS.md#r938), [R939](RESULTS.md#r939), [R942](RESULTS.md#r942)
+- **What we saw:** Andrew asked for an ambitious Pro continuation plus complementary native Dot agents; split M-theory ultraviolet matching and direct IIB physical source/selection work.
+- **Closest published work:** SWY 2602.21281v1; Lin et al. 1503.02077; D345 ANNULUS, D346 SOFT, D356 HARD, D362 WRAPPED-MIXED. Searched: 31 December 2026: related searches for supervertex, winding, mixed brane photon terms; primary-source review and independent novelty search planned.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d364/README.md](explorations/five-track-audit/g49-subleading/d364/README.md)
 
 <a id="d37"></a>
 ### D37 · Bound the potential below in the finite-area question

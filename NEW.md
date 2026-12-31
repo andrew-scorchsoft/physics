@@ -4884,3 +4884,11 @@ Every result that still stands is either above or here.
 | [R941](RESULTS.md#r941) | Restricted derivation or exact mathematical diagnostic based on published ingredients; priority not established and no physical IIB amplitude claimed. |
 | [R942](RESULTS.md#r942) | Restricted derivation or exact mathematical diagnostic based on published ingredients; priority not established and no physical IIB amplitude claimed. |
 | [R943](RESULTS.md#r943) | Restricted derivation or exact mathematical diagnostic based on published ingredients; priority not established and no physical IIB amplitude claimed. |
+| [R944](RESULTS.md#r944) | Restricted benchmark, mathematical construction or conditional physical selection from published ingredients; priority not established and no physical IIB half-order result claimed. |
+| [R945](RESULTS.md#r945) | Restricted benchmark, mathematical construction or conditional physical selection from published ingredients; priority not established and no physical IIB half-order result claimed. |
+| [R946](RESULTS.md#r946) | Restricted benchmark, mathematical construction or conditional physical selection from published ingredients; priority not established and no physical IIB half-order result claimed. |
+| [R947](RESULTS.md#r947) | Restricted benchmark, mathematical construction or conditional physical selection from published ingredients; priority not established and no physical IIB half-order result claimed. |
+| [R948](RESULTS.md#r948) | Restricted benchmark, mathematical construction or conditional physical selection from published ingredients; priority not established and no physical IIB half-order result claimed. |
+| [R949](RESULTS.md#r949) | Restricted benchmark, mathematical construction or conditional physical selection from published ingredients; priority not established and no physical IIB half-order result claimed. |
+| [R950](RESULTS.md#r950) | Restricted benchmark, mathematical construction or conditional physical selection from published ingredients; priority not established and no physical IIB half-order result claimed. |
+| [R951](RESULTS.md#r951) | Restricted physical source test and matching obstruction; priority not established and no physical half-order result claimed. |
