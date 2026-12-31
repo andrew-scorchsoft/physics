@@ -4740,3 +4740,9 @@ Every result that still stands is either above or here.
 | [R763](RESULTS.md#r763) | Mathematical quotient and illustrative Q-exact counterexample, not established new physical result. |
 | [R764](RESULTS.md#r764) | Explicit arbitrary-multiplicity extension of known D-term freedom, not full nonlinear completion; priority not established. |
 | [R765](RESULTS.md#r765) | Primary literature already proves mass spin-sum cancellation in its compact setting; noncompact transfer partial. |
+| [R766](RESULTS.md#r766) | Explicit projected amplitude computation in specified subtraction, no priority established or verified full physical coupling. |
+| [R767](RESULTS.md#r767) | Technical geometric scheme-independence specialization; no claim of new physical amplitude. |
+| [R768](RESULTS.md#r768) | Chart-dependent auxiliary integrals, not invariant matching. |
+| [R769](RESULTS.md#r769) | Projected ghost boundary reduction incomplete; no physical coefficient. |
+| [R770](RESULTS.md#r770) | Exact restricted oscillator character and Mellin evaluation; prior art on this specific source-only subtraction not exhaustively established, and no global physical amplitude claimed. |
+| [R771](RESULTS.md#r771) | Exact finite-dimensional estimates, no claim of mathematical priority. |
