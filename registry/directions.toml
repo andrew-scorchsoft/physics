@@ -4924,7 +4924,7 @@ verdict = "PARTIAL. Scheme cancellation and new physical matching constraints; i
 [[direction]]
 id = "D311"
 title = "Can the exact BPS fluctuation prefactor fix the remaining D3 instanton correction?"
-status = "idea"
+status = "active"
 question = "Does a full normalised physical linear-source partition agree with a BPS trace or exact Ward identity in a uniform large-rescaled-source, small-field limit, fixing p0 and p1?"
 why = "D310 isolates a common scheme-null shift and gives an exact finite-source response; the classical BPS saddle does not control the quantum prefactor and has a nonzero ordinary-order quartic constraint."
 first = "Independently audit D310; match absolute ghost/Goldstino and physical source factors in the exact BPS background or compute intrinsic finite residue after eliminating common strip variation."
