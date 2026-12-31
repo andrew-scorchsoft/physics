@@ -5579,7 +5579,7 @@ verdict = "partial"
 [[direction]]
 id = "D378"
 title = "Can the physical two-open/two-bulk p8 source decide the broken-Ward curvature row?"
-status = "idea"
+status = "done"
 question = "What is the canonically matched ordinary Euler-minus-one two-open/two-bulk lower source in the precise bulk spectator and photon projections of D377, including the broken-charge action and nonlocal pole companions?"
 why = "The homogeneous polynomial six-point and lower-five soft rank tests narrow the possible independent deformation; the physical inhomogeneous source now requires a lower mixed amplitude distinct from the protected one-bulk/two-open vertex."
 first = "Open the primary LSWY lower amplitude construction and mixed tree disk relations, enumerate actual two-open/two-bulk sources and hard subtraction, test the p8 local contact and determine its soft transport before claiming a modular differential equation."
@@ -5588,7 +5588,9 @@ from = ["R1054", "R1055", "R1056"]
 spark = "D377 flag-bundle classification excludes exceptional local polynomial escape on the parallel-null slice, but the actual lower mixed source may be nonzero."
 closest = "LSWY 1503.02077v3 §2–3.2 (one bulk and two open), Stieberger–Taylor 1510.01774 mixed disk; D376 WARD and D377 SOFT."
 searched = "31 December 2026: D377 primary literature and repository search on mixed supervertices. No assertion of novelty for the lower physical amplitude."
-notes = "explorations/five-track-audit/g49-subleading/d377/SOFT.md"
+notes = "explorations/five-track-audit/g49-subleading/d378/README.md"
+outcome = "Independent physical leading mixed tree and conditional exact string p8 disk benchmark, complete relaxed parallel source polynomial multidegrees, full preserved polynomial split companion and restricted transverse soft obstructions. Ordinary projected six-point residual and mixed soft transport sharpened, leading cuts bounded under matched assumptions, actual six-chiral smooth subprojections isolated. A separate reproducible printed spin-measure factor inconsistency found. Complete Euler-minus-one physical matching remains open."
+verdict = "partial"
 
 [[direction]]
 id = "D379"

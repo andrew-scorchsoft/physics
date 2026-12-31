@@ -321,7 +321,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D375 · Does the complete hard D⁶F⁴ source reduce uniformly to the two D371 trees?](#d375) | Done | At k=2, does transporting the common broken supersymmetry through the retained and exceptional-state subtractions leave a finite stu contact or a contribution at large relative separation? |
 | Not yet | [D376 · Does the two-loop perturbative D3 D⁶F⁴ coefficient match the instanton-tested modular prediction?](#d376) | Done | Compute the perturbative Euler-characteristic minus-one local K stu coefficient on a single D3, summing oriented genus-zero three-boundary and genus-one one-boundary surfaces in the same hard subtraction. |
 | Not yet | [D377 · Can the physically normalised oriented two-loop D3 amplitude validate the paired Taylor coefficient?](#d377) | Done | Does an independently calibrated full bordered supermoduli measure with finite-momentum matching yield the D376 paired local K stu coefficient, and do nonlinear soft relations independently constrain it? |
-| Not yet | [D378 · Can the physical two-open/two-bulk p8 source decide the broken-Ward curvature row?](#d378) | Idea | What is the canonically matched ordinary Euler-minus-one two-open/two-bulk lower source in the precise bulk spectator and photon projections of D377, including the broken-charge action and nonlocal pole companions? |
+| Not yet | [D378 · Can the physical two-open/two-bulk p8 source decide the broken-Ward curvature row?](#d378) | Done | What is the canonically matched ordinary Euler-minus-one two-open/two-bulk lower source in the precise bulk spectator and photon projections of D377, including the broken-charge action and nonlocal pole companions? |
 | Not yet | [D379 · Does the projected Goldstino current at enhanced one-instanton order equal the covariant mixed scalar response?](#d379) | Idea | Evaluate the source-labelled, amputated broken-supercurrent identity in the two noncollinear D375 soft directions, including the finite mixed scalar contact and parallel external conversion. |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
@@ -4909,17 +4909,18 @@ Does an independently calibrated full bordered supermoduli measure with finite-m
 <a id="d378"></a>
 ### D378 · Can the physical two-open/two-bulk p8 source decide the broken-Ward curvature row?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 What is the canonically matched ordinary Euler-minus-one two-open/two-bulk lower source in the precise bulk spectator and photon projections of D377, including the broken-charge action and nonlocal pole companions?
 
 - **Why it matters:** The homogeneous polynomial six-point and lower-five soft rank tests narrow the possible independent deformation; the physical inhomogeneous source now requires a lower mixed amplitude distinct from the protected one-bulk/two-open vertex.
 - **First step:** Open the primary LSWY lower amplitude construction and mixed tree disk relations, enumerate actual two-open/two-bulk sources and hard subtraction, test the p8 local contact and determine its soft transport before claiming a modular differential equation.
 - **What would kill it:** A genuine independent source contact or nonlocal contribution that shifts the witness, or exact source transport fixing it. The preserved-charge contact alone is not the actual amplitude.
+- **How it ended:** Independent physical leading mixed tree and conditional exact string p8 disk benchmark, complete relaxed parallel source polynomial multidegrees, full preserved polynomial split companion and restricted transverse soft obstructions. Ordinary projected six-point residual and mixed soft transport sharpened, leading cuts bounded under matched assumptions, actual six-chiral smooth subprojections isolated. A separate reproducible printed spin-measure factor inconsistency found. Complete Euler-minus-one physical matching remains open.
 - **Grows from:** [R1054](RESULTS.md#r1054), [R1055](RESULTS.md#r1055), [R1056](RESULTS.md#r1056)
 - **What we saw:** D377 flag-bundle classification excludes exceptional local polynomial escape on the parallel-null slice, but the actual lower mixed source may be nonzero.
 - **Closest published work:** LSWY 1503.02077v3 §2–3.2 (one bulk and two open), Stieberger–Taylor 1510.01774 mixed disk; D376 WARD and D377 SOFT. Searched: 31 December 2026: D377 primary literature and repository search on mixed supervertices. No assertion of novelty for the lower physical amplitude.
-- **Working notes:** [explorations/five-track-audit/g49-subleading/d377/SOFT.md](explorations/five-track-audit/g49-subleading/d377/SOFT.md)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d378/README.md](explorations/five-track-audit/g49-subleading/d378/README.md)
 
 <a id="d379"></a>
 ### D379 · Does the projected Goldstino current at enhanced one-instanton order equal the covariant mixed scalar response?

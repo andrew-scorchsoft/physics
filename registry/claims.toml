@@ -388,3 +388,18 @@ evidence = ["R408"]
 fair = "The power law suffices. We challenge necessity for the physical integrated stresses in the arXiv text only. We use the mass shell of (14d) and the energy range of (18). Their particular solutions do not need the converse."
 check = "In [the check](explorations/galactic-inference/kinetic/PAIR-REVIEW.md), sum the three radial corrections with weights 1,1,1 and then 1,2,3. The fourth angular moment still detects a difference."
 change = "An additional hypothesis imposing the ratio in each energy slice, a correction of the statement, or a failure of the non-negative inversion on the accessible domain."
+
+[[claim]]
+id = "C27"
+title = "Printed hyperelliptic superstring measure omits a branch-point factor."
+who = "D'Hoker, Hidding and Schlotterer, arXiv:2211.09069v2; JHEP 05 (2023) 073"
+url = "https://arxiv.org/abs/2211.09069"
+where = "Appendix I, Eq. (I.20), compared to (I.15),(I.18) and Theorem 6.2"
+says = "The written hyperelliptic polynomial is the weight-eight measure and is invariant under exchanging the two triples of branch points."
+verdict = "counterexample"
+strength = "proof"
+finding = "Degree 18 versus the required 24; a concrete A/B exchange fails. The fourth-power theta product supplies each of the three omitted (a3−bk)^2 factors; signed theta-table and Riemann identities fix overall minus relative to the amended printed RHS."
+evidence = ["R1078"]
+fair = "An apparent printed formula error only. No evidence the paper's subsequent computations used the incomplete expression; overall sign checked in the declared theta convention. No specialist confirmation."
+check = "See [D378 source readback](explorations/five-track-audit/g49-subleading/d378/SPIN-MEASURE-ERRATUM-CHECK.md) for exact integer branch examples and the complement-factor product."
+change = "A published correction, or an explanation of a different normalization that also restores homogeneity, exchange symmetry, and the exact spin sum."

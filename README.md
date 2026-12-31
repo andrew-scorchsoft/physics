@@ -196,6 +196,7 @@ We also tried letting each galaxy mix the speeds predicted from its visible matt
 | [C25](CLAIMS.md#c25) | Can a black string hide a bubble and have more area than a plain one? | Yoshino, Phys. Rev. D 111, 084048 (2025) | ⚠️ Disputed |
 | [C24](CLAIMS.md#c24) | The charge that hides singularities is exactly the weak gravity charge | Crisford, Horowitz and Santos (2017) | ⚠️ Disputed |
 | [C26](CLAIMS.md#c26) | Does constant pressure anisotropy force a power law in angular momentum? | Gauy and Ramos-Caro, arXiv:1707.08666 | ❌ Counterexample found |
+| [C27](CLAIMS.md#c27) | Printed hyperelliptic superstring measure omits a branch-point factor. | D'Hoker, Hidding and Schlotterer, arXiv:2211.09069v2; JHEP 05 (2023) 073 | ❌ Counterexample found |
 <!-- claims:end -->
 
 [The evidence and the caveats](CLAIMS.md) matter as much as the verdict, so please read them before quoting one.

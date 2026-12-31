@@ -719,6 +719,7 @@ Red outline: failed. Dashed outline: superseded.
 | [R1057](RESULTS.md#r1057) On the parallel-null G⁴H⁺H⁻ projection all active-degree-twelve polynomial Ward solutions are polynomial D-term images. The brane-symmetric dimensions are one at p⁸ and three at p¹⁰. The D376 homogeneous soft tests separate the entire outputs. | None | [D379](DIRECTIONS.md#d379) |
 | [R1058](RESULTS.md#r1058) After eliminating every finite direct dotted bulk action [15]L, the local mixed soft map remains injective at both orders. The order-eight ratio of the double-bulk-soft row to the projected Goldstino row is −31/3330. | None | [D379](DIRECTIONS.md#d379) |
 | [R1059](RESULTS.md#r1059) In a common regular covariant restriction the charge-one relative square-root term equals −J/(852480π) for one normalised enhanced soft projection. The specified ordinary pole channels cannot supply the missing response. | None | [D379](DIRECTIONS.md#d379) |
+| [R1078](RESULTS.md#r1078) As printed in DHS arXiv:2211.09069v2 and JHEP 05 (2023) 073, Eq. (I.20) is degree 18 rather than the degree 24 required by the theta product and fails its stated A/B symmetry; the complementary triple factors supply the missing product of (a3−bk)^2 in each cyclic term. | [C27](CLAIMS.md#c27) | None |
 
 ## The thread running through it
 

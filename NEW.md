@@ -345,6 +345,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N318](#n318) | A finite crystal error bound for the two-angle comb comparison | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 | [N320](#n320) | The four-boson disk for several D-instantons on a D3-brane, one colour ordering at a time | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 | [N321](#n321) | How a compact tadpole cancels the M5 two-loop four-photon contribution | 🔗 Conditional | 🔎 Full search | Maybe a paper |
+| [N325](#n325) | The printed hyperelliptic genus-two spin measure misses a complementary-triple factor. | ✅ Proved | 🔍 Light search | Too small for a paper |
 
 ## Papers worth writing next
 
@@ -4665,6 +4666,21 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R1057](RESULTS.md#r1057), [R1058](RESULTS.md#r1058)
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d375/FLAG.md](explorations/five-track-audit/g49-subleading/d375/FLAG.md)
 
+<a id="n325"></a>
+### N325 · The printed hyperelliptic genus-two spin measure misses a complementary-triple factor.
+
+✅ Proved · 🔍 Light search · Too small for a paper
+
+- **Who could use it:** D'Hoker, Hidding and Schlotterer and anyone implementing the genus-two spin-structure sums from the printed expression.
+- **Closest earlier work:** D'Hoker, Hidding and Schlotterer arXiv:2211.09069v2 and JHEP 05 (2023) 073 Appendix I.15, I.18, I.20.
+- **What we add:** Independent factor count and exact exchange counterexamples show an apparent typo; the missing factor is the product of (a3−bk)^2 for the three b labels, with overall sign checked separately. This is not a claim of an error in the authors' downstream results.
+- **What we searched:** 31 December 2026: official arXiv v2, journal-format PDF archived by INSPIRE, and limited web search for erratum or existing correction.
+- **Weak point:** Apparent transcription issue; no evidence the authors used the erroneous formula for downstream spin sums. No specialist confirmation or outreach.
+- **Paper:** A compact reproducible formula correction is sufficient; no specialist has checked it.
+- **Who might want to know:** Authors of the paper could use a concise verified note; Andrew has not contacted them.
+- **The full record:** [R1078](RESULTS.md#r1078)
+- **The full record:** [C27](CLAIMS.md#c27)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -4736,6 +4752,19 @@ Every result that still stands is either above or here.
 | [R1066](RESULTS.md#r1066) | Supporting calculation or conditional application in D375. We have not settled physical matching or established separate priority. |
 | [R1067](RESULTS.md#r1067) | Lower-source diagnostic for D377 and the separate D378 investigation. Physical completion and priority remain open. |
 | [R1068](RESULTS.md#r1068) | Concrete check of a redundant field change in the D375 integral, extending the D374 and D377 cutoff tests. |
+| [R1069](RESULTS.md#r1069) | D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion. |
+| [R1070](RESULTS.md#r1070) | D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion. |
+| [R1071](RESULTS.md#r1071) | D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion. |
+| [R1072](RESULTS.md#r1072) | D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion. |
+| [R1073](RESULTS.md#r1073) | D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion. |
+| [R1074](RESULTS.md#r1074) | D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion. |
+| [R1075](RESULTS.md#r1075) | D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion. |
+| [R1076](RESULTS.md#r1076) | D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion. |
+| [R1077](RESULTS.md#r1077) | D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion. |
+| [R1079](RESULTS.md#r1079) | D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion. |
+| [R1080](RESULTS.md#r1080) | D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion. |
+| [R1081](RESULTS.md#r1081) | D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion. |
+| [R1082](RESULTS.md#r1082) | Restricted explicit family and finite-field diagnostic, not a full characteristic-zero classification or physical result. |
 | [R11](RESULTS.md#r11) | The maths has a very close precedent (Makarov and Poltoratski), Mohsenvand gets the same integral another way, and our review couldn't show the formula was unpublished. |
 | [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |

@@ -6087,3 +6087,70 @@ why = "Lower-source diagnostic for D377 and the separate D378 investigation. Phy
 [[skip]]
 result = "R1068"
 why = "Concrete check of a redundant field change in the D375 integral, extending the D374 and D377 cutoff tests."
+
+[[skip]]
+result = "R1069"
+why = "D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion."
+
+[[skip]]
+result = "R1070"
+why = "D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion."
+
+[[skip]]
+result = "R1071"
+why = "D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion."
+
+[[skip]]
+result = "R1072"
+why = "D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion."
+
+[[skip]]
+result = "R1073"
+why = "D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion."
+
+[[skip]]
+result = "R1074"
+why = "D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion."
+
+[[skip]]
+result = "R1075"
+why = "D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion."
+
+[[skip]]
+result = "R1076"
+why = "D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion."
+
+[[skip]]
+result = "R1077"
+why = "D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion."
+
+[[skip]]
+result = "R1079"
+why = "D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion."
+
+[[skip]]
+result = "R1080"
+why = "D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion."
+
+[[skip]]
+result = "R1081"
+why = "D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion."
+
+[[find]]
+id = "N325"
+title = "The printed hyperelliptic genus-two spin measure misses a complementary-triple factor."
+use = "D'Hoker, Hidding and Schlotterer and anyone implementing the genus-two spin-structure sums from the printed expression."
+size = "small"
+results = ["R1078"]
+claims = ["C27"]
+closest = "D'Hoker, Hidding and Schlotterer arXiv:2211.09069v2 and JHEP 05 (2023) 073 Appendix I.15, I.18, I.20."
+ours = "Independent factor count and exact exchange counterexamples show an apparent typo; the missing factor is the product of (a3−bk)^2 for the three b labels, with overall sign checked separately. This is not a claim of an error in the authors' downstream results."
+search = "light"
+searched = "31 December 2026: official arXiv v2, journal-format PDF archived by INSPIRE, and limited web search for erratum or existing correction."
+paper = "no"
+paper_note = "A compact reproducible formula correction is sufficient; no specialist has checked it."
+tell = "Authors of the paper could use a concise verified note; Andrew has not contacted them."
+
+[[skip]]
+result = "R1082"
+why = "Restricted explicit family and finite-field diagnostic, not a full characteristic-zero classification or physical result."

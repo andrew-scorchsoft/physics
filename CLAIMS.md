@@ -34,6 +34,7 @@ Science moves when people check each other's work. This page records published c
 | [C25](#c25) | Can a black string hide a bubble and have more area than a plain one? | Yoshino, Phys. Rev. D 111, 084048 (2025) | ⚠️ Disputed |
 | [C24](#c24) | The charge that hides singularities is exactly the weak gravity charge | Crisford, Horowitz and Santos (2017) | ⚠️ Disputed |
 | [C26](#c26) | Does constant pressure anisotropy force a power law in angular momentum? | Gauy and Ramos-Caro, arXiv:1707.08666 | ❌ Counterexample found |
+| [C27](#c27) | Printed hyperelliptic superstring measure omits a branch-point factor. | D'Hoker, Hidding and Schlotterer, arXiv:2211.09069v2; JHEP 05 (2023) 073 | ❌ Counterexample found |
 
 ## Details
 
@@ -364,3 +365,16 @@ Science moves when people check each other's work. This page records published c
 - **Evidence:** [R408](RESULTS.md#r408)
 - **Check it yourself:** In [the check](explorations/galactic-inference/kinetic/PAIR-REVIEW.md), sum the three radial corrections with weights 1,1,1 and then 1,2,3. The fourth angular moment still detects a difference.
 - **What would change our mind:** An additional hypothesis imposing the ratio in each energy slice, a correction of the statement, or a failure of the non-negative inversion on the accessible domain.
+
+<a id="c27"></a>
+### C27 · Printed hyperelliptic superstring measure omits a branch-point factor.
+
+❌ Counterexample found, based on a written proof
+
+- **Source:** [D'Hoker, Hidding and Schlotterer, arXiv:2211.09069v2; JHEP 05 (2023) 073](https://arxiv.org/abs/2211.09069), Appendix I, Eq. (I.20), compared to (I.15),(I.18) and Theorem 6.2
+- **What they say:** The written hyperelliptic polynomial is the weight-eight measure and is invariant under exchanging the two triples of branch points.
+- **What we found:** Degree 18 versus the required 24; a concrete A/B exchange fails. The fourth-power theta product supplies each of the three omitted (a3−bk)^2 factors; signed theta-table and Riemann identities fix overall minus relative to the amended printed RHS.
+- **In fairness:** An apparent printed formula error only. No evidence the paper's subsequent computations used the incomplete expression; overall sign checked in the declared theta convention. No specialist confirmation.
+- **Evidence:** [R1078](RESULTS.md#r1078)
+- **Check it yourself:** See [D378 source readback](explorations/five-track-audit/g49-subleading/d378/SPIN-MEASURE-ERRATUM-CHECK.md) for exact integer branch examples and the complement-factor product.
+- **What would change our mind:** A published correction, or an explanation of a different normalization that also restores homogeneity, exchange symmetry, and the exact spin sum.
