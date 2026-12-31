@@ -4769,3 +4769,16 @@ Every result that still stands is either above or here.
 | [R824](RESULTS.md#r824) | Specialised example of known Nicolai and complex-cycle mechanisms. |
 | [R825](RESULTS.md#r825) | Known equivariant arithmetic, and a source-checked previously identified normalisation correction. |
 | [R826](RESULTS.md#r826) | Elementary nonuniform determinant countermodel. |
+| [R827](RESULTS.md#r827) | Explicit finite application of standard superconnection and Hopf/Chern–Simons transgression; priority not established. |
+| [R828](RESULTS.md#r828) | Specific coalesced superconnection representative: explicit confirmed calculation, not a claimed new invariant or physical charge spectrum. |
+| [R829](RESULTS.md#r829) | Local heat-kernel asymptotic and concrete affine diagnostics; no independent priority claim. |
+| [R830](RESULTS.md#r830) | Restricted mathematical nonuniformity diagnostic, not physical divergence. |
+| [R831](RESULTS.md#r831) | Finite spectral perturbation and explicit Gaussian crossover. |
+| [R832](RESULTS.md#r832) | Known matrix boundary ordering problem and a concrete stabilized finite-profile example; full physical equivalence open. |
+| [R833](RESULTS.md#r833) | Conditional standard trace-norm estimate and explicit oscillator-limit diagnostic. |
+| [R834](RESULTS.md#r834) | Finite illustrative signed-Gaussian example of the established orientation problem. |
+| [R850](RESULTS.md#r850) | Specialised algebraic reduction of the earlier conditional pole transfer. The physical slopes have not been established. |
+| [R851](RESULTS.md#r851) | Conditional local selection argument with the quantum source and infrared identification still open. |
+| [R852](RESULTS.md#r852) | A finite coordinate and section diagnostic without a physical coefficient. |
+| [R853](RESULTS.md#r853) | Application of massless representation theory and heat-kernel identities to selected isolated channels. |
+| [R854](RESULTS.md#r854) | Conditional single-source moment interpolation. It supplies no measured ordinary correction. |

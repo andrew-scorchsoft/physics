@@ -5199,3 +5199,55 @@ why = "Known equivariant arithmetic, and a source-checked previously identified 
 [[skip]]
 result = "R826"
 why = "Elementary nonuniform determinant countermodel."
+
+[[skip]]
+result = "R827"
+why = "Explicit finite application of standard superconnection and Hopf/Chern\u2013Simons transgression; priority not established."
+
+[[skip]]
+result = "R828"
+why = "Specific coalesced superconnection representative: explicit confirmed calculation, not a claimed new invariant or physical charge spectrum."
+
+[[skip]]
+result = "R829"
+why = "Local heat-kernel asymptotic and concrete affine diagnostics; no independent priority claim."
+
+[[skip]]
+result = "R830"
+why = "Restricted mathematical nonuniformity diagnostic, not physical divergence."
+
+[[skip]]
+result = "R831"
+why = "Finite spectral perturbation and explicit Gaussian crossover."
+
+[[skip]]
+result = "R832"
+why = "Known matrix boundary ordering problem and a concrete stabilized finite-profile example; full physical equivalence open."
+
+[[skip]]
+result = "R833"
+why = "Conditional standard trace-norm estimate and explicit oscillator-limit diagnostic."
+
+[[skip]]
+result = "R834"
+why = "Finite illustrative signed-Gaussian example of the established orientation problem."
+
+[[skip]]
+result = "R850"
+why = "Specialised algebraic reduction of the earlier conditional pole transfer. The physical slopes have not been established."
+
+[[skip]]
+result = "R851"
+why = "Conditional local selection argument with the quantum source and infrared identification still open."
+
+[[skip]]
+result = "R852"
+why = "A finite coordinate and section diagnostic without a physical coefficient."
+
+[[skip]]
+result = "R853"
+why = "Application of massless representation theory and heat-kernel identities to selected isolated channels."
+
+[[skip]]
+result = "R854"
+why = "Conditional single-source moment interpolation. It supplies no measured ordinary correction."

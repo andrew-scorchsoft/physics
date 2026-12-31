@@ -4990,7 +4990,7 @@ verdict = "PARTIAL. Stronger explicit projected tests; the physical half-order i
 [[direction]]
 id = "D315"
 title = "Can one symmetry-adapted projected soft cell close the charge-one physical D3 matching?"
-status = "active"
+status = "done"
 question = "Does a common open–closed BV prescription give the same finite chiral soft insertion, projected Hessian and true Goldstino density after all ξ, Ramond, PCO, and retained pole partners are included?"
 why = "D314 fixes the three pole tests in a common quadratic representation and isolates a concrete chart-dependent scalar contact. A matched physical source and uniform remainder could prove or falsify the entire remaining half-order, without repeating high-valence radial calculations."
 first = "Extend the matched coincident symmetric B.1/DD scalar–ξ–WW cell to h>0 and the true odd orbit; compare the full chiral soft sources and projected null module in that same prescription. Audit fixed IR subtraction, annulus transport and physical cycle."
@@ -4999,12 +4999,14 @@ from = ["R781", "R782", "R783", "R784", "R785", "R786", "R787"]
 spark = "D314 explicit ghost coordinate jet, NSNS/RR constant background checks, and full projected W/R block reconstruction."
 closest = "SWY 2602.21281v1; Maccaferri–Vošmera 2103.04921; Moosavian–Sen–Verma 1907.10632; Alexandrov–Sen–Stefański 2110.06949; Sen 2002.04043."
 searched = "31 December 2026: D314 independent prior screen, primary open–closed SFT and localised NS mass calculations. No regulator-complete physical matching found."
-notes = "explorations/five-track-audit/g49-subleading/d314/README.md"
+notes = "explorations/five-track-audit/g49-subleading/d315/README.md"
+outcome = "Three fully saturated separated slopes fix the curvature within the analytic class. A one-extra-scalar comparison removes the common hard quantum density locally. Independent checks recover the weights and give a failure outside the grading. Includes a nonzero DD endpoint change and isolated spin and IR tests."
+verdict = "PARTIAL. The physical separated slopes, common source and IR subtraction and global integration control are still missing. No physical coefficient determined."
 
 [[direction]]
 id = "D330"
 title = "Can a defect-retaining, level-uniform BV normal form fix the leading D3 integration class?"
-status = "idea"
+status = "done"
 question = "For the full physical D(-1)/D3 integration prescription, can one retain the rank-defect modes and control the effective odd row weights and normalised heavy superdeterminant uniformly at every separation and field level, then certify the rapid-decay class and multiplicity?"
 why = "This is the remaining global input needed to identify the earlier real-cycle result with the complete nonperturbative leading coefficient; D308 excludes several otherwise tempting shortcuts."
 first = "Specify a regulated patched tachyon/BV slice that keeps the defect modes, prove its common weighted B1 envelope and level-uniform determinant bounds, and derive or disprove the global relative-homology prescription. Separate this leading all-charge question from the D315 subleading charge-one matching."
@@ -5013,4 +5015,34 @@ from = ["R820", "R821", "R822", "R823", "R824", "R826"]
 spark = "D308 finds rank-changing core layers in the finite AMO chart and exact finite-model failures of real/compact/positive-gap reasoning."
 closest = "SWY 2602.21281v1; Sen 2104.11109; AMO hep-th/0604104; Maccaferri et al. 2403.10471; Sen–Zwiebach 2405.19421v2; Alexandrov–Kaushik 2509.03293v2 (different theory)."
 searched = "31 December 2026: D308 primary-source study of finite tachyon charts, open–closed BV transfer and contour multipliers; no full physical D3 global pushforward located."
-notes = "explorations/five-track-audit/g49-physical-action/d308/README.md"
+notes = "explorations/five-track-audit/g49-physical-action/d330/README.md"
+outcome = "Exact signed RR half-core and exterior split, coalesced Bloch-dependent radial formula, positive heat weights and nonuniform collision, smooth retained spectral block, stable-homotopy endpoint layer and conditional determinant control. Actual NS ordered disk and full BV integration class remain open."
+verdict = "PARTIAL. Explicit leading finite tachyon representative calculations and exact stress tests; no physical OSFT amplitude or global contour proof."
+
+[[direction]]
+id = "D331"
+title = "Can the stabilized rectangular tachyon core be treated with its full supersymmetric boundary evolution?"
+status = "idea"
+question = "Can the exact rectangular-to-square finite-profile homotopy be implemented with all light Chan–Paton channels and derivative/fermion insertions in the worldsheet and matched quantum BV measure, producing a uniform physical leading contour argument?"
+why = "D330 fixes the conserved RR charge redistribution but proves nonuniformity of positive weights and the need to retain the extra endpoint mode; an actual NS/BV calculation would bridge that remaining gap."
+first = "Compute the complete ordered boundary operator for the explicit stabilized local family in STRING-DISK.md, retaining both channels when u cosθ is bounded; compare to the exact protected RR check and derive the matched normalised determinant, without identifying the heat trace with physical tension."
+kill = "A rigorously matched physical transfer with level and separation control or an explicit physical obstruction; scalarizing the matrix or using RR total charge alone fails."
+from = ["R827", "R828", "R829", "R831", "R832", "R833", "R834"]
+spark = "The exact finite superconnection half-core/outer split and continuous coalescence redistribution coexist with a nonuniform positive heat endpoint layer."
+closest = "AMO hep-th/0604104; Hashimoto–Terashima hep-th/0511297; Jones–Leblond–Tye hep-th/0307086 §§3.2,3.5,5; Takayanagi–Terashima–Uesugi hep-th/0012210."
+searched = "31 December 2026: D330 primary studies of unequal-rank RR superconnection, rectangular BSFT boundary mixing, and level-uniform BV determinant criteria. No full physical ordered core transfer located."
+notes = "explorations/five-track-audit/g49-physical-action/d330/README.md"
+
+[[direction]]
+id = "D345"
+title = "Can one compute the fully saturated three-slope test in a common physical D3 source frame?"
+status = "idea"
+question = "For the actual cyclic projected single-instanton prescription, what is the weighted relative h coefficient 5S₀−7S₁+3S₂ after integrating all eight lifted modes, and does the common joined-source finite part preserve it?"
+why = "One combination decides the unprotected charge-one half-order if the physical local source comparison holds. The lower-order Ward test still needs a uniform remainder."
+first = "At positive separation take source derivatives of the physical mixed cylinder including the neutral Berezinian, exceptional and ghost partners. Compare the saturated result with one common hard amplitude subtraction including inverse-propagator contacts and varying both window splits."
+kill = "An invariant value after common matching and a uniform contour estimate, or a physical lower-order contribution outside the stated grading. A model profile or another stub cancellation alone is insufficient."
+from = ["R850","R851","R852","R853"]
+spark = "The individual charged frames have a five-dimensional redundancy. A neutral density trades against the two odd pole residues without changing the saturated measurements."
+closest = "SWY 2602.21281v1 §§2–3, LSWY 1503.02077v3 §3, Compagnin and Schachner 2612.31208v1 §5.2."
+searched = "31 December 2026. D315 screen including December 2026 D3 modular couplings, mixed open-string cylinders, BV source transport and odd saturation. No matched evaluation located."
+notes = "explorations/five-track-audit/g49-subleading/d315/README.md"

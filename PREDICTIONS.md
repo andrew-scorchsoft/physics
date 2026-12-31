@@ -9,7 +9,6 @@ What we'd expect to see if our results are right. We write these down before loo
 | ID | What we'd expect to see | Status | Follows from |
 | --- | --- | --- | --- |
 | [P15](#p15) | In a large enough simulation, waves on a single causal set start growing again even at a smearing of 0.01 | 🎯 Can be tested now | T04-24 |
-| [P79](#p79) | How fast does a pair of null quadrupole tubes decay with a moving cut? | 🎯 Can be tested now | D315 |
 | [P01](#p01) | If gravity entangles two small, undriven spheres beyond a negativity of 0.0813, any classical theory of gravity left needs memory (or jumps) and a break with exact relativity (or infinite noise) | ⏳ Waiting | T05-01, T05-34 |
 | [P02](#p02) | If time runs slow because it stops for about a Planck time at a time, wide atom interferometers should go blurry at a fixed rate | ⏳ Waiting | T05-101 |
 | [P03](#p03) | A neutron star lighter than the heaviest one but more tightly packed would mean that its matter goes soft in the core and then stiff again | ⏳ Waiting | R23, R24 |
@@ -76,6 +75,7 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P74](#p74) | Do three calibrated speeds exclude a positive tower of even massive spins? | ✅ Came true | P73 |
 | [P77](#p77) | Does rotating two displacements keep the pull but change what minimal DP can do? | ✅ Came true | R741 |
 | [P78](#p78) | Can one pair of finite connected combs switch the minimal DP verdict at matched coupling? | ✅ Came true | R741, P77 |
+| [P79](#p79) | How fast does a pair of null quadrupole tubes decay with a moving cut? | ✅ Came true | D315 |
 | [P04](#p04) | If the Sloan distances in Cosmicflows-4 are reversed, those galaxies should seem to move the opposite way to what gravity predicts | ❌ Wrong | A02 |
 | [P06](#p06) | If a black hole's area grows in equal steps of 8 pi Planck areas, near the light ring and in step with the wave, the loudest merger should send one clean pulse back after 9.9 ms | ❌ Wrong | T15-45 |
 | [P37](#p37) | One tilted pentagon gives the same 250 strict signs in a constant and a slowly oscillating vacuum wave | ❌ Wrong | R513 |
@@ -1136,7 +1136,7 @@ These need two or more of our results together, so neither gives them alone.
 <a id="p79"></a>
 ### P79 · How fast does a pair of null quadrupole tubes decay with a moving cut?
 
-**🎯 Can be tested now** · written down 2026-12-31
+**✅ Came true** · written down 2026-12-31
 
 - **What we'd expect:** For the normalised D315 tubes, 1/[24 (4π)³ (T+S)³]. At T=2/g, S=5/√g the leading power is g³ and the relative √g coefficient is −15/2.
 - **Why:** The traceless fourth moment selects two pairings and cancels both denominators. Control for isolated massless numerators only.
@@ -1144,3 +1144,4 @@ These need two or more of our results together, so neither gives them alone.
 - **Where to look:** explorations/five-track-audit/g49-subleading/d315/START.md. Independent position-space test including T=3 and S=5.
 - **We'd be wrong if:** Wrong coefficient, power or dependence on the split after recombination.
 - **Who else would predict it:** A scalar numerator or an omitted mixed short-long contribution changes the result.
+- **What happened (2026-12-31):** Frozen in 6dfe2cdb. At cuts 3,5 the result is 1/(786432π³). The moving term is g³/(12288π³) times 1−15√g/2+O(g). Both window schemes reassemble the same integral. This is an isolated model check.

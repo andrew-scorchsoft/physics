@@ -123,7 +123,7 @@ $$
 
 No vanishing of the integrated half-order is used. This is not a formula for the measured ordinary four-photon amplitude. Even the bulk-source frame corrections enter at g. The massive source-only annulus starts at $7\zeta(3)g^2 j^4/(960\pi^2)$ in these variables, too high for either target.
 
-The resolved index of [Dorey, Hollowood and Khoze v2](https://arxiv.org/pdf/hep-th/0011247v2) (1.12) already contains the divisor sum. Our calculation concerns powers of sources at charge one. At charge two even a regular equivariant change of the w variables distinguishes equal norms with different fourth moments. [D307](../../g49-physical-action/d307/README.md) and the subsequent [D308](../../g49-physical-action/d308/README.md) delimit the cycle issue. A globally gapped polar chart fails the finite tachyon test and compact convergence alone does not control a tail. We used neither a guessed contour nor a result of the parallel D330 investigation.
+The resolved index of [Dorey, Hollowood and Khoze v2](https://arxiv.org/pdf/hep-th/0011247v2) (1.12) already contains the divisor sum. Our calculation concerns powers of sources at charge one. At charge two even a regular equivariant change of the w variables distinguishes equal norms with different fourth moments. [D307](../../g49-physical-action/d307/README.md) and the subsequent [D308](../../g49-physical-action/d308/README.md) delimit the cycle issue. A globally gapped polar chart fails the finite tachyon test and compact convergence alone does not control a tail. The later [D330](../../g49-physical-action/d330/README.md) signed RR transfer in a finite tachyon chart is independent of the NS and BV measure needed here. We use neither a guessed contour nor a charge extrapolation.
 
 ## Decision
 
