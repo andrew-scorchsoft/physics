@@ -5471,3 +5471,23 @@ why = "Physical scalar kernel bounds and matching formulae in a restricted chann
 [[skip]]
 result = "R910"
 why = "Restricted source-map kinematic exclusion and coordinate countermodel, not a physical coefficient."
+
+[[skip]]
+result = "R911"
+why = "One restricted vertical form. A nonzero patch has no independent amplitude interpretation."
+
+[[skip]]
+result = "R912"
+why = "Coordinate and collision-prescription diagnostics for the still missing finite combination."
+
+[[skip]]
+result = "R913"
+why = "Conditional application of BV integration, with the physical marked reduction outstanding."
+
+[[skip]]
+result = "R914"
+why = "Standard trace estimates applied to selected kernels in this comparison."
+
+[[skip]]
+result = "R915"
+why = "Internal matching test conditional on a common regular expansion and physical continuation. No priority or physical amplitude claim."

@@ -297,7 +297,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D353 · Do the linear-flux rows and the ordered hard comparison add anything beyond one zero-flux number?](#d353) | Done | In the charge-one D^4F^4 half-order, does I_J=P1-P2+P3 vanish once every regular change of generator, chart and source map is allowed, and does the ordered hard mismatch v2-2v1+v0 receive any contribution at relative order sqrt(g_B) from the exterior or from lower cylinder cuts? |
 | Not yet | [D354 · Does the first excited ghost in the marked DD neck have a compensating inner contraction?](#d354) | Done | On a single transported composite physical-source insertion, does the level-one c d^2xi exp(-2phi) exterior trace pair nontrivially with the inner three-mark state and its adjacent vertical partners? |
 | Not yet | [D355 · Do four finite disk constants show whether the linear-flux row vanishes, without supersymmetry?](#d355) | Done | In the section and subtraction used for the hard four-photon amplitude, is F_gg - F_gl - F_lg + F_ll zero, where F_XY is the finite constant left by sewing two mixed cubic vertices with a photon (g) or lifted fermion (l) on each side? |
-| Not yet | [D356 · Can the physical source-normal beta-cubic projection and hard long numerator jets be computed together?](#d356) | Idea | In the same charge-one hard section and subtraction, does the complete external ordinary gaugino/photon antifield derivative at fixed scalar position and asymptotic flux cancel the beta-cubic term after eight lifted integrations? Does the complete marked remainder have the required uniform bound? |
+| Not yet | [D356 · Can the physical source-normal beta-cubic projection and hard long numerator jets be computed together?](#d356) | Done | In the same charge-one hard section and subtraction, does the complete external ordinary gaugino/photon antifield derivative at fixed scalar position and asymptotic flux cancel the beta-cubic term after eight lifted integrations? Does the complete marked remainder have the required uniform bound? |
+| Not yet | [D357 · Does the marked two-graviton comparison survive physical four-photon amputation?](#d357) | Parked | In a common marked open–closed construction, does the two-scalar plus four-photon coefficient after removal of both scalar responses at zero total transfer agree through relative square-root order with the independently amputated four-photon coefficient? |
 | Not yet | [D36 · Test the charged sequence at nonzero momentum](#d36) | Done | Can a fixed analytic theory still have infinitely many areas at the same three inputs if the states are required to have no growing modes at any spatial momentum? |
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Done | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
@@ -4503,17 +4504,34 @@ In the section and subtraction used for the hard four-photon amplitude, is F_gg 
 <a id="d356"></a>
 ### D356 · Can the physical source-normal beta-cubic projection and hard long numerator jets be computed together?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 In the same charge-one hard section and subtraction, does the complete external ordinary gaugino/photon antifield derivative at fixed scalar position and asymptotic flux cancel the beta-cubic term after eight lifted integrations? Does the complete marked remainder have the required uniform bound?
 
 - **Why it matters:** D354 isolates the beta-cubic direction not measured by either the body slope or the ordinary D355 flux combination; long analytic numerator jets survive pole removal. This is the shortest remaining path to a physical coefficient rather than further isolated tower levels.
 - **First step:** Construct and sew the physical marked composite with external antifield before restriction, match all long analytic numerator jets to short cells, and evaluate the full source-normal projection at fixed physical flux. Audit one-loop mixed and ordinary/closed channels, including the completed higher-level state sum, in a common cut and compare the resulting hard second difference.
 - **What would kill it:** A nonzero complete source-normal or finite hard contribution, or a proof of its cancellation with a uniform joint remainder. Do not infer the quantum source map from on-shell single-leg projection or the first excited level.
+- **How it ended:** The ordinary DD connector sum is nonzero on a specified vertical patch. The separated source equation reduces conditionally and two graviton probes separate otherwise degenerate helicity terms. The calibrated degree-five marked equation and the zero-transfer hard matching, including the integrated remainder, remain unproved. No physical value or sign.
 - **Grows from:** [R904](RESULTS.md#r904), [R905](RESULTS.md#r905), [R906](RESULTS.md#r906), [R907](RESULTS.md#r907), [R908](RESULTS.md#r908), [R909](RESULTS.md#r909), [R910](RESULTS.md#r910)
 - **What we saw:** The exact eight-lambda beta-cubic source-shift direction survives the tree I_J projection; all-derivative-ghost tower tests rule out relying on the first cancelling level.
 - **Closest published work:** SWY 2602.21281v1 (2.14–26, 3.16), MSV 1907.10632v2 (5.5), D354 SATURATED/TRANSPORT/PAIRING, D355 FLUX, 2403.10471v1 and 2103.04920v2. Searched: 31 December 2026 D354 TRANSPORT primary-source review and related work: quantum bosonic stubs and classical NS source deformation do not prove the marked mixed quantum physical map.
-- **Working notes:** [explorations/five-track-audit/g49-subleading/d354/README.md](explorations/five-track-audit/g49-subleading/d354/README.md)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d356/README.md](explorations/five-track-audit/g49-subleading/d356/README.md)
+
+<a id="d357"></a>
+### D357 · Does the marked two-graviton comparison survive physical four-photon amputation?
+
+**Not scored yet · Parked**
+
+In a common marked open–closed construction, does the two-scalar plus four-photon coefficient after removal of both scalar responses at zero total transfer agree through relative square-root order with the independently amputated four-photon coefficient?
+
+- **Why it matters:** The independent-transfer comparison separates a crossed contact and collapses the regular hard test. A finite four-open contact or threshold missed by continuing the six-leg coefficient can still change the entire physical verdict.
+- **First step:** Reopen only with the actual source section or an independent direct amplitude. Keep the four-leg comparison and the five-lifted-mark antifield projection in that section, and bound the integrated difference through h of order square root of g.
+- **What would kill it:** A surviving matched finite term, a nonanalytic obstruction or a uniform proof of equality. An individual off-shell disk, cut variation or higher oscillator level cannot decide it.
+- **How it ended:** D356 gives the transfer polynomial and the two regular matching equations, conditional on the same physical reduction.
+- **Grows from:** [R911](RESULTS.md#r911), [R912](RESULTS.md#r912), [R913](RESULTS.md#r913), [R914](RESULTS.md#r914), [R915](RESULTS.md#r915)
+- **What we saw:** The crossed helicity term is proportional to the leading polynomial at four-open conservation but linearly independent at generic transfer.
+- **Closest published work:** SWY 2602.21281v1 (3.16), Lin et al. 1503.02077v3 sections 2 and 3, MSV 1907.10632v2 (5.5) and D356 TWO-WAVE and RESIDUAL. Searched: 31 December 2026 D356 SEARCH and review of related work on mixed bulk and brane supervertices, quantum BV transfer, two gravitons and D4F4. No direct finite matching found in the limited search.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d356/README.md](explorations/five-track-audit/g49-subleading/d356/README.md)
 
 <a id="d36"></a>
 ### D36 · Test the charged sequence at nonzero momentum
