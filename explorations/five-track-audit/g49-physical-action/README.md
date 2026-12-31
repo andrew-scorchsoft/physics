@@ -1,7 +1,11 @@
 # Which zero-mode action does the string disk give?
 
-**Status: active, claimed 31 December 2026 (D306). Nothing here is a result yet.**
+**Status: active, claimed 31 December 2026 (D306). One of six routes has reported. Nothing here has been refereed.**
 
 What this feeds: the divisor sum for every number of instantons ([all-k](../g49-all-k/README.md)) assumes the supersymmetric couplings (H1). This derives the couplings from the string disk instead. OpenAI Dot is auditing Theorems A and B at the same time, so this folder leaves those alone.
 
 What would kill it: a |Tr W|² coefficient that depends on a regulator, or that is not zero for an infinite D3-brane.
+
+## Reported so far
+
+- **D5/D9 amplitude ([report](reports/d5d9.md), blind).** The colour-ordered disk for four stretched bosons gives (g₀²/4) Tr WᶜWᶜ and no |Tr W|² for an infinite D3-brane. The massless pole fixes the sign. If the brane has finite volume V₄, |Tr W|² appears with (2π)⁴α′²/V₄ times the same coefficient. The lead agent reran the four scripts and got the same output. This agrees with the plus sign in the [note written beforehand](reports/lead-before-agents.md).
