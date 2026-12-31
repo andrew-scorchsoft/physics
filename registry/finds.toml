@@ -5367,3 +5367,19 @@ why = "Calibrated diagnostic in a specified source block. The actual annulus con
 [[skip]]
 result = "R883"
 why = "Sufficient weighted and trace estimates with explicit regularity assumptions. No identified full physical hard remainder."
+
+[[skip]]
+result = "R884"
+why = "Restricted marked horizontal endpoint test rather than completed physical quantum annulus."
+
+[[skip]]
+result = "R885"
+why = "Known mixed vacuum character plus restricted topology/calibration argument, not the marked hard result."
+
+[[skip]]
+result = "R886"
+why = "Specific mixed tree contact benchmark and conditional geometric frame, no absolute quantum claim."
+
+[[skip]]
+result = "R887"
+why = "Restricted local off-shell source conversion benchmark; no full physical amplitude or priority claim."

@@ -291,7 +291,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D348 · Does the physical mixed-threshold integral preserve the protected comparison?](#d348) | Done | At charge one, what is the weighted sum of the projected measure and finite source mismatch on h of order √a and |W₀| of order 1/√a in the same hard D3 prescription? |
 | Not yet | [D349 · Can the actual marked compact BV jet and joined hard source be evaluated in one physical projection?](#d349) | Done | At charge one, can the compact source-dependent neutral determinant, mixed two-photon disk, quantum canonical source-antifield transport and complementary hard finite cells be combined to compute the one weighted half-order number? |
 | Not yet | [D35 · Can scalar stability alone force finitely many areas?](#d35) | Done | In a fixed analytic theory with the boundary conditions of G14, does nonnegativity of the homogeneous scalar form suffice for finite area sets at fixed mass, charge and chemical potential without the pointwise radial inequality? |
-| Not yet | [D350 · What is the calibrated dotted annulus divergence with one displacement and one lifted fermion?](#d350) | Idea | Does the χλ row of the zero-flux quantum Ward identity, with two mixed sew ends, agree with the sixteen-probe neutral slope in the very same physical hard prescription? |
+| Not yet | [D350 · What is the calibrated dotted annulus divergence with one displacement and one lifted fermion?](#d350) | Done | Does the χλ row of the zero-flux quantum Ward identity, with two mixed sew ends, agree with the sixteen-probe neutral slope in the very same physical hard prescription? |
+| Not yet | [D351 · Can the full marked annulus endpoint and quantum parameter be matched in admissible physical sections?](#d351) | Idea | Does the leading chiral marked ground cancellation survive actual coupled plumbing corners, full mixed BPZ tower, quantum supersymmetry parameter and companion source/closed partitions, with physical hard marks? |
 | Not yet | [D36 · Test the charged sequence at nonzero momentum](#d36) | Done | Can a fixed analytic theory still have infinitely many areas at the same three inputs if the states are required to have no growing modes at any spatial momentum? |
 | Not yet | [D37 · Bound the potential below in the finite-area question](#d37) | Done | If the scalar potential is bounded below, can infinitely many areas still occur at fixed mass, charge and chemical potential under the G15 stability and boundary assumptions? |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
@@ -4401,17 +4402,33 @@ In a fixed analytic theory with the boundary conditions of G14, does nonnegativi
 <a id="d350"></a>
 ### D350 · What is the calibrated dotted annulus divergence with one displacement and one lifted fermion?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Does the χλ row of the zero-flux quantum Ward identity, with two mixed sew ends, agree with the sixteen-probe neutral slope in the very same physical hard prescription?
 
 - **Why it matters:** The two linear-flux singular rows can both be manufactured by neutral field changes. A fixed-cut change with no external-antifield component is blind to an absolute common defect.
 - **First step:** Project MSV (5.5) on the dotted parameter, χ and λ, including the retained and complementary pairings, closed partition, auxiliary and ghost compensation, rigid period and external BV divergence. Use phase-stripped translations and the two-sign odd response matrix to calibrate the frame. Then measure the two one-photon rows in the same section.
 - **What would kill it:** A matched projected divergence and hard restriction, or an explicit additional physical vertex spoiling the calibration. A zero vacuum character or equality of cut changes alone is insufficient.
+- **How it ended:** Explicit marked NS ground horizontal chiral endpoints cancel in the specified symmetric free-parameter representative; completed fixed-h vacuum slope zero under standard calibration; actual ordinary normal derivative contacts and opposite longitudinal off-shell conversions identified. Quantum parameter, full sewing and physical hard contribution remain open.
 - **Grows from:** [R880](RESULTS.md#r880), [R881](RESULTS.md#r881), [R882](RESULTS.md#r882), [R883](RESULTS.md#r883)
 - **What we saw:** D349 found two independent singular readings, two neutral chart changes of full rank and a separated determinant that can distinguish the frames.
 - **Closest published work:** SWY 2602.21281v1 (2.8–18), MSV 1907.10632v2 (5.5), Agmon et al. 2205.00609v1 (C.16–18), LSWY 1503.02077v3 §2.5 and Sen 2407.06278v2. Searched: 31 December 2026 D349 SEARCH and closing screen on mixed annulus Ward identities, two-sign fermion sources, rigid gauge conversion and complementary hard cells. No such joint contraction identified.
-- **Working notes:** [explorations/five-track-audit/g49-subleading/d349/NEUTRAL.md](explorations/five-track-audit/g49-subleading/d349/NEUTRAL.md)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d350/README.md](explorations/five-track-audit/g49-subleading/d350/README.md)
+
+<a id="d351"></a>
+### D351 · Can the full marked annulus endpoint and quantum parameter be matched in admissible physical sections?
+
+**Not scored yet · Idea**
+
+Does the leading chiral marked ground cancellation survive actual coupled plumbing corners, full mixed BPZ tower, quantum supersymmetry parameter and companion source/closed partitions, with physical hard marks?
+
+- **Why it matters:** D350 gives finite chiral endpoint and off-shell conversion benchmarks with explicit cutoff dependence, and rules out a free unmarked completed vacuum slope. Missing terms are more sharply identified than a general Ward or determinant claim.
+- **First step:** Construct two actual admissible paired decorated sections, evaluate the full marked same-order quantum Ward including all projected BPZ states, auxiliary/vertical/corner and parameter compensator terms; match hard external antifields and the remaining exterior. Independently check the chiral phase and finite open/closed cap before combining weighted invariant rows.
+- **What would kill it:** A physical weighted coefficient or an identified physical boundary/source contribution. A ghost-free chiral subcell, completed vacuum zero or symmetric geometric contact alone is not enough.
+- **Grows from:** [R884](RESULTS.md#r884), [R885](RESULTS.md#r885), [R886](RESULTS.md#r886), [R887](RESULTS.md#r887)
+- **What we saw:** D350 isolated precise finite chiral endpoint dependence and matched two actual mixed source contact classes.
+- **Closest published work:** MSV 1907.10632v2 (5.5), SWY 2602.21281v1 (2.14–27), Sen 1501.00988v2 §6 and 2407.06278v2 §2, Green–Gutperle hep-th/0002011v2 §3, D350 SOURCES. Searched: 31 December 2026 D350 searches of quantum BV background independence, mixed annulus self-sew, boundary state supersymmetry and local source vertices; full marked physical calculation not identified.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d350/README.md](explorations/five-track-audit/g49-subleading/d350/README.md)
 
 <a id="d36"></a>
 ### D36 · Test the charged sequence at nonzero momentum
