@@ -6868,3 +6868,48 @@ checked = "author"
 claim = "Specified cyclic midpoint ghost five-disk projection reduces to explicit rational vertical, auxiliary and BRST-descent boundary pieces, and a quantum canonical gauge-coordinate rescaling shifts q,f identically leaving q−f invariant."
 why = "Standard-picture projected ghost inventory, rational four-ghost and BRST-exact FP descent, actual cyclic numerical fixtures and exact odd semidensity Jacobian. D312 auxiliary edge invariants independently constrain linked sextic and measure shifts."
 weak = "Cyclic fixture not full finite invariant; auxiliary offshell/log-stub contribution and absolute signs/retained projectors must match. Physical coefficient still unresolved."
+
+[[result]]
+id = "R776"
+exploration = "explorations/five-track-audit/g49-subleading/d313/TRANSFER.md"
+status = "conditional"
+checked = "again"
+claim = "In the D309 local class the four-photon half-order equals m₂(L/3 + e₂−2e₁+e₀), using the protected zeros and discrepancies eₙ in units of mₙ. L=F−2D+2E. Errors per scalar disk proportional to r with an affine number of spectators cancel."
+why = "Exact moment subtraction and eight-dilatino component projection with graded disk enumeration. Independent checks use exterior minors and ordered soft scaling."
+weak = "Physical transfer needs the same regulated chiral soft limit, collective density, local pole subtraction and uniform expansion. No unconditional value for the instanton amplitude."
+
+[[result]]
+id = "R777"
+exploration = "explorations/five-track-audit/g49-subleading/d313/BV.md"
+status = "conditional"
+checked = "again"
+claim = "The separated flux and spin cylinder constrains p₀−p₁+p₂ through the subleading J², Jλ² and λ⁴ poles with weights −2, 8 and −20 in √a units. Matching this determinant and neutral density to the projected local instanton action would give L=0 without a bound-state saddle."
+why = "Kinematical charge algebra, gluing zero modes, full flavour decomposition, mixed Gaussian Schur complement and saturated exterior identities. Independent spin and distributional check."
+weak = "Requires a smooth common light-state projection, isolated neutral coordinates and transfer to on-shell photon insertions. A bare no-force annulus is insufficient."
+
+[[result]]
+id = "R778"
+exploration = "explorations/five-track-audit/g49-subleading/d313/SCALAR.md"
+status = "conditional"
+checked = "again"
+claim = "The specified mixed NSNS angular trace equals 4Q√π Γ((1−Q)/2)/Γ(1−Q/2). The displacement-normalised slope multiplying g(bar w w)Q is 1/(8π), matching the number required by two higher-derivative protected comparisons if the complex source transfers."
+why = "Beta recursion, direct regulated quadrature, independent integration by parts and blind protected-ratio check. The open comparison also reproduces the leading mixed coefficient and the positive joined-photon slope."
+weak = "A real NSNS cell and momentum slope do not fix the RR constant, the full BV gluing or the target momentum-independent correction."
+
+[[result]]
+id = "R779"
+exploration = "explorations/five-track-audit/g49-subleading/d313/TREE.md"
+status = "proved"
+checked = "again"
+claim = "For polynomial component-local on-shell differences with the stated gauge and common SUSY Ward identities, no independent degree-two four-point vertex couples two mixed hypers to two gauge legs chosen from D5 vectors and physical D9 multiplets."
+why = "Restrict transverse momenta, use independent internal pure-gauge variations and four-fermion tensors, then injectivity in regular frames near that restriction. Second component proof and explicit rank tests."
+weak = "Requires common Lorentz symmetry, independent transverse momenta and matched lower factorisations including cubic form factors. Does not fix a projected off-shell contact."
+
+[[result]]
+id = "R780"
+exploration = "explorations/five-track-audit/g49-subleading/d313/UNIFORM.md"
+status = "proved"
+checked = "again"
+claim = "A uniform quadratic remainder in s=max(√g,h), h=χ², gives O(g) in the rescaled projected integral. Fixed-h and fixed-h/√g expansions alone can miss a contribution at relative √g."
+why = "Direct two-region bound and an explicit exponentially localised layer at h=g^(3/8) with limiting coefficient 2K₃(2). Independent algebra and numerical rescaling."
+weak = "Sufficient analytical condition and a counterexample to endpoint-only inference. The true string integrand has not been shown to obey the bound or to contain this layer."

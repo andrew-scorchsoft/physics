@@ -794,6 +794,11 @@ None of this says whether a result matters, or whether specialists already know 
 | [R773](#r773) | A graded BV antifield-quadratic generator can remove a tree-trivial supersymmetry and produce a nonzero constant quantum gaugino shift via ΔG, paired with a radial residual Ward correction; strict off-shell closure cannot be assumed after that transformation. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d312/QUANTUM-WARD.md) |
 | [R774](#r774) | Protected physical R² and D²RF² Fourier coefficients can calibrate reduced n=0 and n=1 half-order moments if true Goldstino orbit, local soft scalar, source and measure transfers hold. With BPS cubic calibration p2=0 these three independent equations would force every reduced half-order moment to vanish. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d312/README.md) |
 | [R775](#r775) | Specified cyclic midpoint ghost five-disk projection reduces to explicit rational vertical, auxiliary and BRST-descent boundary pieces, and a quantum canonical gauge-coordinate rescaling shifts q,f identically leaving q−f invariant. | 🔗 Conditional | ⚪ No separate check | [notes](explorations/five-track-audit/g49-subleading/d312/GHOST.md) |
+| [R776](#r776) | In the D309 local class the four-photon half-order equals m₂(L/3 + e₂−2e₁+e₀), using the protected zeros and discrepancies eₙ in units of mₙ. L=F−2D+2E. Errors per scalar disk proportional to r with an affine number of spectators cancel. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d313/TRANSFER.md) |
+| [R777](#r777) | The separated flux and spin cylinder constrains p₀−p₁+p₂ through the subleading J², Jλ² and λ⁴ poles with weights −2, 8 and −20 in √a units. Matching this determinant and neutral density to the projected local instanton action would give L=0 without a bound-state saddle. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d313/BV.md) |
+| [R778](#r778) | The specified mixed NSNS angular trace equals 4Q√π Γ((1−Q)/2)/Γ(1−Q/2). The displacement-normalised slope multiplying g(bar w w)Q is 1/(8π), matching the number required by two higher-derivative protected comparisons if the complex source transfers. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d313/SCALAR.md) |
+| [R779](#r779) | For polynomial component-local on-shell differences with the stated gauge and common SUSY Ward identities, no independent degree-two four-point vertex couples two mixed hypers to two gauge legs chosen from D5 vectors and physical D9 multiplets. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d313/TREE.md) |
+| [R780](#r780) | A uniform quadratic remainder in s=max(√g,h), h=χ², gives O(g) in the rescaled projected integral. Fixed-h and fixed-h/√g expansions alone can miss a contribution at relative √g. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d313/UNIFORM.md) |
 
 ## Details
 
@@ -8684,3 +8689,58 @@ None of this says whether a result matters, or whether specialists already know 
 - **Weak point:** Cyclic fixture not full finite invariant; auxiliary offshell/log-stub contribution and absolute signs/retained projectors must match. Physical coefficient still unresolved.
 - **Used in:** [D313](DIRECTIONS.md#d313)
 - **Source:** [notes](explorations/five-track-audit/g49-subleading/d312/GHOST.md)
+
+<a id="r776"></a>
+### R776 · 🔗 Conditional
+
+**In the D309 local class the four-photon half-order equals m₂(L/3 + e₂−2e₁+e₀), using the protected zeros and discrepancies eₙ in units of mₙ. L=F−2D+2E. Errors per scalar disk proportional to r with an affine number of spectators cancel.**
+
+- **Why:** Exact moment subtraction and eight-dilatino component projection with graded disk enumeration. Independent checks use exterior minors and ordered soft scaling.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Physical transfer needs the same regulated chiral soft limit, collective density, local pole subtraction and uniform expansion. No unconditional value for the instanton amplitude.
+- **Used in:** [D314](DIRECTIONS.md#d314)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d313/TRANSFER.md)
+
+<a id="r777"></a>
+### R777 · 🔗 Conditional
+
+**The separated flux and spin cylinder constrains p₀−p₁+p₂ through the subleading J², Jλ² and λ⁴ poles with weights −2, 8 and −20 in √a units. Matching this determinant and neutral density to the projected local instanton action would give L=0 without a bound-state saddle.**
+
+- **Why:** Kinematical charge algebra, gluing zero modes, full flavour decomposition, mixed Gaussian Schur complement and saturated exterior identities. Independent spin and distributional check.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Requires a smooth common light-state projection, isolated neutral coordinates and transfer to on-shell photon insertions. A bare no-force annulus is insufficient.
+- **Used in:** [D314](DIRECTIONS.md#d314)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d313/BV.md)
+
+<a id="r778"></a>
+### R778 · 🔗 Conditional
+
+**The specified mixed NSNS angular trace equals 4Q√π Γ((1−Q)/2)/Γ(1−Q/2). The displacement-normalised slope multiplying g(bar w w)Q is 1/(8π), matching the number required by two higher-derivative protected comparisons if the complex source transfers.**
+
+- **Why:** Beta recursion, direct regulated quadrature, independent integration by parts and blind protected-ratio check. The open comparison also reproduces the leading mixed coefficient and the positive joined-photon slope.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** A real NSNS cell and momentum slope do not fix the RR constant, the full BV gluing or the target momentum-independent correction.
+- **Used in:** [D314](DIRECTIONS.md#d314)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d313/SCALAR.md)
+
+<a id="r779"></a>
+### R779 · ✅ Proved
+
+**For polynomial component-local on-shell differences with the stated gauge and common SUSY Ward identities, no independent degree-two four-point vertex couples two mixed hypers to two gauge legs chosen from D5 vectors and physical D9 multiplets.**
+
+- **Why:** Restrict transverse momenta, use independent internal pure-gauge variations and four-fermion tensors, then injectivity in regular frames near that restriction. Second component proof and explicit rank tests.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Requires common Lorentz symmetry, independent transverse momenta and matched lower factorisations including cubic form factors. Does not fix a projected off-shell contact.
+- **Used in:** [D314](DIRECTIONS.md#d314)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d313/TREE.md)
+
+<a id="r780"></a>
+### R780 · ✅ Proved
+
+**A uniform quadratic remainder in s=max(√g,h), h=χ², gives O(g) in the rescaled projected integral. Fixed-h and fixed-h/√g expansions alone can miss a contribution at relative √g.**
+
+- **Why:** Direct two-region bound and an explicit exponentially localised layer at h=g^(3/8) with limiting coefficient 2K₃(2). Independent algebra and numerical rescaling.
+- **How it was checked:** ✍️ Worked out again, meaning a second agent got the same answer with its own argument or code, but knew what we'd claimed
+- **Weak point:** Sufficient analytical condition and a counterexample to endpoint-only inference. The true string integrand has not been shown to obey the bound or to contain this layer.
+- **Used in:** [D314](DIRECTIONS.md#d314)
+- **Source:** [notes](explorations/five-track-audit/g49-subleading/d313/UNIFORM.md)

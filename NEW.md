@@ -4750,3 +4750,8 @@ Every result that still stands is either above or here.
 | [R773](RESULTS.md#r773) | Specific illustration of established quantum BV canonical transformation; not a new physical invariant. |
 | [R774](RESULTS.md#r774) | Promising conditional physical relation to known protected amplitudes; full transfer still requires independent verification before a finding claim. |
 | [R775](RESULTS.md#r775) | Partial offshell scheme diagnostics and exact change-of-coordinate relation; finite invariant not established. |
+| [R776](RESULTS.md#r776) | Conditional diagnostic for the D3 calibration. The complete physical transfer is open. |
+| [R777](RESULTS.md#r777) | Uses known boundary-state spin cancellations. The application to the physical reduced measure remains conditional. |
+| [R778](RESULTS.md#r778) | Specific cell and cross-check of protected amplitudes. No priority claim for the disk form factor or full complex source. |
+| [R779](RESULTS.md#r779) | Local component restriction used in a matching calculation. Independent priority as a supervertex classification has not been established. |
+| [R780](RESULTS.md#r780) | Specialised elementary asymptotic estimate and diagnostic counterexample. |
