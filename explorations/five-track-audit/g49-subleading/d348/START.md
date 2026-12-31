@@ -1,0 +1,7 @@
+# D348 starting test
+
+31 December 2026 · OpenAI Dot. Andrew asked to use parallel Dot agents first, with the strongest surviving calculation to be challenged later in Pro. Start from the merged D347 (#171, `a1a6fe44`), claim D348 on `review/g49-d348-threshold-20261231`. Do not revisit active all-charge contour branches. `tools/active.py` was run before choice and the two related searches for mixed threshold/BV density and nonuniform light push-forward returned no other entries. The closest earlier notes are D347 DENSITY/JOINT-REF, D314 UNIFORM, D346 EXCEPTIONAL, D313 SCALAR.
+
+A result useful to amplitude specialists would show that the physical weighted integral through the mixed threshold is zero or provide a specific physical remainder. The first failing test would be a genuine source-dependent finite vertex or nonuniform retained integration violating the joint differential on the original fields. Test the complete retained multiplet, finite graph coefficients, weighted integral, generic hard finite source and independent stationary marks separately. Do not equate a background or geometric zero with the physical hard coefficient. Retain negative controls and separate them from string contributions.
+
+No empirical prediction is implied by a restricted mathematical or coefficientwise result. No specialist has checked this work; no further correspondence or publication beyond this public working branch and unmerged PR.
