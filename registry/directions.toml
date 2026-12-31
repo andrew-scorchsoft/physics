@@ -4940,7 +4940,7 @@ verdict = "PARTIAL. Actual finite integrals and all-power restricted oscillator 
 [[direction]]
 id = "D312"
 title = "Do the remaining projected auxiliary and ghost boundaries exhaust the finite D3 instanton half-order?"
-status = "active"
+status = "done"
 question = "Can a single cyclic sewing and BV subtraction prescription fix the remaining ξW4, ξ²W², six-W and spectator gauge measure finite combinations and prove the physical coefficient or an obstruction?"
 why = "D311 computes projected disk residues and the complete common kinetic-aware variation; auxiliary and ghost bare finite terms are demonstrably coordinate dependent. The local analytic defect normal form cancels but its physical exhaustiveness remains to be shown."
 first = "Complete an explicit common local-coordinate/PCO cell and BV projector match or prove a physical off-shell invariant classification including Jacobian and source, then evaluate p0 and p1."
@@ -4949,4 +4949,20 @@ from = ["R766", "R767", "R768", "R769", "R770", "R771"]
 spark = "D311 explicitly reduces ghost and auxiliary matter integrands to rational/elliptic boundary primitives and confirms a source-only massive annulus theorem."
 closest = "SWY 2602.21281 Appendix B, Sen 2012.11624 Appendix D, Sen–Witten 1504.00609, Di Vecchia et al. 1101.0120."
 searched = "31 Dec 2026 D311 primary-source direct matching and two additional waves; no complete physical half-order located."
-notes = "explorations/five-track-audit/g49-subleading/d311/README.md"
+notes = "explorations/five-track-audit/g49-subleading/d312/README.md"
+outcome = "Physical D9 restricted SUSY representation and independent local W4F p1 supervertex excluded; explicit auxiliary/ghost and Goldstino matching diagnostics. Candidate complete half-order analytic cancellation using three protected/BPS calibrations n0 R2, n1 D2RF2, cubic BPS; alternate one-density route. Needs fully regulated physical source and measure transfer, IR control. Pro audit prepared."
+verdict = "PARTIAL. Strong conditional physical calibration theorem, exact independent local contact exclusion, full string half-order proof not yet established."
+
+[[direction]]
+id = "D313"
+title = "Can protected D3 gravitational and mixed couplings calibrate the complete first subleading D4F4 instanton coefficient?"
+status = "idea"
+question = "Do protected R² and D²RF² local Fourier coefficients probe precisely the same reduced n=0 and n=1 moments, with p2 fixed by the physical BPS minimum, thereby proving half-order cancellation?"
+why = "The three protected calibration equations fix the entire reduced quotient if matched physically; this avoids equating individual chart-dependent ghost and auxiliary coefficients to zero."
+first = "Run independent Pro parallel proof/refutation of D312 protected calibration, including exact true-Goldstino orbit/soft closed probe, D9 source normal form, BV and IR uniformity. If established, compute ordinary gs correction."
+kill = "A verified same-scheme transfer of all three probes or a concrete additional contribution invalidating a calibration; do not promote conditional local theorem to full string amplitude without matching."
+from = ["R772", "R773", "R774", "R775"]
+spark = "Green–Gutperle minimal R² no-W source and Lin–Shao–Wang–Yin protected R²/D²RF² yield independent physical normalisations."
+closest = "Green–Gutperle hep-th/0002011 §7; Lin–Shao–Wang–Yin 1503.02077 §§3.2–3.3; hep-th/9903210; SWY 2602.21281; Arvanitakis 2511.00144 and 2511.01810."
+searched = "31 December 2026 D312 primary-source protected calibration exploration; full regulated physical transfer not established."
+notes = "explorations/five-track-audit/g49-subleading/d312/README.md"
