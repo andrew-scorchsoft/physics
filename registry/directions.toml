@@ -5147,7 +5147,7 @@ outcome = "Physical half-order undetermined. Mixed NS dual placements cancel at 
 [[direction]]
 id = "D352"
 title = "Does the finite DD Ramond seam cancel after the physical external derivative?"
-status = "idea"
+status = "active"
 question = "For the chi-lambda annulus test does the finite hard logarithmic density agree with the completed one after restoring the same external probes, period and retained exchanges?"
 why = "The preserved parameter emits no R ground state on the pure DD bubble, yet its vertical difference has a nonzero compact matrix element on the mixed marked disk. A physical projection could still cancel it."
 first = "Match the finite-state test in D351 SEAM (1) on both sides of the DD Ramond degeneration. Transport the two moving pictures into the adjacent lambda-chi and bulk-plus-lambda cells and compute the external BV derivative before restricting sources. Use WARD (4) to check cut variation and measure the constant in (5)."
