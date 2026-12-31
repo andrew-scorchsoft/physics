@@ -261,7 +261,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D303 · Can a measured structure factor constrain the two combs and their force noise?](DIRECTIONS.md#d303) 🌱 Ours | [Q0941 · Do rival quantum gravity theories predict different entanglement in tabletop tests?](explorations/open-problems/areas/gravity-quantum-tests.md#q0941) |
 | [D304 · How strong is the exclusion for identical spherical grains?](DIRECTIONS.md#d304) 🌱 Ours | [Q0941 · Do rival quantum gravity theories predict different entanglement in tabletop tests?](explorations/open-problems/areas/gravity-quantum-tests.md#q0941) |
 | [D308 · Does the D3-coupled OSFT cycle push forward to the real zero-mode thimble?](DIRECTIONS.md#d308) 🌱 Ours | Not linked to one yet |
-| [D310 · Can the physical first subleading D3 instanton source satisfy the exact Gaussian Ward identity?](DIRECTIONS.md#d310) 🌱 Ours | Not linked to one yet |
+| [D311 · Can the exact BPS fluctuation prefactor fix the remaining D3 instanton correction?](DIRECTIONS.md#d311) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

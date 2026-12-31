@@ -274,7 +274,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D308 · Does the D3-coupled OSFT cycle push forward to the real zero-mode thimble?](#d308) | Idea | Can one derive a controlled real gauge-fixed normal form and a uniform scaling-limit tail bound for the actual D(-1)/D3 string-field integral, excluding additional leading cycles? |
 | Not yet | [D309 · Can the full first half-order D3 one-instanton correction be reduced to the protected metric class?](#d309) | Done | Do all physical O(√g_s) source, vacuum and measure terms cancel with matched OSFT/BV subtractions, or does a nonzero complete local eight-derivative coefficient survive? |
 | Not yet | [D31 · Does noise break up a bound state on a typical random spacetime?](#d31) | Idea | If spacetime is one fixed random web of points, does a wave held in a well get noisier without limit on a typical web, or only on rare ones that dominate the average? |
-| Not yet | [D310 · Can the physical first subleading D3 instanton source satisfy the exact Gaussian Ward identity?](#d310) | Idea | Can physical OSFT matching fix the reduced partition normalization and exact source Ward identity or all remaining invariant combinations in the half-order amplitude? |
+| Not yet | [D310 · Can the physical first subleading D3 instanton source satisfy the exact Gaussian Ward identity?](#d310) | Done | Can physical OSFT matching fix the reduced partition normalization and exact source Ward identity or all remaining invariant combinations in the half-order amplitude? |
+| Not yet | [D311 · Can the exact BPS fluctuation prefactor fix the remaining D3 instanton correction?](#d311) | Idea | Does a full normalised physical linear-source partition agree with a BPS trace or exact Ward identity in a uniform large-rescaled-source, small-field limit, fixing p0 and p1? |
 | Not yet | [D32 · How accurately can noisy shear spectra reveal a horizon?](#d32) | Done | Can several low frequencies beat the two-thirds error power in G12, and how short a pulse resolves its seed pair? |
 | Not yet | [D33 · Put a time budget on shear measurements](#d33) | Idea | How accurately can a finite set of strain ramps recover the area with a fixed total running time, a bound on the strain rate and an absolute error in raw work? |
 | Not yet | [D34 · Keep the gravity law fixed as precision improves](#d34) | Done | Can one fixed analytic action realise the noisy shear lower bounds at arbitrarily many error scales with the same measured mass, charge and chemical potential? |
@@ -4118,17 +4119,33 @@ If spacetime is one fixed random web of points, does a wave held in a well get n
 <a id="d310"></a>
 ### D310 · Can the physical first subleading D3 instanton source satisfy the exact Gaussian Ward identity?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Can physical OSFT matching fix the reduced partition normalization and exact source Ward identity or all remaining invariant combinations in the half-order amplitude?
 
 - **Why it matters:** D309 constrains a bosonic invariant under a compact BPS matching hypothesis but neither the reduced normalization nor source moment is protected by lower on-shell physical amplitudes.
 - **First step:** Independently reconstruct the matched off-shell charge, measure and constant-source limit; alternatively compute p0+2p1+4p2 in the same regulator including all other allowed sectors.
 - **What would kill it:** A complete verified coefficient, zero or nonzero, or a demonstrable obstruction to the proposed exact Ward identity in the physical scheme.
+- **How it ended:** Exact common mixed NS propagator tree and loop/measure shift cancels for every source moment; positive heat flow preserves all moments of the reduced density, but third derivative cannot be integrated absolutely before chi removal. Infinite-volume BPS saddle and finite-source response narrow remaining physical p0,p1. Linearised arbitrary-soft Ward no-go and raw annulus mass evidence; full physical coefficient not calculated.
 - **Grows from:** [R758](RESULTS.md#r758), [R759](RESULTS.md#r759), [R760](RESULTS.md#r760)
 - **What we saw:** D309 source quotient and conditional BPS reduction leave two invariant components even if the BPS bridge holds.
 - **Closest published work:** Green–Gutperle hep-th/0002011 §§3–5; Hollowood–Khoze hep-th/0011247 §4; SWY 2602.21281; Maccaferri–Vošmera 2103.04921. Searched: 31 December 2026: D309 primary-source follow-up; no complete physical matching found.
-- **Working notes:** [explorations/five-track-audit/g49-subleading/d309/README.md](explorations/five-track-audit/g49-subleading/d309/README.md)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d310/README.md](explorations/five-track-audit/g49-subleading/d310/README.md)
+
+<a id="d311"></a>
+### D311 · Can the exact BPS fluctuation prefactor fix the remaining D3 instanton correction?
+
+**Not scored yet · Idea**
+
+Does a full normalised physical linear-source partition agree with a BPS trace or exact Ward identity in a uniform large-rescaled-source, small-field limit, fixing p0 and p1?
+
+- **Why it matters:** D310 isolates a common scheme-null shift and gives an exact finite-source response; the classical BPS saddle does not control the quantum prefactor and has a nonzero ordinary-order quartic constraint.
+- **First step:** Independently audit D310; match absolute ghost/Goldstino and physical source factors in the exact BPS background or compute intrinsic finite residue after eliminating common strip variation.
+- **What would kill it:** A fully matched physical half-order coefficient or demonstrated obstruction to the physical trace equality; no inference from BPS vacuum alone.
+- **Grows from:** [R761](RESULTS.md#r761), [R762](RESULTS.md#r762), [R763](RESULTS.md#r763), [R764](RESULTS.md#r764)
+- **What we saw:** Finite-source invariant response separates cubic saddle from linear fluctuation term; exact Q toy distinguishes protected FI partition and physical source.
+- **Closest published work:** Green–Gutperle hep-th/0002011; SWY 2602.21281; Hollowood–Khoze hep-th/0011247; Maccaferri–Vošmera 2103.04921; Coudarchet–Partouche 2011.13725. Searched: 31 December 2026 D310 primary-source review; exact physical trace matching not located.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d310/README.md](explorations/five-track-audit/g49-subleading/d310/README.md)
 
 <a id="d32"></a>
 ### D32 · How accurately can noisy shear spectra reveal a horizon?
