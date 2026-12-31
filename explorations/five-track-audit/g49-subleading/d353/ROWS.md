@@ -31,7 +31,7 @@ for every \(i\), at every power of \(\lambda\) and for **every direction of \(J^
  \boxed{\,q+\delta=0,\qquad P_1-P_2+P_3=0.\,} \tag{2}
 \]
 
-*Proof.* \(C_0\) depends on its arguments only through \(w\), which is quadratic in \(u^c\). So \(V_{1i}C_0\) vanishes wherever all three \(u^c\) vanish. Set \(J^c=-v^c\) for each \(c\). This is allowed because (1) is polynomial in \(J^c\) at each order in \(\lambda\), and \(v^c\) is nilpotent. A direct check gives \((D_iv^c)|_{J=-v}=0\), so the substitution commutes with \(D_i\). At that point \(w=0\) and \(C_1=qh-2(P_1-P_2+P_3)v^2/h\). Since \(D_ih=A_i\), (1) becomes
+*Proof.* \(C_0\) depends on its arguments only through \(w\), which is quadratic in \(u^c\). So \(V_{1i}C_0\) vanishes wherever all three \(u^c\) vanish. Set \(J^c=-v^c\) for each \(c\). This is allowed because (1) becomes polynomial in \(J^c\) after multiplying by \(1-w\), and \(v^c\) is nilpotent. A direct check gives \((D_iv^c)|_{J=-v}=0\), so the substitution commutes with \(D_i\). At that point \(w=0\) and \(C_1=qh-2(P_1-P_2+P_3)v^2/h\). Since \(D_ih=A_i\), (1) becomes
 
 \[
  (q+\delta)A_i+\frac{2(P_1-P_2+P_3)}{h^2}\,v^2A_i=0 .
@@ -43,7 +43,7 @@ In words, \(J^c=-v^c\) is the point where the two light NS masses become equal a
 
 [check_ward.py](check_ward.py) tests the statement without using the proof. It solves the linear system with 760 operator columns, covering every coefficient allowed by weight at a random \(\chi\), with no covariance. The system forces both relations and none of \(P_1,P_2,P_3\) separately. A blind agent and a hostile one got the same from separate code.
 
-**Parallel photons aren't enough.** With \(J\) kept on one axis the substitution can't be made, because \(v^1\) and \(v^2\) don't vanish. The conclusion then fails. [check_axis.py](check_axis.py) holds an exact operator, regular and polynomial, that solves every row with \((P_1,P_2,P_3)=(0,0,1)\) and \(q=\delta=0\), so \(I_J=1\). It contains a term \(\lambda^3\partial_J\). It isn't the restriction of any operator that is polynomial in the full triplet. **Our first draft missed this.** It claimed (2) for one axis, and its check left out \(\lambda^3\partial_J\). That version is FALSE.
+**Parallel photons aren't enough.** With \(J\) kept on one axis the substitution can't be made, because \(v^1\) and \(v^2\) don't vanish. The conclusion then fails. [check_axis.py](check_axis.py) holds, for one of the eight charges at a rational \(\chi\), an exact operator, regular and polynomial, that solves every row with \((P_1,P_2,P_3)=(0,0,1)\) and \(q=\delta=0\), so \(I_J=1\). It contains a term \(\lambda^3\partial_J\). By (2), no triplet-polynomial operator that satisfies (1) for every direction of \(J^c\) restricts to it. **Our first draft missed this.** It claimed (2) for one axis, and its check left out \(\lambda^3\partial_J\). That version is FALSE.
 
 **Truncation also fails.** The example
 
@@ -51,7 +51,7 @@ In words, \(J^c=-v^c\) is the point where the two light NS masses become equal a
  (P_1,P_2,P_3)=(2,0,-1),\quad q=\delta=0,\quad V_{1i}=h\,U_i\cdot\partial_\chi
 \]
 
-solves the \(J^2\lambda\) and \(J\lambda^3\) rows and has \(I_J=1\). It fails only in the zero-flux \(\lambda^5\) row, by \(2RA_i/h^4\).
+solves the \(J^2\lambda\) and \(J\lambda^3\) rows and has \(I_J=1\). After multiplying (1) by \(1-w\), it fails only in the zero-flux \(\lambda^5\) row, by \(2RA_i/h^4\).
 
 **Second-order operators.** A BV Laplacian can add terms \(\tfrac12M^{AB}(\partial_A\partial_BC_0+\partial_AC_0\,\partial_BC_0)\). [check_second_order.py](check_second_order.py) solves for every polynomial \(M^{AB}\) and \(V_1^A\) of the right weight and charge, 3,369 columns in all. \(I_J=0\) is still forced. \(q+\delta=0\) no longer is. This is an exact computation and not a written proof.
 
@@ -73,7 +73,7 @@ solves the \(J^2\lambda\) and \(J\lambda^3\) rows and has \(I_J=1\). It fails on
 | Regular second-order BV operator | extra terms in (1) | none; it can free \(q+\delta\) |
 | Singular anomaly \(J^2A_i/h^2\), singular second-order operator, or a \(1/J\) pole | outside (1) | can be non-zero |
 
-[check_rows.py](check_rows.py) derives the shifts and [check_ward.py](check_ward.py) runs the singular control. \(I_J\) is the only combination that survives both the chart and the source maps. In particular **\(I_q\) isn't invariant under a photon source map**. D350 HARD §3 suggests such a map might move \(I_J\). It doesn't. It moves \(I_q\).
+[check_rows.py](check_rows.py) derives the chart and source-map shifts. The gaugino, BV derivative, inverse-propagator and anomaly rows are arguments from the proof in §1, not computed string terms. Then [check_ward.py](check_ward.py) runs the singular control. \(I_J\) is the only combination that survives both the chart and the source maps. In particular **\(I_q\) isn't invariant under a photon source map**. D350 HARD §3 suggests such a map might move \(I_J\). It doesn't. It moves \(I_q\).
 
 ## 3. The same number from four disks, without supersymmetry
 
@@ -119,10 +119,10 @@ In the region \(h\sim\sqrt{g_B}\) the light triplet couples to \(J\) plus the in
 
 after the odd and displacement integrals. These fill only D315's \(A,B,C\) profiles. Their \(y_n\) are linear in \(n\), so they have no curvature. This extends [D347 TRANSFER §3](../d347/TRANSFER.md) from the leading pair to arbitrary constants at this order.
 
-A blind agent, given only the question, found the same and named the exceptions. Terms with an explicit \(hD^2\) or \(D\cdot(\chi L)\) in the pure instanton density would have second differences \(-6\) and \(-8\) per unit coefficient. The isolated D(−1) disk forbids both, because it depends on \(\chi\) only through its translation phase. An annulus version costs a further power of \(g_B\).
+A blind agent, given only the question, found the same and named the exceptions. Terms with an explicit \(hD^2\) or \(D\cdot(\chi L)\) in the pure instanton density would have second differences \(-6\) and \(-8\) per unit coefficient. The isolated D(−1) disk would forbid both, if it depends on \(\chi\) only through its translation phase (premise 3 of [HARD §5](HARD.md)). An annulus version costs a further power of \(g_B\).
 
 ## 6. First unsupported identification
 
 One cyclic decorated section has to carry a dotted closed parameter whose action on the reduced *separated* density is regular, of at most second order in derivatives and polynomial in all three \(J^c\). It also has to be the section used for the hard four-photon amplitude. A test with parallel photons alone can't establish this. No source we opened proves this. [MSV v2](https://arxiv.org/pdf/1907.10632v2) §1 comment 9 expects field-redefinition equivalence for open–closed theories without a complete proof. [Sen 1501.00988v2](https://arxiv.org/pdf/1501.00988v2) §6 constructs supersymmetry parameters for closed vacua only.
 
-**Smallest test.** Evaluate the double difference (3) on the four mixed disks \(\bar w\gamma\gamma w\), \(\bar w\gamma\lambda\mu\), \(\bar\mu\lambda\gamma w\), \(\bar\mu\lambda\lambda\mu\) in the hard section, with the same picture average and the same full displaced subtraction, including vertical pieces. A non-zero value refutes \(I_J=0\) there. Zero proves it there without a supercharge.
+**Smallest test.** Evaluate the double difference (3) on the four mixed disks \(\bar w\gamma\gamma w\), \(\bar w\gamma\lambda\mu\), \(\bar\mu\lambda\gamma w\), \(\bar\mu\lambda\lambda\mu\) in the hard section, with the same picture average and the same full displaced subtraction, including vertical pieces. A non-zero value refutes \(I_J=0\) there. Zero proves it there without a supercharge, provided the correction lies in the analytic block of D315 POLES §3.

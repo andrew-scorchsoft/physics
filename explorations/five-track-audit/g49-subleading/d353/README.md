@@ -15,7 +15,7 @@ Andrew set the problem and the three tests. The derivations and checks are AI wo
 | Piece | What we found | Status |
 |---|---|---|
 | \(I_J\) | Zero if the complete dotted Ward identity acts by a first-order operator polynomial in all three components of \(J\), with a regular anomaly. The proof is five lines. A regular second-order operator doesn't change this (computed). For parallel photons alone it is FALSE. | PROVED as algebra, conditional as physics |
-| \(I_J\), second route | Minus the double difference of four finite disk constants. Zero in the symmetric cells already computed, with no use of a supercharge. | Exact in those cells |
+| \(I_J\), second route | Minus the double difference of four finite disk constants. Zero in the symmetric cells already computed, with no use of a supercharge. | Exact in those cells; vertical and auxiliary pieces not computed |
 | \(P_1,P_2,P_3\) separately | \(P_1=0\) in the coordinates of the exact annulus. Then \(P_2=P_3\), and that common value is only the normalisation of \(\lambda\). | Exact annulus, plus the assumption above |
 | \(v_2-2v_1+v_0\), fixed separation | Starts at relative order \(t^{3+2n}\) with \(t=\sqrt{g_B}\), so lower cuts and cancelled poles can't reach order \(t\). | Conditional on the genus expansion at fixed \(h\), at generic momenta |
 | \(v_2-2v_1+v_0\), threshold | Zero for the actual insertions in the regular class | Conditional |
@@ -26,7 +26,7 @@ Andrew set the problem and the three tests. The derivations and checks are AI wo
 
 Assume
 
-* **(A)** the hard decorated section carries dotted closed parameters whose action on the reduced separated density is regular, at most second order in derivatives and polynomial in the triplet \(J^c\), with at most a regular local anomaly, so that the identity holds at every order in \(\lambda\) and for every direction of \(J^c\);
+* **(A)** the hard decorated section carries dotted closed parameters whose action on the reduced separated density is regular, at most second order in derivatives and polynomial in the triplet \(J^c\), with at most a regular local anomaly, and starts with the leading generator \(D_i\) of [ROWS §1](ROWS.md), so that the identity holds at every order in \(\lambda\) and for every direction of \(J^c\);
 * **(B)** the seven regular-class premises of [HARD §5](HARD.md), or the soft-scalar premise there together with \(u_2-2u_1+u_0=0\);
 * **(C)** the integrated exhaustion premise of [D347 TRANSFER](../d347/TRANSFER.md) behind the formula itself.
 
@@ -38,10 +38,12 @@ Then \(I_J=0\) and \(v_2-2v_1+v_0=0\), and
 
 Here \(S_n\) is the relative slope in \(h=\chi^2\) of the separated density with \(2n\) photons, after integrating all eight lifted fermions \(\lambda\). If \(\chi\) is the position read from the phase of an isolated scalar and \(J\) is the asymptotic flux, then \(I_q=S_0\), so **one zero-flux number decides the coefficient**.
 
+If the operator in (A) really has a second-order part, the step \(I_J=0\) rests on an exact computation and not on a written proof.
+
 Two warnings about that number.
 
-* It isn't the body density slope \(q_{16}\) studied in [D352](../d352/README.md). In general \(I_q=q_{16}-4P_3\) in the calibrated frame. \(S_0\) avoids the need to calibrate \(\lambda\).
-* It depends on the photon normalisation. A source map \(J\to(1+sh)J\) moves \(I_q\) by \(-2s\) and leaves \(I_J\) alone. So \(I_J=0\) can't certify that the photon is the physical one, and D350 HARD §3's worry that such a map moves \(I_J\) should be read as a worry about \(I_q\).
+* It isn't the body density slope \(q_{16}\) studied in [D352](../d352/README.md). When \(I_J=0\) and \(P_1=0\), \(I_q=q_{16}-4P_3\). \(S_0\) avoids the need to calibrate \(\lambda\).
+* The photon must be calibrated in two ways. \(J\to(1+sh)J\) moves \(I_q\) by \(-2s\) but leaves \(S_0\) alone, so \(I_q=S_0\) needs \(P_1=0\). \(J^c\to J^c+\sigma\chi\cdot L^c\) moves both by \(+4\sigma\), so zero flux has to mean zero physical photon with that fermion term included. \(I_J=0\) certifies neither. D350 HARD §3's worry that a photon map moves \(I_J\) should be read as a worry about \(I_q\).
 
 ## The first unsupported identification
 
@@ -53,7 +55,7 @@ It is (A). A dotted closed parameter has to exist on the *same* section and subt
  F_{\gamma\gamma}-F_{\gamma\lambda}-F_{\lambda\gamma}+F_{\lambda\lambda}
 \]
 
-of the finite constants of four mixed disks, \(\bar w\gamma\gamma w\), \(\bar w\gamma\lambda\mu\), \(\bar\mu\lambda\gamma w\) and \(\bar\mu\lambda\lambda\mu\), in the hard section, with one picture average, the full displaced pole removed and the vertical pieces included. It equals \(-I_J\). It needs no annulus, no Ramond channel in the crossed direction and no supersymmetry argument. A non-zero value would refute (A) for that section.
+of the finite constants of four mixed disks, \(\bar w\gamma\gamma w\), \(\bar w\gamma\lambda\mu\), \(\bar\mu\lambda\gamma w\) and \(\bar\mu\lambda\lambda\mu\), in the hard section, with one picture average, the full displaced pole removed and the vertical pieces included. It equals \(-I_J\) if the correction lies in the analytic eight-coefficient block of [D315 POLES §3](../d315/POLES.md). It needs no annulus, no Ramond channel in the crossed direction and no supersymmetry argument. A non-zero value would refute (A) for that section.
 
 The matching test for (B) is the four-photon row at order \(\sqrt{g_B}\) minus \(y_2-2y_1+y_0\), in one subtraction. That is as hard as the original problem, and we found nothing easier that decides (B) outright. The mismatch is exactly *hard rows minus reduced integral* ([HARD §1](HARD.md)). The 21 ordered steps locate it but can't show that it is absent.
 
@@ -72,4 +74,4 @@ The matching test for (B) is the four-photon row at order \(\sqrt{g_B}\) minus \
 
 ## Reproduction
 
-`check_ward.py`, `check_axis.py`, `check_rows.py`, `check_hard.py` and `check_annulus.py` take between a fraction of a second and four seconds. `check_second_order.py` takes about 45 seconds and also needs `python-flint`. The others need SymPy and NumPy. The two Ward checks work modulo a 31-bit prime at random points, so they are exact linear algebra at those points. The written proof of the first-order statement is in ROWS §1.
+`check_ward.py`, `check_axis.py`, `check_rows.py`, `check_hard.py` and `check_annulus.py` take between a fraction of a second and four seconds. `check_second_order.py` takes about 25 seconds and also needs `python-flint`. The others need SymPy and NumPy. The two Ward checks work modulo a 31-bit prime at random points, so they are exact linear algebra at those points. The written proof of the first-order statement is in ROWS §1.

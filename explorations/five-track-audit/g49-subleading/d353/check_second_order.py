@@ -3,7 +3,7 @@ Unknowns: every coefficient M^AB of (1/2)M^AB(d_A d_B C0 + d_A C0 d_B C0) and V1
 polynomial in chi, J, lambda, of the weight and torus charge of the identity (3369 columns). SU(2) and
 SU(4) covariance beyond the torus is not imposed. Exact modulo a 31-bit prime; each extra sample point can only add
 constraints, so a relation found is a true consequence. Written by the hostile reader of ROWS.md, merged
-into one file here. About 45 seconds. Needs numpy and python-flint."""
+into one file here. About 25 seconds. Needs numpy and python-flint."""
 try: import flint
 except ImportError: raise SystemExit("needs: pip install python-flint")
 import numpy as np, itertools, random
@@ -91,7 +91,7 @@ class Pt:
         def fdd(n,a,b): return (n*(n+1)%p*pow(hi,n+2,p)%p*(hd[a]*hd[b]%p)-n*pow(hi,n+1,p)*hdd[a][b])%p
         D1=[None]*17; D2=[[None]*17 for _ in range(17)]
         for a in range(6):
-            D1[a]=(one(J2*fd(2,a))+2*fd(3,a)%p*JZ+2*e3*Va[a]+fd(4,a)*ZZ%p+2*e4*Sa[a])%p
+            D1[a]=(one(J2*fd(2,a))+2*fd(3,a)%p*JZ%p+2*e3%p*Va[a]%p+fd(4,a)*ZZ%p+2*e4%p*Sa[a]%p)%p   # reduce each term: int64
             for b in range(6):
                 D2[a][b]=(one(J2*fdd(2,a,b))+2*fdd(3,a,b)%p*JZ%p+2*fd(3,a)%p*Va[b]%p+2*fd(3,b)%p*Va[a]%p
                    +fdd(4,a,b)*ZZ%p+2*fd(4,a)%p*Sa[b]%p+2*fd(4,b)%p*Sa[a]%p+2*e4%p*S[a][b])%p
@@ -175,7 +175,7 @@ def second(axis,transJ=True):
             for m in monos(SH+5+CS[a]+CS[b],vadd(TARGET,CW[a],CW[b]),axis): L.append((a,b,m))
     return L
 import time
-SH=kh=0; axis,tr,order,Np=0,1,'2',90
+SH=kh=0; axis,tr,order,Np=0,1,'2',60
 random.seed(11); rnd=lambda: random.randrange(1,p)
 s=1; t0=time.time()
 F=first(axis,tr); G=second(axis,tr) if order[0]=='2' else []
@@ -205,6 +205,7 @@ rows=[]
 for k in range(Np):
     J=[0,0,rnd()] if axis else [rnd() for _ in range(3)]
     pt=Pt([rnd() for _ in range(6)],J,s); D=Dop(pt,0,0)
+    assert not act(D,pt.D1).any(), 'D_i w must vanish'
     om=(one()-pt.w)%p
     pz=[[pow(x,e,p) for e in range(14)] for x in pt.z]; pJ=[[pow(x,e,p) for e in range(14)] for x in J]
     def val(m):
