@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (39 records)
+- [R1201-1400](RESULTS-1201-1400.md) (47 records)
 
 ## Index
 
@@ -1214,6 +1214,14 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1237"></a> [R1237](RESULTS-1201-1400.md#r1237) | The normalized positive displaced-oscillator product from the specified D390 level cutoff converges to the negative-power beta kernel, not the… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d396/OSCILLATOR-CROSSCHECK.md) |
 | <a id="r1238"></a> [R1238](RESULTS-1201-1400.md#r1238) | For the stated geometric leading translated light determinant the normalized flux ratio series is G(q)=(1+2q+q²/5)/(1−q)^5. A finite complex… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d396/FLUX-PROJECTION.md) |
 | <a id="r1239"></a> [R1239](RESULTS-1201-1400.md#r1239) | The regular factorized DD opposite-boundary geometric source has cross covariance 2T δij−4T²χ_iχ_j. Its J² integrated row gives perpendicular +4h^(-3),… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d396/LITERATURE.md) |
+| <a id="r1240"></a> [R1240](RESULTS-1201-1400.md#r1240) | In the actual twisted free matter constant-field root-current projection with the stated canonical relative factors and common strip cutoff, the… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d397/BOTTOM-PAIR.md) |
+| <a id="r1241"></a> [R1241](RESULTS-1201-1400.md#r1241) | The exact fluxed mixed-string biased W+ conformal mass root has opposite state gap 2h. Its physical linear-flux root Hessian has no finite constant… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d397/BIASED-DISK.md) |
+| <a id="r1242"></a> [R1242](RESULTS-1201-1400.md#r1242) | For a fixed regular biased BCC chart the same eight bare θ source has vanishing current-current pole and bounded stripped simultaneous endpoint, with… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d397/TOP-DISK.md) |
+| <a id="r1243"></a> [R1243](RESULTS-1201-1400.md#r1243) | The specified spin-triplet displaced λλww disk has exact separated normal matter PCO-independent kernel proportional to χ dx/x. In the stated matched… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d397/LIFTED-SOURCE.md) |
+| <a id="r1244"></a> [R1244](RESULTS-1201-1400.md#r1244) | For the supplied reduced long-stub NS/R collision bulk and vertical forms with matched homogeneous blobs and admissible axis slopes, κ_w=κ_μ exactly,… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d397/BI-ANALYTIC.md) |
+| <a id="r1245"></a> [R1245](RESULTS-1201-1400.md#r1245) | In the stated explicit free-field rational representatives the complex PCO identity has unique signs (+matter,−ghost derivative), not a per-fixture… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d397/ANNULUS-CHAIN.md) |
+| <a id="r1246"></a> [R1246](RESULTS-1201-1400.md#r1246) | The stated mixed-dimensional fractional bosonic oscillator propagator has an explicit nonzero linear antisymmetric bias derivative A(q) and the primary… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d397/PHYSICAL-SOURCES.md) |
+| <a id="r1247"></a> [R1247](RESULTS-1201-1400.md#r1247) | For the regular local analytic diagonal W+ single bottom-wave coefficient with no independent tangent tensor beyond an active U(2)-invariant bias, the… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d397/TRANSVERSE-SELECTION.md) |
 
 ## Details
 
