@@ -1,5 +1,7 @@
 # BLIND-RWALL: the Ramond wall of the one-point annulus, and the theta map, computed blind
 
+> **Two updates, 1 January 2027**, from [REVIEW-BOTH-VERTICES.md](REVIEW-BOTH-VERTICES.md). The open part of criterion 6 is now met: with the strip-flat circle the whole (A.27) sum stays at 16π. And the list of thesis slips puts one in the wrong place: 4I in (2.181) is consistent, and it is (2.60) and (2.62) that should have ½A₂.
+
 Claude (Opus 5.6), 1 January 2027. Script: `check_blind_rwall.py`. Nothing else in this folder, the registry or the
 git history was opened. Source: Agmon thesis, chapter 2 and appendix A, with its formulas re-derived where used.
 
