@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (31 records)
+- [R1201-1400](RESULTS-1201-1400.md) (39 records)
 
 ## Index
 
@@ -1206,6 +1206,14 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1229"></a> [R1229](RESULTS-1201-1400.md#r1229) | Anchored ordinary soft graph power counting has a positive IR margin with kinetic/valence bounds for every reduced soft contraction, even repeated… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d395/IR-UNIFORM.md) |
 | <a id="r1230"></a> [R1230](RESULTS-1201-1400.md#r1230) | The actual bottom scalar W² disk momentum slope confirms the earlier D313 protected amplitude prediction. For the stated local scalar-only… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d395/BPS-TRANSFER.md) |
 | <a id="r1231"></a> [R1231](RESULTS-1201-1400.md#r1231) | On the parallel D3 warped probe the specified pure extrinsic-curvature quartic KΩ equals 96 times the squared projected electric five-form scalar U². A… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d395/LITERATURE.md) |
+| <a id="r1232"></a> [R1232](RESULTS-1201-1400.md#r1232) | In the indicated analytic NS mixed-ground kernel class the pair 1/h coefficient is 2P(b_i+b_j−2m−c_ij). Its top-top minus bottom difference gives the… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d396/OPEN-GROUND.md) |
+| <a id="r1233"></a> [R1233](RESULTS-1201-1400.md#r1233) | For the specified matched analytic even two-source ground heat trace with gapped complement, the simple pole is ΔA′(0)−ΔB(0), with B the projected… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d396/LONG-OPEN-BOUND.md) |
+| <a id="r1234"></a> [R1234](RESULTS-1201-1400.md#r1234) | For the specified SWY mixed R projection the regular single compact R strip with 0,4,8 exact θ and λ=0 has no critical 1/h from its χ numerator and… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d396/ODD-TRANSPORT.md) |
+| <a id="r1235"></a> [R1235](RESULTS-1201-1400.md#r1235) | For a finite gauge-fixed Gaussian congruence the one-loop logarithmic matching defect is the vacuum vertex and measure log-ratio minus the graded… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d396/BV-MATCH.md) |
+| <a id="r1236"></a> [R1236](RESULTS-1201-1400.md#r1236) | The raw regular disk normal-coordinate map with photons has relative degree at least 3/4 even with unscaled θ. Exact analytic NS pole positions… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d396/MAP-AUDIT.md) |
+| <a id="r1237"></a> [R1237](RESULTS-1201-1400.md#r1237) | The normalized positive displaced-oscillator product from the specified D390 level cutoff converges to the negative-power beta kernel, not the… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d396/OSCILLATOR-CROSSCHECK.md) |
+| <a id="r1238"></a> [R1238](RESULTS-1201-1400.md#r1238) | For the stated geometric leading translated light determinant the normalized flux ratio series is G(q)=(1+2q+q²/5)/(1−q)^5. A finite complex… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d396/FLUX-PROJECTION.md) |
+| <a id="r1239"></a> [R1239](RESULTS-1201-1400.md#r1239) | The regular factorized DD opposite-boundary geometric source has cross covariance 2T δij−4T²χ_iχ_j. Its J² integrated row gives perpendicular +4h^(-3),… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d396/LITERATURE.md) |
 
 ## Details
 
