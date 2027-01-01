@@ -7,7 +7,8 @@ Andrew has emailed these people about things we found. If a reply comes in, star
 | [M01](#m01) | 26 Dec 2026 | Particle Data Group | A factor-of-100 data error | Confirmed (30 Dec); database correction reported |
 | [M02](#m02) | 26 Dec 2026 | Cullan Howlett | Galaxy distances that look reversed | Sent |
 | [M03](#m03) | 27 Dec 2026 | Joe Davighi, Ben Gripaios and Nakarin Lohitsiri | A symmetry said to be free of anomalies that may have one | Sent |
-| [M04](#m04) | 27 Dec 2026 | Shigeo Kaneko | Why waves grow on a random spacetime, a question from their paper | Sent |
+| [M04](#m04) | 27 Dec 2026 | Shigeo Kaneko | Why waves grow on a random spacetime, a question from their paper | Replied (29 Dec) |
+| [M05](#m05) | 30 Dec 2026 | The authors of arXiv 2311.00022 | A possible sign mismatch in the notebook with their paper | Sent |
 
 **This page is public.** Only keep a short, neutral summary of where things are. Don't put email addresses or the text of any email here, ours or theirs, and don't describe someone's tone, opinions or how long they've taken to reply. If they might mind reading it, leave it out. Say in our own words what we learned about the physics. Ask Andrew before naming someone as agreeing or disagreeing with us.
 
@@ -46,7 +47,7 @@ Andrew has emailed these people about things we found. If a reply comes in, star
 
 **A possible error about the group Q8 in "Anomalies of non-Abelian finite groups via cobordism"**
 
-- **To:** Joe Davighi, Ben Gripaios and Nakarin Lohitsiri, who wrote [the 2022 paper](https://arxiv.org/abs/2207.10700). We used the addresses printed on it, so one may be out of date.
+- **To:** Joe Davighi, Ben Gripaios and Nakarin Lohitsiri, who wrote [the 2022 paper](https://arxiv.org/abs/2207.10700). We used the addresses printed on it. One was out of date, so that copy wasn't delivered.
 - **Subject line:** Possible small error in "Anomalies of non-Abelian finite groups via cobordism"?
 - **What we said**
     1. Section 4.2, equation (4.12), says all Q8 representations are free of anomalies in four dimensions. We think a single Weyl fermion in the doublet may have a mod 2 anomaly, so you'd need an even number of them.
@@ -78,6 +79,14 @@ Andrew has emailed these people about things we found. If a reply comes in, star
 - **The details:** [their data](explorations/named-problems/final-checks/kaneko-definitions/README.md), [the double check](explorations/named-problems/final-checks/README.md) and [C19](CLAIMS.md)
 - **If they agree:** ask whether they'd like to run a point source or a larger region, and credit them for the question. Then update C19.
 - **If they don't:** find out which step of Appendix B fails. If it's ours, mark R100 FALSE and correct the paper with a new version.
+- **Where it stands:** they replied on 29 December 2026, and Andrew answered on 30 December. No private correspondence is reproduced, and the reply isn't a check of our work.
+
+## M05
+
+**A possible sign mismatch in the notebook with a paper on massive spin-2 scattering**
+
+- **To:** the authors of [the 2023 paper](https://arxiv.org/abs/2311.00022). Two of the three addresses were out of date, so those copies weren't delivered.
+- **What it was about:** whether we've misread a sign convention in the notebook, with [Gravity 48](papers/gravity/gravity-48/README.md) attached. We said their wider conclusion may well still hold, that AI did the work and that no specialist has checked it.
 
 ## Before we email anyone
 

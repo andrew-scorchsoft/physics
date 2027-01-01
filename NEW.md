@@ -1242,7 +1242,7 @@ The strongest case comes first. None of these is ready yet.
 - **What we searched:** 27 December 2026. See typical-values/PRIOR.md for searches of causal-set inverse operators, signed path sums, random waves and polynomial concentration, including the access limits.
 - **Weak point:** The exponents are lower bounds on scale and upper bounds on probability, with unknown practical onset. R126 later supplied a positive exponential lower bound. No conclusion for a tube median, an initial layer, varying smearing or a curved spacetime. No specialist review.
 - **Paper:** Version 4, Theorem 10, Corollary 11 and Appendix F.6–F.9.
-- **Who might want to know:** Relevant to Kaneko’s problem 4. M04 is awaiting a reply.
+- **Who might want to know:** Relevant to Kaneko’s problem 4. See M04 in OUTBOX.md.
 - **The full record:** [R124](RESULTS.md#r124)
 
 <a id="n67"></a>
@@ -1767,7 +1767,7 @@ The strongest case comes first. None of these is ready yet.
 - **What we add:** One Poisson sample supplies both windows, the intermediate vertices and the counts. The estimates locate the mean-square transition up to constant factors and give separate regimes of recovery and escape in probability. We found no earlier example in the accessible sources.
 - **What we searched:** 27 December 2026. See explorations/smearing-limit/PRIOR.md for arXiv, GitHub, indexed Zenodo and related random equations. Bai’s related reproducibility materials are embargoed.
 - **Paper:** G21 combines the recovery and escape estimates with the sharp transition in N87. The detailed proofs outside the logarithmic band are online supplements.
-- **Who might want to know:** Relevant to researchers simulating smeared wave evolution. The observable differs from Kaneko’s initial-layer experiment. M04 is awaiting a reply. No further outreach.
+- **Who might want to know:** Relevant to researchers simulating smeared wave evolution. The observable differs from Kaneko’s initial-layer experiment. See M04 in OUTBOX.md. No further outreach.
 - **The full record:** [R147](RESULTS.md#r147), [R148](RESULTS.md#r148), [R149](RESULTS.md#r149)
 
 <a id="n84"></a>
@@ -1780,7 +1780,7 @@ The strongest case comes first. None of these is ready yet.
 - **What we add:** A comparison with Gaussian fluctuations inside the actual count-dependent recursion, followed by a probability bound for two sampled windows. All fixed powers are classified. Both transition scales agree up to constants even after logarithmic corrections. We found no earlier example in the accessible sources.
 - **What we searched:** 27 December 2026. See explorations/typical-smearing/PRIOR.md for the arXiv, web, GitHub and indexed Zenodo checks, including inaccessible material.
 - **Paper:** G21 combines the recovery and escape estimates with the sharp transition in N87. The detailed proofs outside the logarithmic band are online supplements.
-- **Who might want to know:** Relevant to work on fluctuations and scalar evolution on a single causal set. M04 is waiting. Seek outside review before considering further contact.
+- **Who might want to know:** Relevant to work on fluctuations and scalar evolution on a single causal set. See M04 in OUTBOX.md. Seek outside review before considering further contact.
 - **The full record:** [R152](RESULTS.md#r152), [R153](RESULTS.md#r153), [R154](RESULTS.md#r154)
 
 <a id="n87"></a>
@@ -1793,7 +1793,7 @@ The strongest case comes first. None of these is ready yet.
 - **What we add:** A relative variance asymptotic with a signed endpoint integral, an additive o(1) crossing and a Gaussian limit for the whole sampled inverse in one joint limit. We found no earlier example in the accessible sources.
 - **What we searched:** 27 December 2026. See explorations/detector-threshold/PRIOR.md for the comparison, final search and access limits.
 - **Paper:** One paper with N81 and N84. The exposition relies on pinned technical supplements for the spectral and operator estimates and escape beyond the band.
-- **Who might want to know:** Potentially useful for researchers testing causal-set propagation. M04 awaits a response. Hold further outreach pending outside review and comparison with related material.
+- **Who might want to know:** Potentially useful for researchers testing causal-set propagation. See M04 in OUTBOX.md. Hold further outreach pending outside review and comparison with related material.
 - **The full record:** [R158](RESULTS.md#r158), [R159](RESULTS.md#r159)
 
 <a id="n88"></a>
@@ -4471,7 +4471,7 @@ The strongest case comes first. None of these is ready yet.
 - **What we searched:** 30 December 2026: all six papers citing 2311.00022, arXiv, Zenodo and the web.
 - **Weak point:** The slope in (1.1) can exceed two at finite energy. The massive exchange prescription affects the restricted test. We did not run Mathematica, repeat the full classification or establish what caused its result. The Swampland conclusion remains open.
 - **Paper:** In Gravity 48, section 5. It could stand alone as a short comment.
-- **Who might want to know:** The authors of 2311.00022 can check the worked example in Appendix E.2 directly. Independent AI calculations agree on the sign mismatch. No specialist review is recorded.
+- **Who might want to know:** The authors of 2311.00022, see [M05](OUTBOX.md#m05). They can check the worked example in Appendix E.2 directly. Independent AI calculations agree on the sign mismatch. No specialist review is recorded.
 - **The full record:** [R738](RESULTS.md#r738)
 - **Working notes:** [papers/gravity/gravity-48/regge-audit/README.md](papers/gravity/gravity-48/regge-audit/README.md)
 
