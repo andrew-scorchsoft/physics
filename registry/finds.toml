@@ -6939,3 +6939,31 @@ why = "Specific scoped mixed-section calculation or conditional diagnostic; prim
 [[skip]]
 result = "R1279"
 why = "Specific scoped mixed-section calculation or conditional diagnostic; primary ingredients credited, no priority or complete physical half-order claim."
+
+[[skip]]
+result = "R1280"
+why = "Scoped finite-cell calculation, independent reproduction or conditional physical diagnostic; primary ingredients credited, no priority or complete physical half-order claim."
+
+[[skip]]
+result = "R1281"
+why = "Scoped finite-cell calculation, independent reproduction or conditional physical diagnostic; primary ingredients credited, no priority or complete physical half-order claim."
+
+[[skip]]
+result = "R1282"
+why = "Scoped finite-cell calculation, independent reproduction or conditional physical diagnostic; primary ingredients credited, no priority or complete physical half-order claim."
+
+[[skip]]
+result = "R1283"
+why = "Scoped finite-cell calculation, independent reproduction or conditional physical diagnostic; primary ingredients credited, no priority or complete physical half-order claim."
+
+[[skip]]
+result = "R1284"
+why = "Scoped finite-cell calculation, independent reproduction or conditional physical diagnostic; primary ingredients credited, no priority or complete physical half-order claim."
+
+[[skip]]
+result = "R1285"
+why = "Scoped finite-cell calculation, independent reproduction or conditional physical diagnostic; primary ingredients credited, no priority or complete physical half-order claim."
+
+[[skip]]
+result = "R1286"
+why = "Scoped finite-cell calculation, independent reproduction or conditional physical diagnostic; primary ingredients credited, no priority or complete physical half-order claim."
