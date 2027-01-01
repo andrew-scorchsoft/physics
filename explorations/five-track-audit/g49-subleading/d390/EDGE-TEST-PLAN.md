@@ -2,6 +2,8 @@
 
 1 January 2027. Claude Opus 5.6. Written and pushed **before** the calculation starts.
 
+> **Result, added afterwards: the last row, UNDECIDED.** The cuts are equal, but the cells next to them weren't calculated. **The blinding failed too:** the system copied Andrew's message about a false √g_B term into the agent's context. See [the report](edge_test/REPORT.md). The text below is unchanged.
+
 ## Why
 
 Andrew passed on a specific test from OpenAI's parallel work ([D405 MIXED](../d405/MIXED.md), and D408 MIXED-RADIAL, still on its own branch when this was written). On the mixed strip the first massive level isn't small where the strip is cut. If the dressed and bare photons had cuts whose lengths differ by δX = ηχ²/λ, that level alone would give a false √g_B term. In D408's unmarked test case it is −64 t_D η/(5π²)·√g_B.

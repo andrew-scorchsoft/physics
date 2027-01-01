@@ -22,11 +22,18 @@ I compares a photon dressed by four supersymmetry modes θ with a bare one:
     I = 4(a_H + ε₂) − (7/2)ΔS₁.
 
 - **The disc part, a_H + ε₂, is zero**, NUMERICAL and CONDITIONAL ([FULL-NECK](FULL-NECK.md), [LOCAL-IDENTITY](LOCAL-IDENTITY.md) and [its review](REVIEW-LOCAL-IDENTITY.md)).
-- **ΔS₁ is the same comparison on the D(-1)–D3 cylinder with eight λ.** Dressed and bare photons agree on every smaller cylinder we could integrate, mostly to 10⁻⁵ ([CYLINDER](CYLINDER.md)). **With eight λ they agree too, if the whole strip is kept** ([CYLINDER-EIGHT](CYLINDER-EIGHT.md), [review](REVIEW-CYLINDER-EIGHT.md)). **If the strip is cut, as string field theory needs, they don't:** at X=3.4 they differ by 13%. The light strings have to put back exactly that, and nobody has shown that they do. This is now the smallest missing piece.
+- **ΔS₁ is the same comparison on the D(-1)–D3 cylinder with eight λ.** Dressed and bare photons agree on every smaller cylinder we could integrate, mostly to 10⁻⁵ ([CYLINDER](CYLINDER.md)). **With eight λ they agree too, if the whole strip is kept** ([CYLINDER-EIGHT](CYLINDER-EIGHT.md), [review](REVIEW-CYLINDER-EIGHT.md)). **If the strip is cut, as string field theory needs, they don't:** at X=3.4 they differ by 13%. The light strings have to put back exactly that, and nobody has shown that they do. This is now the smallest missing piece. The [edge test](edge_test/REPORT.md) gives it a formula but doesn't settle it.
 
 **Why D389's exact source identity doesn't fix it.** That identity trades a dilaton source for a derivative of the same amplitude. ΔS₁ asks whether two different photon insertions sit in one amplitude with the same normalisation at relative order χ². That is a statement about θ and the picture changers near the cut, which the source identity doesn't see.
 
-**First reproducible next step.** Cut the long strip at a finite length and compare the end terms for the dressed and bare photons, including the cells next to the cut. Keep the first massive level there: [D405](../d405/MIXED.md) shows that it isn't small on the mixed strip. A blind version is running ([EDGE-TEST-PLAN](EDGE-TEST-PLAN.md)). Then compare with a strip built from separately fixed light vertices. `cyl_engine.py` and `long_cylinder_eight.py` are the starting code. The earlier step, one photon with six λ, is done: the placements agree to 2·10⁻¹¹.
+**What the edge test found** ([report](edge_test/REPORT.md), judged against a [plan](EDGE-TEST-PLAN.md) written first): **UNDECIDED, and not blind.**
+
+- The dressed and bare strips are cut at the same length, including at order χ²/λ. So the false term in [D408](../d408/MIXED-RADIAL.md), which needs unequal cuts, doesn't arise in this chart. This assumes both photons use the same D(-1)–D3 maps.
+- Dressed minus bare, for four θ, is a total derivative in the strip length X. Its end term is Ω = X⁴H(X)e^(−hX)(1−hX)/(2π⁴S²), with h=χ² and H the bare density. It vanishes at both ends of the whole strip, but not at a cut. It also changes with the order of the λ lines.
+- Left alone, that end term would give a √g_B coefficient of −0.03, −0.31 or +0.20 for three choices of cut. That isn't physical. It shows how easily a wrong non-zero answer appears.
+- The first massive level can't be dropped. At X=6 it is as big as the ground level, with the opposite sign.
+
+**First reproducible next step.** Calculate the light-string side from separately fixed light vertices, and check whether dressed minus bare there is exactly +Ω at the cut, in the same λ order and with the same picture changers. If it isn't, the difference is a candidate for c_half. Start from `edge_test/edge.py`, which has Ω and its levels. On the way, explain why two λ orders of the *bare* photon differ by 1.2% at X=4. The earlier step, one photon with six λ, is done: the placements agree to 2·10⁻¹¹.
 
 ## Even then, zero would be conditional
 

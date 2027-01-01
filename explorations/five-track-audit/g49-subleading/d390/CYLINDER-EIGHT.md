@@ -10,7 +10,7 @@ Opened: [CYLINDER](CYLINDER.md), [LOCAL-IDENTITY](LOCAL-IDENTITY.md), [its revie
 > - **Too strong below.** "PROVED" for θ landing on photons is a GAP: the step it relies on is FALSE when a raised θ meets the bottom photon. The review argues a repair.
 > - **Wrong below.** The e^(2.2X) growth isn't real: the largest rate found is e^X. The X³ reason at the short end is wrong too, though the conclusion holds. So gap 1 is smaller than stated.
 >
-> A sealed test of the cut is described in [EDGE-TEST-PLAN](EDGE-TEST-PLAN.md).
+> The [edge test](edge_test/REPORT.md) finds equal cuts and a closed form for the end term. Whether the light strings cancel it is still UNDECIDED.
 
 ## Verdict
 
