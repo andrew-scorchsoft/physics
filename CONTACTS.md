@@ -57,7 +57,7 @@ Agmon · [Read it](https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763)
 
 - **The question:** Chapter 2 compares two ways of finding one number, and they come out as 17/128 plus an unwanted term against 1/8. Does a picture-changing seam, left out of the sum, explain the difference?
 - **Why it might matter:** The thesis says it's unclear whether the difference is a mistake or a missing idea. This would answer a question left open in print.
-- **Before writing:** 1. A blind calculation of the position map with both vertices, which should differ by a known amount. 2. A fresh agent that tries to break both versions together. 3. Check that W08 doesn't already contain the answer. We've done a full search and found no correction.
+- **Before writing:** 1. Settle one entry with the second vertex, the Ramond wall, where two calculations differ by 4 pi. 2. A fresh agent that tries to break both versions together. 3. Check that W08 doesn't already contain the answer. We've done a full search and found no correction.
 - **What could make us wrong:** The first agent knew the answer had to be 1/8, and its last two fixes both moved towards it. Every check so far uses the thesis's own set-up. A test with a second vertex failed. The explanation fits the thesis's own equations, and a blind repeat of its key entry agrees. No specialist has looked at it.
 - **Comes from:** [D392](DIRECTIONS.md#d392) and [the notes](explorations/five-track-audit/g49-subleading/d391/PURE-SINGLE-MARK.md)
 - **How it's changed:**
@@ -69,6 +69,7 @@ Agmon · [Read it](https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763)
   - 2027-01-01: medium to low. A prediction we had committed in advance failed: we expected minus 4 pi and got 0. The disputed sign now looks settled in our favour.
   - 2027-01-01: low to medium. Our prediction was wrong, not the sum. With the thesis's own equation (2.39) included, both vertices give 1/8. One entry still needs a blind repeat.
   - 2027-01-01: still medium. The blind repeat agrees exactly. The position map has not been repeated blind, and nobody has tried to break both versions together.
+  - 2027-01-01: still medium. A second blind repeat matched every other entry for the thesis's own vertex. With the second vertex one entry, the Ramond wall, differs from ours by 4 pi. Unresolved.
 
 <a id="w08"></a>
 ### W08 · Instanton-Induced Closed-String Amplitudes in Minimal Superstring Theory at Subleading Order (arXiv:2606.06596)
