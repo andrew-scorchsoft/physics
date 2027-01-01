@@ -5881,3 +5881,16 @@ notes = "explorations/five-track-audit/g49-subleading/d397/README.md"
 
 outcome = "Canonical constant-flux matter pair zero finite constant after opposite-state pole, physical biased mass root and compact all-eight bare current bounds, actual raised excited-twist neck component, exact projected lifted source pole and matched collar shift, analytic equality of the supplied three-chi blob constants and rational PCO sign. Full dressed neck, quantum transport and physical half-order remain open."
 verdict = "partial"
+
+[[direction]]
+id = "D398"
+title = "Can inertia, gravity and a universal speed limit arise from the same microscopic rule?"
+status = "idea"
+question = "Can one set of local rules give different kinds of matter a common limiting speed and make the same energy, including binding energy, govern both resistance to acceleration and the long-range gravitational field they produce? Which assumptions force those links?"
+why = "A common signal speed alone tells us little about how much gravity a moving or bound body produces. A model that predicts the gravitational response from independent measurements of motion would connect the two tests."
+first = "Choose a model with two stable excitations, a bound pair and a long-range field. Measure the signal front independently. Infer each inertial mass from the small-momentum dispersion and measure the far field with a fixed clock. Calibrate the field once on a free excitation. Vary the binding and test whether the changes in inertial mass and inferred gravitational mass both equal the change in rest energy divided by the measured speed squared. Check separately whether both species approach that speed in the relativistic regime."
+kill = "Try changing the coupling of the binding term while preserving the proposed microscopic rule and the measured dispersion and signal front. If the far field changes independently, that rule cannot force the link. A model that assumes universal metric coupling at the outset cannot establish its origin."
+from = ["R582", "R713"]
+spark = "Andrew Ward, 1 January 2027 (paraphrase), asked whether kinetic energy could cause self-collapse or gravitational drag near light speed and explain why acceleration feels like gravity. An inertial change of frame cannot create a black hole. Uniform acceleration can give an observer a horizon even in flat spacetime. These checks motivate looking for a common cause instead."
+closest = "D244 studies signal speed and D280 tests static energy response. Milgrom (https://arxiv.org/abs/gr-qc/0601034) models inertia and passive gravity in an acoustic spacetime. The proposed test also asks what field a bound body actively sources."
+searched = "1 January 2027. Repository searches for inertia, signal speed, light cones and binding energy, plus an arXiv screen for emergent inertia and gravity. Preliminary only."
