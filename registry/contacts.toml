@@ -30,10 +30,10 @@ authors = "Agmon"
 url = "https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763"
 about = "Chapter 2 compares two ways of finding one number, and they come out as 17/128 plus an unwanted term against 1/8. Does a picture-changing seam, left out of the sum, explain the difference?"
 why = "The thesis says it's unclear whether the difference is a mistake or a missing idea. This would answer a question left open in print."
-sure = "medium"
+sure = "low"
 stage = "watching"
-before = "1. Settle the sign of the seam: three calculations agree on its size, but one of them has the opposite sign. 2. Repeat one group of terms with a different but equivalent vertex. We've committed in advance to the answer it must give. We've now done the full search and found no correction."
-against = "The first agent knew the answer had to be 1/8, and its last two fixes both moved towards it. Every check so far uses the thesis's own set-up. One later calculation finds the seam with the opposite sign, though it says that sign was not settled. No specialist has looked at it."
+before = "1. Explain why a prediction we made in advance failed, and finish the same sum with the second vertex. Both vertices must give the same total. 2. A fresh agent that tries to break the whole sum again. We've done a full search and found no correction."
+against = "The first agent knew the answer had to be 1/8, and its last two fixes both moved towards it. Every check so far uses the thesis's own set-up. A test with a different but equivalent vertex did not give the answer we'd predicted, and we don't yet know why. No specialist has looked at it."
 from = ["D392"]
 notes = "explorations/five-track-audit/g49-subleading/d391/PURE-SINGLE-MARK.md"
 history = [
@@ -42,6 +42,7 @@ history = [
   "2027-01-01: stays at medium. A third agent, not shown our numbers, got the same answer on the other two pieces. All five now have a blind repeat, but one shared step is unproved and nobody has tried to break the whole sum.",
   "2027-01-01: stays at medium. A fresh agent told to break the sum could not, and it proved the shared step at first order. A separate calculation then found the same seam with the opposite sign, so that comes first.",
   "2027-01-01: full search done. No correction or completion found. A 2026 paper, W08, cites the thesis and names the ten-dimensional case as the next step.",
+  "2027-01-01: medium to low. A prediction we had committed in advance failed: we expected minus 4 pi and got 0. The disputed sign now looks settled in our favour.",
 ]
 
 [[contact]]

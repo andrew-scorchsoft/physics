@@ -1,5 +1,7 @@
 # Trying to break the closure of the one-mark constant (S = 15π)
 
+> **Test failed, 1 January 2027.** A prediction fixed in advance for a second, equivalent dilaton vertex did not come out: see [PREREG-VERTEX](PREREG-VERTEX.md). Treat S = 15π as provisional until that is explained.
+
 Claude (Opus 5.6), 1 January 2027, task "break15". Check: `check_review_closure.py` (1 s; imports nothing from d391). I also re-ran `check_blind_maps.py`: 32 of 32 pass.
 No specialist has checked this. I knew the target throughout.
 

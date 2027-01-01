@@ -11,7 +11,7 @@ We log a paper here as soon as our work might matter to its authors, even if we'
 | ID | Work | Authors | How sure we are | Stage | Last changed |
 | --- | --- | --- | --- | --- | --- |
 | [W02](#w02) | [Black hole entropy from the Bethe–Cardy map (arXiv:2612.35637)](https://arxiv.org/abs/2612.35637) | Eghrari, Fazzi and Krawczyk | ⚪ Not rated | 🔎 Ready for the last checks | 2027-01-01 |
-| [W01](#w01) | [D-instantons and String Field Theory (Harvard thesis, 2023)](https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763) | Agmon | 🟡 Medium | 👀 Watching | 2027-01-01 |
+| [W01](#w01) | [D-instantons and String Field Theory (Harvard thesis, 2023)](https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763) | Agmon | 🔴 Low | 👀 Watching | 2027-01-01 |
 | [W08](#w08) | [Instanton-Induced Closed-String Amplitudes in Minimal Superstring Theory at Subleading Order (arXiv:2606.06596)](https://arxiv.org/abs/2606.06596) | Barman, Kaushik, Mahajan, Murdia and Sen | 🔴 Low | 👀 Watching | 2027-01-01 |
 | [W03](#w03) | [Eternal inflation near inflection points: a challenge to primordial black hole models (arXiv:2507.15522)](https://arxiv.org/abs/2507.15522) | Tomberg and Dimopoulos | ⚪ Not rated | 👀 Watching | 2027-01-01 |
 | [W04](#w04) | [Scalar-Gauss-Bonnet gravity: Infrared causality and detectability of GW observations (arXiv:2410.10973)](https://arxiv.org/abs/2410.10973) | Nie, Tan, Zhang and Zhou | ⚪ Not rated | 👀 Watching | 2027-01-01 |
@@ -53,12 +53,12 @@ Eghrari, Fazzi and Krawczyk · [Read it](https://arxiv.org/abs/2612.35637)
 
 Agmon · [Read it](https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763)
 
-🟡 Medium · 👀 Watching
+🔴 Low · 👀 Watching
 
 - **The question:** Chapter 2 compares two ways of finding one number, and they come out as 17/128 plus an unwanted term against 1/8. Does a picture-changing seam, left out of the sum, explain the difference?
 - **Why it might matter:** The thesis says it's unclear whether the difference is a mistake or a missing idea. This would answer a question left open in print.
-- **Before writing:** 1. Settle the sign of the seam: three calculations agree on its size, but one of them has the opposite sign. 2. Repeat one group of terms with a different but equivalent vertex. We've committed in advance to the answer it must give. We've now done the full search and found no correction.
-- **What could make us wrong:** The first agent knew the answer had to be 1/8, and its last two fixes both moved towards it. Every check so far uses the thesis's own set-up. One later calculation finds the seam with the opposite sign, though it says that sign was not settled. No specialist has looked at it.
+- **Before writing:** 1. Explain why a prediction we made in advance failed, and finish the same sum with the second vertex. Both vertices must give the same total. 2. A fresh agent that tries to break the whole sum again. We've done a full search and found no correction.
+- **What could make us wrong:** The first agent knew the answer had to be 1/8, and its last two fixes both moved towards it. Every check so far uses the thesis's own set-up. A test with a different but equivalent vertex did not give the answer we'd predicted, and we don't yet know why. No specialist has looked at it.
 - **Comes from:** [D392](DIRECTIONS.md#d392) and [the notes](explorations/five-track-audit/g49-subleading/d391/PURE-SINGLE-MARK.md)
 - **How it's changed:**
   - 2027-01-01: logged at low. One agent closed the gap, knowing the target.
@@ -66,6 +66,7 @@ Agmon · [Read it](https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763)
   - 2027-01-01: stays at medium. A third agent, not shown our numbers, got the same answer on the other two pieces. All five now have a blind repeat, but one shared step is unproved and nobody has tried to break the whole sum.
   - 2027-01-01: stays at medium. A fresh agent told to break the sum could not, and it proved the shared step at first order. A separate calculation then found the same seam with the opposite sign, so that comes first.
   - 2027-01-01: full search done. No correction or completion found. A 2026 paper, W08, cites the thesis and names the ten-dimensional case as the next step.
+  - 2027-01-01: medium to low. A prediction we had committed in advance failed: we expected minus 4 pi and got 0. The disputed sign now looks settled in our favour.
 
 <a id="w08"></a>
 ### W08 · Instanton-Induced Closed-String Amplitudes in Minimal Superstring Theory at Subleading Order (arXiv:2606.06596)
