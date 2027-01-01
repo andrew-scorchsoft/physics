@@ -4929,6 +4929,13 @@ Every result that still stands is either above or here.
 | [R1222](RESULTS.md#r1222) | Scope-limited source consistency calculation or mathematical countermodel; related primary literature credited and no priority or complete physical coefficient claimed. |
 | [R1223](RESULTS.md#r1223) | Scope-limited source consistency calculation or mathematical countermodel; related primary literature credited and no priority or complete physical coefficient claimed. |
 | [R1224](RESULTS.md#r1224) | Scope-limited source consistency calculation or mathematical countermodel; related primary literature credited and no priority or complete physical coefficient claimed. |
+| [R1225](RESULTS.md#r1225) | Scope-limited follow-up algebra, diagnostic or conditional physical bound; no priority claim or physical half-order determination. Primary sources credited in D395. |
+| [R1226](RESULTS.md#r1226) | Scope-limited follow-up algebra, diagnostic or conditional physical bound; no priority claim or physical half-order determination. Primary sources credited in D395. |
+| [R1227](RESULTS.md#r1227) | Scope-limited follow-up algebra, diagnostic or conditional physical bound; no priority claim or physical half-order determination. Primary sources credited in D395. |
+| [R1228](RESULTS.md#r1228) | Scope-limited follow-up algebra, diagnostic or conditional physical bound; no priority claim or physical half-order determination. Primary sources credited in D395. |
+| [R1229](RESULTS.md#r1229) | Scope-limited follow-up algebra, diagnostic or conditional physical bound; no priority claim or physical half-order determination. Primary sources credited in D395. |
+| [R1230](RESULTS.md#r1230) | Scope-limited follow-up algebra, diagnostic or conditional physical bound; no priority claim or physical half-order determination. Primary sources credited in D395. |
+| [R1231](RESULTS.md#r1231) | Scope-limited follow-up algebra, diagnostic or conditional physical bound; no priority claim or physical half-order determination. Primary sources credited in D395. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |
