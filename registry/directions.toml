@@ -5993,17 +5993,3 @@ notes = "explorations/five-track-audit/g49-subleading/d403/README.md"
 
 outcome = "Exact finite-cut balanced six-leg Wick overlap and independent NS/R triple-blob identity; actual mixed two-auxiliary finite SWY sewn tail, explicit compact pure five-leg BRST obstruction with reflection cancellation, and local neutral triple overlap and correlated PCO tangent including a matched finite transition test. Independently calibrated direct displaced BCFT spectrum, raw geometric and field-wave maps, and uniform coherent matter heavy resolvent. A two-source implicit pole test isolates required extra dressing data. Full arbitrary-chart mixed finite contacts, physical source family, global BV chain and half-order remain open."
 verdict = "partial"
-
-[[direction]]
-id = "D404"
-title = "Can the Ramond wall sign be fixed relative to the auxiliary NS loop?"
-status = "active"
-question = "Does an independent graded self-sewing calculation give the same relative sign as D392 once disc and annulus phases, the second dilaton and all tangent insertions are transported?"
-why = "An absolute check can distinguish a missing picture-changing contribution from a sign error in the type IIB one-point instanton calculation in Agmon chapter 2."
-first = "Preserve the blinded record. Match both chains to an independent physical residue, then change representative and check the other entries."
-kill = "A different sign after a common nonzero residue calibration rules out a mere change of notation. A surviving end or corner term prevents inferring a physical sum."
-from = ["R1272", "R1155", "R769"]
-spark = "Andrew asked for an independent reconciliation of two signed calculations after locking the blind audit."
-closest = "D391 BLIND-SEAM, D392 BLIND-RWALL and FACT-CHECK, D401 A27-CLOSURE. Local closure alone does not fix the absolute scale. This review leaves the active D390 and D392 programmes untouched."
-searched = "1 January 2027. Related searches for Ramond sewing, annulus and vertical integration, then picture changing, collective coordinates, dilaton and ghost. Read main and Claude 46e3c360."
-notes = "explorations/five-track-audit/g49-subleading/d404/README.md"

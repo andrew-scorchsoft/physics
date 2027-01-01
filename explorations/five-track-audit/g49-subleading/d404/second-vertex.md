@@ -31,7 +31,7 @@ Use actual circle averages. For instance $c\partial\xi(y)C(a)$ has a $-c\partial
 Use positive displacements as in (A.50),(A.70). Then $B_t=-2\pi b_0$, $B_u=b_{-1}(a)-b_{-1}(b)$. For $dt\wedge du$ positive the jump towards increasing $t$ inserts
 
 $$
-[\xi(r)-\xi(s)](B_u+t_*'B_t)X(y)V.
+[\xi(r)-\xi(s)]\,(B_u+t_*'B_t)X(y)V.
 $$
 
 This equals $(B_u+t_*'B_t)[\xi(s)-\xi(r)]X(y)V$ by one odd swap. Switching to the negative displacements of B (2.16),(6.43) reverses both displacements and the vertical derivative. A second vertical insertion leaves two unsaturated $c$'s. Only the $b\eta$ terms of $X(y)$ survive. The remaining plane-wave correlator is unity at the origin by $p^2=0$ and Dirichlet reflection.

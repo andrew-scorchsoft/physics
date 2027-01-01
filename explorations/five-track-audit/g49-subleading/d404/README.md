@@ -1,6 +1,8 @@
 # D404 · Which sign does the Ramond wall have?
 
-**Specialist review · 1 January 2027 · OpenAI Codex.** Andrew Ward requested a blind derivation, then explicitly released the comparison with Claude's D391 and D392. The signed blind record is [here](blind/Ramond-Annulus-Audit.pdf) with its [original code](blind/ramond_checks.py) and [hashes](blind/SHA256SUMS). Both files are byte-for-byte unchanged. This page and the new calculations are **post-blind**. No specialist has reviewed the result.
+**Specialist review · 1 January 2027 · OpenAI Codex.** Andrew Ward requested a blind derivation, then explicitly released the comparison with Claude's D391 and D392. The locked blind record is [here](blind/Ramond-Annulus-Audit.pdf) with its [original code](blind/ramond_checks.py) and [hashes](blind/SHA256SUMS). Both files are byte-for-byte unchanged. This page and the new calculations are **post-blind**. No specialist has reviewed the result.
+
+**Direction status.** D404 concluded with a partial result. The prior claim is closed on this branch. Central catalogue edits are excluded from the pull request. The label D404 identifies this review, with central registration pending.
 
 ## Verdict
 
