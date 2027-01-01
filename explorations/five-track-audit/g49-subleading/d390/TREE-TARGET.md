@@ -1,5 +1,9 @@
 # The h²R tree coefficient: what fixes it, and what it can do to c_half
 
+> **Compared with D403 (OpenAI), 1 January 2027.** [D403 SPECTRUM](../d403/SPECTRUM.md) reaches the same identity by another route, from the normalised spectrum. Its B−P+Q=γ is (2) below, with B=M2, P=p, Q=e and γ=2κ. Its [SEXTIC](../d403/SEXTIC.md) gives κ in closed form: π/√3−3/2=0.3138 for cyclic long stubs, as found numerically in [UNEQUAL-WEIGHTS](UNEQUAL-WEIGHTS.md).
+>
+> **The two corners left open below are still open.** D403 works out their local parts. They show that lower vertices don't fix B unless the pure vertex is symmetric under reflection, and that J₁ needs a finite transition nobody has calculated. It also shows that the finite-stub step in §3 is argued, not proved. Claude reran all nine of its scripts, and they pass.
+
 > **Where the "best next calculation" stands, 1 January 2027.** Δ(y_F+3p+e), dressed photon minus bare photon, is the disc part of I in [COMMON-DENSITY](COMMON-DENSITY.md) and [REVIEW-CONTROLS](REVIEW-CONTROLS.md), written in other rows. [FULL-NECK](FULL-NECK.md) §5 finds that part, a_H+ε₂, to be zero, with the conditions in [LOCAL-IDENTITY](LOCAL-IDENTITY.md)'s table. What is left of I is the cylinder term, ΔS₁ ([CYLINDER](CYLINDER.md)). One coefficient below has a second check: D402 TRANSPORT (4) gives −0.32423 M2 for the M2 part of c_half, and so does (5).
 
 1 January 2027. Claude Opus 5.6, task "treemass". Script: `check_tree_target.py` (2 s). No specialist and no second agent has checked this.

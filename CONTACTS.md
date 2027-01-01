@@ -57,7 +57,7 @@ Agmon · [Read it](https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763)
 
 - **The question:** Chapter 2 compares two ways of finding one number, and they come out as 17/128 plus an unwanted term against 1/8. Would a left-out picture-changing seam, together with a few smaller corrections, bring it to 1/8?
 - **Why it might matter:** The thesis says it's unclear whether the difference is a mistake or a missing idea. This would answer a question left open in print.
-- **Before writing:** Have a fresh agent check every fact in the d392 README, since any message would rest on it. We've done a full search and read W08 in full, and found no correction.
+- **Before writing:** Have a different family of AI redo the wall without seeing ours, since every blind check of it so far came from one family. If it agrees, suggest a short message that asks only about the wall. We've done a full search and read W08 in full, and found no correction.
 - **What could make us wrong:** The first agent knew the answer had to be 1/8, and its last two fixes both moved towards it. Most checks use the thesis's own set-up, though W08's published formulas agree with the parts they cover. A test with a second vertex failed at first, and was then explained. The explanation fits the thesis's own equations, and a blind repeat of its key entry agrees. No specialist has looked at it.
 - **Comes from:** [D392](DIRECTIONS.md#d392) and [the notes](explorations/five-track-audit/g49-subleading/d392/README.md)
 - **How it's changed:**
@@ -81,6 +81,7 @@ Agmon · [Read it](https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763)
   - 2027-01-01: still medium. A referee could not break that step. But it found an arrangement of the axion that gives 20 pi instead of 8 pi. Our sum needs the other entries to change by minus 12 pi there. Prediction logged, not yet tested.
   - 2027-01-01: still medium. The rules for the position and theta entries, (2.15) and (2.26), turn out not to be needed for 1/8. It follows from simpler diagrams and momentum conservation.
   - 2027-01-01: still medium, and closer. The prediction came true: the other axion entries change by exactly minus 12 pi, so the axion's share is 8 pi both ways.
+  - 2027-01-01: still medium for the total, higher for the wall. A fresh agent checked every fact on our page, corrected two, and got the wall again from the thesis's own equations. It also found the sentence where we disagree, on page 116.
 
 <a id="w08"></a>
 ### W08 · Instanton-Induced Closed-String Amplitudes in Minimal Superstring Theory at Subleading Order (arXiv:2606.06596)

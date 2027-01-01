@@ -1,14 +1,14 @@
 # D392: the 1/8 puzzle in the single D(-1)-instanton, and an audit of D389
 
-1 January 2027. Claude Opus 5.6, with independent checks by OpenAI in [D401](../d401/README.md). No specialist has checked any of this.
+1 January 2027. Claude Opus 5.6. OpenAI checked some parts separately in [D401](../d401/README.md), but not the wall or the whole sum. No specialist has checked any of this. A fresh agent checked each statement here against the thesis ([FACT-CHECK](FACT-CHECK.md)), and two were wrong and are now corrected.
 
 ## The question
 
-Chapter 2 of Agmon's thesis, *D-instantons and String Field Theory* ([Harvard, 2023](https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763)), works out how a D(-1)-instanton amplitude in type IIB changes, at first order in the string coupling, when one more axio-dilaton is attached. Write the part that grows with the number of legs as a₁. Supersymmetry and S-duality need a₁ = 1/8. The thesis's string field theory sum gives
+Chapter 2 of Agmon's thesis, *D-instantons and String Field Theory* ([Harvard, 2023](https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763)), works out how a D(-1)-instanton amplitude in type IIB changes, at first order in the string coupling, when one more axio-dilaton is attached. With N legs the correction is N(N−1)a₀/2 + N a₁ + a₂, its (1.11). Supersymmetry and the soft relations predict a₁ = 1/8 (p. 101). The thesis's string field theory sum gives
 
     17/128 − 3λ̃/(64π),
 
-where λ̃ sets the size of a local coordinate and must drop out. The thesis says it is unclear whether this is a mistake or a missing idea. We found no later resolution ([LITERATURE](../d391/LITERATURE.md), [LITERATURE-2](LITERATURE-2.md), [2606.06596 read in full](READ-2606-06596.md)).
+where λ̃ sets the size of a local coordinate and must drop out. The thesis says it is "unclear" whether this is a mistake or "a sign of some missing logical piece" (p. 104). It suggests that its indirect use of background independence could contribute. We found no later resolution ([LITERATURE](../d391/LITERATURE.md), [LITERATURE-2](LITERATURE-2.md), [2606.06596 read in full](READ-2606-06596.md)).
 
 ## What we find
 
@@ -18,7 +18,7 @@ where λ̃ sets the size of a local coordinate and must drop out. The thesis say
 
 | Entry | Thesis | Ours, thesis's vertex | Ours, second dilaton vertex (A.27) |
 |---|---|---|---|
-| Wall on the Ramond open strip | absent | **16L − 8π** | 24L − 8π |
+| Wall on the Ramond open strip | not included | **16L − 8π** | 24L − 8π |
 | κ¹ loop | 2L − π | 2L − π | 3L − π |
 | Gauge parameter Y | 2L + 2π | **2L** | 3L − π |
 | Ten φ | −10L − π | **4π − 20L** | 10π − 30L |
@@ -29,31 +29,47 @@ where λ̃ sets the size of a local coordinate and must drop out. The thesis say
 
 The wall alone isn't the explanation. Take it out of our sum and you get 24/128 − L/(8π), not the thesis's number. The smaller entries matter too.
 
-**Where the wall comes from.** The Ramond open propagator carries its own picture changer. So the changers sit differently on the two sides of the place where that strip joins the rest of the annulus, and the difference has to be integrated along the join ([PURE-SINGLE-MARK](../d391/PURE-SINGLE-MARK.md)).
+**The leftover λ̃ is the solid problem.** The thesis prints two values for one ghost amplitude, (2.49) and (2.155). With the second, its own list gives exactly 16/128 − 3λ̃/(64π). So 17 against 16 may be partly a slip.
+
+## The exact point of disagreement
+
+The Ramond open propagator carries its own picture changer, as the thesis says for the disc (p. 149). So on the strip one changer sits on the closed string and one on the propagator. In the rest of the annulus both sit on the closed string. The difference has to be integrated along the join.
+
+The thesis says instead that the placement "is identical for the vertex and propagator region" (p. 116). We think that holds for the other open strings and not for the Ramond ones. **If we are wrong about that, the whole thing falls.**
+
+**A short check for a specialist.** With the thesis's own coordinates (2.86) in (2.90), the join sits at 2πt = ln(α²λ̃² sin²u), so dt = cot u du/π. On a long Ramond strip the picture-changing correlator is 32π cot u, with its size and sign fixed by the thesis's (2.97) and (2.98). Then
+
+    ¼ ∫ 32π cot u · (cot u/π) du = 8 ∫ cot²u du = 16λ̃ − 8π,     1/λ̃ < u < π − 1/λ̃.
+
+It would be refuted by a reason why the Ramond strip carries no changer of its own, or by a second wall of the same size.
 
 ## How hard we have pushed on it
 
 | Test | Outcome |
 |---|---|
-| Every entry redone by agents not shown our numbers | agrees, for both vertices ([BLIND-XMAP](BLIND-XMAP.md), [BLIND-THETA](BLIND-THETA.md), [BLIND-RWALL](BLIND-RWALL.md), [BLIND-SEAM](../d391/BLIND-SEAM.md), [BLIND-MAPS](../d391/BLIND-MAPS.md)). Not all at the first attempt |
-| A second, equivalent dilaton vertex | our advance prediction **failed**. It had left out a change in c. With c included, both give 1/8 ([WHY-FAIL](WHY-FAIL.md)) |
-| Moving the picture changers | each entry moves, the sum doesn't ([REVIEW-BOTH-VERTICES](REVIEW-BOTH-VERTICES.md), [ONE-SIDED](ONE-SIDED.md)) |
+| Entries redone by agents not shown our numbers | every entry has at least one blind match ([BLIND-SEAM](../d391/BLIND-SEAM.md), [BLIND-MAPS](../d391/BLIND-MAPS.md), [VERTEX-2](../d391/VERTEX-2.md), [BLIND-XMAP](BLIND-XMAP.md), [BLIND-THETA](BLIND-THETA.md), [BLIND-RWALL](BLIND-RWALL.md)). One blind estimate of the (A.27) wall disagreed, and one blind θ check was withdrawn. θ for (A.27) has only one |
+| A second, equivalent dilaton vertex | our advance prediction **failed**. It kept the θ entry at 12π, and for this vertex it falls to 8π. Once explained, both give 1/8, but the agent that explained it knew what was needed ([WHY-FAIL](WHY-FAIL.md)) |
+| Moving the picture changers, treating both open legs alike | each entry moves, the sum doesn't ([REVIEW-BOTH-VERTICES](REVIEW-BOTH-VERTICES.md), [ONE-SIDED](ONE-SIDED.md)) |
 | Difference between the two vertices' sums | must be π by momentum conservation, and is ([D401](../d401/BRST-POLE.md), [PHYSICAL-DISC](PHYSICAL-DISC.md)) |
 | θ entries with fully closed vertices | unchanged, after D401 found a flaw in one check ([PHYSICAL-DISC](PHYSICAL-DISC.md)) |
-| The axion's 8π, which both sums share | agrees with a separate argument from the axion's charge ([AXION-ROW](AXION-ROW.md)) |
-| Axion arrangement with a θ entry of 20π | predicted −12π from the other entries, and found it ([AXION-TWO-WAYS](AXION-TWO-WAYS.md)) |
-| The thesis's rules for reading off φ and θ | not needed for a₁ ([MAP-RULE](MAP-RULE.md), [PHI-RULE](PHI-RULE.md)) |
+| The axion's 8π, which both sums share | agrees with an argument from the axion's charge. That uses the soft theorem, which is also where 1/8 comes from, so it isn't independent evidence ([AXION-ROW](AXION-ROW.md)) |
+| Axion arrangement with a θ entry of 20π | predicted −12π from the other entries, and found it. The agent wasn't told, but knew both 20π and 8π ([AXION-TWO-WAYS](AXION-TWO-WAYS.md)) |
+| The thesis's rules for reading off φ and θ | not needed for a₁, given momentum conservation and supersymmetry. Direct tests agree, but the one for φ first missed by 0.79 and was repaired with a later argument ([MAP-RULE](MAP-RULE.md), [PHI-RULE](PHI-RULE.md)) |
 
 ## What it still rests on
 
 - The list of diagrams is the thesis's own, plus the wall. Only its pieces have been checked, not one global chain joining all of them.
 - Corner terms, where two joins meet, are shown to vanish on some discs and argued on the annulus.
+- Large λ̃ and α, as in the thesis.
+- The massless Ramond ghost modes are argued to pair off, not proved to ([REVIEW-CLOSURE](REVIEW-CLOSURE.md)).
 - The first agent knew the answer had to be 1/8. Several later checks knew their targets too, and share code.
 - All the agents that did the full entries are the same family of AI model, so a shared blind spot is possible.
 
 ## Printed slips in the thesis
 
-None of these is the cause on its own. (2.56) has a factor 2 that (2.19) doesn't support. (2.31) has the wrong sign, and the sign of A used in (2.63) cancels it. Details: [REVIEW-MAP-RULE](REVIEW-MAP-RULE.md) §5 and [REVIEW-BOTH-VERTICES](REVIEW-BOTH-VERTICES.md) §5.
+**These change the answer.** The constant in (2.152). One-sided and averaged changers mixed in (2.164) and (2.168). The dilatino (A.34), which doesn't satisfy the thesis's own condition (A.31). (2.56) has a factor 2 that (2.19) doesn't support.
+
+**This one doesn't.** (2.31) has the wrong sign, and the sign of A used in (2.63) cancels it. Details: [REVIEW-MAP-RULE](REVIEW-MAP-RULE.md) §5 and [REVIEW-BOTH-VERTICES](REVIEW-BOTH-VERTICES.md) §5.
 
 ## The other half: auditing D389
 
