@@ -6022,3 +6022,19 @@ from = ["R1287"]
 spark = "D407 reduces the test to polynomial growth of compactly smeared combinations on one orbit. A BRST identity at the reference solution alone does not prove that growth."
 closest = "MSV 1907.10632 supplies local quantum vertices. Agmon 2205.00609 Appendix C assumes collective transport. D404 and D407 give sufficient Fourier criteria."
 searched = "1 January 2027. Repository collective coordinate and packet searches, string field and instanton literature in D407 PRIOR, and the protected alternative in D408."
+
+[[direction]]
+id = "D411"
+title = "Quantum overlap and soft contacts for the one-instanton annulus"
+status = "done"
+question = "Does the quantum overlap of the D(−1) normal charts transport the physical external waves and position test through first relative order?"
+why = "A direct calculation could decide whether the measured annulus mark is a microscopic scattering coefficient and give a usable prescription for other collective-coordinate integrals."
+first = "Test the actual mixed disk with the exceptional source, the soft translation Ward contacts and the matched boundary of the quantum sewing identity."
+kill = "A surviving projected soft contact or a scalar difference of the same-source compact measures defeats the proposed identification."
+from = ["R1287"]
+spark = "Andrew Ward asked for an independent physical test of the common-orbit assumption after D409 and D410."
+closest = "D407 measures a conditional increment. D409 supplies the infinitesimal connection and packet bounds. D410 cancels internal derivatives conditionally. D401 distinguishes a full odd trace from an on-shell projector."
+searched = "1 January 2027. Active branches, annulus and collective coordinate searches. MSV, background independence and Wilson-line literature."
+notes = "explorations/five-track-audit/g49-subleading/d411/README.md"
+outcome = "A single translation Ward identity and split physical gradients give a formal marked density on the translated orbit. The forced hard sphere acts once. Its exact part and the rigid equation-of-motion term change residual currents. A finite nonzero NSNS hole strip cancels under reversed transport. Both local ledgers give a₁ = 1/8 in the stated perturbative prescription. No general equality of frozen off-shell measures, vacuum calculation or D3 inference."
+verdict = "partial"

@@ -353,6 +353,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D407 · The physical marked measure in Agmon’s one-instanton annulus](#d407) | Done | Does the marked quantum pushforward and physical soft-source map leave a finite term after the Ramond wall and matched faces? |
 | Not yet | [D409 · Does the fixed-action single D-instanton saddle admit a common position cutoff?](#d409) | Idea | Can the translated BV charts of a single flat D(−1) be glued through first relative order so that the complete compact wave packet integrals are independent of the position exhaustion? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
+| Not yet | [D411 · Quantum overlap and soft contacts for the one-instanton annulus](#d411) | Done | Does the quantum overlap of the D(−1) normal charts transport the physical external waves and position test through first relative order? |
 | Not yet | [D42 · Bound the scalar force and inverse gauge coupling](#d42) | Done | Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas? |
 | Not yet | [D43 · Can a finite detector average away the growth of a causal-set wave?](#d43) | Done | At fixed density, what happens to a signed sum over a sampled source and receiver as the receiver moves out along the light cone at fixed delay? |
 | Not yet | [D44 · When does a direct signal run out of links?](#d44) | Done | For two extended spacetime windows at increasing distance and density, what law governs the count of direct links, including the transition between silence and concentration? |
@@ -5434,6 +5435,22 @@ Under R126 does the logarithm of the magnitude divided by proper time converge i
 - **What we saw:** R127 uses the sign of all paths to pass from genuine sprinkled intermediate points to fixed endpoints. One negative layer already breaks that path inequality.
 - **Closest published work:** Medina-Espinosa and Moreno Flores, arXiv 2310.02209, analyse complex weights on a tree with different independence assumptions. Searched: See the 27 December 2026 D41 search in typical-values/PRIOR.md.
 - **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
+
+<a id="d411"></a>
+### D411 · Quantum overlap and soft contacts for the one-instanton annulus
+
+**Not scored yet · Done**
+
+Does the quantum overlap of the D(−1) normal charts transport the physical external waves and position test through first relative order?
+
+- **Why it matters:** A direct calculation could decide whether the measured annulus mark is a microscopic scattering coefficient and give a usable prescription for other collective-coordinate integrals.
+- **First step:** Test the actual mixed disk with the exceptional source, the soft translation Ward contacts and the matched boundary of the quantum sewing identity.
+- **What would kill it:** A surviving projected soft contact or a scalar difference of the same-source compact measures defeats the proposed identification.
+- **How it ended:** A single translation Ward identity and split physical gradients give a formal marked density on the translated orbit. The forced hard sphere acts once. Its exact part and the rigid equation-of-motion term change residual currents. A finite nonzero NSNS hole strip cancels under reversed transport. Both local ledgers give a₁ = 1/8 in the stated perturbative prescription. No general equality of frozen off-shell measures, vacuum calculation or D3 inference.
+- **Grows from:** [R1287](RESULTS.md#r1287)
+- **What we saw:** Andrew Ward asked for an independent physical test of the common-orbit assumption after D409 and D410.
+- **Closest published work:** D407 measures a conditional increment. D409 supplies the infinitesimal connection and packet bounds. D410 cancels internal derivatives conditionally. D401 distinguishes a full odd trace from an on-shell projector. Searched: 1 January 2027. Active branches, annulus and collective coordinate searches. MSV, background independence and Wilson-line literature.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d411/README.md](explorations/five-track-audit/g49-subleading/d411/README.md)
 
 <a id="d42"></a>
 ### D42 · Bound the scalar force and inverse gauge coupling
