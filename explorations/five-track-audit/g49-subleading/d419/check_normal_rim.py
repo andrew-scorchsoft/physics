@@ -53,3 +53,14 @@ def numerical():
 if __name__ == '__main__':
     algebra()
     numerical()
+if __name__ == '__main__':
+    delta, b, t, u = s.symbols('delta b t u', positive=True)
+    a = delta*b
+    one = 2*b/a*(1/(b-a)-1/(b-a/4))
+    pair = ((1+a)/(1+b))**2*(a*t-b)*(a*u-b)/(2*a**2*(t-1)*(u-1))
+    meas = a/(s.pi**2*s.sqrt(t*u)*(1+a*t)*(1+a*u))
+    limit = s.limit(one*pair*meas*delta,delta,0)
+    assert s.simplify(limit*4*s.pi**2*(1+b)**2*s.sqrt(t*u)*(t-1)*(u-1)-3)==0
+    patch = mp.quad(lambda v:1/mp.sqrt(v)/(v-1),[2,3])**2/(8*mp.pi**2)
+    assert abs(patch-mp.mpf('0.002516920530879234')) < mp.mpf('1e-18')
+    print("Bare mixed corner, compact subregion", mp.nstr(patch,19))

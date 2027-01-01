@@ -85,3 +85,32 @@ assert sp.Matrix([six_rows(P) for P in monomials]).det()==1
 m=[sp.gamma(n+2)/sp.gamma(n+sp.Rational(3,2)) for n in range(3)]
 assert sp.simplify(3*(1/m[2]-2/m[1]+1/m[0]))==3*sp.sqrt(sp.pi)/16
 print("Independent determinant and common half-order conversion passed.")
+# Remove double poles first. Independent P and U before the simple-pole constraints.
+A0,B0,C0,D0,E0,F0=sp.symbols('A0 B0 C0 D0 E0 F0')
+P=y*(A0*y+B0*x+C0*c)
+U=x*(D0*x+E0*y+F0*c)
+rows=[]
+for poly,hard in [(P.subs(x,0)+c*sp.diff(U,x).subs(x,0),y),
+                  (U.subs(y,0)+c*sp.diff(P,y).subs(y,0),x)]:
+    rows+=sp.Poly(poly,hard,c).coeffs()
+assert abs(sp.Matrix(rows).jacobian([A0,B0,C0,D0,E0,F0]).det())==1
+
+# Chirally projected Clifford traces in Hatefi (10-12). No scale or phase
+# is read off the trace. Tangent indices b,c,a,d = 0,1,2,3, normal i = 4.
+def trace(indices):
+    mask=0
+    sign=1
+    for i in indices:
+        sign*=(-1)**((mask>>(i+1)).bit_count())
+        if i==0 and mask & 1:
+            sign*=-1
+        mask^=1<<i
+    assert mask!=1023  # a chirality trace here would need all 10 directions
+    return sign if mask==0 else 0
+def rr(index,word):
+    return trace([index,0,1,2,3]+word)
+for i in range(10):
+    assert all(rr(i,word)==0 for word in ([4,2,3],[4],[0,2,4],[0,4,3],
+                                            [1,4,3],[0,1,4],[1,2,4],[0],[1],[2]))
+assert rr(4,[0,1,2,4,3])==-rr(3,[0,1,2])!=0
+print("Independent simple-pole test and RR trace signs passed.")

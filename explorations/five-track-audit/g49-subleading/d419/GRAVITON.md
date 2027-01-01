@@ -10,6 +10,7 @@ For connected amplitudes $B_{b,o}$ of b bulk and o open physical particles, stri
 | $B_{1,2}$, bulk scalar and two like photons | 6 | $B_{1,3}$ at 7 | $B_{2,2}$ at 6 |
 
 Use nonzero normal squares and non-null total normal momentum in row one, noncollinear photons in row two. For extra null $q=(k,r)$ with tangent $k$ and normal $r$, keep one hard bulk momentum fixed in row one and both photons fixed in row two. Change the remaining hard tangent momentum by $-k$ and adjust its non-null normal length analytically. No dependence on $r$ is needed. Write $S_i(k)$ for the difference with $X^i$ added, on $k^2=0$. We will show $S_i(\epsilon k)=O(\epsilon^2)$.
+
 ## Singular channels
 
 Take the homogeneous order before the soft limit. After continuum cancellation the graviton can join a hard bulk through the bulk cubic, or a photon through the leading $B_{1,2}$. The moving divisors are $q\cdot P=0$ for hard bulk $P$ and $2k\cdot p+k^2=0$ for photon $p$. Their residues multiply $\bar H$ and vanish. Row two also has higher $B_{1,2}$ emission multiplying a lower cubic. Matching the six-derivative cubic on all states cancels both placements. Absence of the intermediate four-derivative cubic follows first by applying row one at excess two with zero lower amplitude and no disk subtraction.
@@ -23,6 +24,7 @@ $$
  \bar{\cal A}(h)=c\,D_i(h)S_i(k)/k^2+h_{MN}R^{MN}(q),\qquad R^{MN}=R^{NM}.
 $$
 Keep the entire analytic quotient of every cancelled propagator.
+
 ## Regular representative
 
 Local massless tree matching gives tensor numerators regular before the soft denominators, for instance in covariant propagator gauges. Hard wavefunctions are smooth. To see why cancellation of *physical* residues suffices, multiply by the distinct moving factors. On each generic divisor the residual numerator after the explicit conversion subtraction is $\eta_{MN}v+q_M u_N+q_N u_M$, the annihilator of transverse traceless tensors, including pure gauges. This decomposition is unique for $q\ne0$ and locally analytic by a nonzero minor, hence holds off the origin also at intersections by continuity.

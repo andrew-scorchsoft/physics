@@ -7,6 +7,7 @@ Work with the connected on-shell scattering amplitude on one infinite flat D3 in
 At generic momenta, integrate the centre once, divide out disconnected vacuum pieces and keep reducible exchange including a bulk line with a free transverse integral. At fixed $y$ take the low-energy homogeneous coefficient, separating massless logarithms at a fixed Einstein scale $M$ with $M^2=\sqrt y/\alpha'$ in the conventions of [SWY v1](https://arxiv.org/pdf/2602.21281v1). Determine independent simple pole residues on shell. Keep all regular terms, including quotients when numerator factors cancel propagators. No finite polynomial may be discarded in a single comparison. A Wilsonian contact by itself, with reducible diagrams omitted, need not give this answer.
 
 In particular normalise the three-bulk double open residue of [D412](../d412/POLE.md) by its **actual lowest coefficient at that vacuum** with the common polarisation tensor stripped, as in [D413](https://github.com/andrew-scorchsoft/physics/blob/2cf6d483b5f3435b6ad83596d65bde7683a278e9/explorations/five-track-audit/g49-subleading/d413/DISK-POLE.md). Then take the charge projection. The two elementary conversions and any common phase cancel before Fourier convolution. The single conversion and four-open tests use the same fixed residue convention, with the elementary D3 factors tied to the BPS source as in [LSWY](https://arxiv.org/pdf/1503.02077v3) (2.26–31). A coupling-dependent helicity rephasing applied on one side only is not a valid comparison.
+
 ## Why the thresholds drop out
 
 Use local low-energy matching with the ordinary massless spectrum, preserved physical supercharges, ordinary tree factorisation and decoupling of pure-gauge gravitons. The first bulk correction is at eight derivatives. Count one derivative per open end at leading brane vertices and two per pure bulk vertex, including half powers for fermion wavefunctions. Additional powers are nonnegative. For $o$ open legs, $L$ parallel loops and $N=I_c-V_c$ free normal momenta on closed lines, the degree is
@@ -16,9 +17,10 @@ as detailed in [M5 §1](M5.md) and [D379](../d379/BOUNDARY.md). At $d=o+4$ any i
 In dimensional regularisation of the tangent integration or with analytic powers of the massless propagators, first match the lower action and then subtract in the same frame. At finite regulator the leading soft integrand is independent of $x$, hence its nonzero Fourier projection is exactly zero for **each** regulator, before any singular momentum limit. Counterterms for that integral have the same property. Power terms in a finite cutoff belong in the lower matching. For example in the four-photon channel the two-open bubble and the transverse one-bulk exchange each give $2\pi^4$ multiplying the negative logarithm with the respective channel tensor in [D379](../d379/SOURCE.md). Their scale dependence is real but neutral. This reasoning does not suppress a charged finite *hard* polynomial. It is precisely such polynomials and their massless tree completions which the Ward and conversion tests compare.
 
 We use an ordinary local derivative expansion after these massless effects and exclude independent distributions on the singular kinematic loci. Consequently no monodromy from a massless continuum remains to mix with the poles in the charged homogeneous comparison. Local matching is done at fixed positive finite $y$ in the uncompactified theory. In particular we do not exchange an infinite KK sum at shrinking area with a weak-coupling expansion, nor differentiate a nonuniform instanton integrand. The identities hold at each such $y$. Only then extract the asymptotic coefficient of $Q_1/\sqrt y$. An extra nonlocal charged term at this order would require an additional light sector or a failure of the stated matching assumptions. No theorem about convergence of a microscopic string field cycle is implied.
+
 ## The dictionary and a sign check
 
-Use $t_E=P_\perp^2/(2M^2)$ for the mixed amplitude and write $f_1$ for the coefficient of $t_E^2$ in its ratio to the elementary term. The stripped four-photon tensor multiplying $F$ is $M^{-8}\mathcal K(s^2+t^2+u^2)$ with SWY's $\mathcal K$. Use the dimensionful first line of (3.16), $(\alpha')^4 y^{-2}=M^{-8}$, to avoid a Planck-power ambiguity in the display. Let $E_R$ denote the two-graviton coefficient in units with disk value $\pi y/6$. Choose tangent shear and non-null tangent momentum as in [D412](../d412/CURVATURE.md) so that the measured parity-even tensor is nonzero. The curvature combination of [CSKS](https://arxiv.org/pdf/2612.27028v1) (4.18) has multiplier $-\pi(\alpha')^2 E_R/8$ in their Lagrangian divided by the tension and volume density.
+Use $t_E=P_\perp^2/(2M^2)$ for the mixed amplitude and write $f_1$ for the coefficient of $t_E^2$ in its ratio to the elementary term. The stripped four-photon tensor multiplying $F$ is $M^{-8}\mathcal K(s^2+t^2+u^2)$ with SWY's $\mathcal K$. Use the dimensionful first line of (3.16), $(\alpha')^4 y^{-2}=M^{-8}$, since their second line uses dimensionless Mandelstam variables. Let $E_R$ denote the two-graviton coefficient in units with disk value $\pi y/6$. Choose tangent shear and non-null tangent momentum as in [D412](../d412/CURVATURE.md) so that the measured parity-even tensor is nonzero. The curvature combination of [CSKS](https://arxiv.org/pdf/2612.27028v1) (4.18) has multiplier $-\pi(\alpha')^2 E_R/8$ in their Lagrangian divided by the tension and volume density.
 
 At nonzero charge the two pole transfers give
 $$
@@ -27,6 +29,7 @@ $$
  =\frac{(E_R)_k}{\pi y/6} . \tag{1}
 $$
 For $f_1$ expand $\Gamma(1-2z)/\Gamma(1-z)^2$ with $z=\sqrt y\,t_E$. For $F$ the sum over three abelian gamma pairs in SWY (5.3) is $-\pi^2/2-\pi^4(\alpha')^2\sum s^2/48+\cdots$ on $s+t+u=0$. Multiplication by the negative prefactor gives the positive disk value above. Both disk ratios to their elementary structures have the same quadratic coefficient $\pi^2(\alpha')^2/24$ in string variables. See [check_graviton.py](check_graviton.py) and [the RR Taylor factor](PRIOR.md). No choice between phases of a complex soft scalar is needed to transport these ratios.
+
 ## What fixes the absolute answer?
 
 Use the protected two-graviton reference of [Bachas, Bain and Green](https://arxiv.org/pdf/hep-th/9903210v2) §4 and [CSKS](https://arxiv.org/pdf/2612.27028v1) (3.22–26), Appendix C. For the parity-even projection their KK evaluation gives
@@ -45,6 +48,7 @@ $$
  (f_1)_1=\pi Q_1,\qquad F_1=4\pi^4 Q_1,\qquad c_{1/2}=0 .
 $$
 The relative sign and magnitude agree with the **leading** D-instanton calculation (3.16) of SWY. That calculation is a check and was not used to choose a transfer constant.
+
 ## Which microscopic number this tests
 
 Read [D390's correction](../d390/REVIEW-CONTROLS.md) and [D395](../d395/MOMENT-DIAGNOSTIC.md) in their own units. If the three physical relative half-orders are $c_n$ for $n=0,1,2$ photon pairs, the rows are $\rho_0=c_0/m_0$, $\rho_1=c_1/m_1$, $r_2=c_{1/2}/m_2$ where $c_{1/2}=c_2$ here and $m_n=\Gamma(n+2)/\Gamma(n+3/2)$. In particular the $m_n$ are different. For the regular source and density list the measured combination is

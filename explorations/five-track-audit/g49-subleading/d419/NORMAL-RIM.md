@@ -44,3 +44,15 @@ The other neighbourhood gives the same number. Thus the residual per isolated od
 The isolated pure $\chi\chi\xi^1$ source vanishes in the reflection-balanced cyclic orbit of [D402 QUARTIC](../d402/QUARTIC.md), where the basic ordered coupling is proportional to $1-2\bar r$ with $\bar r=1/2$. This does not show that every gluing transition to that orbit is absent. In particular neither a common motion of the scale antighost with another shrinking mixed neck nor an arbitrary finite change of the $\chi\theta$ Ramond subcollar has been computed here. These are precisely cases in which an extrapolation from the separated principal values needs more input. No global equality of the two explicit scalar marks to a displaced source, or value of the physical half-order, is inferred.
 
 Run `python -B check_normal_rim.py` for the charge exponents, finite angular integral, primitive and ellipse checks.
+## A finite part of the corner left out
+
+An independent review gave the following nonuniform test. In the displayed one-vertical form let $i,j$ be the two indices in $S$, take $a=\delta b$, $p=a/4$, $u_i=at$, $u_j=au$ and hold the other marks away. In the $db\,dt\,du$ orientation the pullback including the two $dP$ factors tends to
+$$
+ \frac{3}{4\pi^2}\frac{db\,dt\,du}{(1+b)^2\sqrt{tu}(t-1)(u-1)} .
+$$
+Indeed $2(b/a)[1/(b-a)-1/(b-p)]\to 3/(2b)$, $da=(a/b)db$ and the two measures give $a/(\pi^2\sqrt{tu})$ to leading order. The pair in $S$ contributes $b^2/[2a^2(1+b)^2(t-1)(u-1)]$, whereas the complementary pair is bounded. On $1<b<2$ and $2<t,u<3$ the limit is uniform for separated spectators. Its integral per unit $h$ and spectator measure is
+$$
+ \frac{1}{8\pi^2}\log^2\!\left(\frac{\sqrt3-1}{\sqrt3+1}\frac{\sqrt2+1}{\sqrt2-1}\right)
+ =0.002516920530879234\ldots .
+$$
+This is a raw subregion. It rules out discarding that face by a shrinking-volume argument. The complete principal values can cancel and the canonical $W\chi\theta_i\theta_j$ cap needs an extra picture change. The physically relevant comparison is with that cap and its paired vertical in a single prescription.
