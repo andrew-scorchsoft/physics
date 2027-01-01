@@ -1,0 +1,15 @@
+# Modular invariance and weak-coupling data alone are not sufficient
+
+The local mixed supervertex $V_1=\delta^4(P)\delta^8(Q_\theta)[12]^2$ is allowed at fixed τ (LSWY 1503.02077 eq 3.6). Fixed-vacuum linear supercharges relate all its physical components but do not constrain its overall coefficient's dependence on the vacuum value. A smooth modular completion is necessary but not sufficient to fix this dependence from perturbation theory alone.
+
+For a concrete real analytic example, define the periodic seed
+$$\phi(x,y)=y^{-1/2}e^{-2\pi y-1/y^2}\cos(2\pi x)$$
+and the weight-zero Poincaré sum
+$$P(\tau)=\sum_{\gamma\in\Gamma_\infty\backslash PSL(2,\mathbb Z)}\phi(\Re\gamma\tau,\Im\gamma\tau).$$
+Take the identity term and primitive bottom rows $(c,d)$ with $c>0$; the seed is T-periodic. Other cosets have $y'=1/A$, $A=c^2 y+(cx+d)^2/y$. Their absolute summands are bounded by $\sqrt A e^{-A^2}$. Since $A^2\ge c^4y^2+2c^2(cx+d)^2$, absorb the polynomial by half the Gaussian exponent; the remaining shifted d-sums are bounded by a universal constant times $1+1/c$. Thus for $y\ge1$ the nonidentity sum is $O(e^{-y^2/2})$, uniformly in x. On compact subsets of y>0, Gaussian bounds similarly give normal convergence, also in a sufficiently small complex neighborhood of (x,y) for the analytic expressions for transformed $x',y'$. Invariance follows by reindexing right multiplication. Real analyticity is not being inferred from smooth convergence alone; the complexified denominator has a uniform sector bound on such compact neighborhoods and the Gaussian majorants persist.
+
+At the cusp,
+$$P(\tau)=y^{-1/2}e^{-2\pi y}\cos(2\pi x)(1+O(y^{-2}))+O(e^{-y^2/2}).$$
+It changes the positive and negative unit-charge terms at precisely relative half-order (amplitude $1/2$ for each sign) without changing any perturbative power or logarithm, or the leading instanton term. Adding an arbitrary small $\lambda P$ to the neutral modular coefficient leaves its anomaly unchanged. Explicit truncated sums agree under T and S at tested τ to numerical precision; the large-y ratio approaches one. At moderate y the nonidentity pieces can be larger than the exponentially small seed; this does not change its cusp asymptotic.
+
+This is a counterexample only to inferring the half-order zero from **modularity, perturbative asymptotics and allowed fixed-vacuum local supervertices alone**, not a consistent nonlinear supersymmetric type-IIB effective theory or an SFT computation. The known LSWY Ward/factorization relation involving the physical scalar response imposes an additional equation and would forbid this deformation. Standard Laplace eigenfunction modes, even possible Maass cusp modes with zero perturbative constant term, have half-integer-free relative large-y Bessel asymptotics. That reinforces the role of the physical Ward equation, rather than claiming all mathematical modular completions are unique just from a zero-mode expansion.
