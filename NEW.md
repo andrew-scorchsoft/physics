@@ -241,6 +241,8 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N322](#n322) | The leading one-instanton D⁶F⁴ coefficient on a D3-brane | 🔗 Conditional | 🔍 Light search | Maybe a paper |
 | [N323](#n323) | A weighted Euler integral and a charge-by-charge D⁶F⁴ test | 🔗 Conditional | 🔍 Light search | Worth a paper |
 | [N324](#n324) | How many mixed D3 contact amplitudes survive a Goldstino soft test? | ✅ Proved | 🔎 Full search | Worth a paper |
+| [N326](#n326) | A transverse brane scalar tests the mixed D⁴F⁴ D-term after a physical pole comparison | 🔗 Conditional | 🔍 Light search | Maybe a paper |
+| [N327](#n327) | The marked one-D3 integral from an undeformed pure D-instanton boundary | 🔗 Conditional | 🔎 Full search | Worth a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -380,6 +382,7 @@ The strongest case comes first. None of these is ready yet.
 | **When a black hole and a uniform acceleration cost a split charge the same coherence** | [N292](#n292) | One reason covers scalar fields, light and trace-free tides at every radius, and says where the match ends. A blind calculation and a hostile referee agree with it. | Credit Teukolsky's 1973 thesis first. Say openly that Gal'tsov (1982) and Hartle (1973) could not be read. Use a turned bar and not a split mass for gravity. A fresh read of the complete manuscript. |
 | **A weighted bulk Euler integral for D-instanton photon amplitudes** | [N323](#n323) | The extra position moment supplies a charge-dependent test beyond the unmarked count, including a direct charge-two evaluation. | Full priority check and independent mathematical review. Keep any string application conditional pending the physical matching test. |
 | **Polynomial mixed Ward solutions and a source test on the parallel D3 slice** | [N324](#n324) | Separates a complete local contact classification from the actual broken current at two derivative orders. | Independent specialist check of the projected states and soft transport. Keep the conditional instanton calculation distinct. |
+| **A marked ADHM boundary formula for the real ten-matrix integral** | [N327](#n327) | The pure integral can be evaluated without postulating that its deformed residue contour has the same period. The physical comparison supplies independent normalisation tests. | Independent specialist review of the weighted Euler limit, central Ward transfers, orientations and split estimates. Keep the hard-source and global-cycle questions distinct. |
 
 ## Details
 
@@ -4681,6 +4684,31 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R1078](RESULTS.md#r1078)
 - **The full record:** [C27](CLAIMS.md#c27)
 
+<a id="n326"></a>
+### N326 · A transverse brane scalar tests the mixed D⁴F⁴ D-term after a physical pole comparison
+
+🔗 Conditional · 🔍 Light search · Maybe a paper
+
+- **Who could use it:** Researchers testing D3 instanton amplitudes can look for an explicit surviving lower source or a failure of the ordered background identity.
+- **Closest earlier work:** Lin, Shao, Wang and Yin (1503.02077) (2.47), §§2–3 and Scheinpflug, Wang and Yin (2602.21281v1) §5. D375 and D377 supply the polynomial classification.
+- **What we add:** One displacement detects the entire p⁸ projection. A frozen disk comparison and ordered scalar limits give a conditional Poisson equation and a sharp microscopic test. The proposed modular answer itself is known.
+- **What we searched:** 31 December 2026. D379 PRIOR, primary papers, recent indexed arXiv, GitHub and Zenodo, followed by brane translation, displacement, logarithm and background-independence searches. No earlier example of this specific comparison found. Coverage incomplete.
+- **Paper:** The physical premises and the distinction from a linear D-term argument need independent string-theory scrutiny before treating this as a protection theorem.
+- **The full record:** [R1094](RESULTS.md#r1094), [R1095](RESULTS.md#r1095), [R1096](RESULTS.md#r1096)
+
+<a id="n327"></a>
+### N327 · The marked one-D3 integral from an undeformed pure D-instanton boundary
+
+🔗 Conditional · 🔎 Full search · Worth a paper
+
+- **Who could use it:** Matrix-integral researchers can check the pure ten-matrix divisor sum against a finite-width ADHM surface calculation. String amplitude calculations can compare two local photon coefficients against the same mixed three-point experiment.
+- **Closest earlier work:** DHK hep-th/0011247 §§2–3, Akhmedov hep-th/9812038, MNS hep-th/9803265 §7, Sen 2104.15110, SWY 2602.21281v1, LSWY 1503.02077 and D371.
+- **What we add:** We found no earlier example of the all-charge marked finite-width surface relation with one D3 and controlled split ends. The known IKKT value follows using the weighted Euler integral. The on-shell transfer remains conditional.
+- **What we searched:** 31 December 2026. Independent arXiv, full-text, INSPIRE citation, repository, GitHub and public Zenodo metadata searches, including DataCite. D381 SOURCES records overlaps and limitations.
+- **Paper:** Present the real-integral argument independently of the physical extrapolation. Check the geometric and supersymmetric boundaries with specialists before relying on the result.
+- **The full record:** [R1139](RESULTS.md#r1139), [R1140](RESULTS.md#r1140), [R1142](RESULTS.md#r1142), [R1143](RESULTS.md#r1143), [R1148](RESULTS.md#r1148)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d381/README.md](explorations/five-track-audit/g49-subleading/d381/README.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -4765,7 +4793,103 @@ Every result that still stands is either above or here.
 | [R1080](RESULTS.md#r1080) | D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion. |
 | [R1081](RESULTS.md#r1081) | D378 independently calculated restricted mathematical and physical benchmarks; no established physical two-loop coefficient or priority conclusion. |
 | [R1082](RESULTS.md#r1082) | Restricted explicit family and finite-field diagnostic, not a full characteristic-zero classification or physical result. |
+| [R1083](RESULTS.md#r1083) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1084](RESULTS.md#r1084) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1085](RESULTS.md#r1085) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1086](RESULTS.md#r1086) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1087](RESULTS.md#r1087) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1088](RESULTS.md#r1088) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1089](RESULTS.md#r1089) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1090](RESULTS.md#r1090) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1091](RESULTS.md#r1091) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1092](RESULTS.md#r1092) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1093](RESULTS.md#r1093) | D380 extends restricted mathematical and physical endpoint checks; no full physical coefficient or priority claim. |
+| [R1097](RESULTS.md#r1097) | A retained-sector transport check for the same comparison, with no independent priority claim. |
+| [R1098](RESULTS.md#r1098) | Higher-derivative test of N326 in a restricted pole class. The physical scope and priority of the mixed source relation need separate checks. |
+| [R1099](RESULTS.md#r1099) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
 | [R11](RESULTS.md#r11) | The maths has a very close precedent (Makarov and Poltoratski), Mohsenvand gets the same integral another way, and our review couldn't show the formula was unpublished. |
+| [R1100](RESULTS.md#r1100) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
+| [R1101](RESULTS.md#r1101) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
+| [R1102](RESULTS.md#r1102) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
+| [R1103](RESULTS.md#r1103) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
+| [R1104](RESULTS.md#r1104) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
+| [R1105](RESULTS.md#r1105) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
+| [R1106](RESULTS.md#r1106) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
+| [R1107](RESULTS.md#r1107) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
+| [R1108](RESULTS.md#r1108) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
+| [R1109](RESULTS.md#r1109) | Explicit conditional downstream diagnostic or mathematical check, not a priority claim or physical half-order determination. |
+| [R1110](RESULTS.md#r1110) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1111](RESULTS.md#r1111) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1112](RESULTS.md#r1112) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1113](RESULTS.md#r1113) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1114](RESULTS.md#r1114) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1115](RESULTS.md#r1115) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1116](RESULTS.md#r1116) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1117](RESULTS.md#r1117) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1118](RESULTS.md#r1118) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1119](RESULTS.md#r1119) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1120](RESULTS.md#r1120) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1121](RESULTS.md#r1121) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1122](RESULTS.md#r1122) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1123](RESULTS.md#r1123) | D383 real restricted source calculation, mathematical obstruction or primary scope check; no full physical E or priority claim. |
+| [R1124](RESULTS.md#r1124) | Restricted ghost-dilaton source or topology diagnostic. No priority or complete physical claim. |
+| [R1125](RESULTS.md#r1125) | Restricted ghost-dilaton source or topology diagnostic. No priority or complete physical claim. |
+| [R1126](RESULTS.md#r1126) | Actual restricted string-source or exact component check; not a complete physical E or priority conclusion. |
+| [R1127](RESULTS.md#r1127) | Actual restricted string-source or exact component check; not a complete physical E or priority conclusion. |
+| [R1128](RESULTS.md#r1128) | Actual restricted string-source or exact component check; not a complete physical E or priority conclusion. |
+| [R1129](RESULTS.md#r1129) | Actual restricted string-source or exact component check; not a complete physical E or priority conclusion. |
+| [R1130](RESULTS.md#r1130) | Actual restricted string-source or exact component check; not a complete physical E or priority conclusion. |
+| [R1131](RESULTS.md#r1131) | Actual restricted string-source or exact component check; not a complete physical E or priority conclusion. |
+| [R1132](RESULTS.md#r1132) | Actual restricted string-source or exact component check; not a complete physical E or priority conclusion. |
+| [R1133](RESULTS.md#r1133) | Actual restricted string-source or exact component check; not a complete physical E or priority conclusion. |
+| [R1134](RESULTS.md#r1134) | Actual restricted string-source or exact component check; not a complete physical E or priority conclusion. |
+| [R1135](RESULTS.md#r1135) | Actual restricted string-source or exact component check; not a complete physical E or priority conclusion. |
+| [R1136](RESULTS.md#r1136) | Actual restricted string-source or exact component check; not a complete physical E or priority conclusion. |
+| [R1137](RESULTS.md#r1137) | Actual restricted physical compact source selection, not complete E. |
+| [R1138](RESULTS.md#r1138) | Restricted actual compact representative transport, not complete physical E. |
+| [R1141](RESULTS.md#r1141) | D381 matches a known interaction and standard soft theorems. The use as a boundary check accompanies N327. |
+| [R1144](RESULTS.md#r1144) | Sufficient local regularity and tail hypotheses for N327. No separate priority claim. |
+| [R1145](RESULTS.md#r1145) | A specified cut of the separated twist calculation and a hard-graph estimate, with uniform sewing still open. |
+| [R1146](RESULTS.md#r1146) | Regulator and subtraction diagnostics in a restricted family, separate from the physical prescription. |
+| [R1147](RESULTS.md#r1147) | An obstruction for a specific simultaneous continuation only. No independent priority claim on oscillatory contours. |
+| [R1149](RESULTS.md#r1149) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
+| [R1150](RESULTS.md#r1150) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
+| [R1151](RESULTS.md#r1151) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
+| [R1152](RESULTS.md#r1152) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
+| [R1153](RESULTS.md#r1153) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
+| [R1154](RESULTS.md#r1154) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
+| [R1155](RESULTS.md#r1155) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
+| [R1156](RESULTS.md#r1156) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
+| [R1157](RESULTS.md#r1157) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
+| [R1158](RESULTS.md#r1158) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
+| [R1159](RESULTS.md#r1159) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
+| [R1160](RESULTS.md#r1160) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
+| [R1161](RESULTS.md#r1161) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
+| [R1162](RESULTS.md#r1162) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
+| [R1163](RESULTS.md#r1163) | Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim. |
+| [R1164](RESULTS.md#r1164) | Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim. |
+| [R1165](RESULTS.md#r1165) | Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim. |
+| [R1166](RESULTS.md#r1166) | Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim. |
+| [R1167](RESULTS.md#r1167) | Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim. |
+| [R1168](RESULTS.md#r1168) | Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim. |
+| [R1169](RESULTS.md#r1169) | Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim. |
+| [R1170](RESULTS.md#r1170) | Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim. |
+| [R1171](RESULTS.md#r1171) | Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim. |
+| [R1172](RESULTS.md#r1172) | Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim. |
+| [R1173](RESULTS.md#r1173) | Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim. |
+| [R1174](RESULTS.md#r1174) | Restricted exact local or conditional physical-source calculation; no full physical E or priority claim. |
+| [R1175](RESULTS.md#r1175) | Restricted exact local or conditional physical-source calculation; no full physical E or priority claim. |
+| [R1176](RESULTS.md#r1176) | Restricted exact local or conditional physical-source calculation; no full physical E or priority claim. |
+| [R1177](RESULTS.md#r1177) | Restricted physical-source calculation, no full physical E or independent priority claim. |
+| [R1178](RESULTS.md#r1178) | Restricted physical-source calculation, no full physical E or independent priority claim. |
+| [R1179](RESULTS.md#r1179) | Restricted physical-source calculation, no full physical E or independent priority claim. |
+| [R1180](RESULTS.md#r1180) | Restricted physical-source calculation, no full physical E or independent priority claim. |
+| [R1181](RESULTS.md#r1181) | Restricted actual local matching calculation; no full physical E or priority claim. |
+| [R1182](RESULTS.md#r1182) | Restricted exact regular source transport check; no full physical E or independent priority claim. |
+| [R1183](RESULTS.md#r1183) | Restricted exact local or conditional source calculation; no full physical E or independent priority claim. |
+| [R1184](RESULTS.md#r1184) | Restricted exact local or conditional source calculation; no full physical E or independent priority claim. |
+| [R1185](RESULTS.md#r1185) | Restricted exact local or conditional source calculation; no full physical E or independent priority claim. |
+| [R1186](RESULTS.md#r1186) | Restricted exact local or conditional source calculation; no full physical E or independent priority claim. |
 | [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |

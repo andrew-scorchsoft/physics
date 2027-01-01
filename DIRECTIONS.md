@@ -322,8 +322,18 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D376 · Does the two-loop perturbative D3 D⁶F⁴ coefficient match the instanton-tested modular prediction?](#d376) | Done | Compute the perturbative Euler-characteristic minus-one local K stu coefficient on a single D3, summing oriented genus-zero three-boundary and genus-one one-boundary surfaces in the same hard subtraction. |
 | Not yet | [D377 · Can the physically normalised oriented two-loop D3 amplitude validate the paired Taylor coefficient?](#d377) | Done | Does an independently calibrated full bordered supermoduli measure with finite-momentum matching yield the D376 paired local K stu coefficient, and do nonlinear soft relations independently constrain it? |
 | Not yet | [D378 · Can the physical two-open/two-bulk p8 source decide the broken-Ward curvature row?](#d378) | Done | What is the canonically matched ordinary Euler-minus-one two-open/two-bulk lower source in the precise bulk spectator and photon projections of D377, including the broken-charge action and nonlocal pole companions? |
-| Not yet | [D379 · Does the projected Goldstino current at enhanced one-instanton order equal the covariant mixed scalar response?](#d379) | Idea | Evaluate the source-labelled, amputated broken-supercurrent identity in the two noncollinear D375 soft directions, including the finite mixed scalar contact and parallel external conversion. |
+| Not yet | [D379 · Does the projected Goldstino current at enhanced one-instanton order equal the covariant mixed scalar response?](#d379) | Done | Evaluate the source-labelled, amputated broken-supercurrent identity in the two noncollinear D375 soft directions, including the finite mixed scalar contact and parallel external conversion. |
 | Not yet | [D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?](#d38) | Done | Can rare sprinklings alone explain the growth of the mean square in G13? Check Section 7 of the independent weak-noise calculation. |
+| Not yet | [D380 · Can the full two-loop open D3 endpoint matching certify the independent modular test?](#d380) | Done | Do the complete simultaneous degeneration and contact terms leave a finite degree-ten shift of the oriented two-loop four-photon amplitude in the common frame? |
+| Not yet | [D381 · Does a common physical cycle give both the unmarked and marked D3 instanton integrals?](#d381) | Done | What does the physical relative OSFT contour and its removal prescription do to the two leading four-photon moments at fixed positive charge? |
+| Not yet | [D382 · Which independent physical predictions would a decided charge-one D3 instanton half-order unlock?](#d382) | Done | If the physical charge-one square-root coefficient is fixed to zero or a nonzero value, which genuinely distinct observables or structural equations can we derive or falsify without importing unsupported duality or matching? |
+| Not yet | [D383 · Can the ordered axiodilaton variation be derived on the complete instanton integration cycle?](#d383) | Done | Does the mixed soft wave minus the covariant background derivative have a Q₁√y term in a direct D(−1)/D3 calculation with one finite subtraction? |
+| Not yet | [D384 · Test the D⁶F⁴ source against the mixed two-open amplitude](#d384) | Idea | Does Δf=96π³g hold for the same physical component and subtraction at degree ten, and is the mixed 4/0 coefficient g proportional to f beyond disk order? |
+| Not yet | [D385 · Can the actual open-closed superstring ghost-dilaton sewing establish the projected D3 background identity?](#d385) | Done | Does the NSNS ghost-dilaton horizontal, PCO and vertical completion on the D(−1)/D3 marked BCC disk/annulus, together with the RR potential and retained translation conversion, supply the ordered physical source identity E=0 or a genuine nonzero term? |
+| Not yet | [D386 · Can the complete marked ghost-dilaton four-form be integrated into the physical Euler source on the mixed annulus?](#d386) | Done | Do the actual QW four-form, compact co-moving primitive, unstable mixed and spectator disk collars, exceptional quotient and matched RR/metric source give the required background derivative at the relative half-order? |
+| Not yet | [D387 · Does the physical eight-trace Ward test have exactly the separated scalar-pole flux?](#d387) | Idea | After full open and closed sewing on the charge-two integration class, does the compensated transverse test in D381 SUM (2) have any extra boundary or change of weight? |
+| Not yet | [D388 · Compute the physical ordered opposite-scalar mixed W² disk contact](#d388) | Done | Do two on-shell opposite-chiral soft axiodilatons on a disk with two mixed NS BCC ground states give exactly the constant-background mark at the W² enhanced grade after all RR potential, PCO, vertical and open/closed exceptional contacts? |
+| Not yet | [D389 · Complete one common-ray finite mixed two-wave source and its background Hessian](#d389) | Idea | Does the physical opposite-chiral mixed two-soft W² disk, after the full retained, massive, closed and exceptional subtraction in one common finite ray prescription, equal the constant fixed-Einstein-scale background Hessian? |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
@@ -4925,17 +4935,18 @@ What is the canonically matched ordinary Euler-minus-one two-open/two-bulk lower
 <a id="d379"></a>
 ### D379 · Does the projected Goldstino current at enhanced one-instanton order equal the covariant mixed scalar response?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Evaluate the source-labelled, amputated broken-supercurrent identity in the two noncollinear D375 soft directions, including the finite mixed scalar contact and parallel external conversion.
 
 - **Why it matters:** A single projected residual fixes the square-root correction in the common regular class. Direct bulk variation vanishes in this combination even for a finite rational lower amplitude.
 - **First step:** Take the soft limit before and after restricting bulk momenta to the brane. Compute the finite difference in the current insertion and its scalar transport using one set of sewing coordinates. Check the enhanced Fourier power only.
 - **What would kill it:** A matched residual, or a demonstrable loss of the regular polynomial restriction with its explicit surviving contribution. A separated pole count is insufficient.
+- **How it ended:** The transverse displacement and full disk comparison force the enhanced response and half-order to vanish in a common local S-matrix. A stronger two-background comparison gives a conditional Poisson equation. The light strip partners cancel explicitly. The microscopic background identity remains open. R1094–R1098.
 - **Grows from:** [R1057](RESULTS.md#r1057), [R1058](RESULTS.md#r1058), [R1059](RESULTS.md#r1059)
 - **What we saw:** Andrew drew attention to D376. D375 finds no exceptional polynomial output on the projected slice, but a soft subtraction can still act as an inhomogeneous source.
 - **Closest published work:** D375 FLAG and SOURCE-TEST, D365 SOFT-CUTS, D376 WARD and LSWY 1503.02077. Searched: 31 December 2026. Repository, arXiv Ward, broken supersymmetry, DBI and instanton primary searches in D375 SOURCES. D377 treats the ordinary sector. D378 targets the lower four-point source.
-- **Working notes:** [explorations/five-track-audit/g49-subleading/d375/SOURCE-TEST.md](explorations/five-track-audit/g49-subleading/d375/SOURCE-TEST.md)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d379/README.md](explorations/five-track-audit/g49-subleading/d379/README.md)
 
 <a id="d38"></a>
 ### D38 · Do typical fields escape every bounded range on a four-dimensional sprinkling?
@@ -4952,6 +4963,163 @@ Can rare sprinklings alone explain the growth of the mean square in G13? Check S
 - **What we saw:** Section 7 of double-check/does-weak-noise-grow.md, flagged for review in the final checks.
 - **Closest published work:** Kaneko, Zenodo 23091783, sections 6 and 7, measures a different statistic over a finite time. Searched: See the G13 searches for R100 and R101. A separate search on 27 December 2026 covered arXiv, GitHub, indexed Zenodo records and the web. See PRIOR.md for scope and limits.
 - **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
+
+<a id="d380"></a>
+### D380 · Can the full two-loop open D3 endpoint matching certify the independent modular test?
+
+**Not scored yet · Done**
+
+Do the complete simultaneous degeneration and contact terms leave a finite degree-ten shift of the oriented two-loop four-photon amplitude in the common frame?
+
+- **Why it matters:** An independent ordinary-sector determination tests the same modular completion as the instanton calculation, without duplicating D379's enhanced current.
+- **First step:** Use actual bordered open factorisation, pure-spinor four-point numerator and compact graph/closed degeneration estimates to close or disprove the uniform matched endpoint criterion in D376 and D377.
+- **What would kill it:** A definite matched finite remainder or a uniform vanishing bound. A new conditional scalar example alone is insufficient.
+- **How it ended:** Independent ordered colour sign and smooth D3 spin gluing; actual signed strip/resistance and conditional all-long bounds; exact canonical cutoff and Mellin countermodel; interacting longitudinal gauge forest; modular ambiguity flat beyond conventional instanton sectors. Global physical source matching and ordinary coefficient remain open.
+- **Grows from:** [R1043](RESULTS.md#r1043), [R1046](RESULTS.md#r1046), [R1052](RESULTS.md#r1052)
+- **What we saw:** Andrew asked for continued parallel research alongside D379, directed at the strongest coherent Harvard-facing result.
+- **Closest published work:** D376 MATCHING and THRESHOLDS; D377 UNIFORM, MEASURE, EOM-TRANSPORT and FOREST-CLASSIFICATION; D378 MIXED-THRESHOLDS. Searched: 31 December 2026: related.py two-loop and open sewing; D379 active and excluded.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d380/README.md](explorations/five-track-audit/g49-subleading/d380/README.md)
+
+<a id="d381"></a>
+### D381 · Does a common physical cycle give both the unmarked and marked D3 instanton integrals?
+
+**Not scored yet · Done**
+
+What does the physical relative OSFT contour and its removal prescription do to the two leading four-photon moments at fixed positive charge?
+
+- **Why it matters:** The authors of arXiv:2602.21281 could use a direct discriminator between a physical coefficient and an equivariant matrix integral.
+- **First step:** Compare the actual sourced prescription to the reduced measure, testing charge two, odd regulators, cluster limits and source transport together.
+- **What would kill it:** A different finite term on a physically prescribed contour, or an unbounded surviving face of the proposed identification. A formal second cycle or a fixed-level residue is insufficient.
+- **How it ended:** Matched the physical separated quadratic source to a scalar pole and a real all-charge surface term. Recovered the known pure IKKT divisor sum via the weighted positive-level integral. Derived a second conditional transfer through the mixed three-point amplitude, and explicit obstructions to uniform cut and rotation arguments. The complete signed OSFT transfer remains open.
+- **Grows from:** [R749](RESULTS.md#r749), [R752](RESULTS.md#r752), [R1024](RESULTS.md#r1024), [R1026](RESULTS.md#r1026)
+- **What we saw:** Andrew Ward asked for an independent all-charge test of the leading and marked coefficients, outside the enhanced charge-one current and ordinary two-loop projects.
+- **Closest published work:** SWY 2602.21281v1 §§2–4, G49, D307–308, D371 CENTRE and D375 MATCH. Searched: 31 December 2026. Internal related searches on ADHM, relative cycles, marked moments, Hilbert schemes, D0/D4 and wrapped M5. D307 branch matches main on the contour audit. The separate enhanced current, ghost-dilaton and ordinary two-loop work is excluded. D381 SOURCES covers the primary literature.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d381/README.md](explorations/five-track-audit/g49-subleading/d381/README.md)
+
+<a id="d382"></a>
+### D382 · Which independent physical predictions would a decided charge-one D3 instanton half-order unlock?
+
+**Not scored yet · Done**
+
+If the physical charge-one square-root coefficient is fixed to zero or a nonzero value, which genuinely distinct observables or structural equations can we derive or falsify without importing unsupported duality or matching?
+
+- **Why it matters:** A reliable result is worth more if it yields independently testable secondary predictions; this also prevents overclaiming from a single coefficient.
+- **First step:** Compare actual modular Fourier and source equations, mixed soft amplitudes, wrapped M5 duality, dispersive or positivity constraints, and other physical systems. Derive exact conditional consequences for both possible outcomes; prioritise specialist-valued checks over extrapolation.
+- **What would kill it:** Any purported transfer fails if the needed independent source, state identification, or exact differential equation is unproved; document the failure.
+- **How it ended:** Exact conditional pure-open and mixed higher-derivative cuts; charge-two and neutral split-vertex angular/RG signatures; dispersive feedback and partial-wave variance; finite-transfer mixed graviton prediction; wrapped M2 scalar observable; modular/Hecke rigidity and interacting rank defect. These tests magnify either possible physical coefficient but do not determine it.
+- **Grows from:** [R1057](RESULTS.md#r1057), [R1058](RESULTS.md#r1058), [R1059](RESULTS.md#r1059), [R1072](RESULTS.md#r1072), [R1080](RESULTS.md#r1080)
+- **What we saw:** Andrew asked to magnify a decisive result by finding quick consequential checks in other research areas, for either answer.
+- **Closest published work:** D375 SOURCE-TEST; D358/D359 M5; D361 operational distinguishability and spectral countermodels; D376–378 ordinary and mixed Ward limits; D380 modular ambiguity. Searched: 31 December 2026: repository related.py modular and supervertex; D379 enhanced current, D380 endpoints and D381 physical all-charge cycle are separate claims.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d382/README.md](explorations/five-track-audit/g49-subleading/d382/README.md)
+
+<a id="d383"></a>
+### D383 · Can the ordered axiodilaton variation be derived on the complete instanton integration cycle?
+
+**Not scored yet · Done**
+
+Does the mixed soft wave minus the covariant background derivative have a Q₁√y term in a direct D(−1)/D3 calculation with one finite subtraction?
+
+- **Why it matters:** This tests the background premise of the D379 comparison independently of fitting any four-photon coefficient or imposing inversion symmetry.
+- **First step:** Differentiate a source-labelled regulated action twice, including the constant RR potential, ghost dilaton, instanton weight and moving cycle. Compare with U soft first at fixed generic V, then V soft. Test E in D379 COMPARISON §6.
+- **What would kill it:** An actual nonzero defect or a complete common-action identity. Rescaling sectors by a numerical fugacity at each vacuum shows why factorisation alone cannot settle this.
+- **How it ended:** Exact conditional background semidensity and cutoff calibrations, actual mixed RR relative form factor, chiral isolated U source cancellation, marked regular radial/compact collar/heat bounds and no-go tests for universal multiplier and distant ordinary exchange. Fresh superstring dilaton literature identifies unresolved PCO/vertical completion. Physical E not determined.
+- **Grows from:** [R1095](RESULTS.md#r1095), [R1097](RESULTS.md#r1097)
+- **What we saw:** The transverse scalar closes the projected polynomial Ward test, but a fixed-vacuum family can evade the differential conclusion.
+- **Closest published work:** D346 AXION, D365 SOFT-CUTS, D379 COMPARISON, 1907.10632 §1, 2205.00609 §§2–3 and 2407.06278 §§3–4. Searched: 31 December 2026. Mixed brane open-closed background independence and soft instanton literature in D379 PRIOR and COMPARISON. No direct calculation of this defect found.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d379/COMPARISON.md](explorations/five-track-audit/g49-subleading/d379/COMPARISON.md)
+
+<a id="d384"></a>
+### D384 · Test the D⁶F⁴ source against the mixed two-open amplitude
+
+**Not scored yet · Idea**
+
+Does Δf=96π³g hold for the same physical component and subtraction at degree ten, and is the mixed 4/0 coefficient g proportional to f beyond disk order?
+
+- **Why it matters:** The displacement and tilt test isolates the mixed coefficient as the possible independent source. The disk ratio alone cannot determine the modular equation.
+- **First step:** Test the absence of extra excess-two contributions and compute the tilted full-amplitude soft derivative. Measure g from the two-open two-bulk 4/0 pole-normalised amplitude at fixed charge, keeping both B₁,₄ residues.
+- **What would kill it:** Find an extra physical term changing the six-column relation or match the mixed response at a new order in a common subtraction. Fitting a proposed modular function does not count.
+- **Grows from:** [R1098](RESULTS.md#r1098), [R1080](RESULTS.md#r1080)
+- **What we saw:** The two leading displacement rows have a one-dimensional contact kernel at p¹⁰. The tilt detects it and correlates three residue coefficients.
+- **Closest published work:** D378 TREE-DISK-AUDIT and WARD-SOURCE, D379 TILT and BOUNDARY §6, 1503.02077 §2. Searched: 31 December 2026. G49 mixed soft and threshold literature in D378 and D379 PRIOR. No general full-amplitude tilt relation at this order established here.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d379/TILT.md](explorations/five-track-audit/g49-subleading/d379/TILT.md)
+
+<a id="d385"></a>
+### D385 · Can the actual open-closed superstring ghost-dilaton sewing establish the projected D3 background identity?
+
+**Not scored yet · Done**
+
+Does the NSNS ghost-dilaton horizontal, PCO and vertical completion on the D(−1)/D3 marked BCC disk/annulus, together with the RR potential and retained translation conversion, supply the ordered physical source identity E=0 or a genuine nonzero term?
+
+- **Why it matters:** D379 reduced the full physical half-order to E. D383 excludes a universal hard fugacity and the regular marked escaping regions, leaving actual ghost-dilaton/source sewing. Recent Dec 23 papers make the missing completion specific.
+- **First step:** Read Fırat 2612.39791 eq21 and Mamade 2612.39804 §4, check scope. Compute actual BCC disk/annulus ghost-dilaton PCO collision and common vertical companions at the target grade, including potential conversion and complete regulated source.
+- **What would kill it:** A complete matched physical projected identity or a demonstrable surviving physical contact. A formal bosonic Euler count or hypothetical nonanalytic scalar factor does not decide.
+- **How it ended:** Actual compact free-PCO matter and harmonic superghost current, finite even-spin W vertical primitive and selected co-moving ghost cancellation; separated physical scalar disk classical source match and fused vertical defect cancellation; exceptional spectator ghost mismatch and exact local collar, uniform normal factor and paired scalar source tests. Complete physical QW/source integration and E remain open.
+- **Grows from:** [R1095](RESULTS.md#r1095), [R1097](RESULTS.md#r1097)
+- **What we saw:** D383 identified recent explicit ghost-dilaton horizontal primitive and incomplete PCO/vertical completion during Andrew's autonomous sprint.
+- **Closest published work:** D379 COMPARISON and SEWING; D383 BV-BACKGROUND, DILATON-BACKGROUND, RR-ORDERED, MARKED-UNIFORM; Fırat and Mamade Dec 23 2026. Searched: 31 December 2026: recent arXiv dilaton theorem, D383 source readback and repo related searches. No complete mixed superstring projected proof found.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d383/README.md](explorations/five-track-audit/g49-subleading/d383/README.md)
+
+<a id="d386"></a>
+### D386 · Can the complete marked ghost-dilaton four-form be integrated into the physical Euler source on the mixed annulus?
+
+**Not scored yet · Done**
+
+Do the actual QW four-form, compact co-moving primitive, unstable mixed and spectator disk collars, exceptional quotient and matched RR/metric source give the required background derivative at the relative half-order?
+
+- **Why it matters:** D385 computes a finite actual W primitive and compact attached cancellation in specified slices, but the complete representative change and physical Euler/source identity remain open. This is the direct remaining local string calculation for E.
+- **First step:** Use D385 VERTICAL-DILATON, ANNULUS-GHOST, DISK-EXCEPTIONAL, CLOSED-DILATON, ANNULUS-UNIFORM and CHANNEL-TEST; derive all marked QW four-form and common cutoff/PCO face terms and compare with the exact constant background Euler variation and source marks at fixed M.
+- **What would kill it:** A genuinely matched remaining physical source term or full projected equality; restricted ghost primitive or bare compact nonzero alone cannot decide.
+- **How it ended:** Regular relative Euler fiber and nonlinear W connection, actual pure opposite scalar auxiliary cancellation in its specified prescription, common-source one-mark auxiliary and regular separated NS/RR seam checks, full paired pre-G Ramond tower and canonical strip companion, retained closed RR zero-mode obstruction, exact source chart and cutoff diagnostics. Direct connected mixed W² two-wave disk remains uncomputed; full physical E open.
+- **Grows from:** [R1124](RESULTS.md#r1124), [R1125](RESULTS.md#r1125)
+- **What we saw:** D385 explicit even-spin primitive and compact co-moving ghost compensation, plus actual exception-disk collar, motivate integrated source test.
+- **Closest published work:** D383 BV-DILATON-SEWING and DILATON-PCO-SCOUT; D385 VERTICAL-DILATON and DISK-EXCEPTIONAL; 2612.39791 and 2612.39804. Searched: 31 December 2026; D385 independent annulus and disk source literature and repo comparisons.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d385/README.md](explorations/five-track-audit/g49-subleading/d385/README.md)
+
+<a id="d387"></a>
+### D387 · Does the physical eight-trace Ward test have exactly the separated scalar-pole flux?
+
+**Not scored yet · Idea**
+
+After full open and closed sewing on the charge-two integration class, does the compensated transverse test in D381 SUM (2) have any extra boundary or change of weight?
+
+- **Why it matters:** The pole coefficient is fixed independently by two photon and four graviton factorisation. An extra term changes the local prediction even with the unmarked normalisation calibrated.
+- **First step:** Transport the single polynomial P of SUM and the eight lifted trace rows with one gauge quotient. Keep the closed propagator and its complementary vertex together, and similarly the separated D3 strip. Evaluate the remaining signed term in (4).
+- **What would kill it:** A nonzero matched residual with its sign, or a joint bound and orientation argument forcing its absence. A further formal cycle is insufficient.
+- **Grows from:** [R1139](RESULTS.md#r1139), [R1141](RESULTS.md#r1141), [R1145](RESULTS.md#r1145), [R1148](RESULTS.md#r1148)
+- **What we saw:** The marked D3 integral reduces to one transverse end. Both cut kernels can miss its required uniformity in different ways.
+- **Closest published work:** D381 CHANNEL, EXTERIOR and SUM. D307–308 on integration classes. Sen 2104.11109 §5 and SWY 2602.21281v1 §§2–4. Searched: 31 December 2026. D381 SOURCES and the final mixed and contour searches. No joint OSFT transfer of the compensated test found.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d381/SUM.md](explorations/five-track-audit/g49-subleading/d381/SUM.md)
+
+<a id="d388"></a>
+### D388 · Compute the physical ordered opposite-scalar mixed W² disk contact
+
+**Not scored yet · Done**
+
+Do two on-shell opposite-chiral soft axiodilatons on a disk with two mixed NS BCC ground states give exactly the constant-background mark at the W² enhanced grade after all RR potential, PCO, vertical and open/closed exceptional contacts?
+
+- **Why it matters:** The pure double disk is excluded and many ordinary regular quantum and one-source seams are now controlled; a genuine connected two-mark W² disk is an independent enhanced-order possibility.
+- **First step:** Use D386 SOURCE-CENSUS raw DD compact Wick component, common pure κ mark, D385 direct W-pair single-scalar and D383 RR map; calculate physical NSNS/NSNS, RR/RR, cross and complete matched sewn sum in a common chart. Take ordered soft limits before weak-coupling coefficient.
+- **What would kill it:** A matched extra two-wave coefficient or an exact physical equality; bare compact Wick contribution or constant masslessness alone cannot decide.
+- **How it ended:** Actual restricted regular two-wave NSNS and RR kernels, common correlated cutoff and finite shift, cross projection, two-PCO ghost square and connected W primitives checked; pure D3 lower conversion is gauge and actual neutral massive regular projection nonzero. One complete same-ray physical background/source identity still not established; E open. Exact constant auxiliary axion shift and a distinct directional ordinary finite-q virtual bridge sharpen the remaining amputation/retained map.
+- **Grows from:** [R1095](RESULTS.md#r1095), [R1097](RESULTS.md#r1097)
+- **What we saw:** D386 source census excludes a number of enhanced pure and single-mark artifacts but identifies connected two-soft mixed W² disk as distinct.
+- **Closest published work:** D386 SOURCE-CENSUS and AUXILIARY-SOURCE-MATCH; D383 RR-ORDERED; D385 DISK-EXCEPTIONAL; Agmon 2205.00609, SWY 2602.21281v1. Searched: 1 January 2027: D386 source and actual grade census, primary Agmon pure disk and SWY mixed states.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d388/README.md](explorations/five-track-audit/g49-subleading/d388/README.md)
+
+<a id="d389"></a>
+### D389 · Complete one common-ray finite mixed two-wave source and its background Hessian
+
+**Not scored yet · Idea**
+
+Does the physical opposite-chiral mixed two-soft W² disk, after the full retained, massive, closed and exceptional subtraction in one common finite ray prescription, equal the constant fixed-Einstein-scale background Hessian?
+
+- **Why it matters:** D388 evaluates actual compact NSNS, RR and cross parts, exact relative cutoff shape, local QW vertical squares and a nonzero gapped neutral exchange. Their individually regulated restricted zeros do not give a single physical source sum.
+- **First step:** Use D388 NSNS-DISK, RR-DISK, CROSS-DISK, DISK-UNIFORM, DISK-VERTICAL and PHYSICAL-PROJECTION. Start on common mixed rays where both p_parallel² and k_parallel² are nonzero. Retain the full open projector and the finite D3 pure-diffeo quotient, coupled spectator/source shift, RR potential map, exceptional κ¹/cubic shifts and closed finite sewing. Compare the ordered limit with the explicit Schur complement, including both supported massive strip partitions; demonstrate a matched finite difference in the convention of D379.
+- **What would kill it:** A complete actual matched finite equality or nonzero difference on the physical source, not the separate compact finite parts, a regular subchannel or an assumed background independence.
+- **Grows from:** [R1163](RESULTS.md#r1163), [R1166](RESULTS.md#r1166), [R1167](RESULTS.md#r1167), [R1168](RESULTS.md#r1168), [R1172](RESULTS.md#r1172), [R1174](RESULTS.md#r1174), [R1175](RESULTS.md#r1175), [R1183](RESULTS.md#r1183), [R1184](RESULTS.md#r1184), [R1185](RESULTS.md#r1185)
+- **What we saw:** D388 same-ray momentum/cut and massive neutral source checks sharply distinguish ordinary compact closure from the complete physical source identification.
+- **Closest published work:** D388 reports and D386 SOURCE-CENSUS, D383 BV-BACKGROUND, D379 COMPARISON; SWY 2602.21281, MSV 1907.10632, Agmon 2205.00609. Searched: 1 January 2027: D388 two-soft disk source calculations and independent hostile comparison.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d388/README.md](explorations/five-track-audit/g49-subleading/d388/README.md)
 
 <a id="d39"></a>
 ### D39 · How fast does a typical signed point response grow?

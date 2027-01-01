@@ -261,7 +261,9 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D303 · Can a measured structure factor constrain the two combs and their force noise?](DIRECTIONS.md#d303) 🌱 Ours | [Q0941 · Do rival quantum gravity theories predict different entanglement in tabletop tests?](explorations/open-problems/areas/gravity-quantum-tests.md#q0941) |
 | [D304 · How strong is the exclusion for identical spherical grains?](DIRECTIONS.md#d304) 🌱 Ours | [Q0941 · Do rival quantum gravity theories predict different entanglement in tabletop tests?](explorations/open-problems/areas/gravity-quantum-tests.md#q0941) |
 | [D331 · Can the stabilized rectangular tachyon core be treated with its full supersymmetric boundary evolution?](DIRECTIONS.md#d331) 🌱 Ours | Not linked to one yet |
-| [D379 · Does the projected Goldstino current at enhanced one-instanton order equal the covariant mixed scalar response?](DIRECTIONS.md#d379) 🌱 Ours | Not linked to one yet |
+| [D384 · Test the D⁶F⁴ source against the mixed two-open amplitude](DIRECTIONS.md#d384) 🌱 Ours | Not linked to one yet |
+| [D387 · Does the physical eight-trace Ward test have exactly the separated scalar-pole flux?](DIRECTIONS.md#d387) 🌱 Ours | Not linked to one yet |
+| [D389 · Complete one common-ray finite mixed two-wave source and its background Hessian](DIRECTIONS.md#d389) 🌱 Ours | Not linked to one yet |
 
 ## By area
 
