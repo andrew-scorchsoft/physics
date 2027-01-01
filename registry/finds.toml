@@ -6600,3 +6600,47 @@ why = "Restricted source or analytic regulator identity, no complete physical E 
 [[skip]]
 result = "R1194"
 why = "Restricted source or analytic regulator identity, no complete physical E or independent priority claim."
+
+[[skip]]
+result = "R1195"
+why = "Scoped mathematical or conditional source/regulated model check; primary sources and prior repo work credited, no established priority or complete physical result."
+
+[[skip]]
+result = "R1196"
+why = "Scoped mathematical or conditional source/regulated model check; primary sources and prior repo work credited, no established priority or complete physical result."
+
+[[skip]]
+result = "R1197"
+why = "Scoped mathematical or conditional source/regulated model check; primary sources and prior repo work credited, no established priority or complete physical result."
+
+[[skip]]
+result = "R1198"
+why = "Scoped mathematical or conditional source/regulated model check; primary sources and prior repo work credited, no established priority or complete physical result."
+
+[[skip]]
+result = "R1199"
+why = "Scoped mathematical or conditional source/regulated model check; primary sources and prior repo work credited, no established priority or complete physical result."
+
+[[skip]]
+result = "R1200"
+why = "Scoped mathematical or conditional source/regulated model check; primary sources and prior repo work credited, no established priority or complete physical result."
+
+[[skip]]
+result = "R1201"
+why = "Scoped mathematical or conditional source/regulated model check; primary sources and prior repo work credited, no established priority or complete physical result."
+
+[[skip]]
+result = "R1202"
+why = "Scoped mathematical or conditional source/regulated model check; primary sources and prior repo work credited, no established priority or complete physical result."
+
+[[skip]]
+result = "R1203"
+why = "Scoped mathematical or conditional source/regulated model check; primary sources and prior repo work credited, no established priority or complete physical result."
+
+[[skip]]
+result = "R1204"
+why = "Regulated degree-ten model cross-check and nonuniformity estimate, not a priority or physical coefficient claim."
+
+[[skip]]
+result = "R1205"
+why = "Restricted source flux diagnostic and known supergravity/cylinder benchmarks, no physical half-order verdict or priority claim."

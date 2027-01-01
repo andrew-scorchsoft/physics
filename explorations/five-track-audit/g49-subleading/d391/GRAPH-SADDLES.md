@@ -1,0 +1,47 @@
+# Charge-one saddle selection for compactified graph cycle lattices
+
+1 January 2027. Mathematical graph result motivated by D358/THETA and D360/LATTICE. It applies to the torus Gaussian of ordinary local diagrams with zero external KK momentum, not to a proof of the UV-complete M5 amplitude or physical D3 coefficient. The standard integral-flow decomposition is explicit in [Amini 1007.2456v2](https://arxiv.org/pdf/1007.2456v2), Proposition 4; [Dancso–Lim 2202.13265v2](https://arxiv.org/pdf/2202.13265v2) generalises the flow lattice to regular matroids. We use the elementary circuit decomposition in a different charge-constrained Gaussian estimate; neither citation is a string-amplitude claim. No priority claim.
+
+## Exact selection rule
+
+Take any finite connected oriented multigraph (self-loops allowed). The integer circulation lattice has rank L and an integral fundamental-cycle basis C (edges × L). All external states carry zero compact momentum, so compact momentum routing is in this lattice. Absorb the common positive area constant into dimensionless Schwinger lengths t_e>0, let S=Cᵀdiag(t)C, and write n,d∈Z^L. The ordinary Poisson-resummed torus Gaussian has charge k=n·d and exponent
+
+    A=nᵀSn+dᵀS⁻¹d=2k+(Sn−d)ᵀS⁻¹(Sn−d).
+
+The least possible action in the k=1 sector is 2πy, at Sn=d. **This equation with n·d=1 has a solution at strictly positive lengths if and only if the charged circulation is an oriented unit simple cycle which is a standalone cycle block, of total length one.** Here standalone means no path outside the cycle joins distinct cycle vertices, allowing an arbitrary neutral graph attached at each vertex and bridges. A self-loop is a standalone simple cycle under this definition. Graphs without such a block cannot have a compact charge-one action-2πy saddle. This is the all-loop generalisation of the elementary two-loop theta boundary example.
+
+Proof: orient the nonzero edges along the integer flow f=Cn and replace each by |f_e| parallel arcs. Conservation makes this directed multigraph Eulerian, so follow arcs until a directed simple circuit closes, remove one copy, and repeat. The circulation is a conformal sum f=Σ_j g_j, each g_j=Cm_j, m_j integral and each nonzero entry ±1. At an equality saddle,
+
+    m_j·d= m_jᵀSn=Σ_e t_e g_{j,e} f_e>0.
+
+Each left-hand side is a positive integer, and their sum is n·d=1. There can be only one circuit, hence f=g with all occupied edges unit flow. Its length is Σ_{e∈C}t_e=1. If a path outside C joins two distinct vertices, take an outside path with no internal C vertex and close it along one proper nonempty arc of C, oriented to agree there. The circulation c=Cm of this second simple cycle then satisfies m·d=Σ_(e in arc)t_e, strictly between 0 and 1, impossible. In particular a chord (including a parallel edge) fails. Conversely, if no such path exists, every off-cycle connected component attaches to C in at most one vertex. A fundamental integral cycle basis can therefore be chosen as the one charged cycle plus independent cycles supported entirely off its edges. In that basis S is block diagonal with a 1×1 entry equal to the charged length. Choose n=d=±(1,0,…,0) when that length is one. Under any integral invertible change of loop basis, n and d transform contragrediently, preserving k and the condition. This also proves that the neutral companion has n=d=0 at equality in the adapted basis; it does not say its integration or determinant is trivial.
+
+## Explicit gap on a regular Schwinger patch
+
+Suppose all edge lengths lie in [ε,M], ε>0, and write B=|E|M, δ=(Sn−d)ᵀS⁻¹(Sn−d). For every oriented simple cycle vector m, mᵀSm≤B, so
+
+    |m·(Sn−d)| ≤ √(Bδ).
+
+If δ<ε²/(4B), the conformal circuit argument still gives m_j·d≥1, because m_jᵀSn≥ε. Thus f is one simple cycle with length L_C and |L_C−1|<ε/2. Any outside path joining distinct cycle vertices gives a proper arc with length in [ε,L_C−ε] ⊂ [ε,1−ε/2). Its integral pairing m·d differs by less than ε/2, again strictly between zero and one. If the graph has no standalone cycle, therefore
+
+    A ≥ 2+ε²/(4|E|M)
+
+uniformly over **all** charge-one lattice pairs. On a compact positive-definite domain the Gaussian also bounds A from below by a positive quadratic in (n,d); splitting off this uniform gap and retaining part of the quadratic for summability bounds the complete fixed-charge sum by an exponentially smaller term (times at most polynomial y-dependent factors) than e^(−2πy). No ensemble of interior lattice modes evades the exclusion. At charge two it need not hold: for theta with three edges and routing rows (1,0),(0,1),(1,1), choose t=(1/2,1/2,1/4), n=d=(1,1). Direct multiplication gives Sn=d and k=2 in the strict interior.
+
+## All charges: circle-cover interpretation
+
+There is an independent geometric reading of the equality condition, useful beyond charge one. Set the edge cochain η_e=t_e f_e. The periods of η on an integral cycle basis are exactly d=Cᵀη. They are integers iff Sn=d. Choose a base vertex phase zero, extend by integrating η along paths modulo 1, and interpolate linearly along each metric edge. The path-independence modulo 1 is exactly the period condition. The resulting map from the metric graph to the unit circle has signed integer slope f_e on edge e and is balanced at vertices by Kirchhoff conservation. Conversely every such continuous integer-slope balanced map determines f, n and integral periods d. Edges with f_e=0 are contracted under the map (they have not been removed from the Schwinger propagator model).
+
+For a circle point away from images of vertices the weighted inverse-image count D is the sum of |f_e| over its edge preimages. It is constant when the point crosses a vertex image because incoming and outgoing total slopes agree. Integrating D over one target period by the one-dimensional change of variables gives D=Σ_e t_e f_e²=nᵀSn=k. Thus charge at the action equality is precisely the degree of this balanced graph-to-circle map, including neutral contracted edges. In particular |f_e|≤k for every charged edge. At degree one the image has only one unit-weight preimage at all regular points; this independently motivates the cycle-block selection above. At higher k the degree gives a finite bound on the possible charged edge flows for each fixed graph, and the remaining periods can then be expressed as linear equations in lengths. Classifying those feasible polyhedra is a possible route to systematic higher-charge saddle searches without enumerating unrestricted winding vectors.
+
+This is closely related to the known tropical elliptic-cover formalism ([Böhm, Bringmann, Buchholz and Markwig 1309.5893](https://arxiv.org/pdf/1309.5893), Definitions 2.7–2.8 and 2.17); their generic covers and elliptic Hurwitz generating functions are not these M5 Schwinger amplitudes. In particular the physical graph can have slope-zero edges, nontrivalent vertices and a physical numerator. We identify the correspondence with the Gaussian equality and apply a quantitative gap; we do not equate the physical instanton coefficients to tropical Hurwitz numbers.
+
+## Collapsed faces and consequences
+
+On a Schwinger face where zero-length edges form a forest, contract those edges. Integer cycle lattices identify bijectively under contraction (the unique lifted flow along the forest is fixed by conservation). S stays positive definite: a zero-norm cycle would be supported on a forest, which has no circulation. Apply the preceding theorem to the contracted multigraph with positive remaining lengths. A charge-one saddle can exist only where such a contracted cycle becomes a standalone block. If the zero-length subgraph contains a cycle, S is singular and this argument does not define S⁻¹; it must be handled as a separate limiting sector. Infinite-length boundaries and the physical UV scaling are also outside the compact estimate.
+
+A theta with three positive edges has no standalone cycle. Collapse any one edge to obtain two self-loops; immediately the equality locus can carry one unit charged loop with the other entirely neutral. This explains why D358's one-sided Gaussian diagnostic lives on a collapsed companion face, rather than at a generic interior theta saddle. For a genuine loop with every edge in a nontrivial multicycle block, the same obstruction holds at *any* loop order. It focuses the direct M5 EFT analysis on one-cycle blocks and properly matched degenerating contacts. **It does not prove the half-order vanishes:** the one-sided face integral can carry half powers, singular rank-changing and noncompact corners are not covered, the neutral determinants and numerator can change relative powers, and physical Planck-scale cutoff/tower matching is unresolved. For the D3 observable the complete physical source identity D390 remains essential unless an independently UV-complete alternative supplies those data.
+
+## Reproduction
+
+`python check_graph_saddles.py` checks oriented integral fundamental bases, exact integer charge-one energy candidates at metrics t_e∈{1/4,1/2,3/4,1}, explicit geometric standalone-cycle recognition and converse construction across 29 connected simple/multigraph examples. 6,136 exact charge-one energy candidates, 1,092 integral saddles, 50 converse constructions. It also checks the explicit interior charge-two theta. This is a finite reproducibility test of the written theorem, not an exhaustive test of graphs or physical integrands.

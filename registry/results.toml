@@ -10114,3 +10114,102 @@ checked = "again"
 claim = "The formal charge-one torus kernel saddle split yields opposite apparent half-powers ±1/(4π); shift cut tunes them, and a single fixed charge-one cut has half-powers only for square charges."
 why = "Two exact heat-kernel derivations, inverse-Gaussian closed integral, independent quadrature and common-cut discriminant."
 weak = "Formal D358 protected-shape cutoff diagnostic; no UV-complete wrapped-M5 four-photon result or novelty claim."
+
+[[result]]
+id = "R1195"
+exploration = "explorations/five-track-audit/g49-subleading/d391/GRAPH-SADDLES.md"
+status = "proved"
+checked = "again"
+claim = "For any connected compactified ordinary graph with zero external KK momentum, a positive-length charge-one Gaussian equality requires a standalone unit cycle block of length one; otherwise explicit positive uniform gap; all-charge equality is a balanced circle map of degree k."
+why = "Conformal integral flow decomposition, independent forest contraction and cone review, exact small-graph checks."
+weak = "Ordinary Gaussian compact regular domain, not physical UV matching or noncompact/singular sectors."
+
+[[result]]
+id = "R1196"
+exploration = "explorations/five-track-audit/g49-subleading/d391/THETA-CHARGE-ONE.md"
+status = "conditional"
+checked = "again"
+claim = "The actual regulated reconstructed D362 degree-ten derivative has exclusively collapsed regular charge-one saddles and leading coefficient (4π)^−4 ℓ^−1 (2/π)(2 a₀^−1/2+2 a₀^−3/2/3) times Q₁/√y at 0<a₀<1."
+why = "Independent face enumeration, normal expansion, tail bound and exact/numerical checks."
+weak = "Fixed area and fixed inner cut of D362 reconstruction; not full D3 degree ten or target degree eight."
+
+[[result]]
+id = "R1197"
+exploration = "explorations/five-track-audit/g49-subleading/d391/REVIEW-GRAPH-FACES.md"
+status = "proved"
+checked = "again"
+claim = "At a forest-contracted charge-one equality the essential collapsed-edge positive cone is coercive, even when rank deficient; a compact smooth local patch with m essential lengths gives Gaussian scaling y^((L−m−1)/2) before additional numerator powers."
+why = "Independent Schur complement, partial contraction proof, rational cone witness tests and serial theta check."
+weak = "Requires regular smooth patch and complete positive cone; other boundaries and actual numerator not determined."
+
+[[result]]
+id = "R1198"
+exploration = "explorations/five-track-audit/g49-subleading/d391/MODULAR-CUSP.md"
+status = "proved"
+checked = "again"
+claim = "The charged analytic Poincaré extension of D380 changes a single selected finite-action half-order coefficient with all other conventional asymptotic coefficients fixed."
+why = "Absolute normal convergence and exact global modularity, uniform superexponential bounds and independent Möbius and derivative checks."
+weak = "Mathematical function; a physical transseries class may exclude flat remainders."
+
+[[result]]
+id = "R1199"
+exploration = "explorations/five-track-audit/g49-subleading/d391/MODULAR-CUSP.md"
+status = "proved"
+checked = "again"
+claim = "A globally analytic even Maass mixture with exact zero neutral Fourier mode allows nonzero charge-one half-order while preserving any finite leading-charge census; all leading charges plus exact neutral equality and l¹ arithmetic weights instead imply uniqueness."
+why = "Even Weyl law, uniform Bessel bounds, finite adjustment, Hecke polynomial and Stone–Weierstrass argument independently checked."
+weak = "No physical proof of exact neutral equality or summability, or actual D3 deformation."
+
+[[result]]
+id = "R1200"
+exploration = "explorations/five-track-audit/g49-subleading/d391/PAGE-WARD.md"
+status = "conditional"
+checked = "again"
+claim = "In a trivial Page patch the bulk shift/CS and D3 characteristic charges admit an exact constant axion ledger; after known external poles direct-source continuity and vanishing residual normal flux suffice for that part of the real soft Ward."
+why = "Independent graded algebra, charge calibration, tightness and compensated escaping-current/recoil countermodels."
+weak = "Actual finite-wave mixed SFT source and uniform flux/measure still unproved; no E decision."
+
+[[result]]
+id = "R1201"
+exploration = "explorations/five-track-audit/g49-subleading/d391/TARGET-SCALE.md"
+status = "conditional"
+checked = "again"
+claim = "Static flat matter frame transport conjugates the RNS and retained structures including free/seam PCOs with absolute disk/sphere normalizations when all data follow the map; conditional physical dilaton deficit reduces to explicit coupling source and mixed contacts."
+why = "Independent SWY and Agmon normalization, finite Gaussian seagull, BV and flux algebra, mixed-only countermodel."
+weak = "Static coordinate isomorphism not actual coupling or physical finite-wave conversion."
+
+[[result]]
+id = "R1202"
+exploration = "explorations/five-track-audit/g49-subleading/d391/SOFT-GEOMETRY.md"
+status = "conditional"
+checked = "again"
+claim = "Exact elementary D3 cubic form-factor correction starts quadratic in the pair invariant; balanced four-photon ordinary duality-frame curvature cannot explain the microscopic ordered soft defect, and nonneutral artificial threshold scale can shift it."
+why = "Primary disk sources, Lorentz contraction, independent scalar connection and fixed-scale checks."
+weak = "Ordinary physical residues and common family, not offshell inverse-propagator/exceptional source contacts."
+
+[[result]]
+id = "R1203"
+exploration = "explorations/five-track-audit/g49-subleading/d391/REFERENCE-JETS.md"
+status = "conditional"
+checked = "again"
+claim = "Exact marked product/quotient identities show unmarked neutral matching does not fix enhanced real-dilaton deficit; actual adjacent D7 reference-source derivatives reproduced through printed q orders."
+why = "Primary Billò et al. calculations and independent exterior/source-jet derivatives and reciprocal test."
+weak = "D7 reference not transferable to D3; physical marked normalization remains unknown."
+
+[[result]]
+id = "R1204"
+exploration = "explorations/five-track-audit/g49-subleading/d391/REVIEW-THETA.md"
+status = "conditional"
+checked = "read"
+claim = "D362 positive reconstructed degree-ten kernel has an exact critical cutoff transition for a₀=1+η/√y; at η=0 scaled value is (8/3−√2−asinh(1))/π. With a₀=β/y all rank-one corner families give a positive order-y lower bound."
+why = "Independent analytic transition wedge, monotonic Gaussian integration, Schur corner identity and compact exhaustion, direct numerical checks."
+weak = "No matching to the physical D3 amplitude, no global upper bound in the shrinking-cut regime."
+
+[[result]]
+id = "R1205"
+exploration = "explorations/five-track-audit/g49-subleading/d391/ASYMPTOTIC-FLUX.md"
+status = "conditional"
+checked = "again"
+claim = "After linear kinetic/direct source subtraction, no residual constant normal flux arises from the bounded regular complete internal multi-tube asymptotic class; pure D3 normal Einstein kinetic density is warp-independent and calibrated D381 cylinder flux recombines exactly across long/short cut."
+why = "Primary supergravity and cylinder checks, independent convolution and flux estimates, explicit single-segment countermodel with nonzero monopole."
+weak = "Matched physical external/exceptional source and uniformly complete opposite-chiral tube content are not established; no full E decision."

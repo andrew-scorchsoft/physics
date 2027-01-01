@@ -5784,6 +5784,22 @@ notes = "explorations/five-track-audit/g49-subleading/d389/README.md"
 
 [[direction]]
 id = "D391"
+title = "Independent background-variation and duality routes to the physical D3 instanton source defect"
+status = "done"
+question = "Can an independent Ward, effective-action or dual description resolve the D379 background-source defect or give an invariant obstruction, without assuming D390's physical marked-disk gluing?"
+why = "D390 is investigating explicit microscopic gluing. An orthogonal attack can reduce the remaining input or independently falsify a proposed protection theorem."
+first = "Read D389, D383, D379, D358 and the existing D382 duality consequences. Compare nonperturbative background-variation identities, fixed-charge measure and global Ward constraints; test independent physical alternatives with exact countermodels and primary literature. Do not duplicate D390's marked PCO disk computation."
+kill = "An actual physical identity or counterexample in the same normalisation, or an exact obstruction identifying independent missing data. A formal local identity alone does not close E."
+from = ["R1187","R1190","R1192"]
+spark = "D389 reduced the physical question to fixed-charge soft current and the real dilaton source difference; the direct microscopic route is active in D390."
+closest = "D379, D383, D389, D358 and D382; SWY 2602.21281v1, Mamade 2612.39804v1, Fırat 2612.39791v1."
+searched = "1 January 2027: related-work review and active D390 branch inspection; screened primary string, graph, automorphic and adjacent source-normalization literature; scope-limited, no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d391/README.md"
+outcome = "General compact graph charge-one cycle-block selection and explicit gap, matched theta face asymptotics and cutoff transition for the reconstructed degree-ten model; exact Page coordinate/direct-charge ledger and sharper escaped-flux criterion and restricted complete multi-tube asymptotic bound, static metric and ordinary soft curvature/scale controls, marked reference jets with actual D7 calibration, and global modular countermodels and conditional spectral uniqueness. D390 physical source still open; no physical E decision."
+verdict = "partial"
+
+[[direction]]
+id = "D392"
 title = "Independent hostile audit of the D389 source algebra, and a reverse attack on the two real marks"
 status = "active"
 question = "Do the D389 source inversion, j² cancellation, connected real-dilaton calibration and averaged double-minus-single reduction survive blind rederivation from the primary papers, and does any independent exact calculation fix the same two real marks?"
@@ -5794,3 +5810,4 @@ from = ["R1187", "R1188", "R1190", "R1192", "R1193", "R1194"]
 spark = "D389 asks for independent hostile checks before its identities carry physical weight. Andrew asked for an independent reverse attack alongside D390, and for both to run in parallel."
 closest = "D389 RR-DUALIZATION, RR-LSZ, DILATON and DUAL-CUT; D379 COMPARISON; D383 HOSTILE-BACKGROUND."
 searched = "1 January 2027: tools/related.py and the D379 to D389 reports; literature search running with this round."
+notes = "Claimed as D391 on this branch; renumbered because main used D391 for the independent background-variation routes."
