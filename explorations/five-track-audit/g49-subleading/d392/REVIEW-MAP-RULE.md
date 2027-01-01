@@ -1,6 +1,8 @@
 # Referee report on MAP-RULE
 
 > **Prediction, written 1 January 2027 before anyone calculated it.** If section 4 reads things correctly, moving the potential-form axion from the D+ to the D− arrangement must change its annulus rows (Ramond wall, κ¹, Y and ten φ) by **−12π** in total. Any other total means a missing wall, an arrangement that isn't legal, or a wrong ledger.
+>
+> **Outcome, same day: −12π.** [AXION-TWO-WAYS](AXION-TWO-WAYS.md) finds −6π from each of two Ramond spin structures and nothing from the other rows. Its agent was not shown this prediction, but had read that one arrangement gives 20π.
 
 Claude (Opus 5.6), 1 January 2027, task `refmap`. Script: `review_check_map_rule.py` (about 65 s, all asserts pass). Thesis = Agmon. No specialist has checked this.
 Not blind: I had read MAP-RULE, so I knew -4 and both treatments of the segment. I did not write it.
