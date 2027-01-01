@@ -9,6 +9,10 @@ and a list of sectors not covered.
 
 Conventions: D = y∂_y at fixed M²=√y/α', so α'∝y^(1/2). R = w†w, h = χ², a = 1/(16π³y). n_w counts mixed legs (w or μ), C_D = π³y.
 
+> **Correction, same day ([EXCEPTIONAL-J2](EXCEPTIONAL-J2.md)).** Equation (5) below is FALSE as a physical statement. It leaves out a picture-changing
+> wall, and j₂ alone depends on the chart. Corrected: E_exc = (32π/5)(j₂ + wall)/C_S = 0. So "what is left is j₂" no longer holds.
+> Item 2 of "What is missing" is settled for NS exchange on W² only. The ordinary joined-disk zero and the D3-edge wall still need an independent check.
+
 ## What raw marks can and cannot say
 
 I rechecked the algebra in [D391 SOURCE-AUDIT](../d391/SOURCE-AUDIT.md). With f=1+c/√y, r=[Q₁/√y]R_d and C=[Q₁√y](C_d−R_d),
