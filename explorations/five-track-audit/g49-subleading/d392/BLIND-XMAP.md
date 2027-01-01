@@ -1,5 +1,7 @@
 # Blind recomputation of the D(-1) one-dilaton ledger, theta map excluded
 
+> **Ramond wall for (A.27) superseded, 1 January 2027.** A direct correlator calculation, [BLIND-RWALL](BLIND-RWALL.md), gives 24L−8π, not the 24L−12π argued here from Jacobi plus Stokes. This page had warned that a constant along the wall could escape its tests. The other entries stand.
+
 ## Decision criteria
 
 Honesty note: these were written after the entries for vertex (i) had been worked out in scratch, and before
