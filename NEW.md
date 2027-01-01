@@ -4910,6 +4910,15 @@ Every result that still stands is either above or here.
 | [R1203](RESULTS.md#r1203) | Scoped mathematical or conditional source/regulated model check; primary sources and prior repo work credited, no established priority or complete physical result. |
 | [R1204](RESULTS.md#r1204) | Regulated degree-ten model cross-check and nonuniformity estimate, not a priority or physical coefficient claim. |
 | [R1205](RESULTS.md#r1205) | Restricted source flux diagnostic and known supergravity/cylinder benchmarks, no physical half-order verdict or priority claim. |
+| [R1206](RESULTS.md#r1206) | Scoped mathematical or physical-source diagnostic, primary and prior work credited; no established priority or complete physical coefficient. |
+| [R1207](RESULTS.md#r1207) | Scoped mathematical or physical-source diagnostic, primary and prior work credited; no established priority or complete physical coefficient. |
+| [R1208](RESULTS.md#r1208) | Scoped mathematical or physical-source diagnostic, primary and prior work credited; no established priority or complete physical coefficient. |
+| [R1209](RESULTS.md#r1209) | Scoped mathematical or physical-source diagnostic, primary and prior work credited; no established priority or complete physical coefficient. |
+| [R1210](RESULTS.md#r1210) | Scoped mathematical or physical-source diagnostic, primary and prior work credited; no established priority or complete physical coefficient. |
+| [R1211](RESULTS.md#r1211) | Scoped mathematical or physical-source diagnostic, primary and prior work credited; no established priority or complete physical coefficient. |
+| [R1212](RESULTS.md#r1212) | Scoped mathematical or physical-source diagnostic, primary and prior work credited; no established priority or complete physical coefficient. |
+| [R1213](RESULTS.md#r1213) | Scoped mathematical or physical-source diagnostic, primary and prior work credited; no established priority or complete physical coefficient. |
+| [R1214](RESULTS.md#r1214) | Scoped mathematical or physical-source diagnostic, primary and prior work credited; no established priority or complete physical coefficient. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |

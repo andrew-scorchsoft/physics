@@ -10213,3 +10213,84 @@ checked = "again"
 claim = "After linear kinetic/direct source subtraction, no residual constant normal flux arises from the bounded regular complete internal multi-tube asymptotic class; pure D3 normal Einstein kinetic density is warp-independent and calibrated D381 cylinder flux recombines exactly across long/short cut."
 why = "Primary supergravity and cylinder checks, independent convolution and flux estimates, explicit single-segment countermodel with nonzero monopole."
 weak = "Matched physical external/exceptional source and uniformly complete opposite-chiral tube content are not established; no full E decision."
+
+[[result]]
+id = "R1206"
+exploration = "explorations/five-track-audit/g49-subleading/d393/MONOPOLE.md"
+status = "conditional"
+checked = "again"
+claim = "At a regular isolated pure-DD leading physical one-tube end with at most three null momenta, the active Goldstino span has rank at most twelve, so the sixteen-fold orbit residue vanishes. A true unshifted vacuum-current pole disappears after exact normalized scalar LSZ overlap subtraction."
+why = "Independent chiral Clifford rank and physical factorization, exact finite checks of both chiralities, four-leg escape and charge-one overlap."
+weak = "Mixed lifted orbit, exceptional and finite inverse-propagator contacts, nonuniform source convergence not excluded."
+
+[[result]]
+id = "R1207"
+exploration = "explorations/five-track-audit/g49-subleading/d393/BPS-ENDPOINT.md"
+status = "conditional"
+checked = "again"
+claim = "In actual classical two-angle fluxed D3 geometry the normal Einstein kinetic density is warp-independent and induced asymptotic Page charge is quadratic; localized separated instanton has exact charge but nonzero regular p² warped Green correction with direction-independent core divergence."
+why = "Primary Maldacena–Russo and localized selfdual solution, independent exact resolvent, shell integral and probe normalization checks."
+weak = "Classical separated, unmarked bosonic lower grade; actual mixed saturated finite contact and brane core outside estimate."
+
+[[result]]
+id = "R1208"
+exploration = "explorations/five-track-audit/g49-subleading/d393/RETAINED-ENDPOINT.md"
+status = "proved"
+checked = "again"
+claim = "The leading normalized SWY retained body has absolute inverse h moments up to exponent p<3; shifted inverse-square difference has exact x log(1/x) coefficient, and p=3 first divergent threshold."
+why = "Exact gamma moments, beta scaling, independent exponential-integral finite constants and quadrature."
+weak = "Regular comparison density and hypothetical positive shifts only; actual mixed eigenstates do not carry continuous tangent momenta."
+
+[[result]]
+id = "R1209"
+exploration = "explorations/five-track-audit/g49-subleading/d393/DUAL-SHAPE.md"
+status = "conditional"
+checked = "again"
+claim = "At fixed IIB Einstein scale and physical circle the M lift dilaton mark varies torus shape at fixed area; free KK propagators require a second shape seagull, pure wrapped-circuit BPS mass is shape-independent, and periodic Coulomb flux splits with exact complementary marks."
+why = "Independent Buscher and BPS mass, area-preserving metric derivatives, compact Green and flux calculations."
+weak = "Free states/ordinary regular sectors, not actual UV or mixed physical source."
+
+[[result]]
+id = "R1210"
+exploration = "explorations/five-track-audit/g49-subleading/d393/PRIOR-MARKS.md"
+status = "conditional"
+checked = "again"
+claim = "Published bosonic open-closed SFT pure matter marginal deformation has a nontrivial quadratic coupling mark; opposite-chiral mixed shape/metric contact sees area and coupling jets absent in same-chiral marks."
+why = "Primary disk equations and independent opposite-chiral trace/metric and coupling calibration; adjacent minimal superstring marks checked."
+weak = "The bosonic SFT and minimal superstring reference are not Type II mixed D3 sources."
+
+[[result]]
+id = "R1211"
+exploration = "explorations/five-track-audit/g49-subleading/d393/SPLIT-HEAT.md"
+status = "proved"
+checked = "again"
+claim = "Exact finite normalized Gaussian complementary-cut Ward cancels two-mark transport on a single total-field density; charged ratio has neutral-reference drift. Freezing a window produces enhanced false source with unchanged unmarked answer."
+why = "Exact matrix heat semigroup, quotient, two-mark cross term, independent quadrature and hostile fixture."
+weak = "Finite common source and covariance assumption, not establishment of actual string family."
+
+[[result]]
+id = "R1212"
+exploration = "explorations/five-track-audit/g49-subleading/d393/REVIEW-SPLIT.md"
+status = "conditional"
+checked = "again"
+claim = "D390 radial collar redefinition cancels in every row, but primitive interior k is not a cut generator. Finite Dirichlet link source equals boundary derivative under explicit common-weight condition, with residual (∂b+L)B. Protected lower marked rows constrain top only via residual second difference."
+why = "Independent exact collar moments, finite graph boundary-source and marked-ratio algebra."
+weak = "Free-amputated finite source not physical soft LSZ; actual compact interior annulus constant remains open."
+
+[[result]]
+id = "R1213"
+exploration = "explorations/five-track-audit/g49-subleading/d393/M5-HIGHER-LOOPS.md"
+status = "conditional"
+checked = "again"
+claim = "At generic conserved eight-point kinematics scalar projection ranks 105 of 594, but scalar, one tensor, two fermion and two tensor sectors together span all 594. Assuming enhanced scalar soft behavior for arbitrary hard states, independent local homogeneous six-dimensional contacts through p12 vanish; d14 regular covariant D-term hard-only double-forward seed excluded by parity."
+why = "Two primes/kinematic witnesses, analytic Weyl dimension, independent little-group, all-line and forward reversal checks."
+weak = "Nonlinear quantum soft, compact spurions/nonlocal terms and UV matching not established; explicit spurion countermodel."
+
+[[result]]
+id = "R1214"
+exploration = "explorations/five-track-audit/g49-subleading/d393/M5-HIGHER-LOOPS.md"
+status = "proved"
+checked = "again"
+claim = "Ordinary even-valence connected four-external graph at a regular charge-one standalone-cycle saddle has at most two charged-cycle groups with physical external multiplicity; remaining grouped attachments are neutral two-leg dressings."
+why = "Graph valence parity and cycle-block theorem, independent local matching scope review."
+weak = "Graph combinatorics only; no suppression of dressed quantum groups or singular boundaries."
