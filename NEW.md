@@ -4910,6 +4910,15 @@ Every result that still stands is either above or here.
 | [R1203](RESULTS.md#r1203) | Scoped mathematical or conditional source/regulated model check; primary sources and prior repo work credited, no established priority or complete physical result. |
 | [R1204](RESULTS.md#r1204) | Regulated degree-ten model cross-check and nonuniformity estimate, not a priority or physical coefficient claim. |
 | [R1205](RESULTS.md#r1205) | Restricted source flux diagnostic and known supergravity/cylinder benchmarks, no physical half-order verdict or priority claim. |
+| [R1206](RESULTS.md#r1206) | Scoped mathematical or physical-source diagnostic, primary and prior work credited; no established priority or complete physical coefficient. |
+| [R1207](RESULTS.md#r1207) | Scoped mathematical or physical-source diagnostic, primary and prior work credited; no established priority or complete physical coefficient. |
+| [R1208](RESULTS.md#r1208) | Scoped mathematical or physical-source diagnostic, primary and prior work credited; no established priority or complete physical coefficient. |
+| [R1209](RESULTS.md#r1209) | Scoped mathematical or physical-source diagnostic, primary and prior work credited; no established priority or complete physical coefficient. |
+| [R1210](RESULTS.md#r1210) | Scoped mathematical or physical-source diagnostic, primary and prior work credited; no established priority or complete physical coefficient. |
+| [R1211](RESULTS.md#r1211) | Scoped mathematical or physical-source diagnostic, primary and prior work credited; no established priority or complete physical coefficient. |
+| [R1212](RESULTS.md#r1212) | Scoped mathematical or physical-source diagnostic, primary and prior work credited; no established priority or complete physical coefficient. |
+| [R1213](RESULTS.md#r1213) | Scoped mathematical or physical-source diagnostic, primary and prior work credited; no established priority or complete physical coefficient. |
+| [R1214](RESULTS.md#r1214) | Scoped mathematical or physical-source diagnostic, primary and prior work credited; no established priority or complete physical coefficient. |
 | [R1215](RESULTS.md#r1215) | A stronger D381 test within the same restricted contour class. No independent priority claim. |
 | [R1216](RESULTS.md#r1216) | An alternative calibration for previously proposed arithmetic. The threshold assumptions and relation to prior supersymmetry arguments need further review. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |

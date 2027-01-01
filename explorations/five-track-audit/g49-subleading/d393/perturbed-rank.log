@@ -1,0 +1,10 @@
+primitive dim 42
+mixed R map (3136, 903)
+symmetric primitive pair dim 903 mixed R-null dim 594
+scalar sampled 64 rank 22 / 594
+scalar sampled 576 rank 104 / 594
+SCALAR n 8 rank 105 / 594 sampled 704
+one-tensor rank 343 / 594 attempts 20000
+two-fermion rank 435 / 594 attempts 20000
+two-tensor rank 594 / 594 attempts 2567
+FINAL n 8 rank 594 / 594
