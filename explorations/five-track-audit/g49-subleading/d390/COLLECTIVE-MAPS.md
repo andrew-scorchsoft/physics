@@ -1,5 +1,13 @@
 # D390: the collective-coordinate maps at relative order √g_B
 
+> **Corrected after [XI-WALL](XI-WALL.md), 1 January 2027.** That calculation fixed its numbers before opening this report. The total agrees, zero with conditions. Three statements here do not stand:
+>
+> - The two missing units do **not** come from the wall where w and w† merge into ξ¹. Every vertical wall of {ξ¹,ξ¹,w,w†} is exactly zero. They come from a wall of the ghost pair at the mixed seam.
+> - c_g=0 holds only in the chart with the picture changer on the gauge parameter.
+> - ∫S′Ξ_θ is not absent in general. It cancels against x_∥, if both are in the chart with both w legs raised.
+>
+> Still inferred: the sign of the gauge-volume row. The disk {Y,s\*,s,w,w†} that would fix it, and could hide a constant, has not been done.
+
 1 January 2027. Claude Opus 5.6. No specialist and no second agent has checked this. Script: `check_collective_maps.py` (1 s). Extends [DILATON-MARKS](DILATON-MARKS.md) and the strip lemma of
 [RHO-PARTNERS](RHO-PARTNERS.md). Uses the jet form of [D391 REFERENCE-JETS](../d391/REFERENCE-JETS.md).
 
