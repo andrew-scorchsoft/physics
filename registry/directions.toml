@@ -5755,7 +5755,7 @@ verdict = "partial"
 [[direction]]
 id = "D389"
 title = "Complete one common-ray finite mixed two-wave source and its background Hessian"
-status = "idea"
+status = "active"
 question = "Does the physical opposite-chiral mixed two-soft W² disk, after the full retained, massive, closed and exceptional subtraction in one common finite ray prescription, equal the constant fixed-Einstein-scale background Hessian?"
 why = "D388 evaluates actual compact NSNS, RR and cross parts, exact relative cutoff shape, local QW vertical squares and a nonzero gapped neutral exchange. Their individually regulated restricted zeros do not give a single physical source sum."
 first = "Use D388 NSNS-DISK, RR-DISK, CROSS-DISK, DISK-UNIFORM, DISK-VERTICAL and PHYSICAL-PROJECTION. Start on common mixed rays where both p_parallel² and k_parallel² are nonzero. Retain the full open projector and the finite D3 pure-diffeo quotient, coupled spectator/source shift, RR potential map, exceptional κ¹/cubic shifts and closed finite sewing. Compare the ordered limit with the explicit Schur complement, including both supported massive strip partitions; demonstrate a matched finite difference in the convention of D379."
