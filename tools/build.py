@@ -225,7 +225,7 @@ def readme():
 if __name__ == "__main__":
     pages = {"PAPERS.md": page_papers(), "CLAIMS.md": page_claims(), "DIRECTIONS.md": page_directions(), "MAP.md": page_map(), "DATA.md": page_data(), "README.md": readme(), **ideas.pages(), **problems.pages()}
     stale = []
-    import finds, readiness; pages |= finds.pages() | readiness.pages() | result_pages()
+    import contacts, finds, readiness; pages |= contacts.pages() | finds.pages() | readiness.pages() | result_pages()
     for name, text in pages.items():
         text = text.rstrip() + "\n"; f = ROOT / name
         if not f.exists() or f.read_text() != text:

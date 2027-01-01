@@ -1003,7 +1003,7 @@ search = "full"
 searched = "27 December 2026. See typical-values/PRIOR.md for searches of causal-set inverse operators, signed path sums, random waves and polynomial concentration, including the access limits."
 paper = "G13"
 paper_note = "Version 4, Theorem 10, Corollary 11 and Appendix F.6–F.9."
-tell = "Relevant to Kaneko’s problem 4. M04 is awaiting a reply."
+tell = "Relevant to Kaneko’s problem 4. See M04 in OUTBOX.md."
 
 [[find]]
 id = "N67"
@@ -1579,7 +1579,7 @@ search = "full"
 searched = "27 December 2026. See explorations/smearing-limit/PRIOR.md for arXiv, GitHub, indexed Zenodo and related random equations. Bai’s related reproducibility materials are embargoed."
 paper = "G21"
 paper_note = "G21 combines the recovery and escape estimates with the sharp transition in N87. The detailed proofs outside the logarithmic band are online supplements."
-tell = "Relevant to researchers simulating smeared wave evolution. The observable differs from Kaneko’s initial-layer experiment. M04 is awaiting a reply. No further outreach."
+tell = "Relevant to researchers simulating smeared wave evolution. The observable differs from Kaneko’s initial-layer experiment. See M04 in OUTBOX.md. No further outreach."
 
 [[find]]
 id = "N84"
@@ -1593,7 +1593,7 @@ search = "full"
 searched = "27 December 2026. See explorations/typical-smearing/PRIOR.md for the arXiv, web, GitHub and indexed Zenodo checks, including inaccessible material."
 paper = "G21"
 paper_note = "G21 combines the recovery and escape estimates with the sharp transition in N87. The detailed proofs outside the logarithmic band are online supplements."
-tell = "Relevant to work on fluctuations and scalar evolution on a single causal set. M04 is waiting. Seek outside review before considering further contact."
+tell = "Relevant to work on fluctuations and scalar evolution on a single causal set. See M04 in OUTBOX.md. Seek outside review before considering further contact."
 
 [[find]]
 id = "N87"
@@ -1607,7 +1607,7 @@ search = "full"
 searched = "27 December 2026. See explorations/detector-threshold/PRIOR.md for the comparison, final search and access limits."
 paper = "G21"
 paper_note = "One paper with N81 and N84. The exposition relies on pinned technical supplements for the spectral and operator estimates and escape beyond the band."
-tell = "Potentially useful for researchers testing causal-set propagation. M04 awaits a response. Hold further outreach pending outside review and comparison with related material."
+tell = "Potentially useful for researchers testing causal-set propagation. See M04 in OUTBOX.md. Hold further outreach pending outside review and comparison with related material."
 
 [[find]]
 id = "N88"
@@ -4885,7 +4885,7 @@ searched = "30 December 2026: all six papers citing 2311.00022, arXiv, Zenodo an
 paper = "G48"
 paper_note = "In Gravity 48, section 5. It could stand alone as a short comment."
 notes = "papers/gravity/gravity-48/regge-audit/README.md"
-tell = "The authors of 2311.00022 can check the worked example in Appendix E.2 directly. Independent AI calculations agree on the sign mismatch. No specialist review is recorded."
+tell = "The authors of 2311.00022, see [M05](OUTBOX.md#m05). They can check the worked example in Appendix E.2 directly. Independent AI calculations agree on the sign mismatch. No specialist review is recorded."
 
 [[find]]
 id = "N311"

@@ -1,0 +1,151 @@
+# Published work whose authors it might be worth Andrew writing to, and how sure we are so far. Builds CONTACTS.md.
+# Log it early, even when we're unsure, and update the entry as the work moves. After editing, run: python tools/build.py
+# Logging something is not permission to contact anyone. Andrew decides and Andrew sends. The tests are in OUTBOX.md.
+#
+# THIS PAGE IS PUBLIC, SO IT'S ABOUT THE WORK, NOT THE PERSON.
+# - Credit authors by surname, as printed on the work, and link to the work. That's ordinary citation.
+# - Never add an email or postal address, phone number, photo, social media account, employer, job, age, nationality, health,
+#   beliefs, or a guess about someone's character or whether they'd reply. Don't link to a page just to show how to reach them.
+# - Don't log private replies, or anything we learned from a private message.
+# - Write about as a question or a difference, never as someone's mistake.
+# - If someone asks to be taken off, do it that day, and remove the name from the history lines too. Tell Andrew, because older
+#   versions stay in git and in copies, so taking it out of those needs their decision.
+#
+# work:    the paper, thesis or dataset. url: where it's published
+# authors: surnames as printed on it
+# sure:    unrated | low | medium | high. How sure we are of OUR claim. "high" needs a fresh agent that tried to break it and failed.
+#          Use unrated if nobody has judged it properly. Don't guess.
+# stage:   watching (not ready) | check (ready for the last checks) | suggest (passes a test in OUTBOX.md, so tell Andrew) | sent | dropped
+# why:     why it might matter to the work or its readers
+# before:  what has to happen before Andrew writes. An agent picking this up starts here
+# against: what could make us wrong, or make the message a waste of their time
+# from:    the finds, results, claims, anomalies or directions behind it
+# history: one line each time sure or stage changes, oldest first, starting with the date as YYYY-MM-DD. Keep the lines, unless someone asks to be removed
+# message: the M number in OUTBOX.md, once sent
+
+[[contact]]
+id = "W01"
+work = "D-instantons and String Field Theory (Harvard thesis, 2023)"
+authors = "Agmon"
+url = "https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763"
+about = "Chapter 2 compares two ways of finding one number, and they come out as 17/128 plus an unwanted term against 1/8. Does a picture-changing seam, left out of the sum, explain the difference?"
+why = "The thesis says it's unclear whether the difference is a mistake or a missing idea. This would answer a question left open in print."
+sure = "medium"
+stage = "watching"
+before = "1. A fresh agent that tries to break both versions together, with every entry worked out in one picture choice. 2. Check that W08 doesn't already contain the answer. We've done a full search and found no correction."
+against = "The first agent knew the answer had to be 1/8, and its last two fixes both moved towards it. Every check so far uses the thesis's own set-up. A test with a second vertex failed. The explanation fits the thesis's own equations, and a blind repeat of its key entry agrees. No specialist has looked at it."
+from = ["D392"]
+notes = "explorations/five-track-audit/g49-subleading/d391/PURE-SINGLE-MARK.md"
+history = [
+  "2027-01-01: logged at low. One agent closed the gap, knowing the target.",
+  "2027-01-01: low to medium. A second agent, not shown our numbers, got the same answer on three of the five pieces, signs included.",
+  "2027-01-01: stays at medium. A third agent, not shown our numbers, got the same answer on the other two pieces. All five now have a blind repeat, but one shared step is unproved and nobody has tried to break the whole sum.",
+  "2027-01-01: stays at medium. A fresh agent told to break the sum could not, and it proved the shared step at first order. A separate calculation then found the same seam with the opposite sign, so that comes first.",
+  "2027-01-01: full search done. No correction or completion found. A 2026 paper, W08, cites the thesis and names the ten-dimensional case as the next step.",
+  "2027-01-01: medium to low. A prediction we had committed in advance failed: we expected minus 4 pi and got 0. The disputed sign now looks settled in our favour.",
+  "2027-01-01: low to medium. Our prediction was wrong, not the sum. With the thesis's own equation (2.39) included, both vertices give 1/8. One entry still needs a blind repeat.",
+  "2027-01-01: still medium. The blind repeat agrees exactly. The position map has not been repeated blind, and nobody has tried to break both versions together.",
+  "2027-01-01: still medium. A second blind repeat matched every other entry for the thesis's own vertex. With the second vertex one entry, the Ramond wall, differs from ours by 4 pi. Unresolved.",
+  "2027-01-01: still medium. A direct blind calculation of the disputed Ramond wall agrees with ours, so every entry now has a blind match with both vertices. It also warns that all entries must use the same picture choice, which nobody has checked.",
+]
+
+[[contact]]
+id = "W02"
+work = "Black hole entropy from the Bethe–Cardy map (arXiv:2612.35637)"
+authors = "Eghrari, Fazzi and Krawczyk"
+url = "https://arxiv.org/abs/2612.35637"
+about = "Their paper lists three steps as unproved. Would they like written proofs, one of which needs an extra condition?"
+why = "It answers a question they asked in print."
+sure = "unrated"
+stage = "check"
+before = "Read N57 and the checks behind R107 to R109, and rate how sure we are. Then have a fresh agent check the proofs against the latest version of their paper."
+against = "No specialist has checked the proofs, and some papers that cite theirs were searched by title only."
+from = ["N57"]
+history = ["2027-01-01: moved here from the note on N57, which said it could be worth a short email if Andrew agrees. Not rechecked."]
+
+[[contact]]
+id = "W03"
+work = "Eternal inflation near inflection points: a challenge to primordial black hole models (arXiv:2507.15522)"
+authors = "Tomberg and Dimopoulos"
+url = "https://arxiv.org/abs/2507.15522"
+about = "They ask whether making black holes during inflation forces inflation to go on forever. We think it depends on whether the energy curve really dips."
+why = "It answers a question they asked in print."
+sure = "unrated"
+stage = "watching"
+before = "Work out the quantum noise along each path, which N61 says is still missing. Then rate how sure we are."
+against = "The maths literature on the dip limit wasn't searched widely."
+from = ["N61"]
+history = ["2027-01-01: moved here from the note on N61, which said nobody has written to them. Not rechecked."]
+
+[[contact]]
+id = "W04"
+work = "Scalar-Gauss-Bonnet gravity: Infrared causality and detectability of GW observations (arXiv:2410.10973)"
+authors = "Nie, Tan, Zhang and Zhou"
+url = "https://arxiv.org/abs/2410.10973"
+about = "Does their limit use a formula outside the range where it works? Solving the same equations fully gives us a much looser limit."
+why = "A short comment is drafted, and they should hear from us before anything is published."
+sure = "unrated"
+stage = "watching"
+before = "One more independent check, as N12 asks. Then rate how sure we are."
+against = "We may have misread which settings their limit is meant for."
+from = ["N12"]
+history = ["2027-01-01: moved here from the note on N12, which said to wait for one more independent check. Not rechecked."]
+
+[[contact]]
+id = "W05"
+work = "The published stability rules in N10, one paper at a time"
+authors = "To be credited paper by paper"
+url = "NEW.md#n10"
+about = "Some published rules for when a Higgs model is stable seem to give different answers from a direct test. Have we read them correctly?"
+why = "People scanning these models may be using the rules as printed."
+sure = "unrated"
+stage = "watching"
+before = "Finish the last checks in N10, including the two journal versions we couldn't open. Then split this into one entry per paper."
+against = "The journal versions may already be right."
+from = ["N10"]
+history = ["2027-01-01: moved here from the note on N10, which said to consider them one at a time after the last checks. Not rechecked."]
+
+[[contact]]
+id = "W06"
+work = "On the String Landscape Without Hypermultiplets (arXiv:2309.15152)"
+authors = "Baykara, Hamada, Tarazi and Vafa"
+url = "https://arxiv.org/abs/2309.15152"
+about = "They ask whether a symmetry explains why a count always came out even. We built a case that seems to give seven."
+why = "It answers a question they asked in print."
+sure = "unrated"
+stage = "watching"
+before = "Wait until the model is more than a computer result, as N09 asks."
+against = "It rests on a computer calculation."
+from = ["N09"]
+history = ["2027-01-01: moved here from the note on N09. Not rechecked."]
+
+[[contact]]
+id = "W07"
+work = "Open Quantum System Approach to the Gravitational Decoherence of Spin-1/2 Particles (arXiv:2309.07236)"
+authors = "Sharifian, Zarei, Abdi, Bartolo and Matarrese"
+url = "https://arxiv.org/abs/2309.07236"
+about = "We get a different value for one integral. Does the journal's version of the formula already have it?"
+why = "It changes the size of an effect they estimate, by a factor of thousands."
+sure = "unrated"
+stage = "watching"
+before = "Read the journal's own version of the formula."
+against = "The journal version may already differ from the one we read. The effect can't be measured either way, so it may not be worth their time."
+from = ["N58", "C21"]
+history = ["2027-01-01: moved here from the note on N58, which said not yet. Not rechecked."]
+
+[[contact]]
+id = "W08"
+work = "Instanton-Induced Closed-String Amplitudes in Minimal Superstring Theory at Subleading Order (arXiv:2606.06596)"
+authors = "Barman, Kaushik, Mahajan, Murdia and Sen"
+url = "https://arxiv.org/abs/2606.06596"
+about = "In ten dimensions, does the annulus need an extra picture-changing wall in the Ramond open-string channel, and does that close the gap left open in the thesis in W01?"
+why = "The abstract calls this work a first step toward the ten-dimensional type IIB case, where the collective coordinates still have to be understood. That's the case we've been working on."
+sure = "low"
+stage = "watching"
+before = "The same checks as W01, then a fresh agent reads this paper in full and says whether it already contains our answer. Decide then whether to write about W01, this or neither."
+against = "Our answer rests on the thesis's set-up, and one sign is still disputed between our own calculations. The authors may well be doing this already. No specialist has looked at it."
+from = ["D392"]
+notes = "explorations/five-track-audit/g49-subleading/d392/LITERATURE-2.md"
+history = [
+  "2027-01-01: logged at low, after a full search found that it cites the thesis and names our problem as the next step.",
+]

@@ -33,7 +33,7 @@ for row in tomllib.loads((ROOT / "registry/results.toml").read_text())["result"]
 
 table = (ROOT / "explorations/README.md").read_text(encoding="utf-8")
 bad += [f"explorations/{d.name}: add a row to explorations/README.md saying what it asks and what it found" for d in sorted((ROOT / "explorations").iterdir()) if d.is_dir() and any(d.rglob("*.md")) and f"]({d.name}" not in table]
-import finds, readiness; bad += finds.problems() + readiness.problems()
+import contacts, finds, readiness; bad += contacts.problems() + finds.problems() + readiness.problems()
 for f in files:
     rel = f.relative_to(ROOT)
     if f.stat().st_size > LIMIT: bad.append(f"{rel}: over {LIMIT:,} bytes")

@@ -64,7 +64,7 @@ def witness(n,seed):
     forms=np.zeros((dim,2*n),dtype=np.int64); forms[:,N]=K.T
     legsub=list(combinations(range(n),n//2)); B=np.zeros((len(legsub),len(masks)),dtype=np.int64)
     for j,ms in enumerate(masks):
-        A=np.row_stack((L,forms[list(ms),:]))
+        A=np.vstack((L,forms[list(ms),:]))
         for i,legs in enumerate(legsub):
             cols=[x for l in legs for x in (2*l,2*l+1)]
             B[i,j]=det(A[:,cols])

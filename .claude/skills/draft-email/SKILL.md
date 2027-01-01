@@ -9,7 +9,7 @@ Andrew decides, and Andrew sends. You only write drafts. Never use a send, reply
 
 ## 1. Should it exist?
 
-Read `OUTBOX.md` first: who we've written to, and "Before we email anyone". The email must pass one of the two tests there. If it doesn't, say so and stop. If we're still waiting for a reply from that person, don't write again.
+Run `python tools/contacts.py` to see whether this work is already logged, how sure we are and what still needs doing. If it isn't, add it to `registry/contacts.toml`. Then read `OUTBOX.md`: who we've written to, and "Before we email anyone". The email must pass one of the two tests there. If it doesn't, say so and stop. If we're still waiting for a reply from that person, don't write again.
 
 ## 2. Check it before drafting
 
@@ -66,4 +66,4 @@ Never put email addresses, or the text of anyone's reply, in this repo. It's pub
 
 ## 6. After Andrew sends it
 
-Add it to `OUTBOX.md`, following "When you add a message" there. If a delivery fails, note that too, without the address.
+Add it to `OUTBOX.md`, following "When you add a message" there. In `registry/contacts.toml`, set `stage` to `"sent"`, add the `message` number and add a `history` line. If a delivery fails, note that too, without the address.

@@ -26,7 +26,7 @@ def marked_active(ref):
 
 def used(ref):
     """Highest number used on this branch for results, predictions, anomalies, claims and directions."""
-    out = git("grep", "-hE", r'^id = "[A-Z][0-9]+"', ref, "--", *(f"registry/{n}.toml" for n in ("results", "predictions", "anomalies", "claims", "directions", "finds")), need=False)
+    out = git("grep", "-hE", r'^id = "[A-Z][0-9]+"', ref, "--", *(f"registry/{n}.toml" for n in ("results", "predictions", "anomalies", "claims", "directions", "finds", "contacts")), need=False)
     top = {}
     for k, n in re.findall(r'"([A-Z])(\d+)"', out): top[k] = max(top.get(k, 0), int(n))
     return top
