@@ -61,7 +61,7 @@ Agmon, *D-instantons and String Field Theory* (Harvard, 2023), writes the next-t
 - The soft recursion is C₁(N+1) − C₁(N) = (4−N)/32 (1.96). Matching it to (1.11), which I re-did by hand, needs **a₀ = −1/32 and a₁ = 1/8**.
 - a₀, from the disk with two insertions, comes out right: (2.40).
 - a₁, from the annulus one-point function plus collective-coordinate Jacobians, comes out as **17/128 − 3λ̃/(64π)** (2.68). λ̃ is an unphysical vertex parameter and should cancel. I re-added the pieces (2.45), (2.51), (2.58) and (2.65): they do give 16π − 6λ̃ (2.66).
-- He says it is "at the present time unclear" whether this is "a mistake in our calculations or a sign of some missing logical piece" (§2.2.3). He names the indirect use of open-string background independence as one possible cause.
+- The thesis says it is "at the present time unclear" whether this is "a mistake in our calculations or a sign of some missing logical piece" (§2.2.3). He names the indirect use of open-string background independence as one possible cause.
 
 Label: **OPEN**. It is not evidence that c_half ≠ 0: a λ̃-dependent answer is incomplete, not a physical violation. But A_d in D389 is the same kind of object, with D3 boundaries added, so its constant cannot be taken from the pure D(-1) literature. We found no later resolution among the 35 citers of 2205.00609, which were screened by title.
 
