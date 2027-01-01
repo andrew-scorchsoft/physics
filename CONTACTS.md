@@ -56,12 +56,13 @@ Agmon · [Read it](https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763)
 
 - **The question:** Chapter 2 compares two ways of finding one number, and they come out as 17/128 plus an unwanted term against 1/8. Does a picture-changing seam, left out of the sum, explain the difference?
 - **Why it might matter:** The thesis says it's unclear whether the difference is a mistake or a missing idea. This would answer a question left open in print.
-- **Before writing:** 1. A blind repeat of the two remaining pieces, the constants for the position and fermion modes. 2. A fresh agent that tries to break the whole sum. 3. A full search for a correction or a later paper that settles it. So far we've only searched by title.
-- **What could make us wrong:** The first agent knew the answer had to be 1/8, and its last two fixes both moved towards it. Every check so far uses the thesis's own set-up. No specialist has looked at it.
+- **Before writing:** 1. Derive directly the one term both calculations leave out of the fermion trace. If it belongs there, the answer changes. 2. A fresh agent that tries to break the whole sum. 3. A full search for a correction or a later paper that settles it. So far we've only searched by title.
+- **What could make us wrong:** The first agent knew the answer had to be 1/8, and its last two fixes both moved towards it. Every check so far uses the thesis's own set-up. Both calculations also share one unproved step, leaving the same term out of the fermion trace. No specialist has looked at it.
 - **Comes from:** [D392](DIRECTIONS.md#d392) and [the notes](explorations/five-track-audit/g49-subleading/d391/PURE-SINGLE-MARK.md)
 - **How it's changed:**
   - 2027-01-01: logged at low. One agent closed the gap, knowing the target.
   - 2027-01-01: low to medium. A second agent, not shown our numbers, got the same answer on three of the five pieces, signs included.
+  - 2027-01-01: stays at medium. A third agent, not shown our numbers, got the same answer on the other two pieces. All five now have a blind repeat, but one shared step is unproved and nobody has tried to break the whole sum.
 
 <a id="w03"></a>
 ### W03 · Eternal inflation near inflection points: a challenge to primordial black hole models (arXiv:2507.15522)
