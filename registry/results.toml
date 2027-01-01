@@ -10447,3 +10447,75 @@ checked = "again"
 claim = "On the parallel D3 warped probe the specified pure extrinsic-curvature quartic KΩ equals 96 times the squared projected electric five-form scalar U². A bosonic coefficient shift can be hidden by the compensating five-form term in this test without affecting the flat four-open amplitude."
 why = "Primary covariant D3 action and exact Lorentz-matrix and explicit projected index-contraction checks."
 weak = "An algebraic degeneracy on a BPS geometry, not an allowed full supersymmetric string countervertex; neutral and mixed completion not fixed."
+
+[[result]]
+id = "R1232"
+exploration = "explorations/five-track-audit/g49-subleading/d396/OPEN-GROUND.md"
+status = "conditional"
+checked = "again"
+claim = "In the indicated analytic NS mixed-ground kernel class the pair 1/h coefficient is 2P(b_i+b_j−2m−c_ij). Its top-top minus bottom difference gives the D395 invariant when combined with one saturated dressed slope and the Ward/Bose angular reduction. A biased on-shell W+ transverse pair Schur Hessian measures the same finite combination in the stated physical normalisation."
+why = "Independent exact two-triplet trace, source-map congruence, fluxed bias Schur algebra and odd-block momentum census."
+weak = "No actual fluxed dressed Ward or complete physical contact computed; moving pole used only as an external W state, not integrated through."
+
+[[result]]
+id = "R1233"
+exploration = "explorations/five-track-audit/g49-subleading/d396/LONG-OPEN-BOUND.md"
+status = "conditional"
+checked = "again"
+claim = "For the specified matched analytic even two-source ground heat trace with gapped complement, the simple pole is ΔA′(0)−ΔB(0), with B the projected direct minus heavy-propagator contact. The joint weight may be nonzero pointwise and have zero Laplace moment; independent tube long-long cut produces a false simple pole cancelled by mixed windows."
+why = "Exact Duhamel, finite Schur, regulated split and graded log determinant tests with independent checks."
+weak = "Actual mixed hard/source and exceptional chain, Ramond phase, uniform heavy-level sums and physical chart remain necessary; does not establish actual dressed pole."
+
+[[result]]
+id = "R1234"
+exploration = "explorations/five-track-audit/g49-subleading/d396/ODD-TRANSPORT.md"
+status = "conditional"
+checked = "again"
+claim = "For the specified SWY mixed R projection the regular single compact R strip with 0,4,8 exact θ and λ=0 has no critical 1/h from its χ numerator and SU4-centre-odd disk. The raised θ normal-matter PCO produces a more singular local χ z^(-3/2) branch whose vertical transport includes the exceptional BRST companion in the stated spin projection."
+why = "Actual spin field charge/OPE, canonical SWY numerator and local vertical pairing, independent checks."
+weak = "Not full global BRST or complete joined/partial-θ, mixed NS/R and multi-strip source closure."
+
+[[result]]
+id = "R1235"
+exploration = "explorations/five-track-audit/g49-subleading/d396/BV-MATCH.md"
+status = "proved"
+checked = "again"
+claim = "For a finite gauge-fixed Gaussian congruence the one-loop logarithmic matching defect is the vacuum vertex and measure log-ratio minus the graded connection trace. In the SWY-aligned mixed odd Schur block the λ⁸ coefficient changes by (8c+4l)h while its λ=0 vacuum can stay fixed. Thus identical vacuum and mass poles do not enforce lifted-source calibration."
+why = "Exact gauge Gaussian/BV finite negative control, 16×16 Pfaffian, exact source and inverse-measure algebra; independent review."
+weak = "Actual quantum open-closed measure, annulus and full physical source Ward not computed; countermodels are formal."
+
+[[result]]
+id = "R1236"
+exploration = "explorations/five-track-audit/g49-subleading/d396/MAP-AUDIT.md"
+status = "conditional"
+checked = "again"
+claim = "The raw regular disk normal-coordinate map with photons has relative degree at least 3/4 even with unscaled θ. Exact analytic NS pole positions constrain the three-term sum A+B+D, not A+B alone. A finite unmarked determinant-preserving mode rescaling changes the saturated density if lifted Yukawa and measure are not transported."
+why = "Independent genus and SU4 count, exact spectral/fibre relation and Gaussian countermodel."
+weak = "Regular raw class only; nonuniform effective map and physical odd measure unresolved."
+
+[[result]]
+id = "R1237"
+exploration = "explorations/five-track-audit/g49-subleading/d396/OSCILLATOR-CROSSCHECK.md"
+status = "proved"
+checked = "again"
+claim = "The normalized positive displaced-oscillator product from the specified D390 level cutoff converges to the negative-power beta kernel, not the positive-power analytic one. Their inverse kernels share the quadratic mass-shell terms but have opposite cubic brackets."
+why = "Independent coherent Poisson and beta expansion checks, exact free DD oscillator parameter and positive spectral test."
+weak = "Distinct matter/contact sections may have different full string ghost/PCO factors; no physical sign or half-order decision."
+
+[[result]]
+id = "R1238"
+exploration = "explorations/five-track-audit/g49-subleading/d396/FLUX-PROJECTION.md"
+status = "proved"
+checked = "again"
+claim = "For the stated geometric leading translated light determinant the normalized flux ratio series is G(q)=(1+2q+q²/5)/(1−q)^5. A finite complex scaled-flux contour obtains its coefficient and that of any uniformly analytic normalized subtracted defect with the explicit Cauchy alias error bound."
+why = "Exact radial Laplacian and independent monomial coefficients, high-precision numerical contour and alias check."
+weak = "Does not establish a uniform bound for physical dressed defect or identify source tags with common flux."
+
+[[result]]
+id = "R1239"
+exploration = "explorations/five-track-audit/g49-subleading/d396/LITERATURE.md"
+status = "conditional"
+checked = "again"
+claim = "The regular factorized DD opposite-boundary geometric source has cross covariance 2T δij−4T²χ_iχ_j. Its J² integrated row gives perpendicular +4h^(-3), parallel −20h^(-3), trace zero, and compact nonzero-image limits +8ζ(6)/ρ⁶ in each noncompact direction, −40ζ(6)/ρ⁶ compact."
+why = "Primary BCFT/Wilson-line comparison, exact strip Green and independent image/Fourier derivative and harmonic checks."
+weak = "Geometric zero-momentum displacement marking is not yet equivalent to the quantum SFT physical finite-wave/PCO source."
