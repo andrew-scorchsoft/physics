@@ -5781,3 +5781,19 @@ spark = "D389 narrows the half-order to actual source gluing and the averaged re
 closest = "D389 reports; SWY 2602.21281v1, MZ 2506.00120v2, MSV 1907.10632v2, Agmon 2205.00609v1, Mamade 2612.39804v1, Fırat 2612.39791v1. D379, D383, D385, D386, D388."
 searched = "1 January 2027: parallel source, soft Ward, cut, marked fibre and hostile review; no complete physical identity found."
 notes = "explorations/five-track-audit/g49-subleading/d389/README.md"
+
+[[direction]]
+id = "D391"
+title = "Independent background-variation and duality routes to the physical D3 instanton source defect"
+status = "done"
+question = "Can an independent Ward, effective-action or dual description resolve the D379 background-source defect or give an invariant obstruction, without assuming D390's physical marked-disk gluing?"
+why = "D390 is investigating explicit microscopic gluing. An orthogonal attack can reduce the remaining input or independently falsify a proposed protection theorem."
+first = "Read D389, D383, D379, D358 and the existing D382 duality consequences. Compare nonperturbative background-variation identities, fixed-charge measure and global Ward constraints; test independent physical alternatives with exact countermodels and primary literature. Do not duplicate D390's marked PCO disk computation."
+kill = "An actual physical identity or counterexample in the same normalisation, or an exact obstruction identifying independent missing data. A formal local identity alone does not close E."
+from = ["R1187","R1190","R1192"]
+spark = "D389 reduced the physical question to fixed-charge soft current and the real dilaton source difference; the direct microscopic route is active in D390."
+closest = "D379, D383, D389, D358 and D382; SWY 2602.21281v1, Mamade 2612.39804v1, Fırat 2612.39791v1."
+searched = "1 January 2027: related-work review and active D390 branch inspection; screened primary string, graph, automorphic and adjacent source-normalization literature; scope-limited, no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d391/README.md"
+outcome = "General compact graph charge-one cycle-block selection and explicit gap, matched theta face asymptotics and cutoff transition for the reconstructed degree-ten model; exact Page coordinate/direct-charge ledger and sharper escaped-flux criterion and restricted complete multi-tube asymptotic bound, static metric and ordinary soft curvature/scale controls, marked reference jets with actual D7 calibration, and global modular countermodels and conditional spectral uniqueness. D390 physical source still open; no physical E decision."
+verdict = "partial"
