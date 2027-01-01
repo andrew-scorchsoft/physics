@@ -349,6 +349,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D400 · Physical wrapped-M5 shape and symmetry transport of the isolated instanton measure](#d400) | Done | Can the actual matched p8 M5 graph and its UV boundary, or independent physical translation and Goldstino Ward transport, decide the D3 charge-one half-order? |
 | Not yet | [D401 · Physical closed dilatino pole assignment and residual M5 short-cycle matching](#d401) | Done | Does the disputed Agmon thesis spinor term belong to the true collective-coordinate map or external closed propagation, and can actual string-state factorisation constrain the residual M5 p8 layer? |
 | Not yet | [D402 · Mixed stretched-string transport under a cyclic auxiliary shift](#d402) | Done | Do the actual mixed disk and annulus contacts in the same cyclic picture section carry the isolated D(-1) auxiliary shift through to the D3 light density and flux-dependent rows? |
+| Not yet | [D403 · Physical higher mixed mass contact versus exact displaced spectrum](#d403) | Done | Does the joined h²wbarw contribution from the mixed and pure auxiliary tree vertices match the exact stretched-string mass in one physical separation and field chart? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
 | Not yet | [D42 · Bound the scalar force and inverse gauge coupling](#d42) | Done | Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas? |
 | Not yet | [D43 · Can a finite detector average away the growth of a causal-set wave?](#d43) | Done | At fixed density, what happens to a signed sum over a sampled source and receiver as the receiver moves out along the light cone at fixed delay? |
@@ -5369,6 +5370,22 @@ Do the actual mixed disk and annulus contacts in the same cyclic picture section
 - **What we saw:** Follow-up to D401 and D390 unequal-weight cyclic calculation.
 - **Closest published work:** D390 BI-LAMBDA, XI-WALL, UNEQUAL-WEIGHTS (live branch 8428b747); D396–D401 physical mixed controls. Searched: 1 January 2027: remote claim and related mixed stretched-string cyclic auxiliary transport scan.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d402/README.md](explorations/five-track-audit/g49-subleading/d402/README.md)
+
+<a id="d403"></a>
+### D403 · Physical higher mixed mass contact versus exact displaced spectrum
+
+**Not scored yet · Done**
+
+Does the joined h²wbarw contribution from the mixed and pure auxiliary tree vertices match the exact stretched-string mass in one physical separation and field chart?
+
+- **Why it matters:** An independently calibrated comparison would close or falsify a concrete remaining assumption in the SWY charge-one relative half-order problem, rather than infer zero from isolated section invariance.
+- **First step:** Compute actual mixed sextic/contact and pure auxiliary source jets, compare the displaced BRST spectrum and canonical maps including field normalisation, and test the projected higher mass invariant.
+- **What would kill it:** A surviving common-chart mismatch or required uncomputed corner kills a proof by coordinate artefact; exact mass alone does not determine an off-shell density or hard photon source.
+- **How it ended:** Exact finite-cut balanced six-leg Wick overlap and independent NS/R triple-blob identity; actual mixed two-auxiliary finite SWY sewn tail, explicit compact pure five-leg BRST obstruction with reflection cancellation, and local neutral triple overlap and correlated PCO tangent including a matched finite transition test. Independently calibrated direct displaced BCFT spectrum, raw geometric and field-wave maps, and uniform coherent matter heavy resolvent. A two-source implicit pole test isolates required extra dressing data. Full arbitrary-chart mixed finite contacts, physical source family, global BV chain and half-order remain open.
+- **Grows from:** [R1274](RESULTS.md#r1274), [R1277](RESULTS.md#r1277), [R1278](RESULTS.md#r1278), [R1279](RESULTS.md#r1279)
+- **What we saw:** D402's stationary mass combination and the independent exact stretched-string spectrum suggest a direct physical matching test.
+- **Closest published work:** D402 AUX-SLOPE, QUARTIC, TRANSPORT, GROUND-RESPONSE; D390 BI-TEST, XI-WALL, W2CHI2-WAVE and live UNEQUAL-WEIGHTS. Searched: 1 January 2027: related mass calibration and stretched-string transport, remote claims and current Claude branch.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d403/README.md](explorations/five-track-audit/g49-subleading/d403/README.md)
 
 <a id="d41"></a>
 ### D41 · Does the signed point response have a deterministic limiting log rate?

@@ -10880,3 +10880,66 @@ checked = "again"
 claim = "For the separated geometric eight-odd Gaussian response, independent NS, R, source and vacuum slopes yield the diagnostic 4B−2D−2P_F−η; discarding the flux split in the light subtraction creates −z²/[2h(1−z²)] at J=zh."
 why = "Exact radial Laplacian/eigenfactor calculation and split-residue integral, independently extended and verified."
 weak = "Not the actual tagged source invariant or physical half-order; common source, measure, odd maps and physical matching remain essential."
+
+[[result]]
+id = "R1280"
+exploration = "explorations/five-track-audit/g49-subleading/d403/SEXTIC.md"
+status = "conditional"
+checked = "again"
+claim = "For the specified balanced reference long-stub W²χ⁴ strip, all three regulated Wick-pair pieces sum exactly to −z_c(e) at finite pair cutoff. Independent NS/R triple-shape derivation reproduces D397's κ equality and explicit cyclic NS offset."
+why = "Exact integration-by-parts and finite-cut lower wall integrals, independent Ramond calculation, hostile asymmetric-shape and distinct matched outer-cut tests."
+weak = "The reference is not itself cyclic; common R cyclic correction uses prior long-stub checks. Full massive finite-stub seams and unequal auxiliary corners are not exhausted."
+
+[[result]]
+id = "R1281"
+exploration = "explorations/five-track-audit/g49-subleading/d403/PURE-AUX.md"
+status = "conditional"
+checked = "again"
+claim = "An actual off-shell pure ξ¹χ⁴ compact PCO deformation gives nonzero Qξ descent away from all sewn boundaries. Its isolated pole survives a generic cyclic local extension but the explicitly reflected finite pair cancels."
+why = "Direct ghost/current Wick form, normalized compact bump quadrature, cyclic pole argument, retained-channel sign and independent BRST/normalization review."
+weak = "Does not construct global reality-compatible reflection-asymmetric BV section or fix absolute B; the induced mixed companion may cancel it."
+
+[[result]]
+id = "R1282"
+exploration = "explorations/five-track-audit/g49-subleading/d403/XI2-MIXED.md"
+status = "conditional"
+checked = "again"
+claim = "In the specified oriented mixed ξ²wbarw sewn channel the actual SWY local-coordinate X₀ contour differs from concentric global averaging. With s₀=4α², 16v_tail=16s₀/(s₀²−1)+2ln(1−1/s₀) after subtracting the retained pole in plumbing length."
+why = "Independent ghost determinants, BRST radius forms, actual pole contour and rational tail integral, independent local residues in peer check."
+weak = "Only one mixed sewn heavy tail, not full cyclic neutral seam, complete v, w normalisation or physical joined mass."
+
+[[result]]
+id = "R1283"
+exploration = "explorations/five-track-audit/g49-subleading/d403/J1-CONTACT.md"
+status = "conditional"
+checked = "again"
+claim = "The actual lower neutral auxiliary quartet and mixed ξχχ triple Qξ overlap have correlated radius and PCO tangent terms. Retaining the tangent cancels the log; a specified shrinking-shell transition leaves a matched, nonzero finite endpoint."
+why = "Direct free-field Wick signs, lower ghost projection, exact correlated two-form and reversed Möbius chart, independently reviewed."
+weak = "A local matched transition is not a complete five-point physical section or absolute J₁; finite global transition and other corners remain open."
+
+[[result]]
+id = "R1284"
+exploration = "explorations/five-track-audit/g49-subleading/d403/SPECTRUM.md"
+status = "conditional"
+checked = "again"
+claim = "For the normalized direct displaced BCFT primary pair the stretched spectrum and BPZ overlap give exact geometric h. In a common raw chart the joined quadratic slope is γ+z; matching the NS/R wave factors including flux-odd coefficient Q leaves only 2γ in the conditional untransported geometric diagnostic."
+why = "Independent T-dual Wilson current and twisted NS/R conformal weights, exact chiral matrix and field/Berezinian algebra with radial pullback."
+weak = "No construction of the full physical coincident-chart BV map, complete field/source transport or eight-odd physical amplitude."
+
+[[result]]
+id = "R1285"
+exploration = "explorations/five-track-audit/g49-subleading/d403/SPECTRAL-REMAINDER.md"
+status = "proved"
+checked = "again"
+claim = "In a regular residue-normalized projected scalar resolvent, uniform O(h) heavy overlap precludes a static h² correction. The free DD coherent heavy overlap satisfies a joint analytic integrable bound, whereas pole and residue alone admit an EOM-squared static ambiguity."
+why = "Exact operator/resolvent algebra, convergent product and beta-integral bounds with numeric checks and independently reviewed countercontrols."
+weak = "Does not establish corresponding signed ghost/BV bound, compact worldsheet matching or hard source response."
+
+[[result]]
+id = "R1286"
+exploration = "explorations/five-track-audit/g49-subleading/d403/SOURCE-POLE.md"
+status = "proved"
+checked = "again"
+claim = "For an analytic isolated inverse kernel with nonzero root derivative, the implicit mixed source-pole derivative is −U/Z+(PW+QV)/Z²−CVW/Z³, invariant under regular scalar frame changes. First marks alone cannot determine it."
+why = "Exact implicit equation, arbitrary analytic frame polynomial check and independent review of inverse Laurent coefficients."
+weak = "A physical generic finite-momentum θ-dressed source family with this isolated root has not been established; not a physical mixed source computation."

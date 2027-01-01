@@ -5976,3 +5976,20 @@ notes = "explorations/five-track-audit/g49-subleading/d402/README.md"
 
 outcome = "Actual mixed leading quartic cyclic deformation cancels against its separate retained auxiliary exchange after ordinary sewing; finite-flux mixed auxiliary tadpole has a compensating collision wall and two split light residues. Actual five-leg local Yukawa collar and finite-ratio nested overlaps match lower correlators. The displaced cubic fixes a chart-dependent slope, not the full joined h²R mass contact. Exact auxiliary transport and conditional geometric response tests identify omitted-source artefacts. The full mixed physical source and half-order remain open."
 verdict = "partial"
+
+[[direction]]
+id = "D403"
+title = "Physical higher mixed mass contact versus exact displaced spectrum"
+status = "done"
+question = "Does the joined h²wbarw contribution from the mixed and pure auxiliary tree vertices match the exact stretched-string mass in one physical separation and field chart?"
+why = "An independently calibrated comparison would close or falsify a concrete remaining assumption in the SWY charge-one relative half-order problem, rather than infer zero from isolated section invariance."
+first = "Compute actual mixed sextic/contact and pure auxiliary source jets, compare the displaced BRST spectrum and canonical maps including field normalisation, and test the projected higher mass invariant."
+kill = "A surviving common-chart mismatch or required uncomputed corner kills a proof by coordinate artefact; exact mass alone does not determine an off-shell density or hard photon source."
+from = ["R1274", "R1277", "R1278", "R1279"]
+spark = "D402's stationary mass combination and the independent exact stretched-string spectrum suggest a direct physical matching test."
+closest = "D402 AUX-SLOPE, QUARTIC, TRANSPORT, GROUND-RESPONSE; D390 BI-TEST, XI-WALL, W2CHI2-WAVE and live UNEQUAL-WEIGHTS."
+searched = "1 January 2027: related mass calibration and stretched-string transport, remote claims and current Claude branch."
+notes = "explorations/five-track-audit/g49-subleading/d403/README.md"
+
+outcome = "Exact finite-cut balanced six-leg Wick overlap and independent NS/R triple-blob identity; actual mixed two-auxiliary finite SWY sewn tail, explicit compact pure five-leg BRST obstruction with reflection cancellation, and local neutral triple overlap and correlated PCO tangent including a matched finite transition test. Independently calibrated direct displaced BCFT spectrum, raw geometric and field-wave maps, and uniform coherent matter heavy resolvent. A two-source implicit pole test isolates required extra dressing data. Full arbitrary-chart mixed finite contacts, physical source family, global BV chain and half-order remain open."
+verdict = "partial"
