@@ -5894,3 +5894,20 @@ from = ["R582", "R713"]
 spark = "Andrew Ward, 1 January 2027 (paraphrase), asked whether kinetic energy could cause self-collapse or gravitational drag near light speed and explain why acceleration feels like gravity. An inertial change of frame cannot create a black hole. Uniform acceleration can give an observer a horizon even in flat spacetime. These checks motivate looking for a common cause instead."
 closest = "D244 studies signal speed and D280 tests static energy response. Milgrom (https://arxiv.org/abs/gr-qc/0601034) models inertia and passive gravity in an acoustic spacetime. The proposed test also asks what field a bound body actively sources."
 searched = "1 January 2027. Repository searches for inertia, signal speed, light cones and binding energy, plus an arXiv screen for emergent inertia and gravity. Preliminary only."
+
+[[direction]]
+id = "D399"
+title = "Relative dressed-source descent and macroscopic protection of the D3 coefficient"
+status = "done"
+question = "Can the exact local dressed photon identity extend to the physical sewn collision chain, or be explained by an independent macroscopic symmetry or duality constraint?"
+why = "A physical relative √g correction decision would settle a concrete open question for SWY; an overarching identity could constrain more than one instanton sector."
+first = "Independently derive the local operator descent, global relative sewing obstruction and macroscopic protection routes; complement rather than duplicate Claude's D390 direct neck and pure D(-1) measure calculations."
+kill = "Exhibit an actual uncancelled term or exact protection identity with its physical domain; otherwise identify the minimal remaining obstruction and a checkable macro alternative."
+from = ["R1240", "R1241", "R1242"]
+spark = "Andrew Ward, 1 January 2027, asked whether microscopic cancellations point toward a larger-scale principle that could decide the whole problem directly."
+closest = "D397 TOP-DISK and TOP-REVIEW, D379, D383, D358–D361, D390 live REVIEW-THETA-DRESS."
+searched = "1 January 2027: active branches, D397 and live D390 referee, related-work searches."
+notes = "explorations/five-track-audit/g49-subleading/d399/README.md"
+
+outcome = "Exact canonical local photon current identity and BRST endpoint, relative bottom vertical/analytic collision diagnostics, isolated pure-sector translation measure Ward, fixed-determinant M5 theta shape identities and explicit shape-boundary counter-test, automorphic spectral tail/Mellin criteria, and calibrated geometry probe obstruction. Physical sewn source and p8 shape/radial matching remain open."
+verdict = "partial"

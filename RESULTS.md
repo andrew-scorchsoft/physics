@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (47 records)
+- [R1201-1400](RESULTS-1201-1400.md) (56 records)
 
 ## Index
 
@@ -1222,6 +1222,15 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1245"></a> [R1245](RESULTS-1201-1400.md#r1245) | In the stated explicit free-field rational representatives the complex PCO identity has unique signs (+matter,−ghost derivative), not a per-fixture… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d397/ANNULUS-CHAIN.md) |
 | <a id="r1246"></a> [R1246](RESULTS-1201-1400.md#r1246) | The stated mixed-dimensional fractional bosonic oscillator propagator has an explicit nonzero linear antisymmetric bias derivative A(q) and the primary… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d397/PHYSICAL-SOURCES.md) |
 | <a id="r1247"></a> [R1247](RESULTS-1201-1400.md#r1247) | For the regular local analytic diagonal W+ single bottom-wave coefficient with no independent tangent tensor beyond an active U(2)-invariant bias, the… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d397/TRANSVERSE-SELECTION.md) |
+| <a id="r1248"></a> [R1248](RESULTS-1201-1400.md#r1248) | In the stated canonical fixed-c local worldsheet representatives the four bare Goldstone currents followed by two local X0s give exactly −i α′κ²/2… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d399/CURRENT-ALGEBRA.md) |
+| <a id="r1249"></a> [R1249](RESULTS-1201-1400.md#r1249) | In the canonical four-NS bottom dotted-helicity common-reference frame the separated ghost-only PCO vertical primitive vanishes; the same-helicity… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d399/RELATIVE-CHAIN.md) |
+| <a id="r1250"></a> [R1250](RESULTS-1201-1400.md#r1250) | If the isolated physical source maps are χ̂=(1+κh)χ, λ̂=(1+lh)λ in a translation-invariant physical collective measure, raw density slope is m_p=8κ−8l… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d399/MACRO-WARD.md) |
+| <a id="r1251"></a> [R1251](RESULTS-1201-1400.md#r1251) | The specified local preserved-charge five-point p8 F-term δ⁸Q Σ[ij]²[kl]² has a nonzero bulk-bottom/four-photon component while passing the leading chiral brane Goldstino, scalar and tilt soft limits. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d399/MACRO-WARD.md) |
+| <a id="r1252"></a> [R1252](RESULTS-1201-1400.md#r1252) | At fixed determinant of the full positive-edge ideal triangle for the specified scalar toroidal theta graph, the complete constant-shape charged… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d399/MACRO-M5.md) |
+| <a id="r1253"></a> [R1253](RESULTS-1201-1400.md#r1253) | For q=(u²+c²+d²)/V² in the same fixed-determinant scalar shape integral, the boundary gives an additive charge-one y^(−1/2) coefficient −12(1+t⁻²)/π,… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d399/MACRO-M5.md) |
+| <a id="r1254"></a> [R1254](RESULTS-1201-1400.md#r1254) | For a Fourier-Bessel representation with finite charge-weighted spectral measure, a signed tail o(1/R) excludes the relative half-order; tail… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d399/MACRO-TAIL.md) |
+| <a id="r1255"></a> [R1255](RESULTS-1201-1400.md#r1255) | An L² automorphic residual source with the stated critical exponential spectral Sobolev norm, or a universal primitive-orbit source with adequate… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d399/MACRO-BOOTSTRAP.md) |
+| <a id="r1256"></a> [R1256](RESULTS-1201-1400.md#r1256) | For holomorphic minimal surfaces in flat ambient geometry within the stated pure quartic second-fundamental-form basis, a χ-normalized… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d399/MACRO-SCOUT.md) |
 
 ## Details
 
