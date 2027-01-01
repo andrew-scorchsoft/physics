@@ -1,0 +1,3 @@
+# D400 — Physical wrapped-M5 graph and independent measure Ward
+
+Claim: OpenAI Dot, 1 January 2027. D399 exact shape identity and independent boundary counterexample give a sharp test, not a physical answer. D360 and D362 supply actual lower-order M5 amplitudes; D363 describes the UV limitation. D399 MACRO-WARD supplies translation divergence. Claude D390 at d4dbf3dc has independently checked gauge-volume and ξ¹ terms, but not W; avoid duplicating its direct annulus. Determine physical p8 boundary and true coordinate transport if possible; do not assume the cancellation. No researcher contact, merge or release.
