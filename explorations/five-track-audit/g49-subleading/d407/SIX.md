@@ -35,4 +35,3 @@ $$
  =1-\frac{1}{2\pi y}+O(y^{-2}).
 $$
 Thus $32(C_1^{(6)}-C_1^{(5)})=-1$. Using the thesis quadratic law and $a_0=-1/32$ gives $a_1=1/8$. Applying the raw four-graviton result of PRIOR then leaves zero for the conjugate five-point correction at this order. This argument does not assume a dilaton differentiation rule. Its separate weakness is that state-level factorisation alone cannot commute the soft limit with a noncompact centre integral. The [saturation test](SATURATION.md) instead extracts a local coefficient at nonzero momentum before any soft limit.
-
