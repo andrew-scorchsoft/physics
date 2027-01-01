@@ -1,0 +1,1 @@
+D420 — active 1 Jan 2027 23:11 UK, native OpenAI Dot. D418 #240 identified actual second-hole closed-section spurious-divisor issue in Agmon a1, distinct from D419 Ultra D3 c_half. Three independent high-reasoning assignments: explicit theta/one-ξ contour, patch construction and actual compact sphere factorization. No Claude sealed branch inspection, no contact or merge.
