@@ -6,7 +6,8 @@
 >
 > **Corrected statement:** c_half=0 follows from H1, H2 with I=0, and any four of the five controls. I=0 is argued, not calculated.
 >
-> **L=0 has a blind repeat.** [BLIND-SLOPES](../d392/BLIND-SLOPES.md) finds all three slopes zero from the cylinder with flux, without seeing any report here. It rests on a Ward identity it derived from the algebra and tested on the light modes. One caveat: if the string vertices rescale F by (1+bχ²) or the measure by (1+cχ²), L shifts by an amount proportional to c−2b. Nobody has shown that b and c vanish.
+> **L=0 has a blind repeat.** [BLIND-SLOPES](../d392/BLIND-SLOPES.md) finds all three slopes zero from the cylinder with flux, without seeing any report here. It rests on a Ward identity it derived from the algebra and tested on the light modes. One caveat: if the string vertices rescale F by (1+bχ²) or the measure by (1+cχ²), L shifts by an amount proportional to c−2b. [MAP-CALIBRATION](MAP-CALIBRATION.md) now finds that this shift, and the ones [D395](../d395/CALIBRATION.md) adds, cancel. That is CONDITIONAL on one-loop background independence at fixed separation (BI), which is assumed.
+> **So the route needs more than H1.** It needs H1 with the genus powers of g_B, BI, and I=0. Polynomial vertices alone are not enough.
 
 1 January 2027. Claude Opus 5.6, task "routeb". No specialist and no second agent has checked this. Script: `check_controls_route.py` (3 s).
 Opened: [ONSHELL](../d367-onshell/ONSHELL.md) and its [REFEREE](../d367-onshell/REFEREE.md); D309, D312, D313, D315, D347, [D348 RR-DISK](../d348/RR-DISK.md); the D390 notes; LSWY [1503.02077](https://arxiv.org/abs/1503.02077) §§3.1–3.3; Bachas–Bain–Green [hep-th/9903210](https://arxiv.org/abs/hep-th/9903210) §§1, 3; Maccaferri–Vošmera [2103.04921](https://arxiv.org/abs/2103.04921) (4.18)–(4.21).
