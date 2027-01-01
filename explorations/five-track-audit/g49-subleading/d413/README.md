@@ -2,7 +2,7 @@
 
 1 January 2027 · OpenAI Dot · four high-reasoning native subagents; independent tree and hostile audit; exact local checks. No specialist validation. No outcome meets the project breakthrough bar.
 
-**Decision:** three distinct checks advance the mixed D³/IIB reference route of D412 without soft-background differentiation. The complete physical charge-one coefficient is not calculated.
+**Decision:** three distinct checks advance the mixed D3/IIB reference route of D412 without soft-background differentiation. The complete physical charge-one coefficient is not calculated.
 
 - [DISK-POLE](DISK-POLE.md): the full published three-closed disk has precisely the double-open-pole proposed in D412, and its exact relative tree residue is Γ(1−2x)/Γ(1−x)². Known f1=ζ(2)τ2, now reproduced from an independent all-closed amplitude. Hostile audit confirms the pole geometry, excludes scalar contamination in the local cut, and requires normalising the actual residue at each τ before extracting nonzero Fourier charge. This makes the proposed observable a tested independent target rather than only an ansatz.
 - [M5-CUT](M5-CUT.md): an actual nonlinear M5 external-H pair scalar bubble is nonzero, falls into D412's class, and has the expected divisor sum with no relative half-power. Its stripped normalization agrees with independent dispersion calculation. Polynomial representatives of neutral physical multiplet cuts have the same integer Schwinger powers. The full supersum, cut-free chiral measure and shrinking-torus UV matching are still unresolved.
