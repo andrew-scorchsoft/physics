@@ -5946,7 +5946,7 @@ verdict = "partial"
 [[direction]]
 id = "D401"
 title = "Physical closed dilatino pole assignment and residual M5 short-cycle matching"
-status = "active"
+status = "done"
 question = "Does the disputed Agmon thesis spinor term belong to the true collective-coordinate map or external closed propagation, and can actual string-state factorisation constrain the residual M5 p8 layer?"
 why = "A consistent physical pole assignment could resolve a specific published thesis discrepancy, independently of the more difficult D3 half-order."
 first = "Use independent factorisation, source-coordinate and gauge tests of the pole, and a separate screen of the D400 short-cycle layer. Avoid redoing Claude's common-sum audit and cylinder."
@@ -5956,3 +5956,6 @@ spark = "Andrew requested focused parallel Dot research after the D400 and Claud
 closest = "D392 BLIND-RWALL and WHY-FAIL, D390, D400 MEASURE-WARD and UV-MATCH."
 searched = "1 January 2027: related dilatino pole Agmon and external wavefunction Ramond, active scan and remote branch claim check."
 notes = "explorations/five-track-audit/g49-subleading/d401/README.md"
+
+outcome = "Physical closed-channel pole residue vanishes in the identified factorisation; the finite contact cannot be reassigned without compensating common source transport. Independent gauge ledger condition, exact projector countercontrol and transverse physical OPE; corrected finite-disk diagnostic exposes a bare-spinor weakness in BLIND-RWALL. A.27 precision objection passed in two fixtures. Prior-art screen and actual finite-tension resonance matching identify further physical constraints; full common ledger and physical c_half remain open."
+verdict = "partial"

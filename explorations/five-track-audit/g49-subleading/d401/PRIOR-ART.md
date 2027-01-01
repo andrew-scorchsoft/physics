@@ -52,13 +52,15 @@ Downloaded and opened full primary PDFs/text; checked their scope, relevant equa
 | 2506.00120v2 | Type-II RR SFT field and diffeomorphism maps, no such instanton amplitude |
 | 2612.39791v1 | Dilaton theorem / Poincaré–Hopf; no actual Ramond disk/annulus map |
 | 2612.39804v1 | Arbitrary local-coordinate dilaton theorem, no critical-IIB instanton calculation |
-| 2607.12031v1 | Type-II effective-action term, not finite pure instanton θ-map |
+| 2607.12031v2 | Type-II effective-action term, not finite pure instanton θ-map |
 | 2611.13086v1 | Bulk IIB modular unfolding; no microscopic pole allocation |
 | 1610.03481v1 | Soft closed massless superstrings, not boundaries or D-instanton collective maps |
 | 1904.13394v2 | Physical bulk soft axiodilaton derivative, not local SFT partition |
-| 2203.13021 | Modular covariance review; physical MRV effective interaction controls |
+| 2203.13021v3 | Modular covariance review; physical MRV effective interaction controls |
 | 2403.12142v1 | Fermion geometric soft relation, at tree level; independent control, not microscopic closure |
 | hep-th/9810153v3 | Explicit IIB coset connection and dilatino charge; chart control |
 | hep-th/0306095v1 | Explicit IIB string-frame SUSY transformations; frame warning, no pure-instanton map |
 
 Web searches: exact thesis title, Agmon + 17/128, Ramond + vertical integration, 0A/0B subleading instanton, and IIB dilatino soft geometry; no located result resolving the specific discrepancy. Public Zenodo exact-title, D-instanton/annulus, Agmon/Ramond API queries returned HTTP 403; web-indexed Zenodo queries found no pertinent exact-title or annulus/Ramond result. Zenodo search therefore incomplete. Do not upgrade the result or its novelty from this negative screen.
+
+Independent INSPIRE citation-index check: record 3165856 for W08 returned two indexed citers, *The Odd-Intrinsic-Parity Sector of High-Energy Meson Scattering in Holographic QCD* and *Super Liouville theory on the torus: bootstrap and the super Virasoro minimal string* (titles screened only; neither identifies the critical-IIB repair). The 2205.00609 and exact thesis INSPIRE queries timed out on this pass; D391/D392 previously screened their wider citation lists. This is not an independent verification of those counts.

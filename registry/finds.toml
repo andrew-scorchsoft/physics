@@ -6891,3 +6891,27 @@ why = "Scope-limited local or conditional physical diagnostic; no full physical 
 [[skip]]
 result = "R1267"
 why = "Restricted mathematical diagnostic for a charged boundary; no physical coefficient or priority established."
+
+[[skip]]
+result = "R1268"
+why = "Specific scope-limited pole or source-matching diagnostic; primary ingredients credited, no priority or full physical coefficient established."
+
+[[skip]]
+result = "R1269"
+why = "Specific scope-limited pole or source-matching diagnostic; primary ingredients credited, no priority or full physical coefficient established."
+
+[[skip]]
+result = "R1270"
+why = "Specific scope-limited pole or source-matching diagnostic; primary ingredients credited, no priority or full physical coefficient established."
+
+[[skip]]
+result = "R1271"
+why = "Specific scope-limited pole or source-matching diagnostic; primary ingredients credited, no priority or full physical coefficient established."
+
+[[skip]]
+result = "R1272"
+why = "Specific scope-limited pole or source-matching diagnostic; primary ingredients credited, no priority or full physical coefficient established."
+
+[[skip]]
+result = "R1273"
+why = "Specific scope-limited pole or source-matching diagnostic; primary ingredients credited, no priority or full physical coefficient established."
