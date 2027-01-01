@@ -4952,6 +4952,15 @@ Every result that still stands is either above or here.
 | [R1245](RESULTS.md#r1245) | Specific scope-limited worldsheet component, normalization or conditional matching diagnostic; primary sources credited, no priority or complete physical coefficient claim. |
 | [R1246](RESULTS.md#r1246) | Specific scope-limited worldsheet component, normalization or conditional matching diagnostic; primary sources credited, no priority or complete physical coefficient claim. |
 | [R1247](RESULTS.md#r1247) | Specific scope-limited worldsheet component, normalization or conditional matching diagnostic; primary sources credited, no priority or complete physical coefficient claim. |
+| [R1248](RESULTS.md#r1248) | Scope-limited research calculation or conditional test; standard ingredients credited, priority and physical completion not claimed. |
+| [R1249](RESULTS.md#r1249) | Scope-limited research calculation or conditional test; standard ingredients credited, priority and physical completion not claimed. |
+| [R1250](RESULTS.md#r1250) | Scope-limited research calculation or conditional test; standard ingredients credited, priority and physical completion not claimed. |
+| [R1251](RESULTS.md#r1251) | Scope-limited research calculation or conditional test; standard ingredients credited, priority and physical completion not claimed. |
+| [R1252](RESULTS.md#r1252) | Scope-limited research calculation or conditional test; standard ingredients credited, priority and physical completion not claimed. |
+| [R1253](RESULTS.md#r1253) | Scope-limited research calculation or conditional test; standard ingredients credited, priority and physical completion not claimed. |
+| [R1254](RESULTS.md#r1254) | Scope-limited research calculation or conditional test; standard ingredients credited, priority and physical completion not claimed. |
+| [R1255](RESULTS.md#r1255) | Scope-limited research calculation or conditional test; standard ingredients credited, priority and physical completion not claimed. |
+| [R1256](RESULTS.md#r1256) | Scope-limited research calculation or conditional test; standard ingredients credited, priority and physical completion not claimed. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |
