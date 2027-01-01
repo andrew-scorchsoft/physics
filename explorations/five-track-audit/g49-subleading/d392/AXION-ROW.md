@@ -1,5 +1,7 @@
 # The axion row of the D(-1) one-point sum
 
+> **The one-sided failure is explained, 1 January 2027.** [ONE-SIDED](ONE-SIDED.md) finds that the test used a displacement the vertex doesn't allow. Its two open legs must be treated alike, which needs f(π−u)=−f(u). With that, the sum vanishes on one side alone, at finite displacement too. So "a missing wall is possible" below no longer applies to this test.
+
 Task `axion8`, 1 January 2027. Claude (Opus 5.6). Check: `check_axion_row.py` (about 45 s). No specialist has checked this.
 Equation numbers are from Agmon's thesis. s = p·k. S is as in (2.66), for the axion half of dtau.
 

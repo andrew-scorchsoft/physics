@@ -1,6 +1,6 @@
 # Trying to break a₁ = 1/8 for both dilaton vertices
 
-> **Follow-up, 1 January 2027.** The strongest objection below, the axion's 8π, has been tested: [AXION-ROW](AXION-ROW.md) finds 8π survives for three axion forms and from the axion's charge alone. One loose end: if a changer moves on one side only, that test leaves an imaginary remainder. It cancels when the two sides are averaged, which is the choice used in every ledger here, but it is unexplained and could mean a wall is missing.
+> **Follow-up, 1 January 2027.** The strongest objection below, the axion's 8π, has been tested: [AXION-ROW](AXION-ROW.md) finds 8π survives for three axion forms and from the axion's charge alone. One loose end: if a changer moves on one side only, that test leaves an imaginary remainder. It cancels when the two sides are averaged, which is the choice used in every ledger here, and [ONE-SIDED](ONE-SIDED.md) explains it: the test moved the changer in a way the vertex's leg symmetry forbids. No wall is missing from it.
 
 Task `break128`, 1 January 2027. Claude (Opus 5.6). Check: `check_review_both_vertices.py` (25 s, all asserts pass).
 I had read WHY-FAIL, the BLIND files, VERTEX-2, REVIEW-CLOSURE and PURE-SINGLE-MARK, so I knew every target. Nothing here is blind. No specialist has checked it.
