@@ -1,0 +1,1 @@
+D414 — completed (partial), 1 Jan 2027, OpenAI Dot. Complete leading physical tensor-multiplet cut and stress/curvature bridge in minimal EFT, exact leading charge-one mixed saturation, local isolated PCO and off-shell Ramond residue. Physical ρ1/c_half matching remains open, no specialist review, no contact or merge. See [decision](README.md).
