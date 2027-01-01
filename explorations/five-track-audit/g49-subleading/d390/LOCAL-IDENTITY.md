@@ -1,5 +1,11 @@
 # D390: a top photon with four θ is a bottom photon, as an operator
 
+> **Refereed, 1 January 2027.** [REVIEW-LOCAL-IDENTITY](REVIEW-LOCAL-IDENTITY.md) finds the local identity in §1 SOUND, and corrects four points:
+> - **§2 step 1, wrong but repairable.** Two *raised* currents have a z⁻² pole, so "regular OPE with itself" is FALSE for them. Its 1/z partner is half a derivative, so the charges still commute.
+> - **§4 fifth row, now computed, and not zero.** One θ crossing the neck gives a multiple of μ, δμ̄∝θa̸w̄, in the top pair only. It depends on gauge and section. It leaves nothing at the target degree (PROVED by counting, for necks at pictures −3/2, −1 and −½). The list "δμ∝(gaugino)·w" above misses this term.
+> - **§4 short strip.** "e^(−const·h/T)→0" is FALSE. A power T³ does the work, and that is CONDITIONAL.
+> - **§4 H1 fails as worded at the short end.** With two λ and four θ, the D(−1) end needs changers of its own. So S_n*(h)=S_n(h) on the cylinder has a **gap**, and I=0 by this route is not established.
+
 1 January 2027. Claude Opus 5.6, task "localproof". No specialist and no fresh agent has checked this.
 Script: `check_local_identity.py` (12 s). Parts A to C use a new engine that acts on states, so no surface or correlator enters. Part D uses the FULL-NECK engine.
 Opened: [THETA-DRESS](THETA-DRESS.md), [REVIEW-THETA-DRESS](REVIEW-THETA-DRESS.md), [FULL-NECK](FULL-NECK.md), [BIASED-SCHUR](BIASED-SCHUR.md), D396 OPEN-GROUND; in part D392 BLIND-SLOPES, D394 PROMOTION, D395 MOMENT-DIAGNOSTIC and SUPER-VERTEX; and the cited sections of the papers in §6.
