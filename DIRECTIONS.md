@@ -341,6 +341,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D394 · Independent physical soft-source consistency and exceptional-channel tests](#d394) | Done | Can the live D390/D392 physical-source ledger be completed or falsified through common tangent gauge, invariant mixed-field rescaling, exceptional recoil and uniform soft-limit control? |
 | Not yet | [D395 · Independent common-density transfer and uniformity audit](#d395) | Done | Does the physical sewn light density transfer between R², D²RF² and D⁴F⁴, and which physical exceptions can survive the polynomial half-order expansion? |
 | Not yet | [D396 · Matched long-open ground-state residue and one-loop background independence](#d396) | Done | Does the dressed separated-cylinder difference have a constant long-open weight, and can the one-loop background matching be independently established through actual ground-state transport and measure? |
+| Not yet | [D397 · Can inertia, gravity and a universal speed limit arise from the same microscopic rule?](#d397) | Idea | Can one set of local rules give different kinds of matter a common limiting speed and make the same energy, including binding energy, govern both resistance to acceleration and the long-range gravitational field they produce? Which assumptions force those links? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
 | Not yet | [D42 · Bound the scalar force and inverse gauge coupling](#d42) | Done | Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas? |
@@ -5238,6 +5239,20 @@ Does the dressed separated-cylinder difference have a constant long-open weight,
 - **What we saw:** Andrew requested another complementary native swarm after D395.
 - **Closest published work:** D395 SUPER-REVIEW, SEWING-REVIEW and IR-REVIEW, D390 MAP-CALIBRATION (live Claude), D392 BLIND-SLOPES, D347 GEOMETRY, SWY and LSWY. Searched: 1 January 2027: live Claude branch and existing D395 review; active branch and related-work checks.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d396/README.md](explorations/five-track-audit/g49-subleading/d396/README.md)
+
+<a id="d397"></a>
+### D397 · Can inertia, gravity and a universal speed limit arise from the same microscopic rule?
+
+**Not scored yet · Idea**
+
+Can one set of local rules give different kinds of matter a common limiting speed and make the same energy, including binding energy, govern both resistance to acceleration and the long-range gravitational field they produce? Which assumptions force those links?
+
+- **Why it matters:** A common signal speed alone tells us little about how much gravity a moving or bound body produces. A model that predicts the gravitational response from independent measurements of motion would connect the two tests.
+- **First step:** Choose a model with two stable excitations, a bound pair and a long-range field. Measure the signal front independently. Infer each inertial mass from the small-momentum dispersion and measure the far field with a fixed clock. Calibrate the field once on a free excitation. Vary the binding and test whether the changes in inertial mass and inferred gravitational mass both equal the change in rest energy divided by the measured speed squared. Check separately whether both species approach that speed in the relativistic regime.
+- **What would kill it:** Try changing the coupling of the binding term while preserving the proposed microscopic rule and the measured dispersion and signal front. If the far field changes independently, that rule cannot force the link. A model that assumes universal metric coupling at the outset cannot establish its origin.
+- **Grows from:** [R582](RESULTS.md#r582), [R713](RESULTS.md#r713)
+- **What we saw:** Andrew Ward, 1 January 2027 (paraphrase), asked whether kinetic energy could cause self-collapse or gravitational drag near light speed and explain why acceleration feels like gravity. An inertial change of frame cannot create a black hole. Uniform acceleration can give an observer a horizon even in flat spacetime. These checks motivate looking for a common cause instead.
+- **Closest published work:** D244 studies signal speed and D280 tests static energy response. Milgrom (https://arxiv.org/abs/gr-qc/0601034) models inertia and passive gravity in an acoustic spacetime. The proposed test also asks what field a bound body actively sources. Searched: 1 January 2027. Repository searches for inertia, signal speed, light cones and binding energy, plus an arXiv screen for emergent inertia and gravity. Preliminary only.
 
 <a id="d40"></a>
 ### D40 · Is the typical exponential rate positive for signed count weights?
