@@ -1,5 +1,11 @@
 # D390: the partners of ρ
 
+> **Updated after [ANNULUS-K](ANNULUS-K.md), 1 January 2027.**
+>
+> - The interior constant k of §4 is zero on the whole interior annulus chain. What is still CONDITIONAL is the sewing, the D(-1)-edge bubble and the same bubble at the D3 edge for a small-momentum wave.
+> - "The Ramond seam vanishes at every level" (§2) holds only for the ξ¹ annulus used there. With w and w† only the massless part vanishes. The conclusion about the μ loop survives.
+> - The protected-rows argument for k=0 is circular as evidence for the dilaton Ward identity, because it needs that identity in those rows.
+
 1 January 2027. Claude Opus 5.6. Referees [GLUED-CHAIN](GLUED-CHAIN.md) and extends [DILATON-MARKS](DILATON-MARKS.md). Sources opened: SWY 2602.21281v1 (2.14–2.26), App. B; MSV 1907.10632v2 §2; Fırat 2612.39791v1 (16)–(21). Script: `check_rho_partners.py` (8 s). No specialist and no second agent has checked this.
 
 ## Verdict
