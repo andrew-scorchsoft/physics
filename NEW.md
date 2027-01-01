@@ -243,6 +243,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N324](#n324) | How many mixed D3 contact amplitudes survive a Goldstino soft test? | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N326](#n326) | A transverse brane scalar tests the mixed D⁴F⁴ D-term after a physical pole comparison | 🔗 Conditional | 🔍 Light search | Maybe a paper |
 | [N327](#n327) | The marked one-D3 integral from an undeformed pure D-instanton boundary | 🔗 Conditional | 🔎 Full search | Worth a paper |
+| [N328](#n328) | A graviton pole tests whether the D3 four-photon term can vary independently of curvature | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -4709,6 +4710,20 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R1139](RESULTS.md#r1139), [R1140](RESULTS.md#r1140), [R1142](RESULTS.md#r1142), [R1143](RESULTS.md#r1143), [R1148](RESULTS.md#r1148)
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d381/README.md](explorations/five-track-audit/g49-subleading/d381/README.md)
 
+<a id="n328"></a>
+### N328 · A graviton pole tests whether the D3 four-photon term can vary independently of curvature
+
+🔗 Conditional · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** String amplitude researchers can test the normalised charge-one fluctuation and isolate a discrepancy in the two-instanton prediction without a soft dilaton insertion.
+- **Closest earlier work:** LSWY 1503.02077 §§2–3, SWY 2602.21281v1 §§3–5, Compagnin and Schachner 2612.31208 §5.2. D381 and D412 supply earlier pole tests.
+- **What we add:** After matching the lower physical amplitude, the scalar conversion of a pure-gauge graviton tests the first soft derivative as well as the constant. At the relevant degree both independent photon coefficients are fixed. The modular candidate itself is known.
+- **What we searched:** 1 January 2027. We found no earlier example of this two-step graviton and conversion argument in the arXiv, GitHub and INSPIRE searches documented in D419 PRIOR. Coverage is incomplete.
+- **Weak point:** Requires a complete neutral leading action, local hard matching, no extra singular sector and the protected curvature identification for the absolute answer. The implied higher-charge ratio conflicts with SWY v1 (4.24). No specialist review.
+- **Paper:** Requires specialist checking of local matching and reconciliation with the higher-charge result before any paper decision.
+- **The full record:** [R1289](RESULTS.md#r1289)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d419/README.md](explorations/five-track-audit/g49-subleading/d419/README.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -4993,6 +5008,7 @@ Every result that still stands is either above or here.
 | [R1286](RESULTS.md#r1286) | Scoped finite-cell calculation, independent reproduction or conditional physical diagnostic; primary ingredients credited, no priority or complete physical half-order claim. |
 | [R1287](RESULTS.md#r1287) | Known physical prediction. The proposed microscopic derivation depends on a global scattering hypothesis and needs specialist review. No priority claim. |
 | [R1288](RESULTS.md#r1288) | The target is known. The formal overlap argument uses the graded Koszul contraction and Sen’s global Ward method with an open residual space. The physical application needs joint specialist review. No priority claim. |
+| [R1290](RESULTS.md#r1290) | Regulator-dependent ingredient of a restricted tree comparison. No independent observable or priority claim. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |

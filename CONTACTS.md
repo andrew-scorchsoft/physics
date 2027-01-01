@@ -12,6 +12,7 @@ We log a paper here as soon as our work might matter to its authors, even if we'
 | --- | --- | --- | --- | --- | --- |
 | [W02](#w02) | [Black hole entropy from the Bethe–Cardy map (arXiv:2612.35637)](https://arxiv.org/abs/2612.35637) | Eghrari, Fazzi and Krawczyk | ⚪ Not rated | 🔎 Ready for the last checks | 2027-01-01 |
 | [W01](#w01) | [D-instantons and String Field Theory (Harvard thesis, 2023)](https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763) | Agmon | 🟡 Medium | 👀 Watching | 2027-01-01 |
+| [W09](#w09) | [D-instanton Effects on a D3-brane (arXiv:2602.21281v1)](https://arxiv.org/abs/2602.21281v1) | Scheinpflug, Wang and Yin | 🟡 Medium | 👀 Watching | 2027-01-01 |
 | [W08](#w08) | [Instanton-Induced Closed-String Amplitudes in Minimal Superstring Theory at Subleading Order (arXiv:2606.06596)](https://arxiv.org/abs/2606.06596) | Barman, Kaushik, Mahajan, Murdia and Sen | 🔴 Low | 👀 Watching | 2027-01-01 |
 | [W03](#w03) | [Eternal inflation near inflection points: a challenge to primordial black hole models (arXiv:2507.15522)](https://arxiv.org/abs/2507.15522) | Tomberg and Dimopoulos | ⚪ Not rated | 👀 Watching | 2027-01-01 |
 | [W04](#w04) | [Scalar-Gauss-Bonnet gravity: Infrared causality and detectability of GW observations (arXiv:2410.10973)](https://arxiv.org/abs/2410.10973) | Nie, Tan, Zhang and Zhou | ⚪ Not rated | 👀 Watching | 2027-01-01 |
@@ -73,6 +74,21 @@ Agmon · [Read it](https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763)
   - 2027-01-01: still medium. A direct blind calculation of the disputed Ramond wall agrees with ours, so every entry now has a blind match with both vertices. It also warns that all entries must use the same picture choice, which nobody has checked.
   - 2027-01-01: still medium. D404 reconciled the sign. D405–6 matched the regular cutoff changes. D407 resolves the divergent two-vertex test and gets 1/8 from physical spinors under a common position integral. The protected check fixes the total only.
   - 2027-01-01: still medium. D411 constructs the marked formal overlap using a single translation Ward identity. The local strip and the rigid quotient were checked separately. The result is scoped to the stated scattering prescription.
+
+<a id="w09"></a>
+### W09 · D-instanton Effects on a D3-brane (arXiv:2602.21281v1)
+
+Scheinpflug, Wang and Yin · [Read it](https://arxiv.org/abs/2602.21281v1)
+
+🟡 Medium · 👀 Watching
+
+- **The question:** Does the completed graviton conversion pole require the same nonzero Fourier ratio as curvature at degree eight, and how does that compare with (4.24)?
+- **Why it might matter:** The test uses physical poles at fixed vacuum. It agrees with the leading single instanton and has a different implication for charge two.
+- **Before writing:** Independent specialist review of the matched low-energy assumptions and the two physical transfers, then a comparison with the charge-two normalisation and cycle.
+- **What could make us wrong:** The proposed comparison might omit a charged nonlocal contribution or misidentify the protected curvature input. The conflict does not by itself locate a problem with any published calculation.
+- **Comes from:** [D419](DIRECTIONS.md#d419), [R1289](RESULTS.md#r1289) and [the notes](explorations/five-track-audit/g49-subleading/d419/MATCH.md)
+- **How it's changed:**
+  - 2027-01-01: logged for comparison after two AI derivations of the mixed transfer and a separate review of the four-photon step. No specialist review.
 
 <a id="w08"></a>
 ### W08 · Instanton-Induced Closed-String Amplitudes in Minimal Superstring Theory at Subleading Order (arXiv:2606.06596)

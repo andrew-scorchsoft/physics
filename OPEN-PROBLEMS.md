@@ -267,6 +267,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D392 · Independent hostile audit of the D389 source algebra, and a reverse attack on the two real marks](DIRECTIONS.md#d392) 🌱 Ours | Not linked to one yet |
 | [D398 · Can inertia, gravity and a universal speed limit arise from the same microscopic rule?](DIRECTIONS.md#d398) 🌱 Ours | Not linked to one yet |
 | [D409 · Does the fixed-action single D-instanton saddle admit a common position cutoff?](DIRECTIONS.md#d409) 🌱 Ours | Not linked to one yet |
+| [D425 · Where would the charge-two discrepancy enter the graviton conversion test?](DIRECTIONS.md#d425) 🌱 Ours | Not linked to one yet |
 
 ## By area
 
