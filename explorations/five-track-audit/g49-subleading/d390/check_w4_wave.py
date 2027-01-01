@@ -126,7 +126,7 @@ def density(g,u,q,pol,parts=False):
             for j,(sj,cj) in enumerate(sl):
                 Vj=V[:2,:2] if cj==0 else V[2:,2:]
                 if i==j:                                           # S(l) -> J_V first: S(V l) then S(T V l)
-                    X=np.einsum(si,Ti@Vj,F0)
+                    X=np.einsum(si,Vj@Ti,F0)
                 else: X=np.einsum(sj,Vj,np.einsum(si,Ti,F0))
                 out+=(w1[i]*w1b[j])[:,None,None,None,None]*X
         K=T@V-V@T; c=cur(K,w1b); out+=p1[:,None,None,None,None]*c
@@ -136,7 +136,7 @@ def density(g,u,q,pol,parts=False):
         X=slash(p)[:2,2:]; Y=slash(pp)[:2,2:]                      # index (upper, lower)
         ei=np.linalg.inv(Uu); di=np.linalg.inv(Dd)
         # vector as chi_a chit_b M^{ab}: fixed by covariance: M = ei^T X di (up to normalisation)
-        X=ei.T@X@di; Y=ei.T@Y@di
+        X=X@di; Y=Y@di
         z0,zx,z1_=[v/np.abs(v) for v in (z,-x*cn**2,-dn**2)]; y0,yx,y1=np.conj(z0),np.conj(zx),np.conj(z1_)
         # left 4pt: a,b at z,zb ; c,d at 0,1 :  T=-(z-1)(zb-0) e_ac e_bd + (z-0)(zb-1) e_ad e_bc ; right (x,inf): (zb-x)e_ac e_bd-(z-x)e_ad e_bc
         A1,A2=-(z1_*y0),(z0*y1); B1,B2=yx,-zx
@@ -152,7 +152,7 @@ def density(g,u,q,pol,parts=False):
     nrm=getattr(density,'nrm',None)
     if nrm is None:
         ei=np.linalg.inv(Uu); di=np.linalg.inv(Dd); p=np.array([.3,.2,-.5,.7])
-        X=ei.T@slash(p)[:2,2:]@di
+        X=slash(p)[:2,2:]@di
         # T at coincident: z(z-1)(z-x)[-e_ac e_bd+e_ad e_bc][..][e_ac e_bd - e_ad e_bc] 
         t=0
         for c1,sL in ((-1,'ma,nc'),(1,'mc,na')):

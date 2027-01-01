@@ -186,7 +186,7 @@ def edge_total(g,x0,q,pol,ep,scale,n=10):
 # ---- integrals
 def quad(g,x0,dens,gg,a,n):
     P,W=F4.nodes(g.K,g.Kp,x0,a,gg,min(g.K,g.Kp)/2,n); return -sum(np.tensordot(W[i:i+2000],dens(P[i:i+2000]),(0,0)) for i in range(0,len(P),2000))/(4*np.pi)
-def recut(g,x0,dens,n=9,nX=7):
+def recut(g,x0,dens,n=15,nX=7):
     """(D(-1) edges cut at one fixed X everywhere) minus (F4.nodes: cut at fixed angle near the four corners). D ~ c(r)/(r phi): adds int c log r dr"""
     P=[];M=[]; t=np.arange(1,nX+1.); V=np.linalg.inv(np.vander(t,nX,increasing=True)/t[:,None]**2)[1]; x_,_=F4.roots_legendre(n); tt=.5*(x_+1); iV=np.linalg.inv(np.vander(tt,n,increasing=True))
     for x1,x2,y1,y2,v,_ in F4.tiles(g.K,g.Kp,x0):

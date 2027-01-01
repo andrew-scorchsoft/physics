@@ -1,5 +1,12 @@
 # D390: the vertical segment where a photon meets a raised w†
 
+> **Refereed, 1 January 2027: SOUND GIVEN.** [REVIEW-RAISED-LEG](REVIEW-RAISED-LEG.md) confirms the quadrature error and the main result, with conditions and corrections:
+> - **Cut shape.** Once the segment is added, every cut that ignores the photon position x₀ gives the same limit. A cut that depends on x₀ shifts this disc. That should cancel against the Jacobian of the D(-1) position, which nobody has computed. This replaces the strongest objection in §7.
+> - **§1 and §2, picture independence: NOT established**, not "nearly met". The comparison used the wrong sign for F and subtracted a derivative that should not be there. With the right sign the two charts differ by (T₁+T₂)B₀/(x(1−x)K²), which is large. It looks like a field redefinition, but that is not shown. The wave test stays in one chart, so it is not affected.
+> - **§4.** 4.85 and 19.5 were never converged: a finer x₀ grid gives 27 and 109.
+> - **§5.** In W⁴ the triplet falls only from a=0.05 down.
+> - **Code.** `recut` now uses n=15; the old n=9 was off by 0.03 on tall tiles.
+
 1 January 2027. Claude Opus 5.6. No specialist and no second agent has checked this. Script: `check_raised_leg.py`.
 
 ## 1. Criteria, written before any segment was integrated

@@ -1,5 +1,7 @@
 # D390: one real soft dilaton on the W⁴ disc
 
+> **Corrected, 1 January 2027.** [REVIEW-RAISED-LEG](REVIEW-RAISED-LEG.md) finds an index slip in the double contraction. It is fixed in `check_w4_wave.py`. The singlet is unchanged. The triplet column below is now the corrected one (it was 0.045, 0.027, 0.015, 0.008, 0.004). It still goes to 0, but not steadily: it peaks near a=0.05. The old limit "0.0025" is withdrawn.
+
 > **Added 1 January 2027.** The two smallest-momentum runs are now in the repo as [long_w4_wave.py](long_w4_wave.py) and were rerun: singlet −0.9528653 at a=0.0125 and −0.9756718 at a=0.00625. Plain Richardson extrapolation from a=0.1 to 0.0125 gives −0.9991. The expected value is −1.
 
 1 January 2027. Claude Opus 5.6. No specialist and no second agent has checked this. Script: `check_w4_wave.py`.
@@ -11,7 +13,7 @@
 | Part | Expected | Found as q→0 | Status |
 |---|---|---|---|
 | contact, singlet×singlet | −1 | −0.9985 (tangent ray), −0.9988 (normal ray) | NUMERICAL |
-| contact, triplet×triplet | 0 | 0 within 0.0025 | NUMERICAL |
+| contact, triplet×triplet | 0 | 0.0037 at a=0.00625, and falling | NUMERICAL |
 | ξ¹ exchange with its walls | −1 | −0.9995 | NUMERICAL pieces; I assembled them by hand |
 | O(q)×1/q at the ξ¹ seam | – | none | argument in §3; tested on two discs |
 
@@ -45,14 +47,14 @@ I used the full matter correlator of four BCCs, two raised w† and a wave at re
 
 | a | tangent ℓ, ray 3 | normal ℓ, ray 7 | triplet, largest entry |
 |---|---|---|---|
-| 0.1 | −0.7160 | −0.7160 | 0.045 |
-| 0.05 | −0.8360 | | 0.027 |
-| 0.025 | −0.9106 | −0.9106 | 0.015 |
-| 0.0125 | −0.9529 | | 0.008 |
-| 0.00625 | | −0.9757 | 0.004 |
-| → 0 | −0.9985 | −0.9988 | 0.0025 |
+| 0.1 | −0.7160 | −0.7160 | 0.0019 |
+| 0.05 | −0.8360 | | 0.0115 |
+| 0.025 | −0.9106 | −0.9106 | 0.0102 |
+| 0.0125 | −0.9529 | | 0.0065 |
+| 0.00625 | | −0.9757 | 0.0037 |
+| → 0 | −0.9985 | −0.9988 | not extrapolated |
 
-- The last row is a second-order polynomial extrapolation, from the three smallest a (tangent) or all three (normal). The triplet limit uses a=0.1 to 0.025.
+- The last row is a second-order polynomial extrapolation, from the three smallest a (tangent) or all three (normal).
 - The deficit is about 4a, so it vanishes like q².
 - At fixed a the singlet does not depend on ℓ (2×10⁻⁵, three references).
 - The script repeats this on a coarser grid down to a=0.025 and gets −0.9947. That alone just misses the 5×10⁻³ criterion. The longer run above meets it.

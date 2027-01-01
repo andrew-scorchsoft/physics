@@ -14,6 +14,8 @@ def act(T,i,F):
     return np.moveaxis(np.tensordot(F,M,axes=([ax],[0])),-1,ax)
 def two(p,pp,ph,pb):
     """<p.psi(z) pp.psi(zb) S^4> (z-zb), unnormalised; ph,pb phases of z-x_i"""
+    # KNOWN SLIP, kept on purpose: the iU.T should not be here. check_raised_leg.two_ok is the repair, and its engine(1) swaps it in;
+    # check_review_raised_leg.py compares the two. nodes() also mixes cuts of the 1/X term: use check_raised_leg.recut.
     X=iU.T@slash(p)[:2,2:]@iD; Y=iU.T@slash(pp)[:2,2:]@iD
     A=(-(ph[2]*pb[0]),ph[0]*pb[2]); B=(pb[1],-ph[1]); r=0
     for l in (0,1):
