@@ -5817,7 +5817,7 @@ verdict = "partial"
 [[direction]]
 id = "D394"
 title = "Independent physical soft-source consistency and exceptional-channel tests"
-status = "active"
+status = "done"
 question = "Can the live D390/D392 physical-source ledger be completed or falsified through common tangent gauge, invariant mixed-field rescaling, exceptional recoil and uniform soft-limit control?"
 why = "D390's live curved Ramond seam and no-leg cancellation, plus general-ray two-dilaton disk, narrow the remaining physical question. A genuine obstruction or proof would determine what is needed for the specialist-facing half-order decision."
 first = "Read D390 live head and D379/D389/D391/D393; independently test the common physical gauge, hard interaction field-redefinition invariant and source/soft-order promotion at mixed and massive boundaries. Do not duplicate its marked W4 vertex, mu seam or pure-thesis calculation."
@@ -5827,3 +5827,6 @@ spark = "The 1 January live Claude D390 reports now agree on the no-leg curved s
 closest = "Live D390 LEDGER, MU-SEAM and D392 BLIND-MU, D391 GENERAL-RAY; D379, D389, D393, SWY 2602.21281v1."
 searched = "1 January 2027: tools/active.py, tools/related.py dilaton, recoil, field redefinition, plus live Claude branch. D390 and D392 reserved to Claude; D394 distinct."
 notes = "explorations/five-track-audit/g49-subleading/d394/README.md"
+
+outcome = "Common complex tangent null plane and exact metric shear calibration; actual leading SWY multiplicative marked source invariant and extended merged-source countermodel; explicit nonuniform mixed Ramond wall regulator and finite retained-heavy Duhamel terms; actual restricted ghost radius/vertical face and physical quotient orientation; limited promotion exclusions and formal countermodels. Independent AI reviews of the central algebra and scope. Complete physical E remains open; D390 and D392 continue separately."
+verdict = "partial"

@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (16 records)
+- [R1201-1400](RESULTS-1201-1400.md) (24 records)
 
 ## Index
 
@@ -1191,6 +1191,14 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1214"></a> [R1214](RESULTS-1201-1400.md#r1214) | Ordinary even-valence connected four-external graph at a regular charge-one standalone-cycle saddle has at most two charged-cycle groups with physical… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d393/M5-HIGHER-LOOPS.md) |
 | <a id="r1215"></a> [R1215](RESULTS-1201-1400.md#r1215) | For every fixed positive angle t through π/8 the simultaneous pure-adjoint rotation after mixed and odd integration fails absolutely for each k≥3 with… | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d381/IKKT-ARMS.md) |
 | <a id="r1216"></a> [R1216](RESULTS-1201-1400.md#r1216) | In the specified rational massless sector the D3 D²R² and D⁴RF² terms in their own disk units equal the pure IIB R⁴ coefficient in sphere units. Sen's… | 🔗 Conditional | ⚪ No separate check | [notes](explorations/five-track-audit/g49-subleading/d381/THREE-BULK.md) |
+| <a id="r1217"></a> [R1217](RESULTS-1201-1400.md#r1217) | Two null physical waves with independent tangent momentum projections admit a common complex maximal isotropic tangent reference plane with vanishing… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d394/TANGENT-GAUGE.md) |
+| <a id="r1218"></a> [R1218](RESULTS-1201-1400.md#r1218) | In a constant affine or exponential metric family with both references in the same mutually dual null tangent plane, the normal Schur complement has… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d394/LITERATURE.md) |
+| <a id="r1219"></a> [R1219](RESULTS-1201-1400.md#r1219) | Within the regular saturated SWY multiplicative singlet ansatz, four raw nonlinear mixed-field rescaling obstructions reduce to three projected… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d394/RESCALING.md) |
+| <a id="r1220"></a> [R1220](RESULTS-1201-1400.md#r1220) | The formal residual −6R+2H+R j² in the regular reduced SWY generating model retains U_R=0 and both lower marked rows zero, but gives F(4)=8/3. A… | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d394/RESCALING-REVIEW.md) |
+| <a id="r1221"></a> [R1221](RESULTS-1201-1400.md#r1221) | On the specified actual mixed Ramond theta curved wall the first massive correction is 32 t_D[ℓ sqrt(ℓ²−1)−arcosh ℓ]/(αℓ), tending to 32t_D on the diagonal regulator limit but zero at fixed ℓ then infinite α. A matched same-primitive wall/strip derivative cancels before either limit. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d394/SOFT-UNIFORM.md) |
+| <a id="r1222"></a> [R1222](RESULTS-1201-1400.md#r1222) | Integrating a single source between retained energy h and massive h+N gives e^(−hX)(1−e^(−NX))/N, not exponential massive suppression; double insertions give a retained Schur term e^(−hX)[X/N−(1−e^(−NX))/N²]. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d394/SOFT-UNIFORM.md) |
+| <a id="r1223"></a> [R1223](RESULTS-1201-1400.md#r1223) | The restricted attached-Y five-point gauge-parameter fibre equals the oriented spectator-antifield radius derivative times Ω4/4. Its common-parent… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d394/EXCEPTIONAL-SIGN.md) |
+| <a id="r1224"></a> [R1224](RESULTS-1201-1400.md#r1224) | Regular retained odd saturation and Hopf angular parity remove selected one-annulus and triplet joined-source hard contributions. Under the stated… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d394/PROMOTION.md) |
 
 ## Details
 

@@ -4921,6 +4921,14 @@ Every result that still stands is either above or here.
 | [R1214](RESULTS.md#r1214) | Scoped mathematical or physical-source diagnostic, primary and prior work credited; no established priority or complete physical coefficient. |
 | [R1215](RESULTS.md#r1215) | A stronger D381 test within the same restricted contour class. No independent priority claim. |
 | [R1216](RESULTS.md#r1216) | An alternative calibration for previously proposed arithmetic. The threshold assumptions and relation to prior supersymmetry arguments need further review. |
+| [R1217](RESULTS.md#r1217) | Scope-limited source consistency calculation or mathematical countermodel; related primary literature credited and no priority or complete physical coefficient claimed. |
+| [R1218](RESULTS.md#r1218) | Scope-limited source consistency calculation or mathematical countermodel; related primary literature credited and no priority or complete physical coefficient claimed. |
+| [R1219](RESULTS.md#r1219) | Scope-limited source consistency calculation or mathematical countermodel; related primary literature credited and no priority or complete physical coefficient claimed. |
+| [R1220](RESULTS.md#r1220) | Scope-limited source consistency calculation or mathematical countermodel; related primary literature credited and no priority or complete physical coefficient claimed. |
+| [R1221](RESULTS.md#r1221) | Scope-limited source consistency calculation or mathematical countermodel; related primary literature credited and no priority or complete physical coefficient claimed. |
+| [R1222](RESULTS.md#r1222) | Scope-limited source consistency calculation or mathematical countermodel; related primary literature credited and no priority or complete physical coefficient claimed. |
+| [R1223](RESULTS.md#r1223) | Scope-limited source consistency calculation or mathematical countermodel; related primary literature credited and no priority or complete physical coefficient claimed. |
+| [R1224](RESULTS.md#r1224) | Scope-limited source consistency calculation or mathematical countermodel; related primary literature credited and no priority or complete physical coefficient claimed. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |
