@@ -1,21 +1,33 @@
-# People it might be worth Andrew writing to, and how sure we are so far. Builds CONTACTS.md.
-# Log someone early, even when we're unsure, and update the entry as the work moves. After editing, run: python tools/build.py
-# Logging someone is not permission to contact them. Andrew decides and Andrew sends. The tests are in OUTBOX.md.
+# Published work whose authors it might be worth Andrew writing to, and how sure we are so far. Builds CONTACTS.md.
+# Log it early, even when we're unsure, and update the entry as the work moves. After editing, run: python tools/build.py
+# Logging something is not permission to contact anyone. Andrew decides and Andrew sends. The tests are in OUTBOX.md.
 #
+# THIS PAGE IS PUBLIC, SO IT'S ABOUT THE WORK, NOT THE PERSON.
+# - Credit authors by surname, as printed on the work, and link to the work. That's ordinary citation.
+# - Never add an email or postal address, phone number, photo, social media account, employer, job, age, nationality, health,
+#   beliefs, or a guess about someone's character or whether they'd reply. Don't link to a page just to show how to reach them.
+# - Don't log private replies, or anything we learned from a private message.
+# - Write about as a question or a difference, never as someone's mistake.
+# - If someone asks to be taken off, do it that day, and remove the name from the history lines too. Tell Andrew, because older
+#   versions stay in git and in copies, so taking it out of those needs their decision.
+#
+# work:    the paper, thesis or dataset. url: where it's published
+# authors: surnames as printed on it
 # sure:    unrated | low | medium | high. How sure we are of OUR claim. "high" needs a fresh agent that tried to break it and failed.
 #          Use unrated if nobody has judged it properly. Don't guess.
 # stage:   watching (not ready) | check (ready for the last checks) | suggest (passes a test in OUTBOX.md, so tell Andrew) | sent | dropped
-# about:   PUBLIC PAGE. Write it as a question or a difference, never as someone's mistake. No email addresses, no private replies
-# why:     why they would care, not why we would
+# why:     why it might matter to the work or its readers
 # before:  what has to happen before Andrew writes. An agent picking this up starts here
 # against: what could make us wrong, or make the message a waste of their time
 # from:    the finds, results, claims, anomalies or directions behind it
-# history: one line each time sure or stage changes, oldest first, starting with the date as YYYY-MM-DD. Never delete a line
+# history: one line each time sure or stage changes, oldest first, starting with the date as YYYY-MM-DD. Keep the lines, unless someone asks to be removed
 # message: the M number in OUTBOX.md, once sent
 
 [[contact]]
 id = "W01"
-who = "Agmon, author of the thesis D-instantons and String Field Theory (Harvard, 2023)"
+work = "D-instantons and String Field Theory (Harvard thesis, 2023)"
+authors = "Agmon"
+url = "https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763"
 about = "Chapter 2 compares two ways of finding one number, and they come out as 17/128 plus an unwanted term against 1/8. Does a picture-changing seam, left out of the sum, explain the difference?"
 why = "The thesis says it's unclear whether the difference is a mistake or a missing idea. This would answer a question left open in print."
 sure = "medium"
@@ -31,7 +43,9 @@ history = [
 
 [[contact]]
 id = "W02"
-who = "Eghrari, Fazzi and Krawczyk, authors of arXiv:2612.35637"
+work = "Black hole entropy from the Bethe–Cardy map (arXiv:2612.35637)"
+authors = "Eghrari, Fazzi and Krawczyk"
+url = "https://arxiv.org/abs/2612.35637"
 about = "Their paper lists three steps as unproved. Would they like written proofs, one of which needs an extra condition?"
 why = "It answers a question they asked in print."
 sure = "unrated"
@@ -43,7 +57,9 @@ history = ["2027-01-01: moved here from the note on N57, which said it could be 
 
 [[contact]]
 id = "W03"
-who = "Tomberg and Dimopoulos, authors of arXiv:2507.15522"
+work = "Eternal inflation near inflection points: a challenge to primordial black hole models (arXiv:2507.15522)"
+authors = "Tomberg and Dimopoulos"
+url = "https://arxiv.org/abs/2507.15522"
 about = "They ask whether making black holes during inflation forces inflation to go on forever. We think it depends on whether the energy curve really dips."
 why = "It answers a question they asked in print."
 sure = "unrated"
@@ -55,7 +71,9 @@ history = ["2027-01-01: moved here from the note on N61, which said nobody has w
 
 [[contact]]
 id = "W04"
-who = "Nie and co-authors, authors of arXiv:2410.10973"
+work = "Scalar-Gauss-Bonnet gravity: Infrared causality and detectability of GW observations (arXiv:2410.10973)"
+authors = "Nie, Tan, Zhang and Zhou"
+url = "https://arxiv.org/abs/2410.10973"
 about = "Does their limit use a formula outside the range where it works? Solving the same equations fully gives us a much looser limit."
 why = "A short comment is drafted, and they should hear from us before anything is published."
 sure = "unrated"
@@ -67,7 +85,9 @@ history = ["2027-01-01: moved here from the note on N12, which said to wait for 
 
 [[contact]]
 id = "W05"
-who = "The authors of each list of stability rules in N10, one at a time"
+work = "The published stability rules in N10, one paper at a time"
+authors = "To be credited paper by paper"
+url = "NEW.md#n10"
 about = "Some published rules for when a Higgs model is stable seem to give different answers from a direct test. Have we read them correctly?"
 why = "People scanning these models may be using the rules as printed."
 sure = "unrated"
@@ -79,7 +99,9 @@ history = ["2027-01-01: moved here from the note on N10, which said to consider 
 
 [[contact]]
 id = "W06"
-who = "Baykara, Hamada, Tarazi and Vafa, authors of arXiv:2309.15152"
+work = "On the String Landscape Without Hypermultiplets (arXiv:2309.15152)"
+authors = "Baykara, Hamada, Tarazi and Vafa"
+url = "https://arxiv.org/abs/2309.15152"
 about = "They ask whether a symmetry explains why a count always came out even. We built a case that seems to give seven."
 why = "It answers a question they asked in print."
 sure = "unrated"
@@ -91,7 +113,9 @@ history = ["2027-01-01: moved here from the note on N09. Not rechecked."]
 
 [[contact]]
 id = "W07"
-who = "The five authors of the paper behind C21, on squeezed gravitational waves"
+work = "Open Quantum System Approach to the Gravitational Decoherence of Spin-1/2 Particles (arXiv:2309.07236)"
+authors = "Sharifian, Zarei, Abdi, Bartolo and Matarrese"
+url = "https://arxiv.org/abs/2309.07236"
 about = "We get a different value for one integral. Does the journal's version of the formula already have it?"
 why = "It changes the size of an effect they estimate, by a factor of thousands."
 sure = "unrated"

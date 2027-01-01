@@ -1,4 +1,4 @@
-"""Build CONTACTS.md from registry/contacts.toml: who it might be worth writing to, and how sure we are. Called by tools/build.py.
+"""Build CONTACTS.md from registry/contacts.toml: whose work it might be worth writing about, and how sure we are. Called by tools/build.py.
 
 Run it on its own to answer "is there anyone Andrew should contact?": python tools/contacts.py
 """
@@ -13,7 +13,10 @@ SURE = {"high": ("🟢 High", "A fresh agent tried hard to break it and couldn't
         "low": ("🔴 Low", "An early hint, or only one agent has done it."), "unrated": ("⚪ Not rated", "Nobody has judged it properly yet.")}
 STAGE = {"suggest": ("✉️ Ready to suggest", "It passes one of the tests in [OUTBOX.md](OUTBOX.md#before-we-email-anyone). Andrew decides."), "check": ("🔎 Ready for the last checks", "The work looks finished. Someone needs to do the checks before writing."),
          "watching": ("👀 Watching", "Not ready. The entry says what it's waiting for."), "sent": ("📤 Sent", "Andrew has written. See [OUTBOX.md](OUTBOX.md)."), "dropped": ("🚫 Dropped", "Not worth writing. The history says why.")}
-NEED = ("id", "who", "about", "why", "sure", "stage", "before", "against", "from", "history")
+NEED = ("id", "work", "authors", "url", "about", "why", "sure", "stage", "before", "against", "from", "history")
+FIELDS = {*NEED, "stakes", "notes", "message"}
+# Personal details that never belong on a public page, however easy they are to find.
+PRIVATE = re.compile(r"\S+@\S+|\bmailto:|\+\d[\d ()-]{7,}|\b(linkedin|facebook|instagram|twitter|x)\.com/|\b(telephone|phone number|home address|date of birth|nationality)\b", re.I)
 PAGES = {"finds": "NEW", "results": "RESULTS", "claims": "CLAIMS", "anomalies": "ANOMALIES", "directions": "DIRECTIONS", "papers": "PAPERS"}
 order = lambda c: (list(STAGE).index(c["stage"]), list(SURE).index(c["sure"]), c["id"])
 last = lambda c: c["history"][-1][:10]
@@ -37,6 +40,9 @@ def problems():
         if c.get("sure") not in SURE: bad.append(f'{i}: sure must be {", ".join(SURE)}')
         if c.get("stage") not in STAGE: bad.append(f'{i}: stage must be {", ".join(STAGE)}')
         bad += [f"{i}: unknown source {f}" for f in c.get("from", []) if f not in known]
+        bad += [f"{i}: unknown field {k}. We only keep what the entry needs" for k in c if k not in FIELDS]
+        if PRIVATE.search(" ".join(map(str, c.values()))): bad.append(f"{i}: take out the personal details. Credit the work and link to it, nothing more")
+        if not re.match(r"https://\S+$|NEW\.md#n\d+$", c.get("url", "")): bad.append(f"{i}: url must link to the published work")
         dates = [h[:10] for h in c.get("history", [])]
         if not all(re.match(r"\d{4}-\d\d-\d\d: \S", h) for h in c.get("history", [])): bad.append(f"{i}: each history line starts with a date, like 2027-01-01: what changed")
         elif dates != sorted(dates): bad.append(f"{i}: put history in date order, oldest first")
@@ -47,13 +53,14 @@ def problems():
 
 def pages():
     known = sources(); src = lambda i: f"[{i}]({known[i]}.md#{i.lower()})"
-    o = [NOTE + "# People it might be worth writing to\n", "We log someone here as soon as our work might matter to them, even if we're unsure. That way nothing gets lost, and we can come back once we know more.\n",
+    o = [NOTE + "# Published work we might write to its authors about\n", "We log a paper here as soon as our work might matter to its authors, even if we're unsure. That way nothing gets lost, and we can come back once we know more.\n",
          "**Being listed doesn't mean anyone is wrong, or that we've written to them.** These are our own open questions. AI agents did the work and no specialist has checked it. Andrew decides who to write to, using the tests in [OUTBOX.md](OUTBOX.md#before-we-email-anyone).\n",
-         "| ID | Who | How sure we are | Stage | Last changed |", "| --- | --- | --- | --- | --- |"]
-    o += [f'| [{c["id"]}](#{c["id"].lower()}) | {c["who"]} | {SURE[c["sure"]][0]} | {STAGE[c["stage"]][0]} | {last(c)} |' for c in sorted(ALL, key=order)]
+         "**We list work, not people.** Authors are credited by the name on their paper, as in any citation, and we keep no contact or personal details here. If you're listed and want something corrected or removed, [open an issue](../../issues) or use the address in [CONTRIBUTING.md](CONTRIBUTING.md), and we'll do it.\n",
+         "| ID | Work | Authors | How sure we are | Stage | Last changed |", "| --- | --- | --- | --- | --- | --- |"]
+    o += [f'| [{c["id"]}](#{c["id"].lower()}) | [{c["work"]}]({c["url"]}) | {c["authors"]} | {SURE[c["sure"]][0]} | {STAGE[c["stage"]][0]} | {last(c)} |' for c in sorted(ALL, key=order)]
     o += ["\n## What the labels mean\n"] + [f"- **{n}:** {t}" for n, t in [*SURE.values(), *STAGE.values()]] + ["\n## Details\n"]
     for c in sorted(ALL, key=order):
-        o += [f'<a id="{c["id"].lower()}"></a>', f'### {c["id"]} · {c["who"]}\n', f'{SURE[c["sure"]][0]} · {STAGE[c["stage"]][0]}\n', f'- **The question:** {c["about"]}', f'- **Why they might care:** {c["why"]}',
+        o += [f'<a id="{c["id"].lower()}"></a>', f'### {c["id"]} · {c["work"]}\n', f'{c["authors"]} · [Read it]({c["url"]})\n', f'{SURE[c["sure"]][0]} · {STAGE[c["stage"]][0]}\n', f'- **The question:** {c["about"]}', f'- **Why it might matter:** {c["why"]}',
               f'- **Before writing:** {c["before"]}', f'- **What could make us wrong:** {c["against"]}']
         if c.get("stakes"): o.append(f'- **Why it may be worth the risk:** {c["stakes"]}')
         o.append(f'- **Comes from:** {", ".join(src(i) for i in c["from"])}' + (f' and [the notes]({c["notes"]})' if c.get("notes") else ""))
@@ -63,5 +70,5 @@ def pages():
 
 if __name__ == "__main__":
     live = [c for c in sorted(ALL, key=order) if c["stage"] not in ("sent", "dropped")]
-    print(f"{len(live)} people or groups it might be worth writing to, closest to ready first. Recheck before you suggest any.\n")
-    for c in live: print(f'{c["id"]}  {c["stage"]}, sure: {c["sure"]}, last changed {last(c)}\n    {c["who"]}\n    Question: {c["about"]}\n    Before writing: {c["before"]}\n')
+    print(f"{len(live)} pieces of work it might be worth writing about, closest to ready first. Recheck before you suggest any.\n")
+    for c in live: print(f'{c["id"]}  {c["stage"]}, sure: {c["sure"]}, last changed {last(c)}\n    {c["work"]}\n    By: {c["authors"]}. {c["url"]}\n    Question: {c["about"]}\n    Before writing: {c["before"]}\n')
