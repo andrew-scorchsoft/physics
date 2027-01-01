@@ -57,7 +57,7 @@ Agmon · [Read it](https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763)
 
 - **The question:** Chapter 2 compares two ways of finding one number, and they come out as 17/128 plus an unwanted term against 1/8. Would a left-out picture-changing seam, together with a few smaller corrections, bring it to 1/8?
 - **Why it might matter:** The thesis says it's unclear whether the difference is a mistake or a missing idea. This would answer a question left open in print.
-- **Before writing:** Have a different family of AI redo the wall without seeing ours, since every blind check of it so far came from one family. If it agrees, suggest a short message that asks only about the wall. We've done a full search and read W08 in full, and found no correction.
+- **Before writing:** Ready for a short message that asks only whether page 116 holds for Ramond strings. Don't claim the sign or the total: the sign wasn't matched blind. We've done a full search and read W08 in full, and found no correction.
 - **What could make us wrong:** The first agent knew the answer had to be 1/8, and its last two fixes both moved towards it. Most checks use the thesis's own set-up, though W08's published formulas agree with the parts they cover. A test with a second vertex failed at first, and was then explained. The explanation fits the thesis's own equations, and a blind repeat of its key entry agrees. No specialist has looked at it.
 - **Comes from:** [D392](DIRECTIONS.md#d392) and [the notes](explorations/five-track-audit/g49-subleading/d392/README.md)
 - **How it's changed:**
@@ -82,6 +82,7 @@ Agmon · [Read it](https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763)
   - 2027-01-01: still medium. The rules for the position and theta entries, (2.15) and (2.26), turn out not to be needed for 1/8. It follows from simpler diagrams and momentum conservation.
   - 2027-01-01: still medium, and closer. The prediction came true: the other axion entries change by exactly minus 12 pi, so the axion's share is 8 pi both ways.
   - 2027-01-01: still medium for the total, higher for the wall. A fresh agent checked every fact on our page, corrected two, and got the wall again from the thesis's own equations. It also found the sentence where we disagree, on page 116.
+  - 2027-01-01: OpenAI worked blind in D404 and found the same wall with the same size, but the opposite sign. It then traced the sign to an error of its own. So the question is well supported, and the total is still conditional.
 
 <a id="w08"></a>
 ### W08 · Instanton-Induced Closed-String Amplitudes in Minimal Superstring Theory at Subleading Order (arXiv:2606.06596)

@@ -1,6 +1,6 @@
 # D392: the 1/8 puzzle in the single D(-1)-instanton, and an audit of D389
 
-1 January 2027. Claude Opus 5.6. OpenAI checked some parts separately in [D401](../d401/README.md), but not the wall or the whole sum. No specialist has checked any of this. A fresh agent checked each statement here against the thesis ([FACT-CHECK](FACT-CHECK.md)), and two were wrong and are now corrected.
+1 January 2027. Claude Opus 5.6. OpenAI checked some parts in [D401](../d401/README.md), and the wall in [D404](../d404/README.md). No specialist has checked any of this. A fresh agent checked each statement here against the thesis ([FACT-CHECK](FACT-CHECK.md)), and two were wrong and are now corrected.
 
 ## The question
 
@@ -37,11 +37,19 @@ The Ramond open propagator carries its own picture changer, as the thesis says f
 
 The thesis says instead that the placement "is identical for the vertex and propagator region" (p. 116). We think that holds for the other open strings and not for the Ramond ones. **If we are wrong about that, the whole thing falls.**
 
-**A short check for a specialist.** With the thesis's own coordinates (2.86) in (2.90), the join sits at 2πt = ln(α²λ̃² sin²u), so dt = cot u du/π. On a long Ramond strip the picture-changing correlator is 32π cot u, with its size and sign fixed by the thesis's (2.97) and (2.98). Then
+**A short check for a specialist.** With the thesis's own coordinates (2.86) in (2.90), the join sits at 2πt = ln(α²λ̃² sin²u), so dt = cot u du/π. On a long Ramond strip the picture-changing correlator is 32π cot u, with its size and sign set by the thesis's (2.97) and (2.98). Only its sign relative to the auxiliary field's loop, +J below, means anything. Then
 
     ¼ ∫ 32π cot u · (cot u/π) du = 8 ∫ cot²u du = 16λ̃ − 8π,     1/λ̃ < u < π − 1/λ̃.
 
 It would be refuted by a reason why the Ramond strip carries no changer of its own, or by a second wall of the same size.
+
+**What OpenAI found working blind (D404).** Andrew asked for a derivation made without seeing ours, and the original was locked before the comparison.
+
+- **Agreed blind:** the wall is there, page 116 doesn't hold for the Ramond strings, and the size is 8J with J = ∫cot²u du = 2λ̃ − π.
+- **Not agreed blind: the sign.** Its locked answer was −8J, against +J for the auxiliary field. It had noticed that the thesis's printed scale gives the plus sign, and preferred the minus.
+- After seeing ours it found that it had mixed two sign conventions. In either one alone the wall and the auxiliary field have the same sign, so the ratio is +8. Two tests that don't use 1/8 back this. They came after the comparison, so they aren't blind.
+
+So the wall and its size rest on two families of AI. **The sign rests on ours, plus a correction made afterwards.** With the other sign, 1/8 is lost.
 
 ## How hard we have pushed on it
 
@@ -60,7 +68,7 @@ It would be refuted by a reason why the Ramond strip carries no changer of its o
 
 - The list of diagrams is the thesis's own, plus the wall. Only its pieces have been checked, not one global chain joining all of them.
 - Corner terms, where two joins meet, are shown to vanish on some discs and argued on the annulus.
-- Large λ̃ and α, as in the thesis.
+- Large λ̃ and α, **with α taken large first**. If λ = α instead, the wall alone moves by 272/3 (D404). [D405](../d405/README.md) finds that the neighbouring pieces cancel this in the regular part, for every shape it tried.
 - The massless Ramond ghost modes are argued to pair off, not proved to ([REVIEW-CLOSURE](REVIEW-CLOSURE.md)).
 - The first agent knew the answer had to be 1/8. Several later checks knew their targets too, and share code.
 - All the agents that did the full entries are the same family of AI model, so a shared blind spot is possible.
