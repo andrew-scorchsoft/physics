@@ -4991,6 +4991,7 @@ Every result that still stands is either above or here.
 | [R1284](RESULTS.md#r1284) | Scoped finite-cell calculation, independent reproduction or conditional physical diagnostic; primary ingredients credited, no priority or complete physical half-order claim. |
 | [R1285](RESULTS.md#r1285) | Scoped finite-cell calculation, independent reproduction or conditional physical diagnostic; primary ingredients credited, no priority or complete physical half-order claim. |
 | [R1286](RESULTS.md#r1286) | Scoped finite-cell calculation, independent reproduction or conditional physical diagnostic; primary ingredients credited, no priority or complete physical half-order claim. |
+| [R1287](RESULTS.md#r1287) | Known physical prediction. The proposed microscopic derivation depends on a global scattering hypothesis and needs specialist review. No priority claim. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |

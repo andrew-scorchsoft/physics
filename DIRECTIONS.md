@@ -350,6 +350,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D401 · Physical closed dilatino pole assignment and residual M5 short-cycle matching](#d401) | Done | Does the disputed Agmon thesis spinor term belong to the true collective-coordinate map or external closed propagation, and can actual string-state factorisation constrain the residual M5 p8 layer? |
 | Not yet | [D402 · Mixed stretched-string transport under a cyclic auxiliary shift](#d402) | Done | Do the actual mixed disk and annulus contacts in the same cyclic picture section carry the isolated D(-1) auxiliary shift through to the D3 light density and flux-dependent rows? |
 | Not yet | [D403 · Physical higher mixed mass contact versus exact displaced spectrum](#d403) | Done | Does the joined h²wbarw contribution from the mixed and pure auxiliary tree vertices match the exact stretched-string mass in one physical separation and field chart? |
+| Not yet | [D407 · The physical marked measure in Agmon’s one-instanton annulus](#d407) | Done | Does the marked quantum pushforward and physical soft-source map leave a finite term after the Ramond wall and matched faces? |
+| Not yet | [D409 · Does the fixed-action single D-instanton saddle admit a common position cutoff?](#d409) | Idea | Can the translated BV charts of a single flat D(−1) be glued through first relative order so that the complete compact wave packet integrals are independent of the position exhaustion? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
 | Not yet | [D42 · Bound the scalar force and inverse gauge coupling](#d42) | Done | Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas? |
 | Not yet | [D43 · Can a finite detector average away the growth of a causal-set wave?](#d43) | Done | At fixed density, what happens to a signed sum over a sampled source and receiver as the receiver moves out along the light cone at fixed delay? |
@@ -5386,6 +5388,36 @@ Does the joined h²wbarw contribution from the mixed and pure auxiliary tree ver
 - **What we saw:** D402's stationary mass combination and the independent exact stretched-string spectrum suggest a direct physical matching test.
 - **Closest published work:** D402 AUX-SLOPE, QUARTIC, TRANSPORT, GROUND-RESPONSE; D390 BI-TEST, XI-WALL, W2CHI2-WAVE and live UNEQUAL-WEIGHTS. Searched: 1 January 2027: related mass calibration and stretched-string transport, remote claims and current Claude branch.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d403/README.md](explorations/five-track-audit/g49-subleading/d403/README.md)
+
+<a id="d407"></a>
+### D407 · The physical marked measure in Agmon’s one-instanton annulus
+
+**Not scored yet · Done**
+
+Does the marked quantum pushforward and physical soft-source map leave a finite term after the Ramond wall and matched faces?
+
+- **Why it matters:** This decides whether the corrected one-insertion ledger is a microscopic calculation of the scalar amplitude and tests which subtractions can transfer to D3.
+- **First step:** Calculate the Ramond complex with actual source, the CCO subtraction and the physical odd probes. Independently test the two-vertex fixture and the soft identity.
+- **What would kill it:** An undetermined common source-dependent density, an extra degeneration or an unmatched source redefinition defeats a microscopic proof even when different PCO sections agree.
+- **How it ended:** In fixed-source perturbation theory the Ramond contractible integral gives zero marked density. Physical dilatino saturation and the CCO derivative give 1/8 in both representatives assuming a single cutoff-independent saddle on wave packets. The protected five-point result tests the total independently. No construction of the global integral from a local BV action or mixed D3 conclusion.
+- **Grows from:** [R1269](RESULTS.md#r1269), [R1250](RESULTS.md#r1250)
+- **What we saw:** Andrew Ward asked to test the physical inference left by D404–D406, keeping the mixed D3 problem separate.
+- **Closest published work:** D404 sign, D405 and D406 matched regular faces, D391–392 source and measure checks, D400 charge test. The regular faces do not fix the absolute Jacobian. Searched: 1 January 2027. Active branches, Agmon annulus Ramond and collective-coordinate BV pushforward searches. D390 and D392 remain separate live work.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d407/README.md](explorations/five-track-audit/g49-subleading/d407/README.md)
+
+<a id="d409"></a>
+### D409 · Does the fixed-action single D-instanton saddle admit a common position cutoff?
+
+**Not scored yet · Idea**
+
+Can the translated BV charts of a single flat D(−1) be glued through first relative order so that the complete compact wave packet integrals are independent of the position exhaustion?
+
+- **Why it matters:** This would remove the global hypothesis from the D407 microscopic determination of the marked term. The modular test fixes the physical sum but cannot decide this implementation question.
+- **First step:** Build translated compact patches of the stationary manifold at finite stubs, including the Gaussian derivatives of a partition of unity. Bound the integrated one-source transition current on a translated compact set after packet smearing.
+- **What would kill it:** An unpaired position boundary current in the fixed physical subtraction that survives smooth translated cutoff tests defeats the proposed descent.
+- **Grows from:** [R1287](RESULTS.md#r1287)
+- **What we saw:** D407 reduces the test to polynomial growth of compactly smeared combinations on one orbit. A BRST identity at the reference solution alone does not prove that growth.
+- **Closest published work:** MSV 1907.10632 supplies local quantum vertices. Agmon 2205.00609 Appendix C assumes collective transport. D404 and D407 give sufficient Fourier criteria. Searched: 1 January 2027. Repository collective coordinate and packet searches, string field and instanton literature in D407 PRIOR, and the protected alternative in D408.
 
 <a id="d41"></a>
 ### D41 · Does the signed point response have a deterministic limiting log rate?

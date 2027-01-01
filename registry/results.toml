@@ -10943,3 +10943,12 @@ checked = "again"
 claim = "For an analytic isolated inverse kernel with nonzero root derivative, the implicit mixed source-pole derivative is −U/Z+(PW+QV)/Z²−CVW/Z³, invariant under regular scalar frame changes. First marks alone cannot determine it."
 why = "Exact implicit equation, arbitrary analytic frame polynomial check and independent review of inverse Laurent coefficients."
 weak = "A physical generic finite-momentum θ-dressed source family with this isolated root has not been established; not a physical mixed source computation."
+
+[[result]]
+id = "R1287"
+exploration = "explorations/five-track-audit/g49-subleading/d407/README.md"
+status = "conditional"
+checked = "read"
+claim = "For the fixed-source single D(−1) expansion with the specified common scattering integral, sixteen physical dilatinos and separately conserved scalar groups determine the marked coefficient a₁ = 1/8. Both dilaton representatives give C₁(5) − C₁(4) = 0. A direct transform of the protected G₃²R³ coefficient independently tests the total."
+why = "Complete-block Ramond Gaussian, two independent disc representatives, physical column replacements, full displacement subtraction and a packet argument to descend from high multiplicity. Independent agents checked the saturation, descent and signs. The scripts test local algebra."
+weak = "The local MSV gauge identity does not construct the global cutoff-independent saddle on physical packets. Protected IIB matching alone cannot exclude compensating measure terms. No specialist verification or D3 half-order inference."

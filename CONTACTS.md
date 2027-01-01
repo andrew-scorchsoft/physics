@@ -57,9 +57,9 @@ Agmon · [Read it](https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763)
 
 - **The question:** Chapter 2 compares two ways of finding one number, and they come out as 17/128 plus an unwanted term against 1/8. Does a picture-changing seam, left out of the sum, explain the difference?
 - **Why it might matter:** The thesis says it's unclear whether the difference is a mistake or a missing idea. This would answer a question left open in print.
-- **Before writing:** 1. A fresh agent that tries to break both versions together, with every entry worked out in one picture choice. 2. Check that W08 doesn't already contain the answer. We've done a full search and found no correction.
-- **What could make us wrong:** The first agent knew the answer had to be 1/8, and its last two fixes both moved towards it. Every check so far uses the thesis's own set-up. A test with a second vertex failed. The explanation fits the thesis's own equations, and a blind repeat of its key entry agrees. No specialist has looked at it.
-- **Comes from:** [D392](DIRECTIONS.md#d392) and [the notes](explorations/five-track-audit/g49-subleading/d391/PURE-SINGLE-MARK.md)
+- **Before writing:** Check the fixed-action BV reduction and the existence of a common cutoff-independent position integral across translated charts. Have the full physical argument reviewed together before considering a message.
+- **What could make us wrong:** The two dilaton representatives and the independent protected constraint now agree. The microscopic argument still assumes one common scattering integral. The target was known and no specialist has checked the joint calculation.
+- **Comes from:** [D392](DIRECTIONS.md#d392), [D407](DIRECTIONS.md#d407) and [the notes](explorations/five-track-audit/g49-subleading/d407/README.md)
 - **How it's changed:**
   - 2027-01-01: logged at low. One agent closed the gap, knowing the target.
   - 2027-01-01: low to medium. A second agent, not shown our numbers, got the same answer on three of the five pieces, signs included.
@@ -71,6 +71,7 @@ Agmon · [Read it](https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763)
   - 2027-01-01: still medium. The blind repeat agrees exactly. The position map has not been repeated blind, and nobody has tried to break both versions together.
   - 2027-01-01: still medium. A second blind repeat matched every other entry for the thesis's own vertex. With the second vertex one entry, the Ramond wall, differs from ours by 4 pi. Unresolved.
   - 2027-01-01: still medium. A direct blind calculation of the disputed Ramond wall agrees with ours, so every entry now has a blind match with both vertices. It also warns that all entries must use the same picture choice, which nobody has checked.
+  - 2027-01-01: still medium. D404 reconciled the sign. D405–6 matched the regular cutoff changes. D407 resolves the divergent two-vertex test and gets 1/8 from physical spinors under a common position integral. The protected check fixes the total only.
 
 <a id="w08"></a>
 ### W08 · Instanton-Induced Closed-String Amplitudes in Minimal Superstring Theory at Subleading Order (arXiv:2606.06596)
