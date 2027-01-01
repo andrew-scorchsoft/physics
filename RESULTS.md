@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (14 records)
+- [R1201-1400](RESULTS-1201-1400.md) (16 records)
 
 ## Index
 
@@ -1189,6 +1189,8 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1212"></a> [R1212](RESULTS-1201-1400.md#r1212) | D390 radial collar redefinition cancels in every row, but primitive interior k is not a cut generator. Finite Dirichlet link source equals boundary… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d393/REVIEW-SPLIT.md) |
 | <a id="r1213"></a> [R1213](RESULTS-1201-1400.md#r1213) | At generic conserved eight-point kinematics scalar projection ranks 105 of 594, but scalar, one tensor, two fermion and two tensor sectors together… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d393/M5-HIGHER-LOOPS.md) |
 | <a id="r1214"></a> [R1214](RESULTS-1201-1400.md#r1214) | Ordinary even-valence connected four-external graph at a regular charge-one standalone-cycle saddle has at most two charged-cycle groups with physical… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d393/M5-HIGHER-LOOPS.md) |
+| <a id="r1215"></a> [R1215](RESULTS-1201-1400.md#r1215) | For every fixed positive angle t through π/8 the simultaneous pure-adjoint rotation after mixed and odd integration fails absolutely for each k≥3 with… | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d381/IKKT-ARMS.md) |
+| <a id="r1216"></a> [R1216](RESULTS-1201-1400.md#r1216) | In the specified rational massless sector the D3 D²R² and D⁴RF² terms in their own disk units equal the pure IIB R⁴ coefficient in sphere units. Sen's… | 🔗 Conditional | ⚪ No separate check | [notes](explorations/five-track-audit/g49-subleading/d381/THREE-BULK.md) |
 
 ## Details
 
