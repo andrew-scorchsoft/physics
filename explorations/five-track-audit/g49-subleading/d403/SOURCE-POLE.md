@@ -18,7 +18,7 @@ In a residue-normalised linear reference K₀=a, the mixed derivative of the inv
 
     G_xy = 2VW/a³ + [2(PW+QV)−U]/a² + 2PQ/a + ⋯.
 
-Do not identify this double-pole coefficient with (1) alone: differentiation of the residue contributes, as do field maps and heavy source contractions. A genuine matched pair calculation must retain these extra terms. This is the spectral analogue of a Schur contact test, not a replacement for the fixed-separation weighted physical cylinder invariant A′−B in D396.
+The displayed 2PQ/a term is only the product of the retained linear source jets; higher source derivatives or U_a can contribute at the same simple-pole order. The double-pole expression is exact under the normalized linear reference and the listed local jet assumptions. Do not identify it with (1) alone: differentiation of the residue contributes, as do field maps and heavy source contractions. A genuine matched pair calculation must retain these extra terms. This is the spectral analogue of a Schur contact test, not a replacement for the fixed-separation weighted physical cylinder invariant A′−B in D396.
 
 ## Why constant-field masslessness does not settle the dressed comparison
 
@@ -29,3 +29,5 @@ For a simple formal countercontrol K=a+x+y+ηxy, the body (y=0) has the exact un
 A sufficient alternative, if available, would be an actual analytic physical mixed-BRST family with two marked supersymmetry-completed sources, transported projector and residue, and equality of (1) between corresponding dressed and undressed probes. For the genuine four-photon target we still need the eight-θ collision and fully saturated cylinder plus common fields and subtraction. See PRIOR-ART for independent primary-source limitations of marginal constant boundary deformations and broken-supersymmetry Ward identities. No claim of a global physical background or observable, no proof of c_half.
 
 Executable `check_source_pole.py`: exact implicit root coefficients, arbitrary frame transform, single-mark negative control and the distinct inverse Laurent coefficient.
+
+Independent AI review verified the implicit root and double-pole identities and flagged the need to distinguish the displayed simple-pole contribution from the full simple pole; amended wording accordingly.

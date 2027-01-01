@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (79 records)
+- [R1201-1400](RESULTS-1201-1400.md) (86 records)
 
 ## Index
 
@@ -1254,6 +1254,13 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1277"></a> [R1277](RESULTS-1201-1400.md#r1277) | In the specified displaced BCFT chart the cubic ξ¹wbarw coupling is (1−2p)α^(−2h)/4; the attached-radius contribution is an exact face derivative and… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d402/AUX-SLOPE.md) |
 | <a id="r1278"></a> [R1278](RESULTS-1201-1400.md#r1278) | For the specified regular affine auxiliary Gaussian with common contour and source maps, exact direct and exchanged contacts preserve the integrated… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d402/TRANSPORT.md) |
 | <a id="r1279"></a> [R1279](RESULTS-1201-1400.md#r1279) | For the separated geometric eight-odd Gaussian response, independent NS, R, source and vacuum slopes yield the diagnostic 4B−2D−2P_F−η; discarding the flux split in the light subtraction creates −z²/[2h(1−z²)] at J=zh. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d402/GROUND-RESPONSE.md) |
+| <a id="r1280"></a> [R1280](RESULTS-1201-1400.md#r1280) | For the specified balanced reference long-stub W²χ⁴ strip, all three regulated Wick-pair pieces sum exactly to −z_c(e) at finite pair cutoff.… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d403/SEXTIC.md) |
+| <a id="r1281"></a> [R1281](RESULTS-1201-1400.md#r1281) | An actual off-shell pure ξ¹χ⁴ compact PCO deformation gives nonzero Qξ descent away from all sewn boundaries. Its isolated pole survives a generic… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d403/PURE-AUX.md) |
+| <a id="r1282"></a> [R1282](RESULTS-1201-1400.md#r1282) | In the specified oriented mixed ξ²wbarw sewn channel the actual SWY local-coordinate X₀ contour differs from concentric global averaging. With s₀=4α²,… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d403/XI2-MIXED.md) |
+| <a id="r1283"></a> [R1283](RESULTS-1201-1400.md#r1283) | The actual lower neutral auxiliary quartet and mixed ξχχ triple Qξ overlap have correlated radius and PCO tangent terms. Retaining the tangent cancels… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d403/J1-CONTACT.md) |
+| <a id="r1284"></a> [R1284](RESULTS-1201-1400.md#r1284) | For the normalized direct displaced BCFT primary pair the stretched spectrum and BPZ overlap give exact geometric h. In a common raw chart the joined… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d403/SPECTRUM.md) |
+| <a id="r1285"></a> [R1285](RESULTS-1201-1400.md#r1285) | In a regular residue-normalized projected scalar resolvent, uniform O(h) heavy overlap precludes a static h² correction. The free DD coherent heavy… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d403/SPECTRAL-REMAINDER.md) |
+| <a id="r1286"></a> [R1286](RESULTS-1201-1400.md#r1286) | For an analytic isolated inverse kernel with nonzero root derivative, the implicit mixed source-pole derivative is −U/Z+(PW+QV)/Z²−CVW/Z³, invariant… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d403/SOURCE-POLE.md) |
 
 ## Details
 

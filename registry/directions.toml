@@ -5980,7 +5980,7 @@ verdict = "partial"
 [[direction]]
 id = "D403"
 title = "Physical higher mixed mass contact versus exact displaced spectrum"
-status = "active"
+status = "done"
 question = "Does the joined h²wbarw contribution from the mixed and pure auxiliary tree vertices match the exact stretched-string mass in one physical separation and field chart?"
 why = "An independently calibrated comparison would close or falsify a concrete remaining assumption in the SWY charge-one relative half-order problem, rather than infer zero from isolated section invariance."
 first = "Compute actual mixed sextic/contact and pure auxiliary source jets, compare the displaced BRST spectrum and canonical maps including field normalisation, and test the projected higher mass invariant."
@@ -5990,3 +5990,6 @@ spark = "D402's stationary mass combination and the independent exact stretched-
 closest = "D402 AUX-SLOPE, QUARTIC, TRANSPORT, GROUND-RESPONSE; D390 BI-TEST, XI-WALL, W2CHI2-WAVE and live UNEQUAL-WEIGHTS."
 searched = "1 January 2027: related mass calibration and stretched-string transport, remote claims and current Claude branch."
 notes = "explorations/five-track-audit/g49-subleading/d403/README.md"
+
+outcome = "Exact finite-cut balanced six-leg Wick overlap and independent NS/R triple-blob identity; actual mixed two-auxiliary finite SWY sewn tail, explicit compact pure five-leg BRST obstruction with reflection cancellation, and local neutral triple overlap and correlated PCO tangent including a matched finite transition test. Independently calibrated direct displaced BCFT spectrum, raw geometric and field-wave maps, and uniform coherent matter heavy resolvent. A two-source implicit pole test isolates required extra dressing data. Full arbitrary-chart mixed finite contacts, physical source family, global BV chain and half-order remain open."
+verdict = "partial"

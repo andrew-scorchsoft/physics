@@ -4984,6 +4984,13 @@ Every result that still stands is either above or here.
 | [R1277](RESULTS.md#r1277) | Specific scoped mixed-section calculation or conditional diagnostic; primary ingredients credited, no priority or complete physical half-order claim. |
 | [R1278](RESULTS.md#r1278) | Specific scoped mixed-section calculation or conditional diagnostic; primary ingredients credited, no priority or complete physical half-order claim. |
 | [R1279](RESULTS.md#r1279) | Specific scoped mixed-section calculation or conditional diagnostic; primary ingredients credited, no priority or complete physical half-order claim. |
+| [R1280](RESULTS.md#r1280) | Scoped finite-cell calculation, independent reproduction or conditional physical diagnostic; primary ingredients credited, no priority or complete physical half-order claim. |
+| [R1281](RESULTS.md#r1281) | Scoped finite-cell calculation, independent reproduction or conditional physical diagnostic; primary ingredients credited, no priority or complete physical half-order claim. |
+| [R1282](RESULTS.md#r1282) | Scoped finite-cell calculation, independent reproduction or conditional physical diagnostic; primary ingredients credited, no priority or complete physical half-order claim. |
+| [R1283](RESULTS.md#r1283) | Scoped finite-cell calculation, independent reproduction or conditional physical diagnostic; primary ingredients credited, no priority or complete physical half-order claim. |
+| [R1284](RESULTS.md#r1284) | Scoped finite-cell calculation, independent reproduction or conditional physical diagnostic; primary ingredients credited, no priority or complete physical half-order claim. |
+| [R1285](RESULTS.md#r1285) | Scoped finite-cell calculation, independent reproduction or conditional physical diagnostic; primary ingredients credited, no priority or complete physical half-order claim. |
+| [R1286](RESULTS.md#r1286) | Scoped finite-cell calculation, independent reproduction or conditional physical diagnostic; primary ingredients credited, no priority or complete physical half-order claim. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |
