@@ -50,6 +50,7 @@ $$
  c_\mu-\partial^0_\mu u=\mathcal L h_\mu .
 $$
 The change in the current is an identically conserved improvement. This proves the assertion about degree zero if its Ward equation holds. At the origin both $u_i$ vanish on the entire odd fibre, all their odd and wave derivatives there vanish, and $\partial^0_\mu u_1(0)=b_\mu(0)$. The only marked change at that point is the **positive even trace** in (2). This completes the proof. The argument also works with smooth local coefficients on a star-shaped patch. No inverse of a momentum transfer or assumption of flat off-shell Hamiltonians enters it.
+
 ## Identifying the trace
 
 On the body let $D_a$ be a bottom wave including its normalisation. Write $b_{\mu,a}^{x^\nu}=D_a B_a{}^\nu{}_\mu$ for its contribution to the current and $F_{ab}$ for the pair divided by $D_a D_b$. The degree-two part of (1) gives
