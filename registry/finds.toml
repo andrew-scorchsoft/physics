@@ -6915,3 +6915,27 @@ why = "Specific scope-limited pole or source-matching diagnostic; primary ingred
 [[skip]]
 result = "R1273"
 why = "Specific scope-limited pole or source-matching diagnostic; primary ingredients credited, no priority or full physical coefficient established."
+
+[[skip]]
+result = "R1274"
+why = "Specific scoped mixed-section calculation or conditional diagnostic; primary ingredients credited, no priority or complete physical half-order claim."
+
+[[skip]]
+result = "R1275"
+why = "Specific scoped mixed-section calculation or conditional diagnostic; primary ingredients credited, no priority or complete physical half-order claim."
+
+[[skip]]
+result = "R1276"
+why = "Specific scoped mixed-section calculation or conditional diagnostic; primary ingredients credited, no priority or complete physical half-order claim."
+
+[[skip]]
+result = "R1277"
+why = "Specific scoped mixed-section calculation or conditional diagnostic; primary ingredients credited, no priority or complete physical half-order claim."
+
+[[skip]]
+result = "R1278"
+why = "Specific scoped mixed-section calculation or conditional diagnostic; primary ingredients credited, no priority or complete physical half-order claim."
+
+[[skip]]
+result = "R1279"
+why = "Specific scoped mixed-section calculation or conditional diagnostic; primary ingredients credited, no priority or complete physical half-order claim."

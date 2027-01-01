@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (73 records)
+- [R1201-1400](RESULTS-1201-1400.md) (79 records)
 
 ## Index
 
@@ -1248,6 +1248,12 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1271"></a> [R1271](RESULTS-1201-1400.md#r1271) | The physical transverse dilatino OPE gives the disputed finite LP tensor in the closed collar and an additional reference-dependent QP term; the bare… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d401/DISK-POLE.md) |
 | <a id="r1272"></a> [R1272](RESULTS-1201-1400.md#r1272) | An independent arbitrary-precision torus Wick calculation of the ghost-completed second dilaton representative passes the local vertical closure sign… | 🔢 Numerical | ♻️ Rerunnable | [notes](explorations/five-track-audit/g49-subleading/d401/A27-CLOSURE.md) |
 | <a id="r1273"></a> [R1273](RESULTS-1201-1400.md#r1273) | Actual finite-tension two-open/one-closed disk and abelian four-open disk have nonzero common massive resonance poles. Their tree production integral… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d401/M5-RESIDUAL.md) |
+| <a id="r1274"></a> [R1274](RESULTS-1201-1400.md#r1274) | For the specified mixed zero-displacement disk, changing the legal cyclic neutral cubic shifts the mixed χ²wbarw contact by +a hR/4 after ordinary sewn… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d402/QUARTIC.md) |
+| <a id="r1275"></a> [R1275](RESULTS-1201-1400.md#r1275) | For the specified flat uniform mixed one-auxiliary annulus the finite-angle spin-resolved collision wall equals the compensating tadpole shift even in asymmetric sections; complete light residue is −[exp(−T(h+J))+exp(−T(h−J))]/4. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d402/FLUX-TADPOLE.md) |
+| <a id="r1276"></a> [R1276](RESULTS-1201-1400.md#r1276) | For the stated mixed five-leg χχ collar the first cyclic change factors onto the actual ξ¹ companion disk including its scale term; finite-cut even… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d402/YUKAWA.md) |
+| <a id="r1277"></a> [R1277](RESULTS-1201-1400.md#r1277) | In the specified displaced BCFT chart the cubic ξ¹wbarw coupling is (1−2p)α^(−2h)/4; the attached-radius contribution is an exact face derivative and… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d402/AUX-SLOPE.md) |
+| <a id="r1278"></a> [R1278](RESULTS-1201-1400.md#r1278) | For the specified regular affine auxiliary Gaussian with common contour and source maps, exact direct and exchanged contacts preserve the integrated… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d402/TRANSPORT.md) |
+| <a id="r1279"></a> [R1279](RESULTS-1201-1400.md#r1279) | For the separated geometric eight-odd Gaussian response, independent NS, R, source and vacuum slopes yield the diagnostic 4B−2D−2P_F−η; discarding the flux split in the light subtraction creates −z²/[2h(1−z²)] at J=zh. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d402/GROUND-RESPONSE.md) |
 
 ## Details
 

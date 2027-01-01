@@ -4978,6 +4978,12 @@ Every result that still stands is either above or here.
 | [R1271](RESULTS.md#r1271) | Specific scope-limited pole or source-matching diagnostic; primary ingredients credited, no priority or full physical coefficient established. |
 | [R1272](RESULTS.md#r1272) | Specific scope-limited pole or source-matching diagnostic; primary ingredients credited, no priority or full physical coefficient established. |
 | [R1273](RESULTS.md#r1273) | Specific scope-limited pole or source-matching diagnostic; primary ingredients credited, no priority or full physical coefficient established. |
+| [R1274](RESULTS.md#r1274) | Specific scoped mixed-section calculation or conditional diagnostic; primary ingredients credited, no priority or complete physical half-order claim. |
+| [R1275](RESULTS.md#r1275) | Specific scoped mixed-section calculation or conditional diagnostic; primary ingredients credited, no priority or complete physical half-order claim. |
+| [R1276](RESULTS.md#r1276) | Specific scoped mixed-section calculation or conditional diagnostic; primary ingredients credited, no priority or complete physical half-order claim. |
+| [R1277](RESULTS.md#r1277) | Specific scoped mixed-section calculation or conditional diagnostic; primary ingredients credited, no priority or complete physical half-order claim. |
+| [R1278](RESULTS.md#r1278) | Specific scoped mixed-section calculation or conditional diagnostic; primary ingredients credited, no priority or complete physical half-order claim. |
+| [R1279](RESULTS.md#r1279) | Specific scoped mixed-section calculation or conditional diagnostic; primary ingredients credited, no priority or complete physical half-order claim. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |
