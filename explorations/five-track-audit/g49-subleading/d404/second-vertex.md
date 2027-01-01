@@ -92,7 +92,7 @@ A diagnostic uses $K_*=-M/h$ by continuation. At fixed generic $r$, the transver
 
 ## Changing the circles
 
-For $q=e^{-\pi t_*}$, half-period translation implies $R^2=1+O(q\sin u)$ and $F(x_\pm),G(x_\pm)=-i/2+O(q)$ uniformly in the sewing angle. The first estimate follows from the ratio of $\vartheta_3$ and $\vartheta_4$ at angles differing by $2u$, equal at $u=0,\pi$. Also $P_2=16+O(q^2)$ and $F(2u)=\cot(u)/2+O(q^2\sin u)$. With bounded interpolation and bounded logarithmic derivative in (2.86), the leading graph has $q=O((\alpha L\sin u)^{-1})$, $h=\cot u+O(\alpha^{-2}/\sin u)$ and angular endpoint errors $O(\alpha^{-2}/L)$. Integrating $q/\sin u$ and $\alpha^{-2}/\sin^2 u$ bounds the error by $O(1/\alpha+L/\alpha^2)$. Use $L/\alpha^2\to0$ with $\lambda\to\infty$ for constant order.
+For $q=e^{-\pi t_*}$, half-period translation implies $R^2=1+O(q\sin u)$ and $F(x_\pm),G(x_\pm)=-i/2+O(q)$ uniformly in the sewing angle. The first estimate follows from the ratio of $\vartheta_3$ and $\vartheta_4$ at angles differing by $2u$, equal at $u=0,\pi$. Also $P_2=16+O(q^2)$ and $F(2u)=\cot(u)/2+O(q^2\sin u)$. With $f$ and $\beta f'(\beta)$ uniformly bounded in (2.86), the leading graph has $q=O((\alpha L\sin u)^{-1})$, $h=\cot u+O(\alpha^{-2}/\sin u)$ and angular endpoint errors $O(\alpha^{-2}/L)$. Integrating $q/\sin u$ and $\alpha^{-2}/\sin^2 u$ bounds the error by $O(1/\alpha+L/\alpha^2)$. Use $L/\alpha^2\to0$ with $\lambda\to\infty$ for constant order.
 
 Let $u_0=2\arctan(1/(2L))$, $U_0=\pi/2-u_0$, $I=\cot u_0-U_0=L-\pi/2+O(1/L)$. The densities below in $S$ units use the **full** interval $[u_0,\pi-u_0]$, or twice the integral over the left half.
 
