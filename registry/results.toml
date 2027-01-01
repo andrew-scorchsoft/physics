@@ -10961,3 +10961,21 @@ checked = "read"
 claim = "At first relative order a single residual translation Ward identity with independent even and odd physical gradients makes the positive-wave coefficients of the formal D(−1) density translation covariant by a reparametrisation. The only marked change at the reference fibre is the positive even trace. With regular MSV sewing and the specified stabiliser prescription, the D407 scattering increment gives a₁ = 1/8 in both representatives."
 why = "Graded contraction homotopy, projected hard sphere plus exact hard compensation, ordered Chan–Paton ghost algebra, and a finite mixed disc strip. Independent hostile checks and direct column replacements. No protected input fixes an entry."
 weak = "A formal scattering construction in a tadpole-cancelled vacuum with regular factorising vertices and the coincident rigid quotient. It does not establish convergence of finite raw field shifts, arbitrary off-shell source schemes, or the unmarked vacuum measure. No specialist check."
+
+[[result]]
+id = "R1289"
+exploration = "explorations/five-track-audit/g49-subleading/d419/README.md"
+status = "conditional"
+checked = "read"
+claim = "Under local D3/IIB massless matching, graviton gauge invariance fixes the constant and linear displacement jets after lower matching. Physical open conversion then equates the nonzero Fourier ratios to the disk of R², D²RF² and D⁴F⁴. With the protected curvature reference the charge-one relative half-order is zero."
+why = "Two reconstructions of the mixed residue, an independent regularity argument at intersecting soft poles, unequal-invariant RR disk checks and an independent challenge to the one-bulk polynomial and tilt constraint."
+weak = "Requires a complete neutral leading action, local hard matching, no extra singular sector and the protected curvature identification for the absolute answer. The implied higher-charge ratio conflicts with SWY v1 (4.24). No specialist review."
+
+[[result]]
+id = "R1290"
+exploration = "explorations/five-track-audit/g49-subleading/d419/SOURCE.md"
+status = "conditional"
+checked = "software"
+claim = "Two endpoint profiles give finite relative odd disk terms differing by one half per end. The geometric singleton and crossed-pair transport cancel the projected term at w=9/10 under the specified tree and moment assumptions."
+why = "Free spin charges, two principal-value orders, regulated mixed pole subtraction, exact moment identities and a separate normal-collision integral with circular and elliptical excisions."
+weak = "Local prescription only. Joint shrinking necks, finite source and measure calibration and quantum sewing remain open. The on-shell comparison uses none of these finite parts."
