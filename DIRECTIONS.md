@@ -339,6 +339,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D391 · Independent background-variation and duality routes to the physical D3 instanton source defect](#d391) | Done | Can an independent Ward, effective-action or dual description resolve the D379 background-source defect or give an invariant obstruction, without assuming D390's physical marked-disk gluing? |
 | Not yet | [D393 · Independent physical endpoint, massless factorisation and compact-radius tests of the D3 source theorem](#d393) | Done | Can the exceptional long-distance channels, fixed-charge soft Ward and physical modulus variation be closed independently of the live D390 marked open-closed string gluing, or can the missing physical data be isolated? |
 | Not yet | [D394 · Independent physical soft-source consistency and exceptional-channel tests](#d394) | Done | Can the live D390/D392 physical-source ledger be completed or falsified through common tangent gauge, invariant mixed-field rescaling, exceptional recoil and uniform soft-limit control? |
+| Not yet | [D395 · Independent common-density transfer and uniformity audit](#d395) | Done | Does the physical sewn light density transfer between R², D²RF² and D⁴F⁴, and which physical exceptions can survive the polynomial half-order expansion? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
 | Not yet | [D42 · Bound the scalar force and inverse gauge coupling](#d42) | Done | Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas? |
@@ -5204,6 +5205,22 @@ Can the live D390/D392 physical-source ledger be completed or falsified through 
 - **What we saw:** The 1 January live Claude D390 reports now agree on the no-leg curved seam cancellation. Andrew asked for complementary focused native review to close the remaining physical gap.
 - **Closest published work:** Live D390 LEDGER, MU-SEAM and D392 BLIND-MU, D391 GENERAL-RAY; D379, D389, D393, SWY 2602.21281v1. Searched: 1 January 2027: tools/active.py, tools/related.py dilaton, recoil, field redefinition, plus live Claude branch. D390 and D392 reserved to Claude; D394 distinct.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d394/README.md](explorations/five-track-audit/g49-subleading/d394/README.md)
+
+<a id="d395"></a>
+### D395 · Independent common-density transfer and uniformity audit
+
+**Not scored yet · Done**
+
+Does the physical sewn light density transfer between R², D²RF² and D⁴F⁴, and which physical exceptions can survive the polynomial half-order expansion?
+
+- **Why it matters:** D390's overdetermined protected controls would settle the half-order if H1/H2 hold. Independent attack on shared hypotheses complements live microscopic vertex work.
+- **First step:** Audit D390 controls and D394 independently; test transfer through preserved supercharges, topology, external insertion multiplicities, IR and full reduced density. Avoid duplicating Claude's live W6/W4F and mixed marked disks.
+- **What would kill it:** A physical proof/counterexample, or sharply stated necessary matching conditions backed by exact independent checks, not another assertion of H1/H2.
+- **How it ended:** The corrected dressed-source invariant needs both separated slopes or their matched combination; explicit regular reduced countermodel defeats the first slope alone. Independent calibration, odd orbit Jacobian, uniform Ward flux and mixed-tail bounds, conditions on analytic closed complements, and protected multipoint scalar/no-force diagnostics. Full physical source transfer, uniformity and half-order remain open.
+- **Grows from:** [R1217](RESULTS.md#r1217), [R1218](RESULTS.md#r1218), [R1219](RESULTS.md#r1219)
+- **What we saw:** Andrew asked for complementary Dot work while Claude continues D390.
+- **Closest published work:** D390 CONTROLS-ROUTE (live branch), D394 RESCALING and PROMOTION, D315, D367, SWY and LSWY. Searched: 1 January 2027: live Claude branch, tools/related.py dilaton and factorisation, D394.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d395/README.md](explorations/five-track-audit/g49-subleading/d395/README.md)
 
 <a id="d40"></a>
 ### D40 · Is the typical exponential rate positive for signed count weights?

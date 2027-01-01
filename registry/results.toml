@@ -10384,3 +10384,66 @@ checked = "again"
 claim = "Regular retained odd saturation and Hopf angular parity remove selected one-annulus and triplet joined-source hard contributions. Under the stated regular physical residue and derivative assumptions the tested ordinary open soft cuts cannot neutralize additional broken-charge soft powers. A formal joined singlet theta-eight hard source still supplies a countermodel to exclusion by grading alone."
 why = "Exact oriented vertex counting, odd-saturation and angular tests, LSWY physical B1,1 and shifted open-cut soft-degree bounds."
 weak = "No physical new vertex, exact exceptional canceled-pole, nonuniform or full Ward statement; see hostile review for qualifications."
+
+[[result]]
+id = "R1225"
+exploration = "explorations/five-track-audit/g49-subleading/d395/MOMENT-DIAGNOSTIC.md"
+status = "proved"
+checked = "again"
+claim = "For the specified regular wrong-dressing and shared leading moment class, the labelled angular pair correction has I(w)=−d′+20(1−w)ε₁+(10w−9)ε₂. Under the full integrated superamplitude Ward/Bose reduction ε₂=2ε₁, the exact decisive combination is 9ΔS₂−21ΔS₁/2. A formal reduced polynomial counterexample passes all five controls and ΔS₁=0 while ΔS₂=4/9 and I=4."
+why = "Independent exact gamma and sphere moments, two generic conserved spinor assemblies, rank and countermodel checks."
+weak = "No actual physical string vertex or full hard amplitude/density matching; additional angular tensors or nonuniform terms may change the class."
+
+[[result]]
+id = "R1226"
+exploration = "explorations/five-track-audit/g49-subleading/d395/CALIBRATION.md"
+status = "proved"
+checked = "again"
+claim = "In the stated multiplicative separated-row map, the corrected slope combination C shifts by 3(m−b−t) under density and bottom/top photon maps and is invariant under common radial reparametrisation with its Jacobian. Independent scalar maps add 9(s_b+s_t)/2 on hard-amplitude identification; the sharp uniform slope-error weight sum is 45."
+why = "Exact radial Jacobian and source multiplicity algebra, independent primary-branch referee."
+weak = "These maps are diagnostic, not independent physical perturbations. Complete sourced coordinate transport and finite contacts remain necessary."
+
+[[result]]
+id = "R1227"
+exploration = "explorations/five-track-audit/g49-subleading/d395/SEWING.md"
+status = "proved"
+checked = "again"
+claim = "The original odd coordinate shift δθ=Mε carries inverse det M in the adapted orbit measure. The θ-degree weighted Ward defect reconstructs the exact difference between integrated amplitude and fixed-slice factorisation. Regular raw polynomial coordinate currents within the specified standard saturation and grade have strict radial/normal endpoint margins; pure-DD or singular currents require separate exclusion."
+why = "Independent exterior algebra and endpoint integral, analytic inequality and exact census; explicit corner negative control."
+weak = "Not a derivation of the full microscopic Ward currents, source-dependent Berezinian, or common BV integration cycle."
+
+[[result]]
+id = "R1228"
+exploration = "explorations/five-track-audit/g49-subleading/d395/SUPER-VERTEX.md"
+status = "conditional"
+checked = "again"
+claim = "For the stated physical closed-pole geometric Ward and common leading separated saturation, a uniformly analytic photon-dependent contact costs relative h^(j+3ℓ/4), with the lone potential analytic order-h block absent at χ=0 by covariance. A pole-free entire Fourier kernel integrated down to zero closed proper time can still behave as 1/h, producing the target slope in a formal joined source."
+why = "Independent homogeneity, local spin/SU4 character, finite partition check and exact heat-kernel counterexample."
+weak = "The actual retained open complement, hard contacts and physical source chart may fail the uniform analytic condition."
+
+[[result]]
+id = "R1229"
+exploration = "explorations/five-track-audit/g49-subleading/d395/IR-UNIFORM.md"
+status = "conditional"
+checked = "again"
+claim = "Anchored ordinary soft graph power counting has a positive IR margin with kinetic/valence bounds for every reduced soft contraction, even repeated momenta. The standard SWY single regular mixed correction cannot promote its fixed-separation tail to order q=√a in any of the three comparison rows; a formal pure-DD n=0 disk can supply order q or q log q."
+why = "Exact incidence ranks and graph degree, independent repeated-line integrals, gamma moment/tail estimates with hostile checks."
+weak = "Hard pullback insertions, pure-DD marked λ-rich sources, cancelled poles and derivative quotients require separate matching; no full H1 proof."
+
+[[result]]
+id = "R1230"
+exploration = "explorations/five-track-audit/g49-subleading/d395/BPS-TRANSFER.md"
+status = "conditional"
+checked = "again"
+claim = "The actual bottom scalar W² disk momentum slope confirms the earlier D313 protected amplitude prediction. For the stated local scalar-only same-chirality F-term and common-source class, comparisons of protected multipoint scalar rows isolate independent reduced moments of a W²/χ² source discrepancy; a nonidentical top scalar may be held fixed in N=3,4 rows."
+why = "Independent source comparison, exact moment and labelled null-momentum invariant checks and hostile review."
+weak = "Requires matched analytic hard subtraction, scalar-sector soft theorem, common leading position phase and source-map/vertex census; no photon dressing or BPS stationary proof."
+
+[[result]]
+id = "R1231"
+exploration = "explorations/five-track-audit/g49-subleading/d395/LITERATURE.md"
+status = "proved"
+checked = "again"
+claim = "On the parallel D3 warped probe the specified pure extrinsic-curvature quartic KΩ equals 96 times the squared projected electric five-form scalar U². A bosonic coefficient shift can be hidden by the compensating five-form term in this test without affecting the flat four-open amplitude."
+why = "Primary covariant D3 action and exact Lorentz-matrix and explicit projected index-contraction checks."
+weak = "An algebraic degeneracy on a BPS geometry, not an allowed full supersymmetric string countervertex; neutral and mixed completion not fixed."
