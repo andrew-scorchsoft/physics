@@ -101,10 +101,10 @@ Not audited: the Schiffer-form sign -h_i d log a_i, and the D386 annulus convent
 ## Averaged dilaton reduction (PROVED algebra, CONDITIONAL on the axion Ward)
 
 With U=A+iD, V=A-iD and covariant marks, the two orders are A_aa+A_dd ± i(A_{d|a}-A_{a|d}), and both targets are y²(F_xx+F_yy). If
-A_aa=y²F_xx-A_d, the average is **E_avg=[Q₁√y](A_dd-A_d-y²F_yy)**. This needs both orders to hold, and the connection pole to carry the actual A_d.
+A_aa=y²F_xx-A_d, the average is **E_avg=[Q₁√y] (A_dd-A_d-y²F_yy)**. This needs both orders to hold, and the connection pole to carry the actual A_d.
 The R_d, C_d identity is exact.
 
-**Warning found here.** Let f=1+c/√y, r=[Q₁/√y]R_d, C=[Q₁√y](C_d-R_d). Then E=-4πr-2πc+C. D379's own relation E=-2πc turns this into C=4πr, with c
+**Warning found here.** Let f=1+c/√y, r=[Q₁/√y]R_d, C=[Q₁√y] (C_d-R_d). Then E=-4πr-2πc+C. D379's own relation E=-2πc turns this into C=4πr, with c
 cancelled. So the raw marks r and C only test D379. They give c_half only if evaluated as *deficits* from Q₁Df, or if the single-mark Ward r=-c/2 is
 shown separately; then c=-C/(2π).
 

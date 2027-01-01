@@ -81,6 +81,8 @@ Andrew has emailed these people about things we found. If a reply comes in, star
 
 ## Before we email anyone
 
+People we might write to one day, and how sure we are so far, are in [CONTACTS.md](CONTACTS.md).
+
 We want to help physics move forward. Sometimes that means telling someone about an error in a paper or a dataset, or a small finding they'd value. But every message lands on a busy person who has given years to their subject. Many physicists are probably already getting AI-written messages from people outside the field, and that must be frustrating. So an email has to earn their time.
 
 **Only suggest one if it passes one of these tests**

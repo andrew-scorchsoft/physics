@@ -88,6 +88,8 @@ You can work out the layout from `README.md`. This file only holds what you can'
 
 **If you want to suggest an email, or Andrew mentions one**
 - Physicists are busy people who deserve our respect, and they probably get plenty of AI-written messages already. Only suggest an email if we're very sure and it matters, or if the value to physics clearly outweighs bothering them. The tests and checks are in `OUTBOX.md`, under "Before we email anyone".
+- Log anyone our work might matter to in `registry/contacts.toml` as soon as you spot them, even if we're unsure. Say how sure we are and what has to happen before Andrew writes. When the work moves, update the entry and add a line to its `history`. Write `about` as a question, because the page is public.
+- If Andrew asks whether there's anyone to contact, run `python tools/contacts.py`. Take the entries closest to ready, do what their `before` line asks, then update them and say which are worth a message now, if any.
 - Read `OUTBOX.md` first. It says who we've written to, what we said and what to do next. Add new messages there, but never email addresses or the text of replies.
 - To draft one, use the `draft-email` skill in `.claude/skills/draft-email`. It has Andrew's style, the checks, and how to save it in their Gmail with the paper attached. Never send it: Andrew does that.
 

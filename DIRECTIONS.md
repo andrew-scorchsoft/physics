@@ -5186,7 +5186,6 @@ Do the D389 source inversion, j² cancellation, connected real-dilaton calibrati
 - **Grows from:** [R1187](RESULTS.md#r1187), [R1188](RESULTS.md#r1188), [R1190](RESULTS.md#r1190), [R1192](RESULTS.md#r1192), [R1193](RESULTS.md#r1193), [R1194](RESULTS.md#r1194)
 - **What we saw:** D389 asks for independent hostile checks before its identities carry physical weight. Andrew asked for an independent reverse attack alongside D390, and for both to run in parallel.
 - **Closest published work:** D389 RR-DUALIZATION, RR-LSZ, DILATON and DUAL-CUT; D379 COMPARISON; D383 HOSTILE-BACKGROUND. Searched: 1 January 2027: tools/related.py and the D379 to D389 reports; literature search running with this round.
-- **Working notes:** [Claimed as D391 on this branch; renumbered because main used D391 for the independent background-variation routes.](Claimed as D391 on this branch; renumbered because main used D391 for the independent background-variation routes.)
 
 <a id="d393"></a>
 ### D393 · Independent physical endpoint, massless factorisation and compact-radius tests of the D3 source theorem

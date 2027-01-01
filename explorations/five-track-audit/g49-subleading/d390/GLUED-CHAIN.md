@@ -30,7 +30,7 @@ The vertical term is explicit: ∂_r⟨X(r) V V A⟩ = −½⟨∂ξ(r) V V B⟩
 
 The superghost part contains no c (Mamade §4 says the same), so it is killed by even **one** mark antighost. With no mark antighost there is a real contact:
 
-    X(r)∂c(p) ~ ½ηe^{2φ}(r)/(r−p)³ − ¼[e^{2φ}∂η + ∂(e^{2φ}η)](r)/(r−p)².
+    X(r)∂c(p) ~ ½ηe^{2φ}(r)/(r−p)³ − ¼[e^{2φ}∂η + ∂(e^{2φ}η)] (r)/(r−p)².
 
 Suppose the PCO jumps from r₁ to r₂ as the mark crosses a closed wall ∂U. The wall contributes [K(r₁)−K(r₂)]∮_{∂U}A/(2πi). This exactly replaces K(r₁) by K(r₂) in the bulk curvature over U. In a linear frame it is zero. So crossing leaves no residue. PROVED for this face, by the contraction above and Stokes.
 

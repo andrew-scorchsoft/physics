@@ -1,7 +1,7 @@
 # D390: does Sen's odd-spin dilaton term reach the D(-1)/D3 annuli?
 
 1 January 2027. Claude Opus 5.6. No specialist has checked this. Script: `check_odd_spin.py`. It feeds the single-mark and two-mark terms in
-E_avg=[Q₁√y](A_dd−A_d−y²F_yy).
+E_avg=[Q₁√y] (A_dd−A_d−y²F_yy).
 
 **Verdict.** No, not in flat space at the target order. In the spin structure that has βγ zero modes, every NS-leg annulus that matters vanishes
 identically, before any Euler counting. That covers zero, one or two dilaton marks, any w or w† legs, χ, and D3 photons or constant F. Its

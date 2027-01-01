@@ -21,7 +21,7 @@ Conventions: D = y∂_y at fixed M²=√y/α', so α'∝y^(1/2). R = w†w, h = 
 
 ## What raw marks can and cannot say
 
-I rechecked the algebra in [D391 SOURCE-AUDIT](../d391/SOURCE-AUDIT.md). With f=1+c/√y, r=[Q₁/√y]R_d and C=[Q₁√y](C_d−R_d),
+I rechecked the algebra in [D391 SOURCE-AUDIT](../d391/SOURCE-AUDIT.md). With f=1+c/√y, r=[Q₁/√y]R_d and C=[Q₁√y] (C_d−R_d),
 
     E_avg = −4πr − 2πc + C.                                                        (1)
 
