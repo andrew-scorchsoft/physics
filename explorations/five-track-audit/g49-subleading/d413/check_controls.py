@@ -56,3 +56,13 @@ xx=s.symbols('X')
 # Δ/s = ((1-β²)/4 - x(1-x))
 assert s.simplify(s.integrate(((1-beta**2)/4-xx*(1-xx))**2,(xx,(1-beta)/2,(1+beta)/2))-beta**5/30)==0
 print('PASS M5 self-duality, tensor contraction, threshold integral')
+# Local horizontal broken-current charge enumeration (SWY bosonization).
+from collections import Counter
+spins=[a+b for a in [(1,1),(-1,-1)] for b in [(1,1,1),(1,-1,-1),(-1,1,-1),(-1,-1,1)]]
+exp=lambda a,b:(sum(i*j for i,j in zip(a,b))-1)//4
+assert Counter(exp(a,b) for a,b in itertools.combinations(spins,2))=={-1:12,0:16}
+for N in [2,4,8]:
+ raw=[s.Rational(N,2)+sum(exp(a,b) for a,b in itertools.combinations(sub,2)) for sub in itertools.combinations(spins,N)]
+ print('raw endpoint degree N=',N,'min=',min(raw))
+ assert min(raw)=={2:0,4:-2,8:-8}[N]
+print('PASS raw charge powers; cancellation requires summed Ward identity')
