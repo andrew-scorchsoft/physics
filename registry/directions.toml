@@ -6038,3 +6038,16 @@ searched = "1 January 2027. Active branches, annulus and collective coordinate s
 notes = "explorations/five-track-audit/g49-subleading/d411/README.md"
 outcome = "A single translation Ward identity and split physical gradients give a formal marked density on the translated orbit. The forced hard sphere acts once. Its exact part and the rigid equation-of-motion term change residual currents. A finite nonzero NSNS hole strip cancels under reversed transport. Both local ledgers give a₁ = 1/8 in the stated perturbative prescription. No general equality of frozen off-shell measures, vacuum calculation or D3 inference."
 verdict = "partial"
+[[direction]]
+id = "D425"
+title = "Where would the charge-two discrepancy enter the graviton conversion test?"
+status = "active"
+question = "At charge two can the SWY v1 four-photon coefficient factorise with the protected curvature coefficient in the same nonsoft two-form and soft graviton experiment?"
+why = "The candidate multipliers are 1 and 3/2. A surviving physical term could also invalidate the transfer of the charge-one half-order."
+first = "Measure the two-form conversion residue in the one-bulk three-open amplitude on the charge-two cycle, and its first displacement derivative with the mixed amplitude subtracted. Keep the two separated centres and the reducible closed channel through that subtraction."
+kill = "A mismatch only in an amputated contact or a different basis of external states does not distinguish the two answers. Require a common physical residue or an identified extra singular term."
+from = ["R1148"]
+spark = "The first derivative in D419 fixes the polynomial left free by the constant soft test. SWY (4.24) would require a different coefficient at charge two if the protected curvature value is used."
+closest = "D387 tests the charge-two transverse boundary. D419 tests the physical graviton and open conversion poles. SWY 2602.21281v1 (4.24), (5.3) and Compagnin and Schachner 2612.31208 §5.2."
+searched = "1 January 2027. D419 PRIOR and searches for charge-two, two-instanton and graviton amplitudes. No common charge-two conversion measurement found."
+notes = "explorations/five-track-audit/g49-subleading/d425/README.md"
