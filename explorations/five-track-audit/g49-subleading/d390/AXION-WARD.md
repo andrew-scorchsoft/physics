@@ -4,6 +4,12 @@
 
 Sources opened: [SWY 2602.21281v1](https://arxiv.org/abs/2602.21281v1), [MSV 1907.10632v2](https://arxiv.org/abs/1907.10632v2), [Agmon et al. 2205.00609v1](https://arxiv.org/abs/2205.00609v1), [MZ 2506.00120v2](https://arxiv.org/abs/2506.00120v2). Builds on D389 RR-DUALIZATION, RR-LSZ, AXION-POLES, TAILS, COMMON-RAY, on D388 CONSTANT-AXION-LEDGER and POTENTIAL-FINAL, on D379 BOUNDARY, and on [D348 RR-DISK](../d348/RR-DISK.md).
 
+> **After a hostile referee, same day ([REVIEW-AXION](../d391/REVIEW-AXION.md)).** The Ward stands, still CONDITIONAL. Changes to this page:
+> equation (1) omits a boundary (Gauss flux) term, so "exactly {T}_D" needs decaying fluctuations or the usual LSZ rule. H1 is overstated: the
+> constant shift moves only the free field. H2 is resolved for the axion: Agmon's ghost-measure factor leaves no non-derivative real-axion
+> coupling in MSV, given regular overlaps. Convergence in H3 is proved for polynomial vertices by scaling. What remains of H3 is analyticity
+> of the massive disks near q=h=0 and a uniform bound at h≳1, massive sums included. "J bounded" holds only after photon poles are removed.
+
 ## Verdict
 
 **CONDITIONAL, on H1–H5 below.** At fixed smooth vacuum and generic fixed second momentum p, the amputated soft axion gives
