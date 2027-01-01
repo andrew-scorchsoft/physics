@@ -10213,3 +10213,21 @@ checked = "again"
 claim = "After linear kinetic/direct source subtraction, no residual constant normal flux arises from the bounded regular complete internal multi-tube asymptotic class; pure D3 normal Einstein kinetic density is warp-independent and calibrated D381 cylinder flux recombines exactly across long/short cut."
 why = "Primary supergravity and cylinder checks, independent convolution and flux estimates, explicit single-segment countermodel with nonzero monopole."
 weak = "Matched physical external/exceptional source and uniformly complete opposite-chiral tube content are not established; no full E decision."
+
+[[result]]
+id = "R1215"
+exploration = "explorations/five-track-audit/g49-subleading/d381/IKKT-ARMS.md"
+status = "proved"
+checked = "read"
+claim = "For every fixed positive angle t through π/8 the simultaneous pure-adjoint rotation after mixed and odd integration fails absolutely for each k≥3 with k>cot²(2t), including both derivative marks."
+why = "Two lowering matrices with a common root give growth with stationary imaginary action. Variation of a weight excludes cancellation of the two marks, including at π/12."
+weak = "Strict inequality and the stated Euclidean fibre period. The original derivation had AI review. Other joint contours remain open."
+
+[[result]]
+id = "R1216"
+exploration = "explorations/five-track-audit/g49-subleading/d381/THREE-BULK.md"
+status = "conditional"
+checked = "author"
+claim = "In the specified rational massless sector the D3 D²R² and D⁴RF² terms in their own disk units equal the pure IIB R⁴ coefficient in sphere units. Sen's input gives b₂=4π√k σ₋₂(k) at leading positive charge."
+why = "After cancelling the bulk tension sewing, the open constraints leave two homogeneous solutions. The collinear little group removes both. The double open residue is nonzero."
+weak = "Requires the stated locality, fixed lower vertices, massless cuts and Ward identities. Physical review incomplete. No determination of the independent four-photon source."

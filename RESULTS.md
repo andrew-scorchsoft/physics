@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (5 records)
+- [R1201-1400](RESULTS-1201-1400.md) (7 records)
 
 ## Index
 
@@ -1180,6 +1180,8 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1203"></a> [R1203](RESULTS-1201-1400.md#r1203) | Exact marked product/quotient identities show unmarked neutral matching does not fix enhanced real-dilaton deficit; actual adjacent D7 reference-source… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d391/REFERENCE-JETS.md) |
 | <a id="r1204"></a> [R1204](RESULTS-1201-1400.md#r1204) | D362 positive reconstructed degree-ten kernel has an exact critical cutoff transition for a₀=1+η/√y; at η=0 scaled value is (8/3−√2−asinh(1))/π. With… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d391/REVIEW-THETA.md) |
 | <a id="r1205"></a> [R1205](RESULTS-1201-1400.md#r1205) | After linear kinetic/direct source subtraction, no residual constant normal flux arises from the bounded regular complete internal multi-tube… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d391/ASYMPTOTIC-FLUX.md) |
+| <a id="r1215"></a> [R1215](RESULTS-1201-1400.md#r1215) | For every fixed positive angle t through π/8 the simultaneous pure-adjoint rotation after mixed and odd integration fails absolutely for each k≥3 with… | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d381/IKKT-ARMS.md) |
+| <a id="r1216"></a> [R1216](RESULTS-1201-1400.md#r1216) | In the specified rational massless sector the D3 D²R² and D⁴RF² terms in their own disk units equal the pure IIB R⁴ coefficient in sphere units. Sen's… | 🔗 Conditional | ⚪ No separate check | [notes](explorations/five-track-audit/g49-subleading/d381/THREE-BULK.md) |
 
 ## Details
 
