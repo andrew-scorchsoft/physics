@@ -29,7 +29,8 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0401-0600](RESULTS-0401-0600.md) (198 records)
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
-- [R1001-1200](RESULTS-1001-1200.md) (194 records)
+- [R1001-1200](RESULTS-1001-1200.md) (200 records)
+- [R1201-1400](RESULTS-1201-1400.md) (5 records)
 
 ## Index
 
@@ -1168,6 +1169,17 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1192"></a> [R1192](RESULTS-1001-1200.md#r1192) | The matched pure connected real-dilaton double mark equals the single normalised charge mark, and conditional full axion Ward reduces averaged… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d389/DILATON.md) |
 | <a id="r1193"></a> [R1193](RESULTS-1001-1200.md#r1193) | On the constructed product shifted ghost-mark fibre, stable regular six-BCC decorated hard chain has relative Euler weight 2 including allowed… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d389/GLUING.md) |
 | <a id="r1194"></a> [R1194](RESULTS-1001-1200.md#r1194) | The formal charge-one torus kernel saddle split yields opposite apparent half-powers ±1/(4π); shift cut tunes them, and a single fixed charge-one cut… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d389/DUAL-CUT.md) |
+| <a id="r1195"></a> [R1195](RESULTS-1001-1200.md#r1195) | For any connected compactified ordinary graph with zero external KK momentum, a positive-length charge-one Gaussian equality requires a standalone unit… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d391/GRAPH-SADDLES.md) |
+| <a id="r1196"></a> [R1196](RESULTS-1001-1200.md#r1196) | The actual regulated reconstructed D362 degree-ten derivative has exclusively collapsed regular charge-one saddles and leading coefficient (4π)^−4 ℓ^−1… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d391/THETA-CHARGE-ONE.md) |
+| <a id="r1197"></a> [R1197](RESULTS-1001-1200.md#r1197) | At a forest-contracted charge-one equality the essential collapsed-edge positive cone is coercive, even when rank deficient; a compact smooth local… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d391/REVIEW-GRAPH-FACES.md) |
+| <a id="r1198"></a> [R1198](RESULTS-1001-1200.md#r1198) | The charged analytic Poincaré extension of D380 changes a single selected finite-action half-order coefficient with all other conventional asymptotic… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d391/MODULAR-CUSP.md) |
+| <a id="r1199"></a> [R1199](RESULTS-1001-1200.md#r1199) | A globally analytic even Maass mixture with exact zero neutral Fourier mode allows nonzero charge-one half-order while preserving any finite… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d391/MODULAR-CUSP.md) |
+| <a id="r1200"></a> [R1200](RESULTS-1001-1200.md#r1200) | In a trivial Page patch the bulk shift/CS and D3 characteristic charges admit an exact constant axion ledger; after known external poles direct-source… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d391/PAGE-WARD.md) |
+| <a id="r1201"></a> [R1201](RESULTS-1201-1400.md#r1201) | Static flat matter frame transport conjugates the RNS and retained structures including free/seam PCOs with absolute disk/sphere normalizations when… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d391/TARGET-SCALE.md) |
+| <a id="r1202"></a> [R1202](RESULTS-1201-1400.md#r1202) | Exact elementary D3 cubic form-factor correction starts quadratic in the pair invariant; balanced four-photon ordinary duality-frame curvature cannot… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d391/SOFT-GEOMETRY.md) |
+| <a id="r1203"></a> [R1203](RESULTS-1201-1400.md#r1203) | Exact marked product/quotient identities show unmarked neutral matching does not fix enhanced real-dilaton deficit; actual adjacent D7 reference-source… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d391/REFERENCE-JETS.md) |
+| <a id="r1204"></a> [R1204](RESULTS-1201-1400.md#r1204) | D362 positive reconstructed degree-ten kernel has an exact critical cutoff transition for a₀=1+η/√y; at η=0 scaled value is (8/3−√2−asinh(1))/π. With… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d391/REVIEW-THETA.md) |
+| <a id="r1205"></a> [R1205](RESULTS-1201-1400.md#r1205) | After linear kinetic/direct source subtraction, no residual constant normal flux arises from the bounded regular complete internal multi-tube… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d391/ASYMPTOTIC-FLUX.md) |
 
 ## Details
 
