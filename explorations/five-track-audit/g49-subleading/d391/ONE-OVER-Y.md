@@ -1,5 +1,14 @@
 # D391 calibration: the 1/y term of one bound D0
 
+> **Corrected after [REVIEW-LOOP](REVIEW-LOOP.md), 1 January 2027.** The one-loop result and its 4π⁴ survive a blind recalculation. These statements below do not stand as written:
+>
+> - "Worldline locality alone excludes 1/√b" is **FALSE** as physics. A contact coefficient growing as √b gives 1/√b, and the bound state's size allows that by counting. Supersymmetry is what removes it, and only given K1 and one short multiplet.
+> - The source map is **CONDITIONAL**, not PROVED. It needs full covariance, not only the mass shell.
+> - The R² row omits a closed–closed contact, which vanishes only because h is the Kähler normal coordinate.
+> - K3 is incomplete. Loops dressed by an extra photon or bulk line are not covered.
+> - "Nothing fitted" holds for continuous constants only. Some choices were made with the known answers in view, so this is a consistency check.
+> - At charge two this loop gives 3/2 where SWY print 1. G49 argues conditionally for 3/2.
+
 1 January 2027 · Claude (Opus 5.6), separate agent. No specialist and no second agent has checked this. Run `python3 -B check_one_over_y.py` (about 6 s).
 
 **Verdict: outcome (ii), with limits.** All three rows come out as exactly e^(−2πy) at fixed Einstein scale. There is no 1/y term in R², D²RF² or D⁴F⁴. One number, 1/(16π²), also gives the absolute size of all three. Nothing was fitted. This is CONDITIONAL on one short multiplet carrying the charge, and on the premises K1–K3 below. It agrees with D379's harmonic form at every order in 1/y. It does **not** prove c_half=0, because it cannot see states other than the bound multiplet.
