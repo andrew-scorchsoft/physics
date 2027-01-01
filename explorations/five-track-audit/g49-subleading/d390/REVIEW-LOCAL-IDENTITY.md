@@ -1,7 +1,7 @@
 # D390: hostile review of LOCAL-IDENTITY
 
 1 January 2027. Claude Opus 5.6, task "refproof". No specialist has checked this. Script: `check_review_local_identity.py` (16 s).
-Opened: [LOCAL-IDENTITY](LOCAL-IDENTITY.md) and its script, [FULL-NECK](FULL-NECK.md) and its script, [THETA-DRESS](THETA-DRESS.md) and [its review](REVIEW-THETA-DRESS.md), [BIASED-SCHUR](BIASED-SCHUR.md), [CYLINDER](CYLINDER.md), and Sen [2104.11109v3](https://arxiv.org/abs/2104.11109) §6 with footnote 10.
+Opened: [LOCAL-IDENTITY](LOCAL-IDENTITY.md) and its script, [FULL-NECK](FULL-NECK.md) and its script, [THETA-DRESS](THETA-DRESS.md) and [its review](REVIEW-THETA-DRESS.md), [BIASED-SCHUR](BIASED-SCHUR.md), CYLINDER (working note not included in merged #222), and Sen [2104.11109v3](https://arxiv.org/abs/2104.11109) §6 with footnote 10.
 
 **How independent.** I read the whole note in one go, proof included, so Part 1 isn't blind. The operator count and selection rules are my own code. Part 2 uses FULL-NECK's disc correlator, but the chains are mine and I test them by the BRST identity. I didn't redo its 147 arrangements.
 
