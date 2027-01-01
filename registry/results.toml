@@ -10591,3 +10591,184 @@ checked = "again"
 claim = "For the regular local analytic diagonal W+ single bottom-wave coefficient with no independent tangent tensor beyond an active U(2)-invariant bias, the allowed scalar contraction reduces to e·Jk besides e·k; both vanish for an on-shell transverse root probe. Distinct-wave cross contractions need not vanish."
 why = "Exact complex U(2) invariant contractions, null-wave fixture and independent representation review."
 weak = "Physical top source requires its Ward/PCO transport, and nonlocal or other source tensors evade this class."
+
+[[result]]
+id = "R1248"
+exploration = "explorations/five-track-audit/g49-subleading/d399/CURRENT-ALGEBRA.md"
+status = "proved"
+checked = "again"
+claim = "In the stated canonical fixed-c local worldsheet representatives the four bare Goldstone currents followed by two local X0s give exactly −i α′κ²/2 times the bottom transverse photon. Interleaved pictures also contain a nonzero longitudinal BRST-exact branch; the raised integrated current has the explicit BRST-plus-open-endpoint descent."
+why = "Free bosonized charge OPE, exact cocycles, all interleaved four-current paths and independent local/BRST checks."
+weak = "Contractible local physical frame and fixed source normalisation only; full decorated global PCO/BRST chain and physical transfer remain open."
+
+[[result]]
+id = "R1249"
+exploration = "explorations/five-track-audit/g49-subleading/d399/RELATIVE-CHAIN.md"
+status = "conditional"
+checked = "again"
+claim = "In the canonical four-NS bottom dotted-helicity common-reference frame the separated ghost-only PCO vertical primitive vanishes; the same-helicity biased massless pole can vanish while its phase-divided analytic quotient is nonzero."
+why = "Primary RNS and open string flux vertex rules, free ghost correlator and exact spinor check with independent review."
+weak = "Finite analytic quotient must be matched with actual sewn top and bottom; not a full hard amplitude or relative residual."
+
+[[result]]
+id = "R1250"
+exploration = "explorations/five-track-audit/g49-subleading/d399/MACRO-WARD.md"
+status = "conditional"
+checked = "again"
+claim = "If the isolated physical source maps are χ̂=(1+κh)χ, λ̂=(1+lh)λ in a translation-invariant physical collective measure, raw density slope is m_p=8κ−8l even after integrating physical parallel and odd fibre sources. Two nonorthogonal null dilatino momenta detect all linear sixteen-component fermion-map directions."
+why = "Independent Ward superdivergence, Berezinian, exterior Clifford and fibre pushforward checks."
+weak = "Physical source-dependent coordinate maps, regulator and mixed-sector matching require verification."
+
+[[result]]
+id = "R1251"
+exploration = "explorations/five-track-audit/g49-subleading/d399/MACRO-WARD.md"
+status = "proved"
+checked = "again"
+claim = "The specified local preserved-charge five-point p8 F-term δ⁸Q Σ[ij]²[kl]² has a nonzero bulk-bottom/four-photon component while passing the leading chiral brane Goldstino, scalar and tilt soft limits."
+why = "Exact supercharge/polynomial and momentum-conserving fixture checks."
+weak = "Not a full nonlinear bulk/brane completion or an inhomogeneous soft identity; cannot by itself resolve the common-background defect."
+
+[[result]]
+id = "R1252"
+exploration = "explorations/five-track-audit/g49-subleading/d399/MACRO-M5.md"
+status = "proved"
+checked = "again"
+claim = "At fixed determinant of the full positive-edge ideal triangle for the specified scalar toroidal theta graph, the complete constant-shape charged integral is 6 σ₋₁(|k|) exp(−2π|k|y)/t. Rank-two unrestricted shape orbits are τ-independent. The actual stated D362 p10 distinguished-edge weight averages to 2/3 of constant shape."
+why = "Exact auxiliary Laplacian transfer, independent rank-one unfolding, rank-two integration and permutation algebra; comparison to actual D362 representative."
+weak = "Fixed determinant and complete scalar shape class; degree p10 not physical target p8; UV radial matching and full physical completion remain open."
+
+[[result]]
+id = "R1253"
+exploration = "explorations/five-track-audit/g49-subleading/d399/MACRO-M5.md"
+status = "proved"
+checked = "again"
+claim = "For q=(u²+c²+d²)/V² in the same fixed-determinant scalar shape integral, the boundary gives an additive charge-one y^(−1/2) coefficient −12(1+t⁻²)/π, in the decaying e^(−2πy) mode. A finite polynomial shape density gives only integer fluctuations if all operator-transferred boundary terms cancel."
+why = "Independent normal derivative, Green identity, Poisson/Bessel expansion and four-axis exact check; finite polynomial Casimir identity."
+weak = "q is a diagnostic, not a computed physical p8 numerator. Boundary and UV radial cancellation in physical theory remain unproved."
+
+[[result]]
+id = "R1254"
+exploration = "explorations/five-track-audit/g49-subleading/d399/MACRO-TAIL.md"
+status = "proved"
+checked = "again"
+claim = "For a Fourier-Bessel representation with finite charge-weighted spectral measure, a signed tail o(1/R) excludes the relative half-order; tail C/R+o(1/R) fixes its additive coefficient to −C/(4|k|), including explicit Cauchy counterexample and divergent-first-moment zero control."
+why = "Uniform Gaussian-Bessel bound and layer-cake exact identity; independent characteristic-function and signed-tail checks."
+weak = "No proof that the physical modular coefficient has this finite weighted representation or regular tail."
+
+[[result]]
+id = "R1255"
+exploration = "explorations/five-track-audit/g49-subleading/d399/MACRO-BOOTSTRAP.md"
+status = "conditional"
+checked = "again"
+claim = "An L² automorphic residual source with the stated critical exponential spectral Sobolev norm, or a universal primitive-orbit source with adequate Mellin strip including the controlled massive resolvent class, implies finite first charge-weighted spectral moment and thus absence of a half-order without assuming harmonicity."
+why = "Primary Fourier/Kuznetsov normalisation, spectral shell estimate, independent Mellin Beta and exceptional-mode checks."
+weak = "Actual physical amplitude/source norm, radial universal representation and common subtraction not shown. Real analyticity or modularity alone is insufficient."
+
+[[result]]
+id = "R1256"
+exploration = "explorations/five-track-audit/g49-subleading/d399/MACRO-SCOUT.md"
+status = "conditional"
+checked = "again"
+claim = "For holomorphic minimal surfaces in flat ambient geometry within the stated pure quartic second-fundamental-form basis, a χ-normalized hypersurface/product contrast separates the quartic curvature term from Euler ambiguity; raw Euler and signature Hilbert-point index contrasts do not reproduce the required scattering calibration."
+why = "Exact Gauss/Ricci contractions, rational shape fixtures, index generating series and primary source checks."
+weak = "Other CY/compactification source terms, physical marked geometric free energy and contact/massless determinant subtraction not established."
+
+[[result]]
+id = "R1257"
+exploration = "explorations/five-track-audit/g49-subleading/d400/PHYSICAL-M5.md"
+status = "conditional"
+checked = "again"
+claim = "In the actual reconstructed leading D360 p8 graph, a fixed smooth determinant band outside the double-edge derivative yields residual G(2F_u+uF_uu) and a nonzero additive half coefficient −9A d(k)/(2π²(4π)^4 k^(3/2)) times the band moment ∫F(V)V^−4 dV. Transporting the derivative through the cutoff and its common contact cancels the residual exactly."
+why = "Two integrations by parts, exact symmetric shape weight and charged side saddle; independent direct Gaussian and reviewer checks."
+weak = "Leading local tensor-EFT representative only; the physical M5 UV completion and finite-layer subtraction are not computed."
+
+[[result]]
+id = "R1258"
+exploration = "explorations/five-track-audit/g49-subleading/d400/UV-MATCH.md"
+status = "proved"
+checked = "again"
+claim = "Every minimal-action charge-k toroidal scalar KK saddle obeys S n=A w/(4π), hence has a Schwinger-cycle length no larger than kA/(4π); a large determinant does not guarantee an entirely long-proper-time graph."
+why = "Exact completed square and integer-cycle Rayleigh bound, verified independently with the brane tension scaling."
+weak = "This is a scalar KK saddle theorem, not a full physical proper-time cutoff or omitted-state bound."
+
+[[result]]
+id = "R1259"
+exploration = "explorations/five-track-audit/g49-subleading/d400/UV-MATCH.md"
+status = "proved"
+checked = "again"
+claim = "For finite edge-symmetric polynomial weights of the scalar theta cell, the ordered large-t Laurent coefficients at fixed target coupling reduce to exact half-integer Bessel moments, with integer inverse-y fluctuations even for a weight with nonzero fixed-t half-order."
+why = "Three-cusp rank-one unfolding, exact axis Poisson transform and independent full-shape quadrature plus P/R cross-check."
+weak = "Physical V=O(A), other non-polynomial/UV kernels and the full matched limit absent; no physical coefficient follows."
+
+[[result]]
+id = "R1260"
+exploration = "explorations/five-track-audit/g49-subleading/d400/RADIAL-SADDLES.md"
+status = "proved"
+checked = "again"
+claim = "In the compact smooth radial band of the charged scalar theta shape model, reciprocal axis saddles give the all-charge half-order boundary formula weighted by divisors; isolated non-axis resonances contribute only ordinary-order source after radial integration. The smooth bounded-polynomial interior contribution is O(e^−2πky)."
+why = "Exact Gram gap, two-variable Laplace saddle and independent hyperbolic-trace interior estimate in RADIAL-REVIEW, with numerical Bessel quadrature."
+weak = "No assertion about the full physical UV or unbounded radial domain."
+
+[[result]]
+id = "R1261"
+exploration = "explorations/five-track-audit/g49-subleading/d400/DUAL-PROTECTION.md"
+status = "conditional"
+checked = "again"
+claim = "A universal τ-independent primitive-orbit resolvent with fixed offset measure satisfying the stated moment conditions has a uniform integer weak-coupling expansion for every fixed nonzero charge, even for an infinite high-offset spectral mass; the r=1 positive inverse-moment class is rigid under the stated tree and neutral logarithm calibration."
+why = "Exact Fourier-Bessel integral, uniform orbit-tail bound and neutral cusp asymptotics."
+weak = "The interacting D3 hard coefficient or source is not established in this universal representation, and gapless seed or finite matching can evade the rigidity assumptions."
+
+[[result]]
+id = "R1262"
+exploration = "explorations/five-track-audit/g49-subleading/d400/GRAPH-GLUING.md"
+status = "proved"
+checked = "again"
+claim = "Symmetric polynomial scalar graph weights W=F(a,b) have first Neumann wall zero precisely when W=f(a)+b f′(a)+b²G(a,b). Vanishing every intermediate normal for a finite Gram-polynomial on all three sides forces a constant; nonconstant examples have vanishing first one or two half-orders but exact later half-integer terms."
+why = "Elementary symmetric invariants, Fermi parity and Vandermonde reflection theorem, independent direct normal Gaussian moments."
+weak = "The distributional finite contact obstruction is not injectivity of the charged theta transform; real matched contacts, UV and non-polynomial interactions remain."
+
+[[result]]
+id = "R1263"
+exploration = "explorations/five-track-audit/g49-subleading/d400/GRAPH-GLUING.md"
+status = "conditional"
+checked = "again"
+claim = "In the convergent both-nonzero-vector sector, integrating a homogeneous scalar conormal weight t^rY^j with logarithmic measures factorises its source into the two one-loop completed Eisenstein moments of indices (r−j)/2 and (r+j)/2, with parity deciding allowed charge-one powers subject to neutral subtraction."
+why = "Exact change of variables to the two diagonal proper times, independent Mellin integral and source review."
+weak = "No physical claim concerning the actual matched radial measure, analytic continuation beyond convergence, or all-charge products."
+
+[[result]]
+id = "R1264"
+exploration = "explorations/five-track-audit/g49-subleading/d400/MEASURE-WARD.md"
+status = "conditional"
+checked = "again"
+claim = "For the stated oriented pure D(-1) long-stub chart, normalised R-dual tree wall transport predicts Δl=173/48−(ln 2)/2 under the tested R-leg picture-changing move, matching the independently computed annulus shift ΔW=−173/3+8 ln 2 through ΔW=−16Δl."
+why = "Local dual free-field contraction and independently integrated common endpoint geometry; exact algebra checks."
+weak = "The complete physical BV source homotopy, conventions and auxiliary tadpole away from symmetric placement remain to be established."
+
+[[result]]
+id = "R1265"
+exploration = "explorations/five-track-audit/g49-subleading/d400/MEASURE-WARD.md"
+status = "conditional"
+checked = "again"
+claim = "The canonical isolated ξ¹ coincident picture has vanishing horizontal spin-current trace in the stated free-field chart, but the separated off-shell even-spin trace has a nonzero quartic coefficient; unequal-picture auxiliary displacement needs actual matched tadpole transport."
+why = "Fock-state analysis, theta functions and Jacobi heat identity with exact and numerical checks."
+weak = "Not the full oriented annulus tadpole or physical measure, and a nonzero local trace is not a net physical term."
+
+[[result]]
+id = "R1266"
+exploration = "explorations/five-track-audit/g49-subleading/d400/PRIMARY-SOURCES.md"
+status = "conditional"
+checked = "rerun"
+claim = "For the tested local flat-ambient calibrated coassociative and Cayley Hessian jet families, the pure quartic second-fundamental-form contraction remains proportional to the Pontryagin density; exceptional calibrated probes do not remove D399's raw WZ degeneracy within that jet class."
+why = "Exact sparse rational coefficient certificates, tested against primary calibrated graph equations."
+weak = "Local jets only; no actual compactified geometric marked free energy, nonlinear completion or physical D3 coefficient."
+
+
+[[result]]
+id = "R1267"
+exploration = "explorations/five-track-audit/g49-subleading/d400/CHARGE-TEST.md"
+status = "proved"
+checked = "software"
+claim = "For the stated compact-band side-normal Laurent class of degree J the J+1 symmetric radial moments determining all-charge axis half-order coefficients are fixed by charge one and J distinct prime charges."
+why = "Exact divisor sums and Chebyshev/Vandermonde determinant; symbolic checks."
+weak = "The actual physical normal's finite Laurent degree and matched scale domain are not established."

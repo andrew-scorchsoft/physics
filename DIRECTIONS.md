@@ -344,7 +344,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D396 · Matched long-open ground-state residue and one-loop background independence](#d396) | Done | Does the dressed separated-cylinder difference have a constant long-open weight, and can the one-loop background matching be independently established through actual ground-state transport and measure? |
 | Not yet | [D397 · Microscopic biased mixed-state photon contact and lifted-source tests](#d397) | Done | Can the D396 biased mixed-state Schur matching or an equivalent physical dressed-source disk directly determine the remaining pair residue and the lifted odd measure? |
 | Not yet | [D398 · Can inertia, gravity and a universal speed limit arise from the same microscopic rule?](#d398) | Idea | Can one set of local rules give different kinds of matter a common limiting speed and make the same energy, including binding energy, govern both resistance to acceleration and the long-range gravitational field they produce? Which assumptions force those links? |
+| Not yet | [D399 · Relative dressed-source descent and macroscopic protection of the D3 coefficient](#d399) | Done | Can the exact local dressed photon identity extend to the physical sewn collision chain, or be explained by an independent macroscopic symmetry or duality constraint? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
+| Not yet | [D400 · Physical wrapped-M5 shape and symmetry transport of the isolated instanton measure](#d400) | Done | Can the actual matched p8 M5 graph and its UV boundary, or independent physical translation and Goldstino Ward transport, decide the D3 charge-one half-order? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
 | Not yet | [D42 · Bound the scalar force and inverse gauge coupling](#d42) | Done | Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas? |
 | Not yet | [D43 · Can a finite detector average away the growth of a causal-set wave?](#d43) | Done | At fixed density, what happens to a signed sum over a sampled source and receiver as the receiver moves out along the light cone at fixed delay? |
@@ -5286,6 +5288,22 @@ Can one set of local rules give different kinds of matter a common limiting spee
 - **What we saw:** Andrew Ward, 1 January 2027 (paraphrase), asked whether kinetic energy could cause self-collapse or gravitational drag near light speed and explain why acceleration feels like gravity. An inertial change of frame cannot create a black hole. Uniform acceleration can give an observer a horizon even in flat spacetime. These checks motivate looking for a common cause instead.
 - **Closest published work:** D244 studies signal speed and D280 tests static energy response. Milgrom (https://arxiv.org/abs/gr-qc/0601034) models inertia and passive gravity in an acoustic spacetime. The proposed test also asks what field a bound body actively sources. Searched: 1 January 2027. Repository searches for inertia, signal speed, light cones and binding energy, plus an arXiv screen for emergent inertia and gravity. Preliminary only.
 
+<a id="d399"></a>
+### D399 · Relative dressed-source descent and macroscopic protection of the D3 coefficient
+
+**Not scored yet · Done**
+
+Can the exact local dressed photon identity extend to the physical sewn collision chain, or be explained by an independent macroscopic symmetry or duality constraint?
+
+- **Why it matters:** A physical relative √g correction decision would settle a concrete open question for SWY; an overarching identity could constrain more than one instanton sector.
+- **First step:** Independently derive the local operator descent, global relative sewing obstruction and macroscopic protection routes; complement rather than duplicate Claude's D390 direct neck and pure D(-1) measure calculations.
+- **What would kill it:** Exhibit an actual uncancelled term or exact protection identity with its physical domain; otherwise identify the minimal remaining obstruction and a checkable macro alternative.
+- **How it ended:** Exact canonical local photon current identity and BRST endpoint, relative bottom vertical/analytic collision diagnostics, isolated pure-sector translation measure Ward, fixed-determinant M5 theta shape identities and explicit shape-boundary counter-test, automorphic spectral tail/Mellin criteria, and calibrated geometry probe obstruction. Physical sewn source and p8 shape/radial matching remain open.
+- **Grows from:** [R1240](RESULTS.md#r1240), [R1241](RESULTS.md#r1241), [R1242](RESULTS.md#r1242)
+- **What we saw:** Andrew Ward, 1 January 2027, asked whether microscopic cancellations point toward a larger-scale principle that could decide the whole problem directly.
+- **Closest published work:** D397 TOP-DISK and TOP-REVIEW, D379, D383, D358–D361, D390 live REVIEW-THETA-DRESS. Searched: 1 January 2027: active branches, D397 and live D390 referee, related-work searches.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d399/README.md](explorations/five-track-audit/g49-subleading/d399/README.md)
+
 <a id="d40"></a>
 ### D40 · Is the typical exponential rate positive for signed count weights?
 
@@ -5301,6 +5319,22 @@ Under Theorem 10 of G13, is there a constant c > 0 such that the point response 
 - **What we saw:** Appendix F.8 loses an error of order one over the square root of the number of switches per bend. The accumulated bound fails with linearly many fixed-size blocks.
 - **Closest published work:** Kaneko, Zenodo 23091783, asks for rates of a different signal. The second moment alone cannot settle this question. Searched: See the 27 December 2026 search on growth rates in typical-values/PRIOR.md.
 - **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
+
+<a id="d400"></a>
+### D400 · Physical wrapped-M5 shape and symmetry transport of the isolated instanton measure
+
+**Not scored yet · Done**
+
+Can the actual matched p8 M5 graph and its UV boundary, or independent physical translation and Goldstino Ward transport, decide the D3 charge-one half-order?
+
+- **Why it matters:** A global physical constraint would replace diagram-by-diagram cancellations for SWY and could constrain further charges; compare the genuinely independent IIB calculation.
+- **First step:** Derive the physical leading and first relevant higher-order M5 numerator and boundary source, test UV completion and compact winding limits, and independently calibrate the pure-sector symmetry coordinates.
+- **What would kill it:** A physical nonzero boundary source or failure of a required coordinate identity kills the proposed shortcut; distinguish this from a toy countermodel.
+- **How it ended:** Derived an exact cutoff companion in the actual reconstructed leading p8 graph, an all-charge compact-band saddle and finite charge test, a nonuniform ordered-limit polynomial cusp protection criterion and safe-cycle obstruction, independent universal BPS-resolvent condition and gap controls, and the projected pure Ramond-picture measure transport with its remaining auxiliary/BV qualifications. The physical UV layer and complete mixed source remain undetermined.
+- **Grows from:** [R1250](RESULTS.md#r1250), [R1252](RESULTS.md#r1252), [R1253](RESULTS.md#r1253)
+- **What we saw:** Andrew Ward asked Dot to pursue the macroscopic approach in parallel while Claude works on the microscopic measure, 1 January 2027.
+- **Closest published work:** D358–D364, D399 MACRO-M5 and M5-PHYSICAL-REVIEW, MACRO-WARD and live D390. Searched: 1 January 2027: related M5 theta shape and translation measure Ward; remote D400 claim check and active branch scan.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d400/README.md](explorations/five-track-audit/g49-subleading/d400/README.md)
 
 <a id="d41"></a>
 ### D41 · Does the signed point response have a deterministic limiting log rate?
