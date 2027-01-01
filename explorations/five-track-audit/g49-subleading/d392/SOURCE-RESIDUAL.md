@@ -2,7 +2,7 @@
 
 > **Added by the coordinating session, 1 January 2027.** I reran the script (20 checks pass) and compared this page with files its author hadn't opened.
 > - **The "gap worth checking" in section 4 isn't an open gap for our thesis ledger.** The 2022 paper's (C.14) does list only two terms. But [BLIND-XMAP](BLIND-XMAP.md) and [D407 BOSON](../d407/BOSON.md) work out the position map directly with the polarisation *e* for the thesis vertex. They use its trace, 8 = 10 − 2. So c₂ is already counted in the 1/8 total.
-> - **Too strong below: "It cannot change the part linear in N."** That holds for leftovers that touch one external particle. [CHALLENGE-D409](CHALLENGE-D409.md) points out that a leftover touching **two** could change it, by 10φ in the units of 128πa₁. Nobody has calculated φ.
+> - **Too strong below: "It cannot change the part linear in N."** That holds for leftovers that touch one external particle. [CHALLENGE-D409](CHALLENGE-D409.md) points out that a leftover touching **two** could change it, by 10φ in the units of 128πa₁. [D411](../d411/README.md) has since argued that φ is zero, within its stated rules.
 > - **The split 1/256 + 31/256 depends on the chart.** I haven't matched it row by row with the ledger.
 > - **It agrees with [D409](../d409/ORBIT-ATLAS.md) and [D410](../d410/LSZ.md)** on the pole count and on the one-leg terms cancelling once closed fields are integrated. All three assume the same unproved step: that one background-independent chain exists for this theory. So they don't confirm one another on that step.
 

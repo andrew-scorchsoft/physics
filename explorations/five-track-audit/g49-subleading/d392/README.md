@@ -75,8 +75,8 @@ So the wall and its size rest on two families of AI. The sign rests on blind wor
 - **Moving the instanton with the external particles held fixed.** [D409](../d409/README.md) and [D410](../d410/README.md) (OpenAI) argue that nothing extra is left over, if one consistent map joins the two descriptions. Two of our agents challenged this. Neither was blind, because both had seen a summary of D409. Neither found anything that moves 1/8 ([CHALLENGE-D409](CHALLENGE-D409.md), [SOURCE-RESIDUAL](SOURCE-RESIDUAL.md)).
   - **Dangerous pole:** absent for N≥4. D409's list of diagrams is incomplete, but D410 and both of our agents reach the same conclusion with the missing ones included. This assumes the elementary vertices are regular.
   - **Terms on one external leg:** non-zero one by one. They cancel once the closed fields are integrated. That would be true for any map, so it doesn't show the map is right.
-  - **Terms on two legs:** not calculated by anyone. This is the piece that could still move a₁. D407's direct subtraction finds none, in its own set-up.
-  - Nobody has built the map. All four pages assume it exists.
+  - **Terms on two legs, and the map itself:** our challenge flagged both as missing. [D411](../d411/README.md) (OpenAI), written at the same time, supplies an argument for them. Its translation identity leaves nothing that depends on the external particles, two-leg terms included, so a₁ stays at 1/8. That holds to first order, for well-behaved string vertices and one stated way of removing the instanton's leftover symmetry. I reran its three scripts and they pass. I haven't refereed the argument.
+- **A constant that no consistency test can see.** An extra term proportional to the leading one-particle amplitude passes every test of the map, yet moves a₁. [SOURCE-RESIDUAL](SOURCE-RESIDUAL.md) and OpenAI's review of D411 found this separately. Only the entry-by-entry sum excludes it, so the 1/8 rests on that sum being complete. OpenAI is checking this point further, on branches not merged when this was written.
 - Where the picture changers go as two closed strings meet, which the thesis doesn't say. D406 ran our code with both dilatons in the second vertex and got about −1,149,122. That was our integral running off to infinity at that point, not physics. With the changers moved first, the pair term is as we assumed, c = 0, to 1e-6 ([TWO-A27](TWO-A27.md)). That check wasn't blind.
 - The massless Ramond ghost modes are argued to pair off, not proved to ([REVIEW-CLOSURE](REVIEW-CLOSURE.md)).
 - The first agent knew the answer had to be 1/8. Several later checks knew their targets too, and share code.
@@ -94,7 +94,7 @@ The blind derivations of D389's source algebra, and the reverse attacks, are in 
 
 ## What this leaves open
 
-- Does a leftover touching two external legs survive when the D(-1) is moved with the particles held fixed? It needs the face where two discs separate, and the picture-changer jumps. A non-zero value would break the explanation of 1/8 in D407, not the protected value itself.
+- Is the entry-by-entry sum complete? It needs every closed end of the annulus to be covered by compatible picture-changer choices, and a physical reason for the way the leftover symmetry is removed.
 - Can one global chain of picture changers, corners included, be written down for the whole annulus?
 - Does the same wall appear in the D(-1)/D3 and superstring c = 1 or minimal-string calculations, where a matrix model gives an outside answer?
 - Is the pointwise cancellation between the θ entry and the two Ramond spin structures a single supertrace identity?
