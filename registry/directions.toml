@@ -5799,7 +5799,7 @@ outcome = "General compact graph charge-one cycle-block selection and explicit g
 verdict = "partial"
 
 [[direction]]
-id = "D392"
+id = "D393"
 title = "Independent physical endpoint, massless factorisation and compact-radius tests of the D3 source theorem"
 status = "active"
 question = "Can the exceptional long-distance channels, fixed-charge soft Ward and physical modulus variation be closed independently of the live D390 marked open-closed string gluing, or can the missing physical data be isolated?"
@@ -5809,5 +5809,5 @@ kill = "Complete physically matched equality or counterexample, or a concrete in
 from = ["R1200","R1201","R1202","R1205"]
 spark = "D391 isolates the only remaining potential long-range flux from a lost decaying segment or exceptional source map, and supplies marked reference tests."
 closest = "D379, D389, D391 ASYMPTOTIC-FLUX, PAGE-WARD, TARGET-SCALE, D358–D363, D351; SWY 2602.21281v1."
-searched = "1 January 2027: related work search and active D390 verification; further primary-source review in progress."
+searched = "1 January 2027: related work search and active D390 verification; Further primary-source review in progress. Renumbered to avoid the independent Claude D392 audit."
 notes = "explorations/five-track-audit/g49-subleading/d391/README.md"
