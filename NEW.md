@@ -4866,6 +4866,30 @@ Every result that still stands is either above or here.
 | [R1160](RESULTS.md#r1160) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
 | [R1161](RESULTS.md#r1161) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
 | [R1162](RESULTS.md#r1162) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
+| [R1163](RESULTS.md#r1163) | Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim. |
+| [R1164](RESULTS.md#r1164) | Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim. |
+| [R1165](RESULTS.md#r1165) | Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim. |
+| [R1166](RESULTS.md#r1166) | Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim. |
+| [R1167](RESULTS.md#r1167) | Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim. |
+| [R1168](RESULTS.md#r1168) | Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim. |
+| [R1169](RESULTS.md#r1169) | Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim. |
+| [R1170](RESULTS.md#r1170) | Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim. |
+| [R1171](RESULTS.md#r1171) | Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim. |
+| [R1172](RESULTS.md#r1172) | Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim. |
+| [R1173](RESULTS.md#r1173) | Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim. |
+| [R1174](RESULTS.md#r1174) | Restricted exact local or conditional physical-source calculation; no full physical E or priority claim. |
+| [R1175](RESULTS.md#r1175) | Restricted exact local or conditional physical-source calculation; no full physical E or priority claim. |
+| [R1176](RESULTS.md#r1176) | Restricted exact local or conditional physical-source calculation; no full physical E or priority claim. |
+| [R1177](RESULTS.md#r1177) | Restricted physical-source calculation, no full physical E or independent priority claim. |
+| [R1178](RESULTS.md#r1178) | Restricted physical-source calculation, no full physical E or independent priority claim. |
+| [R1179](RESULTS.md#r1179) | Restricted physical-source calculation, no full physical E or independent priority claim. |
+| [R1180](RESULTS.md#r1180) | Restricted physical-source calculation, no full physical E or independent priority claim. |
+| [R1181](RESULTS.md#r1181) | Restricted actual local matching calculation; no full physical E or priority claim. |
+| [R1182](RESULTS.md#r1182) | Restricted exact regular source transport check; no full physical E or independent priority claim. |
+| [R1183](RESULTS.md#r1183) | Restricted exact local or conditional source calculation; no full physical E or independent priority claim. |
+| [R1184](RESULTS.md#r1184) | Restricted exact local or conditional source calculation; no full physical E or independent priority claim. |
+| [R1185](RESULTS.md#r1185) | Restricted exact local or conditional source calculation; no full physical E or independent priority claim. |
+| [R1186](RESULTS.md#r1186) | Restricted exact local or conditional source calculation; no full physical E or independent priority claim. |
 | [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |

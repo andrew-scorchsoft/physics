@@ -9826,3 +9826,219 @@ checked = "read"
 claim = "The connected opposite-chiral two-soft disk with two NS mixed ground BCCs at W² has a genuine nonzero compact DD Wick subcomponent at coincidence without an h factor and is a distinct candidate enhanced-order contact."
 why = "Actual mixed state picture counts, explicit DD four-current contraction and retained open/closed source census."
 weak = "Not the full projected physical disk; remaining NSNS/RR and cross terms, exceptional contacts and common scalar transport can cancel it."
+
+[[result]]
+id = "R1163"
+exploration = "explorations/five-track-audit/g49-subleading/d388/NSNS-DISK.md"
+status = "conditional"
+checked = "again"
+claim = "At coincidence in the specified shared physical screen, the all-raised ordinary two-NSNS BCC disk cross term has exact separate radial-slab finite parts −π²/6 (DD) and π²/12 (ND), but both finite parts vanish under regular local circular subtraction."
+why = "Actual BCC twist covariance, bc determinant, picture selection, exact Green identity and independent DD calculation."
+weak = "These are cutoff-specific components, not the physical net E."
+
+[[result]]
+id = "R1164"
+exploration = "explorations/five-track-audit/g49-subleading/d388/DISK-UNIFORM.md"
+status = "conditional"
+checked = "again"
+claim = "Stable all-open degenerations of the mixed two-BCC two-scalar disk have at most one mixed NS internal edge and no single Ramond intermediate bridge."
+why = "Exact CP path and Ramond parity graph count across all three moduli."
+weak = "Closed-end and massive or exceptional finite contact still possible; no global source identification."
+
+[[result]]
+id = "R1165"
+exploration = "explorations/five-track-audit/g49-subleading/d388/DISK-UNIFORM.md"
+status = "conditional"
+checked = "again"
+claim = "The common circular overlap adds a shared inverse-radius corner divergence; the DD and ND finite slab-to-circle difference is exactly π²/4 in stripped units, controlled by local spin-two angular shape."
+why = "Explicit common image-hole integral, near-collision spin-two expansion and exact angular integral."
+weak = "Does not fix the complete isotropic physical finite source shift."
+
+[[result]]
+id = "R1166"
+exploration = "explorations/five-track-audit/g49-subleading/d388/DISK-UNIFORM.md"
+status = "conditional"
+checked = "again"
+claim = "A natural correlated holomorphic two-puncture collar unfolds to a full annulus; the DD and ND integrated cross terms differ by O(ρ²) uniformly in the boundary angle after the full common subtraction."
+why = "Möbius collar and uniform analytic Laurent coefficients; independently matched by NSNS nested-hole estimate."
+weak = "The actual decorated SFT local maps and disconnected/sewn corner source still need consistent transport."
+
+[[result]]
+id = "R1167"
+exploration = "explorations/five-track-audit/g49-subleading/d388/NSNS-DISK.md"
+status = "conditional"
+checked = "again"
+claim = "In a regular gauge the actual lower D3 scalar open conversion has numerator proportional to its inverse tangent kinetic p_parallel², whereas a singular mutual screen obscures that zero; its surviving quotient is the induced diffeomorphism."
+why = "Direct boson and fermion Wick sign checks and independent Einstein DBI comparison."
+weak = "All endpoint, projected source phase and induced measure must transform together; not a proof of the full physical two-wave source."
+
+[[result]]
+id = "R1168"
+exploration = "explorations/five-track-audit/g49-subleading/d388/RR-DISK.md"
+status = "conditional"
+checked = "again"
+claim = "Actual compact W-raised RR×RR spin and φ kernels in normal and tangent opposite-charge momentum planes have nonzero closed collision residues with relative ratios sin²(θ/2) and (3−cosθ)/4 to the pure result."
+why = "Exact spin/cocycle enumeration, independent direct numerical enumeration and massless current trace."
+weak = "Not physical field-strength-to-potential or full exceptional/corner matching."
+
+[[result]]
+id = "R1169"
+exploration = "explorations/five-track-audit/g49-subleading/d388/RR-DISK.md"
+status = "conditional"
+checked = "again"
+claim = "The stated RR×RR closed residue has zero symmetric endpoint finite part and no constant in the tested iterated analytic soft/closed collision limit."
+why = "Exact beta moments with Γ denominator, fused momentum correction, independent residue check."
+weak = "Nonuniform intersections, actual vertical sector and potential source remain."
+
+[[result]]
+id = "R1170"
+exploration = "explorations/five-track-audit/g49-subleading/d388/CROSS-DISK.md"
+status = "conditional"
+checked = "again"
+claim = "On the independent W² disk, opposite tangent scalar wave cross antisymmetry cancels the trace by proper rotation and Bose exchange; the triplet insertion is odd against the four leading separate hard triplets."
+why = "Exact rotation and invariant decomposition; symbolic parity and explicit nonapplicability with one hard triplet replaced."
+weak = "No implication for hard-bearing components, directional or nonregular source sections."
+
+[[result]]
+id = "R1171"
+exploration = "explorations/five-track-audit/g49-subleading/d388/CROSS-DISK.md"
+status = "conditional"
+checked = "read"
+claim = "The actual compact W Wbar auxiliary-one-scalar and pure auxiliary-two-NSNS horizontal branches have a zero in their specified angle/reflection symmetric finite prescriptions."
+why = "Actual auxiliary ghost and matter Wick expressions, reflection and picture counts."
+weak = "Offshell auxiliary vertical and degenerate corners not fixed by these zeros."
+
+[[result]]
+id = "R1172"
+exploration = "explorations/five-track-audit/g49-subleading/d388/DISK-VERTICAL.md"
+status = "conditional"
+checked = "again"
+claim = "The ordinary two-free-PCO local ghost square has a nonzero one-fibre curvature, but the highest-φ QW double-vertical term compensates it exactly in both independent base wedges."
+why = "Actual SWY BRST/Picture OPE, degree-four Vandermonde polynomial and independent Wick/determinant check."
+weak = "Restricted complete compact ghost sector; not all physical scalar or global boundary cells."
+
+[[result]]
+id = "R1173"
+exploration = "explorations/five-track-audit/g49-subleading/d388/DISK-VERTICAL.md"
+status = "conditional"
+checked = "again"
+claim = "The connected two-W lower primitive in the linear chart is an exact rational derivative, not an independent compact local cohomology term."
+why = "Actual ghost current, quadratic bc determinant and explicit derivative of pole term."
+weak = "Boundary evaluation, unstable picture and RR potential companions remain."
+
+[[result]]
+id = "R1174"
+exploration = "explorations/five-track-audit/g49-subleading/d388/PHYSICAL-PROJECTION.md"
+status = "conditional"
+checked = "again"
+claim = "An actual massive neutral NS level-one traceless primary has a nonzero off-shell mixed/one-scalar source product: 8/5 trace and −3/5 traceless of the original ND product in the stated unit projectors."
+why = "Exact ND/DD supercurrent basis, actual cubic Wick and pure dilaton source, independent BRST and BPZ check."
+weak = "Gapped ordinary OPE contribution, not a new independent light counterterm; complete high-level complement and two-wave derivative needed."
+
+[[result]]
+id = "R1175"
+exploration = "explorations/five-track-audit/g49-subleading/d388/PHYSICAL-PROJECTION.md"
+status = "conditional"
+checked = "again"
+claim = "Exact mixed ground masslessness at each constant y constrains the second derivative of the effective W² kernel by the full Schur complement and neutral background shifts."
+why = "Differentiated massive inverse and gauge-fixed effective quadratic form."
+weak = "No inference of physical ordered finite-wave equality or cancellation of isolated summands."
+
+[[result]]
+id = "R1176"
+exploration = "explorations/five-track-audit/g49-subleading/d388/RR-DISK.md"
+status = "conditional"
+checked = "again"
+claim = "For the actual RR×RR connected compact spin kernel, simultaneous DD/ND corners do not give an additional isolated radial logarithmic soft gamma pole on compact angular ratios."
+why = "Exact scaling and even radial powers in all three moduli, independent Möbius collar review."
+weak = "Nested genuine closed soft poles, extra seam and vertical/potential contributions still require common physical subtraction."
+
+[[result]]
+id = "R1177"
+exploration = "explorations/five-track-audit/g49-subleading/d388/RR-DISK.md"
+status = "conditional"
+checked = "again"
+claim = "The leading W-singlet RR×RR connected matter kernel on the common mixed normal/tangent null rays is AB(R_N+R_D); its fused NSNS trace is exactly (5−3cosθ)/8 and its separate corner soft scaling is even."
+why = "Spin-charge neutrality and direct trace; independent screen and Koba–Nielsen exponent check."
+weak = "Does not fix absolute physical ordered U,V normalization, mixed cross or retained/exceptional source transport."
+
+[[result]]
+id = "R1178"
+exploration = "explorations/five-track-audit/g49-subleading/d388/RR-DISK.md"
+status = "conditional"
+checked = "again"
+claim = "A genuine one-fibre RR×RR vertical primitive with one BCC at raised picture can be nonzero; its closed collision residue matches the corresponding horizontal residue in the fixed radial chart."
+why = "Actual ghost branch saturates picture with one ξ difference, spin determinant and finite endpoint limit."
+weak = "Not full oriented fibre/exceptional physical chain; cannot discard merely by Φ count."
+
+[[result]]
+id = "R1179"
+exploration = "explorations/five-track-audit/g49-subleading/d388/RR-DISK.md"
+status = "conditional"
+checked = "again"
+claim = "The rational mixed-ray compact RR×RR kernel in the correlated holomorphic collar gives a simultaneous closed and boundary expansion with independent even radial/angular powers and no extra isolated soft gamma pole away from proper faces."
+why = "Actual local Möbius root expressions, fusion and twist multipliers and independent angular scaling tests."
+weak = "Proper q→0 massless pole and q→1 open/vertical endpoints require matched finite subtraction."
+
+[[result]]
+id = "R1180"
+exploration = "explorations/five-track-audit/g49-subleading/d388/CROSS-DISK.md"
+status = "conditional"
+checked = "again"
+claim = "For unequal common mixed-ray scales the trace interchange is not forced by rotation; the actual separated mixed NSNS/RR closed-collision numerator is O(p_NS·k_RR) times p_NS and therefore vanishes in ordered soft limit after its ordinary massless pole if the lower source is regular."
+why = "Screen gamma identity and actual retained lower source comparison."
+weak = "The pure D3 gauge-conversion quotient can multiply a relative RR derivative before common phase/coordinate transport; that corner is not established by the closed pole test."
+
+[[result]]
+id = "R1181"
+exploration = "explorations/five-track-audit/g49-subleading/d388/PHYSICAL-PROJECTION.md"
+status = "conditional"
+checked = "again"
+claim = "The apparent factor-two and sign mismatch of the massive neutral level-one exchange and the ordinary strip finite density is a real choice of PCO section: the actual one-W-raised Ward amplitude and the fully closed-raised angular form differ by the explicit D385 vertical derivative, giving exactly the raw O_N coefficient in the same Cayley collar."
+why = "Independent Ward contour/OPE, ghost and orientation signs, common exact collar conversion and primitive derivative rechecked."
+weak = "Same restricted one-scalar strip finite contact only; no physical two-wave exceptional or absolute source equality."
+
+[[result]]
+id = "R1182"
+exploration = "explorations/five-track-audit/g49-subleading/d388/SAME-RAY-TRANSPORT.md"
+status = "conditional"
+checked = "again"
+claim = "On the same common mixed rays the exact lower RR derivative has a chart-dependent digamma finite part; the D3-only singular conversion can fabricate B/A, but common relative displacement is O(χ) uniformly as A→0, k·ℓ_p=0, and the ordinary other RR field is Lie invariant on this ray. With the specified positive common radius the parity-even relative term is uniformly O(B_str h)."
+why = "Actual D348 lower derivative with exact logarithmic residue, digamma finite part, direct gauge tensor and relative displacement bound; independent cross check."
+weak = "Requires actual common transported microscopic source and chart; does not cover arbitrary hard phases, retained asymmetric RR potential, or complete closed/exceptional cells."
+
+[[result]]
+id = "R1183"
+exploration = "explorations/five-track-audit/g49-subleading/d388/POTENTIAL-FINAL.md"
+status = "conditional"
+checked = "again"
+claim = "In the microscopic MSV doubled variables, a constant BRST-closed shift of the auxiliary tilde RR field with G T0=0 changes only the pure D-instanton charge term; there is no independent connected W² mixed vertex induced by this representative."
+why = "Direct variation of MSV kinetic terms and stable interaction domain; independently derived constant-axion ledger."
+weak = "Not equivalence of the finite-momentum physical wave, its canonical projection, or a background-dependent choice of field coordinates."
+
+[[result]]
+id = "R1184"
+exploration = "explorations/five-track-audit/g49-subleading/d388/POTENTIAL-FINAL.md"
+status = "conditional"
+checked = "again"
+claim = "The actual ordinary finite Euclidean virtual mixed neutral bridge contains a directional q_N²/q² factor, so its unsubtracted operator limit does not equal the constant auxiliary-potential shift."
+why = "Actual D348 mixed W² one-field spin/twist derivative, asymmetric RR hole from MSV/D386 and relative strip normalization."
+weak = "Virtual comparison, common orientation and other chiral/exceptional terms unassembled; not a physical on-shell soft nonzero coefficient."
+
+[[result]]
+id = "R1185"
+exploration = "explorations/five-track-audit/g49-subleading/d388/CONSTANT-AXION-LEDGER.md"
+status = "conditional"
+checked = "again"
+claim = "The exact constant tilde shift fixes the sector phase and kills all connected mixed x derivatives in the same coordinates; the fixed Einstein-scale constant W² Hessian gives 3hR/4, zero at h0. The doubled kinetic inverse has mixed cross exchange even though tilde-tilde propagation vanishes."
+why = "Actual charge shift and independent Schur/Hessian matrix algebra with oriented MSV seam distinction."
+weak = "The ordered physical wave-to-potential amputation and retained factor remain to be shown; no inference of E=0."
+
+[[result]]
+id = "R1186"
+exploration = "explorations/five-track-audit/g49-subleading/d388/SAME-RAY-TRANSPORT.md"
+status = "conditional"
+checked = "again"
+claim = "The unsubtracted Euclidean ratio q_N²/q² has isotropic trace 2/5, but its canonical short retained-split quotient tends to zero uniformly as q² on real Euclidean soft rays; the traceless directional pole numerator must still be kept in full closed subtraction."
+why = "Exact 4-ND/6-DD trace split, proper-time cut identity and integrable derivative bound for smooth virtual measures."
+weak = "Euclidean comparison, not physical complex-null or asymmetric zero-mode equivalence."

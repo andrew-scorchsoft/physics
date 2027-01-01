@@ -263,7 +263,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D331 · Can the stabilized rectangular tachyon core be treated with its full supersymmetric boundary evolution?](DIRECTIONS.md#d331) 🌱 Ours | Not linked to one yet |
 | [D384 · Test the D⁶F⁴ source against the mixed two-open amplitude](DIRECTIONS.md#d384) 🌱 Ours | Not linked to one yet |
 | [D387 · Does the physical eight-trace Ward test have exactly the separated scalar-pole flux?](DIRECTIONS.md#d387) 🌱 Ours | Not linked to one yet |
-| [D388 · Compute the physical ordered opposite-scalar mixed W² disk contact](DIRECTIONS.md#d388) 🌱 Ours | Not linked to one yet |
+| [D389 · Complete one common-ray finite mixed two-wave source and its background Hessian](DIRECTIONS.md#d389) 🌱 Ours | Not linked to one yet |
 
 ## By area
 
