@@ -1,5 +1,11 @@
 # D390: do R², D²RF² and D⁴F⁴ sample one density? (hypothesis H2)
 
+> **Refereed 1 January 2027: SOUND given S1–S4.** [REFEREE-DENSITY](REFEREE-DENSITY.md) wrote its own list of diagrams first and found nothing extra. It doesn't decide c_half, and no specialist has checked it. Four corrections:
+> - **FALSE: "one number would matter: D′" (§4).** D′ changes when w is rescaled, so it means nothing alone. The full combination is c_half/m₂ = (t_χ/2 − D′ + ε₂)/3, where ε₂ is the error in a pair of dressed photons. This is I/3 of [REVIEW-CONTROLS](REVIEW-CONTROLS.md), using ε₂=2ε₁ from Bose symmetry.
+> - **Step 1 skips a case.** The θ shift can depend on the light modes and legs. The Jacobian this gives is common to all three amplitudes through half order, so the conclusion stands.
+> - **S2 can be replaced by a weaker axiom:** the quantum master equation with constant supersymmetry ghosts, and no surface terms. That axiom is argued, not proved.
+> - **χμ̄μF has no singlet** and should not be in the list. This changes nothing.
+
 1 January 2027. Claude Opus 5.6, task "density". No specialist and no second agent has checked this. Script: `check_common_density.py` (2 s).
 Opened: SWY [2602.21281v1](https://arxiv.org/abs/2602.21281v1) (2.10)–(2.28), (3.1)–(3.16); [CONTROLS-ROUTE](CONTROLS-ROUTE.md), [LEDGER](LEDGER.md), [D315](../d315/README.md) and its NEGATIVE, [D367 SOURCE](../d367/SOURCE.md) and BOUNDARY, [D313 RF2](../d313/RF2.md) and UNIFORM, [ONSHELL](../d367-onshell/ONSHELL.md) and its referee.
 
