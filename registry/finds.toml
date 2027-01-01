@@ -6971,3 +6971,7 @@ why = "Scoped finite-cell calculation, independent reproduction or conditional p
 [[skip]]
 result = "R1287"
 why = "Known physical prediction. The proposed microscopic derivation depends on a global scattering hypothesis and needs specialist review. No priority claim."
+
+[[skip]]
+result = "R1288"
+why = "The target is known. The formal overlap argument uses the graded Koszul contraction and Sen’s global Ward method with an open residual space. The physical application needs joint specialist review. No priority claim."
