@@ -32,9 +32,9 @@ about = "Chapter 2 compares two ways of finding one number, and they come out as
 why = "The thesis says it's unclear whether the difference is a mistake or a missing idea. This would answer a question left open in print."
 sure = "medium"
 stage = "watching"
-before = "A short question about page 116 alone looks ready: does it hold for Ramond strings? Merge the d392 page first, so the link works. Say nothing about the total until someone has checked D407's assumption of one common position integral. OpenAI's D407 would rather wait for that review before sending anything. Andrew decides."
-against = "For the wall: every check is by AI, and OpenAI's first blind answer had the opposite sign. For the total: the target was known, a test with a second vertex failed before it was explained, and the full argument assumes one common scattering integral. No specialist has looked at any of it."
-from = ["D392", "D407"]
+before = "A short question about page 116 alone looks ready: does it hold for Ramond strings? Merge the d392 page first, so the link works. Say nothing about the total until the whole argument, D411 included, has been reviewed together. OpenAI's D407 and D411 would rather wait for that review before sending anything. Andrew decides."
+against = "For the wall: every check is by AI, and OpenAI's first blind answer had the opposite sign. For the total: the target was known, a test with a second vertex failed before it was explained, and D411's argument uses a particular way of removing the instanton's leftover symmetry. No specialist has looked at any of it."
+from = ["D392", "D407", "D411"]
 notes = "explorations/five-track-audit/g49-subleading/d392/README.md"
 history = [
   "2027-01-01: logged at low. One agent closed the gap, knowing the target.",
@@ -61,6 +61,7 @@ history = [
   "2027-01-01: OpenAI worked blind in D404 and found the same wall with the same size, but the opposite sign. It then traced the sign to an error of its own. So the question is well supported, and the total is still conditional.",
   "2027-01-01: a fresh Claude agent worked out the sign blind, two ways, and agrees with ours. D406 supports the wall with both vertices, but can't rule out an extra constant in the total.",
   "2027-01-01: still medium. D404 reconciled the sign. D405–6 matched the regular cutoff changes. D407 resolves the divergent two-vertex test and gets 1/8 from physical spinors under a common position integral. The protected check fixes the total only.",
+  "2027-01-01: still medium. D411 constructs the marked formal overlap using a single translation Ward identity. The local strip and the rigid quotient were checked separately. The result is scoped to the stated scattering prescription.",
 ]
 
 [[contact]]

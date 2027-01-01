@@ -10952,3 +10952,12 @@ checked = "read"
 claim = "For the fixed-source single D(−1) expansion with the specified common scattering integral, sixteen physical dilatinos and separately conserved scalar groups determine the marked coefficient a₁ = 1/8. Both dilaton representatives give C₁(5) − C₁(4) = 0. A direct transform of the protected G₃²R³ coefficient independently tests the total."
 why = "Complete-block Ramond Gaussian, two independent disc representatives, physical column replacements, full displacement subtraction and a packet argument to descend from high multiplicity. Independent agents checked the saturation, descent and signs. The scripts test local algebra."
 weak = "The local MSV gauge identity does not construct the global cutoff-independent saddle on physical packets. Protected IIB matching alone cannot exclude compensating measure terms. No specialist verification or D3 half-order inference."
+
+[[result]]
+id = "R1288"
+exploration = "explorations/five-track-audit/g49-subleading/d411/README.md"
+status = "conditional"
+checked = "read"
+claim = "At first relative order a single residual translation Ward identity with independent even and odd physical gradients makes the positive-wave coefficients of the formal D(−1) density translation covariant by a reparametrisation. The only marked change at the reference fibre is the positive even trace. With regular MSV sewing and the specified stabiliser prescription, the D407 scattering increment gives a₁ = 1/8 in both representatives."
+why = "Graded contraction homotopy, projected hard sphere plus exact hard compensation, ordered Chan–Paton ghost algebra, and a finite mixed disc strip. Independent hostile checks and direct column replacements. No protected input fixes an entry."
+weak = "A formal scattering construction in a tadpole-cancelled vacuum with regular factorising vertices and the coincident rigid quotient. It does not establish convergence of finite raw field shifts, arbitrary off-shell source schemes, or the unmarked vacuum measure. No specialist check."
