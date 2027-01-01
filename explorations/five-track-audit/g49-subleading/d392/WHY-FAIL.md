@@ -1,6 +1,6 @@
 # Why the second-vertex prediction failed
 
-> **Correction, 1 January 2027.** The next notes count [BLIND-RWALL](BLIND-RWALL.md) as a second blind match for the theta entries. It is not: it used a dilatino that is not BRST closed. Those entries have one blind match, [BLIND-THETA](BLIND-THETA.md). Its Ramond wall is not affected.
+> **Correction, 1 January 2027.** The next notes count [BLIND-RWALL](BLIND-RWALL.md) as a second blind match for the theta entries. It is not: it used a dilatino that is not BRST closed. Those entries have one blind match, [BLIND-THETA](BLIND-THETA.md), and a later one that wasn't blind, [PHYSICAL-DISC](PHYSICAL-DISC.md), which used closed vertices throughout and also derives S₀−S_l=π. Its Ramond wall is not affected.
 
 > **Attacked, 1 January 2027: SURVIVES GIVEN.** [REVIEW-BOTH-VERTICES.md](REVIEW-BOTH-VERTICES.md) redid every entry for both vertices under other picture choices. The sum does not move, and without the Ramond wall it would. So the open point about one picture choice, in the next note, is closed. It keeps 12π for the l vertex by a stated rule. Untested: the axion's 8π, which shifts both vertices alike.
 
