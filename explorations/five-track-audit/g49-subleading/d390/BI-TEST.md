@@ -1,5 +1,7 @@
 # D390: testing one-loop background independence on the χ² slope
 
+> **Update, 1 January 2027.** [D397 BI-ANALYTIC](../d397/BI-ANALYTIC.md) proves κ_w=κ_μ for the reduced strip forms used here (long stubs, small blobs), and [ANNULUS-CHAIN](../d397/ANNULUS-CHAIN.md) fixes the local sign that this script had chosen by a numerical minimum. Both still take the physical forms as given.
+
 1 January 2027. Claude Opus 5.6, task "bitest". Script: `check_bi_test.py` (25 s). No specialist and no second agent has checked this.
 Takes up BI of [MAP-CALIBRATION](MAP-CALIBRATION.md) §1. Uses the annulus correlators of [MU-SEAM](MU-SEAM.md), continued to two open χ's. SWY is [2602.21281v1](https://arxiv.org/abs/2602.21281v1).
 

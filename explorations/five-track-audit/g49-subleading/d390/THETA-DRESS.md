@@ -1,5 +1,7 @@
 # D390: do the θ-dressed photons add anything? The number I
 
+> **Gap confirmed, 1 January 2027.** The engine keeps only the matter part of each picture changer, exp(φ)G, as its own header says. [D397 TOP-REVIEW](../d397/TOP-REVIEW.md) finds a ghost term with the same power and quantum numbers in the (4,4) placement used for ε₂. So the −4/(2s) remainder was computed without it, and calling that remainder a removable wall is **not established**. ε₂=0, and so I=0, is UNDECIDED until the full neck, with ghosts and the photon-collision face, is computed in one section.
+
 > **Not yet refereed.** [D396](../d396/OPEN-GROUND.md) gives a sharper form of this test: I=4(a_H+ε₂)−(7/2)ΔS₁, where only the combination in one common field frame means anything. The discs below use different changer placements, so "each is zero separately" needs those placements shown to be one frame. A referee and an independent on-shell test are running. Treat I=0 as provisional.
 
 1 January 2027. Claude Opus 5.6, task "thetadress". No specialist has checked this, and no fresh agent has refereed it. Script: `check_theta_dress.py` (under a minute; `--full` is long).
