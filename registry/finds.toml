@@ -6416,3 +6416,59 @@ why = "Regulator and subtraction diagnostics in a restricted family, separate fr
 [[skip]]
 result = "R1147"
 why = "An obstruction for a specific simultaneous continuation only. No independent priority claim on oscillatory contours."
+
+[[skip]]
+result = "R1149"
+why = "Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim."
+
+[[skip]]
+result = "R1150"
+why = "Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim."
+
+[[skip]]
+result = "R1151"
+why = "Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim."
+
+[[skip]]
+result = "R1152"
+why = "Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim."
+
+[[skip]]
+result = "R1153"
+why = "Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim."
+
+[[skip]]
+result = "R1154"
+why = "Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim."
+
+[[skip]]
+result = "R1155"
+why = "Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim."
+
+[[skip]]
+result = "R1156"
+why = "Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim."
+
+[[skip]]
+result = "R1157"
+why = "Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim."
+
+[[skip]]
+result = "R1158"
+why = "Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim."
+
+[[skip]]
+result = "R1159"
+why = "Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim."
+
+[[skip]]
+result = "R1160"
+why = "Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim."
+
+[[skip]]
+result = "R1161"
+why = "Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim."
+
+[[skip]]
+result = "R1162"
+why = "Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim."

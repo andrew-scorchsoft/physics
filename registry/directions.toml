@@ -5691,7 +5691,7 @@ verdict = "partial"
 [[direction]]
 id = "D386"
 title = "Can the complete marked ghost-dilaton four-form be integrated into the physical Euler source on the mixed annulus?"
-status = "idea"
+status = "done"
 question = "Do the actual QW four-form, compact co-moving primitive, unstable mixed and spectator disk collars, exceptional quotient and matched RR/metric source give the required background derivative at the relative half-order?"
 why = "D385 computes a finite actual W primitive and compact attached cancellation in specified slices, but the complete representative change and physical Euler/source identity remain open. This is the direct remaining local string calculation for E."
 first = "Use D385 VERTICAL-DILATON, ANNULUS-GHOST, DISK-EXCEPTIONAL, CLOSED-DILATON, ANNULUS-UNIFORM and CHANNEL-TEST; derive all marked QW four-form and common cutoff/PCO face terms and compare with the exact constant background Euler variation and source marks at fixed M."
@@ -5701,6 +5701,9 @@ spark = "D385 explicit even-spin primitive and compact co-moving ghost compensat
 closest = "D383 BV-DILATON-SEWING and DILATON-PCO-SCOUT; D385 VERTICAL-DILATON and DISK-EXCEPTIONAL; 2612.39791 and 2612.39804."
 searched = "31 December 2026; D385 independent annulus and disk source literature and repo comparisons."
 notes = "explorations/five-track-audit/g49-subleading/d385/README.md"
+
+outcome = "Regular relative Euler fiber and nonlinear W connection, actual pure opposite scalar auxiliary cancellation in its specified prescription, common-source one-mark auxiliary and regular separated NS/RR seam checks, full paired pre-G Ramond tower and canonical strip companion, retained closed RR zero-mode obstruction, exact source chart and cutoff diagnostics. Direct connected mixed W² two-wave disk remains uncomputed; full physical E open."
+verdict = "partial"
 
 [[direction]]
 id = "D381"
@@ -5731,3 +5734,17 @@ spark = "The marked D3 integral reduces to one transverse end. Both cut kernels 
 closest = "D381 CHANNEL, EXTERIOR and SUM. D307–308 on integration classes. Sen 2104.11109 §5 and SWY 2602.21281v1 §§2–4."
 searched = "31 December 2026. D381 SOURCES and the final mixed and contour searches. No joint OSFT transfer of the compensated test found."
 notes = "explorations/five-track-audit/g49-subleading/d381/SUM.md"
+
+[[direction]]
+id = "D388"
+title = "Compute the physical ordered opposite-scalar mixed W² disk contact"
+status = "idea"
+question = "Do two on-shell opposite-chiral soft axiodilatons on a disk with two mixed NS BCC ground states give exactly the constant-background mark at the W² enhanced grade after all RR potential, PCO, vertical and open/closed exceptional contacts?"
+why = "The pure double disk is excluded and many ordinary regular quantum and one-source seams are now controlled; a genuine connected two-mark W² disk is an independent enhanced-order possibility."
+first = "Use D386 SOURCE-CENSUS raw DD compact Wick component, common pure κ mark, D385 direct W-pair single-scalar and D383 RR map; calculate physical NSNS/NSNS, RR/RR, cross and complete matched sewn sum in a common chart. Take ordered soft limits before weak-coupling coefficient."
+kill = "A matched extra two-wave coefficient or an exact physical equality; bare compact Wick contribution or constant masslessness alone cannot decide."
+from = ["R1095","R1097"]
+spark = "D386 source census excludes a number of enhanced pure and single-mark artifacts but identifies connected two-soft mixed W² disk as distinct."
+closest = "D386 SOURCE-CENSUS and AUXILIARY-SOURCE-MATCH; D383 RR-ORDERED; D385 DISK-EXCEPTIONAL; Agmon 2205.00609, SWY 2602.21281v1."
+searched = "1 January 2027: D386 source and actual grade census, primary Agmon pure disk and SWY mixed states."
+notes = "explorations/five-track-audit/g49-subleading/d386/SOURCE-CENSUS.md"

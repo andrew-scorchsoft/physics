@@ -330,8 +330,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D383 · Can the ordered axiodilaton variation be derived on the complete instanton integration cycle?](#d383) | Done | Does the mixed soft wave minus the covariant background derivative have a Q₁√y term in a direct D(−1)/D3 calculation with one finite subtraction? |
 | Not yet | [D384 · Test the D⁶F⁴ source against the mixed two-open amplitude](#d384) | Idea | Does Δf=96π³g hold for the same physical component and subtraction at degree ten, and is the mixed 4/0 coefficient g proportional to f beyond disk order? |
 | Not yet | [D385 · Can the actual open-closed superstring ghost-dilaton sewing establish the projected D3 background identity?](#d385) | Done | Does the NSNS ghost-dilaton horizontal, PCO and vertical completion on the D(−1)/D3 marked BCC disk/annulus, together with the RR potential and retained translation conversion, supply the ordered physical source identity E=0 or a genuine nonzero term? |
-| Not yet | [D386 · Can the complete marked ghost-dilaton four-form be integrated into the physical Euler source on the mixed annulus?](#d386) | Idea | Do the actual QW four-form, compact co-moving primitive, unstable mixed and spectator disk collars, exceptional quotient and matched RR/metric source give the required background derivative at the relative half-order? |
+| Not yet | [D386 · Can the complete marked ghost-dilaton four-form be integrated into the physical Euler source on the mixed annulus?](#d386) | Done | Do the actual QW four-form, compact co-moving primitive, unstable mixed and spectator disk collars, exceptional quotient and matched RR/metric source give the required background derivative at the relative half-order? |
 | Not yet | [D387 · Does the physical eight-trace Ward test have exactly the separated scalar-pole flux?](#d387) | Idea | After full open and closed sewing on the charge-two integration class, does the compensated transverse test in D381 SUM (2) have any extra boundary or change of weight? |
+| Not yet | [D388 · Compute the physical ordered opposite-scalar mixed W² disk contact](#d388) | Idea | Do two on-shell opposite-chiral soft axiodilatons on a disk with two mixed NS BCC ground states give exactly the constant-background mark at the W² enhanced grade after all RR potential, PCO, vertical and open/closed exceptional contacts? |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
@@ -5060,13 +5061,14 @@ Does the NSNS ghost-dilaton horizontal, PCO and vertical completion on the D(−
 <a id="d386"></a>
 ### D386 · Can the complete marked ghost-dilaton four-form be integrated into the physical Euler source on the mixed annulus?
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Do the actual QW four-form, compact co-moving primitive, unstable mixed and spectator disk collars, exceptional quotient and matched RR/metric source give the required background derivative at the relative half-order?
 
 - **Why it matters:** D385 computes a finite actual W primitive and compact attached cancellation in specified slices, but the complete representative change and physical Euler/source identity remain open. This is the direct remaining local string calculation for E.
 - **First step:** Use D385 VERTICAL-DILATON, ANNULUS-GHOST, DISK-EXCEPTIONAL, CLOSED-DILATON, ANNULUS-UNIFORM and CHANNEL-TEST; derive all marked QW four-form and common cutoff/PCO face terms and compare with the exact constant background Euler variation and source marks at fixed M.
 - **What would kill it:** A genuinely matched remaining physical source term or full projected equality; restricted ghost primitive or bare compact nonzero alone cannot decide.
+- **How it ended:** Regular relative Euler fiber and nonlinear W connection, actual pure opposite scalar auxiliary cancellation in its specified prescription, common-source one-mark auxiliary and regular separated NS/RR seam checks, full paired pre-G Ramond tower and canonical strip companion, retained closed RR zero-mode obstruction, exact source chart and cutoff diagnostics. Direct connected mixed W² two-wave disk remains uncomputed; full physical E open.
 - **Grows from:** [R1124](RESULTS.md#r1124), [R1125](RESULTS.md#r1125)
 - **What we saw:** D385 explicit even-spin primitive and compact co-moving ghost compensation, plus actual exception-disk collar, motivate integrated source test.
 - **Closest published work:** D383 BV-DILATON-SEWING and DILATON-PCO-SCOUT; D385 VERTICAL-DILATON and DISK-EXCEPTIONAL; 2612.39791 and 2612.39804. Searched: 31 December 2026; D385 independent annulus and disk source literature and repo comparisons.
@@ -5086,6 +5088,21 @@ After full open and closed sewing on the charge-two integration class, does the 
 - **What we saw:** The marked D3 integral reduces to one transverse end. Both cut kernels can miss its required uniformity in different ways.
 - **Closest published work:** D381 CHANNEL, EXTERIOR and SUM. D307–308 on integration classes. Sen 2104.11109 §5 and SWY 2602.21281v1 §§2–4. Searched: 31 December 2026. D381 SOURCES and the final mixed and contour searches. No joint OSFT transfer of the compensated test found.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d381/SUM.md](explorations/five-track-audit/g49-subleading/d381/SUM.md)
+
+<a id="d388"></a>
+### D388 · Compute the physical ordered opposite-scalar mixed W² disk contact
+
+**Not scored yet · Idea**
+
+Do two on-shell opposite-chiral soft axiodilatons on a disk with two mixed NS BCC ground states give exactly the constant-background mark at the W² enhanced grade after all RR potential, PCO, vertical and open/closed exceptional contacts?
+
+- **Why it matters:** The pure double disk is excluded and many ordinary regular quantum and one-source seams are now controlled; a genuine connected two-mark W² disk is an independent enhanced-order possibility.
+- **First step:** Use D386 SOURCE-CENSUS raw DD compact Wick component, common pure κ mark, D385 direct W-pair single-scalar and D383 RR map; calculate physical NSNS/NSNS, RR/RR, cross and complete matched sewn sum in a common chart. Take ordered soft limits before weak-coupling coefficient.
+- **What would kill it:** A matched extra two-wave coefficient or an exact physical equality; bare compact Wick contribution or constant masslessness alone cannot decide.
+- **Grows from:** [R1095](RESULTS.md#r1095), [R1097](RESULTS.md#r1097)
+- **What we saw:** D386 source census excludes a number of enhanced pure and single-mark artifacts but identifies connected two-soft mixed W² disk as distinct.
+- **Closest published work:** D386 SOURCE-CENSUS and AUXILIARY-SOURCE-MATCH; D383 RR-ORDERED; D385 DISK-EXCEPTIONAL; Agmon 2205.00609, SWY 2602.21281v1. Searched: 1 January 2027: D386 source and actual grade census, primary Agmon pure disk and SWY mixed states.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d386/SOURCE-CENSUS.md](explorations/five-track-audit/g49-subleading/d386/SOURCE-CENSUS.md)
 
 <a id="d39"></a>
 ### D39 · How fast does a typical signed point response grow?

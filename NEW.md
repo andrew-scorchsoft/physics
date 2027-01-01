@@ -4852,6 +4852,20 @@ Every result that still stands is either above or here.
 | [R1145](RESULTS.md#r1145) | A specified cut of the separated twist calculation and a hard-graph estimate, with uniform sewing still open. |
 | [R1146](RESULTS.md#r1146) | Regulator and subtraction diagnostics in a restricted family, separate from the physical prescription. |
 | [R1147](RESULTS.md#r1147) | An obstruction for a specific simultaneous continuation only. No independent priority claim on oscillatory contours. |
+| [R1149](RESULTS.md#r1149) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
+| [R1150](RESULTS.md#r1150) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
+| [R1151](RESULTS.md#r1151) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
+| [R1152](RESULTS.md#r1152) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
+| [R1153](RESULTS.md#r1153) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
+| [R1154](RESULTS.md#r1154) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
+| [R1155](RESULTS.md#r1155) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
+| [R1156](RESULTS.md#r1156) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
+| [R1157](RESULTS.md#r1157) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
+| [R1158](RESULTS.md#r1158) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
+| [R1159](RESULTS.md#r1159) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
+| [R1160](RESULTS.md#r1160) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
+| [R1161](RESULTS.md#r1161) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
+| [R1162](RESULTS.md#r1162) | Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim. |
 | [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
