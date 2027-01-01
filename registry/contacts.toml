@@ -32,7 +32,7 @@ about = "Chapter 2 compares two ways of finding one number, and they come out as
 why = "The thesis says it's unclear whether the difference is a mistake or a missing idea. This would answer a question left open in print."
 sure = "medium"
 stage = "watching"
-before = "1. Settle the sign of the seam: three calculations agree on its size, but one of them has the opposite sign. 2. Repeat one group of terms with a different but equivalent vertex. We've committed in advance to the answer it must give. 3. A full search for a correction or a later paper that settles it. So far we've only searched by title."
+before = "1. Settle the sign of the seam: three calculations agree on its size, but one of them has the opposite sign. 2. Repeat one group of terms with a different but equivalent vertex. We've committed in advance to the answer it must give. We've now done the full search and found no correction."
 against = "The first agent knew the answer had to be 1/8, and its last two fixes both moved towards it. Every check so far uses the thesis's own set-up. One later calculation finds the seam with the opposite sign, though it says that sign was not settled. No specialist has looked at it."
 from = ["D392"]
 notes = "explorations/five-track-audit/g49-subleading/d391/PURE-SINGLE-MARK.md"
@@ -41,6 +41,7 @@ history = [
   "2027-01-01: low to medium. A second agent, not shown our numbers, got the same answer on three of the five pieces, signs included.",
   "2027-01-01: stays at medium. A third agent, not shown our numbers, got the same answer on the other two pieces. All five now have a blind repeat, but one shared step is unproved and nobody has tried to break the whole sum.",
   "2027-01-01: stays at medium. A fresh agent told to break the sum could not, and it proved the shared step at first order. A separate calculation then found the same seam with the opposite sign, so that comes first.",
+  "2027-01-01: full search done. No correction or completion found. A 2026 paper, W08, cites the thesis and names the ten-dimensional case as the next step.",
 ]
 
 [[contact]]
@@ -126,3 +127,20 @@ before = "Read the journal's own version of the formula."
 against = "The journal version may already differ from the one we read. The effect can't be measured either way, so it may not be worth their time."
 from = ["N58", "C21"]
 history = ["2027-01-01: moved here from the note on N58, which said not yet. Not rechecked."]
+
+[[contact]]
+id = "W08"
+work = "Instanton-Induced Closed-String Amplitudes in Minimal Superstring Theory at Subleading Order (arXiv:2606.06596)"
+authors = "Barman, Kaushik, Mahajan, Murdia and Sen"
+url = "https://arxiv.org/abs/2606.06596"
+about = "In ten dimensions, does the annulus need an extra picture-changing wall in the Ramond open-string channel, and does that close the gap left open in the thesis in W01?"
+why = "The abstract calls this work a first step toward the ten-dimensional type IIB case, where the collective coordinates still have to be understood. That's the case we've been working on."
+sure = "low"
+stage = "watching"
+before = "The same checks as W01, then a fresh agent reads this paper in full and says whether it already contains our answer. Decide then whether to write about W01, this or neither."
+against = "Our answer rests on the thesis's set-up, and one sign is still disputed between our own calculations. The authors may well be doing this already. No specialist has looked at it."
+from = ["D392"]
+notes = "explorations/five-track-audit/g49-subleading/d392/LITERATURE-2.md"
+history = [
+  "2027-01-01: logged at low, after a full search found that it cites the thesis and names our problem as the next step.",
+]
