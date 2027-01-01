@@ -1,5 +1,7 @@
 # The flat measure of one D(-1): does the annulus with two φ supply it?
 
+> **Half repeated blind, 1 January 2027: agrees.** [BLIND-GAUGE](BLIND-GAUGE.md) ([part 1, saved first](BLIND-GAUGE-PART1.md)) derived g and z without seeing this page, and gets the same values in both sections to 10⁻⁵. The late fixes and the weight −g+z/2 are right (its weights were only partly blind). It also computes the κ shift on both discs: log 2−3/2, the same on each. The annulus W has not been repeated.
+
 1 January 2027. Claude Opus 5.6, task "pured1". Script: `check_pure_d1_measure.py` (80 s), own code. No specialist and no second agent has checked this.
 One D(-1) in flat space, no D3. Takes up the number left open in [BI-LAMBDA](BI-LAMBDA.md) §5. Section rules from [BI-TEST](BI-TEST.md).
 
