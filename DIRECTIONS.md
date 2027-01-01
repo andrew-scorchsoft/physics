@@ -338,6 +338,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D390 · Match the actual marked real-dilaton source and finish the physical fixed-charge axion Ward](#d390) | Active | Does the physical charge-one amputated real axion derivative current vanish beyond the calibrated charge and known external connection poles, and does the averaged real-dilaton double-minus-single mark equal y² F_yy after the same actual finite sewn subtraction? |
 | Not yet | [D391 · Independent background-variation and duality routes to the physical D3 instanton source defect](#d391) | Done | Can an independent Ward, effective-action or dual description resolve the D379 background-source defect or give an invariant obstruction, without assuming D390's physical marked-disk gluing? |
 | Not yet | [D392 · Independent hostile audit of the D389 source algebra, and a reverse attack on the two real marks](#d392) | Active | Do the D389 source inversion, j² cancellation, connected real-dilaton calibration and averaged double-minus-single reduction survive blind rederivation from the primary papers, and does any independent exact calculation fix the same two real marks? |
+| Not yet | [D393 · Independent physical endpoint, massless factorisation and compact-radius tests of the D3 source theorem](#d393) | Done | Can the exceptional long-distance channels, fixed-charge soft Ward and physical modulus variation be closed independently of the live D390 marked open-closed string gluing, or can the missing physical data be isolated? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
 | Not yet | [D42 · Bound the scalar force and inverse gauge coupling](#d42) | Done | Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas? |
@@ -5186,6 +5187,22 @@ Do the D389 source inversion, j² cancellation, connected real-dilaton calibrati
 - **What we saw:** D389 asks for independent hostile checks before its identities carry physical weight. Andrew asked for an independent reverse attack alongside D390, and for both to run in parallel.
 - **Closest published work:** D389 RR-DUALIZATION, RR-LSZ, DILATON and DUAL-CUT; D379 COMPARISON; D383 HOSTILE-BACKGROUND. Searched: 1 January 2027: tools/related.py and the D379 to D389 reports; literature search running with this round.
 - **Working notes:** [Claimed as D391 on this branch; renumbered because main used D391 for the independent background-variation routes.](Claimed as D391 on this branch; renumbered because main used D391 for the independent background-variation routes.)
+
+<a id="d393"></a>
+### D393 · Independent physical endpoint, massless factorisation and compact-radius tests of the D3 source theorem
+
+**Not scored yet · Done**
+
+Can the exceptional long-distance channels, fixed-charge soft Ward and physical modulus variation be closed independently of the live D390 marked open-closed string gluing, or can the missing physical data be isolated?
+
+- **Why it matters:** D391 excludes regular interior graph saddles and sharply narrows residual axion flux, but does not determine the full physical marked source. A separate physical endpoint attack can support or falsify the proposed protection theorem.
+- **First step:** Use D379, D389, D391 and prior lower-amplitude, M5 and BPS results. Test the actual single massless monopole and external subtractions, D3/D(-1) long field and charge, compact-radius dual soft variation, and independent locality/derivative constraints. Do not repeat the D390 six-BCC PCO gluing.
+- **What would kill it:** Complete physically matched equality or counterexample, or a concrete independent restriction with explicit physical domain. A generic coordinate or modular assumption is insufficient.
+- **How it ended:** Isolated pure-DD three-null Goldstino rank exclusion and exact asymptotic vacuum-current LSZ criterion; actual localized BPS separated warp contact and core failure, retained inverse-moment endpoint bounds; finite compact shape and source seagulls, actual adjacent SFT coupling mark; exact common-cut/ratio and boundary-mark identities; independent D390 collar cancellation, restricted M5 local eight-field rank/soft exclusion. Physical mixed finite source and compact-interior annulus constant remain open.
+- **Grows from:** [R1200](RESULTS.md#r1200), [R1201](RESULTS.md#r1201), [R1202](RESULTS.md#r1202), [R1205](RESULTS.md#r1205)
+- **What we saw:** D391 isolates the only remaining potential long-range flux from a lost decaying segment or exceptional source map, and supplies marked reference tests.
+- **Closest published work:** D379, D389, D391 ASYMPTOTIC-FLUX, PAGE-WARD, TARGET-SCALE, D358–D363, D351; SWY 2602.21281v1. Searched: 1 January 2027: related work search and active D390 verification; Primary-source search, mathematical calculations and independent high-reasoning-requested hostile reviews completed. Renumbered to avoid the independent Claude D392 audit.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d393/README.md](explorations/five-track-audit/g49-subleading/d393/README.md)
 
 <a id="d40"></a>
 ### D40 · Is the typical exponential rate positive for signed count weights?
