@@ -6688,3 +6688,35 @@ why = "A stronger D381 test within the same restricted contour class. No indepen
 [[skip]]
 result = "R1216"
 why = "An alternative calibration for previously proposed arithmetic. The threshold assumptions and relation to prior supersymmetry arguments need further review."
+
+[[skip]]
+result = "R1217"
+why = "Scope-limited source consistency calculation or mathematical countermodel; related primary literature credited and no priority or complete physical coefficient claimed."
+
+[[skip]]
+result = "R1218"
+why = "Scope-limited source consistency calculation or mathematical countermodel; related primary literature credited and no priority or complete physical coefficient claimed."
+
+[[skip]]
+result = "R1219"
+why = "Scope-limited source consistency calculation or mathematical countermodel; related primary literature credited and no priority or complete physical coefficient claimed."
+
+[[skip]]
+result = "R1220"
+why = "Scope-limited source consistency calculation or mathematical countermodel; related primary literature credited and no priority or complete physical coefficient claimed."
+
+[[skip]]
+result = "R1221"
+why = "Scope-limited source consistency calculation or mathematical countermodel; related primary literature credited and no priority or complete physical coefficient claimed."
+
+[[skip]]
+result = "R1222"
+why = "Scope-limited source consistency calculation or mathematical countermodel; related primary literature credited and no priority or complete physical coefficient claimed."
+
+[[skip]]
+result = "R1223"
+why = "Scope-limited source consistency calculation or mathematical countermodel; related primary literature credited and no priority or complete physical coefficient claimed."
+
+[[skip]]
+result = "R1224"
+why = "Scope-limited source consistency calculation or mathematical countermodel; related primary literature credited and no priority or complete physical coefficient claimed."

@@ -339,6 +339,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D391 · Independent background-variation and duality routes to the physical D3 instanton source defect](#d391) | Done | Can an independent Ward, effective-action or dual description resolve the D379 background-source defect or give an invariant obstruction, without assuming D390's physical marked-disk gluing? |
 | Not yet | [D392 · Independent hostile audit of the D389 source algebra, and a reverse attack on the two real marks](#d392) | Active | Do the D389 source inversion, j² cancellation, connected real-dilaton calibration and averaged double-minus-single reduction survive blind rederivation from the primary papers, and does any independent exact calculation fix the same two real marks? |
 | Not yet | [D393 · Independent physical endpoint, massless factorisation and compact-radius tests of the D3 source theorem](#d393) | Done | Can the exceptional long-distance channels, fixed-charge soft Ward and physical modulus variation be closed independently of the live D390 marked open-closed string gluing, or can the missing physical data be isolated? |
+| Not yet | [D394 · Independent physical soft-source consistency and exceptional-channel tests](#d394) | Done | Can the live D390/D392 physical-source ledger be completed or falsified through common tangent gauge, invariant mixed-field rescaling, exceptional recoil and uniform soft-limit control? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
 | Not yet | [D42 · Bound the scalar force and inverse gauge coupling](#d42) | Done | Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas? |
@@ -5202,6 +5203,22 @@ Can the exceptional long-distance channels, fixed-charge soft Ward and physical 
 - **What we saw:** D391 isolates the only remaining potential long-range flux from a lost decaying segment or exceptional source map, and supplies marked reference tests.
 - **Closest published work:** D379, D389, D391 ASYMPTOTIC-FLUX, PAGE-WARD, TARGET-SCALE, D358–D363, D351; SWY 2602.21281v1. Searched: 1 January 2027: related work search and active D390 verification; Primary-source search, mathematical calculations and independent high-reasoning-requested hostile reviews completed. Renumbered to avoid the independent Claude D392 audit.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d393/README.md](explorations/five-track-audit/g49-subleading/d393/README.md)
+
+<a id="d394"></a>
+### D394 · Independent physical soft-source consistency and exceptional-channel tests
+
+**Not scored yet · Done**
+
+Can the live D390/D392 physical-source ledger be completed or falsified through common tangent gauge, invariant mixed-field rescaling, exceptional recoil and uniform soft-limit control?
+
+- **Why it matters:** D390's live curved Ramond seam and no-leg cancellation, plus general-ray two-dilaton disk, narrow the remaining physical question. A genuine obstruction or proof would determine what is needed for the specialist-facing half-order decision.
+- **First step:** Read D390 live head and D379/D389/D391/D393; independently test the common physical gauge, hard interaction field-redefinition invariant and source/soft-order promotion at mixed and massive boundaries. Do not duplicate its marked W4 vertex, mu seam or pure-thesis calculation.
+- **What would kill it:** An actual residual gauge-invariant defect, a physically matched proof of cancellation, or an independent precise necessary condition and counterexample to a tempting shortcut. Conditional static mark alone is not a decision.
+- **How it ended:** Common complex tangent null plane and exact metric shear calibration; actual leading SWY multiplicative marked source invariant and extended merged-source countermodel; explicit nonuniform mixed Ramond wall regulator and finite retained-heavy Duhamel terms; actual restricted ghost radius/vertical face and physical quotient orientation; limited promotion exclusions and formal countermodels. Independent AI reviews of the central algebra and scope. Complete physical E remains open; D390 and D392 continue separately.
+- **Grows from:** [R1192](RESULTS.md#r1192), [R1200](RESULTS.md#r1200), [R1208](RESULTS.md#r1208), [R1211](RESULTS.md#r1211)
+- **What we saw:** The 1 January live Claude D390 reports now agree on the no-leg curved seam cancellation. Andrew asked for complementary focused native review to close the remaining physical gap.
+- **Closest published work:** Live D390 LEDGER, MU-SEAM and D392 BLIND-MU, D391 GENERAL-RAY; D379, D389, D393, SWY 2602.21281v1. Searched: 1 January 2027: tools/active.py, tools/related.py dilaton, recoil, field redefinition, plus live Claude branch. D390 and D392 reserved to Claude; D394 distinct.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d394/README.md](explorations/five-track-audit/g49-subleading/d394/README.md)
 
 <a id="d40"></a>
 ### D40 · Is the typical exponential rate positive for signed count weights?

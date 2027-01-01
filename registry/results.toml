@@ -10312,3 +10312,75 @@ checked = "author"
 claim = "In the specified rational massless sector the D3 D²R² and D⁴RF² terms in their own disk units equal the pure IIB R⁴ coefficient in sphere units. Sen's input gives b₂=4π√k σ₋₂(k) at leading positive charge."
 why = "After cancelling the bulk tension sewing, the open constraints leave two homogeneous solutions. The collinear little group removes both. The double open residue is nonzero."
 weak = "Requires the stated locality, fixed lower vertices, massless cuts and Ward identities. Physical review incomplete. No determination of the independent four-photon source."
+
+[[result]]
+id = "R1217"
+exploration = "explorations/five-track-audit/g49-subleading/d394/TANGENT-GAUGE.md"
+status = "proved"
+checked = "again"
+claim = "Two null physical waves with independent tangent momentum projections admit a common complex maximal isotropic tangent reference plane with vanishing mutual contractions. The normal recoil numerator, indicated auxiliary cross and reference phase then vanish simultaneously; Einstein metric pure diffeomorphism generators commute, but inverse-metric and hard photon contacts need not vanish."
+why = "Null-plane bivectors span the tangent exterior square; exact generic momentum and independent Lorentz fixtures, Maxwell gauge Ward and pure Agmon endpoint test."
+weak = "Complex analytic generic rays; exceptional collinear locus and common physical BV/Stokes and external source matching not proved."
+
+[[result]]
+id = "R1218"
+exploration = "explorations/five-track-audit/g49-subleading/d394/LITERATURE.md"
+status = "proved"
+checked = "again"
+claim = "In a constant affine or exponential metric family with both references in the same mutually dual null tangent plane, the normal Schur complement has exactly the scalar stretch. Exponential induced tangent metric differs from its tangent-only exponential by a determinant-one square-zero shear; hard covectors and fields must be transported to compare invariant contractions."
+why = "Independent exact affine and exponential block proofs, multiple algebraic fixtures and hard Maxwell negative control. Free D(-1)/D3 reflection still has four ND and six DD directions."
+weak = "Not a determination of the actual nonlinear physical two-soft metric source or quantum BCC normalization."
+
+[[result]]
+id = "R1219"
+exploration = "explorations/five-track-audit/g49-subleading/d394/RESCALING.md"
+status = "proved"
+checked = "again"
+claim = "Within the regular saturated SWY multiplicative singlet ansatz, four raw nonlinear mixed-field rescaling obstructions reduce to three projected combinations. If F(n) is the normalized marked row with n individual W² sources, 3F(4)=4F(2)−F(0)−2U_R with U_R=q_R−2p_R; two lower marked rows do not establish the four-source answer."
+why = "Independent odd determinant, exact Gamma moments and raw orbit rank, boundary integration by parts, auxiliary Gaussian measure and direct quadrature; explicit negative controls."
+weak = "The physical amplitudes need a certified common source, merged tensor and connected terms separate."
+
+[[result]]
+id = "R1220"
+exploration = "explorations/five-track-audit/g49-subleading/d394/RESCALING-REVIEW.md"
+status = "proved"
+checked = "read"
+claim = "The formal residual −6R+2H+R j² in the regular reduced SWY generating model retains U_R=0 and both lower marked rows zero, but gives F(4)=8/3. A merged-source term can invalidate the single-obstruction shortcut."
+why = "Exact angular generating coefficients and Gamma moments independent of the multiplicative row derivation."
+weak = "Mathematical countermodel, not a computed string vertex."
+
+[[result]]
+id = "R1221"
+exploration = "explorations/five-track-audit/g49-subleading/d394/SOFT-UNIFORM.md"
+status = "conditional"
+checked = "again"
+claim = "On the specified actual mixed Ramond theta curved wall the first massive correction is 32 t_D[ℓ sqrt(ℓ²−1)−arcosh ℓ]/(αℓ), tending to 32t_D on the diagonal regulator limit but zero at fixed ℓ then infinite α. A matched same-primitive wall/strip derivative cancels before either limit."
+why = "Independent theta expansion and exact cap integral, actual numerical wall tests, neck picture average and oscillator bound."
+weak = "Isolated wall and common-primitive cancellation, not the complete leg-attached physical chain."
+
+[[result]]
+id = "R1222"
+exploration = "explorations/five-track-audit/g49-subleading/d394/SOFT-UNIFORM.md"
+status = "proved"
+checked = "again"
+claim = "Integrating a single source between retained energy h and massive h+N gives e^(−hX)(1−e^(−NX))/N, not exponential massive suppression; double insertions give a retained Schur term e^(−hX)[X/N−(1−e^(−NX))/N²]."
+why = "Exact Duhamel strip integration and independent two-level check, with required endpoint and seagull terms."
+weak = "Physical mixed source and its induced contacts must still be computed."
+
+[[result]]
+id = "R1223"
+exploration = "explorations/five-track-audit/g49-subleading/d394/EXCEPTIONAL-SIGN.md"
+status = "conditional"
+checked = "again"
+claim = "The restricted attached-Y five-point gauge-parameter fibre equals the oriented spectator-antifield radius derivative times Ω4/4. Its common-parent collar has signed logarithmic residue and finite radius jump; a detached vertical component is nonzero. The rigid group-volume Jacobian sign is positive relative to physical charge conversion."
+why = "Actual ordered compact ghost contractions, SWY local-coordinate sewing and finite-dimensional compact group integral."
+weak = "Full signed CP/BPZ decorated sewing, physical charge conversion and trivial BV terms not fixed."
+
+[[result]]
+id = "R1224"
+exploration = "explorations/five-track-audit/g49-subleading/d394/PROMOTION.md"
+status = "conditional"
+checked = "again"
+claim = "Regular retained odd saturation and Hopf angular parity remove selected one-annulus and triplet joined-source hard contributions. Under the stated regular physical residue and derivative assumptions the tested ordinary open soft cuts cannot neutralize additional broken-charge soft powers. A formal joined singlet theta-eight hard source still supplies a countermodel to exclusion by grading alone."
+why = "Exact oriented vertex counting, odd-saturation and angular tests, LSWY physical B1,1 and shifted open-cut soft-degree bounds."
+weak = "No physical new vertex, exact exceptional canceled-pole, nonuniform or full Ward statement; see hostile review for qualifications."
