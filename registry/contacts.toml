@@ -32,8 +32,8 @@ about = "Chapter 2 compares two ways of finding one number, and they come out as
 why = "The thesis says it's unclear whether the difference is a mistake or a missing idea. This would answer a question left open in print."
 sure = "medium"
 stage = "watching"
-before = "1. Test the axion's share, 8 pi, which no check so far could catch if it were wrong. 2. Check that W08 doesn't already contain the answer. We've done a full search and found no correction."
-against = "The first agent knew the answer had to be 1/8, and its last two fixes both moved towards it. Every check so far uses the thesis's own set-up. A test with a second vertex failed. The explanation fits the thesis's own equations, and a blind repeat of its key entry agrees. No specialist has looked at it."
+before = "1. Test the axion's share, 8 pi, which no check so far could catch if it were wrong. 2. Redo the theta entries with properly closed vertices, since one of their two blind checks used the wrong one. We've done a full search and read W08 in full, and found no correction."
+against = "The first agent knew the answer had to be 1/8, and its last two fixes both moved towards it. Most checks use the thesis's own set-up, though W08's published formulas agree with the parts they cover. A test with a second vertex failed at first, and was then explained. The explanation fits the thesis's own equations, and a blind repeat of its key entry agrees. No specialist has looked at it."
 from = ["D392"]
 notes = "explorations/five-track-audit/g49-subleading/d391/PURE-SINGLE-MARK.md"
 history = [
@@ -48,6 +48,8 @@ history = [
   "2027-01-01: still medium. A second blind repeat matched every other entry for the thesis's own vertex. With the second vertex one entry, the Ramond wall, differs from ours by 4 pi. Unresolved.",
   "2027-01-01: still medium. A direct blind calculation of the disputed Ramond wall agrees with ours, so every entry now has a blind match with both vertices. It also warns that all entries must use the same picture choice, which nobody has checked.",
   "2027-01-01: still medium. A fresh agent told to break both versions together could not, and the sum stays put under other picture choices. It did correct our summary: the seam alone does not explain the gap, because several smaller entries change too.",
+  "2027-01-01: still medium. D401 found that one of our two blind checks of the theta entries used a vertex that was not properly closed, so it no longer counts. They are being redone.",
+  "2027-01-01: still medium. W08, read in full, does not contain the answer. Its formulas agree with two of our smaller entries, and with the seam itself after one substitution of ours.",
 ]
 
 [[contact]]
@@ -143,10 +145,11 @@ about = "In ten dimensions, does the annulus need an extra picture-changing wall
 why = "The abstract calls this work a first step toward the ten-dimensional type IIB case, where the collective coordinates still have to be understood. That's the case we've been working on."
 sure = "low"
 stage = "watching"
-before = "The same checks as W01, then a fresh agent reads this paper in full and says whether it already contains our answer. Decide then whether to write about W01, this or neither."
-against = "Our answer rests on the thesis's set-up, and one sign is still disputed between our own calculations. The authors may well be doing this already. No specialist has looked at it."
+before = "The same checks as W01. Then decide whether to write about W01, this or neither."
+against = "Our answer rests on the thesis's set-up, and parts of it have only been checked by our own agents. The authors may well be doing this already. No specialist has looked at it."
 from = ["D392"]
-notes = "explorations/five-track-audit/g49-subleading/d392/LITERATURE-2.md"
+notes = "explorations/five-track-audit/g49-subleading/d392/READ-2606-06596.md"
 history = [
   "2027-01-01: logged at low, after a full search found that it cites the thesis and names our problem as the next step.",
+  "2027-01-01: stays at low. Read in full. It works in a simpler model where the seam in question is absent, so it neither has our answer nor contradicts it. The pieces we share agree.",
 ]
