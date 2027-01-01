@@ -57,7 +57,7 @@ Agmon · [Read it](https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763)
 
 - **The question:** Chapter 2 compares two ways of finding one number, and they come out as 17/128 plus an unwanted term against 1/8. Would a left-out picture-changing seam, together with a few smaller corrections, bring it to 1/8?
 - **Why it might matter:** The thesis says it's unclear whether the difference is a mistake or a missing idea. This would answer a question left open in print.
-- **Before writing:** Test the thesis's rule for reading off the theta entries, (2.26), which every check so far takes for granted. We've done a full search and read W08 in full, and found no correction.
+- **Before writing:** 1. Test the matching rule for the position entries, (2.15), which is still taken for granted. 2. Have a fresh agent try to break the one step in the theta test that was argued after seeing its number. 3. Have another check every fact in the message. We've done a full search and read W08 in full, and found no correction.
 - **What could make us wrong:** The first agent knew the answer had to be 1/8, and its last two fixes both moved towards it. Most checks use the thesis's own set-up, though W08's published formulas agree with the parts they cover. A test with a second vertex failed at first, and was then explained. The explanation fits the thesis's own equations, and a blind repeat of its key entry agrees. No specialist has looked at it.
 - **Comes from:** [D392](DIRECTIONS.md#d392) and [the notes](explorations/five-track-audit/g49-subleading/d391/PURE-SINGLE-MARK.md)
 - **How it's changed:**
@@ -77,6 +77,7 @@ Agmon · [Read it](https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763)
   - 2027-01-01: still medium. The theta entries were redone with properly closed vertices and didn't change. This check wasn't blind.
   - 2027-01-01: still medium. The axion's share, 8 pi, held up two ways. But one test failed as first written, and passes only when two sides are averaged. That needs explaining.
   - 2027-01-01: still medium. Explained. The test had moved an operator in a way the thesis's own symmetry rule forbids, and a legal version passes.
+  - 2027-01-01: still medium. The thesis's rule for the theta entries, (2.26), passed a test with two thetas instead of one: predicted minus 4, found minus 4. Not blind, and one step was argued after seeing its number.
 
 <a id="w08"></a>
 ### W08 · Instanton-Induced Closed-String Amplitudes in Minimal Superstring Theory at Subleading Order (arXiv:2606.06596)
