@@ -1,5 +1,10 @@
 # D390: does every marked coupling carry the same a_w?
 
+> **Reviewed 1 January 2027: WEAKENED, not broken.** [REVIEW-SAME-SCALE](REVIEW-SAME-SCALE.md) confirms the wall-change theorem for one mark and the zero deficits, with a full two-dimensional integral for the fermion discs. Three limits apply.
+> - **The list of couplings below is incomplete.** The disc {wave, μ̄, w, θ} is finite as q→0 and gives a map λ→λ+mθ. Its one-mark share of E_avg is zero. Two marks are not tested.
+> - **χ²w†w** also carries a shift of position whose Jacobian must come from the pure D(-1) measure. That wasn't tested here.
+> - **Closure at corners** is proved only for discs needing at most three picture changers, so not for w⁴, χ²w†w, W³μλ, W⁴F or W⁶.
+
 1 January 2027. Claude Opus 5.6, task "samescale". Script: `check_same_scale.py` (17 s). No specialist and no second agent has checked this.
 Takes up gap 1 of [BLIND-MU](../d392/BLIND-MU.md). Sources opened: Agmon thesis (2.82)–(2.91); SWY 2602.21281v1 (2.14)–(2.27).
 
