@@ -1,0 +1,38 @@
+# D420 · Actual C.1 two-hole contours: integrated spurious residues
+
+D418 identified the spurious denominator Cν(y+r)=0 on a product of naïve equal-radius closed-hole contours. Two independent theta analysts now test the **actual** C.1 one-ξ kernel with retained X on first hole and second ξ endpoint on opposite hole, including ghost terms with derivatives before endpoint finite part. This section's result is stronger than just finding a safe point, but a uniform closed-end bound and full physical sector matching have not yet been established.
+
+Use thesis Appendix C (C.1) prime form E, theta Cν, logarithmic F=E'/E, G=Cν'/Cν; ξ labels s,r,l; η labels x,w; external mark split z=±u,w=∓u, retained e^{2φ} at y; ghost ∂ξ attained by −∂l at l=z. Total M=s+r+l−x−w+2y−2z. D=2∂x+∂y before setting x=y. It keeps M fixed. For ghost Hzw the derivative is −C(L_D L_l−2G′(M−x)+2F′(l−x)) where
+$$L_D=-2G(M-x)+2F(x-w)+2\sum_{i=s,r,l}F(i-x)+4F(y-z),$$
+$$L_l=\sum_{e=x,w}G(M-e)-\sum_{i=s,r}G(M-i)-F(s-l)-F(r-l)-F(l-x)-F(l-w).$$
+For matter H_m D multiplies correlator by −2G(s+r)+2F(s−y)+2F(r−y)+2F(y−a)+2F(y−b) in the stated common coordinate. Terms evaluated with analytic s Laurent finite part at puncture, not unstable finite differentiation.
+
+## Exact integrated crossing residue at Cν(y+r)=0
+
+For d0 a zero of Cν and r=d0−y, define R(y)=Res_r H_m. Half-period identities G(z+d0)=F(z)+c, F(z−d0)=G(z)−c reduce
+$$L_D-\partial_y\log R=-G(b+d_0-y)+G(b+y)-F(b-d_0+y)+F(b-y)=0.$$
+Thus Res_r D Hm=∂y R; integrating the complete displaced y angular cycle kills the residue by periodicity, provided R has no additional pole on that cycle.
+
+For ghost general C.1 before −∂l, Spurious M−s=d0 gives r=x+w−2y+2z−l+d0. Use half-period identities to cancel s-dependent prime forms, net exponential phase cancels. Up to common spin-structure coefficient Kν,
+$$R_C=K_ν\frac{C_ν(A) E(x-w)E(y-z)^4}{C_ν(B)C_ν(C)E(l-x)E(l-w)},$$
+A=x+w−2y+2z−2l, B=w−2y+2z−l, C=x−2y+2z−l. Independent of s, so puncture Laurent finite part is harmless. Res D Hzw=−(2∂x+∂y)∂l R_C evaluated x=y,l=z. Total y derivative integrates zero; residual −∂x∂l R_C. At w=−z, x=y,l=z:
+$$R_C=-K_ν\frac{C_ν(y+z)E(y+z)E(y-z)^3}{C_ν(2y)C_ν(y-z)E(2z)}.$$
+Under (y,z)→(−y,−z), R_C odd, its x and l logarithmic derivatives odd, mixed derivative even. Sum z=±u is odd periodic in y. For θ3/4 central strip Kt≤u≤π/2, y-contours at ±δ modular imaginary offsets are deformable across the real axis without poles of the residue: E(y±z) away, C(2y) zeros at Im y=±π/(2t), C(y±z) farther. Thus averaged ghost residual zero. This proves double angular contour-shift invariance across that half-dual-imaginary spurious divisor, not cancellation of all unintegrated singularities.
+
+**Apparent extra midpoint divisor removable.** In Hzw there is also Cν(M−l)=Cν(r+y+2iu/t) after the Laurent step, apparently θ2 near real zero when u≈π/2. Two agents independently proved removability before the s finite part. Set Z=M−l, independent of l. At Z=d0, half-period theta Cν(d0+v)=phase·E(v) times exponential; remaining theta ratio C(Z+l−x) C(Z+l−w)/[C(Z+l−s)C(Z+l−r)] reduces to E(l−x)E(l−w)/[E(l−s)E(l−r)] times l-independent factor. This cancels all l-dependent prime-form factors. Hence Res C.1 at Cν(Z)=0 independent of l. Hzw=−∂l kills it, and D Z=0 precludes reintroducing it. No special midpoint obstruction from this divisor; other actual divisors and end patches must still be respected.
+
+## Numerical two-sided angle averages
+
+90-digit modular transformed actual C.1 analytic derivatives and puncture Laurent finite part. y=φ+iδ_y, r=ψ−iπ/t+iδ_r. Displaced contours on both sides of spurious sum ±1.4, δ_y=.25, N=20² versus N=10² trapezoid; two signs agree to shown digits. Normalised transverse (−ΣP DH_m/8) and A.27 (−ΣP D(10H_m+H_ab+H_ba)/8):
+
+| (t,u) | transverse | A.27 |
+|---|---:|---:|
+| (.1,.1) | 5.715231228623664 | 51.88540978846763 |
+| (.1,π/4) | 3.000002260526594 | 24.00002893492488 |
+| (.1,π/2) | 3.000000000000681 | 24.00000000020087 |
+| (.05,.1) | 3.285081861892767 | 27.51625858057775 |
+| (.05,π/4) | 3.000000000000341 | 24.00000000019796 |
+
+Pointwise terms can be as large as 10^27, so quadrature must use modular argument and high precision before summing. These are stripped modular averages, suggest bounded kernel approaching constants at fixed interior u; they do not constitute a uniform analytic bound or actual physical state normalization. The alternative compact reference s=b+π/2 yields different stripped constants; do not compare without normalisation.
+
+**Decision:** the principal explicit integrated θ3/4 crossing residue vanishes exactly, and apparent θ2 midpoint divisor is removable. This removes the naïve equal-radius product obstruction for these displaced ordinary angular primitives. Need demonstrate uniform O(t⁴) including side patches, actual projection/asymmetry source-compatible map or equivalent compact section before unconditionally identifying physical two-hole comparison. No 1/8 proof beyond D411's stated regular framework yet.
