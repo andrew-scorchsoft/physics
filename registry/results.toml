@@ -10672,3 +10672,103 @@ checked = "again"
 claim = "For holomorphic minimal surfaces in flat ambient geometry within the stated pure quartic second-fundamental-form basis, a χ-normalized hypersurface/product contrast separates the quartic curvature term from Euler ambiguity; raw Euler and signature Hilbert-point index contrasts do not reproduce the required scattering calibration."
 why = "Exact Gauss/Ricci contractions, rational shape fixtures, index generating series and primary source checks."
 weak = "Other CY/compactification source terms, physical marked geometric free energy and contact/massless determinant subtraction not established."
+
+[[result]]
+id = "R1257"
+exploration = "explorations/five-track-audit/g49-subleading/d400/PHYSICAL-M5.md"
+status = "conditional"
+checked = "again"
+claim = "In the actual reconstructed leading D360 p8 graph, a fixed smooth determinant band outside the double-edge derivative yields residual G(2F_u+uF_uu) and a nonzero additive half coefficient −9A d(k)/(2π²(4π)^4 k^(3/2)) times the band moment ∫F(V)V^−4 dV. Transporting the derivative through the cutoff and its common contact cancels the residual exactly."
+why = "Two integrations by parts, exact symmetric shape weight and charged side saddle; independent direct Gaussian and reviewer checks."
+weak = "Leading local tensor-EFT representative only; the physical M5 UV completion and finite-layer subtraction are not computed."
+
+[[result]]
+id = "R1258"
+exploration = "explorations/five-track-audit/g49-subleading/d400/UV-MATCH.md"
+status = "proved"
+checked = "again"
+claim = "Every minimal-action charge-k toroidal scalar KK saddle obeys S n=A w/(4π), hence has a Schwinger-cycle length no larger than kA/(4π); a large determinant does not guarantee an entirely long-proper-time graph."
+why = "Exact completed square and integer-cycle Rayleigh bound, verified independently with the brane tension scaling."
+weak = "This is a scalar KK saddle theorem, not a full physical proper-time cutoff or omitted-state bound."
+
+[[result]]
+id = "R1259"
+exploration = "explorations/five-track-audit/g49-subleading/d400/UV-MATCH.md"
+status = "proved"
+checked = "again"
+claim = "For finite edge-symmetric polynomial weights of the scalar theta cell, the ordered large-t Laurent coefficients at fixed target coupling reduce to exact half-integer Bessel moments, with integer inverse-y fluctuations even for a weight with nonzero fixed-t half-order."
+why = "Three-cusp rank-one unfolding, exact axis Poisson transform and independent full-shape quadrature plus P/R cross-check."
+weak = "Physical V=O(A), other non-polynomial/UV kernels and the full matched limit absent; no physical coefficient follows."
+
+[[result]]
+id = "R1260"
+exploration = "explorations/five-track-audit/g49-subleading/d400/RADIAL-SADDLES.md"
+status = "proved"
+checked = "again"
+claim = "In the compact smooth radial band of the charged scalar theta shape model, reciprocal axis saddles give the all-charge half-order boundary formula weighted by divisors; isolated non-axis resonances contribute only ordinary-order source after radial integration. The smooth bounded-polynomial interior contribution is O(e^−2πky)."
+why = "Exact Gram gap, two-variable Laplace saddle and independent hyperbolic-trace interior estimate in RADIAL-REVIEW, with numerical Bessel quadrature."
+weak = "No assertion about the full physical UV or unbounded radial domain."
+
+[[result]]
+id = "R1261"
+exploration = "explorations/five-track-audit/g49-subleading/d400/DUAL-PROTECTION.md"
+status = "conditional"
+checked = "again"
+claim = "A universal τ-independent primitive-orbit resolvent with fixed offset measure satisfying the stated moment conditions has a uniform integer weak-coupling expansion for every fixed nonzero charge, even for an infinite high-offset spectral mass; the r=1 positive inverse-moment class is rigid under the stated tree and neutral logarithm calibration."
+why = "Exact Fourier-Bessel integral, uniform orbit-tail bound and neutral cusp asymptotics."
+weak = "The interacting D3 hard coefficient or source is not established in this universal representation, and gapless seed or finite matching can evade the rigidity assumptions."
+
+[[result]]
+id = "R1262"
+exploration = "explorations/five-track-audit/g49-subleading/d400/GRAPH-GLUING.md"
+status = "proved"
+checked = "again"
+claim = "Symmetric polynomial scalar graph weights W=F(a,b) have first Neumann wall zero precisely when W=f(a)+b f′(a)+b²G(a,b). Vanishing every intermediate normal for a finite Gram-polynomial on all three sides forces a constant; nonconstant examples have vanishing first one or two half-orders but exact later half-integer terms."
+why = "Elementary symmetric invariants, Fermi parity and Vandermonde reflection theorem, independent direct normal Gaussian moments."
+weak = "The distributional finite contact obstruction is not injectivity of the charged theta transform; real matched contacts, UV and non-polynomial interactions remain."
+
+[[result]]
+id = "R1263"
+exploration = "explorations/five-track-audit/g49-subleading/d400/GRAPH-GLUING.md"
+status = "conditional"
+checked = "again"
+claim = "In the convergent both-nonzero-vector sector, integrating a homogeneous scalar conormal weight t^rY^j with logarithmic measures factorises its source into the two one-loop completed Eisenstein moments of indices (r−j)/2 and (r+j)/2, with parity deciding allowed charge-one powers subject to neutral subtraction."
+why = "Exact change of variables to the two diagonal proper times, independent Mellin integral and source review."
+weak = "No physical claim concerning the actual matched radial measure, analytic continuation beyond convergence, or all-charge products."
+
+[[result]]
+id = "R1264"
+exploration = "explorations/five-track-audit/g49-subleading/d400/MEASURE-WARD.md"
+status = "conditional"
+checked = "again"
+claim = "For the stated oriented pure D(-1) long-stub chart, normalised R-dual tree wall transport predicts Δl=173/48−(ln 2)/2 under the tested R-leg picture-changing move, matching the independently computed annulus shift ΔW=−173/3+8 ln 2 through ΔW=−16Δl."
+why = "Local dual free-field contraction and independently integrated common endpoint geometry; exact algebra checks."
+weak = "The complete physical BV source homotopy, conventions and auxiliary tadpole away from symmetric placement remain to be established."
+
+[[result]]
+id = "R1265"
+exploration = "explorations/five-track-audit/g49-subleading/d400/MEASURE-WARD.md"
+status = "conditional"
+checked = "again"
+claim = "The canonical isolated ξ¹ coincident picture has vanishing horizontal spin-current trace in the stated free-field chart, but the separated off-shell even-spin trace has a nonzero quartic coefficient; unequal-picture auxiliary displacement needs actual matched tadpole transport."
+why = "Fock-state analysis, theta functions and Jacobi heat identity with exact and numerical checks."
+weak = "Not the full oriented annulus tadpole or physical measure, and a nonzero local trace is not a net physical term."
+
+[[result]]
+id = "R1266"
+exploration = "explorations/five-track-audit/g49-subleading/d400/PRIMARY-SOURCES.md"
+status = "conditional"
+checked = "rerun"
+claim = "For the tested local flat-ambient calibrated coassociative and Cayley Hessian jet families, the pure quartic second-fundamental-form contraction remains proportional to the Pontryagin density; exceptional calibrated probes do not remove D399's raw WZ degeneracy within that jet class."
+why = "Exact sparse rational coefficient certificates, tested against primary calibrated graph equations."
+weak = "Local jets only; no actual compactified geometric marked free energy, nonlinear completion or physical D3 coefficient."
+
+
+[[result]]
+id = "R1267"
+exploration = "explorations/five-track-audit/g49-subleading/d400/CHARGE-TEST.md"
+status = "proved"
+checked = "software"
+claim = "For the stated compact-band side-normal Laurent class of degree J the J+1 symmetric radial moments determining all-charge axis half-order coefficients are fixed by charge one and J distinct prime charges."
+why = "Exact divisor sums and Chebyshev/Vandermonde determinant; symbolic checks."
+weak = "The actual physical normal's finite Laurent degree and matched scale domain are not established."

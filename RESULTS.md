@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (56 records)
+- [R1201-1400](RESULTS-1201-1400.md) (67 records)
 
 ## Index
 
@@ -1231,6 +1231,17 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1254"></a> [R1254](RESULTS-1201-1400.md#r1254) | For a Fourier-Bessel representation with finite charge-weighted spectral measure, a signed tail o(1/R) excludes the relative half-order; tail… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d399/MACRO-TAIL.md) |
 | <a id="r1255"></a> [R1255](RESULTS-1201-1400.md#r1255) | An L² automorphic residual source with the stated critical exponential spectral Sobolev norm, or a universal primitive-orbit source with adequate… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d399/MACRO-BOOTSTRAP.md) |
 | <a id="r1256"></a> [R1256](RESULTS-1201-1400.md#r1256) | For holomorphic minimal surfaces in flat ambient geometry within the stated pure quartic second-fundamental-form basis, a χ-normalized… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d399/MACRO-SCOUT.md) |
+| <a id="r1257"></a> [R1257](RESULTS-1201-1400.md#r1257) | In the actual reconstructed leading D360 p8 graph, a fixed smooth determinant band outside the double-edge derivative yields residual G(2F_u+uF_uu) and… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d400/PHYSICAL-M5.md) |
+| <a id="r1258"></a> [R1258](RESULTS-1201-1400.md#r1258) | Every minimal-action charge-k toroidal scalar KK saddle obeys S n=A w/(4π), hence has a Schwinger-cycle length no larger than kA/(4π); a large… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d400/UV-MATCH.md) |
+| <a id="r1259"></a> [R1259](RESULTS-1201-1400.md#r1259) | For finite edge-symmetric polynomial weights of the scalar theta cell, the ordered large-t Laurent coefficients at fixed target coupling reduce to… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d400/UV-MATCH.md) |
+| <a id="r1260"></a> [R1260](RESULTS-1201-1400.md#r1260) | In the compact smooth radial band of the charged scalar theta shape model, reciprocal axis saddles give the all-charge half-order boundary formula… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d400/RADIAL-SADDLES.md) |
+| <a id="r1261"></a> [R1261](RESULTS-1201-1400.md#r1261) | A universal τ-independent primitive-orbit resolvent with fixed offset measure satisfying the stated moment conditions has a uniform integer… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d400/DUAL-PROTECTION.md) |
+| <a id="r1262"></a> [R1262](RESULTS-1201-1400.md#r1262) | Symmetric polynomial scalar graph weights W=F(a,b) have first Neumann wall zero precisely when W=f(a)+b f′(a)+b²G(a,b). Vanishing every intermediate… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d400/GRAPH-GLUING.md) |
+| <a id="r1263"></a> [R1263](RESULTS-1201-1400.md#r1263) | In the convergent both-nonzero-vector sector, integrating a homogeneous scalar conormal weight t^rY^j with logarithmic measures factorises its source… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d400/GRAPH-GLUING.md) |
+| <a id="r1264"></a> [R1264](RESULTS-1201-1400.md#r1264) | For the stated oriented pure D(-1) long-stub chart, normalised R-dual tree wall transport predicts Δl=173/48−(ln 2)/2 under the tested R-leg… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d400/MEASURE-WARD.md) |
+| <a id="r1265"></a> [R1265](RESULTS-1201-1400.md#r1265) | The canonical isolated ξ¹ coincident picture has vanishing horizontal spin-current trace in the stated free-field chart, but the separated off-shell… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d400/MEASURE-WARD.md) |
+| <a id="r1266"></a> [R1266](RESULTS-1201-1400.md#r1266) | For the tested local flat-ambient calibrated coassociative and Cayley Hessian jet families, the pure quartic second-fundamental-form contraction… | 🔗 Conditional | ♻️ Rerunnable | [notes](explorations/five-track-audit/g49-subleading/d400/PRIMARY-SOURCES.md) |
+| <a id="r1267"></a> [R1267](RESULTS-1201-1400.md#r1267) | For the stated compact-band side-normal Laurent class of degree J the J+1 symmetric radial moments determining all-charge axis half-order coefficients… | ✅ Proved | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-subleading/d400/CHARGE-TEST.md) |
 
 ## Details
 
