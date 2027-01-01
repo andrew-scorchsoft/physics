@@ -5864,3 +5864,17 @@ notes = "explorations/five-track-audit/g49-subleading/d396/README.md"
 
 outcome = "Exact conditional NS ground pair invariant and alternative biased on-shell W+ Schur test, critical long-open residue with repeated denominators and regulator complement, restricted mixed R and raised-picture local transport, independent quantum measure/odd-source Pfaffian and map audit, displaced oscillator sign check, finite flux extraction and opposed boundary DD normalization. Physical matched vertices, one-loop BI and half-order remain undetermined."
 verdict = "partial"
+
+[[direction]]
+id = "D397"
+title = "Microscopic biased mixed-state photon contact and lifted-source tests"
+status = "active"
+question = "Can the D396 biased mixed-state Schur matching or an equivalent physical dressed-source disk directly determine the remaining pair residue and the lifted odd measure?"
+why = "D390 BI-TEST reaches the unmarked scalar slope numerically but leaves λ and θ rows. D396 reduces their remaining common-density defect to exact physical matching targets."
+first = "Attempt actual on-shell fluxed BCC/photon amplitude and normal displacement transport, retained mixed disk pair, odd-current and corner completion, with primary source and executable checks. Avoid duplicating live Claude's unmarked chi² annulus and W6/W4F marks."
+kill = "Calculate actual physical contact/Schur invariant or disprove an assumed equality; distinguish conditional Ward/pole result from full string amplitude."
+from = ["R1232","R1233","R1234","R1235","R1239"]
+spark = "Andrew requested further parallel native work while Claude continues D390."
+closest = "D396 OPEN-GROUND, LONG-OPEN-BOUND, ODD-TRANSPORT, BV-MATCH; live D390 BI-TEST; D313 RF2 and D367 SOURCE; SWY and GG."
+searched = "1 January 2027: D396, D390 live head baeab7d9, active/related branch checks."
+notes = "explorations/five-track-audit/g49-subleading/d397/README.md"
