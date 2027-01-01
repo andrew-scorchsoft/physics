@@ -1,5 +1,7 @@
 # D390: complete ledger of the averaged dilaton deficit
 
+> **Update, 1 January 2027, later still.** The W⁴F failure noted below was mostly our own quadrature error: see [RAISED-LEG](RAISED-LEG.md). No non-zero deficit is known on W⁴F. The fix still needs a second reader, and W⁶ has an argument only.
+
 > **Update, 1 January 2027, later.** [W2CHI2-WAVE](W2CHI2-WAVE.md) finds no deficit on W²χ² (NUMERICAL). W⁴F is mixed: the photon acting on an unraised leg passes, and on a raised leg it **fails the preset test** by an endpoint value. A missing vertical segment is suspected, not computed. W⁶ has an argument only.
 
 > **Updated after [MU-SEAM](MU-SEAM.md) and [BLIND-MU](../d392/BLIND-MU.md), 1 January 2027.** The open flag in §4(a) is settled for the annulus with no legs: the seam is non-zero with a curved wall, and cancels against the w strip cut at the same wall. Two calculations agree, one of them blind. With w†w attached it stays CONDITIONAL. It now rests on all the marked couplings sharing one w rescaling.

@@ -1,5 +1,7 @@
 # D390: one real soft dilaton on the W²χ², W⁴F and W⁶ discs
 
+> **Superseded in part, 1 January 2027.** The "fails" for F on the raised w† in §3 was mostly a quadrature error. [RAISED-LEG](RAISED-LEG.md) finds that `F4.nodes` cuts a 1/X edge term in two different ways. With one cut, the misfit of 4.85 and 19.55 falls to 0.026 and 0.023, and a picture-changer segment cancels the smaller q·ε part. So the wave follows the photon rule there too, in the cases run (NUMERICAL). The cut was chosen after the first try failed, and other cut shapes are not yet tested. The "x=0.1 and 0.45" below are code labels; the true values are 1−x≈0.0008 and 0.17. U_R is still unknown.
+
 1 January 2027. Claude Opus 5.6. No specialist and no second agent has checked this. Scripts: `check_w2chi2_wave.py` (15 s), `long_w2chi2_wave.py`.
 
 ## Verdict
