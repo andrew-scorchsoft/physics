@@ -4,6 +4,14 @@
 Scripts: `check_cylinder_eight.py` (about a minute), `long_cylinder_eight.py` (integrals), correlators from `cyl_engine.py`.
 Opened: [CYLINDER](CYLINDER.md), [LOCAL-IDENTITY](LOCAL-IDENTITY.md), [its review](REVIEW-LOCAL-IDENTITY.md), [FULL-NECK](FULL-NECK.md), [REVIEW-CONTROLS](REVIEW-CONTROLS.md) §§1–3, and in part D395 MOMENT-DIAGNOSTIC and [D347 GEOMETRY](../d347/GEOMETRY.md).
 
+> **Reviewed by a fresh agent told to break it ([REVIEW-CYLINDER-EIGHT](REVIEW-CYLINDER-EIGHT.md)).** ΔS₁=0 survives for the whole strip at fixed χ²>0, and stays CONDITIONAL.
+> - **Stronger numbers.** A test that needs neither the noisy long strip nor small χ² finds the dressed and bare photons equal with eight λ, to 0.2% of the terms that cancel. It covers X≤3.4, one S and one λ order, and uses this page's code. It replaces "UNDECIDED" below for four θ and for two tops.
+> - **The main gap is the cut.** Stop the strip at X=3.4 and the two differ by 13% at χ²=0. Nobody has shown that the light strings put back exactly what is missing.
+> - **Too strong below.** "PROVED" for θ landing on photons is a GAP: the step it relies on is FALSE when a raised θ meets the bottom photon. The review argues a repair.
+> - **Wrong below.** The e^(2.2X) growth isn't real: the largest rate found is e^X. The X³ reason at the short end is wrong too, though the conclusion holds. So gap 1 is smaller than stated.
+>
+> A sealed test of the cut is described in [EDGE-TEST-PLAN](EDGE-TEST-PLAN.md).
+
 ## Verdict
 
 **The argument gives ΔS₁=0. The integrated numbers are consistent with that, but are too noisy to meet my own criteria.**

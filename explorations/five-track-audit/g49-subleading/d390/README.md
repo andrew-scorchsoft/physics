@@ -22,11 +22,11 @@ I compares a photon dressed by four supersymmetry modes θ with a bare one:
     I = 4(a_H + ε₂) − (7/2)ΔS₁.
 
 - **The disc part, a_H + ε₂, is zero**, NUMERICAL and CONDITIONAL ([FULL-NECK](FULL-NECK.md), [LOCAL-IDENTITY](LOCAL-IDENTITY.md) and [its review](REVIEW-LOCAL-IDENTITY.md)).
-- **ΔS₁ is the same comparison on the D(-1)–D3 cylinder with eight λ.** Dressed and bare photons agree on every smaller cylinder we could integrate, mostly to 10⁻⁵ ([CYLINDER](CYLINDER.md)). **The eight-λ cylinder has now been integrated, but it is too noisy to decide anything.** An argument gives zero under conditions, and its weak point is small χ², which is exactly where ΔS₁ is defined ([CYLINDER-EIGHT](CYLINDER-EIGHT.md)). A hostile review is under way.
+- **ΔS₁ is the same comparison on the D(-1)–D3 cylinder with eight λ.** Dressed and bare photons agree on every smaller cylinder we could integrate, mostly to 10⁻⁵ ([CYLINDER](CYLINDER.md)). **With eight λ they agree too, if the whole strip is kept** ([CYLINDER-EIGHT](CYLINDER-EIGHT.md), [review](REVIEW-CYLINDER-EIGHT.md)). **If the strip is cut, as string field theory needs, they don't:** at X=3.4 they differ by 13%. The light strings have to put back exactly that, and nobody has shown that they do. This is now the smallest missing piece.
 
 **Why D389's exact source identity doesn't fix it.** That identity trades a dilaton source for a derivative of the same amplitude. ΔS₁ asks whether two different photon insertions sit in one amplitude with the same normalisation at relative order χ². That is a statement about θ and the picture changers near the cut, which the source identity doesn't see.
 
-**First reproducible next step.** Find a placement of the picture changers for which the eight-λ integral converges at every χ² > 0. Then cut the long strip at a finite length and compare the end terms for the dressed and bare photons. Keep the first massive level there: [D405](../d405/MIXED.md) shows that it isn't small on the mixed strip. `cyl_engine.py` and `long_cylinder_eight.py` are the starting code. The earlier step, one photon with six λ, is done: the placements agree to 2·10⁻¹¹.
+**First reproducible next step.** Cut the long strip at a finite length and compare the end terms for the dressed and bare photons, including the cells next to the cut. Keep the first massive level there: [D405](../d405/MIXED.md) shows that it isn't small on the mixed strip. A blind version is running ([EDGE-TEST-PLAN](EDGE-TEST-PLAN.md)). Then compare with a strip built from separately fixed light vertices. `cyl_engine.py` and `long_cylinder_eight.py` are the starting code. The earlier step, one photon with six λ, is done: the placements agree to 2·10⁻¹¹.
 
 ## Even then, zero would be conditional
 
