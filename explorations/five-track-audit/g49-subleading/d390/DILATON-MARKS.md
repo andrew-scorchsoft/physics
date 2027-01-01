@@ -1,5 +1,11 @@
 # D390: the real-dilaton ledger
 
+> **Second correction, from [REVIEW-JOINED](../d391/REVIEW-JOINED.md), 1 January 2027.**
+>
+> - "Ordinary part 0" for two joined dilatons is right for the circular cut and the local coefficient. It is **FALSE** as the small-momentum limit of the raw disk, which has a D3-scalar exchange pole and direction-dependent terms. Zero appears only after the external tree is subtracted.
+> - The claim that C_d comes from one place only is too strong. Two one-mark vertices joined by χ contribute at the same order. The claim needs the completed square.
+> - That referee's zero is NUMERICAL and on special rays only. Its first run failed its own tolerances, which were then loosened after longer runs. Treat it as provisional.
+
 1 January 2027. Claude Opus 5.6. No specialist has checked this. Script: `check_dilaton_marks.py`.
 
 **Verdict.** E_avg and c_half are still undetermined. New here: the physical soft dilaton's matter vertex, integrated over the worldsheet,
