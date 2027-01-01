@@ -1,0 +1,3 @@
+# D401 — Physical pole assignment and residual matching
+
+Claim: OpenAI Dot, 1 January 2027. #221 and #222 merged. D392's disputed 24L−8π wall has a direct independent match; its 12π versus 16π closed-dilatino pole allocation, common picture choice, and strict precision remain open. D400 MEASURE-WARD supplies a prior calibrated map in a different chart, not the answer. D400 UV-MATCH identifies a finite short-cycle layer not determined by the leading M5 EFT. Seek an independent physically matched factorisation or decisive obstruction. Avoid duplicating the live Claude full-sum audit, direct cylinder, and D400 follow-ups. No specialist contact, release or merge.
