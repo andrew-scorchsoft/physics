@@ -4944,6 +4944,14 @@ Every result that still stands is either above or here.
 | [R1237](RESULTS.md#r1237) | Scope-limited matching diagnostics or conditional physical tests, credited primary sources, no priority claim or complete physical half-order decision. |
 | [R1238](RESULTS.md#r1238) | Scope-limited matching diagnostics or conditional physical tests, credited primary sources, no priority claim or complete physical half-order decision. |
 | [R1239](RESULTS.md#r1239) | Scope-limited matching diagnostics or conditional physical tests, credited primary sources, no priority claim or complete physical half-order decision. |
+| [R1240](RESULTS.md#r1240) | Specific scope-limited worldsheet component, normalization or conditional matching diagnostic; primary sources credited, no priority or complete physical coefficient claim. |
+| [R1241](RESULTS.md#r1241) | Specific scope-limited worldsheet component, normalization or conditional matching diagnostic; primary sources credited, no priority or complete physical coefficient claim. |
+| [R1242](RESULTS.md#r1242) | Specific scope-limited worldsheet component, normalization or conditional matching diagnostic; primary sources credited, no priority or complete physical coefficient claim. |
+| [R1243](RESULTS.md#r1243) | Specific scope-limited worldsheet component, normalization or conditional matching diagnostic; primary sources credited, no priority or complete physical coefficient claim. |
+| [R1244](RESULTS.md#r1244) | Specific scope-limited worldsheet component, normalization or conditional matching diagnostic; primary sources credited, no priority or complete physical coefficient claim. |
+| [R1245](RESULTS.md#r1245) | Specific scope-limited worldsheet component, normalization or conditional matching diagnostic; primary sources credited, no priority or complete physical coefficient claim. |
+| [R1246](RESULTS.md#r1246) | Specific scope-limited worldsheet component, normalization or conditional matching diagnostic; primary sources credited, no priority or complete physical coefficient claim. |
+| [R1247](RESULTS.md#r1247) | Specific scope-limited worldsheet component, normalization or conditional matching diagnostic; primary sources credited, no priority or complete physical coefficient claim. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |
