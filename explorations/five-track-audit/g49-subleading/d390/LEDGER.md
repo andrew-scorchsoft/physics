@@ -1,5 +1,7 @@
 # D390: complete ledger of the averaged dilaton deficit
 
+> **Updated after [MU-SEAM](MU-SEAM.md) and [BLIND-MU](../d392/BLIND-MU.md), 1 January 2027.** The open flag in §4(a) is settled for the annulus with no legs: the seam is non-zero with a curved wall, and cancels against the w strip cut at the same wall. Two calculations agree, one of them blind. With w†w attached it stays CONDITIONAL. It now rests on all the marked couplings sharing one w rescaling.
+
 1 January 2027. Claude Opus 5.6. No specialist and no second agent has checked this. Script: `check_ledger.py` (30 s). §1 was worked out from SWY [2602.21281v1](https://arxiv.org/abs/2602.21281v1), MSV [1907.10632v2](https://arxiv.org/abs/1907.10632v2) (topologies only) and the [D389 README](../d389/README.md) before I opened any D390 or D391 report.
 
 ## Verdict
