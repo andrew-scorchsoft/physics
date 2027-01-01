@@ -19,3 +19,9 @@ An agent that was not given the number found **0**, not −4π, in [VERTEX-2](..
 - **Possible causes:** a wrong entry for this vertex, a wrong prediction, or a missing term in the first vertex's list. VERTEX-2 suggests the last: off-diagonal terms that momentum conservation ties together. None of these has been shown.
 - **Not complete:** the fermion-coordinate map for the second vertex has not been calculated, so the two full totals cannot yet be compared. They must be equal.
 - **Seam sign:** VERTEX-2 finds plus, by two arguments that share one correlator engine, and λ̃ cancels only with that sign. It had read the earlier values, so this is support and not a blind repeat.
+
+## Explained, 1 January 2027
+
+[WHY-FAIL](WHY-FAIL.md) finds that the prediction was wrong and the two vertices agree: **both give a₁ = 1/8**. The sum S is not physical alone. A separate term, equation (2.39) of the thesis, adds 1/128 with the first vertex and nothing with the second, so the sums needed are 15π and 16π. The second comes to 0 + 8π + 8π = 16π.
+
+**The test still counts as failed.** The list of terms it tested changes with the vertex, so it was a badly chosen test. The explanation came afterwards, and the agent knew the last entry, 8π, was the value needed. A blind repeat of that entry is the check that matters now.

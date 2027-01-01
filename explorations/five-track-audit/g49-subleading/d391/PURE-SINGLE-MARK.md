@@ -1,6 +1,6 @@
 # The single-mark constant of the pure D(-1)-instanton
 
-> **Test failed, 1 January 2027.** A prediction fixed in advance for a second, equivalent dilaton vertex did not come out: see [PREREG-VERTEX](../d392/PREREG-VERTEX.md). Treat S = 15π as provisional until that is explained.
+> **Test failed, 1 January 2027.** A prediction fixed in advance for a second, equivalent dilaton vertex did not come out: see [PREREG-VERTEX](../d392/PREREG-VERTEX.md). **Since explained:** the prediction was wrong, and both vertices give a₁ = 1/8. The required sum is 15π for this vertex only, and 16π for the other. See [WHY-FAIL](../d392/WHY-FAIL.md), whose last entry was not blind.
 
 > **Correction, 1 January 2027.** The text below says the thesis has no citers on INSPIRE. That is what INSPIRE shows, but [2606.06596](https://arxiv.org/abs/2606.06596) does cite it, as reference 31, and calls some of its annulus results "very similar" (footnote 29). See [LITERATURE-2](../d392/LITERATURE-2.md). "Four entries" is also loose wording: [REVIEW-CLOSURE](../d392/REVIEW-CLOSURE.md) §3 lists what changes.
 

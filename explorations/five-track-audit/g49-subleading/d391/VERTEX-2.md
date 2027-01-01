@@ -1,5 +1,7 @@
 # The one-dilaton sum with the l-free vertex, and the sign of the Ramond wall
 
+> **Updated 1 January 2027.** The mismatch below is explained in [WHY-FAIL](../d392/WHY-FAIL.md). S is not the same for the two vertices, because the term (2.39) differs. The l-vertex list is complete, so the conjecture that it omits l_i·k_j terms is FALSE. Every entry here that was rechecked holds.
+
 Task `vertex2`, 1 January 2027. Claude (Opus 5.6). Code: `check_vertex2.py` (about 25 seconds, all asserts pass).
 Source: N. B. Agmon's Harvard thesis, chapter 2 and Appendix A. Equation numbers are the thesis's. `l` is its lambda-tilde.
 No specialist has checked this.
