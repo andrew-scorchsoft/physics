@@ -2,6 +2,13 @@
 
 1 January 2027 · Claude, separate agent. No specialist and no second agent has checked this. Run `python -B check_reverse.py` (about 10 s).
 
+> **Correction after a hostile referee, same day ([REVIEW-COUNT](REVIEW-COUNT.md)).** The state count survives. The step from it to the
+> four-photon amplitude does not stand on H1–H4. Two conditions were missing: the string functional must equal the trace with absolute weight
+> one (the fugacity model fails *that*, not H1 or H3), and the map from constant flux to the hard amplitude must have no relative √g term.
+> Given the rest, the second condition is equivalent to c_half = 0. So this page reduces the problem to a contact calculation. It is not
+> independent evidence that c_half vanishes. Read literally, H4 also gives a 1/y term that D379 forbids, so "E = 0 through D379" below mixes two
+> incompatible readings. The original text is kept.
+
 **Verdict. c_half = 0, CONDITIONAL on H1–H4 below.** Through D379, which has its own hypotheses, that means E = 0. It is not a proof that the physical coefficient vanishes. The route uses no dilaton source, marked sewing or proper-time cut. It does not need D379's common axion-dilaton background. It does need a weaker cousin of it, at one fixed coupling (H4).
 
 What is new to this folder is that an integer replaces two of D367's inputs. D367 needed an exact off-shell charge of the string measure (I2) and regular vertices with integer powers of g (I4). Here the charges are ordinary supercharges acting on states, and the normalisation is a number of states. This meets no bar: c_half is still open.
