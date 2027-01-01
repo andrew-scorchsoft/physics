@@ -5678,7 +5678,7 @@ verdict = "partial"
 [[direction]]
 id = "D388"
 title = "Compute the physical ordered opposite-scalar mixed W² disk contact"
-status = "idea"
+status = "active"
 question = "Do two on-shell opposite-chiral soft axiodilatons on a disk with two mixed NS BCC ground states give exactly the constant-background mark at the W² enhanced grade after all RR potential, PCO, vertical and open/closed exceptional contacts?"
 why = "The pure double disk is excluded and many ordinary regular quantum and one-source seams are now controlled; a genuine connected two-mark W² disk is an independent enhanced-order possibility."
 first = "Use D386 SOURCE-CENSUS raw DD compact Wick component, common pure κ mark, D385 direct W-pair single-scalar and D383 RR map; calculate physical NSNS/NSNS, RR/RR, cross and complete matched sewn sum in a common chart. Take ordered soft limits before weak-coupling coefficient."
