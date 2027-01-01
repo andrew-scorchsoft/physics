@@ -4890,7 +4890,15 @@ Every result that still stands is either above or here.
 | [R1184](RESULTS.md#r1184) | Restricted exact local or conditional source calculation; no full physical E or independent priority claim. |
 | [R1185](RESULTS.md#r1185) | Restricted exact local or conditional source calculation; no full physical E or independent priority claim. |
 | [R1186](RESULTS.md#r1186) | Restricted exact local or conditional source calculation; no full physical E or independent priority claim. |
+| [R1187](RESULTS.md#r1187) | Restricted source or analytic regulator identity, no complete physical E or independent priority claim. |
+| [R1188](RESULTS.md#r1188) | Restricted source or analytic regulator identity, no complete physical E or independent priority claim. |
+| [R1189](RESULTS.md#r1189) | Restricted source or analytic regulator identity, no complete physical E or independent priority claim. |
 | [R119](RESULTS.md#r119) | A numerical comparison of two pulse designs on our own two inputs using established methods. It illustrates the choice of error model. |
+| [R1190](RESULTS.md#r1190) | Restricted source or analytic regulator identity, no complete physical E or independent priority claim. |
+| [R1191](RESULTS.md#r1191) | Restricted source or analytic regulator identity, no complete physical E or independent priority claim. |
+| [R1192](RESULTS.md#r1192) | Restricted source or analytic regulator identity, no complete physical E or independent priority claim. |
+| [R1193](RESULTS.md#r1193) | Restricted source or analytic regulator identity, no complete physical E or independent priority claim. |
+| [R1194](RESULTS.md#r1194) | Restricted source or analytic regulator identity, no complete physical E or independent priority claim. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |

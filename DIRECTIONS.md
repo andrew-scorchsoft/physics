@@ -333,8 +333,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D386 · Can the complete marked ghost-dilaton four-form be integrated into the physical Euler source on the mixed annulus?](#d386) | Done | Do the actual QW four-form, compact co-moving primitive, unstable mixed and spectator disk collars, exceptional quotient and matched RR/metric source give the required background derivative at the relative half-order? |
 | Not yet | [D387 · Does the physical eight-trace Ward test have exactly the separated scalar-pole flux?](#d387) | Idea | After full open and closed sewing on the charge-two integration class, does the compensated transverse test in D381 SUM (2) have any extra boundary or change of weight? |
 | Not yet | [D388 · Compute the physical ordered opposite-scalar mixed W² disk contact](#d388) | Done | Do two on-shell opposite-chiral soft axiodilatons on a disk with two mixed NS BCC ground states give exactly the constant-background mark at the W² enhanced grade after all RR potential, PCO, vertical and open/closed exceptional contacts? |
-| Not yet | [D389 · Complete one common-ray finite mixed two-wave source and its background Hessian](#d389) | Idea | Does the physical opposite-chiral mixed two-soft W² disk, after the full retained, massive, closed and exceptional subtraction in one common finite ray prescription, equal the constant fixed-Einstein-scale background Hessian? |
+| Not yet | [D389 · Complete one common-ray finite mixed two-wave source and its background Hessian](#d389) | Done | Does the physical opposite-chiral mixed two-soft W² disk, after the full retained, massive, closed and exceptional subtraction in one common finite ray prescription, equal the constant fixed-Einstein-scale background Hessian? |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
+| Not yet | [D390 · Match the actual marked real-dilaton source and finish the physical fixed-charge axion Ward](#d390) | Idea | Does the physical charge-one amputated real axion derivative current vanish beyond the calibrated charge and known external connection poles, and does the averaged real-dilaton double-minus-single mark equal y² F_yy after the same actual finite sewn subtraction? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
 | Not yet | [D42 · Bound the scalar force and inverse gauge coupling](#d42) | Done | Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas? |
@@ -5109,17 +5110,18 @@ Do two on-shell opposite-chiral soft axiodilatons on a disk with two mixed NS BC
 <a id="d389"></a>
 ### D389 · Complete one common-ray finite mixed two-wave source and its background Hessian
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Does the physical opposite-chiral mixed two-soft W² disk, after the full retained, massive, closed and exceptional subtraction in one common finite ray prescription, equal the constant fixed-Einstein-scale background Hessian?
 
 - **Why it matters:** D388 evaluates actual compact NSNS, RR and cross parts, exact relative cutoff shape, local QW vertical squares and a nonzero gapped neutral exchange. Their individually regulated restricted zeros do not give a single physical source sum.
 - **First step:** Use D388 NSNS-DISK, RR-DISK, CROSS-DISK, DISK-UNIFORM, DISK-VERTICAL and PHYSICAL-PROJECTION. Start on common mixed rays where both p_parallel² and k_parallel² are nonzero. Retain the full open projector and the finite D3 pure-diffeo quotient, coupled spectator/source shift, RR potential map, exceptional κ¹/cubic shifts and closed finite sewing. Compare the ordered limit with the explicit Schur complement, including both supported massive strip partitions; demonstrate a matched finite difference in the convention of D379.
 - **What would kill it:** A complete actual matched finite equality or nonzero difference on the physical source, not the separate compact finite parts, a regular subchannel or an assumed background independence.
+- **How it ended:** Independent nonzero-mode RR scalar dualisation and signed source inversion, bounded physical lift, exact leading scalar connection and pure real-dilaton seagull, conditional real averaged double-minus-single source reduction, regular tail and actual first-soft tree census, relative ghost fibre and nonzero vertical kernels with a central free-PCO seam obstruction. All conditional on actual retained, exceptional and common background/source transport; no physical E decision.
 - **Grows from:** [R1163](RESULTS.md#r1163), [R1166](RESULTS.md#r1166), [R1167](RESULTS.md#r1167), [R1168](RESULTS.md#r1168), [R1172](RESULTS.md#r1172), [R1174](RESULTS.md#r1174), [R1175](RESULTS.md#r1175), [R1183](RESULTS.md#r1183), [R1184](RESULTS.md#r1184), [R1185](RESULTS.md#r1185)
 - **What we saw:** D388 same-ray momentum/cut and massive neutral source checks sharply distinguish ordinary compact closure from the complete physical source identification.
 - **Closest published work:** D388 reports and D386 SOURCE-CENSUS, D383 BV-BACKGROUND, D379 COMPARISON; SWY 2602.21281, MSV 1907.10632, Agmon 2205.00609. Searched: 1 January 2027: D388 two-soft disk source calculations and independent hostile comparison.
-- **Working notes:** [explorations/five-track-audit/g49-subleading/d388/README.md](explorations/five-track-audit/g49-subleading/d388/README.md)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d389/README.md](explorations/five-track-audit/g49-subleading/d389/README.md)
 
 <a id="d39"></a>
 ### D39 · How fast does a typical signed point response grow?
@@ -5136,6 +5138,21 @@ Can repeated changes of direction improve the polynomial lower scale in R123, ev
 - **What we saw:** The four-edge argument gives many independent switches. A product of increasing degree must survive the cancellations between chains.
 - **Closest published work:** Kaneko, Zenodo 23091783, sections 6 and 7, asks about a different finite-time observable. Searched: See typical-values/PRIOR.md for the search on rate bounds and related work.
 - **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
+
+<a id="d390"></a>
+### D390 · Match the actual marked real-dilaton source and finish the physical fixed-charge axion Ward
+
+**Not scored yet · Idea**
+
+Does the physical charge-one amputated real axion derivative current vanish beyond the calibrated charge and known external connection poles, and does the averaged real-dilaton double-minus-single mark equal y² F_yy after the same actual finite sewn subtraction?
+
+- **Why it matters:** D389 supplies an exact nonzero-mode nonlinear scalar potential/source representation, pure connected real-dilaton normalisation, a conditional averaged defect reduction and the precise central free-PCO/hard radius gluing problem. A matched physical identity would decide D379's proposed harmonic theorem, not just another compact finite piece.
+- **First step:** Start with D389 RR-DUALIZATION, RR-LSZ, AXION-POLES, DILATON and GLUING. Derive actual exceptional/retained source current and cut-relative transport at generic fixed second momentum; compare genuine marked six-BCC disk SFT chain (central three-seam free PCO plus all vertical faces, offshell primary scale and exceptional projectors) with product shifted ghost relative fibre. Calculate absolute matched R_d and C_d deficits, averaging chiral orders. Recheck full marked tails, relative determinant/measure and fixed-Einstein physical metric wave, never strip canceled finite quotients. A fresh independent derivation and hostile audit must precede any physical claim.
+- **What would kill it:** Either an actual finite invariant defect with absolute normalisation or a complete matched source-identity proof. Conditional axion current representation, pure vacuum cancellation, regular ghost Euler weight, or an unproved assumption of the common dynamical family is insufficient.
+- **Grows from:** [R1187](RESULTS.md#r1187), [R1188](RESULTS.md#r1188), [R1190](RESULTS.md#r1190), [R1192](RESULTS.md#r1192), [R1193](RESULTS.md#r1193), [R1194](RESULTS.md#r1194)
+- **What we saw:** D389 narrows the half-order to actual source gluing and the averaged real-dilaton deficit. The fixed attached PCO scheme cannot cover a central three-internal-seam disk; the allowed vertical ghost kernels provide explicit tests.
+- **Closest published work:** D389 reports; SWY 2602.21281v1, MZ 2506.00120v2, MSV 1907.10632v2, Agmon 2205.00609v1, Mamade 2612.39804v1, Fırat 2612.39791v1. D379, D383, D385, D386, D388. Searched: 1 January 2027: parallel source, soft Ward, cut, marked fibre and hostile review; no complete physical identity found.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d389/README.md](explorations/five-track-audit/g49-subleading/d389/README.md)
 
 <a id="d40"></a>
 ### D40 · Is the typical exponential rate positive for signed count weights?
