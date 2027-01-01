@@ -57,7 +57,7 @@ Agmon · [Read it](https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763)
 
 - **The question:** Chapter 2 compares two ways of finding one number, and they come out as 17/128 plus an unwanted term against 1/8. Would a left-out picture-changing seam, together with a few smaller corrections, bring it to 1/8?
 - **Why it might matter:** The thesis says it's unclear whether the difference is a mistake or a missing idea. This would answer a question left open in print.
-- **Before writing:** 1. Test the matching rule for the position entries, (2.15), which is still taken for granted. 2. Find out why one arrangement of the axion gives 20 pi instead of 8 pi, and whether the other entries make up the difference. 3. Have another check every fact in the message. We've done a full search and read W08 in full, and found no correction.
+- **Before writing:** 1. Find out why one arrangement of the axion gives 20 pi instead of 8 pi, and whether the other entries make up the difference. 2. Have a fresh agent check every fact in the message. We've done a full search and read W08 in full, and found no correction.
 - **What could make us wrong:** The first agent knew the answer had to be 1/8, and its last two fixes both moved towards it. Most checks use the thesis's own set-up, though W08's published formulas agree with the parts they cover. A test with a second vertex failed at first, and was then explained. The explanation fits the thesis's own equations, and a blind repeat of its key entry agrees. No specialist has looked at it.
 - **Comes from:** [D392](DIRECTIONS.md#d392) and [the notes](explorations/five-track-audit/g49-subleading/d391/PURE-SINGLE-MARK.md)
 - **How it's changed:**
@@ -79,6 +79,7 @@ Agmon · [Read it](https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763)
   - 2027-01-01: still medium. Explained. The test had moved an operator in a way the thesis's own symmetry rule forbids, and a legal version passes.
   - 2027-01-01: still medium. The thesis's rule for the theta entries, (2.26), passed a test with two thetas instead of one: predicted minus 4, found minus 4. Not blind, and one step was argued after seeing its number.
   - 2027-01-01: still medium. A referee could not break that step. But it found an arrangement of the axion that gives 20 pi instead of 8 pi. Our sum needs the other entries to change by minus 12 pi there. Prediction logged, not yet tested.
+  - 2027-01-01: still medium. The rules for the position and theta entries, (2.15) and (2.26), turn out not to be needed for 1/8. It follows from simpler diagrams and momentum conservation.
 
 <a id="w08"></a>
 ### W08 · Instanton-Induced Closed-String Amplitudes in Minimal Superstring Theory at Subleading Order (arXiv:2606.06596)
