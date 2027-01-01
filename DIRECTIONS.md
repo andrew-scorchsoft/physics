@@ -340,6 +340,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D393 · Independent physical endpoint, massless factorisation and compact-radius tests of the D3 source theorem](#d393) | Done | Can the exceptional long-distance channels, fixed-charge soft Ward and physical modulus variation be closed independently of the live D390 marked open-closed string gluing, or can the missing physical data be isolated? |
 | Not yet | [D394 · Independent physical soft-source consistency and exceptional-channel tests](#d394) | Done | Can the live D390/D392 physical-source ledger be completed or falsified through common tangent gauge, invariant mixed-field rescaling, exceptional recoil and uniform soft-limit control? |
 | Not yet | [D395 · Independent common-density transfer and uniformity audit](#d395) | Done | Does the physical sewn light density transfer between R², D²RF² and D⁴F⁴, and which physical exceptions can survive the polynomial half-order expansion? |
+| Not yet | [D396 · Matched long-open ground-state residue and one-loop background independence](#d396) | Done | Does the dressed separated-cylinder difference have a constant long-open weight, and can the one-loop background matching be independently established through actual ground-state transport and measure? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
 | Not yet | [D42 · Bound the scalar force and inverse gauge coupling](#d42) | Done | Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas? |
@@ -5221,6 +5222,22 @@ Does the physical sewn light density transfer between R², D²RF² and D⁴F⁴,
 - **What we saw:** Andrew asked for complementary Dot work while Claude continues D390.
 - **Closest published work:** D390 CONTROLS-ROUTE (live branch), D394 RESCALING and PROMOTION, D315, D367, SWY and LSWY. Searched: 1 January 2027: live Claude branch, tools/related.py dilaton and factorisation, D394.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d395/README.md](explorations/five-track-audit/g49-subleading/d395/README.md)
+
+<a id="d396"></a>
+### D396 · Matched long-open ground-state residue and one-loop background independence
+
+**Not scored yet · Done**
+
+Does the dressed separated-cylinder difference have a constant long-open weight, and can the one-loop background matching be independently established through actual ground-state transport and measure?
+
+- **Why it matters:** D395 reduces the remaining protected route to an invariant two-slope test; D390 MAP-CALIBRATION independently fixes several normalisations conditional on one-loop background independence. A genuine matched residue would decide the remaining microscopic comparison.
+- **First step:** Target the retained long-open channel with dressed photons, actual supersymmetric ground representation, uniform projected seam and independent BV/determinant comparison. Do not duplicate Claude's live W6/W4F, marked Ramond or annulus chi² calculation.
+- **What would kill it:** A calculated invariant physical residue or rigorous matched exclusion; otherwise sharply bound necessary physical inputs with exact negative controls.
+- **How it ended:** Exact conditional NS ground pair invariant and alternative biased on-shell W+ Schur test, critical long-open residue with repeated denominators and regulator complement, restricted mixed R and raised-picture local transport, independent quantum measure/odd-source Pfaffian and map audit, displaced oscillator sign check, finite flux extraction and opposed boundary DD normalization. Physical matched vertices, one-loop BI and half-order remain undetermined.
+- **Grows from:** [R1225](RESULTS.md#r1225), [R1226](RESULTS.md#r1226), [R1227](RESULTS.md#r1227), [R1228](RESULTS.md#r1228), [R1229](RESULTS.md#r1229)
+- **What we saw:** Andrew requested another complementary native swarm after D395.
+- **Closest published work:** D395 SUPER-REVIEW, SEWING-REVIEW and IR-REVIEW, D390 MAP-CALIBRATION (live Claude), D392 BLIND-SLOPES, D347 GEOMETRY, SWY and LSWY. Searched: 1 January 2027: live Claude branch and existing D395 review; active branch and related-work checks.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d396/README.md](explorations/five-track-audit/g49-subleading/d396/README.md)
 
 <a id="d40"></a>
 ### D40 · Is the typical exponential rate positive for signed count weights?
