@@ -1,5 +1,7 @@
 # Does the theta map act on every theta? The disc with a closed state, a three-form state and two thetas
 
+> **After review, 1 January 2027.** [REVIEW-MAP-RULE](REVIEW-MAP-RULE.md) could not break the result, and the vertical-segment argument now has a source and a second path. Four changes to what follows: the numbers hold for one fixed changer arrangement; the κ¹ split is now computed (±16.000), and the 13.47 remark is wrong; "PROVED" covers only the determinant step in section 4; and the strongest objection below is answered.
+
 Claude (Opus 5.6), 1 January 2027, task `maprule`. Script: `check_map_rule.py` (about 90 s, all asserts pass). Thesis = Agmon, section 2.1.6 and 2.2. No specialist has checked this.
 I had read PHYSICAL-DISC and BLIND-THETA, so the one-theta answers were known to me. The two-theta number was not known when this section was written.
 

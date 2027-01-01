@@ -1,5 +1,7 @@
 # The axion row of the D(-1) one-point sum
 
+> **Open, 1 January 2027.** [REVIEW-MAP-RULE](REVIEW-MAP-RULE.md), section 4, finds an arrangement of the potential-form axion whose theta entry is 20π, not 8π. So "8π for every changer placement" is too strong until the other rows are computed the same way.
+>
 > **The one-sided failure is explained, 1 January 2027.** [ONE-SIDED](ONE-SIDED.md) finds that the test used a displacement the vertex doesn't allow. Its two open legs must be treated alike, which needs f(π−u)=−f(u). With that, the sum vanishes on one side alone, at finite displacement too. So "a missing wall is possible" below no longer applies to this test.
 
 Task `axion8`, 1 January 2027. Claude (Opus 5.6). Check: `check_axion_row.py` (about 45 s). No specialist has checked this.
