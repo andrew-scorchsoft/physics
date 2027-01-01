@@ -29,7 +29,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0401-0600](RESULTS-0401-0600.md) (198 records)
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
-- [R1001-1200](RESULTS-1001-1200.md) (186 records)
+- [R1001-1200](RESULTS-1001-1200.md) (194 records)
 
 ## Index
 
@@ -1160,6 +1160,14 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1184"></a> [R1184](RESULTS-1001-1200.md#r1184) | The actual ordinary finite Euclidean virtual mixed neutral bridge contains a directional q_N²/q² factor, so its unsubtracted operator limit does not… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d388/POTENTIAL-FINAL.md) |
 | <a id="r1185"></a> [R1185](RESULTS-1001-1200.md#r1185) | The exact constant tilde shift fixes the sector phase and kills all connected mixed x derivatives in the same coordinates; the fixed Einstein-scale… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d388/CONSTANT-AXION-LEDGER.md) |
 | <a id="r1186"></a> [R1186](RESULTS-1001-1200.md#r1186) | The unsubtracted Euclidean ratio q_N²/q² has isotropic trace 2/5, but its canonical short retained-split quotient tends to zero uniformly as q² on real… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d388/SAME-RAY-TRANSPORT.md) |
+| <a id="r1187"></a> [R1187](RESULTS-1001-1200.md#r1187) | The scalar RR nonzero-mode kinetic source has positive and negative pole sources c+j/2 and j/2 and compulsory negative regular contact; a bounded null… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d389/RR-LSZ.md) |
+| <a id="r1188"></a> [R1188](RESULTS-1001-1200.md#r1188) | In the scalar sector with common analytic inverse, nonlinear potential dualisation separates free and physical components, cancels pure j² for… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d389/RR-DUALIZATION.md) |
+| <a id="r1189"></a> [R1189](RESULTS-1001-1200.md#r1189) | A real-normal complex-null path from mixed rays to tangent null controls regular relative source phases; actual ordinary reference gauge shift and… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d389/COMMON-RAY.md) |
+| <a id="r1190"></a> [R1190](RESULTS-1001-1200.md#r1190) | At a fixed generic mixed second momentum the ordinary homogeneous six-leg tree has at most one moving first-soft pole after full singleton conversion… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d389/AXION-POLES.md) |
+| <a id="r1191"></a> [R1191](RESULTS-1001-1200.md#r1191) | Leading hard-saturated χ Fourier branch is q_D^14 log q_D; restricted W≤6 admits six moments, wider regular grade permits only at least two, with… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d389/TAILS.md) |
+| <a id="r1192"></a> [R1192](RESULTS-1001-1200.md#r1192) | The matched pure connected real-dilaton double mark equals the single normalised charge mark, and conditional full axion Ward reduces averaged… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d389/DILATON.md) |
+| <a id="r1193"></a> [R1193](RESULTS-1001-1200.md#r1193) | On the constructed product shifted ghost-mark fibre, stable regular six-BCC decorated hard chain has relative Euler weight 2 including allowed… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d389/GLUING.md) |
+| <a id="r1194"></a> [R1194](RESULTS-1001-1200.md#r1194) | The formal charge-one torus kernel saddle split yields opposite apparent half-powers ±1/(4π); shift cut tunes them, and a single fixed charge-one cut… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d389/DUAL-CUT.md) |
 
 ## Details
 

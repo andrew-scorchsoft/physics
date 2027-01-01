@@ -10,11 +10,11 @@ Set N=g_c² C_A=πκ²y in Agmon's conventions. In (2.65) mutual transverse scre
 
 ## Conditional averaged real-source deficit
 
-Use the real coordinate frame A=y∂x, D=y∂y, opposite in sign to Agmon's real d. [DUAL-CUT](DUAL-CUT.md) derives the necessary covariant connection correction. Provided the actual charge Ward, average the two opposite-chiral ordered comparison experiments (do not assume the raw mixed-order commutator vanishes on unproved mixed rays): the projected physical defect is [Q₁√y](A_dd−A_d−y²F_yy). Put F=Q₁ f, t=−2πy, R_d=A_d−tF and C_d=A_dd−(t²+t)F−2tR_d. These are definitions, including all deviations from bare multiplication and the calibrated pure connected seagull. Exact algebra gives
+Use the real coordinate frame A=y∂x, D=y∂y, opposite in sign to Agmon's real d. [DUAL-CUT](DUAL-CUT.md) derives the necessary covariant connection correction. Provided the actual charge Ward, average the two opposite-chiral ordered comparison experiments (do not assume the raw mixed-order commutator vanishes on unproved mixed rays): the projected physical defect is [Q₁√y] (A_dd−A_d−y²F_yy). Put F=Q₁ f, t=−2πy, R_d=A_d−tF and C_d=A_dd−(t²+t)F−2tR_d. These are definitions, including all deviations from bare multiplication and the calibrated pure connected seagull. Exact algebra gives
 
     A_dd−A_d−(D²−D)F = 2t(R_d−Q₁ Df)+(C_d−R_d)−Q₁(D²−D)f.
 
-For f=1+c y^(−1/2)+… regular, the projected deficit is −4π [Q y^(-1/2)](R_d−Q Df)+[Q√y](C_d−R_d). If matched negative single-source grade really absent, [Q√y]R_d=0, leaving the single soft mark's half-order deficit and the direct joined enhanced mark. The coefficient extraction notation means divide out the specified Fourier monomial, not multiply it again. This focuses the remaining microscopic calculation; none of these equalities grants the conditional charge Ward or the actual regularity of the double mark.
+For f=1+c y^(−1/2)+… regular, the projected deficit is −4π [Q y^(-1/2)] (R_d−Q Df)+[Q√y] (C_d−R_d). If matched negative single-source grade really absent, [Q√y]R_d=0, leaving the single soft mark's half-order deficit and the direct joined enhanced mark. The coefficient extraction notation means divide out the specified Fourier monomial, not multiply it again. This focuses the remaining microscopic calculation; none of these equalities grants the conditional charge Ward or the actual regularity of the double mark.
 
 ## Relative ghost-dilaton fibre of stable coincident hard disks
 

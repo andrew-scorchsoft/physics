@@ -37,3 +37,10 @@ f=s.integrate(s.exp(-x**2/L**2)*s.cos(k*x),(x,0,s.oo))*2/(s.sqrt(s.pi)*L)
 assert s.simplify(f-s.exp(-L**2*k**2/4))==0
 assert s.limit(f,L,s.oo)==0 and f.subs(k,0)==1
 print('Mellin tail, adverse marked weight, physical moment scaling, escaping-source control: PASS')
+# Independent adverse-branch numerical check of the full radial integral.
+mp.mp.dps=110;a=mp.mpf('1.7')
+J=lambda b:mp.factorial(6)/2*mp.quad(lambda t:t*mp.exp(-a*t*t-b/t)*mp.laguerre(6,2,b/t),[0,b,mp.sqrt(b),1,mp.inf])
+bs=list(map(mp.mpf,['1e-10','1e-20','1e-30']))
+rs=[(J(b)-5040/a+15120*mp.sqrt(mp.pi/a)*b)/b**2 for b in bs]
+assert all(abs((rs[i]-rs[i-1])/mp.log(bs[i]/bs[i-1])+37800)<mp.mpf('1e-6') for i in (1,2))
+print('Adverse-branch radial numerical coefficient: PASS')

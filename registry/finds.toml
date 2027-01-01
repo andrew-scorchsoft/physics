@@ -6568,3 +6568,35 @@ why = "Restricted exact local or conditional source calculation; no full physica
 [[skip]]
 result = "R1186"
 why = "Restricted exact local or conditional source calculation; no full physical E or independent priority claim."
+
+[[skip]]
+result = "R1187"
+why = "Restricted source or analytic regulator identity, no complete physical E or independent priority claim."
+
+[[skip]]
+result = "R1188"
+why = "Restricted source or analytic regulator identity, no complete physical E or independent priority claim."
+
+[[skip]]
+result = "R1189"
+why = "Restricted source or analytic regulator identity, no complete physical E or independent priority claim."
+
+[[skip]]
+result = "R1190"
+why = "Restricted source or analytic regulator identity, no complete physical E or independent priority claim."
+
+[[skip]]
+result = "R1191"
+why = "Restricted source or analytic regulator identity, no complete physical E or independent priority claim."
+
+[[skip]]
+result = "R1192"
+why = "Restricted source or analytic regulator identity, no complete physical E or independent priority claim."
+
+[[skip]]
+result = "R1193"
+why = "Restricted source or analytic regulator identity, no complete physical E or independent priority claim."
+
+[[skip]]
+result = "R1194"
+why = "Restricted source or analytic regulator identity, no complete physical E or independent priority claim."
