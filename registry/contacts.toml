@@ -32,7 +32,7 @@ about = "Chapter 2 compares two ways of finding one number, and they come out as
 why = "The thesis says it's unclear whether the difference is a mistake or a missing idea. This would answer a question left open in print."
 sure = "medium"
 stage = "watching"
-before = "1. Test the axion's share, 8 pi, which no check so far could catch if it were wrong. 2. Test the thesis's rule for reading off the theta entries, (2.26), which every check so far takes for granted. We've done a full search and read W08 in full, and found no correction."
+before = "1. Explain a remainder that appears when an operator is moved on one side only, in case a second seam is missing. 2. Test the thesis's rule for reading off the theta entries, (2.26), which every check so far takes for granted. We've done a full search and read W08 in full, and found no correction."
 against = "The first agent knew the answer had to be 1/8, and its last two fixes both moved towards it. Most checks use the thesis's own set-up, though W08's published formulas agree with the parts they cover. A test with a second vertex failed at first, and was then explained. The explanation fits the thesis's own equations, and a blind repeat of its key entry agrees. No specialist has looked at it."
 from = ["D392"]
 notes = "explorations/five-track-audit/g49-subleading/d391/PURE-SINGLE-MARK.md"
@@ -51,6 +51,7 @@ history = [
   "2027-01-01: still medium. D401 found that one of our two blind checks of the theta entries used a vertex that was not properly closed, so it no longer counts. They are being redone.",
   "2027-01-01: still medium. W08, read in full, does not contain the answer. Its formulas agree with two of our smaller entries, and with the seam itself after one substitution of ours.",
   "2027-01-01: still medium. The theta entries were redone with properly closed vertices and didn't change. This check wasn't blind.",
+  "2027-01-01: still medium. The axion's share, 8 pi, held up two ways. But one test failed as first written, and passes only when two sides are averaged. That needs explaining.",
 ]
 
 [[contact]]
