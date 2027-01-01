@@ -6347,3 +6347,99 @@ why = "Restricted physical-source or exact conditional transport/endpoint calcul
 [[skip]]
 result = "R1162"
 why = "Restricted physical-source or exact conditional transport/endpoint calculation; no full physical E or priority claim."
+
+[[skip]]
+result = "R1163"
+why = "Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim."
+
+[[skip]]
+result = "R1164"
+why = "Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim."
+
+[[skip]]
+result = "R1165"
+why = "Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim."
+
+[[skip]]
+result = "R1166"
+why = "Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim."
+
+[[skip]]
+result = "R1167"
+why = "Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim."
+
+[[skip]]
+result = "R1168"
+why = "Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim."
+
+[[skip]]
+result = "R1169"
+why = "Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim."
+
+[[skip]]
+result = "R1170"
+why = "Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim."
+
+[[skip]]
+result = "R1171"
+why = "Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim."
+
+[[skip]]
+result = "R1172"
+why = "Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim."
+
+[[skip]]
+result = "R1173"
+why = "Restricted exact local or conditional physical-source calculation; no full physical E or independent priority claim."
+
+[[skip]]
+result = "R1174"
+why = "Restricted exact local or conditional physical-source calculation; no full physical E or priority claim."
+
+[[skip]]
+result = "R1175"
+why = "Restricted exact local or conditional physical-source calculation; no full physical E or priority claim."
+
+[[skip]]
+result = "R1176"
+why = "Restricted exact local or conditional physical-source calculation; no full physical E or priority claim."
+
+[[skip]]
+result = "R1177"
+why = "Restricted physical-source calculation, no full physical E or independent priority claim."
+
+[[skip]]
+result = "R1178"
+why = "Restricted physical-source calculation, no full physical E or independent priority claim."
+
+[[skip]]
+result = "R1179"
+why = "Restricted physical-source calculation, no full physical E or independent priority claim."
+
+[[skip]]
+result = "R1180"
+why = "Restricted physical-source calculation, no full physical E or independent priority claim."
+
+[[skip]]
+result = "R1181"
+why = "Restricted actual local matching calculation; no full physical E or priority claim."
+
+[[skip]]
+result = "R1182"
+why = "Restricted exact regular source transport check; no full physical E or independent priority claim."
+
+[[skip]]
+result = "R1183"
+why = "Restricted exact local or conditional source calculation; no full physical E or independent priority claim."
+
+[[skip]]
+result = "R1184"
+why = "Restricted exact local or conditional source calculation; no full physical E or independent priority claim."
+
+[[skip]]
+result = "R1185"
+why = "Restricted exact local or conditional source calculation; no full physical E or independent priority claim."
+
+[[skip]]
+result = "R1186"
+why = "Restricted exact local or conditional source calculation; no full physical E or independent priority claim."

@@ -328,7 +328,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D384 · Test the D⁶F⁴ source against the mixed two-open amplitude](#d384) | Idea | Does Δf=96π³g hold for the same physical component and subtraction at degree ten, and is the mixed 4/0 coefficient g proportional to f beyond disk order? |
 | Not yet | [D385 · Can the actual open-closed superstring ghost-dilaton sewing establish the projected D3 background identity?](#d385) | Done | Does the NSNS ghost-dilaton horizontal, PCO and vertical completion on the D(−1)/D3 marked BCC disk/annulus, together with the RR potential and retained translation conversion, supply the ordered physical source identity E=0 or a genuine nonzero term? |
 | Not yet | [D386 · Can the complete marked ghost-dilaton four-form be integrated into the physical Euler source on the mixed annulus?](#d386) | Done | Do the actual QW four-form, compact co-moving primitive, unstable mixed and spectator disk collars, exceptional quotient and matched RR/metric source give the required background derivative at the relative half-order? |
-| Not yet | [D388 · Compute the physical ordered opposite-scalar mixed W² disk contact](#d388) | Idea | Do two on-shell opposite-chiral soft axiodilatons on a disk with two mixed NS BCC ground states give exactly the constant-background mark at the W² enhanced grade after all RR potential, PCO, vertical and open/closed exceptional contacts? |
+| Not yet | [D388 · Compute the physical ordered opposite-scalar mixed W² disk contact](#d388) | Done | Do two on-shell opposite-chiral soft axiodilatons on a disk with two mixed NS BCC ground states give exactly the constant-background mark at the W² enhanced grade after all RR potential, PCO, vertical and open/closed exceptional contacts? |
+| Not yet | [D389 · Complete one common-ray finite mixed two-wave source and its background Hessian](#d389) | Idea | Does the physical opposite-chiral mixed two-soft W² disk, after the full retained, massive, closed and exceptional subtraction in one common finite ray prescription, equal the constant fixed-Einstein-scale background Hessian? |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
@@ -5025,17 +5026,33 @@ Do the actual QW four-form, compact co-moving primitive, unstable mixed and spec
 <a id="d388"></a>
 ### D388 · Compute the physical ordered opposite-scalar mixed W² disk contact
 
-**Not scored yet · Idea**
+**Not scored yet · Done**
 
 Do two on-shell opposite-chiral soft axiodilatons on a disk with two mixed NS BCC ground states give exactly the constant-background mark at the W² enhanced grade after all RR potential, PCO, vertical and open/closed exceptional contacts?
 
 - **Why it matters:** The pure double disk is excluded and many ordinary regular quantum and one-source seams are now controlled; a genuine connected two-mark W² disk is an independent enhanced-order possibility.
 - **First step:** Use D386 SOURCE-CENSUS raw DD compact Wick component, common pure κ mark, D385 direct W-pair single-scalar and D383 RR map; calculate physical NSNS/NSNS, RR/RR, cross and complete matched sewn sum in a common chart. Take ordered soft limits before weak-coupling coefficient.
 - **What would kill it:** A matched extra two-wave coefficient or an exact physical equality; bare compact Wick contribution or constant masslessness alone cannot decide.
+- **How it ended:** Actual restricted regular two-wave NSNS and RR kernels, common correlated cutoff and finite shift, cross projection, two-PCO ghost square and connected W primitives checked; pure D3 lower conversion is gauge and actual neutral massive regular projection nonzero. One complete same-ray physical background/source identity still not established; E open. Exact constant auxiliary axion shift and a distinct directional ordinary finite-q virtual bridge sharpen the remaining amputation/retained map.
 - **Grows from:** [R1095](RESULTS.md#r1095), [R1097](RESULTS.md#r1097)
 - **What we saw:** D386 source census excludes a number of enhanced pure and single-mark artifacts but identifies connected two-soft mixed W² disk as distinct.
 - **Closest published work:** D386 SOURCE-CENSUS and AUXILIARY-SOURCE-MATCH; D383 RR-ORDERED; D385 DISK-EXCEPTIONAL; Agmon 2205.00609, SWY 2602.21281v1. Searched: 1 January 2027: D386 source and actual grade census, primary Agmon pure disk and SWY mixed states.
-- **Working notes:** [explorations/five-track-audit/g49-subleading/d386/SOURCE-CENSUS.md](explorations/five-track-audit/g49-subleading/d386/SOURCE-CENSUS.md)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d388/README.md](explorations/five-track-audit/g49-subleading/d388/README.md)
+
+<a id="d389"></a>
+### D389 · Complete one common-ray finite mixed two-wave source and its background Hessian
+
+**Not scored yet · Idea**
+
+Does the physical opposite-chiral mixed two-soft W² disk, after the full retained, massive, closed and exceptional subtraction in one common finite ray prescription, equal the constant fixed-Einstein-scale background Hessian?
+
+- **Why it matters:** D388 evaluates actual compact NSNS, RR and cross parts, exact relative cutoff shape, local QW vertical squares and a nonzero gapped neutral exchange. Their individually regulated restricted zeros do not give a single physical source sum.
+- **First step:** Use D388 NSNS-DISK, RR-DISK, CROSS-DISK, DISK-UNIFORM, DISK-VERTICAL and PHYSICAL-PROJECTION. Start on common mixed rays where both p_parallel² and k_parallel² are nonzero. Retain the full open projector and the finite D3 pure-diffeo quotient, coupled spectator/source shift, RR potential map, exceptional κ¹/cubic shifts and closed finite sewing. Compare the ordered limit with the explicit Schur complement, including both supported massive strip partitions; demonstrate a matched finite difference in the convention of D379.
+- **What would kill it:** A complete actual matched finite equality or nonzero difference on the physical source, not the separate compact finite parts, a regular subchannel or an assumed background independence.
+- **Grows from:** [R1163](RESULTS.md#r1163), [R1166](RESULTS.md#r1166), [R1167](RESULTS.md#r1167), [R1168](RESULTS.md#r1168), [R1172](RESULTS.md#r1172), [R1174](RESULTS.md#r1174), [R1175](RESULTS.md#r1175), [R1183](RESULTS.md#r1183), [R1184](RESULTS.md#r1184), [R1185](RESULTS.md#r1185)
+- **What we saw:** D388 same-ray momentum/cut and massive neutral source checks sharply distinguish ordinary compact closure from the complete physical source identification.
+- **Closest published work:** D388 reports and D386 SOURCE-CENSUS, D383 BV-BACKGROUND, D379 COMPARISON; SWY 2602.21281, MSV 1907.10632, Agmon 2205.00609. Searched: 1 January 2027: D388 two-soft disk source calculations and independent hostile comparison.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d388/README.md](explorations/five-track-audit/g49-subleading/d388/README.md)
 
 <a id="d39"></a>
 ### D39 · How fast does a typical signed point response grow?
