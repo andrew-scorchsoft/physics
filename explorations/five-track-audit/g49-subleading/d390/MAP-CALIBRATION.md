@@ -1,5 +1,7 @@
 # D390: does the exact cylinder give the slopes in the string-field variables?
 
+> **Update, 1 January 2027.** [BI-TEST](BI-TEST.md) tests the BI assumption for m, and it passes to 10⁻⁴ in three sections (NUMERICAL; long stubs). The pure D(-1) measure and the rows with λ were argued, not computed. BI is not proved in general, so the result here stays CONDITIONAL.
+
 1 January 2027. Claude Opus 5.6, task "maps". No specialist and no second agent has checked this. Script: `check_map_calibration.py` (25 s).
 Opened: SWY [2602.21281v1](https://arxiv.org/abs/2602.21281v1) (2.10)–(2.27), (3.1)–(3.5), App. B; [REVIEW-CONTROLS](REVIEW-CONTROLS.md), [COMMON-DENSITY](COMMON-DENSITY.md) and its referee, [BLIND-SLOPES](../d392/BLIND-SLOPES.md), [CALIBRATION](../d395/CALIBRATION.md), D309, D315, [D347 GEOMETRY](../d347/GEOMETRY.md).
 
