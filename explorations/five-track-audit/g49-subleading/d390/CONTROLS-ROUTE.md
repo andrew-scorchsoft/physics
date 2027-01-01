@@ -1,5 +1,11 @@
 # D390: c_half from protected rows, without the dilaton Ward identity
 
+> **Reviewed 1 January 2027: WEAKENED.** [REVIEW-CONTROLS](REVIEW-CONTROLS.md) confirms the rows, the list of vertices, the two protected inputs, both halves of c=0 and the definition of c_half. Two things below are wrong.
+> - **FALSE: "θ-dependent legs are not needed" (§1) and the matching line under "What this rules out".** They cancel only if the error has the shape r. A photon dressed with four θ can also have an error of shape 1/r, and its own pair terms. The correct formula is 3c_half/m₂ = L + 6ρ₁ − 3ρ₀ + I, with I = −d′ + (40/3)ε₁ − (17/3)ε₂. [COMMON-DENSITY](COMMON-DENSITY.md) (5) finds the same d′ separately.
+> - **Wrong source for L=0.** D345's zero-flux annulus isn't enough. It needs D347's cylinder with flux and eight λ, which is CONDITIONAL.
+>
+> **Corrected statement:** c_half=0 follows from H1, H2 with I=0, and any four of the five controls. I=0 is argued, not calculated.
+
 1 January 2027. Claude Opus 5.6, task "routeb". No specialist and no second agent has checked this. Script: `check_controls_route.py` (3 s).
 Opened: [ONSHELL](../d367-onshell/ONSHELL.md) and its [REFEREE](../d367-onshell/REFEREE.md); D309, D312, D313, D315, D347, [D348 RR-DISK](../d348/RR-DISK.md); the D390 notes; LSWY [1503.02077](https://arxiv.org/abs/1503.02077) §§3.1–3.3; Bachas–Bain–Green [hep-th/9903210](https://arxiv.org/abs/hep-th/9903210) §§1, 3; Maccaferri–Vošmera [2103.04921](https://arxiv.org/abs/2103.04921) (4.18)–(4.21).
 
