@@ -192,8 +192,8 @@ def adjoint_test():
     exponent = 2*k+1-4*k+leading
     assert expand(exponent-(4*k**2-6*k+1-12*e)) == 0
     assert exponent.subs({k: 2, e: 0}) == 5
-    margin = leading.subs(e, 2*(k**2-1))-(L/2+6-M)
-    assert expand(margin) == 40*k**2-6*k+20
+    margin = leading.subs(e, 2*(k**2-1))-(L/2+7-M)
+    assert expand(margin) == 40*k**2-6*k+19
     print("PASS adjoint determinant, saddle powers and full-ball error margin")
 
 

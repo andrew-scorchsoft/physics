@@ -116,9 +116,9 @@ The 4k−1 real normal coordinates scale by 1/p. The phase integrates to a const
 
 The factors are p^(2k) from the mixed volume, p^(1−4k) from the normals, p^(4k²−4−12e) from the determinant and p^(4−4k) from the mixed mass. Neither trace factor adds a power. In particular the power is five at k=2.
 
-To obtain positive adjoint measure take disjoint balls of radius p^(−M) around these points at large integer p, M=64k². On them the action changes by O(p^(3/2−M)(1+‖Z‖²)). The Pfaffian has degree L=8k²+4k−4, so its change is bounded by a polynomial in ‖Z‖ times O(p^(L/2−M)). Even allowing p⁴ for the extra radial mark and using the crude whole-polynomial bound for the change of exponential, the error after stripping the common measure factor p^(2k+1−4k) is bounded by
+To obtain positive adjoint measure take disjoint balls of radius p^(−M) around these points at large integer p, M=64k². On them the action changes by O(p^(3/2−M)(1+‖Z‖²)). The Pfaffian has degree L=8k²+4k−4, so its change is bounded by a polynomial in ‖Z‖ times O(p^(L/2−M)). Even allowing p⁵ for the degree-ten insertion below and using the crude whole-polynomial bound for the change of exponential, the error after stripping the common measure factor p^(2k+1−4k) is bounded by
 
-    O(p^(L/2+6−M)) exp(Re Λ p²)
+    O(p^(L/2+7−M)) exp(Re Λ p²)
 
 after Gaussian and quartic domination in the scaled normal variables. This is smaller than the leading power with that factor stripped, p^(4k²−4k−12e). The balls lose only a polynomial in p, proving absolute divergence. Compact gauge division does not alter it.
 
