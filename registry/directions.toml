@@ -5915,7 +5915,7 @@ verdict = "partial"
 [[direction]]
 id = "D400"
 title = "Physical wrapped-M5 shape and symmetry transport of the isolated instanton measure"
-status = "active"
+status = "done"
 question = "Can the actual matched p8 M5 graph and its UV boundary, or independent physical translation and Goldstino Ward transport, decide the D3 charge-one half-order?"
 why = "A global physical constraint would replace diagram-by-diagram cancellations for SWY and could constrain further charges; compare the genuinely independent IIB calculation."
 first = "Derive the physical leading and first relevant higher-order M5 numerator and boundary source, test UV completion and compact winding limits, and independently calibrate the pure-sector symmetry coordinates."
@@ -5925,3 +5925,6 @@ spark = "Andrew Ward asked Dot to pursue the macroscopic approach in parallel wh
 closest = "D358–D364, D399 MACRO-M5 and M5-PHYSICAL-REVIEW, MACRO-WARD and live D390."
 searched = "1 January 2027: related M5 theta shape and translation measure Ward; remote D400 claim check and active branch scan."
 notes = "explorations/five-track-audit/g49-subleading/d400/README.md"
+
+outcome = "Derived an exact cutoff companion in the actual reconstructed leading p8 graph, an all-charge compact-band saddle and finite charge test, a nonuniform ordered-limit polynomial cusp protection criterion and safe-cycle obstruction, independent universal BPS-resolvent condition and gap controls, and the projected pure Ramond-picture measure transport with its remaining auxiliary/BV qualifications. The physical UV layer and complete mixed source remain undetermined."
+verdict = "partial"

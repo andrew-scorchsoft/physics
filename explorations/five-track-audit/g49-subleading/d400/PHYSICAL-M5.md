@@ -102,3 +102,36 @@ For arbitrary integer k>0 the same integrated result is multiplied by d(k)/k^(3/
 A useful falsifiable test of a future UV completion is to compute or bound its joined radial defect for arbitrary smooth F, including the actual p8 derivative and subordinate counterterms: compare its response to (3), with zero for the derivative-matched reference. A regulator-dependent residual proportional to that moment does not establish a physical half-order. To decide the actual SWY coefficient still requires a quantitative matching of the omitted spectrum and the common physical source, or a genuinely stronger Ward identity on the completed theory. No specialist review or empirical prediction; nothing here meets the breakthrough bar.
 
 Run `python check_physical_m5.py`: symbolically verifies the edge averages, normal signs and Laplace sources, the all-charge gap identity; confirms the exact radial derivative companion on three numerical fixed-c,d heat-kernel fixtures including nonzero contact; checks the compact-band moment and numerical boundary saddle and resonant labels.
+
+## 5. Independent ordered-limit refinement: compare to UV lane
+
+At fixed physical determinant V>0, shrinking A makes t=4πV/A large **before** weak coupling. Loop-basis edge permutations cover the ideal triangle by three equivalent cusp cells; on half of the c-largest cell 0<X<1/2, Y>√(1−X²), with other half reflected. In this cell the Poisson action for charge k is
+
+    E=t[(n₁+Xn₂)²/Y+Yn₂²]+[Yw₁²+(w₂−Xw₁)²/Y]/t.
+
+For fixed y,k and t large, n₂≠0 costs at least tY; the omitted sum is exponentially small (reserve half the exponent, bound the remaining relaxed Gaussian sums by polynomial factors in t,Y, then integrate against e^(−πytY/2) with Y≥√3/2). For n₂=0, n₁w₁=k, Poisson summation in w₂ gives a factor √(tY/y), and the nonzero reciprocal labels cost exp(−π tY l²/y). The zero reciprocal label retains the one-loop charged theta at s=t/Y. Extending the cusp cell to the full vertical strip 0<X<1, 0<Y<∞ only adds an exponentially small term, because n₁ is nonzero and Y in the added region is bounded above. This proves for the following P,R weights the ordered large-t, fixed-y asymptotic
+
+    I_w,k = (3/t) ∫_0^∞ ds θ_k(s,y) w̄(t/s) + O(poly(t)e^(−c(y,k)t)),
+    w̄(Y)=∫_0^1 w(X,Y)dX,   c(y,k)>0.
+
+The formula is derived independently of D399's fixed-t weak-coupling expansion and uses actual lattice action. Direct averages yield
+
+    P̄=Y+5/(6Y),   R̄=1/(6Y)−1/(30Y³).
+
+For α=2πky, the one-loop moments (positive k) are
+
+    e^α ∫ s^r θ_k ds = 4√y kve(r+1/2,α) ∑_{d|k}(k/d²)^(r+1/2),
+
+where kve(ν,z)=e^zK_ν(z). The orders needed are half-integer, giving explicitly
+
+    e^α I_P,k = 6 σ_−1(k)
+                 +5k σ_−3(k)/t² (1+1/α) + exponentially small,
+    e^α I_R,k = k σ_−3(k)/t² (1+1/α)
+                 − k³ σ_−7(k)/(5t⁴) (1+6/α+15/α²+15/α³)
+                 + exponentially small.
+
+These are **integer** inverse-y powers; the exponent error is not claimed uniform at large y. For the *untransported* cutoff artifact (2), a fixed physical band F supported away from zero gives, taking A→0 at fixed y first,
+
+    lim [D_F]_k = 16 (4π)^(−4) σ_−1(k) e^(−2πky) ∫ F(V)/V³ dV.
+
+Here ∫ V^(−1)F''=∫ V^(−2)F'=2∫ F/V³. This limit has a leading exponential artifact, but **no half-order**. The derivative-matched reference is zero in either order of limits. There is no contradiction with (3): the half-coefficient at fixed A equals an expression proportional to A for a fixed physical band; when V is of order A it instead scales as A^(−2), and cannot be controlled by the fixed-band ordered expansion. This explicitly separates the safe macroscopic region from the nonuniform moving bands where the still-missing matching must be calculated. Check script additionally tests both P,R cusp moment formulae for several charges and the radial identity. Still no physical conclusion.

@@ -119,3 +119,21 @@ for K in range(1,7):
     if K==2:assert resonant=={Fraction(1):4}
     print("charge",K,"axial",axial,"resonances",resonant)
 print("all physical p8 band tests passed")
+
+# Ordered large-t, fixed-y cusp moments for the actual p8 P/R weights.
+assert s.simplify(s.integrate(P,(X,0,1))-(Y+5/(6*Y)))==0
+assert s.simplify(s.integrate(R,(X,0,1))-(1/(6*Y)-1/(30*Y**3)))==0
+for K in [1,2,4,7]:
+    yy=1.3;tt=7.1;a0=2*math.pi*K*yy
+    def divsigma(power):
+        return sum(d**power for d in range(1,K+1) if K%d==0)
+    def th(q):
+        return 2*math.sqrt(yy/q)*sum(math.exp(-math.pi*yy*(d*d*q+(K/d)**2/q-2*K)) for d in range(1,K+1) if K%d==0)
+    cp=3/tt*quad(lambda q:th(q)*(tt/q+5*q/(6*tt)),0,math.inf,epsabs=1e-11)[0]
+    cr=3/tt*quad(lambda q:th(q)*(q/(6*tt)-q**3/(30*tt**3)),0,math.inf,epsabs=1e-11)[0]
+    ep=6*divsigma(-1)+5*K*divsigma(-3)/tt**2*(1+1/a0)
+    er=K*divsigma(-3)/tt**2*(1+1/a0)-K**3*divsigma(-7)/(5*tt**4)*(1+6/a0+15/a0**2+15/a0**3)
+    assert abs(cp/ep-1)<1e-8
+    assert abs(cr/er-1)<1e-8
+assert s.simplify(s.integrate((7*s.diff(pol,Y)/Y**2+s.diff(pol,Y,2)/Y),(Y,1,2))-16*s.integrate(pol/Y**3,(Y,1,2)))==0
+print("ordered P/R cusp moments and radial artifact pass")

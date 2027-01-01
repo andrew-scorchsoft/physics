@@ -345,6 +345,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D398 · Can inertia, gravity and a universal speed limit arise from the same microscopic rule?](#d398) | Idea | Can one set of local rules give different kinds of matter a common limiting speed and make the same energy, including binding energy, govern both resistance to acceleration and the long-range gravitational field they produce? Which assumptions force those links? |
 | Not yet | [D399 · Relative dressed-source descent and macroscopic protection of the D3 coefficient](#d399) | Done | Can the exact local dressed photon identity extend to the physical sewn collision chain, or be explained by an independent macroscopic symmetry or duality constraint? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
+| Not yet | [D400 · Physical wrapped-M5 shape and symmetry transport of the isolated instanton measure](#d400) | Done | Can the actual matched p8 M5 graph and its UV boundary, or independent physical translation and Goldstino Ward transport, decide the D3 charge-one half-order? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
 | Not yet | [D42 · Bound the scalar force and inverse gauge coupling](#d42) | Done | Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas? |
 | Not yet | [D43 · Can a finite detector average away the growth of a causal-set wave?](#d43) | Done | At fixed density, what happens to a signed sum over a sampled source and receiver as the receiver moves out along the light cone at fixed delay? |
@@ -5303,6 +5304,22 @@ Under Theorem 10 of G13, is there a constant c > 0 such that the point response 
 - **What we saw:** Appendix F.8 loses an error of order one over the square root of the number of switches per bend. The accumulated bound fails with linearly many fixed-size blocks.
 - **Closest published work:** Kaneko, Zenodo 23091783, asks for rates of a different signal. The second moment alone cannot settle this question. Searched: See the 27 December 2026 search on growth rates in typical-values/PRIOR.md.
 - **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
+
+<a id="d400"></a>
+### D400 · Physical wrapped-M5 shape and symmetry transport of the isolated instanton measure
+
+**Not scored yet · Done**
+
+Can the actual matched p8 M5 graph and its UV boundary, or independent physical translation and Goldstino Ward transport, decide the D3 charge-one half-order?
+
+- **Why it matters:** A global physical constraint would replace diagram-by-diagram cancellations for SWY and could constrain further charges; compare the genuinely independent IIB calculation.
+- **First step:** Derive the physical leading and first relevant higher-order M5 numerator and boundary source, test UV completion and compact winding limits, and independently calibrate the pure-sector symmetry coordinates.
+- **What would kill it:** A physical nonzero boundary source or failure of a required coordinate identity kills the proposed shortcut; distinguish this from a toy countermodel.
+- **How it ended:** Derived an exact cutoff companion in the actual reconstructed leading p8 graph, an all-charge compact-band saddle and finite charge test, a nonuniform ordered-limit polynomial cusp protection criterion and safe-cycle obstruction, independent universal BPS-resolvent condition and gap controls, and the projected pure Ramond-picture measure transport with its remaining auxiliary/BV qualifications. The physical UV layer and complete mixed source remain undetermined.
+- **Grows from:** [R1250](RESULTS.md#r1250), [R1252](RESULTS.md#r1252), [R1253](RESULTS.md#r1253)
+- **What we saw:** Andrew Ward asked Dot to pursue the macroscopic approach in parallel while Claude works on the microscopic measure, 1 January 2027.
+- **Closest published work:** D358–D364, D399 MACRO-M5 and M5-PHYSICAL-REVIEW, MACRO-WARD and live D390. Searched: 1 January 2027: related M5 theta shape and translation measure Ward; remote D400 claim check and active branch scan.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d400/README.md](explorations/five-track-audit/g49-subleading/d400/README.md)
 
 <a id="d41"></a>
 ### D41 · Does the signed point response have a deterministic limiting log rate?

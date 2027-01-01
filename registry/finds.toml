@@ -6848,3 +6848,46 @@ why = "Scope-limited research calculation or conditional test; standard ingredie
 [[skip]]
 result = "R1256"
 why = "Scope-limited research calculation or conditional test; standard ingredients credited, priority and physical completion not claimed."
+
+[[skip]]
+result = "R1257"
+why = "Scope-limited research calculation or conditional physical test; standard ingredients credited, priority and complete physical coefficient not established."
+
+[[skip]]
+result = "R1258"
+why = "Scope-limited research calculation or conditional physical test; standard ingredients credited, priority and complete physical coefficient not established."
+
+[[skip]]
+result = "R1259"
+why = "Scope-limited research calculation or conditional physical test; standard ingredients credited, priority and complete physical coefficient not established."
+
+[[skip]]
+result = "R1260"
+why = "Scope-limited research calculation or conditional physical test; standard ingredients credited, priority and complete physical coefficient not established."
+
+[[skip]]
+result = "R1261"
+why = "Scope-limited research calculation or conditional physical test; standard ingredients credited, priority and complete physical coefficient not established."
+
+[[skip]]
+result = "R1262"
+why = "Scope-limited graph identity or conditional matching test; known auxiliary-torus method credited, no physical completion or priority established."
+
+[[skip]]
+result = "R1263"
+why = "Scope-limited graph identity or conditional matching test; known auxiliary-torus method credited, no physical completion or priority established."
+[[skip]]
+result = "R1264"
+why = "Scope-limited local or conditional physical diagnostic; no full physical coefficient or priority established."
+
+[[skip]]
+result = "R1265"
+why = "Scope-limited local or conditional physical diagnostic; no full physical coefficient or priority established."
+
+[[skip]]
+result = "R1266"
+why = "Scope-limited local or conditional physical diagnostic; no full physical coefficient or priority established."
+
+[[skip]]
+result = "R1267"
+why = "Restricted mathematical diagnostic for a charged boundary; no physical coefficient or priority established."
