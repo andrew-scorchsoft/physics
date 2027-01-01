@@ -5942,3 +5942,20 @@ notes = "explorations/five-track-audit/g49-subleading/d400/README.md"
 
 outcome = "Derived an exact cutoff companion in the actual reconstructed leading p8 graph, an all-charge compact-band saddle and finite charge test, a nonuniform ordered-limit polynomial cusp protection criterion and safe-cycle obstruction, independent universal BPS-resolvent condition and gap controls, and the projected pure Ramond-picture measure transport with its remaining auxiliary/BV qualifications. The physical UV layer and complete mixed source remain undetermined."
 verdict = "partial"
+
+[[direction]]
+id = "D401"
+title = "Physical closed dilatino pole assignment and residual M5 short-cycle matching"
+status = "done"
+question = "Does the disputed Agmon thesis spinor term belong to the true collective-coordinate map or external closed propagation, and can actual string-state factorisation constrain the residual M5 p8 layer?"
+why = "A consistent physical pole assignment could resolve a specific published thesis discrepancy, independently of the more difficult D3 half-order."
+first = "Use independent factorisation, source-coordinate and gauge tests of the pole, and a separate screen of the D400 short-cycle layer. Avoid redoing Claude's common-sum audit and cylinder."
+kill = "A counterexample to a claimed unique assignment, missing BRST transport, or physical finite contribution passed by the proposed UV protection kills the shortcut."
+from = ["R1264", "R1265", "R1257", "R1259"]
+spark = "Andrew requested focused parallel Dot research after the D400 and Claude D392 advances, with attention to actual physical gaps rather than further supportive checks."
+closest = "D392 BLIND-RWALL and WHY-FAIL, D390, D400 MEASURE-WARD and UV-MATCH."
+searched = "1 January 2027: related dilatino pole Agmon and external wavefunction Ramond, active scan and remote branch claim check."
+notes = "explorations/five-track-audit/g49-subleading/d401/README.md"
+
+outcome = "Physical closed-channel pole residue vanishes in the identified factorisation; the finite contact cannot be reassigned without compensating common source transport. Independent gauge ledger condition, exact projector countercontrol and transverse physical OPE; corrected finite-disk diagnostic exposes a bare-spinor weakness in BLIND-RWALL. A.27 precision objection passed in two fixtures. Prior-art screen and actual finite-tension resonance matching identify further physical constraints; full common ledger and physical c_half remain open."
+verdict = "partial"

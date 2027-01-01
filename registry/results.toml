@@ -10772,3 +10772,57 @@ checked = "software"
 claim = "For the stated compact-band side-normal Laurent class of degree J the J+1 symmetric radial moments determining all-charge axis half-order coefficients are fixed by charge one and J distinct prime charges."
 why = "Exact divisor sums and Chebyshev/Vandermonde determinant; symbolic checks."
 weak = "The actual physical normal's finite Laurent degree and matched scale domain are not established."
+
+[[result]]
+id = "R1268"
+exploration = "explorations/five-track-audit/g49-subleading/d401/POLE-FACTORISATION.md"
+status = "conditional"
+checked = "again"
+claim = "For the indicated on-shell NSR sphere and Goldstino disk factors, the disputed longitudinal-dilaton closed-channel tensor has no independent physical massless residue; its finite canceled-propagator contact changes with off-shell continuation and must be retained or transported in one common prescription."
+why = "Explicit transverse-state factorisation, exact Clifford contraction and analytic collar integral, cross-checked by the independent disk OPE lane."
+weak = "The physical nonlinear source map, finite SFT vertex and common closed-1PI subtraction are not fixed by the residue."
+
+[[result]]
+id = "R1269"
+exploration = "explorations/five-track-audit/g49-subleading/d401/SPINOR-TRACE.md"
+status = "proved"
+checked = "again"
+claim = "An on-shell eight-component external spinor projection does not determine a full sixteen-component collective trace: exact Clifford projector formula and kernel-annihilating extension produce adjustable traces. Two complementary null kernels recover a single external-momentum-independent map."
+why = "Exact chiral Clifford calculation and independent verification of row/column projection and null-reference formulas."
+weak = "Does not identify the actual physical closed source or collective-coordinate map; the compatible full chart remains necessary."
+
+[[result]]
+id = "R1270"
+exploration = "explorations/five-track-audit/g49-subleading/d401/BRST-POLE.md"
+status = "conditional"
+checked = "again"
+claim = "The disputed cancelled-pole spinor term cannot be removed from the integrated thesis ledger without compensating physical source transport: a pure-gauge Dirac variation is a commutator, and common source redefinition leaves the relative raw/geometric map unchanged. The two dilaton descriptions require S_0−S_l=π from the two-point translation contribution, independently of the target 1/8."
+why = "Linear covariant spinor identity, exact relative-source map algebra and momentum conservation; explicit finite canceled-pole integral."
+weak = "The complete BRST/gluing-compatible SFT quantum source and single picture ledger remain unverified."
+
+[[result]]
+id = "R1271"
+exploration = "explorations/five-track-audit/g49-subleading/d401/DISK-POLE.md"
+status = "conditional"
+checked = "again"
+claim = "The physical transverse dilatino OPE gives the disputed finite LP tensor in the closed collar and an additional reference-dependent QP term; the bare gamma-lambda representative used by BLIND-RWALL does not reproduce the latter and cannot independently certify the entire finite physical disk."
+why = "Independent exact physical spinor contractions, analytic collar and corrected finite-disk spot comparison with the earlier script."
+weak = "The complete physical disk, ghost representative and all correlated picture/field maps still require common repeated integration; not a disproof of the earlier physical BLIND-THETA work."
+
+[[result]]
+id = "R1272"
+exploration = "explorations/five-track-audit/g49-subleading/d401/A27-CLOSURE.md"
+status = "numerical"
+checked = "rerun"
+claim = "An independent arbitrary-precision torus Wick calculation of the ghost-completed second dilaton representative passes the local vertical closure sign test at the previously missed 10^−8 precision in the stated zero-momentum chart."
+why = "Exact small-contour residues, differentiated theta series and high-precision finite-modulus checks."
+weak = "Local zero-momentum closure neither supplies finite-momentum physical vertex equivalence nor a complete common-picture ledger."
+
+[[result]]
+id = "R1273"
+exploration = "explorations/five-track-audit/g49-subleading/d401/M5-RESIDUAL.md"
+status = "conditional"
+checked = "again"
+claim = "Actual finite-tension two-open/one-closed disk and abelian four-open disk have nonzero common massive resonance poles. Their tree production integral is nonintegrable at the pole; inclusive narrow-resonance unitarity ties the area to the elastic residue, not additive stable-pole and decay probabilities. A matched higher moment requires charged pole motion, residue and continuum."
+why = "Primary exact form factors and physical graviton polarisation, pole residue algebra and narrow-width moment identity."
+weak = "No mapping of an individual auxiliary torus saddle to a resonance, no physical charged width/pole motion or short-cycle layer evaluation."

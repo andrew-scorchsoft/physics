@@ -347,6 +347,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D399 · Relative dressed-source descent and macroscopic protection of the D3 coefficient](#d399) | Done | Can the exact local dressed photon identity extend to the physical sewn collision chain, or be explained by an independent macroscopic symmetry or duality constraint? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
 | Not yet | [D400 · Physical wrapped-M5 shape and symmetry transport of the isolated instanton measure](#d400) | Done | Can the actual matched p8 M5 graph and its UV boundary, or independent physical translation and Goldstino Ward transport, decide the D3 charge-one half-order? |
+| Not yet | [D401 · Physical closed dilatino pole assignment and residual M5 short-cycle matching](#d401) | Done | Does the disputed Agmon thesis spinor term belong to the true collective-coordinate map or external closed propagation, and can actual string-state factorisation constrain the residual M5 p8 layer? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
 | Not yet | [D42 · Bound the scalar force and inverse gauge coupling](#d42) | Done | Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas? |
 | Not yet | [D43 · Can a finite detector average away the growth of a causal-set wave?](#d43) | Done | At fixed density, what happens to a signed sum over a sampled source and receiver as the receiver moves out along the light cone at fixed delay? |
@@ -5335,6 +5336,22 @@ Can the actual matched p8 M5 graph and its UV boundary, or independent physical 
 - **What we saw:** Andrew Ward asked Dot to pursue the macroscopic approach in parallel while Claude works on the microscopic measure, 1 January 2027.
 - **Closest published work:** D358–D364, D399 MACRO-M5 and M5-PHYSICAL-REVIEW, MACRO-WARD and live D390. Searched: 1 January 2027: related M5 theta shape and translation measure Ward; remote D400 claim check and active branch scan.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d400/README.md](explorations/five-track-audit/g49-subleading/d400/README.md)
+
+<a id="d401"></a>
+### D401 · Physical closed dilatino pole assignment and residual M5 short-cycle matching
+
+**Not scored yet · Done**
+
+Does the disputed Agmon thesis spinor term belong to the true collective-coordinate map or external closed propagation, and can actual string-state factorisation constrain the residual M5 p8 layer?
+
+- **Why it matters:** A consistent physical pole assignment could resolve a specific published thesis discrepancy, independently of the more difficult D3 half-order.
+- **First step:** Use independent factorisation, source-coordinate and gauge tests of the pole, and a separate screen of the D400 short-cycle layer. Avoid redoing Claude's common-sum audit and cylinder.
+- **What would kill it:** A counterexample to a claimed unique assignment, missing BRST transport, or physical finite contribution passed by the proposed UV protection kills the shortcut.
+- **How it ended:** Physical closed-channel pole residue vanishes in the identified factorisation; the finite contact cannot be reassigned without compensating common source transport. Independent gauge ledger condition, exact projector countercontrol and transverse physical OPE; corrected finite-disk diagnostic exposes a bare-spinor weakness in BLIND-RWALL. A.27 precision objection passed in two fixtures. Prior-art screen and actual finite-tension resonance matching identify further physical constraints; full common ledger and physical c_half remain open.
+- **Grows from:** [R1264](RESULTS.md#r1264), [R1265](RESULTS.md#r1265), [R1257](RESULTS.md#r1257), [R1259](RESULTS.md#r1259)
+- **What we saw:** Andrew requested focused parallel Dot research after the D400 and Claude D392 advances, with attention to actual physical gaps rather than further supportive checks.
+- **Closest published work:** D392 BLIND-RWALL and WHY-FAIL, D390, D400 MEASURE-WARD and UV-MATCH. Searched: 1 January 2027: related dilatino pole Agmon and external wavefunction Ramond, active scan and remote branch claim check.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d401/README.md](explorations/five-track-audit/g49-subleading/d401/README.md)
 
 <a id="d41"></a>
 ### D41 · Does the signed point response have a deterministic limiting log rate?

@@ -4972,6 +4972,12 @@ Every result that still stands is either above or here.
 | [R1265](RESULTS.md#r1265) | Scope-limited local or conditional physical diagnostic; no full physical coefficient or priority established. |
 | [R1266](RESULTS.md#r1266) | Scope-limited local or conditional physical diagnostic; no full physical coefficient or priority established. |
 | [R1267](RESULTS.md#r1267) | Restricted mathematical diagnostic for a charged boundary; no physical coefficient or priority established. |
+| [R1268](RESULTS.md#r1268) | Specific scope-limited pole or source-matching diagnostic; primary ingredients credited, no priority or full physical coefficient established. |
+| [R1269](RESULTS.md#r1269) | Specific scope-limited pole or source-matching diagnostic; primary ingredients credited, no priority or full physical coefficient established. |
+| [R1270](RESULTS.md#r1270) | Specific scope-limited pole or source-matching diagnostic; primary ingredients credited, no priority or full physical coefficient established. |
+| [R1271](RESULTS.md#r1271) | Specific scope-limited pole or source-matching diagnostic; primary ingredients credited, no priority or full physical coefficient established. |
+| [R1272](RESULTS.md#r1272) | Specific scope-limited pole or source-matching diagnostic; primary ingredients credited, no priority or full physical coefficient established. |
+| [R1273](RESULTS.md#r1273) | Specific scope-limited pole or source-matching diagnostic; primary ingredients credited, no priority or full physical coefficient established. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |

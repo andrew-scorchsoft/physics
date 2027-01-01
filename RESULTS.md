@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (67 records)
+- [R1201-1400](RESULTS-1201-1400.md) (73 records)
 
 ## Index
 
@@ -1242,6 +1242,12 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1265"></a> [R1265](RESULTS-1201-1400.md#r1265) | The canonical isolated ξ¹ coincident picture has vanishing horizontal spin-current trace in the stated free-field chart, but the separated off-shell… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d400/MEASURE-WARD.md) |
 | <a id="r1266"></a> [R1266](RESULTS-1201-1400.md#r1266) | For the tested local flat-ambient calibrated coassociative and Cayley Hessian jet families, the pure quartic second-fundamental-form contraction… | 🔗 Conditional | ♻️ Rerunnable | [notes](explorations/five-track-audit/g49-subleading/d400/PRIMARY-SOURCES.md) |
 | <a id="r1267"></a> [R1267](RESULTS-1201-1400.md#r1267) | For the stated compact-band side-normal Laurent class of degree J the J+1 symmetric radial moments determining all-charge axis half-order coefficients… | ✅ Proved | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-subleading/d400/CHARGE-TEST.md) |
+| <a id="r1268"></a> [R1268](RESULTS-1201-1400.md#r1268) | For the indicated on-shell NSR sphere and Goldstino disk factors, the disputed longitudinal-dilaton closed-channel tensor has no independent physical… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d401/POLE-FACTORISATION.md) |
+| <a id="r1269"></a> [R1269](RESULTS-1201-1400.md#r1269) | An on-shell eight-component external spinor projection does not determine a full sixteen-component collective trace: exact Clifford projector formula… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d401/SPINOR-TRACE.md) |
+| <a id="r1270"></a> [R1270](RESULTS-1201-1400.md#r1270) | The disputed cancelled-pole spinor term cannot be removed from the integrated thesis ledger without compensating physical source transport: a… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d401/BRST-POLE.md) |
+| <a id="r1271"></a> [R1271](RESULTS-1201-1400.md#r1271) | The physical transverse dilatino OPE gives the disputed finite LP tensor in the closed collar and an additional reference-dependent QP term; the bare… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d401/DISK-POLE.md) |
+| <a id="r1272"></a> [R1272](RESULTS-1201-1400.md#r1272) | An independent arbitrary-precision torus Wick calculation of the ghost-completed second dilaton representative passes the local vertical closure sign… | 🔢 Numerical | ♻️ Rerunnable | [notes](explorations/five-track-audit/g49-subleading/d401/A27-CLOSURE.md) |
+| <a id="r1273"></a> [R1273](RESULTS-1201-1400.md#r1273) | Actual finite-tension two-open/one-closed disk and abelian four-open disk have nonzero common massive resonance poles. Their tree production integral… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d401/M5-RESIDUAL.md) |
 
 ## Details
 
