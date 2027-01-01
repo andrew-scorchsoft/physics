@@ -9425,3 +9425,129 @@ checked = "again"
 claim = "The selected ordinary compact W three-form vanishes in every basis wedge in the specified fixed linear co-moving attached chart; local QW four-form representative difference tends to zero by BRST descent for closed external BCCs."
 why = "Independent b,c zero-mode and basis wedge census, exact constrained ghost primitive and regular attached matter limit, uniform first compact derivatives."
 weak = "Local representative difference at h=J=0 only; not the physical Euler source, off-shell BRST defects, or globally glued/exceptional boundary sum."
+
+[[result]]
+id = "R1149"
+exploration = "explorations/five-track-audit/g49-subleading/d386/EULER-ANNULUS.md"
+status = "conditional"
+checked = "again"
+claim = "The regular bordered two-BCC annulus ghost-dilaton relative Euler fiber has e=1 under common transported linear or nonlinear local-coordinate data; W acquires the nonprimary connection term and compensates the original versus corrected curvature."
+why = "Actual local Schiffer derivatives, bosonized ghost background charge, doubled notch winding and independent nonlinear frame checks."
+weak = "Geometric fiber in stated regular class; actual physical lower seam must realize the prescribed boundary primitive."
+
+[[result]]
+id = "R1150"
+exploration = "explorations/five-track-audit/g49-subleading/d386/AUXILIARY-SOURCE-MATCH.md"
+status = "conditional"
+checked = "again"
+claim = "In Agmon’s indicated matched pure-instanton analytic prescription, the connected opposite-chiral scalar disk −2πκ²y is canceled by the actual exceptional real-dilaton auxiliary exchange +2πκ²y."
+why = "Independent primary amplitude, phase, κ¹ normalization and mutual cross-screen checks."
+weak = "Bare compact-soft-first endpoint differs by a finite −5C/2 from full analytic value; same cutoff, pole and contact conventions required. Does not determine mixed two-wave disk."
+
+[[result]]
+id = "R1151"
+exploration = "explorations/five-track-audit/g49-subleading/d386/AUXILIARY-SOURCE-MATCH.md"
+status = "conditional"
+checked = "again"
+claim = "The one-sided pure scalar auxiliary source maps to SWY ξ¹, and the mixed auxiliary cross is precisely the local PCO-source contact whose variation cancels with its known matched vertical partner."
+why = "Separate constants C_S=C_A/4, Gaussian coordinate, source ratio and D346 actual local contact."
+weak = "Matched local single-source chart only; not an arbitrary global two-scalar source identity."
+
+[[result]]
+id = "R1152"
+exploration = "explorations/five-track-audit/g49-subleading/d386/RAMOND-SEAM.md"
+status = "conditional"
+checked = "again"
+claim = "The complete paired free ground pre-G Ramond tower W vertical correlator on the finite fixed-length no-b0 interface cancels pairwise; its exact normalized endpoint factor X^n ΔT_n=ΔT₀ follows from a confluent Cauchy determinant."
+why = "Independent rational pole, derivative-zero, BPZ sign and adjacent-level BRST checks."
+weak = "Actual ordinary ground projection and common linear chart only; displaced interacting, massive and exceptional state maps remain open."
+
+[[result]]
+id = "R1153"
+exploration = "explorations/five-track-audit/g49-subleading/d386/RAMOND-SEAM.md"
+status = "proved"
+checked = "again"
+claim = "Detaching intrinsic G inside a b0-propagator and blindly summing the naked normalized ground tower loses one partner and has nondecaying generic endpoint terms at fixed h."
+why = "Exact same-level b0 projection, raw bc triple, φ cross-ratio and ηξ endpoint identity."
+weak = "An invalid order-of-operations diagnostic, not a physical divergence or alternate string propagator."
+
+[[result]]
+id = "R1154"
+exploration = "explorations/five-track-audit/g49-subleading/d386/RAMOND-SEAM.md"
+status = "conditional"
+checked = "again"
+claim = "The canonical mixed b0G Ramond strip has an actual finite normal h/h W row proportional to its unmarked disk coefficient; its short and long windows and the relative meromorphic current collars compensate with the common cutoff."
+why = "Exact SWY positive normal PCO cocycle, six-Sigma contraction, free Q differential identity and collagen source transport checks."
+weak = "Common ordered spin/CP frame and restricted row, not the full Euler mark or global relative integration cycle."
+
+[[result]]
+id = "R1155"
+exploration = "explorations/five-track-audit/g49-subleading/d386/OPEN-SEPARATING.md"
+status = "conditional"
+checked = "again"
+claim = "The actual unmarked spectator NS auxiliary annulus PCO kernel is paired with its QA elliptic vertical primitive; the marked ND4 attached ghost term is nonzero with oscillator factor proportional to Cπ²θ₄⁴, and matches the attached QA endpoint."
+why = "Independent constrained βγ derivative and local X0 A OPE, BC zero mode, theta translation and BPZ sign review."
+weak = "Full decorated common face and retained projector condition must hold; cannot equate endpoint alone to full physical cancellation."
+
+[[result]]
+id = "R1156"
+exploration = "explorations/five-track-audit/g49-subleading/d386/OPEN-SEPARATING.md"
+status = "conditional"
+checked = "again"
+claim = "In the specified regular common chart the one-sided mixed scalar auxiliary exchange has δτ relative −i g_B R/(8π²), canceled by the matching vertical difference with opposite orientation. The local marked mass derivative of the separating mixed NS line has both length window derivatives cancel without inverse enhancement."
+why = "Actual SWY disk relative sources, independently related Agmon auxiliary source and geometric cut derivative."
+weak = "Local one-mark source only, requires complete closed-cut physical and retained source transport; not proof of connected two-wave amplitude."
+
+[[result]]
+id = "R1157"
+exploration = "explorations/five-track-audit/g49-subleading/d386/CLOSED-RR-SEAM.md"
+status = "conditional"
+checked = "again"
+claim = "Ordinary RR hole creation uses b0+ single hat-G on the asymmetric boundary state; the ground source is linear in momentum and the real Euclidean ordinary two-slash G scalar quotient is bounded. A retained zero-momentum potential state is not recovered by inverting full G."
+why = "Actual MSV boundary projector, asymmetric ghost zero-mode OPE, Clifford and scalar quadratic action checks."
+weak = "Potential disk coupling and complete exceptional sewn source must be treated separately."
+
+[[result]]
+id = "R1158"
+exploration = "explorations/five-track-audit/g49-subleading/d386/CLOSED-RR-SEAM.md"
+status = "conditional"
+checked = "read"
+claim = "The specified one-PCO ordinary RR spectator ghost mark has exact logarithmic relative collar and axion on-shell k² suppression in its D-instanton trace."
+why = "Doubled RR spin/ghost count and actual local coefficient, radial collar parameter."
+weak = "Off-shell cancellation of a propagator can leave contact, common vertical/potential source not determined."
+
+[[result]]
+id = "R1159"
+exploration = "explorations/five-track-audit/g49-subleading/d386/SEAM-UNIFORM.md"
+status = "conditional"
+checked = "again"
+claim = "Actual stable-disk open degeneration Ramond parity puts all R edges on the unique loop and improves mixed inverse-power bounds. Regular multiplicative first/two marks are integrable in these specified graph classes while unmatched additive double NS mass can be marginal."
+why = "Exhaustive CP/parity graph count, actual retained pole powers, exact weighted Gamma Laplace tail."
+weak = "Not full marked all-state source/collar estimate; intermediate crossover may carry half-order."
+
+[[result]]
+id = "R1160"
+exploration = "explorations/five-track-audit/g49-subleading/d386/SEAM-UNIFORM.md"
+status = "conditional"
+checked = "again"
+claim = "An actual local radius-normal-order factor produces apparent half-order from its isolated kinetic mark; complete transported Berezinian, triplet sources and moving cutoff are total derivatives."
+why = "Exact Gamma expectation and radial chart identity including cutoff and first/second marks."
+weak = "Chart artifact, not an independent physical coefficient or a genuine two-field contact."
+
+[[result]]
+id = "R1161"
+exploration = "explorations/five-track-audit/g49-subleading/d386/SOURCE-CENSUS.md"
+status = "proved"
+checked = "again"
+claim = "A zero-mean Z−3 source mark applied after a retained-strip split can create a nonzero interior contribution while its boundary test is identically zero; transporting the labelled mark exactly compensates it."
+why = "Actual D379 matched radial derivative and exact Gamma integration plus paired scalar mark check."
+weak = "Diagnostic of partial source transport, not actual physical E."
+
+[[result]]
+id = "R1162"
+exploration = "explorations/five-track-audit/g49-subleading/d386/SOURCE-CENSUS.md"
+status = "conditional"
+checked = "read"
+claim = "The connected opposite-chiral two-soft disk with two NS mixed ground BCCs at W² has a genuine nonzero compact DD Wick subcomponent at coincidence without an h factor and is a distinct candidate enhanced-order contact."
+why = "Actual mixed state picture counts, explicit DD four-current contraction and retained open/closed source census."
+weak = "Not the full projected physical disk; remaining NSNS/RR and cross terms, exceptional contacts and common scalar transport can cancel it."
