@@ -1,5 +1,7 @@
 # D390: does the exact cylinder give the slopes in the string-field variables?
 
+> **Update, 1 January 2027, later.** [BI-LAMBDA](BI-LAMBDA.md) ([part A, saved blind](BI-LAMBDA-PARTA.md)) extends the test to two λ's, and it passes (NUMERICAL; several inputs are analytic, not integrated). It leaves one number that nobody has computed: the D(-1)'s own one-loop measure must supply 8κ−8l. If it doesn't, C moves by three times the gap.
+
 > **Corrected, 1 January 2027.** [D396 MAP-AUDIT](../d396/MAP-AUDIT.md) found an opposite sign in §5, and a rerun of the oscillator product confirms it. Removing the ground residue from that product gives (1−e^(−T))^(−2h), not the power +2h behind formula (1). So (1) and the oscillator matrices are not two checks of one propagator. Both give zero at the quadratic order used here; they differ from cubic order. MAP-AUDIT also shows that masses and the unmarked determinant do not fix the rows with eight λ. That needs the Yukawa and measure maps, which are assumed here as part of BI.
 
 > **Update, 1 January 2027.** [BI-TEST](BI-TEST.md) tests the BI assumption for m, and it passes to 10⁻⁴ in three sections (NUMERICAL; long stubs). The pure D(-1) measure and the rows with λ were argued, not computed. BI is not proved in general, so the result here stays CONDITIONAL.
