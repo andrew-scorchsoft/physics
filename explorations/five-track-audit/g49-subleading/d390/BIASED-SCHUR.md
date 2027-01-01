@@ -1,5 +1,7 @@
 # D390: the biased W+ pair test with the actual string discs
 
+> **Update, 1 January 2027.** [FULL-NECK](FULL-NECK.md) derives the segment asked for below. It supplies exactly +2/p+2 for the two shifted μ, so the unexplained −2 is a placement effect and nothing is left over (NUMERICAL). Ignore the remark below about the referee's factor ½; that factor was a mistake.
+
 1 January 2027. Claude Opus 5.6, task "schur". No specialist and no second agent has checked this. Script: `check_biased_schur.py` (80 s; `--full` about 4 minutes).
 Opened: D396 OPEN-GROUND, OPEN-REVIEW and LONG-OPEN-BOUND §§1–3, D394 PROMOTION, SWY 2602.21281v1 §§2–3, MAP-CALIBRATION, SOFT-PHOTON-DISK. Later D397 BIASED-DISK, BOTTOM-PAIR, TOP-DISK, TOP-REVIEW. Last, [THETA-DRESS](THETA-DRESS.md) and the top of its [review](REVIEW-THETA-DRESS.md).
 

@@ -1,5 +1,7 @@
 # D390: hostile review of THETA-DRESS
 
+> **Corrected, 1 January 2027.** The first "correction" below, that every N is twice too big, is FALSE. The engine's variable is ζ=√z, and dz/z=2dζ/ζ supplies the 2. Read each N here as twice the printed value: −4 for eight θ, −2 for (4,0). The zeros and the verdict don't change. See [FULL-NECK](FULL-NECK.md) §3.
+
 1 January 2027. Claude Opus 5.6, task "refI". No specialist has checked this. Script: `check_review_theta_dress.py` (about a minute), my own engine.
 Opened: [THETA-DRESS](THETA-DRESS.md) and its script, [REVIEW-CONTROLS](REVIEW-CONTROLS.md), [MAP-CALIBRATION](MAP-CALIBRATION.md), D395 MOMENT-DIAGNOSTIC, SUPER-VERTEX, SUPER-REVIEW, D396 README, OPEN-GROUND, LONG-OPEN-BOUND, MAP-AUDIT, ODD-TRANSPORT, ODD-REVIEW, D397 [TOP-DISK](../d397/TOP-DISK.md), [TOP-REVIEW](../d397/TOP-REVIEW.md), [BOTTOM-REVIEW](../d397/BOTTOM-REVIEW.md), and the changer formula (A.28) of SWY 2602.21281v1.
 Other agents have the flux-biased W+ test and the full neck plus photon-collision face.
