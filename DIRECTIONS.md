@@ -336,6 +336,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D389 · Complete one common-ray finite mixed two-wave source and its background Hessian](#d389) | Done | Does the physical opposite-chiral mixed two-soft W² disk, after the full retained, massive, closed and exceptional subtraction in one common finite ray prescription, equal the constant fixed-Einstein-scale background Hessian? |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
 | Not yet | [D390 · Match the actual marked real-dilaton source and finish the physical fixed-charge axion Ward](#d390) | Active | Does the physical charge-one amputated real axion derivative current vanish beyond the calibrated charge and known external connection poles, and does the averaged real-dilaton double-minus-single mark equal y² F_yy after the same actual finite sewn subtraction? |
+| Not yet | [D391 · Independent hostile audit of the D389 source algebra, and a reverse attack on the two real marks](#d391) | Active | Do the D389 source inversion, j² cancellation, connected real-dilaton calibration and averaged double-minus-single reduction survive blind rederivation from the primary papers, and does any independent exact calculation fix the same two real marks? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
 | Not yet | [D42 · Bound the scalar force and inverse gauge coupling](#d42) | Done | Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas? |
@@ -5153,6 +5154,20 @@ Does the physical charge-one amputated real axion derivative current vanish beyo
 - **What we saw:** D389 narrows the half-order to actual source gluing and the averaged real-dilaton deficit. The fixed attached PCO scheme cannot cover a central three-internal-seam disk; the allowed vertical ghost kernels provide explicit tests.
 - **Closest published work:** D389 reports; SWY 2602.21281v1, MZ 2506.00120v2, MSV 1907.10632v2, Agmon 2205.00609v1, Mamade 2612.39804v1, Fırat 2612.39791v1. D379, D383, D385, D386, D388. Searched: 1 January 2027: parallel source, soft Ward, cut, marked fibre and hostile review; no complete physical identity found.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d389/README.md](explorations/five-track-audit/g49-subleading/d389/README.md)
+
+<a id="d391"></a>
+### D391 · Independent hostile audit of the D389 source algebra, and a reverse attack on the two real marks
+
+**Not scored yet · Active**
+
+Do the D389 source inversion, j² cancellation, connected real-dilaton calibration and averaged double-minus-single reduction survive blind rederivation from the primary papers, and does any independent exact calculation fix the same two real marks?
+
+- **Why it matters:** D390 rests on these identities. If one is wrong, or its premise fails for the actual sources, D390 has the wrong target. An independent route to the same coefficient would decide the half-order without the gluing.
+- **First step:** Blind derivations from MZ 2506.00120v2, Agmon 2205.00609v1 and SWY 2602.21281v1 without our answers. Then look for a source or contact the action allows that breaks an identity. Separately, test whether an exact background-variation, field-redefinition or dual-current identity fixes the same marks with cut limits under control.
+- **What would kill it:** An actual allowed source term that breaks a D389 identity, or a reverse route that only restates an assumption already in D379.
+- **Grows from:** [R1187](RESULTS.md#r1187), [R1188](RESULTS.md#r1188), [R1190](RESULTS.md#r1190), [R1192](RESULTS.md#r1192), [R1193](RESULTS.md#r1193), [R1194](RESULTS.md#r1194)
+- **What we saw:** D389 asks for independent hostile checks before its identities carry physical weight. Andrew asked for an independent reverse attack alongside D390, and for both to run in parallel.
+- **Closest published work:** D389 RR-DUALIZATION, RR-LSZ, DILATON and DUAL-CUT; D379 COMPARISON; D383 HOSTILE-BACKGROUND. Searched: 1 January 2027: tools/related.py and the D379 to D389 reports; literature search running with this round.
 
 <a id="d40"></a>
 ### D40 · Is the typical exponential rate positive for signed count weights?

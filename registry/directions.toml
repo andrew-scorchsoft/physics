@@ -5781,3 +5781,16 @@ spark = "D389 narrows the half-order to actual source gluing and the averaged re
 closest = "D389 reports; SWY 2602.21281v1, MZ 2506.00120v2, MSV 1907.10632v2, Agmon 2205.00609v1, Mamade 2612.39804v1, Fırat 2612.39791v1. D379, D383, D385, D386, D388."
 searched = "1 January 2027: parallel source, soft Ward, cut, marked fibre and hostile review; no complete physical identity found."
 notes = "explorations/five-track-audit/g49-subleading/d389/README.md"
+
+[[direction]]
+id = "D391"
+title = "Independent hostile audit of the D389 source algebra, and a reverse attack on the two real marks"
+status = "active"
+question = "Do the D389 source inversion, j² cancellation, connected real-dilaton calibration and averaged double-minus-single reduction survive blind rederivation from the primary papers, and does any independent exact calculation fix the same two real marks?"
+why = "D390 rests on these identities. If one is wrong, or its premise fails for the actual sources, D390 has the wrong target. An independent route to the same coefficient would decide the half-order without the gluing."
+first = "Blind derivations from MZ 2506.00120v2, Agmon 2205.00609v1 and SWY 2602.21281v1 without our answers. Then look for a source or contact the action allows that breaks an identity. Separately, test whether an exact background-variation, field-redefinition or dual-current identity fixes the same marks with cut limits under control."
+kill = "An actual allowed source term that breaks a D389 identity, or a reverse route that only restates an assumption already in D379."
+from = ["R1187", "R1188", "R1190", "R1192", "R1193", "R1194"]
+spark = "D389 asks for independent hostile checks before its identities carry physical weight. Andrew asked for an independent reverse attack alongside D390, and for both to run in parallel."
+closest = "D389 RR-DUALIZATION, RR-LSZ, DILATON and DUAL-CUT; D379 COMPARISON; D383 HOSTILE-BACKGROUND."
+searched = "1 January 2027: tools/related.py and the D379 to D389 reports; literature search running with this round."
