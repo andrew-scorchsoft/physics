@@ -1,5 +1,7 @@
 # D390: background independence with two λ's
 
+> **Update, 1 January 2027.** [PURE-D1-MEASURE](PURE-D1-MEASURE.md) computes the missing D(-1) number and gets the 8κ−8l needed here, once ξ¹ and the gauge volume are counted. That is **not blind**: it added a missing term and fixed two signs and a factor after seeing a mismatch. It also finds that the four-φ vertex must be cyclic, which the blob weights here are not. That shift was argued, not computed, to be the same on every disc.
+
 1 January 2027. Claude Opus 5.6, task "bilambda". Script: `check_bi_lambda.py` (15 s), my own code. No specialist and no second agent has checked this.
 Extends and referees [BI-TEST](BI-TEST.md). Also opened: [MAP-CALIBRATION](MAP-CALIBRATION.md), [REVIEW-CONTROLS](REVIEW-CONTROLS.md), [D396 BV-REVIEW](../d396/BV-REVIEW.md) §2, [D396 MAP-AUDIT](../d396/MAP-AUDIT.md) §3, [D347 GEOMETRY](../d347/GEOMETRY.md) (1)–(3), SWY [2602.21281v1](https://arxiv.org/abs/2602.21281v1) (2.10)–(2.26).
 
