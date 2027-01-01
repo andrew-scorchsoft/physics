@@ -57,9 +57,9 @@ Agmon · [Read it](https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763)
 
 - **The question:** Chapter 2 compares two ways of finding one number, and they come out as 17/128 plus an unwanted term against 1/8. Would a left-out picture-changing seam, together with a few smaller corrections, bring it to 1/8?
 - **Why it might matter:** The thesis says it's unclear whether the difference is a mistake or a missing idea. This would answer a question left open in print.
-- **Before writing:** Ready for a short message that asks only whether page 116 holds for Ramond strings. Don't claim the total: it's still conditional. Merge the d392 page first, so the link works. We've done a full search and read W08 in full, and found no correction.
-- **What could make us wrong:** The first agent knew the answer had to be 1/8, and its last two fixes both moved towards it. Most checks use the thesis's own set-up, though W08's published formulas agree with the parts they cover. A test with a second vertex failed at first, and was then explained. The explanation fits the thesis's own equations, and a blind repeat of its key entry agrees. No specialist has looked at it.
-- **Comes from:** [D392](DIRECTIONS.md#d392) and [the notes](explorations/five-track-audit/g49-subleading/d392/README.md)
+- **Before writing:** A short question about page 116 alone looks ready: does it hold for Ramond strings? Merge the d392 page first, so the link works. Say nothing about the total until someone has checked D407's assumption of one common position integral. OpenAI's D407 would rather wait for that review before sending anything. Andrew decides.
+- **What could make us wrong:** For the wall: every check is by AI, and OpenAI's first blind answer had the opposite sign. For the total: the target was known, a test with a second vertex failed before it was explained, and the full argument assumes one common scattering integral. No specialist has looked at any of it.
+- **Comes from:** [D392](DIRECTIONS.md#d392), [D407](DIRECTIONS.md#d407) and [the notes](explorations/five-track-audit/g49-subleading/d392/README.md)
 - **How it's changed:**
   - 2027-01-01: logged at low. One agent closed the gap, knowing the target.
   - 2027-01-01: low to medium. A second agent, not shown our numbers, got the same answer on three of the five pieces, signs included.
@@ -84,6 +84,7 @@ Agmon · [Read it](https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763)
   - 2027-01-01: still medium for the total, higher for the wall. A fresh agent checked every fact on our page, corrected two, and got the wall again from the thesis's own equations. It also found the sentence where we disagree, on page 116.
   - 2027-01-01: OpenAI worked blind in D404 and found the same wall with the same size, but the opposite sign. It then traced the sign to an error of its own. So the question is well supported, and the total is still conditional.
   - 2027-01-01: a fresh Claude agent worked out the sign blind, two ways, and agrees with ours. D406 supports the wall with both vertices, but can't rule out an extra constant in the total.
+  - 2027-01-01: still medium. D404 reconciled the sign. D405–6 matched the regular cutoff changes. D407 resolves the divergent two-vertex test and gets 1/8 from physical spinors under a common position integral. The protected check fixes the total only.
 
 <a id="w08"></a>
 ### W08 · Instanton-Induced Closed-String Amplitudes in Minimal Superstring Theory at Subleading Order (arXiv:2606.06596)

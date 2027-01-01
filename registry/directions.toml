@@ -5993,3 +5993,32 @@ notes = "explorations/five-track-audit/g49-subleading/d403/README.md"
 
 outcome = "Exact finite-cut balanced six-leg Wick overlap and independent NS/R triple-blob identity; actual mixed two-auxiliary finite SWY sewn tail, explicit compact pure five-leg BRST obstruction with reflection cancellation, and local neutral triple overlap and correlated PCO tangent including a matched finite transition test. Independently calibrated direct displaced BCFT spectrum, raw geometric and field-wave maps, and uniform coherent matter heavy resolvent. A two-source implicit pole test isolates required extra dressing data. Full arbitrary-chart mixed finite contacts, physical source family, global BV chain and half-order remain open."
 verdict = "partial"
+
+[[direction]]
+id = "D407"
+title = "The physical marked measure in Agmon’s one-instanton annulus"
+status = "done"
+question = "Does the marked quantum pushforward and physical soft-source map leave a finite term after the Ramond wall and matched faces?"
+why = "This decides whether the corrected one-insertion ledger is a microscopic calculation of the scalar amplitude and tests which subtractions can transfer to D3."
+first = "Calculate the Ramond complex with actual source, the CCO subtraction and the physical odd probes. Independently test the two-vertex fixture and the soft identity."
+kill = "An undetermined common source-dependent density, an extra degeneration or an unmatched source redefinition defeats a microscopic proof even when different PCO sections agree."
+from = ["R1269", "R1250"]
+spark = "Andrew Ward asked to test the physical inference left by D404–D406, keeping the mixed D3 problem separate."
+closest = "D404 sign, D405 and D406 matched regular faces, D391–392 source and measure checks, D400 charge test. The regular faces do not fix the absolute Jacobian."
+searched = "1 January 2027. Active branches, Agmon annulus Ramond and collective-coordinate BV pushforward searches. D390 and D392 remain separate live work."
+notes = "explorations/five-track-audit/g49-subleading/d407/README.md"
+outcome = "In fixed-source perturbation theory the Ramond contractible integral gives zero marked density. Physical dilatino saturation and the CCO derivative give 1/8 in both representatives assuming a single cutoff-independent saddle on wave packets. The protected five-point result tests the total independently. No construction of the global integral from a local BV action or mixed D3 conclusion."
+verdict = "partial"
+
+[[direction]]
+id = "D409"
+title = "Does the fixed-action single D-instanton saddle admit a common position cutoff?"
+status = "idea"
+question = "Can the translated BV charts of a single flat D(−1) be glued through first relative order so that the complete compact wave packet integrals are independent of the position exhaustion?"
+why = "This would remove the global hypothesis from the D407 microscopic determination of the marked term. The modular test fixes the physical sum but cannot decide this implementation question."
+first = "Build translated compact patches of the stationary manifold at finite stubs, including the Gaussian derivatives of a partition of unity. Bound the integrated one-source transition current on a translated compact set after packet smearing."
+kill = "An unpaired position boundary current in the fixed physical subtraction that survives smooth translated cutoff tests defeats the proposed descent."
+from = ["R1287"]
+spark = "D407 reduces the test to polynomial growth of compactly smeared combinations on one orbit. A BRST identity at the reference solution alone does not prove that growth."
+closest = "MSV 1907.10632 supplies local quantum vertices. Agmon 2205.00609 Appendix C assumes collective transport. D404 and D407 give sufficient Fourier criteria."
+searched = "1 January 2027. Repository collective coordinate and packet searches, string field and instanton literature in D407 PRIOR, and the protected alternative in D408."

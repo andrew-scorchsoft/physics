@@ -6967,3 +6967,7 @@ why = "Scoped finite-cell calculation, independent reproduction or conditional p
 [[skip]]
 result = "R1286"
 why = "Scoped finite-cell calculation, independent reproduction or conditional physical diagnostic; primary ingredients credited, no priority or complete physical half-order claim."
+
+[[skip]]
+result = "R1287"
+why = "Known physical prediction. The proposed microscopic derivation depends on a global scattering hypothesis and needs specialist review. No priority claim."
