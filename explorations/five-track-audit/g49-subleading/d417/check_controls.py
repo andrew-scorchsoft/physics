@@ -44,5 +44,6 @@ r=f0+g*r1;s=-f0+g*s1;f=f0+g*f1
 act=lambda C,X:r*C*X+s*X*C
 C,D,X=E(1,2),E(2,3),E(3,1)
 M=(act(C,act(D,X))-act(D,act(C,X))-f*act(C*D-D*C,X)).applyfunc(lambda x:expand(x).coeff(g,1))
-assert M==Matrix.diag(f0*(r1-f1),0,f0*(s1+f1))
+assert (M-Matrix.diag(f0*(r1-f1),0,f0*(s1+f1))).applyfunc(expand)==zeros(3)
 print('PASS independent first-order CP representation fixture')
+
