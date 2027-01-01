@@ -6,7 +6,7 @@
 > - **Tadpole with flux.** [FLUX-TADPOLE](../d402/FLUX-TADPOLE.md): non-zero with a separated changer, and matched by the wall where the two χ meet. **Subtract both split poles**, −[e^(−T(h+J))+e^(−T(h−J))]/4. Using the zero-flux pole instead creates a false −z²/[2h(1−z²)], with z=J/h. Our only row that uses flux, [BLIND-SLOPES](../d392/BLIND-SLOPES.md), keeps both split states, so it isn't affected.
 > - **The (P−½)² part of the Yukawa disc.** [YUKAWA](../d402/YUKAWA.md): the three nested residues match at a finite cut. An even piece from a moving cut is real. It is bounded only in the charts tested, and the compact five-leg cell isn't done.
 >
-> **Still open at tree level:** m₂+JB+AJ₁+A²v, all in one physical section. In the displaced chart J₁=−2J ln α, but that is one chart-dependent part of the sum and not the answer. None of this shows that the whole mixed system transports, or that c_half=0.
+> **The tree target:** m₂+JB+AJ₁+A²v, all in one physical section. [TREE-TARGET](TREE-TARGET.md) finds that it isn't physical on its own. Background independence fixes it, and it drops out of c_half beside its partner rows. Two corners with A≠0 aren't computed. In the displaced chart J₁=−2J ln α, but that is one chart-dependent part of the sum and not the answer. None of this shows that the whole mixed system transports, or that c_half=0.
 
 1 January 2027. Claude Opus 5.6, task "xitad". Script: `check_unequal_weights.py` (40 s). No specialist and no second agent has checked this.
 Takes up §6 of [PURE-D1-MEASURE](PURE-D1-MEASURE.md) and §4 of [D400 MEASURE-WARD](../d400/MEASURE-WARD.md).
