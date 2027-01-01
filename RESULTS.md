@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (24 records)
+- [R1201-1400](RESULTS-1201-1400.md) (31 records)
 
 ## Index
 
@@ -1199,6 +1199,13 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1222"></a> [R1222](RESULTS-1201-1400.md#r1222) | Integrating a single source between retained energy h and massive h+N gives e^(−hX)(1−e^(−NX))/N, not exponential massive suppression; double insertions give a retained Schur term e^(−hX)[X/N−(1−e^(−NX))/N²]. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d394/SOFT-UNIFORM.md) |
 | <a id="r1223"></a> [R1223](RESULTS-1201-1400.md#r1223) | The restricted attached-Y five-point gauge-parameter fibre equals the oriented spectator-antifield radius derivative times Ω4/4. Its common-parent… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d394/EXCEPTIONAL-SIGN.md) |
 | <a id="r1224"></a> [R1224](RESULTS-1201-1400.md#r1224) | Regular retained odd saturation and Hopf angular parity remove selected one-annulus and triplet joined-source hard contributions. Under the stated… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d394/PROMOTION.md) |
+| <a id="r1225"></a> [R1225](RESULTS-1201-1400.md#r1225) | For the specified regular wrong-dressing and shared leading moment class, the labelled angular pair correction has I(w)=−d′+20(1−w)ε₁+(10w−9)ε₂. Under… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d395/MOMENT-DIAGNOSTIC.md) |
+| <a id="r1226"></a> [R1226](RESULTS-1201-1400.md#r1226) | In the stated multiplicative separated-row map, the corrected slope combination C shifts by 3(m−b−t) under density and bottom/top photon maps and is… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d395/CALIBRATION.md) |
+| <a id="r1227"></a> [R1227](RESULTS-1201-1400.md#r1227) | The original odd coordinate shift δθ=Mε carries inverse det M in the adapted orbit measure. The θ-degree weighted Ward defect reconstructs the exact… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d395/SEWING.md) |
+| <a id="r1228"></a> [R1228](RESULTS-1201-1400.md#r1228) | For the stated physical closed-pole geometric Ward and common leading separated saturation, a uniformly analytic photon-dependent contact costs… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d395/SUPER-VERTEX.md) |
+| <a id="r1229"></a> [R1229](RESULTS-1201-1400.md#r1229) | Anchored ordinary soft graph power counting has a positive IR margin with kinetic/valence bounds for every reduced soft contraction, even repeated… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d395/IR-UNIFORM.md) |
+| <a id="r1230"></a> [R1230](RESULTS-1201-1400.md#r1230) | The actual bottom scalar W² disk momentum slope confirms the earlier D313 protected amplitude prediction. For the stated local scalar-only… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d395/BPS-TRANSFER.md) |
+| <a id="r1231"></a> [R1231](RESULTS-1201-1400.md#r1231) | On the parallel D3 warped probe the specified pure extrinsic-curvature quartic KΩ equals 96 times the squared projected electric five-form scalar U². A… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d395/LITERATURE.md) |
 
 ## Details
 
