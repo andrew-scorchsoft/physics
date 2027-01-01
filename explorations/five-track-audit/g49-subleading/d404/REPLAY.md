@@ -11,14 +11,14 @@ d=explorations/five-track-audit/g49-subleading/d404
   cd "$d"
   (cd blind && sha256sum -c SHA256SUMS)
   python blind/ramond_checks.py
-  for s in check_sign_bridge check_residues check_second_vertex check_spectator check_ledger rwall-regime rwall-regime-2
+  for s in check_sign_bridge check_residues check_second_vertex check_spectator check_ledger check_blocks rwall-regime rwall-regime-2
   do
     python "$s.py"
   done
 )
 ~~~
 
-The preserved program checks the frozen conventions, including a sign comparison superseded by the reconstruction. Both hashes match. The other seven files are separate calculations. All eight ran to completion.
+The preserved program checks the frozen conventions, including a sign comparison superseded by the reconstruction. Both hashes match. The other eight files are separate calculations. All nine ran to completion.
 
 | Check | Outcome | What would distinguish the alternatives |
 |---|---|---|
@@ -27,6 +27,7 @@ The preserved program checks the frozen conventions, including a sign comparison
 | [Finite cylinder](check_second_vertex.py) | Largest component error $2.96\times10^{-11}$, largest transverse Ward residual $3.65\times10^{-14}$ | At zero slope the second state has a nonzero $B_u$ term. Dropping it or switching a single tangent fails. |
 | [Spectator](check_spectator.py) | Cyclic sum agrees with $-(1+\beta^2)/(2\beta^2)$ at sampled points on both sides of 1 | Moving only the first changer leaves an interpolation derivative in an individual cyclic assignment. |
 | [Endpoints and determinants](check_ledger.py) | Product one, pole rank eight, trace sixteen, both $L$ coefficients vanish | Opposite wall, wrong logarithm branch, bare spinor, missing labelled derivative or missing pair term fail different tests. |
+| [Conserved groups](check_blocks.py) | In ten dimensions the forbidden three-leg example gives 110 per leg. | Without the restriction to pairs even a term starting at second order in position can shift the linear coefficient. |
 | [Fourier expansion](rwall-regime.py) and [direct integration](rwall-regime-2.py) | $S_R-8J=90.66806028$ at $\alpha=\lambda=640$ on the double | The tests refute path independence of the finite term of this face. These scripts print the sequences for comparison with the analytic value. |
 
 ### Which limit?
@@ -70,14 +71,14 @@ for s in d391/check_blind_seam d391/check_blind_maps d391/check_vertex2 \
          d392/check_physical_disc d392/check_axion_two_ways d392/check_review_both_vertices \
          d392/check_phi_rule d392/check_blind_xmap d392/check_review_closure \
          d392/check_blind_theta d392/check_one_sided d392/check_blind_rwall \
-         d392/check_fact_check d392/check_map_rule
+         d392/check_fact_check d392/check_map_rule d392/review_check_map_rule
 do
   (cd "$(dirname "$s")" && python "$(basename "$s").py") > "$scratch/$(basename "$s").log"
   tail -1 "$scratch/$(basename "$s").log"
 done
 ~~~
 
-All fourteen returned status zero. This means their own assertions passed, including scripts preserving superseded hypotheses. The tests in the preceding section require none of this code. The following are the discriminating observations from these replays and the associated notes.
+All fifteen returned status zero. This means their own assertions passed, including scripts preserving superseded hypotheses. The tests in the preceding section require none of this code. The following are the discriminating observations from these replays and the associated notes.
 
 | Script suffix | Observation and disposition |
 |---|---|
@@ -95,8 +96,9 @@ All fourteen returned status zero. This means their own assertions passed, inclu
 | blind_rwall | Disc and flat circles account for $2\cot^2u$ of difference. The withdrawn fermionic part uses an unphysical polarisation and is excluded. |
 | fact_check | At $L=6,\alpha=3000$ its test gives $72.649861$ versus $72.643386$. Both integrals use $1/L$ as the lower limit. It tests a model graph with fixed angle and $f=0$, not the full local-coordinate contour or a joint limit. |
 | map_rule | The scalar response is affine through two insertions in the tested cases. The comoving prescription reduces the corner residual from $-0.0314$ through $-0.0096$ to $-0.0024$. Higher insertions and all joins are unproved. |
+| review_check_map_rule | An alternative smooth path gives $-4.004$ for a predicted $-4$. Direct auxiliary exchange gives $+16,-16$ and 0 for the mixed case. Both totals are $-3.48$. The potential-axion results test the redistribution, using a shared engine. |
 
-The earlier preregistered second-vertex prediction failed. It allowed for the loss of the pair term but held the dilaton fermionic response at $12\pi$ when it falls to $8\pi$. The shift of the other rows before that response is zero for the second vertex rather than the predicted $-4\pi$. This failure is distinct from the missing $+4\,du$ in BLIND-XMAP. Neither failure was repaired by choosing a constant from the desired total. The reruns are checks of published branch code and its limitations. They are not fourteen independent derivations.
+The earlier preregistered second-vertex prediction failed. It allowed for the loss of the pair term but held the dilaton fermionic response at $12\pi$ when it falls to $8\pi$. The subtotal of the other rows before that response is zero for the second vertex rather than the predicted $-4\pi$. This failure is distinct from the missing $+4\,du$ in BLIND-XMAP. Neither failure was repaired by choosing a constant from the desired total. The reruns are checks of published branch code and its limitations. They are not fifteen independent derivations.
 
 ## Remaining test
 
