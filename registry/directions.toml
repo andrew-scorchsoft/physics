@@ -6038,3 +6038,17 @@ searched = "1 January 2027. Active branches, annulus and collective coordinate s
 notes = "explorations/five-track-audit/g49-subleading/d411/README.md"
 outcome = "A single translation Ward identity and split physical gradients give a formal marked density on the translated orbit. The forced hard sphere acts once. Its exact part and the rigid equation-of-motion term change residual currents. A finite nonzero NSNS hole strip cancels under reversed transport. Both local ledgers give a₁ = 1/8 in the stated perturbative prescription. No general equality of frozen off-shell measures, vacuum calculation or D3 inference."
 verdict = "partial"
+
+[[direction]]
+id = "D419"
+title = "Does a finite-momentum physical reference fix the charge-one D3 half-order?"
+status = "active"
+question = "Which hard amplitude data can change the charge-one relative square-root term in the local four-photon interaction once the physical mixed reference is normalised?"
+why = "A physical matching test would distinguish a correction to the single D3 instanton from a change of its external source or subtraction."
+first = "Compare the nonsoft double open residue and complete forward Ward test with a physical threshold calculation in a common normalisation."
+kill = "A surviving independent physical subtraction or a cut correction invisible to the strict forward polynomial test defeats a determination by these inputs alone."
+from = ["R916"]
+spark = "D412 and D414 provide the curvature normalisation and a stress replacement. D416 shows why the ultraviolet completion matters even with that cut. D418 distinguishes forward Ward and source transport."
+closest = "D390 controls on main, D412, D413, D414, D416, D417, D418. Separate from the live cylinder and annulus problems."
+searched = "1 January 2027. Active branches, D3 mixed half-order and M5 stress residue searches. See the research note for the source audit."
+notes = "explorations/five-track-audit/g49-subleading/d419/README.md"
