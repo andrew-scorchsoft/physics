@@ -5771,7 +5771,7 @@ verdict = "partial"
 [[direction]]
 id = "D390"
 title = "Match the actual marked real-dilaton source and finish the physical fixed-charge axion Ward"
-status = "idea"
+status = "active"
 question = "Does the physical charge-one amputated real axion derivative current vanish beyond the calibrated charge and known external connection poles, and does the averaged real-dilaton double-minus-single mark equal y² F_yy after the same actual finite sewn subtraction?"
 why = "D389 supplies an exact nonzero-mode nonlinear scalar potential/source representation, pure connected real-dilaton normalisation, a conditional averaged defect reduction and the precise central free-PCO/hard radius gluing problem. A matched physical identity would decide D379's proposed harmonic theorem, not just another compact finite piece."
 first = "Start with D389 RR-DUALIZATION, RR-LSZ, AXION-POLES, DILATON and GLUING. Derive actual exceptional/retained source current and cut-relative transport at generic fixed second momentum; compare genuine marked six-BCC disk SFT chain (central three-seam free PCO plus all vertical faces, offshell primary scale and exceptional projectors) with product shifted ghost relative fibre. Calculate absolute matched R_d and C_d deficits, averaging chiral orders. Recheck full marked tails, relative determinant/measure and fixed-Einstein physical metric wave, never strip canceled finite quotients. A fresh independent derivation and hostile audit must precede any physical claim."

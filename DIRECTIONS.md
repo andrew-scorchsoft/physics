@@ -335,7 +335,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D388 · Compute the physical ordered opposite-scalar mixed W² disk contact](#d388) | Done | Do two on-shell opposite-chiral soft axiodilatons on a disk with two mixed NS BCC ground states give exactly the constant-background mark at the W² enhanced grade after all RR potential, PCO, vertical and open/closed exceptional contacts? |
 | Not yet | [D389 · Complete one common-ray finite mixed two-wave source and its background Hessian](#d389) | Done | Does the physical opposite-chiral mixed two-soft W² disk, after the full retained, massive, closed and exceptional subtraction in one common finite ray prescription, equal the constant fixed-Einstein-scale background Hessian? |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
-| Not yet | [D390 · Match the actual marked real-dilaton source and finish the physical fixed-charge axion Ward](#d390) | Idea | Does the physical charge-one amputated real axion derivative current vanish beyond the calibrated charge and known external connection poles, and does the averaged real-dilaton double-minus-single mark equal y² F_yy after the same actual finite sewn subtraction? |
+| Not yet | [D390 · Match the actual marked real-dilaton source and finish the physical fixed-charge axion Ward](#d390) | Active | Does the physical charge-one amputated real axion derivative current vanish beyond the calibrated charge and known external connection poles, and does the averaged real-dilaton double-minus-single mark equal y² F_yy after the same actual finite sewn subtraction? |
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
 | Not yet | [D42 · Bound the scalar force and inverse gauge coupling](#d42) | Done | Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas? |
@@ -5142,7 +5142,7 @@ Can repeated changes of direction improve the polynomial lower scale in R123, ev
 <a id="d390"></a>
 ### D390 · Match the actual marked real-dilaton source and finish the physical fixed-charge axion Ward
 
-**Not scored yet · Idea**
+**Not scored yet · Active**
 
 Does the physical charge-one amputated real axion derivative current vanish beyond the calibrated charge and known external connection poles, and does the averaged real-dilaton double-minus-single mark equal y² F_yy after the same actual finite sewn subtraction?
 
