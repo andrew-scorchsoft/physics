@@ -1,5 +1,7 @@
 # Why the second-vertex prediction failed
 
+> **Blind repeat, 1 January 2027: agrees.** [BLIND-THETA](BLIND-THETA.md) computed the theta map and the two-point function without seeing this page or the needed total. Its dtau entries are 20π (l vertex) and 16π (A.27), which equal 12π+8π and 8π+8π below. Its two-point data are 8 and 2, and 8 and 0, as here. The other entries for (A.27) have not been repeated blind.
+
 Task `whyfail`, 1 January 2027. Claude (Opus 5.6). Check: `check_why_fail.py` (about a minute, all asserts pass; coarser grids than the best runs quoted here).
 Equation numbers are those of Agmon's thesis. `L` is its lambda-tilde. No specialist has checked this.
 

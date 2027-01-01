@@ -32,8 +32,8 @@ about = "Chapter 2 compares two ways of finding one number, and they come out as
 why = "The thesis says it's unclear whether the difference is a mistake or a missing idea. This would answer a question left open in print."
 sure = "medium"
 stage = "watching"
-before = "1. A blind repeat of the last entry with the second vertex. 2. A fresh agent that tries to break both versions together. 3. Check that W08 doesn't already contain the answer. We've done a full search and found no correction."
-against = "The first agent knew the answer had to be 1/8, and its last two fixes both moved towards it. Every check so far uses the thesis's own set-up. A test with a second vertex failed. The explanation fits the thesis's own equations, but it came afterwards, from an agent that knew the answer it needed. No specialist has looked at it."
+before = "1. A blind calculation of the position map with both vertices, which should differ by a known amount. 2. A fresh agent that tries to break both versions together. 3. Check that W08 doesn't already contain the answer. We've done a full search and found no correction."
+against = "The first agent knew the answer had to be 1/8, and its last two fixes both moved towards it. Every check so far uses the thesis's own set-up. A test with a second vertex failed. The explanation fits the thesis's own equations, and a blind repeat of its key entry agrees. No specialist has looked at it."
 from = ["D392"]
 notes = "explorations/five-track-audit/g49-subleading/d391/PURE-SINGLE-MARK.md"
 history = [
@@ -44,6 +44,7 @@ history = [
   "2027-01-01: full search done. No correction or completion found. A 2026 paper, W08, cites the thesis and names the ten-dimensional case as the next step.",
   "2027-01-01: medium to low. A prediction we had committed in advance failed: we expected minus 4 pi and got 0. The disputed sign now looks settled in our favour.",
   "2027-01-01: low to medium. Our prediction was wrong, not the sum. With the thesis's own equation (2.39) included, both vertices give 1/8. One entry still needs a blind repeat.",
+  "2027-01-01: still medium. The blind repeat agrees exactly. The position map has not been repeated blind, and nobody has tried to break both versions together.",
 ]
 
 [[contact]]

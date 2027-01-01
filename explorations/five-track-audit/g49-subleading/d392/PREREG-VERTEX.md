@@ -24,4 +24,4 @@ An agent that was not given the number found **0**, not −4π, in [VERTEX-2](..
 
 [WHY-FAIL](WHY-FAIL.md) finds that the prediction was wrong and the two vertices agree: **both give a₁ = 1/8**. The sum S is not physical alone. A separate term, equation (2.39) of the thesis, adds 1/128 with the first vertex and nothing with the second, so the sums needed are 15π and 16π. The second comes to 0 + 8π + 8π = 16π.
 
-**The test still counts as failed.** The list of terms it tested changes with the vertex, so it was a badly chosen test. The explanation came afterwards, and the agent knew the last entry, 8π, was the value needed. A blind repeat of that entry is the check that matters now.
+**The test still counts as failed.** The list of terms it tested changes with the vertex, so it was a badly chosen test. The explanation came afterwards, and the agent knew the last entry, 8π, was the value needed. [BLIND-THETA](BLIND-THETA.md) has since repeated that entry blind and agrees. The remaining entries have not been repeated blind.
