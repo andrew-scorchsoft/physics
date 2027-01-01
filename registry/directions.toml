@@ -5963,13 +5963,16 @@ verdict = "partial"
 [[direction]]
 id = "D402"
 title = "Mixed stretched-string transport under a cyclic auxiliary shift"
-status = "active"
+status = "done"
 question = "Do the actual mixed disk and annulus contacts in the same cyclic picture section carry the isolated D(-1) auxiliary shift through to the D3 light density and flux-dependent rows?"
 why = "This directly tests a remaining physical assumption in the SWY charge-one half-order cancellation, and distinguishes a section artefact from a genuine physical defect."
 first = "Derive the mixed w/chi and five-leg Yukawa contact plus the flux-marked mixed tadpole independently; keep retained poles and compensating maps together."
 kill = "A surviving regulator-independent mixed term or a failed common section identity rules out the proposed transfer; a formal field redefinition alone is not a physical calculation."
-from = ["R1267", "R1272"]
+from = ["R1264", "R1265", "R1273"]
 spark = "Follow-up to D401 and D390 unequal-weight cyclic calculation."
 closest = "D390 BI-LAMBDA, XI-WALL, UNEQUAL-WEIGHTS (live branch 8428b747); D396–D401 physical mixed controls."
 searched = "1 January 2027: remote claim and related mixed stretched-string cyclic auxiliary transport scan."
 notes = "explorations/five-track-audit/g49-subleading/d402/README.md"
+
+outcome = "Actual mixed leading quartic cyclic deformation cancels against its separate retained auxiliary exchange after ordinary sewing; finite-flux mixed auxiliary tadpole has a compensating collision wall and two split light residues. Actual five-leg local Yukawa collar and finite-ratio nested overlaps match lower correlators. The displaced cubic fixes a chart-dependent slope, not the full joined h²R mass contact. Exact auxiliary transport and conditional geometric response tests identify omitted-source artefacts. The full mixed physical source and half-order remain open."
+verdict = "partial"

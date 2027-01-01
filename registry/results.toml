@@ -10826,3 +10826,57 @@ checked = "again"
 claim = "Actual finite-tension two-open/one-closed disk and abelian four-open disk have nonzero common massive resonance poles. Their tree production integral is nonintegrable at the pole; inclusive narrow-resonance unitarity ties the area to the elastic residue, not additive stable-pole and decay probabilities. A matched higher moment requires charged pole motion, residue and continuum."
 why = "Primary exact form factors and physical graviton polarisation, pole residue algebra and narrow-width moment identity."
 weak = "No mapping of an individual auxiliary torus saddle to a resonance, no physical charged width/pole motion or short-cycle layer evaluation."
+
+[[result]]
+id = "R1274"
+exploration = "explorations/five-track-audit/g49-subleading/d402/QUARTIC.md"
+status = "conditional"
+checked = "again"
+claim = "For the specified mixed zero-displacement disk, changing the legal cyclic neutral cubic shifts the mixed χ²wbarw contact by +a hR/4 after ordinary sewn transport; the algebraic retained ξ¹ exchange shifts it by −a hR/4."
+why = "Explicit independent mixed and pure cubic Wick contractions, exact vertical primitive and SWY plumbing, numerical finite-stub integrals and peer checks."
+weak = "An oriented local deformation with the opposite seam fixed, not an absolute baseline mass recomputation or a full mixed quantum section."
+
+[[result]]
+id = "R1275"
+exploration = "explorations/five-track-audit/g49-subleading/d402/FLUX-TADPOLE.md"
+status = "conditional"
+checked = "again"
+claim = "For the specified flat uniform mixed one-auxiliary annulus the finite-angle spin-resolved collision wall equals the compensating tadpole shift even in asymmetric sections; complete light residue is −[exp(−T(h+J))+exp(−T(h−J))]/4."
+why = "Exact elliptic/free-field ghost and wall identities, independent physical character and light cubic calibration, two matched finite integrals, and independent review."
+weak = "No complete physical flux-marked BV chain or nonuniform BCC/closed endpoint in arbitrary separated sections."
+
+[[result]]
+id = "R1276"
+exploration = "explorations/five-track-audit/g49-subleading/d402/YUKAWA.md"
+status = "conditional"
+checked = "again"
+claim = "For the stated mixed five-leg χχ collar the first cyclic change factors onto the actual ξ¹ companion disk including its scale term; finite-cut even quadratic terms match all three nested logarithmic lower correlators."
+why = "Exact Wick/ghost rational forms and independently derived lower NS and R-dual overlaps; numerical matched small cut and peer checks."
+weak = "The full five-point global cell, general moving-cut transport beyond the compact charts, absolute amplitude normalisation and all actual Ramond propagator data remain unestablished."
+
+[[result]]
+id = "R1277"
+exploration = "explorations/five-track-audit/g49-subleading/d402/AUX-SLOPE.md"
+status = "conditional"
+checked = "again"
+claim = "In the specified displaced BCFT chart the cubic ξ¹wbarw coupling is (1−2p)α^(−2h)/4; the attached-radius contribution is an exact face derivative and cancels on paired cuts. A joined h²R mass term depends on m₂+JB+AJ₁+A²v."
+why = "Actual ghost coefficient and independent DD current integral, exact Möbius face test and affine auxiliary jet algebra, independently reviewed."
+weak = "This is not the full retained χχ five-point contact; triple ξχχ face, pure map, flux and quantum companions remain unsupplied."
+
+[[result]]
+id = "R1278"
+exploration = "explorations/five-track-audit/g49-subleading/d402/TRANSPORT.md"
+status = "proved"
+checked = "again"
+claim = "For the specified regular affine auxiliary Gaussian with common contour and source maps, exact direct and exchanged contacts preserve the integrated density; a ξ-dependent w map requires its conditional-mean derivative rather than naive saddle replacement."
+why = "Exact action, density and source Hessian algebra, independent contour and gamma-moment quadrature, formal omitted-contact and covariance controls."
+weak = "A finite-dimensional conditional transport identity does not construct the physical quantum SFT homotopy or compute its absolute finite coefficients."
+
+[[result]]
+id = "R1279"
+exploration = "explorations/five-track-audit/g49-subleading/d402/GROUND-RESPONSE.md"
+status = "conditional"
+checked = "again"
+claim = "For the separated geometric eight-odd Gaussian response, independent NS, R, source and vacuum slopes yield the diagnostic 4B−2D−2P_F−η; discarding the flux split in the light subtraction creates −z²/[2h(1−z²)] at J=zh."
+why = "Exact radial Laplacian/eigenfactor calculation and split-residue integral, independently extended and verified."
+weak = "Not the actual tagged source invariant or physical half-order; common source, measure, odd maps and physical matching remain essential."

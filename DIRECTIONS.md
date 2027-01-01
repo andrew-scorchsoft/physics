@@ -348,6 +348,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D40 · Is the typical exponential rate positive for signed count weights?](#d40) | Done | Under Theorem 10 of G13, is there a constant c > 0 such that the point response exceeds exp(cT) in magnitude with probability tending to one? |
 | Not yet | [D400 · Physical wrapped-M5 shape and symmetry transport of the isolated instanton measure](#d400) | Done | Can the actual matched p8 M5 graph and its UV boundary, or independent physical translation and Goldstino Ward transport, decide the D3 charge-one half-order? |
 | Not yet | [D401 · Physical closed dilatino pole assignment and residual M5 short-cycle matching](#d401) | Done | Does the disputed Agmon thesis spinor term belong to the true collective-coordinate map or external closed propagation, and can actual string-state factorisation constrain the residual M5 p8 layer? |
+| Not yet | [D402 · Mixed stretched-string transport under a cyclic auxiliary shift](#d402) | Done | Do the actual mixed disk and annulus contacts in the same cyclic picture section carry the isolated D(-1) auxiliary shift through to the D3 light density and flux-dependent rows? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
 | Not yet | [D42 · Bound the scalar force and inverse gauge coupling](#d42) | Done | Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas? |
 | Not yet | [D43 · Can a finite detector average away the growth of a causal-set wave?](#d43) | Done | At fixed density, what happens to a signed sum over a sampled source and receiver as the receiver moves out along the light cone at fixed delay? |
@@ -5352,6 +5353,22 @@ Does the disputed Agmon thesis spinor term belong to the true collective-coordin
 - **What we saw:** Andrew requested focused parallel Dot research after the D400 and Claude D392 advances, with attention to actual physical gaps rather than further supportive checks.
 - **Closest published work:** D392 BLIND-RWALL and WHY-FAIL, D390, D400 MEASURE-WARD and UV-MATCH. Searched: 1 January 2027: related dilatino pole Agmon and external wavefunction Ramond, active scan and remote branch claim check.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d401/README.md](explorations/five-track-audit/g49-subleading/d401/README.md)
+
+<a id="d402"></a>
+### D402 · Mixed stretched-string transport under a cyclic auxiliary shift
+
+**Not scored yet · Done**
+
+Do the actual mixed disk and annulus contacts in the same cyclic picture section carry the isolated D(-1) auxiliary shift through to the D3 light density and flux-dependent rows?
+
+- **Why it matters:** This directly tests a remaining physical assumption in the SWY charge-one half-order cancellation, and distinguishes a section artefact from a genuine physical defect.
+- **First step:** Derive the mixed w/chi and five-leg Yukawa contact plus the flux-marked mixed tadpole independently; keep retained poles and compensating maps together.
+- **What would kill it:** A surviving regulator-independent mixed term or a failed common section identity rules out the proposed transfer; a formal field redefinition alone is not a physical calculation.
+- **How it ended:** Actual mixed leading quartic cyclic deformation cancels against its separate retained auxiliary exchange after ordinary sewing; finite-flux mixed auxiliary tadpole has a compensating collision wall and two split light residues. Actual five-leg local Yukawa collar and finite-ratio nested overlaps match lower correlators. The displaced cubic fixes a chart-dependent slope, not the full joined h²R mass contact. Exact auxiliary transport and conditional geometric response tests identify omitted-source artefacts. The full mixed physical source and half-order remain open.
+- **Grows from:** [R1264](RESULTS.md#r1264), [R1265](RESULTS.md#r1265), [R1273](RESULTS.md#r1273)
+- **What we saw:** Follow-up to D401 and D390 unequal-weight cyclic calculation.
+- **Closest published work:** D390 BI-LAMBDA, XI-WALL, UNEQUAL-WEIGHTS (live branch 8428b747); D396–D401 physical mixed controls. Searched: 1 January 2027: remote claim and related mixed stretched-string cyclic auxiliary transport scan.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d402/README.md](explorations/five-track-audit/g49-subleading/d402/README.md)
 
 <a id="d41"></a>
 ### D41 · Does the signed point response have a deterministic limiting log rate?
