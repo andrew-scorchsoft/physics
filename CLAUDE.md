@@ -91,7 +91,7 @@ You can work out the layout from `README.md`. This file only holds what you can'
 - If our work might matter to a paper's authors, log the paper in `registry/contacts.toml` as soon as you spot it, even if we're unsure. Say how sure we are and what has to happen before Andrew writes. When the work moves, update the entry and add a line to its `history`.
 - That page is public, so log the work, not the person. Credit authors by surname as printed, link to the work, and write `about` as a question. Never add contact details, jobs, other personal details or guesses about anyone, even if they're easy to find online. Look up an address only when drafting, and never save it here.
 - If Andrew asks whether there's anyone to contact, run `python tools/contacts.py`. Take the entries closest to ready, do what their `before` line asks, then update them and say which are worth a message now, if any.
-- Read `OUTBOX.md` first. It says who we've written to, what we said and what to do next. Add new messages there, but never email addresses or the text of replies.
+- Read `OUTBOX.md` first. It says who we've written to, what we said and what to do next. Add new messages there as a short, neutral summary of where things are, never email addresses or the text of any email. If the person might mind reading it, leave it out.
 - To draft one, use the `draft-email` skill in `.claude/skills/draft-email`. It has Andrew's style, the checks, and how to save it in their Gmail with the paper attached. Never send it: Andrew does that.
 
 **Zenodo**

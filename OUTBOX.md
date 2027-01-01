@@ -9,7 +9,7 @@ Andrew has emailed these people about things we found. If a reply comes in, star
 | [M03](#m03) | 27 Dec 2026 | Joe Davighi, Ben Gripaios and Nakarin Lohitsiri | A symmetry said to be free of anomalies that may have one | Sent |
 | [M04](#m04) | 27 Dec 2026 | Shigeo Kaneko | Why waves grow on a random spacetime, a question from their paper | Sent |
 
-**This page is public.** Don't put email addresses or the text of anyone's reply here. Say in our own words what we learned. Ask Andrew before naming someone as agreeing or disagreeing with us.
+**This page is public.** Only keep a short, neutral summary of where things are. Don't put email addresses or the text of any email here, ours or theirs, and don't describe someone's tone, opinions or how long they've taken to reply. If they might mind reading it, leave it out. Say in our own words what we learned about the physics. Ask Andrew before naming someone as agreeing or disagreeing with us.
 
 ## M01
 
