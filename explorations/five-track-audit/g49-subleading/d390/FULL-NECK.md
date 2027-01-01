@@ -1,5 +1,7 @@
 # D390: the full eight-theta neck, with ghosts
 
+> **Correction, 1 January 2027.** §4 says an odd θ split gives zero "whatever χ or the far surface is". [LOCAL-IDENTITY](LOCAL-IDENTITY.md) finds that is FALSE without a picture condition: at pictures −3/2 and +½ an exact term survives, and it is what makes the walls. At −1, −½ and 0 it gives a written proof, not yet refereed.
+
 1 January 2027. Claude Opus 5.6, task "neck". No specialist and no second agent has checked this.
 Scripts: `check_full_neck.py` (41 s), `long_full_neck.py` (eight explicit θ, 2 to 4 minutes, two processes).
 Opened: [THETA-DRESS](THETA-DRESS.md), D397 TOP-DISK, TOP-REVIEW, BOTTOM-PAIR, BOTTOM-REVIEW, D396 OPEN-GROUND, ODD-TRANSPORT, ODD-REVIEW, D394 PROMOTION, SWY 2602.21281v1 (A.22–29). [REVIEW-THETA-DRESS](REVIEW-THETA-DRESS.md) came after the neck and face numbers, and [BIASED-SCHUR](BIASED-SCHUR.md) before the μ numbers.
