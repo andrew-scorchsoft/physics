@@ -5,9 +5,9 @@ Andrew has emailed these people about things we found. If a reply comes in, star
 | ID | Sent | To | About | Status |
 | --- | --- | --- | --- | --- |
 | [M01](#m01) | 26 Dec 2026 | Particle Data Group | A factor-of-100 data error | Confirmed (30 Dec); database correction reported |
-| [M02](#m02) | 26 Dec 2026 | Cullan Howlett | Galaxy distances that look reversed | Waiting |
-| [M03](#m03) | 27 Dec 2026 | Joe Davighi, Ben Gripaios and Nakarin Lohitsiri | A symmetry said to be free of anomalies that may have one | Waiting |
-| [M04](#m04) | 27 Dec 2026 | Shigeo Kaneko | Why waves grow on a random spacetime, a question from their paper | Waiting |
+| [M02](#m02) | 26 Dec 2026 | Cullan Howlett | Galaxy distances that look reversed | Sent |
+| [M03](#m03) | 27 Dec 2026 | Joe Davighi, Ben Gripaios and Nakarin Lohitsiri | A symmetry said to be free of anomalies that may have one | Sent |
+| [M04](#m04) | 27 Dec 2026 | Shigeo Kaneko | Why waves grow on a random spacetime, a question from their paper | Sent |
 
 **This page is public.** Don't put email addresses or the text of anyone's reply here. Say in our own words what we learned. Ask Andrew before naming someone as agreeing or disagreeing with us.
 
