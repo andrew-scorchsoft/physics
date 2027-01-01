@@ -2,6 +2,13 @@
 
 1 January 2027. Claude Opus 5.6, task "cyl". No specialist has checked this. Scripts: `check_cylinder.py` (30 s), `long_cylinder.py` (longer integrals), engine `cyl_engine.py`.
 
+> **Updated by [CYLINDER-EIGHT](CYLINDER-EIGHT.md), 1 January 2027.** The eight-λ row has now been integrated, but the numbers are too noisy to decide it. An argument there gives ΔS₁=0 under conditions, and no fresh agent has checked it.
+> - **"|ΔS₁|<1e-4|S₁|" below is FALSE as a bound.** S₁ is a slope in h, and it is zero for bottom photons, so the bound has no meaning. The same goes for "|I|<4e-4|S₁|".
+> - The swap wall in item 1 is right for that chain, but it isn't a property of the amplitude.
+> - Item 6 blames a coarse grid. The real cause is that the order of the λ lines wasn't fixed.
+>
+> **The long four-θ run (item 4) was finished separately for the first placement only.** Carried to X=15.65 it gives −3.1e-5 at h=1 and −1.1e-5 at h=2. The second placement ran out of time at X=12.65, where it stood at −1.5e-3 at h=1 and was still falling. So its h=1 value still rests on the extrapolated tail.
+
 ## Verdict
 
 **No difference between top and bottom photons was found in any cylinder I could integrate to the saved accuracy. The eight-λ row that defines ΔS₁ was not integrated.**
