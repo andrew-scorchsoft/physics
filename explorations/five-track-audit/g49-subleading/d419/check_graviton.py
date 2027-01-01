@@ -73,3 +73,15 @@ total=sp.cancel(sum(beta_pair(i,j) for i,j in combinations((s,t,-s-t),2)))
 assert sp.expand(total+sp.pi**2*z**2/2+sp.pi**4*z**4*(s*s+t*t+(s+t)**2)/48)==0
 assert sp.cancel((2*sp.pi**5/3)*(6/sp.pi))==4*sp.pi**4
 print("Soft, tilt, disk ratios and absolute coefficient passed.")
+# Independent double-divisor coefficient test and D390 row normalisations.
+x,y,c=sp.symbols("x y c")
+monomials=[x*x,x*y,y*y,x*c,y*c,c*c]
+def six_rows(P):
+    diag=P.subs(y,x).expand()
+    jet=P.diff(y).subs(y,x).expand()
+    return [diag.coeff(x,2),diag.coeff(x,1).coeff(c),diag.coeff(c,2),
+            jet.coeff(x),jet.coeff(c),P.subs({x:1,y:0,c:1})]
+assert sp.Matrix([six_rows(P) for P in monomials]).det()==1
+m=[sp.gamma(n+2)/sp.gamma(n+sp.Rational(3,2)) for n in range(3)]
+assert sp.simplify(3*(1/m[2]-2/m[1]+1/m[0]))==3*sp.sqrt(sp.pi)/16
+print("Independent determinant and common half-order conversion passed.")
