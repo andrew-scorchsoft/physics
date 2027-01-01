@@ -49,7 +49,9 @@ It would be refuted by a reason why the Ramond strip carries no changer of its o
 - **Not agreed blind: the sign.** Its locked answer was −8J, against +J for the auxiliary field. It had noticed that the thesis's printed scale gives the plus sign, and preferred the minus.
 - After seeing ours it found that it had mixed two sign conventions. In either one alone the wall and the auxiliary field have the same sign, so the ratio is +8. Two tests that don't use 1/8 back this. They came after the comparison, so they aren't blind.
 
-So the wall and its size rest on two families of AI. **The sign rests on ours, plus a correction made afterwards.** With the other sign, 1/8 is lost.
+**A second blind check, of the sign only ([BLIND-WALL-SIGN](BLIND-WALL-SIGN.md)).** A fresh Claude agent was told that the sign was disputed, but not who got what. It found +8 by two routes, and locked that before comparing. It also found the same trap without being told: reading the wall from the printed factors, and then setting it beside the printed auxiliary term, gives −8.
+
+So the wall and its size rest on two families of AI. The sign rests on blind work by ours, and on OpenAI's own correction. With the other sign, 1/8 is lost. The sign of the pair against the disc terms was checked in D404, but not blind.
 
 ## How hard we have pushed on it
 
@@ -68,7 +70,9 @@ So the wall and its size rest on two families of AI. **The sign rests on ours, p
 
 - The list of diagrams is the thesis's own, plus the wall. Only its pieces have been checked, not one global chain joining all of them.
 - Corner terms, where two joins meet, are shown to vanish on some discs and argued on the annulus.
-- Large λ̃ and α, **with α taken large first**. If λ = α instead, the wall alone moves by 272/3 (D404). [D405](../d405/README.md) finds that the neighbouring pieces cancel this in the regular part, for every shape it tried.
+- Large λ̃ and α, **with α taken large first**. If λ = α instead, the wall alone moves by 272/3 (D404). [D405](../d405/README.md) finds that the neighbouring pieces cancel this in the regular part, for every shape it tried. [D406](../d406/README.md) finds the same for the second vertex.
+- **No extra constant from the measure.** D406 tried to close this and couldn't. A constant shared by both vertices would pass every check here.
+- The pair term with **both** dilatons in the second vertex. It was worked out by algebra only. D406 tried our numerical code on it and got nonsense. Being looked at.
 - The massless Ramond ghost modes are argued to pair off, not proved to ([REVIEW-CLOSURE](REVIEW-CLOSURE.md)).
 - The first agent knew the answer had to be 1/8. Several later checks knew their targets too, and share code.
 - All the agents that did the full entries are the same family of AI model, so a shared blind spot is possible.
