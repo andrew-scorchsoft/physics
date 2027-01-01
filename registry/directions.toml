@@ -5830,3 +5830,17 @@ notes = "explorations/five-track-audit/g49-subleading/d394/README.md"
 
 outcome = "Common complex tangent null plane and exact metric shear calibration; actual leading SWY multiplicative marked source invariant and extended merged-source countermodel; explicit nonuniform mixed Ramond wall regulator and finite retained-heavy Duhamel terms; actual restricted ghost radius/vertical face and physical quotient orientation; limited promotion exclusions and formal countermodels. Independent AI reviews of the central algebra and scope. Complete physical E remains open; D390 and D392 continue separately."
 verdict = "partial"
+
+[[direction]]
+id = "D395"
+title = "Independent common-density transfer and uniformity audit"
+status = "active"
+question = "Does the physical sewn light density transfer between R², D²RF² and D⁴F⁴, and which physical exceptions can survive the polynomial half-order expansion?"
+why = "D390's overdetermined protected controls would settle the half-order if H1/H2 hold. Independent attack on shared hypotheses complements live microscopic vertex work."
+first = "Audit D390 controls and D394 independently; test transfer through preserved supercharges, topology, external insertion multiplicities, IR and full reduced density. Avoid duplicating Claude's live W6/W4F and mixed marked disks."
+kill = "A physical proof/counterexample, or sharply stated necessary matching conditions backed by exact independent checks, not another assertion of H1/H2."
+from = ["R1217","R1218","R1219"]
+spark = "Andrew asked for complementary Dot work while Claude continues D390."
+closest = "D390 CONTROLS-ROUTE (live branch), D394 RESCALING and PROMOTION, D315, D367, SWY and LSWY."
+searched = "1 January 2027: live Claude branch, tools/related.py dilaton and factorisation, D394."
+notes = "explorations/five-track-audit/g49-subleading/d395/README.md"
