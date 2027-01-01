@@ -1,0 +1,32 @@
+# D408 — independent regular spectral and alternative-formulation checks
+
+1 January 2027. OpenAI Dot. These are scoped benchmarks, not the thesis's complete source measure.
+
+## Refined annulus / heat-kernel benchmark
+
+Primary sources: [Sen 2104.11109v3](https://arxiv.org/pdf/2104.11109v3) (4.3); [Gregori et al. hep-th/9708062](https://arxiv.org/abs/hep-th/9708062) B.7, B.13, B.15; [Green–Gutperle hep-th/9612127](https://arxiv.org/pdf/hep-th/9612127v1) p.10. In one oriented light-cone GSO open trace, a transverse rotation z=2πv gives, by Jacobi/Riemann identities,
+
+Z(v|τ)=ξ(v) θ1(v/2|τ)^4/η(τ)^12,
+ξ(v)=sin(πv) θ1'(0|τ)/(π θ1(v|τ)).
+
+Equivalently Q=exp(2πiτ),
+Z=16 sin⁴(z/4) ∏_(n≥1)(1−2Q^n cos(z/2)+Q^(2n))⁴/[(1−2Q^n cos z+Q^(2n))(1−Q^n)^6].
+Its small-z expansion is z⁴/16 [1−z²/24+(E4(τ)+2)z⁴/3840+…]. Hence signed B4=3/2, B6=15/8, B8=21(E4+2)/32. First two are independent of massive levels; the ground character 6+2cos z−8cos(z/2) gives those values directly. The agent tested Q=0,.01,.1,.3,.5 and several angles. Jacobi S transforms the refined function as Z(v|τ)=τ³ sin(πv)/sin(πv/τ) Z(v/τ|−1/τ); the leading multiplier τ⁴ cancels the v⁴ scaling, providing the equivalent nondegenerate closed-channel check.
+
+Let s(j) scale NS and r(j) replace the Ramond ghost half; ground character s(6+2cos z)−16r cos(z/2). B0=8s−16r, B2=2s−4r, B4=2s−r, B6=2s−r/4. Unrefined cancellations enforce only r=s/2; they leave the common scale. Independently normalized B4=3/2 fixes s=1 and r=1/2. A physical source-marked B4 would detect a common derivative s'=d as 3d/2. At fixed string-frame separation the canonical physical background spectral derivative is zero; one still needs the map from the actual vertex to this trace.
+
+For positive separation, μ=r_s²/(2πα′)=exp(Φ/2)r_E²/(2πα′), B4(t)=3/2 exp(−μt). At fixed Einstein-frame distance, and with a source-independent UV subtraction, the finite-cutoff derivative of ∫₀^T dt B4/(2t) is −3/8(1−exp(−μT)). Coincidence first gives zero; cutoff removal first gives −3/8; joint μT finite gives the entire interpolation. Relative subtraction with a reference distance transported in the same frame cancels the full derivative. This is an exact equivariant trace, not the actual marked self-brane BV measure.
+
+The physical two-D-instanton eight-relative-fermion cylinder in Green–Gutperle p.10 is massless/ground-state-saturated and proportional to four derivatives of r^(-8), hence r^(-12) away from coincidence. Yet Gε(r)=∫_ε^∞ du (4πu)^(-5)exp(−r²/(4u)); −ΔGε=Kε. The trace of its fourth derivative is −∂k∂lKε, which tends to a derivative-of-delta contact and is zero away from coincidence. Its finite moment ∫r1²(−∂1²Kε)d¹⁰r=−2 follows by integration by parts. The physical spin tensor may annihilate this component. This is a diagnostic of possible contact sensitivity, NOT a computed Agmon term.
+
+## PCO-free alternative and its limits
+
+[Green–Gutperle hep-th/9604091](https://arxiv.org/abs/hep-th/9604091) (60),(71–74) uses D(-1) light-cone boundary states, with NS/RR overlap 8−8=0. [Gutperle hep-th/9611135](https://arxiv.org/abs/hep-th/9611135) (13–18),(24) uses a closed bosonic product vertex with at most four fermion operators. The regular identical-boundary one-mark zero-mode overlap consequently vanishes by eight-mode saturation; singular interaction and contact terms are not included. Section 5 (24–29) explicitly retains contact terms induced by total derivatives under supersymmetry even without RNS PCOs. Therefore the regular local zero is no proof of the coincident retained measure.
+
+A more specific limitation: [Mukhopadhyay hep-th/0512161](https://arxiv.org/abs/hep-th/0512161) §4–5 uses fixed nonzero q⁺ for DDF states; its (5.4) sets τ=X⁺/(2πq⁺). Coincident boundaries at fixed nonzero modulus force q⁺→0 outside that construction. The paper leaves covariant cylinder gauge propagation unresolved. [Schiappa–Wyllard hep-th/0503123](https://arxiv.org/abs/hep-th/0503123) (2.33),(2.38),(2.40) provides pure-spinor disk dilaton and RR potential; footnote 6 excludes zero-momentum subtleties, and §5 leaves covariant cylinder propagation unresolved. [Stieberger 2105.06888](https://arxiv.org/abs/2105.06888) §2.2.4 imposes Σq⊥=0 for D(-1) annulus reduction, unlike the finite-momentum mark of a hard instanton product.
+
+[Bischof–Haack 2011.10392](https://arxiv.org/abs/2011.10392) (3.8–13) supplies pure-spinor two-closed disk. At D=−I, with trace transverse dilatons ε_i=(I−p_iℓ_i−ℓ_i p_i)/√8, kinematic z=p·k and s=p·D·p, the agent finds a1=2z(ℓ1·k+ℓ2·p), a2=−8z. The Beta factor has an 8z/s open pole; at fixed numerator its finite part is a1/z−8z(γ+ψ(1+z)), but variation of the numerator along the regulator changes the constant. Physical D(−1) kinematics are exceptional (s=0 exactly), varying the rank of D's positive eigenspace cannot provide a smooth orthogonal-involution continuation, and the paper uses a separate disk-one-point zero-mode prescription and undetermined overall normalisation. Hence the generic formula is a residue and transverse-pair control, not a resolution of the both-A.27 projected finite fixture. The endpoint requires a separately justified physical subtraction.
+
+### A local exact two-mark Green–Schwarz algebra control (not absolute amplitude)
+
+In the product-form light-cone vertex, choose D(-1) M=I and θ=S−iṠ. On the glued ground state the top creation pieces are S→θ/2 and Ṡ→iθ/2. For trace polarisation δIJ/√8 the quartic term is D4(k)=−Q(k)/(64√8), Q(k)=Σ_I(θγ^(IJ)θ k_J)². An explicit real octonionic SO(8) Clifford representation with fixed Grassmann orientation gives [Q(k)Q(p)]_8=1152 k²p²−9216(k·p)²; see check_gs.py. The two cases e8,e8 and e8,e1 give −8064,1152; a general integer pair gives 1643904. SO(8)-covariant bidegree (2,2) and Grassmann orientation fix the two scalar invariants. Thus [D4(k)D4(p)]_8=9 k²p²/256−9(k·p)²/32 for this product piece. A cubic boundary Ward polynomial C_(dot a)=Σ_I(γ^I_(a dot a) θ_a)(θγ^(IJ)θ k_J) is not Fierz-zero: for dot a=0 and k=e8 the squared coefficient norm is 252; for e1 the nonzero supports are disjoint. Hence complex-null continuation e8+i e1 does not remove that polynomial. Both are algebraic local controls; longitudinal completion, normalization, actual zero-mode saturation and contact terms remain unevaluated. In particular this two-mark polynomial is not the integrated two-A.27 disk. No specialist review or independent physical normalization.
