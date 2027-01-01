@@ -265,6 +265,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D387 · Does the physical eight-trace Ward test have exactly the separated scalar-pole flux?](DIRECTIONS.md#d387) 🌱 Ours | Not linked to one yet |
 | [D390 · Match the actual marked real-dilaton source and finish the physical fixed-charge axion Ward](DIRECTIONS.md#d390) 🌱 Ours | Not linked to one yet |
 | [D392 · Independent hostile audit of the D389 source algebra, and a reverse attack on the two real marks](DIRECTIONS.md#d392) 🌱 Ours | Not linked to one yet |
+| [D398 · Can inertia, gravity and a universal speed limit arise from the same microscopic rule?](DIRECTIONS.md#d398) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

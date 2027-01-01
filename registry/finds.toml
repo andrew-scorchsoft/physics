@@ -6780,3 +6780,35 @@ why = "Scope-limited matching diagnostics or conditional physical tests, credite
 [[skip]]
 result = "R1239"
 why = "Scope-limited matching diagnostics or conditional physical tests, credited primary sources, no priority claim or complete physical half-order decision."
+
+[[skip]]
+result = "R1240"
+why = "Specific scope-limited worldsheet component, normalization or conditional matching diagnostic; primary sources credited, no priority or complete physical coefficient claim."
+
+[[skip]]
+result = "R1241"
+why = "Specific scope-limited worldsheet component, normalization or conditional matching diagnostic; primary sources credited, no priority or complete physical coefficient claim."
+
+[[skip]]
+result = "R1242"
+why = "Specific scope-limited worldsheet component, normalization or conditional matching diagnostic; primary sources credited, no priority or complete physical coefficient claim."
+
+[[skip]]
+result = "R1243"
+why = "Specific scope-limited worldsheet component, normalization or conditional matching diagnostic; primary sources credited, no priority or complete physical coefficient claim."
+
+[[skip]]
+result = "R1244"
+why = "Specific scope-limited worldsheet component, normalization or conditional matching diagnostic; primary sources credited, no priority or complete physical coefficient claim."
+
+[[skip]]
+result = "R1245"
+why = "Specific scope-limited worldsheet component, normalization or conditional matching diagnostic; primary sources credited, no priority or complete physical coefficient claim."
+
+[[skip]]
+result = "R1246"
+why = "Specific scope-limited worldsheet component, normalization or conditional matching diagnostic; primary sources credited, no priority or complete physical coefficient claim."
+
+[[skip]]
+result = "R1247"
+why = "Specific scope-limited worldsheet component, normalization or conditional matching diagnostic; primary sources credited, no priority or complete physical coefficient claim."
