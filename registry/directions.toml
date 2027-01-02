@@ -7110,3 +7110,17 @@ searched = "2 January 2027: actual ordered ghost and reflected canonical chain i
 notes = "explorations/five-track-audit/g49-subleading/d498/README.md"
 outcome = "R1430: exact opposite finite projected ghost words −P,0. R1431: both actual marked ratios −4P match the conditional a=b probe and sum to earlier vector ratio; full quantum gauge map/Haar density undetermined."
 verdict = "partial"
+
+[[direction]]
+id = "D513"
+title = "What source boundary and finite-momentum Ward identities are needed for the constant-F to hard p^8 transfer?"
+status = "active"
+question = "Audit Claude D502 H7 on the actual SWY dipole and rank-one flux compensator: does constant affine potential reproduce the amputated soft photon source without an omitted surface term, and can the constant compensator be used as a finite-momentum Killing parameter?"
+why = "The finite weight-six cohomology only controls the transported constant-flux functional; the physical charge-one hard coefficient requires the same source, collective frame and Ward limit."
+first = "Derive exact Maxwell dipole surface and fixed-potential frame compensation, explicitly test canonical free RNS finite-k compensator Q, and state a sufficient theta-shift/source and bottom coefficient Ward criterion."
+kill = "Identifying an untransported finite-energy difference with amplitude, assuming constant ghost cone cancels finite-k BRST source, or using integrated Ward alone to infer the constant-flux response."
+from = ["R1398", "R1399", "R1432", "R1433"]
+spark = "Claude D502 H7 premise audit and D508 actual localized D3 source map."
+closest = "SWY 2602.21281v1 (3.7–8), A.25–29, D367 SOURCE, D368 AUDIT-FLUX-I1, D347 GEOMETRY, D356 RESIDUAL, D452, D464, D508."
+searched = "2 January 2027: prior constant flux/soft source and affine Ward; actual leading dipole and elementary Maxwell boundary identity, D367 tensor and D508 free BRST. No priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d513/README.md"
