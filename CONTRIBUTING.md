@@ -19,4 +19,6 @@ If you'd rather not post in public, email Andrew at [andrew.research@lee-ward.co
 6. **Cite data properly.** Add every outside source to `registry/data.toml`.
 7. **Say which AI you used,** and what a person checked.
 
+Append new result records to `registry/results.toml`. Older records live in numbered `registry/results-archive-*.toml` files; edit the existing record in its own file, do not duplicate it. The shared reader in `tools/registry_io.py` concatenates archives in sequence and the current file last. If the current file nears 1 MB, move a consecutive prefix of complete records to the next zero-padded archive (never reorder by result ID), and verify the parsed list is unchanged.
+
 After editing `registry/`, run `python tools/build.py` and `python tools/check.py`.

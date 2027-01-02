@@ -4,13 +4,14 @@ from pathlib import Path
 from urllib.parse import unquote
 
 import ideas, problems
+from registry_io import load
 
 ROOT = Path(__file__).resolve().parents[1]; bad = []
 LIMIT = 1_000_000   # bytes. Link to bigger files at their source instead.
 files = [f for f in ROOT.rglob("*") if f.is_file() and ".git" not in f.relative_to(ROOT).parts and "__pycache__" not in f.parts]
 ids = []; bad += ideas.problems() + problems.problems()
 for n in ("papers", "results", "claims", "directions"):
-    rows = next(iter(tomllib.loads((ROOT / f"registry/{n}.toml").read_text()).values())); ids += [r["id"] for r in rows]
+    rows = next(iter(load(n).values())); ids += [r["id"] for r in rows]
     for r in rows:
         for a in ("importance", "tractable", "checkable", "data", "novel", "fit"):
             if n == "directions" and (a in r or "importance" in r) and r.get(a) not in range(1, 6): bad.append(f'{r["id"]}: {a} must be 1 to 5. Score all six or none')
@@ -24,7 +25,7 @@ bad += [f"duplicate id {i}" for i in set(ids) if ids.count(i) > 1]
 
 # RESULTS.md#rNN is a permanent public index link, even when details are paged.
 result_index = (ROOT / "RESULTS.md").read_text(encoding="utf-8")
-for row in tomllib.loads((ROOT / "registry/results.toml").read_text())["result"]:
+for row in load("results")["result"]:
     ident = row["id"].lower()
     lo = ((int(ident[1:]) - 1) // 200) * 200 + 1
     page = f"RESULTS-{lo:04d}-{lo + 199:04d}.md"
@@ -55,4 +56,5 @@ for f in files:
                 tt = target.read_text(); known = set(re.findall(r'<a id="([^"]+)"', tt)) | {re.sub(r"[^\w\- ]", "", h.lower()).strip().replace(" ", "-") for h in re.findall(r"^#+ (.+)$", tt, re.M)}
                 if frag not in known: bad.append(f"{rel}: broken anchor {link}")
 if subprocess.run([sys.executable, str(ROOT / "tools/build.py"), "--check"]).returncode: bad.append("generated pages are out of date")
+if subprocess.run([sys.executable, str(ROOT / "tools/checks/check_registry_shards.py")]).returncode: bad.append("result registry shard regression failed")
 print("\n".join(bad) or f"All good: {len(files)} files checked."); sys.exit(bool(bad))

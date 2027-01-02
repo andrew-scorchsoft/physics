@@ -4,10 +4,11 @@ Usage: python tools/readiness.py        Lists the papers ready to be working pap
        python tools/readiness.py F06    Says what's missing. Exits 1 unless the AI checks are done and nobody is working on it.
 """
 import subprocess, sys, tomllib
+from registry_io import load as load_registry
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-load = lambda n, k: tomllib.loads((ROOT / f"registry/{n}.toml").read_text())[k]
+load = lambda n, k: load_registry(n)[k]
 PAPERS, RESULTS, FINDS = load("papers", "paper"), load("results", "result"), load("finds", "find")
 READ = {"final": "✅ Final text", "changed": "🟠 Changed since", None: "⚪ Not recorded"}
 LEVELS = ("Working paper", "Preprint", "Checked paper")
