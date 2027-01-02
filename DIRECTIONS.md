@@ -354,6 +354,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D409 · Does the fixed-action single D-instanton saddle admit a common position cutoff?](#d409) | Idea | Can the translated BV charts of a single flat D(−1) be glued through first relative order so that the complete compact wave packet integrals are independent of the position exhaustion? |
 | Not yet | [D41 · Does the signed point response have a deterministic limiting log rate?](#d41) | Done | Under R126 does the logarithm of the magnitude divided by proper time converge in probability to a constant? |
 | Not yet | [D411 · Quantum overlap and soft contacts for the one-instanton annulus](#d411) | Done | Does the quantum overlap of the D(−1) normal charts transport the physical external waves and position test through first relative order? |
+| Not yet | [D419 · Does a finite-momentum physical reference fix the charge-one D3 half-order?](#d419) | Done | Which hard amplitude data can change the charge-one relative square-root term in the local four-photon interaction once the physical mixed reference is normalised? |
 | Not yet | [D42 · Bound the scalar force and inverse gauge coupling](#d42) | Done | Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas? |
 | Not yet | [D425 · Where would the charge-two discrepancy enter the graviton conversion test?](#d425) | Done | At charge two can the SWY v1 four-photon coefficient factorise with the protected curvature coefficient in the same nonsoft two-form and soft graviton experiment? |
 | Not yet | [D426 · Can the integrated maximal-giant amplitude hide a charged endpoint term?](#d426) | Idea | At fixed positive instanton charge can the large-radius expansion be integrated through the light-light collision and the two heavy-light endpoints at order N⁰ in the connected giant observable? |
@@ -5454,6 +5455,22 @@ Does the quantum overlap of the D(−1) normal charts transport the physical ext
 - **Closest published work:** D407 measures a conditional increment. D409 supplies the infinitesimal connection and packet bounds. D410 cancels internal derivatives conditionally. D401 distinguishes a full odd trace from an on-shell projector. Searched: 1 January 2027. Active branches, annulus and collective coordinate searches. MSV, background independence and Wilson-line literature.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d411/README.md](explorations/five-track-audit/g49-subleading/d411/README.md)
 
+<a id="d419"></a>
+### D419 · Does a finite-momentum physical reference fix the charge-one D3 half-order?
+
+**Not scored yet · Done**
+
+Which hard amplitude data can change the charge-one relative square-root term in the local four-photon interaction once the physical mixed reference is normalised?
+
+- **Why it matters:** A physical matching test would distinguish a correction to the single D3 instanton from a change of its external source or subtraction.
+- **First step:** Compare the nonsoft double open residue and complete forward Ward test with a physical threshold calculation in a common normalisation.
+- **What would kill it:** A surviving independent physical subtraction or a cut correction invisible to the strict forward polynomial test defeats a determination by these inputs alone.
+- **How it ended:** After matching the lower physical amplitudes, a graviton conversion tests both the constant and the linear soft displacement. Together with open poles this gives equal charged ratios to the disk for curvature, mixed and four-photon terms. With the protected curvature input the physical single-instanton half-order is zero. The charge-two comparison with SWY v1 and the microscopic source transfer remain open.
+- **Grows from:** [R916](RESULTS.md#r916)
+- **What we saw:** D412 and D414 provide the curvature normalisation and a stress replacement. D416 shows why the ultraviolet completion matters even with that cut. D418 distinguishes forward Ward and source transport.
+- **Closest published work:** D390 controls on main, D412, D413, D414, D416, D417, D418. Separate from the live cylinder and annulus problems. Searched: 1 January 2027. Active branches, D3 mixed half-order and M5 stress residue searches. See the research note for the source audit.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d419/README.md](explorations/five-track-audit/g49-subleading/d419/README.md)
+
 <a id="d42"></a>
 ### D42 · Bound the scalar force and inverse gauge coupling
 
@@ -5481,7 +5498,7 @@ At charge two can the SWY v1 four-photon coefficient factorise with the protecte
 - **First step:** Measure the two-form conversion residue in the one-bulk three-open amplitude on the charge-two cycle, and its first displacement derivative with the mixed amplitude subtracted. Keep the two separated centres and the reducible closed channel through that subtraction.
 - **What would kill it:** A mismatch only in an amputated contact or a different basis of external states does not distinguish the two answers. Require a common physical residue or an identified extra singular term.
 - **How it ended:** The two ratios agree under the stated scattering assumptions. With lower weight 3/2 the photon weights 1 and 2 fail by opposite four-ray residuals ±48/5. The directly computed sphere coefficient is −3 at charge two. Its flat interpretation requires the integrated probe limit. A sourced flat-cycle calculation remains open.
-- **Grows from:** [R1148](RESULTS.md#r1148)
+- **Grows from:** [R1148](RESULTS.md#r1148), [R1289](RESULTS.md#r1289)
 - **What we saw:** The first derivative in D419 fixes the polynomial left free by the constant soft test. SWY (4.24) would require a different coefficient at charge two if the protected curvature value is used.
 - **Closest published work:** D387 tests the charge-two transverse boundary. D419 tests the physical graviton and open conversion poles. SWY 2602.21281v1 (4.24), (5.3) and Compagnin and Schachner 2612.31208 §5.2. Searched: 1 January 2027. D419 PRIOR and searches for charge-two, two-instanton and graviton amplitudes. No common charge-two conversion measurement found.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d425/README.md](explorations/five-track-audit/g49-subleading/d425/README.md)

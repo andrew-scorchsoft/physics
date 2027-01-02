@@ -6976,6 +6976,23 @@ why = "Known physical prediction. The proposed microscopic derivation depends on
 result = "R1288"
 why = "The target is known. The formal overlap argument uses the graded Koszul contraction and Sen’s global Ward method with an open residual space. The physical application needs joint specialist review. No priority claim."
 
+[[find]]
+id = "N328"
+title = "A graviton pole tests whether the D3 four-photon term can vary independently of curvature"
+use = "String amplitude researchers can test the normalised charge-one fluctuation and isolate a discrepancy in the two-instanton prediction without a soft dilaton insertion."
+size = "useful"
+results = ["R1289"]
+closest = "LSWY 1503.02077 §§2–3, SWY 2602.21281v1 §§3–5, Compagnin and Schachner 2612.31208 §5.2. D381 and D412 supply earlier pole tests."
+ours = "After matching the lower physical amplitude, the scalar conversion of a pure-gauge graviton tests the first soft derivative as well as the constant. At the relevant degree both independent photon coefficients are fixed. The modular candidate itself is known."
+search = "full"
+searched = "1 January 2027. We found no earlier example of this two-step graviton and conversion argument in the arXiv, GitHub and INSPIRE searches documented in D419 PRIOR. Coverage is incomplete."
+paper = "maybe"
+paper_note = "Requires specialist checking of local matching and reconciliation with the higher-charge result before any paper decision."
+notes = "explorations/five-track-audit/g49-subleading/d419/README.md"
+
+[[skip]]
+result = "R1290"
+why = "Regulator-dependent ingredient of a restricted tree comparison. No independent observable or priority claim."
 [[skip]]
 result = "R1291"
 why = "Independent reconstruction and quantitative falsifier of the D419 proposal, with a separate protected physical input. No separate priority claim."
@@ -7002,3 +7019,4 @@ why = "Conditional physical interpretation of a known modular prediction. The en
 [[skip]]
 result = "R1294"
 why = "Local check of a primary patch. The full cyclic integral remains open."
+

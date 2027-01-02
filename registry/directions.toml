@@ -6038,6 +6038,23 @@ searched = "1 January 2027. Active branches, annulus and collective coordinate s
 notes = "explorations/five-track-audit/g49-subleading/d411/README.md"
 outcome = "A single translation Ward identity and split physical gradients give a formal marked density on the translated orbit. The forced hard sphere acts once. Its exact part and the rigid equation-of-motion term change residual currents. A finite nonzero NSNS hole strip cancels under reversed transport. Both local ledgers give a₁ = 1/8 in the stated perturbative prescription. No general equality of frozen off-shell measures, vacuum calculation or D3 inference."
 verdict = "partial"
+
+[[direction]]
+id = "D419"
+title = "Does a finite-momentum physical reference fix the charge-one D3 half-order?"
+status = "done"
+question = "Which hard amplitude data can change the charge-one relative square-root term in the local four-photon interaction once the physical mixed reference is normalised?"
+why = "A physical matching test would distinguish a correction to the single D3 instanton from a change of its external source or subtraction."
+first = "Compare the nonsoft double open residue and complete forward Ward test with a physical threshold calculation in a common normalisation."
+kill = "A surviving independent physical subtraction or a cut correction invisible to the strict forward polynomial test defeats a determination by these inputs alone."
+from = ["R916"]
+spark = "D412 and D414 provide the curvature normalisation and a stress replacement. D416 shows why the ultraviolet completion matters even with that cut. D418 distinguishes forward Ward and source transport."
+closest = "D390 controls on main, D412, D413, D414, D416, D417, D418. Separate from the live cylinder and annulus problems."
+searched = "1 January 2027. Active branches, D3 mixed half-order and M5 stress residue searches. See the research note for the source audit."
+notes = "explorations/five-track-audit/g49-subleading/d419/README.md"
+outcome = "After matching the lower physical amplitudes, a graviton conversion tests both the constant and the linear soft displacement. Together with open poles this gives equal charged ratios to the disk for curvature, mixed and four-photon terms. With the protected curvature input the physical single-instanton half-order is zero. The charge-two comparison with SWY v1 and the microscopic source transfer remain open."
+verdict = "partial"
+
 [[direction]]
 id = "D425"
 title = "Where would the charge-two discrepancy enter the graviton conversion test?"
@@ -6046,7 +6063,7 @@ question = "At charge two can the SWY v1 four-photon coefficient factorise with 
 why = "The candidate multipliers are 1 and 3/2. A surviving physical term could also invalidate the transfer of the charge-one half-order."
 first = "Measure the two-form conversion residue in the one-bulk three-open amplitude on the charge-two cycle, and its first displacement derivative with the mixed amplitude subtracted. Keep the two separated centres and the reducible closed channel through that subtraction."
 kill = "A mismatch only in an amputated contact or a different basis of external states does not distinguish the two answers. Require a common physical residue or an identified extra singular term."
-from = ["R1148"]
+from = ["R1148", "R1289"]
 spark = "The first derivative in D419 fixes the polynomial left free by the constant soft test. SWY (4.24) would require a different coefficient at charge two if the protected curvature value is used."
 closest = "D387 tests the charge-two transverse boundary. D419 tests the physical graviton and open conversion poles. SWY 2602.21281v1 (4.24), (5.3) and Compagnin and Schachner 2612.31208 §5.2."
 searched = "1 January 2027. D419 PRIOR and searches for charge-two, two-instanton and graviton amplitudes. No common charge-two conversion measurement found."
@@ -6067,3 +6084,4 @@ spark = "D425 determines the highest angular coefficient before integration and 
 closest = "Brown, Dorigoni and Wen 2603.20083v2, Chen, Jiang and Zhou 2602.13570v1 §5, Alday, Virally and Zhou 2611.06679v1 §4 and Chen, Du, Paul and Zhou 2607.25054v2."
 searched = "2 January 2027. Giant graviton integrated correlator, instanton, contact ambiguity, defect expansion and the citing sets in D425 PRIOR. We found no uniform charged endpoint calculation."
 notes = "explorations/five-track-audit/g49-subleading/d425/HOLOGRAPHY.md"
+

@@ -86,8 +86,8 @@ Scheinpflug, Wang and Yin · [Read it](https://arxiv.org/abs/2602.21281v1)
 - **The question:** Does the completed graviton conversion pole require the same nonzero Fourier ratio as curvature at degree eight, and how does that compare with (4.24)?
 - **Why it might matter:** The test uses physical poles at fixed vacuum. It agrees with the leading single instanton and has a different implication for charge two.
 - **Before writing:** Independent specialist review of the matched low-energy assumptions and the two physical transfers, then a comparison with the charge-two normalisation and cycle.
-- **What could make us wrong:** A charged nonlocal contribution, the protected curvature identification or the integrated giant limit could change the inference. The discrepancy does not locate an error in a physical amplitude.
-- **Comes from:** [D425](DIRECTIONS.md#d425), [R1291](RESULTS.md#r1291) and [the notes](explorations/five-track-audit/g49-subleading/d425/README.md)
+- **What could make us wrong:** A charged nonlocal contribution, the protected curvature identification or the integrated giant limit could change the inference. The disagreement does not by itself locate an error in a published calculation or physical amplitude.
+- **Comes from:** [D419](DIRECTIONS.md#d419), [R1289](RESULTS.md#r1289), [D425](DIRECTIONS.md#d425), [R1291](RESULTS.md#r1291) and [the notes](explorations/five-track-audit/g49-subleading/d425/README.md)
 - **How it's changed:**
   - 2027-01-01: logged for comparison after two AI derivations of the mixed transfer and a separate review of the four-photon step. No specialist review.
   - 2027-01-02: D425 tested the four rays and the independent giant observable. The flat sourced cycle is unresolved.

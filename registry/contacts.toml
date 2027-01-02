@@ -162,8 +162,8 @@ why = "The test uses physical poles at fixed vacuum. It agrees with the leading 
 sure = "medium"
 stage = "watching"
 before = "Independent specialist review of the matched low-energy assumptions and the two physical transfers, then a comparison with the charge-two normalisation and cycle."
-against = "A charged nonlocal contribution, the protected curvature identification or the integrated giant limit could change the inference. The discrepancy does not locate an error in a physical amplitude."
-from = ["D425", "R1291"]
+against = "A charged nonlocal contribution, the protected curvature identification or the integrated giant limit could change the inference. The disagreement does not by itself locate an error in a published calculation or physical amplitude."
+from = ["D419", "R1289", "D425", "R1291"]
 notes = "explorations/five-track-audit/g49-subleading/d425/README.md"
 history = ["2027-01-01: logged for comparison after two AI derivations of the mixed transfer and a separate review of the four-photon step. No specialist review.", "2027-01-02: D425 tested the four rays and the independent giant observable. The flat sourced cycle is unresolved."]
 

@@ -10963,6 +10963,23 @@ why = "Graded contraction homotopy, projected hard sphere plus exact hard compen
 weak = "A formal scattering construction in a tadpole-cancelled vacuum with regular factorising vertices and the coincident rigid quotient. It does not establish convergence of finite raw field shifts, arbitrary off-shell source schemes, or the unmarked vacuum measure. No specialist check."
 
 [[result]]
+id = "R1289"
+exploration = "explorations/five-track-audit/g49-subleading/d419/README.md"
+status = "conditional"
+checked = "read"
+claim = "Under local D3/IIB massless matching, graviton gauge invariance fixes the constant and linear displacement jets after lower matching. Physical open conversion then equates the nonzero Fourier ratios to the disk of R², D²RF² and D⁴F⁴. With the protected curvature reference the charge-one relative half-order is zero."
+why = "Two reconstructions of the mixed residue, an independent regularity argument at intersecting soft poles, unequal-invariant RR disk checks and an independent challenge to the one-bulk polynomial and tilt constraint."
+weak = "Requires a complete neutral leading action, local hard matching, no extra singular sector and the protected curvature identification for the absolute answer. The implied higher-charge ratio conflicts with SWY v1 (4.24). No specialist review."
+
+[[result]]
+id = "R1290"
+exploration = "explorations/five-track-audit/g49-subleading/d419/SOURCE.md"
+status = "conditional"
+checked = "software"
+claim = "Two endpoint profiles give finite relative odd disk terms differing by one half per end. The geometric singleton and crossed-pair transport cancel the projected term at w=9/10 under the specified tree and moment assumptions."
+why = "Free spin charges, two principal-value orders, regulated mixed pole subtraction, exact moment identities and a separate normal-collision integral with circular and elliptical excisions."
+weak = "Local prescription only. Joint shrinking necks, finite source and measure calibration and quantum sewing remain open. The on-shell comparison uses none of these finite parts."
+[[result]]
 id = "R1291"
 exploration = "explorations/five-track-audit/g49-subleading/d425/TRANSFER.md"
 status = "conditional"
@@ -10997,3 +11014,4 @@ checked = "read"
 claim = "In the specified shrinking mixed primary patch the second PCO vertical term cancels the finite first wall and the paired horizontal term is suppressed by the scale ratio."
 why = "Two vertical paths and independent horizontal quartic interpolation give the same cancellation. The raw term is nonzero."
 weak = "No gluing of the full cyclic domain, exceptional states or simultaneous additional collisions. This does not evaluate the complete D390 sum."
+
