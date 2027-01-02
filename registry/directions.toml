@@ -7206,3 +7206,17 @@ searched = "2 January 2027: earlier gauge-period/parameter determinant, CP centr
 notes = "explorations/five-track-audit/g49-subleading/d506/README.md"
 outcome = "R1442: exact real relative determinant, full-centre scaling and exact true-D3-fixed frame transport for the specified CP map. R1443: measured conditional five-row fit cancels this W² relative parameter determinant at k=1, not generally k>1; SWY spectator-versus-relative and homogeneous-versus-local D3 gauge parameter, full BV/source/Haar identification remain unresolved."
 verdict = "partial"
+
+[[direction]]
+id = "D510"
+title = "Does the actual raised mixed Ramond source and ordinary double-ray descent close the second-order extended supersymmetry Ward?"
+status = "active"
+question = "Map D486's actual raised Ramond mixed companion and D507's ordinary double-ray BRST endpoints to the required second-order rigid supersymmetry source/master cell; determine the exact missing incidence and normalization or closure."
+why = "A finite extended BV cohomology calculation is physically decisive only if the actual quantum source satisfies the master identity through second order in common SUSY ghosts."
+first = "Use primary SWY/MSV, the actual mixed source ray and free conserved-current OPE, and track ghost/picture/CP incidence, relative R inverse and vertical endpoints; distinguish the genuine extended Ward from a generic off-shell Stokes identity."
+kill = "Inconsistent R or ghost occupancy, wrong Q_B/Q_s or BPZ sign, a missing actual γ² vertex, or identifying a selected source cell with complete quantum closure."
+from = ["R1404", "R1406", "R1407", "R1426", "R1427", "R1438", "R1439"]
+spark = "Actual second-order extended SUSY master premise, raised mixed companion and ordinary endpoints."
+closest = "D350,D472,D478,D485,D486,D496,D507; SWY 2602.21281v1; MSV 1907.10632v2; Sen 1508.02481."
+searched = "2 January 2027: actual free mixed/Ramond source and extended BV cohomology premise; no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d510/README.md"
