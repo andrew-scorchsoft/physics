@@ -7228,3 +7228,15 @@ why = "Topology-specific scoped hard-jet control using established free BCFT rea
 [[skip]]
 result = "R1350"
 why = "Explicit free Gaussian local-coordinate normalization lemma, using established harmonic mean and covariance positivity. Useful for projected mixed hard loops, not a standalone novelty, arbitrary PCO or full physical locality claim."
+
+[[skip]]
+result = "R1351"
+why = "Explicit large-gauge Fourier/Green and massless-subtraction diagnostic for D457's unresolved boundary, using standard kernels and moments. It rules out a shortcut, not an actual charged anomaly or a priority claim."
+
+[[skip]]
+result = "R1352"
+why = "Conditional extra-mark moment and regular hard topology bound extends earlier scoped D447/D456 estimates; physical quantum source/contour and full marked section open."
+
+[[skip]]
+result = "R1353"
+why = "Independent tree relative normalization of the established ghost/Goldstino projection mechanism (Sen, Billo and SWY). Not an independent priority or physical quantum claim."

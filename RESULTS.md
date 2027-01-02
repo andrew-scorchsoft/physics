@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (144 records)
+- [R1201-1400](RESULTS-1201-1400.md) (147 records)
 
 ## Index
 
@@ -1319,6 +1319,9 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1348"></a> [R1348](RESULTS-1201-1400.md#r1348) | In the regular real zero-momentum symmetry-equivariant chart, the stipulated preserved-supercharge affine vacuum cohomology slots vanish; the surviving… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d457/S-CONTACT.md) |
 | <a id="r1349"></a> [R1349](RESULTS-1201-1400.md#r1349) | In the actual canonical P=1 mixed NS W,Wbar plus one D3 wave annulus in a tame regular common geometrical sewing chart, there is at most one… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d458/P1-ANNULUS.md) |
 | <a id="r1350"></a> [R1350](RESULTS-1201-1400.md#r1350) | For free real Euclidean scalar fluctuations on a compact regular bordered surface and disjoint admissible local coordinate discs, the point-plane-wave… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d458/P1-ANNULUS.md) |
+| <a id="r1351"></a> [R1351](RESULTS-1201-1400.md#r1351) | For the large anchored rotation λ_R=ρ(r/R) Ωx, a longitudinal massless torque-dipole tensor with divergence −Ω′∂δ gives exact shell −2 Tr(ΩᵀΩ′) even… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d459/README.md) |
+| <a id="r1352"></a> [R1352](RESULTS-1201-1400.md#r1352) | For the extra unscaled metric B2,2 tilt mark in the stated canonical finite polynomial chart, explicit exponent r≥0 and relative budget two give E≤2,… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d459/README.md) |
+| <a id="r1353"></a> [R1353](RESULTS-1201-1400.md#r1353) | The zero-momentum canonical raised Ramond antifield on the mixed closed gauge/open D-instanton disk yields a nonzero Goldstino source projection of… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d459/GOLDSTINO.md) |
 
 ## Details
 

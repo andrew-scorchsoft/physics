@@ -11461,3 +11461,30 @@ checked = "again"
 claim = "For free real Euclidean scalar fluctuations on a compact regular bordered surface and disjoint admissible local coordinate discs, the point-plane-wave ground normal-order covariance is positive semidefinite (on the neutral charge form for a wholly Neumann constant-mode sector). Actual inward coordinate stubs L add alpha' L per closed local diagonal and 2alpha' L per boundary NN diagonal. Thus real momentum projected ground rows have a strict Gaussian in independent momenta with a positive internal stub reserve."
 why = "Harmonic local circle averages, Neumann image reflection, the Jensen logarithmic mean, neutral one-variable Poisson correction/reference subtraction, and positivity of real smeared Gaussian covariance. Independent reader rederived singular coefficients and the zero-mode qualification; direct mixed sphere-cover radius cases and shifted-circle fixtures pass."
 weak = "Free real matter and regular admissible geometry only, not chiral superghost positivity, an arbitrary source/coordinate chart, full oscillator numerator, or a physical string coefficient. Elementary established harmonic/positive covariance ingredients; no priority claim."
+
+[[result]]
+id = "R1351"
+exploration = "explorations/five-track-audit/g49-subleading/d459/README.md"
+status = "proved"
+checked = "again"
+claim = "For the large anchored rotation λ_R=ρ(r/R) Ωx, a longitudinal massless torque-dipole tensor with divergence −Ω′∂δ gives exact shell −2 Tr(ΩᵀΩ′) even though the metric variation tends to zero on regular tests. In the Gaussian regulator, full common long propagation gives −2||Ω||²(1+2L/R²)^(−d/2−1), its matched short term O(R^−2). Fixed tangent delta before the gauge limit, plane-wave packet limits and shrinking gaps give concrete nonuniform counterchecks. Continuous hard coefficients with suitable real Gaussian-growth bounds have a vanishing metric shell in full anchored or jointly tested momentum space; C¹ suffices for the linear gauge derivative limit."
+why = "Exact skew tensor and angular/distribution identities, Gaussian Fourier moments and full light-propagator split, explicit packet and tangent-delta counterchecks, independently hostile checked with exact fixtures."
+weak = "Mathematical massless longitudinal fixture, not a measured physical charged amplitude or anomaly. Hard regularity and common light subtraction are necessary inputs; cannot restrict tangent momenta before the distributional limit. Fixed-coupling continuity alone is not a uniform physical weak-coupling estimate."
+
+[[result]]
+id = "R1352"
+exploration = "explorations/five-track-audit/g49-subleading/d459/README.md"
+status = "conditional"
+checked = "again"
+claim = "For the extra unscaled metric B2,2 tilt mark in the stated canonical finite polynomial chart, explicit exponent r≥0 and relative budget two give E≤2, hence absolute retained moments through j=3. Even conservative budget four gives continuity and one moment. The P0 annulus with up to two bulk leaves has ≤2 stable spheres and only one independent six-normal momentum; the regular common projected D456 graph bound extends to the finite extra gauge puncture and supplies the Gaussian-test majorant."
+why = "Separate tilt/source normalization and topology cost, D447 exact odd saturation, closed tree incidence, actual short radius and deep reserved stub bounds including off-path coherent rows. Independent hostile check and exact tests."
+weak = "Conditional on absence of new negative source powers, enlarged regular common sections, retained physical chart and full massless/ground projectors. Not seven-jet control for B2,2, not a proof of all nonlinear BV/antifield markings, and no completed interacting physical tilt Ward." 
+
+[[result]]
+id = "R1353"
+exploration = "explorations/five-track-audit/g49-subleading/d459/GOLDSTINO.md"
+status = "proved"
+checked = "again"
+claim = "The zero-momentum canonical raised Ramond antifield on the mixed closed gauge/open D-instanton disk yields a nonzero Goldstino source projection of magnitude 1/4 in raw open BPZ units, matching SWY's θ=2πi tildeθ contour magnitude π/2. The reflected chiral combinations give the known preserved/broken relative signs."
+why = "Direct exceptional X0 contact on c0-marked tilde dual, exact bc/φ/spin/η∂ξ exponents, BPZ and disk coupling ratio, primary reflection and independent hostile review of all spin weights."
+weak = "Tree disk magnitude and relative reflected signs only; common absolute odd BPZ/cocycle sign not independently fixed. Known Goldstino mechanism, not quantum gauge correction or physical all-order Ward." 
