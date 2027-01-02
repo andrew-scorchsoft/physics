@@ -7254,3 +7254,14 @@ searched = "2 January 2027: actual prior B.1 germs, primary four-twist normaliza
 notes = "explorations/five-track-audit/g49-subleading/d509/README.md"
 outcome = "R1448 exact complementary covariance/neutral collision and uniform projected remainder; R1449 exact selected mixed boundary elliptic value and uniform joint image trace-norm bound, both raw sides nonzero and common selected subtraction removes corner. Actual physical PCO/projector/sources still unpaired."
 verdict = "partial"
+
+[[direction]]
+id = "D521"
+title = "Finite-null flux compensator and its actual longitudinal source contact"
+status = "active"
+question = "Can the constant-F rank-one compensator reproduce the actual finite-null open gaugino projection, and what closed BRST descendant must be transported?"
+why = "D513 showed the free finite-k parameter is not Killing; the linear source should be checked against the actual N1M1 and fully sewn N1M2 canonical states, including cancelled massless inverse contacts."
+first = "Derive finite-null chiral BRST, actual spinor and disk ghost/picture projections, common contour and raw phase normalization; test the off-null b0 G/h descendant limit."
+kill = "A missing PCO endpoint, wrong current/BPZ sign, additional retained R ghost branch or nonuniform physical source subtraction invalidates the proposed scope."
+from = ["R1460", "R1461", "R1462", "R1463"]
+notes = "explorations/five-track-audit/g49-subleading/d521/README.md"
