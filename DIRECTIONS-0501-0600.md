@@ -96,7 +96,7 @@ Compute the real infinitesimal determinant on the U(k)×U(1) true-centre quotien
 - **Why it matters:** At charge one the separately nonzero vector and ghost rows need not equal a physical relative gauge-volume correction. The newly completed c and h probes distinguish the true mixed phase from a raw centre lift.
 - **First step:** Derive the exact truncated rank-one correction and general real Hermitian-space determinant, compare raw B=0 and true F3=0 complements, and test independent exact matrices.
 - **What would kill it:** A false centre-preserving assumption, incorrect complex-to-real multiplicity, forgetting the centre-frame Jacobian, or identifying a conditional reduced map with full BV Haar would invalidate the physical inference.
-- **How it ended:** R1442 exact relative determinant and centre/frame transport unchanged. D534 corrects c,h signed inputs and R1443, withdrawing the old k=1 cancellation: strict conditional relative correction 2δsu at k=1 and δ(k+1)sN generally, inconsistent with direct active scalar s. Physical spectator/source/Haar identification remains unresolved.
+- **How it ended:** R1442 algebra intact. D534 signed correction withdraws historic k1 zero; frozen neutral interpretation gives δ(k+1)sN, D536 full-field derivative instead gives scalar-only δksN. D536 localized anchor excludes both strict joint fits. Physical source/Haar unresolved.
 - **Grows from:** [R1398](RESULTS.md#r1398), [R1399](RESULTS.md#r1399), [R1410](RESULTS.md#r1410), [R1411](RESULTS.md#r1411), [R1432](RESULTS.md#r1432), [R1433](RESULTS.md#r1433)
 - **What we saw:** D490/D498/D499 complete the two neutral and oriented ghost probes, permitting a rank/determinant synthesis.
 - **Closest published work:** SWY 2602.21281v1 (1.1),(2.8–10); Sen 2012.11624 §6.4; D482, D468, D485, D469, D480, D481, D488, D490, D498, D499. Searched: 2 January 2027: earlier gauge-period/parameter determinant, CP centre and Haar source work; elementary determinant lemma applied to existing marked disk rows. No priority claim.
@@ -542,8 +542,24 @@ Complete both all-active four-BCC gauge words in the common alpha3 sewn chart, u
 - **Why it matters:** D506 used conditional scalar map relations without the all-active row; D529 and D530 supply actual independent mass-stub companions and D532 specifies a co-transported omega model. D490/D499 absolute phase must be measured, not inferred from a desired cancellation.
 - **First step:** Derive the new active adjacent Y word with exact full compact/tail PCO orbits and NN continuum/corner control, calibrate against SWY physical leading mixed and pure DD lower Hessians and signed kinetic sewing, and independently challenge any correction to previous rows.
 - **What would kill it:** Wrong cyclic CP multiplicities, top-form or absolute dual phase, missing whole retained cut or simultaneous continuum tail, or identifying an action-marked scalar with the physical Haar period.
-- **How it ended:** R1498: exact missing all-active adjacent-Y marked tree and independent retained action phase; known mass-stub component removed gives active scalar rate equal to pure DD spectator at alpha3. R1499: correct D490/D499 neutral signed conversions by their own retained factorization; old D506 conditional cancellation withdrawn, strict homogeneous map now differs from the direct active row. Raw integrals unchanged; no physical H2/Haar or half-order verdict.
+- **How it ended:** R1498 actual active and calibrated phase rows unchanged. R1499 signed D490/D499 corrections valid; scalar-only 2s vs s disagreement applies to frozen neutral probes, not full D482 derivative (D536 c=h=0). D536 separately contradicts strict joint fit using localized all-closed ghost anchor. No physical gauge/Haar or half-order result.
 - **Grows from:** [R1414](RESULTS.md#r1414), [R1415](RESULTS.md#r1415), [R1432](RESULTS.md#r1432), [R1433](RESULTS.md#r1433), [R1442](RESULTS.md#r1442), [R1443](RESULTS.md#r1443), [R1488](RESULTS.md#r1488), [R1489](RESULTS.md#r1489)
 - **What we saw:** Actual active counterpart of the D490/D499 marked gauge source and the D502 period referee's missing transport test.
 - **Closest published work:** SWY 2602.21281v1 (2.8–16),(4.2),(4.10–13), B.1; MSV 1907.10632v2 §§1.13–14,2.6, App A; D461,D463,D469,D480,D482,D490,D499,D506,D508,D529,D530,D532. Searched: 2 January 2027: exact prior raw four-BCC axes, primary signed 1PI action and sewn factorization, normalized SWY quartic; no priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d534/README.md](explorations/five-track-audit/g49-subleading/d534/README.md)
+
+<a id="d536"></a>
+### D536 · Does the actual localized D3 ghost output anchor the corrected neutral mixed-source rate?
+
+**Not scored yet · Done**
+
+Compare the same CP ghost-bracket image and neutral mixed-spectator phase using the true finite-volume D3 Fourier response and leading B.1 sampling, rather than a homogeneous D3 gauge parameter.
+
+- **Why it matters:** D534 corrected the charged scalar and neutral relative phases; its strict frozen-probe interpretation needs the full matrix derivative; D508 provides an independently computed localized all-closed gauge-ghost kernel.
+- **First step:** Derive strict localized single-trace equivariant bracket identity before inserting the signed rows; convolve the actual D508 output with the B.1 mixed cubic, establish sign and finite-volume normalization, and distinguish actual source-map escape routes.
+- **What would kill it:** A common source partner, non-body gauge algebra/EOM correction, invalid relative phase, or different physical mixed sampling removes the strict identification; a sign contradiction under fixed strict assumptions rules out that map, not physical gauge invariance.
+- **How it ended:** R1502: exact full U2 mixed matrix derivative supplies the overlooked spectator offdiagonal term; corrected signed scalar rows fit c=h=0 (the distinct frozen probe gives historical D534 fit). R1503: measured all-closed localized D3 ghost kernel sampled by actual mixed cubic is strictly positive, contradicting either strict joint fit; co-transported localized ghost-only reframe preserves defect. No physical Haar or c_half decision.
+- **Grows from:** [D482](DIRECTIONS.md#d482), [D508](DIRECTIONS.md#d508), [D534](DIRECTIONS.md#d534)
+- **What we saw:** D534 corrected the signed raw neutral and actual active scalar rates; ask whether the physical localized D3 output alone can restore the measured neutral row.
+- **Closest published work:** SWY 2602.21281v1 (2.8–16), A.25–32,B.1; MSV 1907.10632v2 §2.6, §4; D482,D490,D508,D529,D532,D534. Searched: 2 January 2027: exact published D508 ghost/Fourier and B.1 sampling, D482 field-dependent bracket, D534 calibrated factorization signs; no novelty or physical coefficient claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d536/README.md](explorations/five-track-audit/g49-subleading/d536/README.md)

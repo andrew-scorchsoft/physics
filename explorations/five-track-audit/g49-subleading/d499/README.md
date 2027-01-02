@@ -1,5 +1,7 @@
 # D499 — neutral D3-marked four-BCC row and shared double-NN corner
 
+> **D536 scope refinement (2 January 2027).** D534 signed conversion +4J/C_D and raw integrals unchanged. I_B=−8P3 is h−2e in the full mixed matrix derivative (h=0), or h=−8P3 with a separately excluded frozen probe. See D536. [D536](../d536/README.md)
+
 > **2 January 2027 corrigendum (D534):** all raw elliptic, finite integrals, shared-NN and whole T projection results below are unchanged. Actual SWY leading lower Hessian v†(2uI−WW†)v/(8C_D) has positive eigenvalues; the raw retained −T/32,−T/16 fix **+4J/C_D** relative to the own D3 cube, not −4J/C_D. The restricted invariant is h=−8P3=−2e, not +8P3. D490’s corresponding neutral phase is also corrected. See [D534](../d534/README.md) for the independent complete factorization proof. Historical raw report below retained; no physical Haar conclusion.
 
 

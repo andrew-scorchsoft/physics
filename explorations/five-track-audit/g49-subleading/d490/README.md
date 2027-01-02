@@ -1,5 +1,7 @@
 # D490 — neutral mixed-spectator four-BCC gauge mark, with NN continuum
 
+> **D536 scope refinement (2 January 2027).** D534 signed conversion −4J/C_D and raw integrals unchanged. The invariant I_A=8P is c−2a1 in the full mixed matrix derivative, giving c=0; identifying it directly with c=8P is only valid for a separately excluded frozen probe. See D536 exact derivative and additional localized strict-map obstruction. [D536](../d536/README.md)
+
 > **2 January 2027 corrigendum (D534):** the raw aligned J=−P(3), orthogonal zero, continuum and projector results below are unchanged. The absolute phase conversion to the negative D3 leading cube is −4J/C_D, not +4J/C_D, as fixed independently by D499’s actual retained Schur channel and the active D534 channel. Thus the restricted D482 invariant is c=+8P=−(a+b), not c=a+b. The previously stated conditional relative zero is withdrawn. See [D534 phase audit](../d534/README.md). The historical report below is retained verbatim; no physical gauge-period conclusion.
 
 

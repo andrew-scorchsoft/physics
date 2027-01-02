@@ -7809,3 +7809,11 @@ why = "Specified actual active chart gauge/source vertex and normalized retained
 result = "R1499"
 why = "Explicit signed correction of earlier raw-to-action conversions and conditional determinant comparison; no physical gauge-period, half-order or priority claim."
 
+
+[[skip]]
+result = "R1502"
+why = "Exact derivative refinement of previous repository CP body-map comparison, no physical or priority claim."
+
+[[skip]]
+result = "R1503"
+why = "Specified actual ghost output sampled in a strict conditional map, not a physical gauge-period theorem or priority claim."

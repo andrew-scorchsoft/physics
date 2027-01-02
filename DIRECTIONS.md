@@ -40,7 +40,7 @@ See the numeric pages for every unabridged record. Existing links to this index 
 - [D0201-0300](DIRECTIONS-0201-0300.md) (100 directions)
 - [D0301-0400](DIRECTIONS-0301-0400.md) (73 directions)
 - [D0401-0500](DIRECTIONS-0401-0500.md) (75 directions)
-- [D0501-0600](DIRECTIONS-0501-0600.md) (34 directions)
+- [D0501-0600](DIRECTIONS-0501-0600.md) (35 directions)
 ## All candidates
 
 | Score | Direction | Status | The question |
@@ -476,6 +476,7 @@ See the numeric pages for every unabridged record. Existing links to this index 
 | Not yet | <a id="d532"></a> [D532 · Common mass-stub trivial BV symmetry and transported charge-one phase patches](DIRECTIONS-0501-0600.md#d532) | Done | Do the independently measured mixed photon and spectator mass-stub EOM companions admit one regular BV coordinate transformation, and what gauge quotient/source contact does it require? |
 | Not yet | <a id="d533"></a> [D533 · All five active omega transformations on the leading charge-one phase patches](DIRECTIONS-0501-0600.md#d533) | Done | Does D532 phase-patch covariance cover the entire five-dimensional active gamma-free omega space of D502, including its odd modes? |
 | Not yet | <a id="d534"></a> [D534 · Does the actual active W-squared gauge row agree with the spectator scalar rate after common mass-stub transport?](DIRECTIONS-0501-0600.md#d534) | Done | Complete both all-active four-BCC gauge words in the common alpha3 sewn chart, use nonzero actual retained cuts to calibrate absolute action phases, and recheck the independently marked neutral-block signs. |
+| Not yet | <a id="d536"></a> [D536 · Does the actual localized D3 ghost output anchor the corrected neutral mixed-source rate?](DIRECTIONS-0501-0600.md#d536) | Done | Compare the same CP ghost-bracket image and neutral mixed-spectator phase using the true finite-volume D3 Fourier response and leading B.1 sampling, rather than a homogeneous D3 gauge parameter. |
 | Not yet | <a id="d54"></a> [D54 · Does the typical detector fail at the mean-square critical constant?](DIRECTIONS-0001-0100.md#d54) | Done | In the D51 experiment take X = a log T for a fixed positive a. Is there any a, or any sequence inside this band, for which the variance diverges while the reading still converges in probability? |
 | Not yet | <a id="d55"></a> [D55 · What is the leading weak-noise point rate with signed count weights?](DIRECTIONS-0001-0100.md#d55) | Done | Do the upper and lower late-time RMS exponents have the same leading coefficient as the true-volume rule in G13 Theorem 4 as ε tends to zero? |
 | Not yet | <a id="d56"></a> [D56 · Does the root mean square have a limiting rate at fixed weak noise?](DIRECTIONS-0001-0100.md#d56) | Idea | For the two lists in G13 Theorem 15, does the liminf equal the limsup for every sufficiently small fixed positive ε? |

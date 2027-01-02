@@ -1,5 +1,7 @@
 # D506 — the relative gauge-parameter determinant after the five marked rows
 
+> **D536 scope refinement (2 January 2027).** R1442 determinant algebra intact; historical zero determinant withdrawn. D534's frozen-probe fit c=−s,h=−2e gives δ(k+1)sN. Full mixed-field derivative in D536 instead fits c=h=0 and gives scalar-only δksN, consistent at k=1 with the active scalar. D536 independently excludes both strict joint fits with the localized ghost anchor. No physical period inferred. [D536](../d536/README.md)
+
 > **2 January 2027 corrigendum (D534):** the exact determinant, true-centre, Schur complement and coordinate-frame formulas in §§2–3 (R1442) remain valid. D534’s independently phase-calibrated D490/D499 signs reverse the previous conditional c,h substitution: s=a+b=−8P,c=+8P=−s,e=4P3,h=−8P3=−2e. The old c=s and h=2e fit and k=1 relative determinant cancellation are **withdrawn**. In this specified truncated homogeneous map k=1 gives det G=1+2δsu; general first trace δ(k+1)sN, actual B=1 raw centre A0=(1−3δeu)/(1+2δsu). This strict map also fails the new independently calibrated active scalar row s after the measured mass-stub omega removal. See [D534](../d534/README.md), which does not establish any physical gauge factor or half-order correction. Historical report follows unchanged.
 
 
