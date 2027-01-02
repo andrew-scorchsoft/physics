@@ -7132,3 +7132,67 @@ why = "Scoped continuum control and an independent benchmark of an already known
 [[skip]]
 result = "R1324"
 why = "Scoped cutoff-uniform marked tangent-sector estimate using known oscillator and determinant ingredients; Sethi 2612.45589 develops the related energy comparison. Full rank-two joint continuum and physical source matching open."
+
+[[skip]]
+result = "R1325"
+why = "A scoped local momentum-jet and ordinary threshold bound built from prior ingredients. The physical hard uniformity and source matching remain open; no priority claim."
+
+[[skip]]
+result = "R1326"
+why = "Independent elementary reconstruction of the known fluxed D4 projector and related prior D391/D431 collective normalization. No priority claim."
+
+[[skip]]
+result = "R1327"
+why = "Conditional calibration of the already known Green–Gutperle conjecture, with a concrete absolute-source normalization obstruction. Not a physical eight-photon calculation and no priority claim."
+
+[[skip]]
+result = "R1328"
+why = "Self-contained application of ordinary positive Dirichlet energy and Gaussian oscillator bounds to one scoped common-DD displacement sector. No exhaustive prior-art search or priority claim."
+
+[[skip]]
+result = "R1329"
+why = "Conditional finite hard-cell estimate using known SFT, free-field sewing and theta ingredients. Remaining actual ghost/source transport and global chain unproved."
+
+[[skip]]
+result = "R1330"
+why = "Reduced source-shell diagnostic and explicit limitation, not the complete physical Ward identity; no priority claim."
+
+[[skip]]
+result = "R1331"
+why = "Independent actual PCO/sewing check and finite contact diagnostic for the earlier D431 scalar disk, using established SWY and Sen/Witten ingredients. No independent priority claim or paper; useful as evidence within the conditional instanton argument."
+
+[[skip]]
+result = "R1332"
+why = "Independent confirmation of D431 neutral consistency coefficients using known EFT matching and anticipated modular totals. Not a charged result or novelty claim."
+
+[[skip]]
+result = "R1333"
+why = "Scoped exact free-source transport diagnostics built from known SWY Clifford and MSV homotopy ingredients; no physical marked matching or priority claim."
+
+[[skip]]
+result = "R1334"
+why = "Scoped compact canonical ghost norm using standard bosonisation, free-ghost determinants and Gaussian bounds; not a proof of the full physical quantum chain and no priority claim."
+
+[[skip]]
+result = "R1335"
+why = "Sufficient local soft-embedding and exchange diagnostic, using standard soft symmetry and Landau–Yang; physical string source representative not proved."
+
+[[skip]]
+result = "R1337"
+why = "Known Sen/SWY finite exceptional treatment and a direct Gaussian scaling application to the retained polynomial ledger; no claim of original normalisation or exhaustive priority search."
+
+[[skip]]
+result = "R1338"
+why = "Exact scoped free BCFT shape/contact and norm diagnostic, built from standard target rotation, free modes and canonical homotopies. The complete microscopic marked source and physical coefficient remain open."
+
+[[skip]]
+result = "R1339"
+why = "Finite discrete PCO-section and detached vertical edge diagnostic supplementing D394. No complete physical gauge amplitude, paper or priority claim."
+
+[[skip]]
+result = "R1340"
+why = "Scoped independent combination of known mixed twisted-boson form factor, spin charges and DBI residue. No priority claim; use as a source normalization check."
+
+[[skip]]
+result = "R1341"
+why = "Conditional retained-state source-dictionary diagnostic; actual projected Fock/BRST transport is open and the free-strip geometry is a separate check. No standalone theorem about the physical Berry curvature or priority claim."
