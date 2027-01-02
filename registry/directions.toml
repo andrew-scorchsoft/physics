@@ -7158,3 +7158,15 @@ searched = "2 January 2027: actual marked free annulus scalar determinant/ghost-
 notes = "explorations/five-track-audit/g49-subleading/d501/README.md"
 outcome = "R1436: exact genuine single-R Schottky angular mean and nonzero Q² excess over uniform torus contour. R1437: selected relative all-level ordinary compact trace via actual single-R vertical difference with ground normalization and converged numerical higher-level residual; other quantum/source cells and physical coefficient unresolved."
 verdict = "partial"
+
+[[direction]]
+id = "D517"
+title = "Does the actual inherited neutral 33 delta packet complete the relative endpoint?"
+status = "active"
+question = "Resolve the D509 selected neutral collision with actual separately inherited NS and R PCOs and the D476 finite auxiliary packet, at the target W² topology."
+why = "A delta-supported contractible source cannot be handled by the continuum inverse or physical-cohomology census alone."
+first = "Compute spinwise separating ghost/aux elliptic relation for different placements, match actual B.1 product contours and finite-volume BPZ, and audit the target ground-state inventory."
+kill = "Wrong pure spin branch, missing inherited point or X0 contour, wrong sew weight, ordinary q=0 inverse or broader physical conclusion invalidates the result."
+from = ["R1448", "R1449", "R1454", "R1455", "R1386", "R1387"]
+spark = "Complete the specific neutral q=0 endpoint correction in H4."
+closest = "D473 spin kernel, D476 auxiliary, D483 neutral composed B.1 germs, D501/509 relative form; SWY 2602.21281v1, MSV 1907.10632v2."
