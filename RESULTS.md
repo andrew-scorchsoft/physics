@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (142 records)
+- [R1201-1400](RESULTS-1201-1400.md) (149 records)
 
 ## Index
 
@@ -1317,6 +1317,13 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1346"></a> [R1346](RESULTS-1201-1400.md#r1346) | In the canonical real free RNS/MSV pictures, the closed ghost-number-one affine Killing jet is BRST closed as a distribution. The tree one-open disk… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d457/KILLING.md) |
 | <a id="r1347"></a> [R1347](RESULTS-1201-1400.md#r1347) | An exact unmarked quantum BV measure with a correctly calibrated tree scalar shift suffices to fix its complete nonlinear effective gauge-source… | ❌ False |  | [notes](explorations/five-track-audit/g49-subleading/d457/PUSHFORWARD.md) |
 | <a id="r1348"></a> [R1348](RESULTS-1201-1400.md#r1348) | In the regular real zero-momentum symmetry-equivariant chart, the stipulated preserved-supercharge affine vacuum cohomology slots vanish; the surviving… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d457/S-CONTACT.md) |
+| <a id="r1349"></a> [R1349](RESULTS-1201-1400.md#r1349) | In the actual canonical P=1 mixed NS W,Wbar plus one D3 wave annulus in a tame regular common geometrical sewing chart, there is at most one… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d458/P1-ANNULUS.md) |
+| <a id="r1350"></a> [R1350](RESULTS-1201-1400.md#r1350) | For free real Euclidean scalar fluctuations on a compact regular bordered surface and disjoint admissible local coordinate discs, the point-plane-wave… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d458/P1-ANNULUS.md) |
+| <a id="r1351"></a> [R1351](RESULTS-1201-1400.md#r1351) | For the large anchored rotation λ_R=ρ(r/R) Ωx, a longitudinal massless torque-dipole tensor with divergence −Ω′∂δ gives exact shell −2 Tr(ΩᵀΩ′) even… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d459/README.md) |
+| <a id="r1352"></a> [R1352](RESULTS-1201-1400.md#r1352) | For the extra unscaled metric B2,2 tilt mark in the stated canonical finite polynomial chart, explicit exponent r≥0 and relative budget two give E≤2,… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d459/README.md) |
+| <a id="r1353"></a> [R1353](RESULTS-1201-1400.md#r1353) | The zero-momentum canonical raised Ramond antifield on the mixed closed gauge/open D-instanton disk yields a nonzero Goldstino source projection of… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d459/GOLDSTINO.md) |
+| <a id="r1354"></a> [R1354](RESULTS-1201-1400.md#r1354) | For a stable open degeneration tree of an actual mixed disk with 2P external BCC and at most one bulk mark, contract DD/mixed edges. There are C≤P… | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d460/DISK-TREES.md) |
+| <a id="r1355"></a> [R1355](RESULTS-1201-1400.md#r1355) | All P0–4 disk classes permitted by D447's finite power budget have jointly controlled projected tangent q Gaussian and degree-seven real retained jets… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d460/DISK-TREES.md) |
 
 ## Details
 

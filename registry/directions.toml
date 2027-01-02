@@ -6452,3 +6452,51 @@ searched = "2 January 2027: primary published sources and related.py under Killi
 notes = "explorations/five-track-audit/g49-subleading/d457/README.md"
 outcome = "R1346: actual canonical closed Killing parameter is BRST closed as a first affine distributional jet and its tree one-open disk and closed descent have the same scalar translation normalization, including full anchored boundary shape+spin current. R1347: quantum BV pushforward exact conditional identity with an explicit countermodel to fixing the nonlinear gauge source by its tree shift. R1348: conditional preserved-S affine cohomology and regular cubic contact ledger. Complete physical marked chain, quantum LSZ/vacuum, large gauge and instanton boundaries remain open."
 verdict = "partial"
+
+[[direction]]
+id = "D458"
+title = "Can the one-pair marked annulus have a uniform hard jet in the charged locality test?"
+status = "done"
+question = "Can the actual P=1 W,Wbar plus one ordinary D3 wave annulus and its simultaneous mixed, NN, DD and closed collars have a tame real-displacement hard bound through seven external momentum derivatives?"
+why = "This covers a source-bearing topology outside D456 P0, and tests the physical locality premise in the D425/D431 protection route without presuming zero."
+first = "Enumerate coloured cycle and bridge momentum restrictions; derive the actual projected mixed boundary and bulk Gaussian from free-field local radii and compare with the full real compact Green covariance."
+kill = "A missing independent continuous momentum, unsupported Gaussian/radius factor, surviving retained pole, or large-separation source transport defect defeats the proposed uniform hard envelope."
+from = ["R1325", "R1344"]
+spark = "Andrew asked for further native Dot work towards the strongest useful physical result; D456's P0 bound left actual source-bearing P≥1 annuli open."
+closest = "D447, D449, D450, D451, D454, D456; SWY 2602.21281v1 (2.14–17), (A.36–40), (B.1); MSV 1907.10632v2 §§2,5; Sen 1609.00459 §4."
+searched = "2 January 2027: related.py under mixed annulus/source locality and D-instanton projected seam momentum, D447–D456 and cited primary BCFT/SFT normalization. No standalone priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d458/README.md"
+outcome = "R1349: source-bearing W,Wbar and one D3 wave annulus yields at most one continuous tangent four-vector (cycle/bridge), or closed normal six plus at most one tangent four-vector. Exact twisted and general compact real covariance-circle radius factors give strict projected internal momentum Gaussian. In a tame regular geometrical chart with full common projected subtraction, degree-seven local jet and r>=10,E<=-6 radial margin follow. Full coloured source/measure, other mixed topologies and complete L remain open."
+verdict = "partial"
+
+[[direction]]
+id = "D459"
+title = "Does the actual extra large Killing gauge mark leave a target-space boundary in the hard tilt identity?"
+status = "done"
+question = "Can the D457 large anchored tilt parameter be removed in the actual extra metric-mark hard Ward amplitude after common light subtraction, or does a massless shell prevent this?"
+why = "The physical light–gravity protection route needs a genuine tilt Ward identity, not only a tree boundary-current calibration or distributional Killing ghost. This tests a remaining target-space boundary independently of the retained instanton radial shell."
+first = "Derive a real Fourier Gaussian gauge regulator, exact massless torque-dipole shell and matched long/short fixture. Count the separate unscaled metric B2,2 retained budget and P0 tree topology, and independently check the canonical tree supersymmetry ghost disk."
+kill = "A nonzero supposedly hard shell after complete light subtraction with the stipulated regular coefficients, a wrong extra-mark coupling budget, or a failure of the canonical ghost pairing."
+from = ["R1344", "R1346", "R1348", "R1349"]
+spark = "Andrew wanted continuing parallel native research towards the real physical light–gravity proof; D457's local Killing current and incomplete quantum source exposed an actual large-gauge limit."
+closest = "D447, D449, D451, D452, D453, D456 P0, D457 KILLING; MSV 1907.10632v2 §§1–2,5; Sen 1609.00459 §4, 2002.04043 §§2–3, 1508.02481 (2.34–38); SWY 2602.21281v1."
+searched = "2 January 2027: targeted prior repository source/locality paths and primary SFT Wilsonian, free ghost and Ward sources. Known Fourier/Green and Goldstino ingredients; no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d459/README.md"
+outcome = "Exact longitudinal massless torque dipole survives the large gauge shell; full common short subtraction restores its vanishing, with additional tangent-delta, packet and shrinking-gap limit diagnostics. The extra unscaled B2,2 finite-polynomial retained moment and regular P0 hard graph bound suffice for an anchored or jointly tested Gaussian shell under stated assumptions. The canonical Goldstino tree dual disk independently checks relative magnitude and reflected signs. Full quantum physical Ward and matching remain open (R1351–53)."
+verdict = "partial"
+
+[[direction]]
+id = "D460"
+title = "How many independent ordinary momenta can a charged mixed disk carry?"
+status = "done"
+question = "For every D447-admitted disk with P≤4 external mixed pairs, can stable coloured sewing graphs and actual compact projector Gaussian estimates control all tangent integrations and degree-seven jets?"
+why = "D458 provides an exact P1 Gaussian and general local-circle covariance. P2 and the source-free higher BCC disks may have multiple mixed arcs and ordinary NN bridges without topological graph loops."
+first = "Contract DD/mixed edges, use cyclic BCC incidence and the mixed forest to count Dinst-bearing components, prove exact tangent incidence rank and P2 lower-disk classification, and combine with actual internal-radius covariance and retained source budget."
+kill = "A stable disk tree with more than P−1 independent NN momenta, a P2 maximal-rank lower mixed disk with more than two BCC, or a remaining projected Gaussian/source-weight obstruction in the stated chart."
+from = ["R1328", "R1334", "R1344", "R1349", "R1350"]
+spark = "Andrew's continuing Dot research requested genuine physically motivated progress on D431 locality, not only restricted algebra."
+closest = "D447, D449, D451–452, D456 P0-ANNULUS, D458 P1-ANNULUS; SWY 2602.21281v1; MSV 1907.10632v2 §§2,5."
+searched = "2 January 2027: tools/active.py and related.py, primary SWY mixed spectrum/field weights and geometric open/closed sewing; inherited D458 real Gaussian review. No priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d460/README.md"
+outcome = "R1354: exact tangent rank 4(C−1)≤4(P−1) by mixed forest incidence, maximal-rank two-BCC lower disks, P2 one-path case. R1355: every D447-admitted P0–4 disk class has a joint projected tangent Gaussian and degree-seven real retained jet in the specified regular common geometric hard-section/tame source chart, with explicit exterior moment margin. Other topologies and actual physical source matching remain."
+verdict = "partial"
