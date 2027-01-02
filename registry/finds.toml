@@ -7212,3 +7212,11 @@ why = "Topology-specific scoped hard annulus bound using established geometric s
 [[skip]]
 result = "R1345"
 why = "Conditional canonical BV source and retained shell power diagnostic, not proof of global quantum supersymmetry or a standalone priority claim."
+
+[[skip]]
+result = "R1346"
+why = "Scoped actual tree source calibration and free closed Killing descent from standard canonical RNS/MSV ingredients. Quantum matching and noncompact large Ward remain open; no novelty or standalone paper claim."
+
+[[skip]]
+result = "R1348"
+why = "Conditional canonical source-cohomology and regular cubic Ward bookkeeping using known Sen and SWY ingredients. Not a physical half-order theorem or priority claim."

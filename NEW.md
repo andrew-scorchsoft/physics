@@ -5107,6 +5107,8 @@ Every result that still stands is either above or here.
 | [R1343](RESULTS.md#r1343) | Explicit application of established Shale–Stinespring implementability to the fractional-mode Fourier frame. A concrete restriction on a naive transport prescription, not a physical anomaly or priority claim. |
 | [R1344](RESULTS.md#r1344) | Topology-specific scoped hard annulus bound using established geometric sewing, free Gaussian radii and projected tensor methods. Common full physical source remains open; no priority claim. |
 | [R1345](RESULTS.md#r1345) | Conditional canonical BV source and retained shell power diagnostic, not proof of global quantum supersymmetry or a standalone priority claim. |
+| [R1346](RESULTS.md#r1346) | Scoped actual tree source calibration and free closed Killing descent from standard canonical RNS/MSV ingredients. Quantum matching and noncompact large Ward remain open; no novelty or standalone paper claim. |
+| [R1348](RESULTS.md#r1348) | Conditional canonical source-cohomology and regular cubic Ward bookkeeping using known Sen and SWY ingredients. Not a physical half-order theorem or priority claim. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |
