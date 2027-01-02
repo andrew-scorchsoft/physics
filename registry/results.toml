@@ -11114,3 +11114,12 @@ checked = "read"
 claim = "On the corrected H1 real Hermitian matrix cycle with B1 bounds and fixed positive C, actual SWY C.15 weights, complex bilinear FI and Fourier source give a jointly entire integral at every fixed rank. Relative trace masses preserve strict negative dyadic shell exponents. The undeformed limit is compact-uniform when C^(1/4)δ→0 and scaled FI/source stay compact. It disagrees with the known C.24 JK polynomial F_k(c)/c for real c>0 and k≥2."
 why = "Exact cubic even damping via the sharp trace bound, orthogonal hierarchical colour decomposition, full Pfaffian mass-edge expansion with actual χ and fundamental row deletions, and homogeneous ordinary/Berezin rescaling. Independently hostile-read and exact arithmetic checked. D308's already known JK polynomial yields the comparison."
 weak = "Assumes corrected H1/B1 action, cohomological source match and fixed normalised auxiliary orientation, not literal printed mixed coupling. No C→∞-first comparison, uniform rank claim, physical marked source, OSFT cycle, complete boundary current or half-order decision. No novelty or specialist validation claim."
+
+[[result]]
+id = "R1312"
+exploration = "explorations/five-track-audit/g49-subleading/d441/README.md"
+status = "proved"
+checked = "read"
+claim = "At fixed positive FI, the generic-mass equivariant Chern–Weil density on the actual centred rank-three Hilbert scheme has signed exhaustion 4/3 (core), 3c/2 (2+1 end), and c²/6 (fully separated cone), with c=(a−M)(b−M)/(ab). Fixed separated rank-four 2+2 and 2+1+1 tubes give 9c/8 and 3c²/4."
+why = "Carron's QALE product charts, equivariant connection and torus-form transgression, explicit anisotropic EH tightness, weighted Jacobi Gaussian and disjoint angular partition. A hostile AI reader checked the comparison and requested smoothing and counting clarifications; arithmetic checks cover the angular powers and coefficients."
+weak = "The total partition polynomial is known from Carlsson–Okounkov and the bulk divisor sum from DHK and R748; the additional assignment is signed geometric boundary weight. Rank-four tube limits are iterated, not a full exhaustion; generic-mass absolute variation, full all-rank recursion and physical finite-C pushforward are not proved. Final textual refinements not separately reviewed; no specialist review."

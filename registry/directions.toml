@@ -6148,3 +6148,35 @@ searched = "2 January 2027. Related-work tool with equivariant regulator and Pfa
 notes = "explorations/five-track-audit/g49-subleading/d440/README.md"
 outcome = "The sharp known matrix inequality admits a direct spectral-cut proof also for arbitrary complex second and third matrices. The actual C.15 deformation is uniformly removable for each fixed rank on the corrected H1 cycle, with jointly entire fixed-C integral, controlled scaled limit and the known all-charge JK discrepancy. Marked physical OSFT cycle, sources and boundary transport remain open."
 verdict = "partial"
+
+[[direction]]
+id = "D441"
+title = "Can generic-mass equivariant escape be assigned to individual quotient strata?"
+status = "done"
+question = "For the positive-FI centred rank-one Hilbert scheme, can the collapsing generic-mass Euler representative be decomposed geometrically into separate cluster contributions rather than merely expanded as a partition polynomial?"
+why = "The known total equivariant character does not identify where its mass escapes. Resolving the boundary representative would give a sharp quotient-side test for any proposed matching of the microscopic regulator."
+first = "Use the actual Nakajima metric product charts, the explicit rank-two boundary calculation and common equivariant Chern-Weil transgression to calculate the rank-three 2+1 and fully separated channels, then test equal-size clusters."
+kill = "A finite signed remainder from a hierarchical region, an unaccounted mass in the transgression, or an overlap-counting error would defeat the claimed decomposition."
+from = ["R748"]
+spark = "D435 resolves the anisotropic rank-two escape on the quotient. R748 gives the bulk Euler integral independently; Carlsson–Okounkov gives the whole equivariant character. Neither assigns its generic-mass escape to actual rank-three ends."
+closest = "Carron 0811.3870 Theorem B and §3, Carlsson–Okounkov 0801.2565 Corollary 1, Dorey–Hollowood–Khoze hep-th/0105090 (4.8–4.10), and repository g49-all-k/PROOF.md, D308 and D435."
+searched = "2 January 2027: repository related searches for Hilbert scheme, boundary clusters, Gauss–Bonnet and divisor sums; primary-source readback and public search of QALE, Hilbert schemes, bulk Euler density and asymptotic strata."
+notes = "explorations/five-track-audit/g49-subleading/d441/README.md"
+outcome = "The actual rank-three QALE metric admits a signed generic-mass boundary replacement in one common representative. The 2+1 contribution is 3c/2 and the fully separated cone c²/6; the remaining core 4/3 agrees with the already known R748. Fixed separated rank-four tubes give 9c/8 and 3c²/4. A recursive all-stratum extension is a roadmap only."
+verdict = "PARTIAL. Rank-three signed exhaustion and rank-four separated tubes. No full rank-four or physical regulator claim."
+
+[[direction]]
+id = "D442"
+title = "Does the transverse T-dual real worldline exclude additional marked holonomy sectors?"
+status = "done"
+question = "Can the physical leading four-photon source select the real D(-1)/D3 matrix contour by reduction from the D0/D4 canonical holonomy integral?"
+why = "This is independent of the expected divisor sum and would strengthen the physical contour premise shared by G49 and the charge-two graviton/photon comparison."
+first = "Use the transverse T-dual small scaled circle window and the actual marked dotted-gaugino saturation to test angular sectors in a real finite-mode quantum mechanics."
+kill = "A leading angular contribution on the bounded light chart despite all retained trace rows, or an unbounded-field, string-mode or compactification contribution, defeats the respective reduction claim."
+from = []
+spark = "Andrew asked for parallel Dot routes to the strongest defensible result while Claude tackles the direct half-order and superembedding questions; D307/D308 distinguish real H1 from the actual physical contour."
+closest = "D307 REAL-THIMBLE and ALL-K-REGULATOR, D308 CYCLE-REFEREE and NORMAL-FORM; Hwang–Yi 1704.08285v2 §§4,6; Dorey–Hollowood–Khoze hep-th/0105090 §4 and Appendix A; SWY 2602.21281v1 §4."
+searched = "2 January 2027: repository D0/D4 and holonomy searches, primary arXiv, GitHub and Zenodo searches for ADHM holonomy saddles and marked saturation. Scoped known-mechanism diagnostic, not novelty claim."
+notes = "explorations/five-track-audit/g49-subleading/d442/README.md"
+outcome = "At each fixed rank, finite Fourier band and bounded remaining light coordinates, orthogonal hierarchical dotted trace rows and the actual leading bosonic marking give a normalized absolute angular tail O_k(L^-11). A canonical T-dual overlap window and local real zero-mode limit are identified. No uniformity over all scalar fields, infinite modes, full string oscillators or physical compactification/source matching; the global physical contour and half-order remain open."
+verdict = "partial"
