@@ -366,6 +366,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D440 · Does the actual C.15 real-contour regulator commute with removal at every fixed charge?](#d440) | Done | Can the rank-two C.15 continuity argument of D435 be extended to every fixed rank, with the actual odd masses and a controlled combined limit of the coupling and regulator? |
 | Not yet | [D441 · Can generic-mass equivariant escape be assigned to individual quotient strata?](#d441) | Done | For the positive-FI centred rank-one Hilbert scheme, can the collapsing generic-mass Euler representative be decomposed geometrically into separate cluster contributions rather than merely expanded as a partition polynomial? |
 | Not yet | [D442 · Does the transverse T-dual real worldline exclude additional marked holonomy sectors?](#d442) | Done | Can the physical leading four-photon source select the real D(-1)/D3 matrix contour by reduction from the D0/D4 canonical holonomy integral? |
+| Not yet | [D443 · Can the T-dual marked worldline control both scalar and angular tails?](#d443) | Done | Does the actual leading four-photon marked finite Fourier-band T-dual quantum mechanics admit a joint scalar and holonomy bound beyond the bounded-light result of D442? |
 | Not yet | [D45 · How much randomness do the two Bell settings need?](#d45) | Done | For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
@@ -5651,6 +5652,21 @@ Can the physical leading four-photon source select the real D(-1)/D3 matrix cont
 - **What we saw:** Andrew asked for parallel Dot routes to the strongest defensible result while Claude tackles the direct half-order and superembedding questions; D307/D308 distinguish real H1 from the actual physical contour.
 - **Closest published work:** D307 REAL-THIMBLE and ALL-K-REGULATOR, D308 CYCLE-REFEREE and NORMAL-FORM; Hwang–Yi 1704.08285v2 §§4,6; Dorey–Hollowood–Khoze hep-th/0105090 §4 and Appendix A; SWY 2602.21281v1 §4. Searched: 2 January 2027: repository D0/D4 and holonomy searches, primary arXiv, GitHub and Zenodo searches for ADHM holonomy saddles and marked saturation. Scoped known-mechanism diagnostic, not novelty claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d442/README.md](explorations/five-track-audit/g49-subleading/d442/README.md)
+
+<a id="d443"></a>
+### D443 · Can the T-dual marked worldline control both scalar and angular tails?
+
+**Not scored yet · Done**
+
+Does the actual leading four-photon marked finite Fourier-band T-dual quantum mechanics admit a joint scalar and holonomy bound beyond the bounded-light result of D442?
+
+- **Why it matters:** A uniform real-cycle reduction would address a remaining physical contour premise of G49 independently of the expected divisor sum.
+- **First step:** Combine D440/B1 scalar clusters with D442 angular trace rows, challenge longitudinal nonzero Fourier modes and test marked winding determinants.
+- **What would kill it:** An unbounded scalar or nonzero longitudinal mode that defeats the proposed power count requires repair; distinguish a row counterexample from integrated divergence.
+- **How it ended:** R1313: conditional full joint O(L^-6) leading marked tail at ranks one and two in a fixed finite band on the chosen nonresonant angular lift. Longitudinal counterexample to naive weights, repaired by scalar and odd frames. At higher ranks moderate-scale bounds only. Independent bounded-light Fourier-band, wrapped-source and normalized quotient-fibre diagnostics sharpen the remaining joint continuum/physical matching problem.
+- **What we saw:** Andrew requested another native Dot swarm after the D442 merge; the joint scalar and angular escape is the smallest remaining bound in that route.
+- **Closest published work:** D442, D440, D441, G49 B1a-c; Hwang–Yi arXiv:1704.08285v2; Dorey–Hollowood–Khoze hep-th/0105090; SWY 2602.21281v1. Searched: 2 January 2027: D442/D440/D441 and live branch scan, transverse T-dual ADHM holonomy and leading marked source papers.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d443/README.md](explorations/five-track-audit/g49-subleading/d443/README.md)
 
 <a id="d45"></a>
 ### D45 · How much randomness do the two Bell settings need?

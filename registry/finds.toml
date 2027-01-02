@@ -7068,3 +7068,7 @@ why = "Conditional all-fixed-rank extension of actual regulator continuity, rely
 [[skip]]
 result = "R1312"
 why = "Scoped geometric assignment of an already known equivariant character to rank-three quotient ends, extending D435. Useful as a regulator test, but no complete novelty search or physical matching; credit Carron, Carlsson–Okounkov, DHK and R748."
+
+[[skip]]
+result = "R1313"
+why = "Scoped conditional finite-band marked worldline estimate extending the known D0/D4 and H-saddle mechanisms; full continuum and physical transport open, focused rather than exhaustive priority search."
