@@ -11648,3 +11648,21 @@ checked = "again"
 claim = "For the distinct all-raised horizontal TT analytic offshell continuation at constant radii, the mixed disk numerator is −4πΓ(−x)/Γ(−x/2)^2=πx+O(x³), x=α' q²/2: its massless residue vanishes but the canceled-propagator contact survives at target ε². In the regular nonnegative marked-weight ledger the charge-one diagonal external corrections start ε⁸ and are above the listed B1,2, B1,3 and B2,2 targets; a neutral linear open-to-bulk cloud of order ε² must instead remain a matched light graph."
 why = "Actual half-integer boson and spin singlet correlators, normal momentum signs and exact beta integral, codimension-six Gaussian stubs, canonical disk/closed/W weights and protected one-particle conversion. Independent hostile review and symbolic tests."
 weak = "A chart-specific regular numerator and conditional source-order count, not actual missing mass correction. PCO, BRST defect and radius transport prevent adding this slope to R1368 unaltered; full physical LSZ and quantum vacuum still open."
+
+[[result]]
+id = "R1372"
+exploration = "explorations/five-track-audit/g49-subleading/d470/README.md"
+status = "proved"
+checked = "again"
+claim = "In the stated charge-one attached SWY B.8 separated BCFT chart, the rank-one first normal-displacement h coefficient of each cyclic W4 horizontal amplitude is +u²/(2C_D) (π/(2K(x)))²/[x(1−x)]. Its exact primitive is −π K(1−x)/K(x). B.1 x(q)=4a q/(a+q)², a=4α², gives DD retained-subtracted ordinary integral ℓ=log(4a) with full D3 continuum, or ℓ−π²/ℓ after removing the actual D3 ground continuum. B.2 ξ¹ exchange scales α^-4h in the same attached chart. The corresponding displayed action contributions give relative −4[log α+ℓ−π²/ℓ] h in the two-ground-projected convention."
+why = "Actual finite-separation normal PCO matter OPE, canonical ghost ordering and rank-one spin/twist tensor, independent scalar pole normalization, exact elliptic Legendre relation and Möbius plumbing, actual mixed-cubic regular Green and conformal radius Gaussian, direct tangent-vector Fierz zero. Independent hostile reader reproduced sign, factors and both continuum/logarithmic cuts; executable fixtures pass."
+weak = "Coefficientwise first h derivative of the selected off-shell horizontal chart and its displayed ordinary/projected and exceptional contributions, not a general off-shell vertex completion, canonical source/density transfer or physical amplitude. Chart-dependent stubs and retained finite contact must be transported; known twist/current machinery credited. No specialist or priority claim."
+
+[[result]]
+id = "R1373"
+exploration = "explorations/five-track-audit/g49-subleading/d470/README.md"
+status = "proved"
+checked = "again"
+claim = "The coincident rank-one horizontal two-normal-scalar/four-W interior with PCOs fused on both W and both zero-momentum normal currents vanishes. In the geometric T-dual boundary-current deformation, keeping each W PCO at z=b+s while truncating its incoming translated boundary arc at b−δ produces exact endpoint factor s/(s+δ); current double-pole integration and the fused ghost zero leave the normal PCO coefficient r/√2 if δ→0 before fusion, but zero if the order is reversed. Both endpoint contacts reproduce the entire separated elliptic kernel of R1372 with the second-order expansion factorial canceled by the two assignments."
+why = "Direct common-DD current and twist/spin factorization, orientation charges on the two Dinst arcs, exact primitive and local conformal coordinate cutoff ratio, independent hostile algebra/normalization check and symbolic limiting fixtures."
+weak = "Geometric normal-ordered marginal boundary deformation and one chosen coincident horizontal interior only. It does not prove the canonical unintegrated six-open completed SFT collision/vertical/retained/exceptional chain or actual W-dependent nonlinear physical position κ, its BV density and marked source. No physical c_half or priority claim."

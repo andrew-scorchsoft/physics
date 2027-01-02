@@ -396,6 +396,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D467 · Does the neutral D3 vacuum tadpole actually shift the retained W-pair mass at half order?](#d467) | Done | Can the complete ordinary level-zero closed D3 source, including its ghost scalar and RR fields, generate a target-order mixed two-point mass at coincidence in a common glued chart, and do ordinary external LSZ shifts enter at that order? |
 | Not yet | [D468 · Can a direct rigid Chan–Paton Haar quotient bypass the finite gauge ghost normalization?](#d468) | Done | At charge one, does exact linear CP conjugation with known compact phase period determine the same quantum reduced gauge density in a fixed canonical geometric SFT chart, without the nonlinear marked gauge-row map? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
+| Not yet | [D470 · Calibrate the separated mixed quartic curvature and the coincident position contact](#d470) | Done | Can the actual rank-one mixed W4 disk at finite normal displacement be differentiated and matched to the coincident two-normal-scalar contact, distinguishing the geometric boundary-current coordinate from the canonical quantum position/source map? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
 | Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
 | Not yet | [D52 · Where is the centre of the mean-square transition?](#d52) | Done | With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it? |
@@ -6157,6 +6158,22 @@ For the orbit reaching the origin, do the B and C series give the same contribut
 - **What we saw:** The B and C values agree in the 48-case comparison even where D separates. The common limit leaves exponentially small differences undecided.
 - **Closest published work:** 2612.35637 §§3.1.4 and D.2.3. The rank-two pair is isomorphic. Eghrari, Fazzi and Krawczyk (2612.11902) §4.2 give low-rank matches, some one-to-two. A full-index identity would leave orbit matching open. Searched: 27 December 2026. Checked 2612.11902 §4.2, 2307.08391 and the S-duality search in explorations/bethe-cardy/prior-work.md. We found no all-rank identity for this particular orbit.
 - **Working notes:** [explorations/bethe-cardy](explorations/bethe-cardy)
+
+<a id="d470"></a>
+### D470 · Calibrate the separated mixed quartic curvature and the coincident position contact
+
+**Not scored yet · Done**
+
+Can the actual rank-one mixed W4 disk at finite normal displacement be differentiated and matched to the coincident two-normal-scalar contact, distinguishing the geometric boundary-current coordinate from the canonical quantum position/source map?
+
+- **Why it matters:** D465 supplies a finite source-map countermodel and D466 a pure radius transport. A direct worldsheet curvature and endpoint contact can calibrate the missing nonlinear relative position map.
+- **First step:** Calculate the attached SWY B.8 four-BCC normal branch and both projected seams, with explicit current-PCO endpoint order of limits; compare the coincident six-open interior.
+- **What would kill it:** A different scalar residue or physical completed canonical endpoint term would defeat the proposed map identification; the actual density/source partners must not be omitted.
+- **How it ended:** R1372: exact separated attached horizontal rank-one W4 derivative via normal-normal PCO branch, elliptic integral, pure DD retained logarithm and actual D3 continuum ground subtraction; explicit exceptional ξ¹ radius contribution in the same chosen chart. R1373: coincident fused-χ six-open interior vanishes, but exact geometric boundary-current endpoint order of limits supplies the full normal branch; canonical unintegrated six-open completed contact, nonlinear quantum density and source map remain open.
+- **Grows from:** [R1362](RESULTS.md#r1362), [R1365](RESULTS.md#r1365), [R1366](RESULTS.md#r1366), [R1371](RESULTS.md#r1371)
+- **What we saw:** Andrew asked for independent parallel progress on the actual remaining microscopic source/measure matching alongside Claude.
+- **Closest published work:** SWY 2602.21281v1 Appendix B and A.22–40; Mattiello–Sachs 1803.07500; Kiermaier–Okawa 0708.3394; D450/D463/D465/D466/D468. Searched: 2 January 2027: mixed W4 twist, finite transverse separation, boundary displacement current, local source and primary twist/marginal deformation literature. No priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d470/README.md](explorations/five-track-audit/g49-subleading/d470/README.md)
 
 <a id="d48"></a>
 ### D48 · Can we bound the signed point growth rate tightly at fixed smearing?

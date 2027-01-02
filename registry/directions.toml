@@ -6630,3 +6630,19 @@ searched = "2 January 2027: related.py under tadpole, Schiffer, mixed mass and d
 notes = "explorations/five-track-audit/g49-subleading/d467/README.md"
 outcome = "R1368: entire ordinary level-zero massless D3 boundary-source disk gives zero W-pair mass at coincidence in a specified symmetric B.1 inherited chart, including NSNS tensor, antisymmetric ghost scalar, RR and algebraic exceptional partners. R1369: a distinct all-raised horizontal continuation yields slope pi x, exhibiting a finite canceled-propagator contact of target order; ordinary charged diagonal LSZ shifts are too high in the stated regular source ledger. Actual hard massive annulus, complete physical quantum vacuum/source chart and uniform separation remain open."
 verdict = "partial"
+
+[[direction]]
+id = "D470"
+title = "Calibrate the separated mixed quartic curvature and the coincident position contact"
+status = "done"
+question = "Can the actual rank-one mixed W4 disk at finite normal displacement be differentiated and matched to the coincident two-normal-scalar contact, distinguishing the geometric boundary-current coordinate from the canonical quantum position/source map?"
+why = "D465 supplies a finite source-map countermodel and D466 a pure radius transport. A direct worldsheet curvature and endpoint contact can calibrate the missing nonlinear relative position map."
+first = "Calculate the attached SWY B.8 four-BCC normal branch and both projected seams, with explicit current-PCO endpoint order of limits; compare the coincident six-open interior."
+kill = "A different scalar residue or physical completed canonical endpoint term would defeat the proposed map identification; the actual density/source partners must not be omitted."
+from = ["R1362", "R1365", "R1366", "R1371"]
+spark = "Andrew asked for independent parallel progress on the actual remaining microscopic source/measure matching alongside Claude."
+closest = "SWY 2602.21281v1 Appendix B and A.22–40; Mattiello–Sachs 1803.07500; Kiermaier–Okawa 0708.3394; D450/D463/D465/D466/D468."
+searched = "2 January 2027: mixed W4 twist, finite transverse separation, boundary displacement current, local source and primary twist/marginal deformation literature. No priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d470/README.md"
+outcome = "R1372: exact separated attached horizontal rank-one W4 derivative via normal-normal PCO branch, elliptic integral, pure DD retained logarithm and actual D3 continuum ground subtraction; explicit exceptional ξ¹ radius contribution in the same chosen chart. R1373: coincident fused-χ six-open interior vanishes, but exact geometric boundary-current endpoint order of limits supplies the full normal branch; canonical unintegrated six-open completed contact, nonlinear quantum density and source map remain open."
+verdict = "partial"

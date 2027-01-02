@@ -5131,6 +5131,8 @@ Every result that still stands is either above or here.
 | [R1369](RESULTS.md#r1369) | Exact offshell chart diagnostic and conventional coupling-order comparison. Its slope is not a chart-invariant mass coefficient or novelty claim. |
 | [R1370](RESULTS.md#r1370) | Exact finite proper BV counterexample to proposed flat Haar bypass; the field-dependent gauge-volume effect is explicit primary prior art and no new physical coefficient is computed. |
 | [R1371](RESULTS.md#r1371) | Actual mixed cubic corroborates D345's positive-weight spectator normalization and D466 external-stub map. Known finite contact and D311 radial insertion, not an independent new physical gauge coefficient. |
+| [R1372](RESULTS.md#r1372) | Selected off-shell four-mixed-field chart derivative using established mixed twist, elliptic and sewing data. A finite physical displacement/source calibration is useful, but no priority or standalone physical amplitude claim. |
+| [R1373](RESULTS.md#r1373) | Explicit geometric marginal-current and fused-PCO order-of-limits comparison using standard free CFT. The actual canonical projected six-open contact remains open. No priority claim. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |
 | [R144](RESULTS.md#r144) | Short conditional consequence of the point-rate result on a separate branch. Keep with the detector work until that input is reviewed. |
