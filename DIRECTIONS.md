@@ -404,6 +404,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D474 · What are the actual zero-level no-b0 Ramond seam contacts in the asymmetric annulus Ward?](#d474) | Done | Does X0 annihilation of the asymmetric physical mixed R primary remove all retained and vertical Ramond boundary terms? |
 | Not yet | [D475 · Which source-free odd scalar half-order terms survive rank-one representation selection and Berezin saturation?](#d475) | Done | Can the possible inverse radial scalar terms from homogeneous weight-six λ/μ vertices be classified and the D471 saturated scalar coordinate quotient extended without admitting a false logarithmic tail? |
 | Not yet | [D476 · Can the leading ordinary pure D3 separating auxiliary contact be matched with its true 33 momentum normalization?](#d476) | Done | Does the D473 local separating ghost/auxiliary identity survive the NN zero-momentum channel, before decompactifying the pure D3 annulus? |
+| Not yet | [D478 · Can the genuine off-shell scalar ADHM Q test close the neutral auxiliary primitive boundary loophole?](#d478) | Done | In the centred rank-one actual leading equivariant ADHM model, can manifest scalar off-shell auxiliary selection exclude D369's borderline homotopy primitive and establish an absolute finite polynomial Ward theorem including auxiliary source marks? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
 | Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
 | Not yet | [D52 · Where is the centre of the mean-square transition?](#d52) | Done | With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it? |
@@ -6293,6 +6294,22 @@ Does the D473 local separating ghost/auxiliary identity survive the NN zero-mome
 - **What we saw:** Andrew asked continued actual annulus source closure by separate independent routes.
 - **Closest published work:** D473, D474, D470, D463; SWY 2602.21281v1 (2.14–16), A.31–40, B.1–4; MSV 1907.10632v2; Sen 1408.0571v4. Searched: 2 January 2027: primary canonical compact NN/DD normalization, cyclic disk BPZ and continuum tadpole; previous local separating contact credited. No priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d476/README.md](explorations/five-track-audit/g49-subleading/d476/README.md)
+
+<a id="d478"></a>
+### D478 · Can the genuine off-shell scalar ADHM Q test close the neutral auxiliary primitive boundary loophole?
+
+**Not scored yet · Done**
+
+In the centred rank-one actual leading equivariant ADHM model, can manifest scalar off-shell auxiliary selection exclude D369's borderline homotopy primitive and establish an absolute finite polynomial Ward theorem including auxiliary source marks?
+
+- **Why it matters:** D369 proved the pair homotopy but its own audit left neutral auxiliary primitivization at the borderline. D475 eliminated dangerous pure scalar odd powers; a direct off-shell neutral Q census tests whether the previously conditional polynomial argument can be made strict without assuming the actual physical source is already rectified.
+- **First step:** Use actual DHK/SWY pair action and Billo normal supercharge, enumerate all pure neutral manifest scalar off-shell weight-six terms, test their exact Qχ variation, apply the fundamental-ideal shell bound and derive the exact auxiliary source Gaussian contacts.
+- **What would kill it:** A missed neutral scalar invariant, vanishing Dλ³ test, unpaired auxiliary or nonzero boundary in the claimed finite class defeats the corresponding conditional theorem; untransported W mark must not be identified with an auxiliary-source Ward.
+- **How it ended:** R1388: within a common actual leading off-shell Q and manifest neutral scalar polynomial completion, exact neutral weight-six auxiliary Q census excludes the D369 borderline primitive and yields strict fundamental-ideal or explicit affine F boundary suppression, including finite auxiliary-source marks. R1389: exact conditional H Gaussian triangle and Wick contacts; a leading weight-four Q-exact H² toy has zero full H-source moments but nonzero bare u^(2n) marks. Actual physical off-shell rectification, finite-flux source/LSZ, quantum Haar density and uniform remainder remain open.
+- **Grows from:** [R1374](RESULTS.md#r1374), [R1375](RESULTS.md#r1375), [R1380](RESULTS.md#r1380), [R1381](RESULTS.md#r1381)
+- **What we saw:** Andrew asked independent Dot research to attack the remaining physical protection premises and use exact checks; revisit earlier D369's neutral boundary gap using the new scalar classification.
+- **Closest published work:** D369 COHOMOLOGY/AUDIT-INTEGRATED, D370 EFFECTIVE-TRACE/AUDIT, D425 CHARGE, D367, D466, D470, D475; DHK hep-th/0011247v2 §4 (4.1–7); SWY 2602.21281v1 (2.26),(4.10–19), C.7/C.10–13; Billo hep-th/0211250v1 (2.28). Searched: 2 January 2027: related.py and previous D367/D369/D370/D425 reports under equivariant Q and neutral auxiliary boundary, direct primary DHK/SWY/Billo pair conventions and prior Gaussian sign; existing localization and Gaussian algebra credited.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d478/README.md](explorations/five-track-audit/g49-subleading/d478/README.md)
 
 <a id="d48"></a>
 ### D48 · Can we bound the signed point growth rate tightly at fixed smearing?

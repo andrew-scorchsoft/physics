@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (181 records)
+- [R1201-1400](RESULTS-1201-1400.md) (183 records)
 
 ## Index
 
@@ -1356,6 +1356,8 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1385"></a> [R1385](RESULTS-1201-1400.md#r1385) | In the stated ordered R/NS double-cubic vertical boundary two actual ghost-number/picture assignments survive, giving rational endpoint primitives p… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d474/README.md) |
 | <a id="r1386"></a> [R1386](RESULTS-1201-1400.md#r1386) | In the finite periodic tangent four-torus of volume V, NN zero-momentum BCC identity projection is C_D/(C3 V) by cyclic mixed BPZ normalization, with… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d476/README.md) |
 | <a id="r1387"></a> [R1387](RESULTS-1201-1400.md#r1387) | In the named finite-volume matched pure-33 leading local separating chart, the raw vertical ghost factor and algebraic ξ¹ source equal −M33 N_V B0… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d476/README.md) |
+| <a id="r1388"></a> [R1388](RESULTS-1201-1400.md#r1388) | In the finite centred rank-one ADHM polynomial model with actual common leading off-shell equivariant Q, its manifest neutral Spin(6)×SU(2) scalar… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d478/README.md) |
+| <a id="r1389"></a> [R1389](RESULTS-1201-1400.md#r1389) | For the actual rank-one leading SWY normalized auxiliary contour D=iH with H real, conditional H has Gaussian mean ig0 W and covariance v, where… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d478/README.md) |
 
 ## Details
 

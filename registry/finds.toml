@@ -7368,3 +7368,11 @@ why = "Finite-volume canonical BPZ and heat-trace normalization benchmark, not a
 [[skip]]
 result = "R1387"
 why = "Leading local pure-33 separating companion in a specified matched chart, physical finite seam remains uncomputed."
+
+[[skip]]
+result = "R1388"
+why = "Finite explicit neutral representation/Q census and shell refinement of prior known equivariant localization and D369 boundary test. Physical common quantum charge/source measure still conditional; no standalone priority or full amplitude claim."
+
+[[skip]]
+result = "R1389"
+why = "Exact ordinary Gaussian source transport and a finite leading counterexample to an untransported bare mark. Actual physical flux/source identification remains missing; no priority claim."
