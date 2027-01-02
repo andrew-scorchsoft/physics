@@ -6180,3 +6180,19 @@ searched = "2 January 2027: repository D0/D4 and holonomy searches, primary arXi
 notes = "explorations/five-track-audit/g49-subleading/d442/README.md"
 outcome = "At each fixed rank, finite Fourier band and bounded remaining light coordinates, orthogonal hierarchical dotted trace rows and the actual leading bosonic marking give a normalized absolute angular tail O_k(L^-11). A canonical T-dual overlap window and local real zero-mode limit are identified. No uniformity over all scalar fields, infinite modes, full string oscillators or physical compactification/source matching; the global physical contour and half-order remain open."
 verdict = "partial"
+
+[[direction]]
+id = "D443"
+title = "Can the T-dual marked worldline control both scalar and angular tails?"
+status = "done"
+question = "Does the actual leading four-photon marked finite Fourier-band T-dual quantum mechanics admit a joint scalar and holonomy bound beyond the bounded-light result of D442?"
+why = "A uniform real-cycle reduction would address a remaining physical contour premise of G49 independently of the expected divisor sum."
+first = "Combine D440/B1 scalar clusters with D442 angular trace rows, challenge longitudinal nonzero Fourier modes and test marked winding determinants."
+kill = "An unbounded scalar or nonzero longitudinal mode that defeats the proposed power count requires repair; distinguish a row counterexample from integrated divergence."
+from = []
+spark = "Andrew requested another native Dot swarm after the D442 merge; the joint scalar and angular escape is the smallest remaining bound in that route."
+closest = "D442, D440, D441, G49 B1a-c; Hwang–Yi arXiv:1704.08285v2; Dorey–Hollowood–Khoze hep-th/0105090; SWY 2602.21281v1."
+searched = "2 January 2027: D442/D440/D441 and live branch scan, transverse T-dual ADHM holonomy and leading marked source papers."
+notes = "explorations/five-track-audit/g49-subleading/d443/README.md"
+outcome = "R1313: conditional full joint O(L^-6) leading marked tail at ranks one and two in a fixed finite band on the chosen nonresonant angular lift. Longitudinal counterexample to naive weights, repaired by scalar and odd frames. At higher ranks moderate-scale bounds only. Independent bounded-light Fourier-band, wrapped-source and normalized quotient-fibre diagnostics sharpen the remaining joint continuum/physical matching problem."
+verdict = "partial"

@@ -5040,6 +5040,7 @@ Every result that still stands is either above or here.
 | [R1310](RESULTS.md#r1310) | Known sharp Hermitian inequality (Monnier 2005, Alekseev–Petrov 2003); independent elementary cut proof and complex extension are useful checks, no priority claim. |
 | [R1311](RESULTS.md#r1311) | Conditional all-fixed-rank extension of actual regulator continuity, relying on earlier H1/B1 estimates; the JK arithmetic is known, physical cycle and source transport are open, and the final application has no exhaustive priority check. |
 | [R1312](RESULTS.md#r1312) | Scoped geometric assignment of an already known equivariant character to rank-three quotient ends, extending D435. Useful as a regulator test, but no complete novelty search or physical matching; credit Carron, Carlsson–Okounkov, DHK and R748. |
+| [R1313](RESULTS.md#r1313) | Scoped conditional finite-band marked worldline estimate extending the known D0/D4 and H-saddle mechanisms; full continuum and physical transport open, focused rather than exhaustive priority search. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |

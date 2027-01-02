@@ -11123,3 +11123,12 @@ checked = "read"
 claim = "At fixed positive FI, the generic-mass equivariant Chern–Weil density on the actual centred rank-three Hilbert scheme has signed exhaustion 4/3 (core), 3c/2 (2+1 end), and c²/6 (fully separated cone), with c=(a−M)(b−M)/(ab). Fixed separated rank-four 2+2 and 2+1+1 tubes give 9c/8 and 3c²/4."
 why = "Carron's QALE product charts, equivariant connection and torus-form transgression, explicit anisotropic EH tightness, weighted Jacobi Gaussian and disjoint angular partition. A hostile AI reader checked the comparison and requested smoothing and counting clarifications; arithmetic checks cover the angular powers and coefficients."
 weak = "The total partition polynomial is known from Carlsson–Okounkov and the bulk divisor sum from DHK and R748; the additional assignment is signed geometric boundary weight. Rank-four tube limits are iterated, not a full exhaustion; generic-mass absolute variation, full all-rank recursion and physical finite-C pushforward are not proved. Final textual refinements not separately reviewed; no specialist review."
+
+[[result]]
+id = "R1313"
+exploration = "explorations/five-track-audit/g49-subleading/d443/README.md"
+status = "conditional"
+checked = "read"
+claim = "In the corrected leading periodic D0/D4 quantum mechanics with fixed finite Fourier band, B1 bounds, a largest-gap real holonomy lift and the SWY four-bosonic-bilinear marking, the normalized absolute joint tail of all retained modes at charges one and two is O(L^-6) uniformly as s tends to zero. The resulting stipulated model has the real H1 marked zero-mode limit."
+why = "Energy-sublevel B1 boxes, exact Haar lift, far fundamental weights and scalar-adapted Sylvester shift with unit bosonic Jacobian; first-order finite-band odd-frame repair counters an exact longitudinal-mode obstruction. Independent hostile reader verified completed rank-two archive and exact Laurent arithmetic checks passed."
+weak = "Fixed finite Fourier band on the chosen lift, corrected leading action and B1, not the full physical OSFT cycle or a gauge-covariant continuum regulator. Uniform bounded-light Fourier removal is separate, all-rank ultra-tail, physical source and compactification transport, relative mixed string phase, absolute normalization and half-order remain open. No specialist validation or novelty claim."
