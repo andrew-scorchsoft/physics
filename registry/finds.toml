@@ -7044,3 +7044,15 @@ why = "Restricted direct-curvature compact-cell and representation checks, with 
 [[skip]]
 result = "R1300"
 why = "Metric-sector source normalization and a pointwise diagnostic, not a complete nonlinear supersymmetric classification or independent physical coefficient. No priority claim."
+
+[[skip]]
+result = "R1301"
+why = "A controlled comparison on one specified real-cycle completion, using earlier H1 and known residue arithmetic. Physical cycle/source matching and priority remain open."
+
+[[skip]]
+result = "R1302"
+why = "Known Euler and bulk values, with a refined explicit generic-weight quotient representative and cutoff control. No priority or physical matrix-cycle claim."
+
+[[skip]]
+result = "R1303"
+why = "Restricted formal trace selection and conditional connected subtraction. No computed physical marked boundary residue or priority claim."
