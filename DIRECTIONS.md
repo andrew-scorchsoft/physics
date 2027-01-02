@@ -373,6 +373,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D445 · Does the next four-photon term on a D3-brane share the curvature function?](#d445) | Idea | At order D⁶F⁴, is the coefficient of stu the same modular function E_{3/2} that LSWY find for D⁴RF²? |
 | Not yet | [D446 · Can the joint marked rank-two worldline bound survive continuum Fourier removal?](#d446) | Done | Can the global real rank-two marked D0/D4 bound of D443 be made uniform in Fourier cutoff, or can a specific remaining ultraviolet or longitudinal obstruction be exhibited? |
 | Not yet | [D45 · How much randomness do the two Bell settings need?](#d45) | Done | For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other? |
+| Not yet | [D450 · Do the missed scalar disk and neutral logarithm checks survive common sewing and independent normalization?](#d450) | Done | Does the D431 half-order repair's two-scalar mixed disk remain momentum independent when its physical D3 and mixed collars and PCO transition are retained, and do the three neutral logarithms have the stated open/bulk normalization? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
 | Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
@@ -5768,6 +5769,22 @@ For a fixed pure state and a prescribed statistical strength, how much informati
 - **What we saw:** F02 uses independence when it averages the information extracted by an advance measurement. A relative entropy comparison could account for that step.
 - **Closest published work:** Van Dam, Gill and Grünwald (quant-ph/0307125, definitions 5 and 6) distinguish correlated and independent games. Searched: 27 December 2026. Statistical strength, correlated questions, setting entropy and measurement dependence on arXiv and the web.
 - **Working notes:** [explorations/bell-settings](explorations/bell-settings)
+
+<a id="d450"></a>
+### D450 · Do the missed scalar disk and neutral logarithm checks survive common sewing and independent normalization?
+
+**Not scored yet · Done**
+
+Does the D431 half-order repair's two-scalar mixed disk remain momentum independent when its physical D3 and mixed collars and PCO transition are retained, and do the three neutral logarithms have the stated open/bulk normalization?
+
+- **Why it matters:** A compact disk alone can carry a spurious slope; a common sewn on-shell result can test one specific assumption of the charged amplitude argument without invoking duality. Independently checking neutral logarithms tests a different necessary consistency relation.
+- **First step:** Rebuild the mixed disk from SWY free matter, spin and twist fields and both gluing-compatible PCO sections. Independently derive the neutral EFT cut coefficients.
+- **What would kill it:** Nonzero surviving linear momentum term in the matched scalar singlet or a mismatch of any of the six neutral coefficients.
+- **How it ended:** The actual mixed scalar singlet is constant in a sewn on-shell projection, with a necessary nonzero vertical seam and exact level-zero D3 inverse-propagator contact in SWY B.1 plumbing. Independent EFT neutral logs agree. Curvature interpolation holds conditionally; full physical charged source and relative annulus remain open (R1331, R1332).
+- **Grows from:** [R1318](RESULTS.md#r1318), [R1320](RESULTS.md#r1320)
+- **What we saw:** D431's referee found a missing half-order sector and left its own repair without a second reader. D449 isolates the need for actual common collar transport.
+- **Closest published work:** D431 REFEREE-MICRO, MICRO-CURVATURE and NEUTRAL-LOGS; D449 COLLARS; D315; SWY 2602.21281v1, Sen/Witten 1504.00609, LSWY 1503.02077v3. Searched: 2 January 2027: related.py with alternate names, primary mixed disk/twist, OSFT vertical integration, Born–Infeld and neutral EFT sources.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d450/README.md](explorations/five-track-audit/g49-subleading/d450/README.md)
 
 <a id="d47"></a>
 ### D47 · Do the B and C contributions agree exactly at finite rank?

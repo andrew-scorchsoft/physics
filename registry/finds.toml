@@ -7132,3 +7132,11 @@ why = "Scoped continuum control and an independent benchmark of an already known
 [[skip]]
 result = "R1324"
 why = "Scoped cutoff-uniform marked tangent-sector estimate using known oscillator and determinant ingredients; Sethi 2612.45589 develops the related energy comparison. Full rank-two joint continuum and physical source matching open."
+
+[[skip]]
+result = "R1331"
+why = "Independent actual PCO/sewing check and finite contact diagnostic for the earlier D431 scalar disk, using established SWY and Sen/Witten ingredients. No independent priority claim or paper; useful as evidence within the conditional instanton argument."
+
+[[skip]]
+result = "R1332"
+why = "Independent confirmation of D431 neutral consistency coefficients using known EFT matching and anticipated modular totals. Not a charged result or novelty claim."

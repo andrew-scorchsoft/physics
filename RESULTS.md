@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (118 records)
+- [R1201-1400](RESULTS-1201-1400.md) (120 records)
 
 ## Index
 
@@ -1293,6 +1293,8 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1322"></a> [R1322](RESULTS-1201-1400.md#r1322) | At relative order g_B, the five listed contributions to the charge-one amplitude that would signal a correction to D⁴F⁴ are +1, +3, −4, +6 and −6 in… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d431/ORDER-G-SUM.md) |
 | <a id="r1323"></a> [R1323](RESULTS-1201-1400.md#r1323) | The stipulated leading real rank-one periodic D0/D4 W⁴ marked worldline has a normalized absolute six-center tail O(L⁻⁶) uniform in Fourier band and… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d446/README.md) |
 | <a id="r1324"></a> [R1324](RESULTS-1201-1400.md#r1324) | For the leading real rank-two marked D0/D4 worldline, the unbounded tangent separation sector with all other static variables bounded has a normalized… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d446/TANGENT-RANK-TWO.md) |
+| <a id="r1331"></a> [R1331](RESULTS-1201-1400.md#r1331) | For the ordered on-shell coincident D3/D(−1) two-scalar mixed NS singlet disk, the full matched stripped amplitude is −1/2, with no linear momentum… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d450/DISK-AUDIT.md) |
+| <a id="r1332"></a> [R1332](RESULTS-1201-1400.md#r1332) | Independent leading noncompact D3 EFT matching reproduces D431's six neutral logarithmic coefficients: in the D⁴F⁴, D²RF² and R² channels the open loop… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d450/NEUTRAL-LOGS-AUDIT.md) |
 
 ## Details
 
