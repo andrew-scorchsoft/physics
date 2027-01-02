@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (169 records)
+- [R1201-1400](RESULTS-1201-1400.md) (171 records)
 
 ## Index
 
@@ -1344,6 +1344,8 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1373"></a> [R1373](RESULTS-1201-1400.md#r1373) | The coincident rank-one horizontal two-normal-scalar/four-W interior with PCOs fused on both W and both zero-momentum normal currents vanishes. In the… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d470/README.md) |
 | <a id="r1374"></a> [R1374](RESULTS-1201-1400.md#r1374) | In the saturated rank-one scalar density rho_m=u^(4+m)exp(−hu−cu²), c>0,m>=0, h real six-position norm squared and u single complex mixed doublet norm… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d471/SCALAR-QUOTIENT.md) |
 | <a id="r1375"></a> [R1375](RESULTS-1201-1400.md#r1375) | For a fixed separated geometric family with entire retained cluster excluded from the massive inverse and true positive-level stubs, the heavy mixed… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d471/REGULARITY.md) |
+| <a id="r1376"></a> [R1376](RESULTS-1201-1400.md#r1376) | For the specified compatible oriented first normal-spectator marked tree chain in D463, the actual fixed-q bare-BPZ α sweep yields… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d469/README.md) |
+| <a id="r1377"></a> [R1377](RESULTS-1201-1400.md#r1377) | For the same compatible oriented normal-spectator first cyclic word, exact axis and joint-corner analysis fixes the additive constant: A0(α)=P(α), for… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d469/ABSOLUTE.md) |
 
 ## Details
 

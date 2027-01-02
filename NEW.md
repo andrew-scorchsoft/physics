@@ -5135,6 +5135,8 @@ Every result that still stands is either above or here.
 | [R1373](RESULTS.md#r1373) | Explicit geometric marginal-current and fused-PCO order-of-limits comparison using standard free CFT. The actual canonical projected six-open contact remains open. No priority claim. |
 | [R1374](RESULTS.md#r1374) | Exact finite scalar coordinate quotient and conditional D470/D468 companion test use ordinary change of variables and Gamma moments. Actual full string scalar/odd/source coefficients missing; no standalone priority or physical half-order claim. |
 | [R1375](RESULTS.md#r1375) | Standard regular projected inverse and BV pushforward condition with actual inherited charged shell estimates. Quantum background equivalence and physical gauge/source still need proof; no priority claim. |
+| [R1376](RESULTS.md#r1376) | Exact relative coordinate/stub-family transport in a chosen off-shell marked tree; standard sewing, no physical gauge-density or priority claim. |
+| [R1377](RESULTS.md#r1377) | Absolute coefficient of one prescribed normal-spectator cyclic word only, with exact corner control. The physical completed observable remains open; not a standalone physical claim. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |
 | [R144](RESULTS.md#r144) | Short conditional consequence of the point-rate result on a separate branch. Keep with the detector work until that input is reviewed. |

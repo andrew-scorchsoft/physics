@@ -6662,3 +6662,19 @@ searched = "2 January 2027: related.py under background independence, homologica
 notes = "explorations/five-track-audit/g49-subleading/d471/README.md"
 outcome = "R1374: exact five-dimensional scalar correction jet modulo rank-four cubic equivariant divergences has one-dimensional invariant equal to normalized integrated moment I_m; explicit same-chart D470/D468 two-row diagnostic and common mark constraints. R1375: regular finite separated heavy jet and conditional BV transport erase unknown coordinate coefficients under the inherited shell ledger only if an actual common regular equivalence is established; gap/QME alone leaves a projected density class. Actual complete canonical six-open and gauge/source partners, nonlinear physical measure, odd/angular classes and local Ward remain open."
 verdict = "partial"
+
+[[direction]]
+id = "D469"
+title = "Determine the chart dependence and absolute first normal-spectator sewn gauge word"
+status = "done"
+question = "Can D463's exact bare-BPZ fixed-cut transport be completed, and can the first normal-spectator word's finite coefficient be obtained without fitting unstable large-cutoff data?"
+why = "The true quantum gauge-source map must distinguish off-shell coordinate dependence from physical density, and D463's retained polynomial cancellation left the finite ordinary coefficient open."
+first = "Derive the actual no-length-antighost ghost components and relative Schiffer signs, prove the common α-sweep relation, then test the absolute primitive using both compatible seam limits and joint-corner Laurent control."
+kill = "Unmatched canonical ghost orbits, nonuniform mixed corner singularities, or a wrong finite contact would prevent an absolute evaluation."
+from = ["R1356", "R1357", "R1366", "R1367"]
+spark = "Andrew requested continued microscopic native Dot research on the half-order source, with independent cross-checks."
+closest = "D394 EXCEPTIONAL-SIGN, D453 GAUGE-PENTAGON, D461 SIGN-AUDIT, D463 independent calibration; SWY 2602.21281v1 and Sen vertical sewing."
+searched = "2 January 2027: direct canonical ghost/BPZ/Schiffer and prior primary sewing checks. No priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d469/README.md"
+outcome = "R1376: relative first-word chart difference equals P(α2)−P(α1), with exact elementary rational/log potential; confirmed nonzero. R1377: independently fixes absolute first normal-word finite coefficient A0=P(α), using exact axis rational identities, parent/daughter orbit reductions and compatible joint-corner monomial-unit Laurent proof. Physical second word, parallel spectator, gauge measure and half-order correction remain open."
+verdict = "partial"

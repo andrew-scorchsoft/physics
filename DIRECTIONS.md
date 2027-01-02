@@ -395,6 +395,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D466 · Can the actual mixed external radius rescaling preserve the retained geometric source envelope?](#d466) | Done | What finite mixed field, density, scalar/photon and auxiliary/source companions accompany an additional B.1 external coordinate dilation, and can a lone inverse source factor spoil the real radial integral? |
 | Not yet | [D467 · Does the neutral D3 vacuum tadpole actually shift the retained W-pair mass at half order?](#d467) | Done | Can the complete ordinary level-zero closed D3 source, including its ghost scalar and RR fields, generate a target-order mixed two-point mass at coincidence in a common glued chart, and do ordinary external LSZ shifts enter at that order? |
 | Not yet | [D468 · Can a direct rigid Chan–Paton Haar quotient bypass the finite gauge ghost normalization?](#d468) | Done | At charge one, does exact linear CP conjugation with known compact phase period determine the same quantum reduced gauge density in a fixed canonical geometric SFT chart, without the nonlinear marked gauge-row map? |
+| Not yet | [D469 · Determine the chart dependence and absolute first normal-spectator sewn gauge word](#d469) | Done | Can D463's exact bare-BPZ fixed-cut transport be completed, and can the first normal-spectator word's finite coefficient be obtained without fitting unstable large-cutoff data? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
 | Not yet | [D470 · Calibrate the separated mixed quartic curvature and the coincident position contact](#d470) | Done | Can the actual rank-one mixed W4 disk at finite normal displacement be differentiated and matched to the coincident two-normal-scalar contact, distinguishing the geometric boundary-current coordinate from the canonical quantum position/source map? |
 | Not yet | [D471 · Can a regular collective-position equivalence bypass explicit calculation of its unknown coordinate coefficient?](#d471) | Done | Does a true projected massive gap near coincident Dinst/D3 establish the marked finite-chi background equivalence, and which exact scalar jet combination survives cubic coordinate/density transport? |
@@ -6144,6 +6145,22 @@ At charge one, does exact linear CP conjugation with known compact phase period 
 - **What we saw:** Andrew asked for serious parallel progress toward the physical protection result; use the established compact phase to test whether the remaining microscopic gauge calculation can be bypassed.
 - **Closest published work:** D311 GHOST, D345 NEUTRAL, D394 EXCEPTIONAL-SIGN, D453 GAUGE-PENTAGON, D463 and D466; SWY 2602.21281v1; Sen 2002.04043v2 §§3.1–3.3, 2012.11624v2 §6.4; Agmon et al. 2205.00609v1 Appendix C.1; MSV 1907.10632v2. Searched: 2 January 2027: related.py under gauge normalization and ghost Jacobian synonyms, active check and coordinated branch IDs, primary spectator and geometric SFT sources; no priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d468/README.md](explorations/five-track-audit/g49-subleading/d468/README.md)
+
+<a id="d469"></a>
+### D469 · Determine the chart dependence and absolute first normal-spectator sewn gauge word
+
+**Not scored yet · Done**
+
+Can D463's exact bare-BPZ fixed-cut transport be completed, and can the first normal-spectator word's finite coefficient be obtained without fitting unstable large-cutoff data?
+
+- **Why it matters:** The true quantum gauge-source map must distinguish off-shell coordinate dependence from physical density, and D463's retained polynomial cancellation left the finite ordinary coefficient open.
+- **First step:** Derive the actual no-length-antighost ghost components and relative Schiffer signs, prove the common α-sweep relation, then test the absolute primitive using both compatible seam limits and joint-corner Laurent control.
+- **What would kill it:** Unmatched canonical ghost orbits, nonuniform mixed corner singularities, or a wrong finite contact would prevent an absolute evaluation.
+- **How it ended:** R1376: relative first-word chart difference equals P(α2)−P(α1), with exact elementary rational/log potential; confirmed nonzero. R1377: independently fixes absolute first normal-word finite coefficient A0=P(α), using exact axis rational identities, parent/daughter orbit reductions and compatible joint-corner monomial-unit Laurent proof. Physical second word, parallel spectator, gauge measure and half-order correction remain open.
+- **Grows from:** [R1356](RESULTS.md#r1356), [R1357](RESULTS.md#r1357), [R1366](RESULTS.md#r1366), [R1367](RESULTS.md#r1367)
+- **What we saw:** Andrew requested continued microscopic native Dot research on the half-order source, with independent cross-checks.
+- **Closest published work:** D394 EXCEPTIONAL-SIGN, D453 GAUGE-PENTAGON, D461 SIGN-AUDIT, D463 independent calibration; SWY 2602.21281v1 and Sen vertical sewing. Searched: 2 January 2027: direct canonical ghost/BPZ/Schiffer and prior primary sewing checks. No priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d469/README.md](explorations/five-track-audit/g49-subleading/d469/README.md)
 
 <a id="d47"></a>
 ### D47 · Do the B and C contributions agree exactly at finite rank?
