@@ -7296,3 +7296,11 @@ why = "Exact finite proper BV counterexample to proposed flat Haar bypass; the f
 [[skip]]
 result = "R1371"
 why = "Actual mixed cubic corroborates D345's positive-weight spectator normalization and D466 external-stub map. Known finite contact and D311 radial insertion, not an independent new physical gauge coefficient."
+
+[[skip]]
+result = "R1368"
+why = "Scoped actual ordinary tree contribution in a chosen common chart, using known boundary states, PCO and sewing geometry. Quantum physical source/annulus remains open; no independent priority claim."
+
+[[skip]]
+result = "R1369"
+why = "Exact offshell chart diagnostic and conventional coupling-order comparison. Its slope is not a chart-invariant mass coefficient or novelty claim."

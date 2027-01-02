@@ -11630,3 +11630,21 @@ checked = "again"
 claim = "In a selected attached SWY B.1 mixed NS W/W* rigid gauge cubic with fixed canonical BPZ kinetic basis at common DD separation h, both W and c∂c dual are primary weight h. Relative row is alpha^(-2h), and extra inward external radius dilation multiplies a fixed-PCO row by e^(-2Lh). Its difference from one is proportional to the free EOM; it is not a physical nonlinear gauge-volume coefficient. If a genuine standalone density 1+βg_B u survived common transport, the four-source SWY radial insertion would be (64π/5)β√g_B as in D311."
 why = "Primary SWY B.1 maps, A.28 X0Y and mixed spectrum, actual CP/BPZ pairing and ghost primary weights, finite inverse-propagator limit and exact radial gamma moment. Independent hostile check. D345 prior positive-weight spectator radius behavior and D466 full external chart transport credited."
 weak = "Chosen attached off-shell cubic and exact radius comparison only; not an absolute phase or full physical cyclic gauge/source map. A field-dependent SFT-to-Haar normalization may be compensated in the actual quantum source chart. No priority or half-order decision."
+
+[[result]]
+id = "R1368"
+exploration = "explorations/five-track-audit/g49-subleading/d467/README.md"
+status = "conditional"
+checked = "again"
+claim = "In the specified coincident mixed W-pair tree disk with actual symmetric B.1 inherited PCOs, linear pure-disk germs and Möbius collar transport, the entire ordinary level-zero D3 boundary-source contribution vanishes. Its reflected NSNS matter tensor is proportional to cos(theta); its antisymmetric ghost scalar has one e^(±2i theta) matter branch and one exact −d[B_z(z−w)] Schiffer branch with equal endpoint constants 2. The normal momentum/radius factor (b_c/2)^x is constant; pure exceptional ghost partners have equal oriented finite constants and RR has an unpaired tangent twist."
+why = "Primary Billo boundary-state GSO expansion and MSV projection, exact SWY B.1 Möbius maps and chiral PCO correlators, local ghost conformal transport and Schiffer jets, independent primary hostile check and exact symbolic fixtures including exceptional Wick contractions."
+weak = "Entire ordinary level-zero closed source only in the named common symmetric geometrical tree chart at chi=0, not all massive closed levels, quantum compact/vertical/retained source-free annulus, any other offshell chart or full physical matched vacuum, LSZ and uniform source transport. No specialist or priority claim."
+
+[[result]]
+id = "R1369"
+exploration = "explorations/five-track-audit/g49-subleading/d467/README.md"
+status = "conditional"
+checked = "again"
+claim = "For the distinct all-raised horizontal TT analytic offshell continuation at constant radii, the mixed disk numerator is −4πΓ(−x)/Γ(−x/2)^2=πx+O(x³), x=α' q²/2: its massless residue vanishes but the canceled-propagator contact survives at target ε². In the regular nonnegative marked-weight ledger the charge-one diagonal external corrections start ε⁸ and are above the listed B1,2, B1,3 and B2,2 targets; a neutral linear open-to-bulk cloud of order ε² must instead remain a matched light graph."
+why = "Actual half-integer boson and spin singlet correlators, normal momentum signs and exact beta integral, codimension-six Gaussian stubs, canonical disk/closed/W weights and protected one-particle conversion. Independent hostile review and symbolic tests."
+weak = "A chart-specific regular numerator and conditional source-order count, not actual missing mass correction. PCO, BRST defect and radius transport prevent adding this slope to R1368 unaltered; full physical LSZ and quantum vacuum still open."

@@ -393,6 +393,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D464 · Can finite-momentum graviton decoupling fix the displacement soft jets without a large affine Ward?](#d464) | Done | In the D425 B1,3 comparison, can the actual finite-q BRST Ward and a single continuous reduced B2,2 soft remainder replace a separately normalized quantum affine scalar source and full Taylor expansion of B2,2? |
 | Not yet | [D465 · Can one actual tame canonical geometric sewing family be chosen without a frozen physical source?](#d465) | Done | Can canonical ghost-only sewing and a constructive relative vertical fill remove the inherited PCO margin gap in the finite charge-one geometric hard family, and what precisely remains of the physical collective coordinate/source map? |
 | Not yet | [D466 · Can the actual mixed external radius rescaling preserve the retained geometric source envelope?](#d466) | Done | What finite mixed field, density, scalar/photon and auxiliary/source companions accompany an additional B.1 external coordinate dilation, and can a lone inverse source factor spoil the real radial integral? |
+| Not yet | [D467 · Does the neutral D3 vacuum tadpole actually shift the retained W-pair mass at half order?](#d467) | Done | Can the complete ordinary level-zero closed D3 source, including its ghost scalar and RR fields, generate a target-order mixed two-point mass at coincidence in a common glued chart, and do ordinary external LSZ shifts enter at that order? |
 | Not yet | [D468 · Can a direct rigid Chan–Paton Haar quotient bypass the finite gauge ghost normalization?](#d468) | Done | At charge one, does exact linear CP conjugation with known compact phase period determine the same quantum reduced gauge density in a fixed canonical geometric SFT chart, without the nonlinear marked gauge-row map? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
@@ -6109,6 +6110,22 @@ What finite mixed field, density, scalar/photon and auxiliary/source companions 
 - **What we saw:** Andrew requested successive native Dot work on remaining physical source assumptions; after D462 the external mixed radius map is a definite residual local test.
 - **Closest published work:** D449 DISPLACEMENT/SHELL, D450 DISK-AUDIT, D451 SOURCE, D454/D455, D457 PUSHFORWARD, D458, D462; SWY 2602.21281v1 (2.14–18),(2.22–27),(3.3),(3.7), B.1; Billo et al hep-th/0511036v2 §3.3.1(3.37). Searched: 2 January 2027: related.py under mixed external stub dilation and retained Berezin source transport, direct primary SWY and Billo state conventions and existing SFT/BV contact literature. Standard change-of-variable ingredients credited; no priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d466/README.md](explorations/five-track-audit/g49-subleading/d466/README.md)
+
+<a id="d467"></a>
+### D467 · Does the neutral D3 vacuum tadpole actually shift the retained W-pair mass at half order?
+
+**Not scored yet · Done**
+
+Can the complete ordinary level-zero closed D3 source, including its ghost scalar and RR fields, generate a target-order mixed two-point mass at coincidence in a common glued chart, and do ordinary external LSZ shifts enter at that order?
+
+- **Why it matters:** D457/D464 require a matched quantum vacuum and finite-momentum Ward. The mixed W-pair tadpole scales at half-order even when an ordinary metric perturbation appears to cost more.
+- **First step:** Check MSV boundary-state projection, actual SWY B.1 radii and PCO and exceptional auxiliary partners against exact disk matter/ghost correlators and compare ordinary background and LSZ coupling weights.
+- **What would kill it:** A missing ordinary massless boundary-state component, wrong ghost Schiffer derivative, incompatible inherited local maps or surviving finite regular source defeats the scoped cancellation.
+- **How it ended:** R1368: entire ordinary level-zero massless D3 boundary-source disk gives zero W-pair mass at coincidence in a specified symmetric B.1 inherited chart, including NSNS tensor, antisymmetric ghost scalar, RR and algebraic exceptional partners. R1369: a distinct all-raised horizontal continuation yields slope pi x, exhibiting a finite canceled-propagator contact of target order; ordinary charged diagonal LSZ shifts are too high in the stated regular source ledger. Actual hard massive annulus, complete physical quantum vacuum/source chart and uniform separation remain open.
+- **Grows from:** [R785](RESULTS.md#r785), [R1346](RESULTS.md#r1346), [R1349](RESULTS.md#r1349), [R1360](RESULTS.md#r1360)
+- **What we saw:** Andrew requested successive independent Dot work on the physical half-order and quantum matching rather than assuming protection.
+- **Closest published work:** D314 NSNS-GLUE-REVIEW, SOFT-CONTACT; D347 GHOST; D373; D386 OPEN-SEPARATING; D447/D457/D458/D462/D464; SWY 2602.21281v1 B.1, A.28, A.36–40; Billo et al hep-th/9802088v2 (2.14–16),(2.26); MSV 1907.10632v2 (1.24),(2.1–3); Sen 1508.02481v2 §§2–4. Searched: 2 January 2027: related.py under tadpole, Schiffer, mixed mass and dilaton, then primary boundary state, SFT and twist correlators. Earlier scalar and unmarked vacuum checks credited; no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d467/README.md](explorations/five-track-audit/g49-subleading/d467/README.md)
 
 <a id="d468"></a>
 ### D468 · Can a direct rigid Chan–Paton Haar quotient bypass the finite gauge ghost normalization?

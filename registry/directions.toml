@@ -6614,3 +6614,19 @@ searched = "2 January 2027: related.py under gauge normalization and ghost Jacob
 notes = "explorations/five-track-audit/g49-subleading/d468/README.md"
 outcome = "R1370: exact CP-invariant proper quantum BV model, even with quantum-BV-exact phase generator and equal compact orbits, has a nontrivial induced Haar density and distinct normalized expectation. R1371: actual separated mixed W/W* gauge cubic in selected attached SWY B.1 chart has relative alpha^(-2h), precisely a free-EOM finite contact not a physical gauge period. Known Sen field-dependent gauge Jacobian mechanism credited; physical nonlinear D463 gauge row or equivalent quantum source/density pushforward remains necessary."
 verdict = "partial"
+
+[[direction]]
+id = "D467"
+title = "Does the neutral D3 vacuum tadpole actually shift the retained W-pair mass at half order?"
+status = "done"
+question = "Can the complete ordinary level-zero closed D3 source, including its ghost scalar and RR fields, generate a target-order mixed two-point mass at coincidence in a common glued chart, and do ordinary external LSZ shifts enter at that order?"
+why = "D457/D464 require a matched quantum vacuum and finite-momentum Ward. The mixed W-pair tadpole scales at half-order even when an ordinary metric perturbation appears to cost more."
+first = "Check MSV boundary-state projection, actual SWY B.1 radii and PCO and exceptional auxiliary partners against exact disk matter/ghost correlators and compare ordinary background and LSZ coupling weights."
+kill = "A missing ordinary massless boundary-state component, wrong ghost Schiffer derivative, incompatible inherited local maps or surviving finite regular source defeats the scoped cancellation."
+from = ["R785", "R1346", "R1349", "R1360"]
+spark = "Andrew requested successive independent Dot work on the physical half-order and quantum matching rather than assuming protection."
+closest = "D314 NSNS-GLUE-REVIEW, SOFT-CONTACT; D347 GHOST; D373; D386 OPEN-SEPARATING; D447/D457/D458/D462/D464; SWY 2602.21281v1 B.1, A.28, A.36–40; Billo et al hep-th/9802088v2 (2.14–16),(2.26); MSV 1907.10632v2 (1.24),(2.1–3); Sen 1508.02481v2 §§2–4."
+searched = "2 January 2027: related.py under tadpole, Schiffer, mixed mass and dilaton, then primary boundary state, SFT and twist correlators. Earlier scalar and unmarked vacuum checks credited; no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d467/README.md"
+outcome = "R1368: entire ordinary level-zero massless D3 boundary-source disk gives zero W-pair mass at coincidence in a specified symmetric B.1 inherited chart, including NSNS tensor, antisymmetric ghost scalar, RR and algebraic exceptional partners. R1369: a distinct all-raised horizontal continuation yields slope pi x, exhibiting a finite canceled-propagator contact of target order; ordinary charged diagonal LSZ shifts are too high in the stated regular source ledger. Actual hard massive annulus, complete physical quantum vacuum/source chart and uniform separation remain open."
+verdict = "partial"

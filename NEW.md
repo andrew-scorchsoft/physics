@@ -5127,6 +5127,8 @@ Every result that still stands is either above or here.
 | [R1364](RESULTS.md#r1364) | Explicit finite canonical application of known convergent CFT sewing, MSV compatible quantum geometry and Sen–Witten relative endpoint vertical algebra. Physical integrated source chart still conditional; no standalone priority or physical coefficient claim. |
 | [R1366](RESULTS.md#r1366) | Exact chosen-chart ordinary sewing check reproduces established SWY leading quartic via the canonical ghost, twist and sewing structure; no physical gauge-period conclusion or priority claim. |
 | [R1367](RESULTS.md#r1367) | Scoped finite-cut numerical weighted residue and explicit missing-contact diagnostic; no settled A0 or physical transport. |
+| [R1368](RESULTS.md#r1368) | Scoped actual ordinary tree contribution in a chosen common chart, using known boundary states, PCO and sewing geometry. Quantum physical source/annulus remains open; no independent priority claim. |
+| [R1369](RESULTS.md#r1369) | Exact offshell chart diagnostic and conventional coupling-order comparison. Its slope is not a chart-invariant mass coefficient or novelty claim. |
 | [R1370](RESULTS.md#r1370) | Exact finite proper BV counterexample to proposed flat Haar bypass; the field-dependent gauge-volume effect is explicit primary prior art and no new physical coefficient is computed. |
 | [R1371](RESULTS.md#r1371) | Actual mixed cubic corroborates D345's positive-weight spectator normalization and D466 external-stub map. Known finite contact and D311 radial insertion, not an independent new physical gauge coefficient. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
