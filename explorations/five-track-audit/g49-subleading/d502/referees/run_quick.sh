@@ -8,6 +8,7 @@ regio(){ for f in check_regions check_annulus; do run regions $f.py || return 1;
 super(){ run superspace find_points.py && run superspace check_algebra.py && run superspace onshell_only.py && run superspace check_gauss.py || return 1
   run superspace test_ideal.py 1 1 400 99999 & a=$!; run superspace test_ideal.py 2 1 1000 8000; r=$?; wait $a || r=1; rm -f superspace/pts_k2.pkl superspace/jm.pkl; return $r; }
 loop(){ if sh loophole/run_all.sh > /dev/null 2>&1; then echo "PASS loophole"; else echo "FAIL loophole"; return 1; fi; rm -f loophole/A.pkl loophole/ker.pkl loophole/newcls.pkl; }
-pids=(); for j in infra gauge regio super loop; do $j & pids+=($!); done
+period(){ for f in toy_bv slices orbits real_uniqueness; do run period $f.py || return 1; done; }
+pids=(); for j in infra gauge regio super loop period; do $j & pids+=($!); done
 bad=0; for p in "${pids[@]}"; do wait $p || bad=1; done
 [ $bad = 0 ] && echo ALL PASS; exit $bad

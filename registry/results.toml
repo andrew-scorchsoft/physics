@@ -6548,10 +6548,10 @@ weak = "Needs the extended master equation for the light modes with γ₊=0, loc
 id = "R1474"
 exploration = "explorations/five-track-audit/g49-subleading/d502/README.md"
 status = "conditional"
-checked = "author"
-claim = "A BV change of variables can shift the one-instanton integral unless the gauge period is read from a charged spectator string. The raw spectator rate is not invariant either: c z*z̄* moves it by 2 Pf χ plus an auxiliary term, whose averages at F⁰, F², F⁴ relative to leading are in the ratio 1 : 2/3 : 8/15, without touching the instanton's own action. Read modulo trivial symmetries of the spectator as well, the period is fixed by the instanton's action and a coincident D(-1) and a second D3 agree."
-why = "Exact counterexamples and responses in two engines. The coincident D(-1) spectator is one charged hypermultiplet with an inert SU(2)_L index, so its complex equals that of a second D3 without flux."
-weak = "The repair adds a condition to SWY's leading rule. Separated D(-1) spectators are not covered."
+checked = "again"
+claim = "For one D(-1) on one D3 at relative order √g_B, the spectator's raw charge rate does not fix the gauge volume: the allowed generator c z*z̄* shifts it by 2 Pf χ plus an auxiliary term, with averages at F⁰, F², F⁴ relative to leading in the ratio 1 : 2/3 : 8/15, without changing the instanton's own action. Rescalings of the gauge parameter and trivial symmetries change the gauge law independently, so their split is unique. If adding trivial symmetries does not change the gauge-divided integral, every BV-exact correction has zero net response, and a coincident D(-1) and a second D3 agree."
+why = "Exact responses in two engines, and exact ranks 23 + 2 + 5 for the 30 ghost-free generators, with joint rank 7 for the gauge-law changes. A toy model shows that the assumption is needed: there an allowed map changes the integral while every string keeps its exact rigid phase rotation."
+weak = "The invariance under trivial symmetries is assumed, not derived from string field theory. First order in the correction, inert F, charge one. Separated D(-1) spectators are not covered."
 
 [[result]]
 id = "R1475"

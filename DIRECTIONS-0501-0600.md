@@ -32,7 +32,7 @@ In the finite light BV complex with all eight common supersymmetry ghosts, the r
 - **Why it matters:** D478 is conditional on a common rectified scalar charge; D485, D486 and D491 show that massive ghosts spoil that assumption. A computation with all antifields and ghosts needs no rectified charge: any consistent massive source, map or measure must be one of its classes.
 - **First step:** Build the leading extended master action, verify its master equation exactly, enumerate invariant cochains of weight six with g_B of weight four, and compute kernel, image and integrated functional by exact linear algebra; repeat blind with independent code.
 - **What would kill it:** A surviving class with a nonzero integrated four-flux response, a failure of the leading quantum master equation, or a boundary term in the canonical-transformation invariance.
-- **How it ended:** R1472: supersymmetry and the master equation alone allow consistent deformations once the photon's superpartners are kept. R1473: worldsheet topology leaves only changes of variables. R1474: those have no response if the gauge period is read from a spectator modulo trivial symmetries. So the relative half-order correction vanishes if six stated hypotheses hold. None is proved for the string.
+- **How it ended:** R1472: supersymmetry and the master equation alone allow consistent deformations once the photon's superpartners are kept. R1473: worldsheet topology leaves only changes of variables. R1474: those have no net response if trivial symmetries do not change the gauge-divided integral. So the relative half-order correction vanishes if six stated hypotheses hold. None is proved for the string.
 - **Grows from:** [R1404](RESULTS.md#r1404), [R1416](RESULTS.md#r1416)
 - **What we saw:** D369 BV-CHARGE asked for the full field, antifield and ghost complex in place of the field-only homotopy.
 - **Closest published work:** D312, D369, D471, D475, D478, D485; SWY 2602.21281v1; MSV 1907.10632v2; Sen 1508.02481. Searched: 2 January 2027: repository cohomology, BV, Ward and localisation notes; full external search by a separate agent (PRIOR.md), and two web searches on the final claim. No earlier relative correction or vanishing proof found.
@@ -331,14 +331,14 @@ Verify the unrestricted and allowed closed classes using all source multiplet in
 
 **Not scored yet · Idea**
 
-Sen and SWY divide by the gauge volume, with the period read from a string ending on a spectator brane. At the next order that string's charge depends on the other fields, and the raw rate changes under c z*z̄*. Derive the correct period from string field theory: is it the rate modulo trivial symmetries of every mode, including the spectator?
+Sen and SWY divide by the gauge volume, with the period read from a string ending on a spectator brane. At the next order that string's charge depends on the other fields, and the raw rate changes under c z*z̄*. Does adding a trivial symmetry to the gauge law leave the gauge-divided integral unchanged, as independence of the string vertices would require?
 
 - **Why it matters:** Every next-order D-instanton amplitude with charged zero modes needs this rule. In charge-one D⁴F⁴ it is one of the six conditions for the relative half-order correction to vanish.
-- **First step:** Compute the c(Fw)w* row next to the D506 rows on the mixed string, and compare its ratio with the one that a trivial symmetry requires. In parallel, redo Sen's period argument with a term c z*z̄* present.
+- **First step:** Compute the disk coupling c D z z* (and its partner on w). If it vanishes for some choice of vertices, Sen's own argument applies. Also compare the c(Fw)w* row with the D506 rows, where a trivial symmetry requires a fixed ratio.
 - **What would kill it:** A published rule at next order, or an explicit amplitude in which two coincident spectators give different answers after trivial symmetries are removed.
 - **Grows from:** [R1474](RESULTS.md#r1474)
 - **What we saw:** Andrew asked whether the second D3 used in D502 measures the same higher-order period as SWY's second D(-1). A referee then showed that the raw rate is not invariant.
-- **Closest published work:** Sen 2012.11624 §6.4 and 2101.08566; SWY 2602.21281 §2; D506. Searched: 2 January 2027: arXiv and web on D-instanton gauge volume beyond leading order, and the repository.
+- **Closest published work:** Sen 2012.11624 §6.4 and 2101.08566; SWY 2602.21281 §2; D506. Searched: 2 January 2027: the papers citing Sen 2012.11624 (54) and 2101.08566 (61) on INSPIRE by title, about twenty opened, and the repository. None treats a nonzero trivial part.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d502/README.md](explorations/five-track-audit/g49-subleading/d502/README.md)
 
 <a id="d527"></a>

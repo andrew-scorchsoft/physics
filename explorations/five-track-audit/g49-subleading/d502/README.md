@@ -12,7 +12,7 @@ Three things changed on the way, and each one is a correction to an argument tha
 
 1. **Supersymmetry and the master equation are not enough.** Treating the photon flux F as inert gives an empty classification, which the repository already had. That treatment is wrong at nonzero photon momentum. With the D3 gaugino, scalar and ghost partners of F included, consistent deformations exist and one of them moves the F⁴ coefficient (section 3).
 2. **Worldsheet topology removes them.** At order 1/g_B there is one boundary circle. A D3 source can then appear only together with a D(−1)–D3 string. No deformation obeys both this rule and the master equation, except changes of variables (section 4).
-3. **"Only a change of variables" does not mean "no effect".** There is an exact counterexample. It is cured by defining the gauge volume with a spectator string, as Sen and SWY do, plus one further condition that we had to add (section 5).
+3. **"Only a change of variables" does not mean "no effect".** There is an exact counterexample. It is cured by defining the gauge volume with a spectator string, as Sen and SWY do, plus one further assumption (section 5).
 
 The nonzero massive Ramond source of D496 and [D503](../d503/README.md) feeds one row of the effective action. That row can be shifted freely by two changes of variables with zero response, so it is not a physical correction on its own (section 6).
 
@@ -75,7 +75,7 @@ Since S₆ = δK in the enlarged complex, set γ = φ = ψ = c₃ = 0 at the end
 
 "S₆ = δK, so the integral is unchanged" is **FALSE** in general. With N = w̄w, the generator c ε w\*w̄\* + N c c\* maps an exactly U(1)-invariant action to itself plus gN, and the integral changes. The reason is that the gauge orbits over w ≠ 0 form a nontrivial circle bundle, so no gauge slice closes ([gauge-volume report](referees/gauge-volume/REPORT.md)). On a naive slice a change of variables can look like a correction of 0.43 √g. That number depends on the slice. It is not an amplitude.
 
-The correct rule is Sen's and SWY's: fix the gauge period with a string that ends on a spectator brane. The slice is then the phase of that string, the bundle is trivial, the slice closes, and no K has a response.
+The correct rule is Sen's and SWY's: fix the gauge period with a string that ends on a spectator brane. The slice is then the phase of that string, the bundle is trivial and the slice closes. This removes the response of every K that acts on our instanton alone. It does not deal with a K that acts on the spectator.
 
 This moves the question to the spectator string itself. Can its own action be corrected at relative order √g, and do different spectators agree?
 
@@ -84,9 +84,15 @@ This moves the question to the spectator string itself. Can its own action be co
 
 **Equal complexes do not give equal raw rates.** We thought they did, and that was **FALSE**. The generator K = c z\*z̄\*, with z the spectator string, is allowed by every rule and leaves our instanton's action alone. It still shifts the coefficient of c z z\* by 2 Pf χ plus a D term, and ⟨Pf χ⟩ is not zero: relative to leading it is in the ratio 1 : 2/3 : 8/15 at F⁰, F², F⁴ (`check_raw_rate.py`). Two spectators could therefore disagree if the raw charge rate were used. Sen excludes this in his example because the needed coupling vanishes (2012.11624, end of §6.4). Here it does not.
 
-The repair is to read the gauge period **modulo trivial symmetries of the spectator too**. That means first bringing the joint action to its leading form and then reading the coefficient of c c\*. Its average is then fixed by our instanton's action alone, so all coincident spectators agree. This is an extra condition beyond SWY's leading rule. We assume it. Deriving it from the way SWY fix the period at next order is the clearest small open step.
+**The repair, and what it assumes.** A last referee attacked our first repair ("read the period modulo trivial symmetries") and found that it was close to a tautology ([period report](referees/period/REPORT.md)). Generators come in three kinds: ordinary changes of variables, rescalings κ(X) c c\* of the gauge parameter, and trivial (equation-of-motion) symmetries.
 
-Andrew asked whether the two spectators measure the same higher-order period. The answer is: only with this condition.
+- The first two need nothing beyond Sen's Jacobian rule. Their net response is zero. **PROVED** at first order in S₆.
+- The third is the problem. In a toy model with S = X(|w|²+|z|²) + X²/4, an allowed map changes the action by gX while every string, spectator included, keeps exactly its rigid 2π phase rotation. The integral changes. So no rule about charge rates can settle the matter in general.
+- The real leading action escapes that toy. Its 30 ghost-free generators split 23 + 2 + 5, and the rescalings and trivial symmetries change the gauge law independently (joint rank 7). So the split is unique, and every frame in which our instanton carries the exact rigid rotation has zero response.
+
+What is left is one assumption: **the gauge-divided integral does not change when a trivial symmetry is added to the gauge law.** Independence of the choice of string vertices would require this. Sen raises the possibility (2012.11624, end of §6.4) and excludes it in his case because one coupling vanishes. We found no source that says what to do when it does not vanish. A test exists: the trivial symmetry on z always comes with a triplet rotation term c D z z\*. If that disk coupling is zero, Sen's own argument applies.
+
+Andrew asked whether the two spectators measure the same higher-order period. At coincidence they do, given this assumption. Their raw charge rates need not agree.
 
 ## 6. Where the massive Ramond source sits
 
@@ -96,7 +102,7 @@ Andrew asked whether the two spectators measure the same higher-order period. Th
 
 1. **Master equation.** Integrating out everything but the light modes, in the open–closed theory of Moosavian, Sen and Verma ([1907.10632](https://arxiv.org/abs/1907.10632)), gives a density that obeys the extended master equation, with constant γ as an external closed-string source, the whole D3 multiplet as open-string sources and γ₊ = 0. Freezing closed-string modes is not automatically safe (Dot's [D515](../d515/README.md)). [D516](../d516/README.md) repairs the constant closed modes, with conditions.
 2. **Locality.** At relative order √g the light action is a finite polynomial in true string fields with integer powers of g, and the limit of zero photon momentum is smooth. We have only power counting for the absence of 1/k and log k. [D512](../d512/README.md) bounds the ordinary massless chains and leaves a zero-momentum packet.
-3. **Gauge period.** It is read from a coincident spectator, modulo trivial symmetries of every mode (section 5).
+3. **Gauge period.** It is read from a coincident spectator, and adding a trivial symmetry to the gauge law does not change the gauge-divided integral (section 5).
 4. **Sources.** At k = 0 they form an abelian vector multiplet with sF = 0. The leading action and the linear symmetries are the standard ones.
 5. **Amplitude from constant flux.** The p⁸ coefficient is the constant-F coefficient, and the collective coordinates θ, x can be straightened.
 6. **Uniform integration.** The expansion may be integrated term by term. We found no other region of moduli space that enters at relative √g ([regions report](referees/regions/REPORT.md)): χ ~ 1 first enters at g^{7/2} for F⁴. [D514](../d514/README.md) states a sufficient condition on the remainder. Neither proves that the string density satisfies it.
@@ -111,6 +117,7 @@ Andrew asked whether the two spectators measure the same higher-order period. Th
 | a constant compensating shift repairs it | FALSE at k ≠ 0; also breaks the one-boundary rule |
 | a change of variables has no response | FALSE without a spectator (section 5) |
 | equal spectator complexes give equal charge rates | FALSE for raw rates (section 5) |
+| a well-defined period modulo trivial symmetries must be the physical one | FALSE: toy counterexample (section 5) |
 | the two Weyl-conjugate massive rows share one coefficient | FALSE: rank 2 over the solutions |
 | a first-order supersymmetry Ward identity is enough | FALSE: three classes survive |
 | the gauge-frame flux 0.43 √g is a correction | FALSE: it depends on the slice |
@@ -124,7 +131,7 @@ Andrew asked whether the two spectators measure the same higher-order period. Th
 
 ## 10. What this leaves open
 
-1. Does SWY's period, carried to relative order √g, equal the rate modulo trivial symmetries of the spectator? [D506](../d506/README.md) finds rates s and s−c on two strings. If s−c vanishes on the mixed string while s does not on the spectator, the algebra requires a c(Fw)w\* row in a fixed ratio. The D506 rows at F = 0 cannot see it.
+1. Is the disk coupling c D z z\* zero? If it is, hypothesis 3 is not needed for the spectator. If not, does the gauge-divided integral really ignore trivial symmetries? [D506](../d506/README.md) finds rates s and s−c on two strings. If s−c vanishes on the mixed string while s does not on the spectator, the algebra requires a c(Fw)w\* row in a fixed ratio. The D506 rows at F = 0 cannot see it.
 2. Does the lower four-open disk of [D503](../d503/README.md) agree with its partner rows? A mismatch would refute statement 1.
 3. What are the three order-g constants at charge one?
 
@@ -136,7 +143,7 @@ The method is KNOWN: classifying deformations by supersymmetry cohomology goes b
 
 ## How it was checked
 
-Separate agents: a blind program for the finite algebra, a premise audit, a prior-art search, and five referees told to break it ([referees/](referees/)). Three of the five referees broke something, and the text above is the repaired version. The finite algebra was then certified by Dot (D520). **The cure in section 5 was proposed by the referee who found the break, so nobody independent has checked it.**
+Separate agents: a blind program for the finite algebra, a premise audit, a prior-art search, and six referees told to break it ([referees/](referees/)). Four of the six broke something, and the text above is the repaired version. The finite algebra was then certified by Dot (D520). The uniqueness result in section 5 comes from the last referee and uses our blind engine. Nobody else has checked it.
 
 ## Reproduce
 
