@@ -6806,3 +6806,83 @@ searched = "2 January 2027: prior straight-cylinder annulus, mixed auxiliary dis
 notes = "explorations/five-track-audit/g49-subleading/d477/README.md"
 outcome = "R1392: exact B.1 self-sew multiplier, safe exterior PCO and Schottky weighted contour H=(1−qk)/(1+qk), ordinary mixed auxiliary massive remainder Fξ(α) after removing the ground at the true Q length. R1393: exact retained separating/bubble split, generalized unlike-boundary DD local auxiliary matching and common-chart bare finite sewing diagnostic with prior D403. Full compact W² loop, quantum measure and finite seam/physical source remain open."
 verdict = "partial"
+
+[[direction]]
+id = "D480"
+title = "Do both actual spectator-vector CP words have the same finite parallel coefficient?"
+status = "done"
+question = "Complete the second normal and both parallel five-open gauge rows in the D469 chart and decide any retained logarithm by actual uniform source and sewn boundary calculation."
+why = "D469 reached the full first normal word; the physically parallel spectator is a distinct gauge normalization probe with nontrivial spin factor. Both words can test the claimed parameter normalization without importing a raw ghost identity."
+first = "Use actual two-BCC spin and superdescendant pair, both allowed cyclic CP orderings, exact second-word parent/daughter maps, common proper strip cutoff and finite auxiliary projector."
+kill = "A spin/cocycle or corner sign mistake, a missing retained term, or nonuniform endpoint relation invalidates the summed coefficient."
+from = ["R1356", "R1366", "R1376", "R1377"]
+spark = "Andrew asked for independent successive Dot calculations directing the actual physical gauge/measure gap."
+closest = "SWY 2602.21281v1 A.28–40,B.1–4; Sen 1408.0571v4; MSV 1907.10632v2; D463,D469 and D468. D469 first-word proof explicitly credited."
+searched = "2 January 2027: primary BCC spin correlator, canonical sewing and previous compact and actual CFT boundary calculations. No priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d480/README.md"
+outcome = "R1394: both parallel words give P(α) and relative raw vector −8P u/C_D. R1395: normal first P, second retained T/32 plus finite P+logα/16 in this chart. Physical ghost/source transport still missing."
+verdict = "partial"
+
+[[direction]]
+id = "D481"
+title = "Compute the actual ghost spectator five-open gauge row in the same B.1 cyclic chart"
+status = "done"
+question = "Does the ordinary projected ghost-algebra row with D,Ys,Yg,W,Wbar equal the vector probe or instead require a separate physical gauge-parameter map?"
+why = "D311 identified this missing raw ghost normalization, D480 computes a distinct vector probe, and D468 rules out inference of the quantum Haar measure from exact CP action alone."
+first = "Derive the zero-horizontal reference primitive, literal ghost and matter signs, actual C/B vertical daughter and both cyclic projected-word limits at the common sewn cutoff."
+kill = "A wrong ghost BPZ or Schiffer sign, unresolved simultaneous corner, or unsafe inherited reference defeats the exact finite coefficient."
+from = ["R1356", "R1366", "R1376", "R1377", "R1394"]
+spark = "Independent actual ghost component calculation as requested in the ongoing D3 half-order effort."
+closest = "D311 GHOST,D452,D463,D468,D469,D480; SWY 2602.21281v1 (2.5–14),A.28,B.1–4; Sen 2012.11624v2 §6.4 and App D, Sen 1408.0571v4; MSV 1907.10632v2."
+searched = "2 January 2027: actual canonical ghost OPE, spectator normalization, cyclic CP and retained/exceptional sewing. Known prior framework credited."
+notes = "explorations/five-track-audit/g49-subleading/d481/README.md"
+outcome = "R1396: exact ghost primitive, local daughter signs and common-cutoff endpoint products. R1397: ordinary projected words J1=−P, J2=0, giving raw −4P u/C_D in conjugate spectator CP. Actual physical gauge map/Haar density and opposite orientation remain open."
+verdict = "partial"
+
+[[direction]]
+id = "D482"
+title = "Can an actual common gauge-parameter map explain vector and ghost spectator coefficients and fix the physical relative D3 phase?"
+status = "done"
+question = "Test the field-dependent covariant parameter bracket and connected tree CP inventory against the two separately calculated probes without assuming a physical Haar Jacobian."
+why = "The raw vector and ghost coefficients differ by a factor of two; a regular gauge-parameter basis can make this entirely consistent but leaves a D3 block that affects the physical mixed phase."
+first = "Derive the actual parameter-label bracket with equivariance derivatives, enumerate CP words, compare both normalized rows and isolate remaining c,e,h and EOM probes."
+kill = "An incorrect field-dependent bracket sign, failure of reality or connected-tree assumptions, actual opposite oriented ghost or D3 relative phase failure would invalidate the proposed common map."
+from = ["R1394", "R1395", "R1396", "R1397"]
+spark = "Independent reconciliation of the two distinct marked probes before using them in the physical density."
+closest = "SWY 2602.21281v1 (2.8–2.14),(4.10–13); Sen 2012.11624 §6.4; D311,D468,D469,D480,D481."
+searched = "2 January 2027: standard field-dependent gauge parameter bracket, CP completeness and actual normalizations separately checked. No priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d482/README.md"
+outcome = "R1398: exact conditional-map bracket and sum of two oriented ghost coefficients. R1399: real/unitary-map compatibility of actual vector −8P and ghost −4P, independent uncomputed D3 block and opposite ghost prediction. Actual quantum gauge-source map and Haar measure remain unproved."
+verdict = "partial"
+
+[[direction]]
+id = "D483"
+title = "Can the ordinary auxiliary four-open coefficient be completed in one exact B.1 chart?"
+status = "done"
+question = "Evaluate the missing neutral sewing and central four-open cells of the ξ¹ξ¹W Wbar tree in the same lower chart as D403 and D477. Is its finite coefficient invariant under a compact radius variation?"
+why = "D403 supplied the actual finite mixed tail and D477 the ordinary mixed tadpole. A complete specified tree, including neutral and central regions, is required before isolating the genuine quantum source companions."
+first = "Derive exact neutral B.1 maps and cyclic PCO orbit, construct disjoint central Möbius germs joining both boundary data, integrate the literal auxiliary horizontal form and check all zero-mode subtractions and gauge-source limitations."
+kill = "Incorrect cyclic orientation, a missed neutral retained pole, overlap of local disks, unmatched endpoint data, incorrect sign or assertion of BRST closure for ξ¹ invalidates the comparison."
+from = ["R1392", "R1393", "R1388"]
+spark = "Microscopic ordinary annulus and auxiliary-sector completion."
+closest = "D390 XI-WALL; D403 XI2-MIXED; D477; SWY 2602.21281v1 (2.4–6),(2.14–18), A.28,B.1–4; Sen 1408.0571."
+searched = "2 January 2027: prior repository sewing and auxiliary kernels, primary SWY and geometric descent. No priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d483/README.md"
+outcome = "R1400: exact neutral, central and mixed ordinary tree in a fully specified admissible chart. R1401: an explicit compact radius bump changes the completed ordinary coefficient with all sewing data fixed and no bare vertical wall. Full physical transport not computed."
+verdict = "partial"
+
+[[direction]]
+id = "D484"
+title = "What actual BV and gauge-source companion does the compact auxiliary-radius bump induce?"
+status = "done"
+question = "For D483's actual compact equal-radius deformation, derive the normalized quartet canonical generator and its induced five-leg gauge and auxiliary-cubic source terms. Does the shifted Gaussian leave a residual variation at the half-order?"
+why = "The complete ordinary bubble depends on the chosen central local radii even when bare verticals and endpoint changes vanish. A gauge/source compensation needs actual ghost/BPZ and cubic normalization rather than a presumed section-invariance sign."
+first = "Calculate the two-Schiffer quartet rows in the given D483 chart, compare exact BPZ signs, extract the auxiliary map from QB and the normalized SWY quadratic, account for projected five-probe CP sewings, and evaluate the induced semidensity and shifted auxiliary Gaussian."
+kill = "Incorrect BPZ sign, omitted mixed CP action in the gauge probe, or treating the auxiliary integral as a free centered Gaussian would spoil the companion calculation. Do not infer a full quantum measure from the local canonical variation."
+from = ["R1400", "R1401", "R1393", "R1388"]
+spark = "Microscopic auxiliary and actual transported source completion."
+closest = "D390 XI-WALL/BLIND-GAUGE; D394 EXCEPTIONAL-SIGN; D452 EXCEPTIONAL; D469; D477; SWY 2602.21281v1 (2.4–6),A.28,B.2–4; Sen 1408.0571v4; MSV 1907.10632v2 §2; Sen–Zwiebach hep-th/9301097v2."
+searched = "2 January 2027: local geometric BRST/BV deformation and earlier explicit quartet/radius/gauge-source calculations. Prior pure-radius relation credited, no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d484/README.md"
+outcome = "R1402: actual relative normalized quartet map and its projected co-transported five-leg gauge row. R1403: exceptional-sector semidensity and inverse-volume/shifted Gaussian cancellation with an induced same-order quintic. Physical full measure, other maps and constant not decided."
+verdict = "partial"
