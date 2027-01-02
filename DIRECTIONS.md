@@ -433,6 +433,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D504 · Does the full pure Ramond upper bilocal remain nonzero against the lowest mixed primitive on the actual inherited lower tree?](#d504) | Done | Compute D496's entire positive-level upper pure Ramond source against the lowest mixed A primitive on D500's actual lower Möbius charts with all PCO fibres, R/NS tails and vertical joins. |
 | Not yet | [D505 · Can the actual compact quantum annulus cell absorb the sewn radius deformation?](#d505) | Done | Construct an embedded finite quantum annulus deformation band from D501's actual Schottky local coordinates and physical intrinsic R contour, and compute its oriented response. |
 | Not yet | [D506 · Does the completed marked CP parameter map change the relative D-instanton gauge-period determinant?](#d506) | Done | Compute the real infinitesimal determinant on the U(k)×U(1) true-centre quotient for the five D482 marked coefficients, preserving the actual raw D3-fixed gauge slice and the field-dependent centre transport. |
+| Not yet | [D507 · Can both entire ordinary positive-level upper rays be sewn on the actual common lower tree?](#d507) | Done | Replace D504's lowest mixed NS A by D486's exact full translated gauge ray and integrate both entire upper source rays on the same inherited lower Möbius/PCO tree. |
+| Not yet | [D508 · Does the coincident raw gauge map actually generate a local D3 gauge source rather than a homogeneous phase?](#d508) | Done | Test the homogeneous quotient using the finite-volume normalization, actual localized D3 ghost and vector marked vertices, and the regular connected lower map. |
+| Not yet | [D509 · Does the actual mixed-end annulus radius-band flux vanish?](#d509) | Done | Extend D501/D505 selected contour and determinant to actual D483 neutral/mixed degenerations, isolate nonzero boundary flux and test uniform common relative subtraction. |
 | Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
 | Not yet | [D52 · Where is the centre of the mean-square transition?](#d52) | Done | With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it? |
 | Not yet | [D53 · Bound the second derivatives in the charged horizon problem](#d53) | Done | Under D42 with the Maxwell coefficient bounded above and away from zero, do globally bounded second derivatives of both the potential and Maxwell coefficient force finitely many horizon areas? |
@@ -6785,6 +6788,54 @@ Compute the real infinitesimal determinant on the U(k)×U(1) true-centre quotien
 - **What we saw:** D490/D498/D499 complete the two neutral and oriented ghost probes, permitting a rank/determinant synthesis.
 - **Closest published work:** SWY 2602.21281v1 (1.1),(2.8–10); Sen 2012.11624 §6.4; D482, D468, D485, D469, D480, D481, D488, D490, D498, D499. Searched: 2 January 2027: earlier gauge-period/parameter determinant, CP centre and Haar source work; elementary determinant lemma applied to existing marked disk rows. No priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d506/README.md](explorations/five-track-audit/g49-subleading/d506/README.md)
+
+<a id="d507"></a>
+### D507 · Can both entire ordinary positive-level upper rays be sewn on the actual common lower tree?
+
+**Not scored yet · Done**
+
+Replace D504's lowest mixed NS A by D486's exact full translated gauge ray and integrate both entire upper source rays on the same inherited lower Möbius/PCO tree.
+
+- **Why it matters:** The full pure R tower alone is not the complete selected lower pairing: the mixed gauge primitive also has ordinary positive-level descendants.
+- **First step:** Transport its actual weight-one local insertion, derive uniform joint cutoffs and exact small-upper-stub limit, and compute complete selected lower sections and finite joins.
+- **What would kill it:** Missing mixed-ray normalization, invalid joint source-local analyticity, omitted lower antighost or PCO companion, or confusing the ordinary pair with the raised R or physical full Ward.
+- **How it ended:** R1444: exact full ordinary double ray, elementary A integration and nonzero small-upper-radius chart limit. R1445: stable selected full inherited double-source chart coefficients at stated finite radii; raised mixed R and complete physical Ward remain open.
+- **Grows from:** [R1406](RESULTS.md#r1406), [R1426](RESULTS.md#r1426), [R1427](RESULTS.md#r1427), [R1438](RESULTS.md#r1438), [R1439](RESULTS.md#r1439)
+- **What we saw:** Full double ordinary positive-level lower pairing in inherited local chart.
+- **Closest published work:** D461,D465,D486,D496,D500,D504; SWY 2602.21281v1 Appendix B.1; MSV 1907.10632v2. Searched: 2 January 2027: actual upper free rays and local-coordinate/PCO embedding; no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d507/README.md](explorations/five-track-audit/g49-subleading/d507/README.md)
+
+<a id="d508"></a>
+### D508 · Does the coincident raw gauge map actually generate a local D3 gauge source rather than a homogeneous phase?
+
+**Not scored yet · Done**
+
+Test the homogeneous quotient using the finite-volume normalization, actual localized D3 ghost and vector marked vertices, and the regular connected lower map.
+
+- **Why it matters:** The measured mixed-phase rows do not directly determine a space-dependent D3 gauge parameter or its constant Fourier coefficient.
+- **First step:** Derive actual two-BCC momentum-dependent source factors, normalized pure D3 output pairing, and CP/BRST/projector census for marked ghost/vector rows.
+- **What would kill it:** Confusing localized output with a constant D3 zero mode, dropping finite-p BRST or source contact, or reading a physical density from a restricted point map.
+- **How it ended:** R1446: actual localized ghost Gaussian mixture and exact longitudinal/transverse disk comparison in chosen chart. R1447: constant Fourier suppression and strict reduced signed-anchor diagnostic; actual quantum gauge/source/Haar map unknown.
+- **Grows from:** [R1398](RESULTS.md#r1398), [R1399](RESULTS.md#r1399), [R1410](RESULTS.md#r1410), [R1411](RESULTS.md#r1411), [R1414](RESULTS.md#r1414), [R1415](RESULTS.md#r1415)
+- **What we saw:** A source-fixed physical relative-phase test of the measured gauge-parameter rows.
+- **Closest published work:** D481,D482,D488,D490,D498,D499,D506; SWY 2602.21281v1, A.22–40, B.1–4. Searched: 2 January 2027: prior marked ghost/vector cells and mixed momentum normalizations, canonical primary SWY sources. No priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d508/README.md](explorations/five-track-audit/g49-subleading/d508/README.md)
+
+<a id="d509"></a>
+### D509 · Does the actual mixed-end annulus radius-band flux vanish?
+
+**Not scored yet · Done**
+
+Extend D501/D505 selected contour and determinant to actual D483 neutral/mixed degenerations, isolate nonzero boundary flux and test uniform common relative subtraction.
+
+- **Why it matters:** Compact quantum-cell matching excludes degeneration ends where a physical contact can remain.
+- **First step:** Evaluate the exact Schottky, theta and infinite-strip four-BCC determinant limit, derive complementary covariance for the collapsing Dirichlet arc and prove joint end estimates.
+- **What would kill it:** Wrong boundary word, improper projected state or PCO continuation, invalid joint infrared limit, or claiming physical matching from selected relative form invalidates the conclusion.
+- **How it ended:** R1448 exact complementary covariance/neutral collision and uniform projected remainder; R1449 exact selected mixed boundary elliptic value and uniform joint image trace-norm bound, both raw sides nonzero and common selected subtraction removes corner. Actual physical PCO/projector/sources still unpaired.
+- **Grows from:** [R1436](RESULTS.md#r1436), [R1437](RESULTS.md#r1437), [R1440](RESULTS.md#r1440), [R1441](RESULTS.md#r1441)
+- **What we saw:** Actual degeneration endpoint of compact radius transport.
+- **Closest published work:** D483 neutral/mixed sewn germs, D490 four-bottom twist, D373 determinant, D476 projected NN identity, D501 Schottky and D505 band; SWY 2602.21281v1 and MSV 1907.10632v2. Searched: 2 January 2027: actual prior B.1 germs, primary four-twist normalization already pinned in D490, free Gaussian boundary covariance, theta products and geometric sewing. Prior determinant and physical contact machinery credited.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d509/README.md](explorations/five-track-audit/g49-subleading/d509/README.md)
 
 <a id="d51"></a>
 ### D51 · Can a typical detector still be right when the variance diverges?

@@ -5204,6 +5204,12 @@ Every result that still stands is either above or here.
 | [R1441](RESULTS.md#r1441) | Local matched geometric response with numerical CFT diagnostic, no complete physical quantum measure or priority claim. |
 | [R1442](RESULTS.md#r1442) | Elementary determinant lemma and exact coordinate-frame transport applied to the earlier D482 CP parameter-map class; scoped algebra, no priority or physical contour claim. |
 | [R1443](RESULTS.md#r1443) | Conditional combination of independently computed α3 marked tree rows; physical homogeneous D3/source and gauge-period normalization remain unproved. |
+| [R1444](RESULTS.md#r1444) | Exact full ordinary double-source local tree and elementary primitive in one inherited chart, using standard BPZ/BRST/local CFT; no completed physical Ward or priority claim. |
+| [R1445](RESULTS.md#r1445) | Numerical selected two-ray off-shell chart value, not full quantum physical source or a half-order proof. |
+| [R1446](RESULTS.md#r1446) | Established CFT/BV machinery in a specified marked chart; no priority or physical claim. |
+| [R1447](RESULTS.md#r1447) | Conditional matched-source diagnostic, not the physical extended algebra or full density. |
+| [R1448](RESULTS.md#r1448) | Complementary relative Gaussian determinant and selected collision coefficient with known local BPZ normalization; not physical complete annulus result. |
+| [R1449](RESULTS.md#r1449) | Exact selected mixed-end flux and uniform relative image estimate, conditional physical projector/source identification not established. |
 | [R157](RESULTS.md#r157) | A simulation that checks how far R155 and R156 reach. It backs up the paper, but nobody would look for it on its own. |
 | [R175](RESULTS.md#r175) | Useful application of known horizon and spherical potential results. Existing weighted design inequalities already imply the isotropic cases. |
 | [R200](RESULTS.md#r200) | The phase distinction follows from a standard oscillator kick. The mass substitution is specific to R197. Useful illustration, insufficient reason for a separate find. |

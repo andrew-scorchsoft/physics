@@ -7206,3 +7206,51 @@ searched = "2 January 2027: earlier gauge-period/parameter determinant, CP centr
 notes = "explorations/five-track-audit/g49-subleading/d506/README.md"
 outcome = "R1442: exact real relative determinant, full-centre scaling and exact true-D3-fixed frame transport for the specified CP map. R1443: measured conditional five-row fit cancels this W² relative parameter determinant at k=1, not generally k>1; SWY spectator-versus-relative and homogeneous-versus-local D3 gauge parameter, full BV/source/Haar identification remain unresolved."
 verdict = "partial"
+
+[[direction]]
+id = "D507"
+title = "Can both entire ordinary positive-level upper rays be sewn on the actual common lower tree?"
+status = "done"
+question = "Replace D504's lowest mixed NS A by D486's exact full translated gauge ray and integrate both entire upper source rays on the same inherited lower Möbius/PCO tree."
+why = "The full pure R tower alone is not the complete selected lower pairing: the mixed gauge primitive also has ordinary positive-level descendants."
+first = "Transport its actual weight-one local insertion, derive uniform joint cutoffs and exact small-upper-stub limit, and compute complete selected lower sections and finite joins."
+kill = "Missing mixed-ray normalization, invalid joint source-local analyticity, omitted lower antighost or PCO companion, or confusing the ordinary pair with the raised R or physical full Ward."
+from = ["R1406", "R1426", "R1427", "R1438", "R1439"]
+spark = "Full double ordinary positive-level lower pairing in inherited local chart."
+closest = "D461,D465,D486,D496,D500,D504; SWY 2602.21281v1 Appendix B.1; MSV 1907.10632v2."
+searched = "2 January 2027: actual upper free rays and local-coordinate/PCO embedding; no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d507/README.md"
+outcome = "R1444: exact full ordinary double ray, elementary A integration and nonzero small-upper-radius chart limit. R1445: stable selected full inherited double-source chart coefficients at stated finite radii; raised mixed R and complete physical Ward remain open."
+verdict = "partial"
+
+[[direction]]
+id = "D508"
+title = "Does the coincident raw gauge map actually generate a local D3 gauge source rather than a homogeneous phase?"
+status = "done"
+question = "Test the homogeneous quotient using the finite-volume normalization, actual localized D3 ghost and vector marked vertices, and the regular connected lower map."
+why = "The measured mixed-phase rows do not directly determine a space-dependent D3 gauge parameter or its constant Fourier coefficient."
+first = "Derive actual two-BCC momentum-dependent source factors, normalized pure D3 output pairing, and CP/BRST/projector census for marked ghost/vector rows."
+kill = "Confusing localized output with a constant D3 zero mode, dropping finite-p BRST or source contact, or reading a physical density from a restricted point map."
+from = ["R1398", "R1399", "R1410", "R1411", "R1414", "R1415"]
+spark = "A source-fixed physical relative-phase test of the measured gauge-parameter rows."
+closest = "D481,D482,D488,D490,D498,D499,D506; SWY 2602.21281v1, A.22–40, B.1–4."
+searched = "2 January 2027: prior marked ghost/vector cells and mixed momentum normalizations, canonical primary SWY sources. No priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d508/README.md"
+outcome = "R1446: actual localized ghost Gaussian mixture and exact longitudinal/transverse disk comparison in chosen chart. R1447: constant Fourier suppression and strict reduced signed-anchor diagnostic; actual quantum gauge/source/Haar map unknown."
+verdict = "partial"
+
+[[direction]]
+id = "D509"
+title = "Does the actual mixed-end annulus radius-band flux vanish?"
+status = "done"
+question = "Extend D501/D505 selected contour and determinant to actual D483 neutral/mixed degenerations, isolate nonzero boundary flux and test uniform common relative subtraction."
+why = "Compact quantum-cell matching excludes degeneration ends where a physical contact can remain."
+first = "Evaluate the exact Schottky, theta and infinite-strip four-BCC determinant limit, derive complementary covariance for the collapsing Dirichlet arc and prove joint end estimates."
+kill = "Wrong boundary word, improper projected state or PCO continuation, invalid joint infrared limit, or claiming physical matching from selected relative form invalidates the conclusion."
+from = ["R1436", "R1437", "R1440", "R1441"]
+spark = "Actual degeneration endpoint of compact radius transport."
+closest = "D483 neutral/mixed sewn germs, D490 four-bottom twist, D373 determinant, D476 projected NN identity, D501 Schottky and D505 band; SWY 2602.21281v1 and MSV 1907.10632v2."
+searched = "2 January 2027: actual prior B.1 germs, primary four-twist normalization already pinned in D490, free Gaussian boundary covariance, theta products and geometric sewing. Prior determinant and physical contact machinery credited."
+notes = "explorations/five-track-audit/g49-subleading/d509/README.md"
+outcome = "R1448 exact complementary covariance/neutral collision and uniform projected remainder; R1449 exact selected mixed boundary elliptic value and uniform joint image trace-norm bound, both raw sides nonzero and common selected subtraction removes corner. Actual physical PCO/projector/sources still unpaired."
+verdict = "partial"
