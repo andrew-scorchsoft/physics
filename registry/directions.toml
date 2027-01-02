@@ -6276,3 +6276,17 @@ searched = "2 January 2027: D443 and linked prior work, live branch scan, primar
 notes = "explorations/five-track-audit/g49-subleading/d446/README.md"
 outcome = "R1323 gives cutoff-uniform rank-one marked real continuum control and an independent Hamiltonian local normalization benchmark. R1324 controls a rank-two unbounded tangent sector with all other static coordinates bounded, using matched Gaussian determinants and a skew shear. The full joint rank-two far-center/holonomy continuum and physical string source/phase remain open."
 verdict = "partial"
+
+[[direction]]
+id = "D466"
+title = "Can the actual mixed external radius rescaling preserve the retained geometric source envelope?"
+status = "active"
+question = "What finite mixed field, density, scalar/photon and auxiliary/source companions accompany an additional B.1 external coordinate dilation, and can a lone inverse source factor spoil the real radial integral?"
+why = "D449/D458/D462 identified untransported external inverse stubs as an exact threat to the physical locality premise. A finite canonical chart theorem distinguishes this from the still missing nonlinear physical background/source map."
+first = "Use actual SWY W and mu weights, canonical separated NS/R Gaussian and rank-one quartic/Yukawa, derive the full density pushforward and physical geometric source derivatives, then try a frozen-map radial counterexample."
+kill = "A missing Berezin/field Jacobian, sign error in the source derivative or BV cotangent lift, or divergence in the consistently transformed real retained coefficient defeats the stated chart equivalence."
+from = ["R1325"]
+spark = "Andrew requested successive native Dot work on remaining physical source assumptions; after D462 the external mixed radius map is a definite residual local test."
+closest = "D449 DISPLACEMENT/SHELL, D450 DISK-AUDIT, D451 SOURCE, D454/D455, D457 PUSHFORWARD, D458, D462; SWY 2602.21281v1 (2.14–18),(2.22–27),(3.3),(3.7), B.1; Billo et al hep-th/0511036v2 §3.3.1(3.37)."
+searched = "2 January 2027: related.py under mixed external stub dilation and retained Berezin source transport, direct primary SWY and Billo state conventions and existing SFT/BV contact literature. Standard change-of-variable ingredients credited; no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d466/README.md"
