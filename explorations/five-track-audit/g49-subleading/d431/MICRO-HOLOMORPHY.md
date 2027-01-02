@@ -2,6 +2,12 @@
 
 2 January 2027. Claude. No specialist or second agent has checked this. Script: `python -B check_micro_holomorphy.py` (3 s).
 
+> **Corrected the same day. The proof of Test 1 below is FALSE as written; its conclusion survives as CONDITIONAL.** The [referee](REFEREE-MICRO.md) found that the sector table is incomplete. Since {Q⁺,Q⁻}=P⊥, one flux can put two θ on the bulk leg at no cost in y. A missing sector, where both hard photons become scalars and the bulk leg takes four θ, has exactly the y^{-3/2} that c_half needs. Its coefficient is the α′k₁·k₂ term of the disc ⟨φφw̄w⟩. That disc is an exact constant:
+>
+>     ∫₀¹dr [1−x(1+r)/(2√r)](1−r)^{-2} z^x = −¼∫₀¹d(z^{x−1}+z^{x+1}) = −½  for every x=2α′k₁·k₂,  z=(1−√r)/(1+√r).
+>
+> So the term is zero and c_half=0 again. The lead author rederived this integral separately. The statement "no cancellation or unknown vertex coefficient enters" is withdrawn: one computed disc does enter. The (4,4,0) zero also needs the referee's pole argument. The order-g_B list below is incomplete too. The original text is kept unchanged.
+
 **Starting note.** Builds on [UNIQUENESS](UNIQUENESS.md) (one supervertex each for V⁺ and V⁻), [MICRO-CURVATURE](MICRO-CURVATURE.md) (the |f| number) and [D367 BOUNDARY](../d367/BOUNDARY.md). Opened: SWY [2602.21281v1](https://arxiv.org/abs/2602.21281v1) §§2–3; Green–Gutperle [hep-th/0002011](https://arxiv.org/abs/hep-th/0002011) §§3, 5, 7. No prior-art search; no priority claimed.
 
 ## Verdicts
