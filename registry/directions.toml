@@ -7158,3 +7158,15 @@ searched = "2 January 2027: actual marked free annulus scalar determinant/ghost-
 notes = "explorations/five-track-audit/g49-subleading/d501/README.md"
 outcome = "R1436: exact genuine single-R Schottky angular mean and nonzero Q² excess over uniform torus contour. R1437: selected relative all-level ordinary compact trace via actual single-R vertical difference with ground normalization and converged numerical higher-level residual; other quantum/source cells and physical coefficient unresolved."
 verdict = "partial"
+
+[[direction]]
+id = "D512"
+title = "Does the actual ground-state sewing establish the H4 massless chain bound?"
+status = "active"
+question = "Audit D502 H4 at target relative weight using ordinary massless 33 and bulk canonical ghost/projector states, true zero-momentum Lambda PCO numerator, shared loop momenta and delta-supported hole/auxiliary sources."
+why = "Engineering dimensions alone do not ensure products of massless inverse operators are integrable."
+first = "Derive exact ghost and matter parity on valence-two vertices, enumerate bounded chain degrees including the special closed hole, identify remaining zero-momentum projector and contact conditions."
+kill = "Missing relative or exceptional state, shared momentum or delta constraint, wrong ghost budget, or treating a selected ordinary chain as the full physical H4 invalidates the corresponding inference."
+from = ["R1428", "R1429", "R1432", "R1448", "R1449"]
+spark = "Independent audit of D502 unrefereed infrared hypothesis."
+closest = "D474, D476, D497 finite Ramond lift, D499 shared NN, D509 endpoint bound; SWY 2602.21281v1; MSV 1907.10632v2."
