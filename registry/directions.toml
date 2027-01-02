@@ -7510,3 +7510,17 @@ searched = "2 January 2027: primary kappa IIB projector and fixed Killing spinor
 notes = "explorations/five-track-audit/g49-subleading/d525/README.md"
 outcome = "R1480: fixed nonzero active dotted charge forces pure varying planar probe flux onto an affine complex null line (linearized exact Fourier condition; full derivative-free DBI Cayley proof). R1481: zero four-wave quartic polarization even around fixed nonnull constant flux, explicit generic nonzero momentum-conserving counterconfiguration. No actual H7/H3 source map from existing κ/SFT results, compensated D521 Ward remains distinct."
 verdict = "partial"
+
+[[direction]]
+id = "D529"
+title = "Does the mixed-string c(Fw)w* disk row match the raw separated mass-stub gauge derivative?"
+status = "active"
+question = "Compute the actual on-shell linear active-flux gauge-antifield four-open row and its conjugate on the compatible SWY B.1 tree chain, with whole retained mixed projector removed. Compare independently with the raw separated stretched-state gauge cubic at variable mass."
+why = "Claude D502's H2 condition requires distinguishing a spectator gauge-period rescaling from trivial mixed EOM triplet transformations. Existing W-squared marked maps at zero F cannot measure this row."
+first = "Use CP order, ghost/picture and BRST closure to evaluate the complete four-point radius one-form, derive exact two sewn radii, calibrate its sign to the retained physical mixed kinetic and photon cubic, and test the separated cubic mass dependence."
+kill = "A missing vertical, off-shell or mixed-retained contribution invalidates the finite coefficient; do not infer a physical gauge-volume identity from a raw chart-dependent coefficient."
+from = ["R1442", "R1443", "R1446", "R1447"]
+spark = "Claude D502 section 10 and period referee report; D506 marked quotient and D508 actual momentum-resolved source."
+closest = "SWY 2602.21281v1 (2.14–16),(3.7), A.28–40, B.1; D461 SIGN-AUDIT/maps, D463, D469, D489, D506, D508, D502 period report."
+searched = "2 January 2027: prior repo c F mixed anti, gauge Y cubic, spectator and source maps, actual B.1 sewn chart. Application of standard Schiffer/BRST and open-tree sewing, no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d529/README.md"
