@@ -7280,3 +7280,11 @@ why = "Exact finite mixed radius density comparison using known BCFT weights, fi
 [[skip]]
 result = "R1364"
 why = "Explicit finite canonical application of known convergent CFT sewing, MSV compatible quantum geometry and Sen–Witten relative endpoint vertical algebra. Physical integrated source chart still conditional; no standalone priority or physical coefficient claim."
+
+[[skip]]
+result = "R1366"
+why = "Exact chosen-chart ordinary sewing check reproduces established SWY leading quartic via the canonical ghost, twist and sewing structure; no physical gauge-period conclusion or priority claim."
+
+[[skip]]
+result = "R1367"
+why = "Scoped finite-cut numerical weighted residue and explicit missing-contact diagnostic; no settled A0 or physical transport."

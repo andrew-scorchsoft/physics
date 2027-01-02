@@ -389,6 +389,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D460 · How many independent ordinary momenta can a charged mixed disk carry?](#d460) | Done | For every D447-admitted disk with P≤4 external mixed pairs, can stable coloured sewing graphs and actual compact projector Gaussian estimates control all tangent integrations and degree-seven jets? |
 | Not yet | [D461 · Can the compact five-open gauge-marked disk be integrated in a common chosen section?](#d461) | Done | Can an explicit state-independent cyclic quartic/five-point section reduce the normal spectator gauge five-disk to its five compact boundary edges and exact local picture-changing transgression? |
 | Not yet | [D462 · Can the residual charged higher-topology hard graphs have finite momentum ranks and compact ghost margins?](#d462) | Done | Can the residual P0/P1/P2 annuli and Euler-minus-one source-free components in D447's cost ledger have an exact finite continuum rank and compact genus-two canonical ghost coefficient bound? |
+| Not yet | [D463 · Complete the ordinary sewn marked five-disk and calibrate the leading quartic in the chosen chart](#d463) | Done | Can D461's compact gauge-marked disk be extended to the full ordinary relative Siegel tree and compared with the known physical leading W4 normalization without assuming an untransported gauge period? |
 | Not yet | [D464 · Can finite-momentum graviton decoupling fix the displacement soft jets without a large affine Ward?](#d464) | Done | In the D425 B1,3 comparison, can the actual finite-q BRST Ward and a single continuous reduced B2,2 soft remainder replace a separately normalized quantum affine scalar source and full Taylor expansion of B2,2? |
 | Not yet | [D465 · Can one actual tame canonical geometric sewing family be chosen without a frozen physical source?](#d465) | Done | Can canonical ghost-only sewing and a constructive relative vertical fill remove the inherited PCO margin gap in the finite charge-one geometric hard family, and what precisely remains of the physical collective coordinate/source map? |
 | Not yet | [D466 · Can the actual mixed external radius rescaling preserve the retained geometric source envelope?](#d466) | Done | What finite mixed field, density, scalar/photon and auxiliary/source companions accompany an additional B.1 external coordinate dilation, and can a lone inverse source factor spoil the real radial integral? |
@@ -6043,6 +6044,22 @@ Can the residual P0/P1/P2 annuli and Euler-minus-one source-free components in D
 - **What we saw:** Andrew asked to use independent Dot research to progressively close the same physical assumptions before giving specialists a result.
 - **Closest published work:** D447, D449, D451, D456, D458, D460; SWY 2602.21281v1 (2.1–3),(2.16–18); Witten 1209.5461 §§3.6,5.4,10.3.3; Bhattacharya 2205.01323v3 (11–13); Lechtenfeld Phys. Lett. B232 (1989) 193–198 (15–17),(25),(28); MSV 1907.10632v2. Searched: 2 January 2027: related.py under Euler momentum incidence and compact genus-two ghost normalization, primary general-genus bosonization and supermoduli sources. Established free BCFT and RR ingredients credited; no priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d462/README.md](explorations/five-track-audit/g49-subleading/d462/README.md)
+
+<a id="d463"></a>
+### D463 · Complete the ordinary sewn marked five-disk and calibrate the leading quartic in the chosen chart
+
+**Not scored yet · Done**
+
+Can D461's compact gauge-marked disk be extended to the full ordinary relative Siegel tree and compared with the known physical leading W4 normalization without assuming an untransported gauge period?
+
+- **Why it matters:** D461 calculated a compact vertex only. The missing ordinary sewing, retained contacts and auxiliary redistribution are directly relevant to the charge-one nonlinear gauge density and D431's conditional half-order theorem.
+- **First step:** Extend the actual chosen cubic/quartic maps and orbit down to a common finite collar cutoff; classify ground channels, independently derive both cyclic W4 endpoint terms with their 33 continuum, and quantify any finite-chart transport obstruction.
+- **What would kill it:** A wrong retained pole, topology, Schiffer sign or W4 relative normalization, or unstable finite-cut quadrature would preclude a physical gauge coefficient.
+- **How it ended:** R1366: in the chosen ordinary sewn first-word chart the two retained polynomial coefficients A2,A1 vanish exactly; independently calibrates both cyclic W4 words at fixed alpha and full sewn cutoff, including continuous 33 channel, with the averaged exceptional cubic zero and known u²/(16C_D) result. R1367: finite cutoff and nonzero weighted residue diagnostic independently reproduced; no converged A0, second word, complete b0-less contact or physical gauge transport.
+- **Grows from:** [R1356](RESULTS.md#r1356), [R1357](RESULTS.md#r1357)
+- **What we saw:** Andrew requested successively completing the actual microscopic source with independent Dot agents alongside Claude rather than relying on a speculative protection theorem.
+- **Closest published work:** D311 GHOST, D394 EXCEPTIONAL-SIGN, D453 GAUGE-PENTAGON, D461 SIGN-AUDIT; SWY 2602.21281v1 B.1–11, Sen 1408.0571v4 sections 2–3, Mattiello–Sachs 1803.07500 (47),(86),(123–124). Searched: 2 January 2027: primary SWY and Mattiello–Sachs exact twist correlator, known Sen vertical integration and earlier marked/source registry. No priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d463/README.md](explorations/five-track-audit/g49-subleading/d463/README.md)
 
 <a id="d464"></a>
 ### D464 · Can finite-momentum graviton decoupling fix the displacement soft jets without a large affine Ward?

@@ -6581,3 +6581,19 @@ searched = "2 January 2027: related.py under inherited canonical ghost sewing, r
 notes = "explorations/five-track-audit/g49-subleading/d465/README.md"
 outcome = "R1364: chosen regular ordinary uncoloured canonical family at fixed separated BCFT under standard compatible MSV base geometry; absolute pure ghost inherited baseline and relative endpoint-additive cubical fill. R1365: explicit tame identity-linear position redefinition demonstrates a spurious relative epsilon-squared coefficient when the induced density Jacobian is omitted, while the complete normalized saturated leading integral is invariant. Physical nonlinear finite-separation light BV/source/LSZ and uniform integration still open."
 verdict = "partial"
+
+[[direction]]
+id = "D463"
+title = "Complete the ordinary sewn marked five-disk and calibrate the leading quartic in the chosen chart"
+status = "done"
+question = "Can D461's compact gauge-marked disk be extended to the full ordinary relative Siegel tree and compared with the known physical leading W4 normalization without assuming an untransported gauge period?"
+why = "D461 calculated a compact vertex only. The missing ordinary sewing, retained contacts and auxiliary redistribution are directly relevant to the charge-one nonlinear gauge density and D431's conditional half-order theorem."
+first = "Extend the actual chosen cubic/quartic maps and orbit down to a common finite collar cutoff; classify ground channels, independently derive both cyclic W4 endpoint terms with their 33 continuum, and quantify any finite-chart transport obstruction."
+kill = "A wrong retained pole, topology, Schiffer sign or W4 relative normalization, or unstable finite-cut quadrature would preclude a physical gauge coefficient."
+from = ["R1356", "R1357"]
+spark = "Andrew requested successively completing the actual microscopic source with independent Dot agents alongside Claude rather than relying on a speculative protection theorem."
+closest = "D311 GHOST, D394 EXCEPTIONAL-SIGN, D453 GAUGE-PENTAGON, D461 SIGN-AUDIT; SWY 2602.21281v1 B.1–11, Sen 1408.0571v4 sections 2–3, Mattiello–Sachs 1803.07500 (47),(86),(123–124)."
+searched = "2 January 2027: primary SWY and Mattiello–Sachs exact twist correlator, known Sen vertical integration and earlier marked/source registry. No priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d463/README.md"
+outcome = "R1366: in the chosen ordinary sewn first-word chart the two retained polynomial coefficients A2,A1 vanish exactly; independently calibrates both cyclic W4 words at fixed alpha and full sewn cutoff, including continuous 33 channel, with the averaged exceptional cubic zero and known u²/(16C_D) result. R1367: finite cutoff and nonzero weighted residue diagnostic independently reproduced; no converged A0, second word, complete b0-less contact or physical gauge transport."
+verdict = "partial"

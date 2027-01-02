@@ -11594,3 +11594,21 @@ status = "false"
 claim = "Leading SWY collective normalization and a tame identity-linear transverse field map suffice to identify the relative epsilon-squared physical density coefficient without a finite source/position Jacobian calculation."
 why = "Exact SO(6)-invariant toy chi-prime=(1+kappa|W_raw|²)chi has induced slice factor s^-6, s=1+kappa epsilon² u. Leading odd saturation u^4 and the normal Gaussian leave u² exp(-cu²); omitting the density creates a spurious +12 kappa/(sqrt(pi)sqrt(c)) relative epsilon² coefficient, whereas the full transported Gaussian and phase integral is invariant. Primary SWY explicitly restricts the position conversion to leading order; Sen prescribes a collective/gauge Jacobian. Two independent hostile readers verified the countermodel and exact tests."
 weak = "An exact inference countermodel in the saturated leading reduced real chart, not the calculated string field transformation, physical anomaly or c_half. Full nonlinear BV/source/measure and matched physical external states remain open."
+
+[[result]]
+id = "R1366"
+exploration = "explorations/five-track-audit/g49-subleading/d463/README.md"
+status = "proved"
+checked = "again"
+claim = "In the stated D461 geometric chart and ordinary relative Siegel sewn first cyclic five-word, only the s*s ground cubic can contribute a retained seam and the complementary lower-four complete endpoint means are both −1/8; hence A2=A1=0 exactly. In the same chart the exceptional auxiliary ξ¹ cubic is (2p−1)/4 with zero cyclic orbit mean. The full W4 tree at fixed alpha, both cyclic words and the actual 33 continuum gives the known +u²/(16C_D) action normalization: left vertical endpoint −1/8 per epsilon pairing and right suppressed by log^-2."
+why = "Actual SWY Möbius product maps, canonical ghost/CP parity and color tree cut, exact split/fused vertical Wick polynomials, primary four-ND twist determinant and spin OPE, both CP word and action derivative normalization. Separate OpenAI readers checked ground inventory, exact endpoint means, direct auxiliary finite-r correlator, actual q→0 fixed-alpha projective map and all 16 four-index derivative fixtures."
+weak = "Chosen ordinary tree and stripped relative normalization with absolute stubbable-level hypothesis; known leading W4 normalization, not a new physical amplitude. Second marked five-word has an unresolved retained vector channel, parallel spectator and EOM partners, no-ds transport and quantum source remain open. No specialist or priority claim."
+
+[[result]]
+id = "R1367"
+exploration = "explorations/five-track-audit/g49-subleading/d463/INDEPENDENT-AUDIT.md"
+status = "numerical"
+checked = "again"
+claim = "In D463's exact chosen parent chart the unweighted lower-four residue vanishes but the cutoff-transport weighted diagnostic I_alpha=−∫(V_alpha+1/8)dlog a0 is nonzero. Independent 45-decimal finite-T10 integration gives 0.3495485979171761, 1.5793481990339356, 3.9177519400037974 for alpha=3,5,8, respectively. The finite first-word alpha3 T3 ordinary sewn boundary −0.6516769699292932 is independently reproduced. Fixed-q BPZ lacks the length antighost and permits additional ghost-component terms not included by this weighted integral."
+why = "Exact local-coordinate radii and their logarithmic derivatives, endpoint integration by parts including vertical seam jumps, author rational primitive and independent arbitrary-precision orbit calculation; author finite-T JS independently rerun byte-for-byte. The alpha8 Gauss-40 diagnostic differs by 2.98e−7 from independent finer integration. Exact retained polynomial cancellation is R1366, not inferred from this numerical table."
+weak = "Finite cutoff diagnostic, not rigorous numerical error or actual converged A0. Large-T double precision edge instability is documented; no complete no-ds contact, second CP word, parallel/EOM result, absolute gauge/source map or half-order coefficient. No novelty or specialist claim."
