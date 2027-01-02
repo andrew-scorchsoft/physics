@@ -6219,3 +6219,57 @@ checked = "again"
 claim = "For the specified ordinary compact precomposition radius self-contraction, the canonical spin trace differs from the exactly zero both-W-raised reference by the actual single-R vertical derivative. Using D373's support-restricted scalar determinant and correct prime/oscillator factors gives relative generating trace ∂σP∂gℓ−∂gP∂σℓ, with P as defined in the note. Its independently normalized level-ground primitive π²[−coth(g/4)/2]/[S−logQ−4log cosh(g/4)]² reproduces D497 exactly. Two-resolution finite-stub evaluations have nonzero higher-level residuals."
 why = "Actual gluing-local PCO move only in ν2, genuine Schottky mean, exact known relative scalar Fredholm product and fused ghost spin powers; independent canonical D3 ground overlap, B0 and paired half normalization, exact derivative check and converged numerical determinant derivative samples."
 weak = "Selected ordinary relative generating form in the specified compact geometric family, not an independently completed absolute full quantum SFT source or all collar sum. Numerical higher-level residuals are not certified analytic first massive coefficients or physical mass. Other boundary words and arbitrary gauge/source pullbacks remain."
+
+[[result]]
+id = "R1438"
+exploration = "explorations/five-track-audit/g49-subleading/d504/README.md"
+status = "proved"
+checked = "again"
+claim = "For D496's actual pure upper positive-level Ramond bilocal paired with the lowest mixed ghost-zero A, D500's complete moving inherited lower M4 tree has an explicit rational all-PCO Schiffer one-form: both smooth ξ terms, actual Möbius f′ weights and nonprimary jets, and the finite lower ξ endpoint primitive are fixed. The two exact compact nonaffine s³ coefficients differ, the L1 rows agree with D500, and the joint positive-level upper/lower regulated tail is integrable in a positive residual-stub chart after the whole absent ordinary level-zero projector."
+why = "Exact literal ghost/matter Schiffer determinants and split derivative, projective covariance and local b0² check, explicit inherited R contour and NS orbit, independent exact nonaffine Taylor coefficients, actual R/NS ghost-gap and uniform analytic sewing estimate with residual stubs; two independent hostile reviews."
+weak = "Complete selected lower one-form for full J and lowest A in one fixed compatible BCFT chart, not full double massive source, interacting higher BRST/quantum companions, physical source-map equivalence or half-order invariant."
+
+[[result]]
+id = "R1439"
+exploration = "explorations/five-track-audit/g49-subleading/d504/README.md"
+status = "numerical"
+checked = "again"
+claim = "For the specified D500 B.1 sewn tree with α=3 and upper affine stub σ=1/6, integrating the exact D496 full J bilocal against lowest A gives raw word1 −0.00639226394 i and word2 +0.00197013498 i in the shared stripped convention, action-extracted sum −0.00836239893 i; the L1-only values differ. This includes both ordinary tails, actual R Laurent/NS PCO means, moving compact section and both finite vertical joins."
+why = "Actual rational one-form with full local maps and dual-number jets, long-double Gauss and Laurent averages, whole q and upper cutoff convergence scans with exact L1 regular endpoint completion; independent 45-digit determinant tail/join samples with alternate R contour and independent full compact integration."
+weak = "Numerically converged chosen off-shell chart component, no rigorous interval sign certificate. The raised and full mixed A companions, rest of the BV/quantum Ward and physical source not determined; no inference of nonzero c_half."
+
+[[result]]
+id = "R1440"
+exploration = "explorations/five-track-audit/g49-subleading/d505/README.md"
+status = "proved"
+checked = "again"
+claim = "The specified pre-stubbed central NN nonseparating collar has actual Schottky base (−log η,log λ) bi-Lipschitz injective for log u≤−log(100M) via the explicit derivative bound <.11. The inherited scaled local R X0 contour is homotopic to the original contour through a strictly safe annulus for Q≤Q0≤1/16 and small pure precompositions."
+why = "Exact multiplier/gap identities, bounds in convex collar coordinates and true reciprocal Möbius contour estimates over every intervening radius. Independently checked analytic inequalities and numerical homotopy grid."
+weak = "Local compact labelled collar and the specified R spin-factor contour, not a global safe quantum section or the complete physical source."
+
+[[result]]
+id = "R1441"
+exploration = "explorations/five-track-audit/g49-subleading/d505/README.md"
+status = "proved"
+checked = "again"
+claim = "Under the specified local compatible completion, the actual compact elementary quantum-cell gain is exactly the opposite of the sewn loss for D501's relative two-form, with finite oriented upper-minus-lower P dℓ integral including the moving-boundary derivative. The linear response is ∫δS T. An independent finite-band numerical fixture is nonzero and agrees between interior and boundary to 7.19e−8 on refinement."
+why = "Absorb baseline Q0 as lower-germ stubs so the interface is true zero residual length, precompose actual lower germs, preserve the inherited contour, and apply oriented Stokes to the actual compact relative form. Independent exact review and reproduced numerical integration."
+weak = "Exact relative decorated-chain identity in the chosen component, not a certified numerical amplitude, extra independent Jacobian, complete quantum BV/source or chart-independent physical W² constant."
+
+[[result]]
+id = "R1442"
+exploration = "explorations/five-track-audit/g49-subleading/d506/README.md"
+status = "proved"
+checked = "again"
+claim = "For D482's specified regular truncated equivariant U(k)×U(1) parameter map, the true-centre quotient in raw B=0 has real determinant ∏_i d_i[1−δcΣ_i λ_i/d_i]∏_{i<j}|1+δ(aλ_i+bλ_j)|², d_i=1+δ(a+b)λ_i, with first correction δ[k(a+b)−c]tr M. Exactly det G=Z_B det F for Z=F^-1(I,1); the true F3=0 frame shift and any alternate linear raw complement have the displayed exact rank-one determinant identities."
+why = "Diagonal spectral basis with real offdiagonal multiplicity and matrix determinant lemma, exact centre preimage and frame composition. Independent hostile algebra, 48 general exact fixtures and four direct conjugated real unitary-coordinate frames passed."
+weak = "Exact algebra of specified truncated body point map, not a proof the physical BV gauge generator is that homogeneous connected map, not arbitrary higher-order terms or a global gauge-fixing measure."
+
+[[result]]
+id = "R1443"
+exploration = "explorations/five-track-audit/g49-subleading/d506/README.md"
+status = "conditional"
+checked = "again"
+claim = "D480/D481/D498/D490/D488/D499 at α3 fit a=b=−4P,c=a+b,e=4P3,h=2e in the D482 reduced point-map class. Its k=1 raw B=0 relative W² parameter determinant correction is zero, its raw simultaneous centre is not trivial, and the actual raw centre normalized B=1 has A=1+δeN. The exact transported true-D3-fixed frame gives the same result; k>1 conditionally gives correction −8δP(k−1)N."
+why = "Insert independently oriented ghost/vector and two-polarization reduced neutral probes into true relative map; exact algebra R1442 and independent real-coordinate checks distinguish spectator s from relative s−c."
+weak = "Measured reduced coincident rows are conditional on homogeneous regular point map and EOM reduction. SWY leading spectator gauge-period rule has not been transported to this relative quotient; local D3 functions may have vanishing homogeneous Fourier projection. Physical gauge/source, heavy fibre and quantum BV Haar identification remain open; no c_half claim."

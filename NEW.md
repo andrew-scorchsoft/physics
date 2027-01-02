@@ -5197,7 +5197,13 @@ Every result that still stands is either above or here.
 | [R1435](RESULTS.md#r1435) | Exact finite selected off-shell lower tree in its stated section; full all-level and physical source remain unresolved. |
 | [R1436](RESULTS.md#r1436) | Exact genuine local contour refinement of known two-BCC theta and Schottky machinery; not a complete physical oscillator amplitude or priority claim. |
 | [R1437](RESULTS.md#r1437) | Relative local generating trace and independent ground check plus numerical diagnostic with unresolved physical quantum/source completion. |
+| [R1438](RESULTS.md#r1438) | Exact full local source projection, ghost and vertical forms on a specified inherited tree via standard CFT/BRST; no completed physical source or novelty claim. |
+| [R1439](RESULTS.md#r1439) | Numerical selected full J tower/lowest A lower chart diagnostic, not a full quantum physical Ward or theorem. |
 | [R144](RESULTS.md#r144) | Short conditional consequence of the point-rate result on a separate branch. Keep with the detector work until that input is reviewed. |
+| [R1440](RESULTS.md#r1440) | Actual compact Schottky collar and inherited contour bounds implementing known gluing machinery, not a new general BV theorem. |
+| [R1441](RESULTS.md#r1441) | Local matched geometric response with numerical CFT diagnostic, no complete physical quantum measure or priority claim. |
+| [R1442](RESULTS.md#r1442) | Elementary determinant lemma and exact coordinate-frame transport applied to the earlier D482 CP parameter-map class; scoped algebra, no priority or physical contour claim. |
+| [R1443](RESULTS.md#r1443) | Conditional combination of independently computed α3 marked tree rows; physical homogeneous D3/source and gauge-period normalization remain unproved. |
 | [R157](RESULTS.md#r157) | A simulation that checks how far R155 and R156 reach. It backs up the paper, but nobody would look for it on its own. |
 | [R175](RESULTS.md#r175) | Useful application of known horizon and spherical potential results. Existing weighted design inequalities already imply the isotropic cases. |
 | [R200](RESULTS.md#r200) | The phase distinction follows from a standard oscillator kick. The mass substitution is specific to R197. Useful illustration, insufficient reason for a separate find. |
