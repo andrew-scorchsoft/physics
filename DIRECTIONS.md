@@ -361,6 +361,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D429 · Does a D3-brane's first supersymmetric correction extend to curved space in only one way?](#d429) | Idea | For flat space, the allowed deformation of a brane's equations at this order is known to be a single one for the D9 and M5. Is it also single for the D3, and is its extension to a curved type IIB background unique? |
 | Not yet | [D43 · Can a finite detector average away the growth of a causal-set wave?](#d43) | Done | At fixed density, what happens to a signed sum over a sampled source and receiver as the receiver moves out along the light cone at fixed delay? |
 | Not yet | [D430 · Does the two-graviton term of one D-instanton on a D3-brane have a √g_B correction?](#d430) | Idea | At charge one, calculated directly from strings, is there a first correction of relative size √g_B to the curvature-squared coupling of one D3-brane? |
+| Not yet | [D435 · Does the actual pre-localisation regulator cross a charge-two boundary?](#d435) | Done | Can one identify, without replacing the marked physical scattering contour, the exact real-matrix-to-equivariant boundary term that differs by half at charge two in SWY Appendix C? |
 | Not yet | [D44 · When does a direct signal run out of links?](#d44) | Done | For two extended spacetime windows at increasing distance and density, what law governs the count of direct links, including the transition between silence and concentration? |
 | Not yet | [D45 · How much randomness do the two Bell settings need?](#d45) | Done | For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
@@ -5568,6 +5569,22 @@ At charge one, calculated directly from strings, is there a first correction of 
 - **What we saw:** The photon calculation in D390 stalled on how picture changers sit beside photons. This coefficient has no photons, and the graviton test says it holds the same number.
 - **Closest published work:** Green and Gutperle hep-th/0002011 §7 give the leading term only. Bachas, Bain and Green hep-th/9903210 §4 and Compagnin et al. 2612.27028 get the full function from an M5 loop. Searched: 2 January 2027: D390 REVIEW-TRANSFER and PRIOR-TRANSFER. No direct calculation of the first correction found.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d390/REVIEW-TRANSFER.md](explorations/five-track-audit/g49-subleading/d390/REVIEW-TRANSFER.md)
+
+<a id="d435"></a>
+### D435 · Does the actual pre-localisation regulator cross a charge-two boundary?
+
+**Not scored yet · Done**
+
+Can one identify, without replacing the marked physical scattering contour, the exact real-matrix-to-equivariant boundary term that differs by half at charge two in SWY Appendix C?
+
+- **Why it matters:** The authors' charge-two localisation discrepancy may be traced to the gauge-fermion change rather than the formal order of limits. Distinguish a controlled unmarked real cycle from a physical marked amplitude.
+- **First step:** Compare C.15 on a fixed corrected H1 Hermitian cycle against C.16 and the C.24 residues; independently build the generic equivariant Eguchi-Hanson relative representative and check the actual extremal trace completion.
+- **What would kill it:** A nonintegrable deleted Pfaffian row or omitted transport could defeat the real-contour continuity, and an unmatched marked source can change the full physical conclusion.
+- **How it ended:** D435 compares the actual rank-two C.15 perturbation on the fixed corrected H1 real cycle against C.24 JK, constructs the generic quotient boundary profile and checks the marked trace selection. The finite-C matrix-to-quotient boundary current and actual physical source transport remain open.
+- **Grows from:** [G49](PAPERS.md#g49), [R1293](RESULTS.md#r1293), [R1294](RESULTS.md#r1294)
+- **What we saw:** Andrew asked to return independently to the original charge-two boundary question while Claude pursued the larger theorem.
+- **Closest published work:** SWY 2602.21281v1 Appendix C; Dorey, Hollowood and Khoze hep-th/0105090; Carlsson and Okounkov 0801.2565. D308 and the earlier G49 radial profile isolate the known discrepancy, not this fixed-C comparison. Searched: 2 January 2027. Native agents opened the actual SWY weights and integrand, DHK quotient calculation, earlier G49/D308/D381 and D425 ledgers. Not a priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d435/README.md](explorations/five-track-audit/g49-subleading/d435/README.md)
 
 <a id="d44"></a>
 ### D44 · When does a direct signal run out of links?
