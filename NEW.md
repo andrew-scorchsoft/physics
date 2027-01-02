@@ -5232,10 +5232,20 @@ Every result that still stands is either above or here.
 | [R1469](RESULTS.md#r1469) | Finite center/coordinate diagnostic, actual source identification remains conditional; no physical coefficient claim. |
 | [R1470](RESULTS.md#r1470) | Deterministic certification of existing finite cohomology calculation, not new string amplitude theorem or priority claim. |
 | [R1471](RESULTS.md#r1471) | Deterministic characteristic-zero certificate of the known specified cone calculation, physical source and QME remain conditional. |
-| [R1472](RESULTS.md#r1472) | The method is known. A finite-algebra warning inside a conditional argument, useful to the G49 work and not a priority claim. |
-| [R1473](RESULTS.md#r1473) | Conditional on six physical hypotheses, and the cohomology method is known. Revisit if the hypotheses are proved. |
-| [R1474](RESULTS.md#r1474) | Extends a known rule of Sen and SWY with a condition we have not derived. Revisit if the next-order period is settled. |
-| [R1475](RESULTS.md#r1475) | Current-algebra calculation that agrees with D496. It is not a physical coefficient. |
+| [R1472](RESULTS.md#r1472) | Known D3 supersymmetry in actual finite-null disk/contour and source conventions, not a new generic transformation or complete physical H7 proof. |
+| [R1473](RESULTS.md#r1473) | Explicit actual cancelled-propagator source contact in this pure D3 ground packet; no complete physical matching claim. |
+| [R1474](RESULTS.md#r1474) | Scoped application of established D3 charge conjugation and explicit Ramond ground ghost census to actual quadratic source; no generic SUSY discovery. |
+| [R1475](RESULTS.md#r1475) | Actual paired tree projection and contact selection only in a common reflected geometric/source family, not a complete nonlinear source or H7 proof. |
+| [R1476](RESULTS.md#r1476) | Exact particular open Ramond affine packet in the established free zero-mode complex after canonical compensation, not a new general cohomology theorem or physical determination. |
+| [R1477](RESULTS.md#r1477) | Topology, existing T symmetry applied to the ground inventory, and one ordinary mixed-dimensional multiplier; scoped physical hypotheses remain. |
+| [R1478](RESULTS.md#r1478) | Elementary application of known constant-condensate boundary-state and DBI/WZ source formulas to the ASD physical massless pole, no priority claim. |
+| [R1479](RESULTS.md#r1479) | Uses known Dinst supersymmetry ladder and elementary Green bound in the D514 exterior scaling, one scoped connected component rather than a full physical remainder theorem. |
+| [R1480](RESULTS.md#r1480) | Application of established kappa projector and spinor algebra to restricted source test; no priority or general physical theorem. |
+| [R1481](RESULTS.md#r1481) | Exact polarization diagnostic and scoped no-go for a BPS-background shortcut, not a new physical scattering result. |
+| [R1482](RESULTS.md#r1482) | The method is known. A finite-algebra warning inside a conditional argument, useful to the G49 work and not a priority claim. |
+| [R1483](RESULTS.md#r1483) | Conditional on six physical hypotheses, and the cohomology method is known. Revisit if the hypotheses are proved. |
+| [R1484](RESULTS.md#r1484) | Extends a known rule of Sen and SWY with a condition we have not derived. Revisit if the next-order period is settled. |
+| [R1485](RESULTS.md#r1485) | Current-algebra calculation that agrees with D496. It is not a physical coefficient. |
 | [R157](RESULTS.md#r157) | A simulation that checks how far R155 and R156 reach. It backs up the paper, but nobody would look for it on its own. |
 | [R175](RESULTS.md#r175) | Useful application of known horizon and spherical potential results. Existing weighted design inequalities already imply the isotropic cases. |
 | [R200](RESULTS.md#r200) | The phase distinction follows from a standard oscillator kick. The mass substitution is specific to R197. Useful illustration, insufficient reason for a separate find. |
