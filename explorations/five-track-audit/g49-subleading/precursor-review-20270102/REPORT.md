@@ -7,7 +7,7 @@
 | Manuscript | As received | After correction | May the D3 theorem cite it? |
 |---|---|---|---|
 | [Giant-graviton localisation](../d425/GIANT-PAPER-DRAFT.md) | **PASS WITHIN STATED SCOPE**, seven edits | @@A_AFTER@@ | Yes, for one statement about the sphere-integrated correlator. Not for a flat-brane coefficient |
-| [Ramond sewing face in the IIB annulus](../thesis-synthesis-20270101/PAPER-DRAFT.md) | **REPAIRABLE** | @@B_AFTER@@ | Only for the local term and its sign. Never for a₁ = 1/8. The D3 argument doesn't need it |
+| [Ramond sewing face in the IIB annulus](../thesis-synthesis-20270101/PAPER-DRAFT.md) | **REPAIRABLE** | **PASS WITHIN STATED SCOPE** for the local term only | Only for the local term and its sign. Never for a₁ = 1/8. The D3 argument doesn't need it |
 | [Mixed cut of the wrapped M5](../d414/M5-MIXED-CUT-PAPER-DRAFT.md) | **REPAIRABLE** | **PASS WITHIN STATED SCOPE**, with one stated assumption | Only as a fixed-area cut in the leading effective theory, or as an example of the method failing at the next order |
 
 **The main points**
@@ -93,7 +93,15 @@ One agent checked [what depends on what](D-DEPENDENCY.md). Another did the [prio
 - The sign's history is now told in full: our first locked sign was wrong.
 - The paper said the thesis couldn't be obtained. It can. Every quoted equation has been compared with its page.
 
-**A discrepancy we couldn't settle.** The blind agent found a position trace of −20L − 6π. Our old table used −20L + 4π, and the thesis prints −10L − π. If the blind trace and the new term are put in and everything else is left as printed, the sum gives a₁ = 1/32, **not** 1/8. The blind agent doesn't offer that as the answer, because it didn't check the other constants. It does show that the published 1/8 hasn't been reproduced here.
+**A discrepancy we couldn't settle.** It concerns the position trace:
+
+| Source | Value | How |
+|---|---:|---|
+| Thesis | −10L − π | as printed |
+| Our old table, from [D392](../d392/README.md) | −20L + 4π | computed there from the local maps |
+| Blind agent here | −20L − 6π | drops a factor of 2 it says is wrong, and keeps the thesis's other constants without recomputing them |
+
+Both of ours agree on the −20L. With the last value, the new term and everything else as printed, L cancels and a₁ = 1/32, **not** 1/8. The blind agent doesn't offer that as the answer. It shows that removing the unwanted L doesn't by itself pick out 1/8. This review didn't reproduce the 1/8 in result R1298, and it didn't test the whole of it either.
 
 **Still unresolved (irreducible blockers for a₁)**
 
@@ -102,7 +110,7 @@ One agent checked [what depends on what](D-DEPENDENCY.md). Another did the [prio
 3. Are there other interfaces or corners of the same size?
 4. Every measure factor and trace needs deriving in one prescription.
 
-**Self-contained?** @@B_SELF@@
+**Self-contained?** Yes, for the local one-form, its sign relative to the auxiliary loop, and the two integrals. The absolute conversion still leans on a research note.
 
 ## 3. Mixed cut of the wrapped M5
 
