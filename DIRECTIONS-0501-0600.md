@@ -22,6 +22,38 @@ In the D497 outer-NN compact chart, derive the actual intrinsic Ramond seam X0 c
 - **Closest published work:** D373 SPIN/TWIST/DET-RATIO; D473 annulus vertical; D477 weighted Schottky; D483, D493, D495, D497; SWY 2602.21281v1; MSV 1907.10632v2; Sen 1408.0571v4; Bhattacharya 2205.01323v3. Searched: 2 January 2027: actual marked free annulus scalar determinant/ghost-spin correlator, prior Schottky and signed ground map. No priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d501/README.md](explorations/five-track-audit/g49-subleading/d501/README.md)
 
+<a id="d502"></a>
+### D502 · Does the full extended BV deformation complex of the D3/D(-1) zero modes allow any consistent relative half-order correction?
+
+**Not scored yet · Done**
+
+In the finite light BV complex with all eight common supersymmetry ghosts, the rigid gauge ghost, every antifield and the constant dotted D3 flux F, compute the degree-six quantum cohomology at ghost number zero and its value on the integrated four-flux coefficient.
+
+- **Why it matters:** D478 is conditional on a common rectified scalar charge; D485, D486 and D491 show that massive ghosts spoil that assumption. A computation with all antifields and ghosts needs no rectified charge: any consistent massive source, map or measure must be one of its classes.
+- **First step:** Build the leading extended master action, verify its master equation exactly, enumerate invariant cochains of weight six with g_B of weight four, and compute kernel, image and integrated functional by exact linear algebra; repeat blind with independent code.
+- **What would kill it:** A surviving class with a nonzero integrated four-flux response, a failure of the leading quantum master equation, or a boundary term in the canonical-transformation invariance.
+- **How it ended:** R1472: supersymmetry and the master equation alone allow consistent deformations once the photon's superpartners are kept. R1473: worldsheet topology leaves only changes of variables. R1474: those have no response if the gauge period is read from a spectator modulo trivial symmetries. So the relative half-order correction vanishes if six stated hypotheses hold. None is proved for the string.
+- **Grows from:** [R1404](RESULTS.md#r1404), [R1416](RESULTS.md#r1416)
+- **What we saw:** D369 BV-CHARGE asked for the full field, antifield and ghost complex in place of the field-only homotopy.
+- **Closest published work:** D312, D369, D471, D475, D478, D485; SWY 2602.21281v1; MSV 1907.10632v2; Sen 1508.02481. Searched: 2 January 2027: repository cohomology, BV, Ward and localisation notes; full external search by a separate agent (PRIOR.md), and two web searches on the final claim. No earlier relative correction or vanishing proof found.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d502/README.md](explorations/five-track-audit/g49-subleading/d502/README.md)
+
+<a id="d503"></a>
+### D503 · What is the complete positive-level upper Ramond source, derived independently from SWY and MSV?
+
+**Not scored yet · Done**
+
+Derive every positive-level Ramond partner in the upper disk of the D486 mixed gauge-ghost ray, its picture, phase and normalization, and pair it with the lower cells, seam and contacts of D494.
+
+- **Why it matters:** The running OpenAI work (D496, D500, D501) reports a nonzero odd positive-level upper source. It needs an independent derivation before anything rests on it.
+- **First step:** Work from SWY and MSV without using D496, then compare once D496 is public.
+- **What would kill it:** Disagreement with the ground-state cancellation, a wrong X0 or BPZ rule, or a source that is BRST trivial together with its endpoints.
+- **How it ended:** R1475: the pure source agrees with D496. The mixed-disk source is a charge residue minus Q_B K, and K depends on the filling section. The effective-action row it feeds can be moved by two changes of variables with no net response. The integrated four-open lower disk is not evaluated.
+- **Grows from:** [R1404](RESULTS.md#r1404), [R1405](RESULTS.md#r1405)
+- **What we saw:** Independent hostile check of the massive Ramond source.
+- **Closest published work:** D474, D486, D489, D492, D494; SWY 2602.21281v1; MSV 1907.10632v2. Searched: 2 January 2027: repository record, SWY and MSV opened; D496 opened only after the derivation.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d503/README.md](explorations/five-track-audit/g49-subleading/d503/README.md)
+
 <a id="d504"></a>
 ### D504 · Does the full pure Ramond upper bilocal remain nonzero against the lowest mixed primitive on the actual inherited lower tree?
 
@@ -293,3 +325,33 @@ Verify the unrestricted and allowed closed classes using all source multiplet in
 - **What we saw:** D519 found the true disk topology predicate scope; Claude finite source code uses random compression.
 - **Closest published work:** D502 check_flux_multiplet.py and cohomology.py at bad55bf1; elementary exact sparse linear algebra. Searched: 2 January 2027: exact code, existing D502 source complex and D519 audit; no priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d520/README.md](explorations/five-track-audit/g49-subleading/d520/README.md)
+
+<a id="d526"></a>
+### D526 · What fixes the gauge period of a D-instanton when its spectator string has a field-dependent charge?
+
+**Not scored yet · Idea**
+
+Sen and SWY divide by the gauge volume, with the period read from a string ending on a spectator brane. At the next order that string's charge depends on the other fields, and the raw rate changes under c z*z̄*. Derive the correct period from string field theory: is it the rate modulo trivial symmetries of every mode, including the spectator?
+
+- **Why it matters:** Every next-order D-instanton amplitude with charged zero modes needs this rule. In charge-one D⁴F⁴ it is one of the six conditions for the relative half-order correction to vanish.
+- **First step:** Compute the c(Fw)w* row next to the D506 rows on the mixed string, and compare its ratio with the one that a trivial symmetry requires. In parallel, redo Sen's period argument with a term c z*z̄* present.
+- **What would kill it:** A published rule at next order, or an explicit amplitude in which two coincident spectators give different answers after trivial symmetries are removed.
+- **Grows from:** [R1474](RESULTS.md#r1474)
+- **What we saw:** Andrew asked whether the second D3 used in D502 measures the same higher-order period as SWY's second D(-1). A referee then showed that the raw rate is not invariant.
+- **Closest published work:** Sen 2012.11624 §6.4 and 2101.08566; SWY 2602.21281 §2; D506. Searched: 2 January 2027: arXiv and web on D-instanton gauge volume beyond leading order, and the repository.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d502/README.md](explorations/five-track-audit/g49-subleading/d502/README.md)
+
+<a id="d527"></a>
+### D527 · What are the three constants that fix the order-g_B correction to charge-one D⁴F⁴?
+
+**Not scored yet · Idea**
+
+At relative order g_B the finite algebra leaves eight classes, so symmetry does not force zero. What are the disk (F·F)² coefficient, the one-loop F·F coefficient and the order-g_B normalisation for one D(-1) on one D3?
+
+- **Why it matters:** It is the first relative order at which this method allows a nonzero correction, so it would test S-duality proposals for D⁴F⁴ against a microscopic calculation.
+- **First step:** Check the eight-class count with the full D3 source multiplet and the one-boundary rule, then match the disk term to the constant-flux Born–Infeld force between the D(-1) and the D3.
+- **What would kill it:** The one-boundary rule or a published result already fixes all three constants.
+- **Grows from:** [R1473](RESULTS.md#r1473)
+- **What we saw:** The relative half-order classification was repeated two weights higher and did not come out empty.
+- **Closest published work:** D310 and D431 in the repository; Green and Gutperle hep-th/0002011; SWY 2602.21281 §5. Searched: 2 January 2027: PRIOR.md in the D502 folder; no computed relative correction found.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d502/referees/superspace/REPORT.md](explorations/five-track-audit/g49-subleading/d502/referees/superspace/REPORT.md)

@@ -7696,3 +7696,19 @@ why = "Deterministic certification of existing finite cohomology calculation, no
 [[skip]]
 result = "R1471"
 why = "Deterministic characteristic-zero certificate of the known specified cone calculation, physical source and QME remain conditional."
+
+[[skip]]
+result = "R1472"
+why = "The method is known. A finite-algebra warning inside a conditional argument, useful to the G49 work and not a priority claim."
+
+[[skip]]
+result = "R1473"
+why = "Conditional on six physical hypotheses, and the cohomology method is known. Revisit if the hypotheses are proved."
+
+[[skip]]
+result = "R1474"
+why = "Extends a known rule of Sen and SWY with a condition we have not derived. Revisit if the next-order period is settled."
+
+[[skip]]
+result = "R1475"
+why = "Current-algebra calculation that agrees with D496. It is not a physical coefficient."

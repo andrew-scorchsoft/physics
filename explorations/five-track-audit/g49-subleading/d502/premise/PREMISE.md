@@ -10,6 +10,8 @@ Corrections needed:
 2. **The closed parameter is Lambda_- gamma + Lambda_+ gamma_+**, with gamma_+ solved from the D3 gaugino equation. Lambda_- alone is not a symmetry of the D3 with flux.
 3. **The answer is not the integral of the body of exp(-S/g).** The density must carry the gauge-ghost normalisation a(X), and likewise the (theta,x) frame. Without a(X), "BV-trivial implies zero response" is FALSE, by an explicit example.
 
+**Later corrections, 2 January 2027.** This note is kept as written. Referees then found that (i) at photon momentum k ≠ 0 the compensator γ₊ does not remove the D3 gaugino, so F is not inert; (ii) γ₊ ≠ 0 breaks the one-boundary rule, so the final argument sets γ₊ = 0 and keeps the D3 multiplet as sources; (iii) the a(X) rule needs a spectator, read modulo trivial symmetries; (iv) sλ = gκγ is forbidden by the worldsheet twist. See [../README.md](../README.md), sections 3 to 5.
+
 ## 1. Statement
 
 Weights (g has weight 4): w,chi 1; mu,lambda 3/2; D,F 2; gamma -1/2; gamma_+ 3/2; c 0; X* = 4-X.
