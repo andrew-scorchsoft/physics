@@ -5116,7 +5116,13 @@ Every result that still stands is either above or here.
 | [R1353](RESULTS.md#r1353) | Independent tree relative normalization of the established ghost/Goldstino projection mechanism (Sen, Billo and SWY). Not an independent priority or physical quantum claim. |
 | [R1354](RESULTS.md#r1354) | Specific coloured disk incidence/rank lemma useful for the charge-one hard graph proof; ordinary graph arithmetic, no standalone priority or amplitude claim. |
 | [R1355](RESULTS.md#r1355) | Conditional geometric disk-locality bound with the actual physical source matching still open. Established covariance and sewing machinery, no priority claim. |
+| [R1356](RESULTS.md#r1356) | Concrete compact seam construction and stripped relative ghost orientation using established Möbius and CFT Ward ingredients. No standalone priority claim; full sewn source remains open. |
+| [R1357](RESULTS.md#r1357) | Scoped numerical compact-vertex test using chosen generalized section. Stub dependence and uncomputed physical sewn/exceptional maps preclude an independent physical gauge correction or novelty claim. |
+| [R1358](RESULTS.md#r1358) | Exact finite graph incidence and labelled boundary restriction useful to the residual charged locality budget. No standalone priority or physical amplitude claim. |
+| [R1359](RESULTS.md#r1359) | Compact canonical higher-genus ghost/geometry application of established bosonization, line bundle and elliptic/Abel identities. Actual common source and inherited PCO section remain open; no priority or full locality claim. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
+| [R1360](RESULTS.md#r1360) | Scoped q-first continuity refinement of D425's existing four-ray Ward using known LSWY 3pt and Sen local gauge algebra. No standalone physical transfer or priority claim. |
+| [R1361](RESULTS.md#r1361) | Finite-momentum canonical NSNS ghost/antifield shell adaptation of D456 and D447, useful for a weaker T criterion. No complete physical gauge-source proof or standalone novelty claim. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |
 | [R144](RESULTS.md#r144) | Short conditional consequence of the point-rate result on a separate branch. Keep with the detector work until that input is reviewed. |

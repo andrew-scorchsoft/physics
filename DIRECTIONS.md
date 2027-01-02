@@ -387,6 +387,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D458 · Can the one-pair marked annulus have a uniform hard jet in the charged locality test?](#d458) | Done | Can the actual P=1 W,Wbar plus one ordinary D3 wave annulus and its simultaneous mixed, NN, DD and closed collars have a tame real-displacement hard bound through seven external momentum derivatives? |
 | Not yet | [D459 · Does the actual extra large Killing gauge mark leave a target-space boundary in the hard tilt identity?](#d459) | Done | Can the D457 large anchored tilt parameter be removed in the actual extra metric-mark hard Ward amplitude after common light subtraction, or does a massless shell prevent this? |
 | Not yet | [D460 · How many independent ordinary momenta can a charged mixed disk carry?](#d460) | Done | For every D447-admitted disk with P≤4 external mixed pairs, can stable coloured sewing graphs and actual compact projector Gaussian estimates control all tangent integrations and degree-seven jets? |
+| Not yet | [D461 · Can the compact five-open gauge-marked disk be integrated in a common chosen section?](#d461) | Done | Can an explicit state-independent cyclic quartic/five-point section reduce the normal spectator gauge five-disk to its five compact boundary edges and exact local picture-changing transgression? |
+| Not yet | [D462 · Can the residual charged higher-topology hard graphs have finite momentum ranks and compact ghost margins?](#d462) | Done | Can the residual P0/P1/P2 annuli and Euler-minus-one source-free components in D447's cost ledger have an exact finite continuum rank and compact genus-two canonical ghost coefficient bound? |
+| Not yet | [D464 · Can finite-momentum graviton decoupling fix the displacement soft jets without a large affine Ward?](#d464) | Done | In the D425 B1,3 comparison, can the actual finite-q BRST Ward and a single continuous reduced B2,2 soft remainder replace a separately normalized quantum affine scalar source and full Taylor expansion of B2,2? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
 | Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
@@ -6006,6 +6009,54 @@ For every D447-admitted disk with P≤4 external mixed pairs, can stable coloure
 - **What we saw:** Andrew's continuing Dot research requested genuine physically motivated progress on D431 locality, not only restricted algebra.
 - **Closest published work:** D447, D449, D451–452, D456 P0-ANNULUS, D458 P1-ANNULUS; SWY 2602.21281v1; MSV 1907.10632v2 §§2,5. Searched: 2 January 2027: tools/active.py and related.py, primary SWY mixed spectrum/field weights and geometric open/closed sewing; inherited D458 real Gaussian review. No priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d460/README.md](explorations/five-track-audit/g49-subleading/d460/README.md)
+
+<a id="d461"></a>
+### D461 · Can the compact five-open gauge-marked disk be integrated in a common chosen section?
+
+**Not scored yet · Done**
+
+Can an explicit state-independent cyclic quartic/five-point section reduce the normal spectator gauge five-disk to its five compact boundary edges and exact local picture-changing transgression?
+
+- **Why it matters:** D394 and D453 identified a nonzero detached vertical face and a failure of the naive external PCO marker. A concrete compact integral tests the microscopic gauge-period source behind the conditional D3 half-order theorem.
+- **First step:** Match full SWY cubic sewing coordinate maps at the compact quartic endpoints, verify the five seam and orientation geometry, and evaluate the canonical one-vertical forms with exact Wick algebra and independent quadrature.
+- **What would kill it:** Overlapping incompatible compact seams, a wrong attached antifield-radius sign, a failed detached ghost fixture or failure of independent quadrature convergence limits the construction.
+- **How it ended:** R1356: exact chosen-SWY-cubic-compatible quartic maps join at the five cyclic corners, with an independent rational bound proving the q=1 seams form a simple counterclockwise pentagon and fixing the stripped kappa/vertical sign. R1357: actual compact normal spectator transgression is nonzero and stub dependent at alpha 3,5,8. Independent primary Schiffer and direct generic horizontal CFT audits repaired the relative single-b sign, withdrawing the raw-plus inference. Corrected sums reproduced by alternate quadratures. Full q<1 collar overlap/completion, other CP word, massive/retained/exceptional terms and physical parallel EOM/gauge map remain open.
+- **Grows from:** [R1223](RESULTS.md#r1223), [R1339](RESULTS.md#r1339), [R1346](RESULTS.md#r1346)
+- **What we saw:** Andrew requested continued native Dot research on the actual microscopic source; D394/D453 left the full compact gauge-marker vertex uncomputed.
+- **Closest published work:** D394 EXCEPTIONAL-SIGN, D453 GAUGE-PENTAGON, D311 GHOST and D390 XI-WALL; SWY 2602.21281v1 (2.8–13), A.22–31, B.1–8; MSV 1907.10632v2 §2 and Sen 1408.0571 vertical integration. Searched: 2 January 2027: tools/active.py and related.py under compact gauge-marker disk, antifield and vertical pentagon; primary SWY B.1 and MSV generalized sections. No priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d461/README.md](explorations/five-track-audit/g49-subleading/d461/README.md)
+
+<a id="d462"></a>
+### D462 · Can the residual charged higher-topology hard graphs have finite momentum ranks and compact ghost margins?
+
+**Not scored yet · Done**
+
+Can the residual P0/P1/P2 annuli and Euler-minus-one source-free components in D447's cost ledger have an exact finite continuum rank and compact genus-two canonical ghost coefficient bound?
+
+- **Why it matters:** D456, D458 and D460 controlled individual disk/annulus topologies. The remaining conditional locality premise needs joint graph ranks, actual compact ghost normalization and one definite source-transport test, not another assumed cancellation.
+- **First step:** Derive the closed/open incidence theorem with contracted DD/mixed cycles, then reconstruct the general-genus beta-gamma line bundle, compact theta margin and vertical endpoint constraints in the canonical pictures.
+- **What would kill it:** A missing momentum integration, theta divisor unavoidable in the admitted compact chart, or uncontrolled physical external source inverse stub defeats the corresponding locality inference.
+- **How it ended:** R1358: exact graph Euler/incidence ranks include P2 annulus q14, planar source-free chi=-1 q20 and one-handle pure Dinst q10. R1359: general-genus normalized canonical ghost kernel and compact genus2 local theta/contour margin, residual source/real moment ledger under stated geometric chart. Actual inherited coloured PCO/gluing compatibility, external mixed off-shell source and retained BV measure preserving the real displacement envelope, uniform weak-coupling expansion and full Ward theorem remain open.
+- **Grows from:** [R1325](RESULTS.md#r1325), [R1344](RESULTS.md#r1344), [R1349](RESULTS.md#r1349), [R1350](RESULTS.md#r1350)
+- **What we saw:** Andrew asked to use independent Dot research to progressively close the same physical assumptions before giving specialists a result.
+- **Closest published work:** D447, D449, D451, D456, D458, D460; SWY 2602.21281v1 (2.1–3),(2.16–18); Witten 1209.5461 §§3.6,5.4,10.3.3; Bhattacharya 2205.01323v3 (11–13); Lechtenfeld Phys. Lett. B232 (1989) 193–198 (15–17),(25),(28); MSV 1907.10632v2. Searched: 2 January 2027: related.py under Euler momentum incidence and compact genus-two ghost normalization, primary general-genus bosonization and supermoduli sources. Established free BCFT and RR ingredients credited; no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d462/README.md](explorations/five-track-audit/g49-subleading/d462/README.md)
+
+<a id="d464"></a>
+### D464 · Can finite-momentum graviton decoupling fix the displacement soft jets without a large affine Ward?
+
+**Not scored yet · Done**
+
+In the D425 B1,3 comparison, can the actual finite-q BRST Ward and a single continuous reduced B2,2 soft remainder replace a separately normalized quantum affine scalar source and full Taylor expansion of B2,2?
+
+- **Why it matters:** D457 and D459 exposed difficult nonlinear and large-Killing-source limits; a q-first finite-momentum criterion would directly narrow the remaining physical half-order test.
+- **First step:** Derive finite-q charge/ghost flux and the full local Ward mechanism, construct a covariant tree reference matching the lower germ, then verify all moving poles and four-ray constraints.
+- **What would kill it:** A surviving moving pole, discontinuous common soft remainder in a matched physical sector, additional massless residue or uncompensated local BRST boundary invalidates the proposed physical use.
+- **How it ended:** R1360: at fixed generic hard K, finite-q physical BRST decoupling, S, canonical conversion/LSZ and a jointly continuous moving-pole-subtracted B2,2 remainder suffice for the B1,3 two soft jets; local covariant reference matches f(s0),f-prime and D425 four rays force difference zero. R1361: unscaled finite-q gauge/χ* primitive r≥4, E≤−1 gives radial shell R^-8 at j=0 and R^-1 through j≤7. Physical complete Ward and common continuity, L/S and other tilt sectors remain open.
+- **Grows from:** [R1315](RESULTS.md#r1315), [R1345](RESULTS.md#r1345), [R1346](RESULTS.md#r1346), [R1347](RESULTS.md#r1347), [R1351](RESULTS.md#r1351)
+- **What we saw:** Andrew asked for successive native Dot swarms directed at the physical light–gravity protection gap.
+- **Closest published work:** D425 TRANSFER, D431 TRANSFER-ATTACK/NOTE, D447, D456, D457, D459; LSWY 1503.02077v3 (2.24–30),(2.48–49); Sen 1508.02481v2 §4.2; MSV 1907.10632v2 §5 and Sen 2407.06278v2. Searched: 2 January 2027: related.py under soft graviton and gauge Ward, primary finite-momentum SFT and D3 superamplitude sources. No separate priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d464/README.md](explorations/five-track-audit/g49-subleading/d464/README.md)
 
 <a id="d47"></a>
 ### D47 · Do the B and C contributions agree exactly at finite rank?

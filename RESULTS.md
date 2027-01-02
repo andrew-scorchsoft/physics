@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (149 records)
+- [R1201-1400](RESULTS-1201-1400.md) (155 records)
 
 ## Index
 
@@ -1324,6 +1324,12 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1353"></a> [R1353](RESULTS-1201-1400.md#r1353) | The zero-momentum canonical raised Ramond antifield on the mixed closed gauge/open D-instanton disk yields a nonzero Goldstino source projection of… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d459/GOLDSTINO.md) |
 | <a id="r1354"></a> [R1354](RESULTS-1201-1400.md#r1354) | For a stable open degeneration tree of an actual mixed disk with 2P external BCC and at most one bulk mark, contract DD/mixed edges. There are C≤P… | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d460/DISK-TREES.md) |
 | <a id="r1355"></a> [R1355](RESULTS-1201-1400.md#r1355) | All P0–4 disk classes permitted by D447's finite power budget have jointly controlled projected tangent q Gaussian and degree-seven real retained jets… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d460/DISK-TREES.md) |
+| <a id="r1356"></a> [R1356](RESULTS-1201-1400.md#r1356) | For the stated state-independent SWY-cubic-compatible quartic maps with alpha≥3, the five q=1 seams match their full local coordinates at the cyclic… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d461/EDGE-AUDIT.md) |
+| <a id="r1357"></a> [R1357](RESULTS-1201-1400.md#r1357) | For the specified compact five-open normal spectator vertex and one stripped cyclic word, the closed two-form reduces to its attached radius boundary… | 🔢 Numerical | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d461/README.md) |
+| <a id="r1358"></a> [R1358](RESULTS-1201-1400.md#r1358) | For a connected charged stable boundary-labelled disk/sphere sewing graph, A=E_c−V_s and beta=E_o+E_c−V_d−V_s+1 obey A+beta=1−chi_ws. Ordinary normal… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d462/GRAPH-RANK.md) |
+| <a id="r1359"></a> [R1359](RESULTS-1201-1400.md#r1359) | On compact regular canonical doubled genus-two cells with two independent movable Abel sites per denominator (including the small-Hilbert reference… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d462/GHOST-GENUS2.md) |
+| <a id="r1360"></a> [R1360](RESULTS-1201-1400.md#r1360) | In the D425 B1,3 comparison, finite-q physical BRST decoupling, actual preserved 16-supercharge B1,2 amplitude line with fixed leading normalization,… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d464/README.md) |
+| <a id="r1361"></a> [R1361](RESULTS-1201-1400.md#r1361) | For the finite-momentum NSNS gauge ghost and canonical normal χ* BV primitive in the regular charge-one D3/Dinst polynomial retained slice, the… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d464/README.md) |
 
 ## Details
 
