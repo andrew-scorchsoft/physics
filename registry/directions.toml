@@ -7350,3 +7350,17 @@ searched = "2 January 2027: actual primary PDF and HTML equation numbering, fixe
 notes = "explorations/five-track-audit/g49-subleading/d515/README.md"
 outcome = "R1460: correct open absolute cohomology, inequivalent fixed-p0 semirelative closed RR and explicit normal x0 primitive for selected actual cone-surviving cross packet, G kills it at all p. R1461: exact frozen-slice QME restriction defect and symmetry/weight-compatible one-ghost countermodel to automatic inference; full source/Δ pushforward open."
 verdict = "partial"
+
+[[direction]]
+id = "D525"
+title = "Can a supersymmetric finite-momentum coherent D3 photon background probe the constant-flux response?"
+status = "active"
+question = "Test whether the constant compensated dotted charge can extend along a regular pure-photon coherent family at generic null momenta and nonzero four-field-strength polarization."
+why = "The finite formal BV source algebra is established but H7/H3 need physical finite-momentum source equivalence; a BPS background shortcut may erase the very tensor measured."
+first = "Use primary D3 kappa projector, fixed target Killing spinor, complex ASD spinor matrix and explicit momentum-conserving polarization test; check known marginal-wave and open-closed background results."
+kill = "A genuine regular photon-only coherent family with common active dotted supercharge and nonzero bottom quartic polarization, or an actual physical open-closed quantum source theorem covering the needed map, defeats the scoped no-go."
+from = ["R1456", "R1468", "R1471"]
+spark = "D520 proves finite source algebra; ask whether a physical coherent supersymmetric background can supply H7 instead of a co-varying source Ward."
+closest = "D513, D510, D454–455, D519–520; Bergshoeff et al. hep-th/9705040 §§3–4, Gauntlett et al./Papadopoulos hep-th/9803163 §3, Sen1711.08468, Erler1610.03251, MSV1907.10632."
+searched = "2 January 2027: primary kappa IIB projector and fixed Killing spinor condition, exact travelling D-brane wave backgrounds and scope of open/closed SFT background equivalence; no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d525/README.md"
