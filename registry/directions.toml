@@ -7666,3 +7666,17 @@ searched = "2 January 2027: independent representation/weight census, exact five
 notes = "explorations/five-track-audit/g49-subleading/d533/README.md"
 outcome = "R1496: exact census of the five actual gamma-free active omega tensors, Delta zero termwise and mutual BV brackets zero; four have zero full first jet on W-only gauge-fixing graph, so action/mark/source restriction unchanged pointwise. R1497: entire five-direction active omega space in actual leading SWY marked patch quotient has only D532's W line overlap contact, which cancels by co-transport with verified joint W/chi bounds. Physical MSV spectator/quotient and other sectors remain unresolved."
 verdict = "partial"
+
+[[direction]]
+id = "D536"
+title = "Does the actual localized D3 ghost output anchor the corrected neutral mixed-source rate?"
+status = "active"
+question = "Compare the same CP ghost-bracket image and neutral mixed-spectator phase using the true finite-volume D3 Fourier response and leading B.1 sampling, rather than a homogeneous D3 gauge parameter."
+why = "D534 corrected the charged scalar and neutral relative phases, breaking the strict homogeneous map; D508 provides an independently computed localized all-closed gauge-ghost kernel."
+first = "Derive strict localized single-trace equivariant bracket identity before inserting the signed rows; convolve the actual D508 output with the B.1 mixed cubic, establish sign and finite-volume normalization, and distinguish actual source-map escape routes."
+kill = "A common source partner, non-body gauge algebra/EOM correction, invalid relative phase, or different physical mixed sampling removes the strict identification; a sign contradiction under fixed strict assumptions rules out that map, not physical gauge invariance."
+from = ["D482","D508","D534"]
+spark = "D534 corrected the strict homogeneous map and actual active scalar rate; ask whether the physical localized D3 output alone can restore the measured neutral row."
+closest = "SWY 2602.21281v1 (2.8–16), A.25–32,B.1; MSV 1907.10632v2 §2.6, §4; D482,D490,D508,D529,D532,D534."
+searched = "2 January 2027: exact published D508 ghost/Fourier and B.1 sampling, D482 field-dependent bracket, D534 calibrated factorization signs; no novelty or physical coefficient claim."
+notes = "explorations/five-track-audit/g49-subleading/d536/README.md"
