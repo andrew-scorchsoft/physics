@@ -1,6 +1,6 @@
 # Blind derivation: mixed two-particle cut of the torus-reduced (2,0) tensor multiplet
 
-Blind status: STAYED BLIND. Nothing under /home/user/physics was opened. CLAUDE.md was in my inherited context; it mentions
+Blind status: STAYED BLIND. Nothing in the repository was opened. CLAUDE.md was in my inherited context; it mentions
 "an independent wrapped-M5 worldvolume calculation (D358)" but no formula or number. Sources: the five papers in src/.
 Scripts: scripts/a_components.py, b_superspace.py, c_bubble.py, d_cutoff.py (each runs in seconds). No specialist has checked this.
 
