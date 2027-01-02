@@ -7014,3 +7014,51 @@ searched = "2 January 2027: prior current reflection and heavy ghost ray, primar
 notes = "explorations/five-track-audit/g49-subleading/d492/README.md"
 outcome = "R1418: exact reflected fixed-horizontal upper-half-plane finite part and circular-hole correction series. R1419: explicit nonzero B.1 geometric shape contacts and scale comparison. Full inherited PCO/source/physical retained subtraction remains uncomputed."
 verdict = "partial"
+
+[[direction]]
+id = "D493"
+title = "What finite-momentum D3-side canonical radius trace survives the actual two-BCC chart?"
+status = "done"
+question = "Extend the D483 compact radius deformation to the distinct outer-NN D3 word with neutral momenta p and −p. Compute the actual Gaussian, excited-twist polynomial and normalized continuum map; does the canonical coincidence R zero persist?"
+why = "D489 deformed only a discrete D-instanton-side word and its R coincidence tester. A physical D3 loop has continuous momenta, nontrivial BCC normal-ordering factors and a momentum-dependent G lift."
+first = "Derive the positive Möbius NN ground factor from local germs, differentiate the free Green function to compute excited-twist mean/covariance, trace the pure NS spin and actual finite-volume normalization, and calculate or restrict the momentum-dependent R tester."
+kill = "Wrong outer-boundary twist normalization, fake Gaussian from fixed regulators, missing excited-twist mean, extra volume or treating the p=0 R lift as zero at p≠0 invalidates the trace."
+from = ["R1412", "R1413", "R1386", "R1401"]
+spark = "Microscopic compact transport and D3 continuum source normalization."
+closest = "D458 P1-ANNULUS NN ground factors; D476 finite-T4 BPZ; D483,D489; SWY 2602.21281v1 A.22,A.28,A.36–44,B.3; MSV 1907.10632v2 (4.7–8)."
+searched = "2 January 2027: primary two-BCC free boson and twist OPE, canonical picture tester and continuum normalization; prior stored NN ground factor credited."
+notes = "explorations/five-track-audit/g49-subleading/d493/README.md"
+outcome = "R1420: actual finite-q NS Gaussian polynomial, tangent trace, exact continuum normalization and cut. R1421: selected canonical R tester nonzero at finite momentum and explicit ordered magnitude, strict selected combined-trace lower bound independent of its unresolved absolute phase; full quantum/source not determined."
+verdict = "partial"
+
+[[direction]]
+id = "D494"
+title = "What actual vertical and moving collar contact transports the reflected mixed ghost ray?"
+status = "done"
+question = "Can the generic D492 horizontal reference be compared to a co-moving closed NS-picture attachment and to the actual B.1 local collar cut, including the x-ray endpoints, the remaining Ramond X0/NS lower PCO placements and their vertical contacts?"
+why = "D492's nonzero horizontal domain and sizable coordinate-cut dependence cannot determine the physical source without the compensating vertical and endpoint family; the off-shell heavy A is the descent of a physical W along a ray."
+first = "Derive the ordered two-form with one ξ replacement and full ghost PCO split derivatives, verify exact generic BRST descent, calculate the symmetric x-face and local collar Laurent residues, and compare to the direct circular and mapped B.1 finite parts."
+kill = "Wrong relative antighost or reflected signs, missing moving x-hole term, invalid co-moving PCO pullback or treating fixed horizontal power as a physical retained mode invalidates the calculation."
+from = ["R1418", "R1419", "R1416", "R1417"]
+spark = "Actual source transport of the mixed ghost ray and gluing cut contacts."
+closest = "D452 quartet, D459 reflection, D486 positive-level source and fixed lower CFT, D492 circular and B.1 horizontal cuts; SWY 2602.21281v1 A.28,B.1; MSV 1907.10632v2 §2."
+searched = "2 January 2027: primary decorated form/vertical prescription, actual split ghost derivatives and geometric local contour; standard BV/Cauchy methods and earlier source calculation credited."
+notes = "explorations/five-track-audit/g49-subleading/d494/README.md"
+outcome = "R1422 exact reference transgression and circular endpoint/collar identity; R1423 exact B.1 mapped collar finite shift and additional local R X0/NS second-PCO collar term. Full inherited projected source not determined."
+verdict = "partial"
+
+[[direction]]
+id = "D495"
+title = "Can the pure canonical Ramond finite-q map phase be fixed without mixed-spin phase conventions?"
+status = "done"
+question = "Resolve the signed physical-spin tester contribution left as a magnitude in D493 by composing the actual picture lift and local mixed matter OPE, in one common pure BPZ orientation."
+why = "A.44 mixed-spin phase alone does not control the pure-spin oriented trace; a wrong sign or double 1/2 would falsify the selected D3 continuum comparison."
+first = "Use the tangent matter G Ward to normalize the local BCC matter-descendant scalar OPE, compose both radial orders of actual E±G0 at level zero in the canonical output BPZ test, and compare with the independent finite-y magnitude and exterior coefficient signs."
+kill = "A hidden picture-cocycle sign, extra spin scalar channel, wrong reversed endpoint grading or extra factor of two invalidates the relative sign. No assumed physical full cancellation."
+from = ["R1420", "R1421", "R1412"]
+spark = "Resolve actual pure R sign in the same compact NN generator."
+closest = "D493 finite-q magnitude; D489 asymmetric/canonical and exterior parity; SWY 2602.21281v1 A.24,A.26–28,A.36–44,B.3; MSV 1907.10632v2 (4.7–8)."
+searched = "2 January 2027: primary free supercurrent and picture-cocycle conventions, actual BV tester and earlier spin magnitude. No priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d495/README.md"
+outcome = "R1424: exact relative pure R spin-tester sign in both comparable pure-end assignments from same-state picture-return composition; selected physical-spin coordinate trace subtracts h, not a full quantum trace or density."
+verdict = "partial"

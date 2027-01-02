@@ -421,6 +421,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D490 · Does the neutral mixed-spectator gauge probe fix the active relative phase once the actual NN continuum is included?](#d490) | Done | Evaluate the actual neutral aligned and orthogonal four-BCC gauge mark with full noncompact continuum, then test the previous common point-map condition. |
 | Not yet | [D491 · How does an explicit off-shell PCO deformation change the exceptional gauge probe and its BV source companions?](#d491) | Done | Vary the actual ξ¹ raw auxiliary quartic with fixed sewn boundaries, identify its BRST/EOM generator and quantum auxiliary-source compensation. |
 | Not yet | [D492 · Can the full preserved reflected horizontal massive-ghost lower domain be integrated with explicit geometric puncture contacts?](#d492) | Done | Fix the actual two-descent reflection sign, integrate the complete fixed-Pco horizontal upper-half-plane component and compare circular to B.1 Möbius-shaped cut subtractions. |
+| Not yet | [D493 · What finite-momentum D3-side canonical radius trace survives the actual two-BCC chart?](#d493) | Done | Extend the D483 compact radius deformation to the distinct outer-NN D3 word with neutral momenta p and −p. Compute the actual Gaussian, excited-twist polynomial and normalized continuum map; does the canonical coincidence R zero persist? |
+| Not yet | [D494 · What actual vertical and moving collar contact transports the reflected mixed ghost ray?](#d494) | Done | Can the generic D492 horizontal reference be compared to a co-moving closed NS-picture attachment and to the actual B.1 local collar cut, including the x-ray endpoints, the remaining Ramond X0/NS lower PCO placements and their vertical contacts? |
+| Not yet | [D495 · Can the pure canonical Ramond finite-q map phase be fixed without mixed-spin phase conventions?](#d495) | Done | Resolve the signed physical-spin tester contribution left as a magnitude in D493 by composing the actual picture lift and local mixed matter OPE, in one common pure BPZ orientation. |
 | Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
 | Not yet | [D52 · Where is the centre of the mean-square transition?](#d52) | Done | With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it? |
 | Not yet | [D53 · Bound the second derivatives in the charged horizon problem](#d53) | Done | Under D42 with the Maxwell coefficient bounded above and away from zero, do globally bounded second derivatives of both the potential and Maxwell coefficient force finitely many horizon areas? |
@@ -6581,6 +6584,54 @@ Fix the actual two-descent reflection sign, integrate the complete fixed-Pco hor
 - **What we saw:** Explicit massive-ghost lower horizontal domain and source/cut transport.
 - **Closest published work:** D350 PARAMETER; D459; D486; SWY 2602.21281v1 (2.21–22),A.24–29,B.1; MSV 1907.10632v2; circular Cauchy PV distribution identities. Searched: 2 January 2027: prior current reflection and heavy ghost ray, primary SWY/Möbius sewing and graded source conventions. No priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d492/README.md](explorations/five-track-audit/g49-subleading/d492/README.md)
+
+<a id="d493"></a>
+### D493 · What finite-momentum D3-side canonical radius trace survives the actual two-BCC chart?
+
+**Not scored yet · Done**
+
+Extend the D483 compact radius deformation to the distinct outer-NN D3 word with neutral momenta p and −p. Compute the actual Gaussian, excited-twist polynomial and normalized continuum map; does the canonical coincidence R zero persist?
+
+- **Why it matters:** D489 deformed only a discrete D-instanton-side word and its R coincidence tester. A physical D3 loop has continuous momenta, nontrivial BCC normal-ordering factors and a momentum-dependent G lift.
+- **First step:** Derive the positive Möbius NN ground factor from local germs, differentiate the free Green function to compute excited-twist mean/covariance, trace the pure NS spin and actual finite-volume normalization, and calculate or restrict the momentum-dependent R tester.
+- **What would kill it:** Wrong outer-boundary twist normalization, fake Gaussian from fixed regulators, missing excited-twist mean, extra volume or treating the p=0 R lift as zero at p≠0 invalidates the trace.
+- **How it ended:** R1420: actual finite-q NS Gaussian polynomial, tangent trace, exact continuum normalization and cut. R1421: selected canonical R tester nonzero at finite momentum and explicit ordered magnitude, strict selected combined-trace lower bound independent of its unresolved absolute phase; full quantum/source not determined.
+- **Grows from:** [R1412](RESULTS.md#r1412), [R1413](RESULTS.md#r1413), [R1386](RESULTS.md#r1386), [R1401](RESULTS.md#r1401)
+- **What we saw:** Microscopic compact transport and D3 continuum source normalization.
+- **Closest published work:** D458 P1-ANNULUS NN ground factors; D476 finite-T4 BPZ; D483,D489; SWY 2602.21281v1 A.22,A.28,A.36–44,B.3; MSV 1907.10632v2 (4.7–8). Searched: 2 January 2027: primary two-BCC free boson and twist OPE, canonical picture tester and continuum normalization; prior stored NN ground factor credited.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d493/README.md](explorations/five-track-audit/g49-subleading/d493/README.md)
+
+<a id="d494"></a>
+### D494 · What actual vertical and moving collar contact transports the reflected mixed ghost ray?
+
+**Not scored yet · Done**
+
+Can the generic D492 horizontal reference be compared to a co-moving closed NS-picture attachment and to the actual B.1 local collar cut, including the x-ray endpoints, the remaining Ramond X0/NS lower PCO placements and their vertical contacts?
+
+- **Why it matters:** D492's nonzero horizontal domain and sizable coordinate-cut dependence cannot determine the physical source without the compensating vertical and endpoint family; the off-shell heavy A is the descent of a physical W along a ray.
+- **First step:** Derive the ordered two-form with one ξ replacement and full ghost PCO split derivatives, verify exact generic BRST descent, calculate the symmetric x-face and local collar Laurent residues, and compare to the direct circular and mapped B.1 finite parts.
+- **What would kill it:** Wrong relative antighost or reflected signs, missing moving x-hole term, invalid co-moving PCO pullback or treating fixed horizontal power as a physical retained mode invalidates the calculation.
+- **How it ended:** R1422 exact reference transgression and circular endpoint/collar identity; R1423 exact B.1 mapped collar finite shift and additional local R X0/NS second-PCO collar term. Full inherited projected source not determined.
+- **Grows from:** [R1418](RESULTS.md#r1418), [R1419](RESULTS.md#r1419), [R1416](RESULTS.md#r1416), [R1417](RESULTS.md#r1417)
+- **What we saw:** Actual source transport of the mixed ghost ray and gluing cut contacts.
+- **Closest published work:** D452 quartet, D459 reflection, D486 positive-level source and fixed lower CFT, D492 circular and B.1 horizontal cuts; SWY 2602.21281v1 A.28,B.1; MSV 1907.10632v2 §2. Searched: 2 January 2027: primary decorated form/vertical prescription, actual split ghost derivatives and geometric local contour; standard BV/Cauchy methods and earlier source calculation credited.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d494/README.md](explorations/five-track-audit/g49-subleading/d494/README.md)
+
+<a id="d495"></a>
+### D495 · Can the pure canonical Ramond finite-q map phase be fixed without mixed-spin phase conventions?
+
+**Not scored yet · Done**
+
+Resolve the signed physical-spin tester contribution left as a magnitude in D493 by composing the actual picture lift and local mixed matter OPE, in one common pure BPZ orientation.
+
+- **Why it matters:** A.44 mixed-spin phase alone does not control the pure-spin oriented trace; a wrong sign or double 1/2 would falsify the selected D3 continuum comparison.
+- **First step:** Use the tangent matter G Ward to normalize the local BCC matter-descendant scalar OPE, compose both radial orders of actual E±G0 at level zero in the canonical output BPZ test, and compare with the independent finite-y magnitude and exterior coefficient signs.
+- **What would kill it:** A hidden picture-cocycle sign, extra spin scalar channel, wrong reversed endpoint grading or extra factor of two invalidates the relative sign. No assumed physical full cancellation.
+- **How it ended:** R1424: exact relative pure R spin-tester sign in both comparable pure-end assignments from same-state picture-return composition; selected physical-spin coordinate trace subtracts h, not a full quantum trace or density.
+- **Grows from:** [R1420](RESULTS.md#r1420), [R1421](RESULTS.md#r1421), [R1412](RESULTS.md#r1412)
+- **What we saw:** Resolve actual pure R sign in the same compact NN generator.
+- **Closest published work:** D493 finite-q magnitude; D489 asymmetric/canonical and exterior parity; SWY 2602.21281v1 A.24,A.26–28,A.36–44,B.3; MSV 1907.10632v2 (4.7–8). Searched: 2 January 2027: primary free supercurrent and picture-cocycle conventions, actual BV tester and earlier spin magnitude. No priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d495/README.md](explorations/five-track-audit/g49-subleading/d495/README.md)
 
 <a id="d51"></a>
 ### D51 · Can a typical detector still be right when the variance diverges?

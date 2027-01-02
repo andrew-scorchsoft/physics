@@ -6066,3 +6066,48 @@ checked = "again"
 claim = "For the specified real Möbius B.1 local puncture germs the circular self mixed double/simple pole gives the exact geometric finite shape companion −π sum C_(a2;a1) μ_a/λ_a², with separate logarithmic radius shift. At x=1 the mapped shape shift /π is −150, even though the leading radius-matched double/double shape has no finite constant."
 why = "Exact inversion disk argument, generic local radial expansion, actual Möbius compositions and independent symbolic scales/jet checks; explicit closed-ray integral comparison."
 weak = "Geometric horizontal reference cutoff/shape diagnostic only, not identification of actual inherited PCO/ordinary string-field retained projectors. The fixed-section power is not a physical negative-level state; full source and vertical/corner completion needed."
+
+[[result]]
+id = "R1420"
+exploration = "explorations/five-track-audit/g49-subleading/d493/README.md"
+status = "proved"
+checked = "again"
+claim = "In the specified outer-D3 two-BCC pure-slot compact radius map, p and −p give h=α′p², L=S−4log cosh(τ/4)>0, and exact normal NS kernel I exp(−Lh)[1+2h(H−1)], I=y/(y−1)², H=cosh(τ/2). The tangent spin trace is 4H times the same scalar. With the actual C_D/C_3=(2π√α′)^4 the continuum h^n moment is π²(n+1)!/L^(n+2) or π²γ(n+2,LH0)/L^(n+2) at light cut h≤H0."
+why = "Positive real Möbius map and actual local self-plus-cross free Green, excited-twist covariance α′/4 plus conditional mean product from differentiating the NN propagator, Spin4 traced correlator, D476 finite torus BPZ and dominated Gaussian sum. Independent hostile checks and exact reproduction."
+weak = "Specific finite-momentum actual local disk-generator component, not the full quantum D3 measure, physical light/hard/source chart or all-level trace. Prior NN ground/normalization acknowledged."
+
+[[result]]
+id = "R1421"
+exploration = "explorations/five-track-audit/g49-subleading/d493/README.md"
+status = "conditional"
+checked = "again"
+claim = "At p≠0 the canonical pure D3 R tester has b0X0 momentum lift of magnitude √α′|p|/2. The one-excited-twist, eight-selected-spin ordered trace magnitude is h exp(−Lh) per normalized radius end. In the specified ordinary relative NS-plus-two-ghost comparator, the kernel is [I(1+H)+h/2] exp(−Lh); even subtracting the selected physical R magnitudes, the integrated magnitude lower bound π²∫δS[(1+H)I/L²−1/L³] is strictly positive for compact positive bumps sufficiently close to the neutral end."
+why = "SWY picture-lift momentum and free conditional τ mean, exact SO4 charge selection and independent local supercurrent norm magnitude, Gaussian multivariate moments and uniform neutral-end reserve. No R sign selected from cancellation."
+weak = "Selected comparator/magnitude only. Pure-spin oriented CP/BPZ phases, doubled-sector/R ghost tower and other fields/source partners not computed. The bound is not a physical anomaly, mass or half-order coefficient."
+
+[[result]]
+id = "R1422"
+exploration = "explorations/five-track-audit/g49-subleading/d494/README.md"
+status = "proved"
+checked = "again"
+claim = "In the D486/D492 chosen ordered mixed ghost source ray, the generic actual one-PCO ξ-difference two-form obeys exact BRST descent with the descended physical cO ray; the co-moving NS closed Y attachment gives zero three-form, but the preserved reflected x-face is nonzero. Circular-cut FP_H=−∂x FP_Ux+C_circ, with C_circ from actual local Laurent flux and moving x-hole correction, exact independently of horizontal integration."
+why = "Actual bc/etaξ split-derivative and matter ghost rational CFT, generic derivative and finite descent identities, calibrated reflected ordering, Cauchy tensor and Stokes/Reynolds contour residues; independent hostile exact check."
+weak = "Specified fixed lower reference component and matched circular domain; not an invariant physical source or completed inherited/projected state family. The off-shell heavy A alone is not Q_B closed."
+
+[[result]]
+id = "R1423"
+exploration = "explorations/five-track-audit/g49-subleading/d494/README.md"
+status = "proved"
+checked = "again"
+claim = "For the D492 actual SWY B.1 real Möbius geometric cuts, direct full moving-germ collar Laurent coefficient is C_germ=−(36x^5+2x^4−2469x³+12040x²−22400x+16000)/(10x³(x−2)^4), equal to C_circ+S_H+∂x S_X with exact finite germ shape and scales. After attaching Y, the remaining local R X0 contour means at D0 and W x are (x+2)/(4x),1/x; the NS lower cyclic mean at anti-μ is (x+2)/(4x), giving an additional finite vertical collar 1/[4x(2−x)] in the stipulated local family."
+why = "Direct mapped boundary Laurent pullback including ∂x whole germ, independently checked real Möbius jet/radius shifts; generic second ξ limit and actual local contour/NS orbit residues. No fitted boundary constant."
+weak = "Geometric local R/NS placement and fixed reference form, not the full actual inherited decorated PCO and upper/lower state family, true R inverse/retained projectors, θ endpoint incidence or physical gauge/charge normalization. No c_half conclusion."
+
+[[result]]
+id = "R1424"
+exploration = "explorations/five-track-audit/g49-subleading/d495/README.md"
+status = "proved"
+checked = "again"
+claim = "In the actual D493 compact outer-NN canonical pure-R spin-tester map, the tangent singlet OPE H·G_-1/2 Hbar contributes +N G_parallel/4 and the two picture-return compositions E_-G0(−E_+G0/2) and (−E_+G0/2)E_-G0 each return +h/2 times the identical bare spin and picture. Combined with the normalized actual mixed matter lift and both extracted BPZ endpoint signs, this fixes the positive R map magnitude h B^h; the odd coordinate trace is −h B^h. The stated ordinary NS/relative-ghost plus physical-spin comparator thus has kernel exp(−Lh)[(1+H)I−h/2]."
+why = "Exact tangent c=6 supercurrent Ward and unique scalar/trace channel, A.24/A.28 graded e^±φ and matter G crossing, BPZ-even full products and same-state picture return, D489 exterior parity, independent finite-y charge magnitude. Two independent hostile checks including both endpoint signs and exact matrix fixture."
+weak = "Selected physical spin tester and comparator in the specified compact canonical picture family only. No claim of full R ghost/tower measure, quantum gauge Lagrangian/source, continuum hard partition or physical annulus/half-order coefficient. Original D493 magnitude result preserved."
