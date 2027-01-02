@@ -151,7 +151,7 @@ $$
 The regular primitive $B=-P_2K\,dT$ is angularly averaged on the actual neck. Its horizontal partner is $dB$ by fixed-spin descent in positive $dx\wedge dq$ orientation, equivalent to $dT\wedge du$. The $q=1$ boundary contributes $-B$, and the seam contributes $+B$ to the oriented central integral. Remove a common ground Laurent primitive $B_0=8\cot x\,dT_0$, $T_0=\log(\alpha L\sin x)-\tfrac12\log q$, from both; the remaining trace is $d(B-B_0)$. This particular subtraction is not automatically an arbitrary physical exceptional-state projection.
 
 For the bounded reflected interpolation family [7b], let $z=2L\beta$, $C_L=(1/2-3/(8L^2))(4L^2+1)/(4L^2-1)$ and
-$f_{L,e}=[C_L+e(z-1)^2/z^3](1-\beta^2)/(1+\beta^2)$ on the first half, with reciprocal reflection. At fixed $z$, $f_e=1/2+e(z-1)^2/z^3$. Expand the Möbius map and spin product in the endpoint layer retaining all terms enhanced by its angular integral:
+$f_{L,e}=\bigl(C_L+e(z-1)^2/z^3\bigr)(1-\beta^2)/(1+\beta^2)$ on the first half, with reciprocal reflection. At fixed $z$, $f_e=1/2+e(z-1)^2/z^3$. Expand the Möbius map and spin product in the endpoint layer retaining all terms enhanced by its angular integral:
 $$
 \Delta W_{28}=16\mathfrak r\int_1^\infty
 [20/z^4-4f_e/z^3+2(1/z-f_e)f'_e/z]\,dz+o(1)
