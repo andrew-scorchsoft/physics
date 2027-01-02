@@ -5103,6 +5103,8 @@ Every result that still stands is either above or here.
 | [R1339](RESULTS.md#r1339) | Finite discrete PCO-section and detached vertical edge diagnostic supplementing D394. No complete physical gauge amplitude, paper or priority claim. |
 | [R1340](RESULTS.md#r1340) | Scoped independent combination of known mixed twisted-boson form factor, spin charges and DBI residue. No priority claim; use as a source normalization check. |
 | [R1341](RESULTS.md#r1341) | Conditional retained-state source-dictionary diagnostic; actual projected Fock/BRST transport is open and the free-strip geometry is a separate check. No standalone theorem about the physical Berry curvature or priority claim. |
+| [R1342](RESULTS.md#r1342) | Exact combination of known mixed NS gluing, changing-domain connection and spin projection in the stated flux family, a useful D454 relative source calibration; limited prior-art search, no priority or full physical source claim. |
+| [R1343](RESULTS.md#r1343) | Explicit application of established Shale–Stinespring implementability to the fractional-mode Fourier frame. A concrete restriction on a naive transport prescription, not a physical anomaly or priority claim. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |

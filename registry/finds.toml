@@ -7196,3 +7196,11 @@ why = "Scoped independent combination of known mixed twisted-boson form factor, 
 [[skip]]
 result = "R1341"
 why = "Conditional retained-state source-dictionary diagnostic; actual projected Fock/BRST transport is open and the free-strip geometry is a separate check. No standalone theorem about the physical Berry curvature or priority claim."
+
+[[skip]]
+result = "R1342"
+why = "Exact combination of known mixed NS gluing, changing-domain connection and spin projection in the stated flux family, a useful D454 relative source calibration; limited prior-art search, no priority or full physical source claim."
+
+[[skip]]
+result = "R1343"
+why = "Explicit application of established Shale–Stinespring implementability to the fractional-mode Fourier frame. A concrete restriction on a naive transport prescription, not a physical anomaly or priority claim."

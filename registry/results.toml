@@ -11381,3 +11381,21 @@ checked = "again"
 claim = "If the rephased finite-angle mixed cubic equals a covariant derivative of the Cartesian spectral matrix T=arctan|f| n·σ/π, its angular comparison requires A_i=i a(f)(n×e_i)·σ with a=f/3+O(f³); the origin transverse curvature 2i ε_ijk σ_k/3 cannot be removed by a smooth commuting ambiguity. A flat retained-only unitary connection does not suffice under this identification. A source-free quantum factor remains invisible to the relative D448 rows."
 why = "Exact spectral and cubic derivatives, Pauli commutator and curvature, invariant commuting ambiguity, independent hostile checks. Separate concurrent one-particle strip derivation agrees with the connection but is not an identification of physical Fock/BPZ transport."
 weak = "Conditional source dictionary in smooth Cartesian retained-state frame; not the physical Berry curvature or an obstruction to full-string transport. Requires higher-state, BRST and contact/source matching. No physical absolute ordinary or half-order coefficient, novelty or specialist claim."
+
+[[result]]
+id = "R1342"
+exploration = "explorations/five-track-audit/g49-subleading/d455/README.md"
+status = "proved"
+checked = "again"
+claim = "The normalized near-zero mixed NS folded-strip cluster at finite active flux has A=i{1−sin(2πt)/(2πt)}(n×dn)·S/2, t=arctan|f|/π. Its changing-domain Green form equals dM+[A,M]=df·S/[π(1+f²)], matching D454's relative local cubic. For any real skew flux F, the endpoint form is i(1−F²)^−1/2 dF (1−F²)^−1/2/π. The finite symmetric-band noncentral Clifford lift gives the same connection."
+why = "Exact normalized folded modes and changing-domain integration by parts, noncommuting Cayley differential, spin lifts and vacuum compression; two hostile independent readers checked signs, primary source conventions and scope. Integrated matrix and exact Clifford fixtures also pass."
+weak = "Free longitudinal matter problem in one fixed folded ambient Hilbert-space identification and finite-band relative spin transport. Known spectra, Green identities and Berry ingredients. No priority, full infinite Fock/BPZ, interacting SFT source or physical charged coefficient claim."
+
+[[result]]
+id = "R1343"
+exploration = "explorations/five-track-audit/g49-subleading/d455/README.md"
+status = "proved"
+checked = "again"
+claim = "The naive ambient-field identity comparing the periodic and twisted mixed NS fermion modules fails the full Fock-unitarity criterion: one-way cross-polarization square norm per shifted eigenvalue μ is sin²(πμ) log N/π²+O(1), or 4 sin²(πt) log N/π²+O(1) for the complexified real active rank-four cluster."
+why = "Exact Fourier coefficient and triangular multiplicity with harmonic asymptotic; two independent hostile reviews and numerical cutoff checks. Established Shale–Stinespring criterion."
+weak = "Comparison with the periodic reference at nonzero finite shift; scalar one-way convention. Different BCFT modules/renormalised BCC pairings can exist. Not a Lorentz anomaly, obstruction to all source prescriptions, or full physical string result."

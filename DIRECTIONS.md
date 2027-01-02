@@ -381,6 +381,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D452 · Does the affine displacement identity hold in an arbitrary hard source scheme?](#d452) | Done | Can the local mixed photon/scalar amplitude's first soft tilt jet be derived including off-shell recoil and exchanges, and do the actual exceptional finite ghost packets enlarge the retained polynomial class? |
 | Not yet | [D453 · Does the actual affine mixed strip select the covariant retained source?](#d453) | Done | Can a physical anchored D3 affine shape perturbation in mixed D3/D(-1) BCFT be related to the co-moving hard source, and what endpoint contacts must a marked gauge five-cell carry? |
 | Not yet | [D454 · What does the actual finite-angle mixed NS photon cubic say about physical source normalisation?](#d454) | Done | At fixed physical equal-magnitude active flux, does the ordinary finite-angle one-photon mixed NS disk agree with a common hard source derivative, and can its normalisation distinguish the absolute one-particle trace rows? |
+| Not yet | [D455 · Can the actual mixed-strip mode connection explain the finite-angle angular source?](#d455) | Done | Does the normalized free mixed NS strip mode cluster give the non-flat projected connection needed by D454, and can this transport be lifted to a common full Fock module? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
 | Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
@@ -5904,6 +5905,22 @@ At fixed physical equal-magnitude active flux, does the ordinary finite-angle on
 - **What we saw:** D448's contradictory absolute rows and D451's angular source transport show why a derivative of eigenvalues cannot replace the actual mixed current.
 - **Closest published work:** D345 SOURCE, D355 FLUX, D448, D450 DISK-AUDIT and D451 SOURCE; SWY 2602.21281v1; Pesando 1101.5898; Billo et al. hep-th/0511036. Searched: 2 January 2027: related.py with alternative names; primary mixed twist, electromagnetic form factor and constant-background DBI sources.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d454/README.md](explorations/five-track-audit/g49-subleading/d454/README.md)
+
+<a id="d455"></a>
+### D455 · Can the actual mixed-strip mode connection explain the finite-angle angular source?
+
+**Not scored yet · Done**
+
+Does the normalized free mixed NS strip mode cluster give the non-flat projected connection needed by D454, and can this transport be lifted to a common full Fock module?
+
+- **Why it matters:** D454's finite-angle local current and ordinary Cartesian spectral derivative disagree transversely. A genuine strip calculation can settle the relative source frame and expose any obstruction to extending it to all modes, without assuming the physical instanton measure.
+- **First step:** Construct the folded self-adjoint operator with changing flux domain, compute its whole light-cluster projection and endpoint Green form, then test the finite-band spin lift and naive full Fock implementation.
+- **What would kill it:** The normalized cluster connection yields a different current, the active spin lift changes its coefficient, or the claimed Fock criterion is contradicted by the actual cross-polarization modes.
+- **How it ended:** The changing-domain normalized free NS matter cluster gives the exact finite-angle projected connection required by D454, and the general endpoint form is the open-metric vielbein dressing. The noncentral finite-band Clifford lift is exact. Naive common periodic Fock transport instead fails the Hilbert–Schmidt criterion logarithmically. These results calibrate the relative free source and rule out one naive lift, not full interacting BRST/BPZ transport (R1342, R1343).
+- **Grows from:** [R1340](RESULTS.md#r1340), [R1341](RESULTS.md#r1341)
+- **What we saw:** D454's angular diagnostic asks whether another mode supplies the missing projected connection, during Andrew's parallel Dot request.
+- **Closest published work:** D345 SOURCE, D453, D454; Billo et al. hep-th/0511036v2 (3.27–33); Seiberg–Witten hep-th/9908142v3 (5.6, 5.11–13); Shale–Stinespring JMM 14 (1965), 315–322. Searched: 2 January 2027: related.py mixed NS flux spectral connection and twisted Clifford Berry frame, primary mixed gluing, interval and D-brane Berry sources, CAR implementability. Limited prior-art search, no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d455/README.md](explorations/five-track-audit/g49-subleading/d455/README.md)
 
 <a id="d47"></a>
 ### D47 · Do the B and C contributions agree exactly at finite rank?
