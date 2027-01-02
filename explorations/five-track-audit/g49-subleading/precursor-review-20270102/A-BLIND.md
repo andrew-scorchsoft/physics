@@ -43,7 +43,7 @@ d_m^2 Z_Y|_{m=0} = 2 prod A^2/(A^2-1) * sum 1/A^2.      (1.1)
 **Which tuples contribute.** KNOWN result (1912.13365 Thm B.1): Z_Y ~ d^{sum mu(Y_u)-2}. Individual tuples *are* singular: e.g. k=2 gives +-4.11e3 at d=1e-4 and +-4.11e4 at d=1e-5 (test_sing.py); k=3 rows/columns likewise, (2,1) vanishes as d^4; ((2),(2)) and ((2),(1,1)) at k=4 are finite and cancel. At d=0 exactly the summands do not exist for p!=q; only the sum is analytic at d=0, because at generic eps it is a contour integral with d-independent non-pinched contour. So: sum first, then d->0.
 With sources the theorem still holds because every cancelling partner (transposition of one Y_u, or a partial transposition) preserves the multiset of i+j, hence has the same D[A_Y] at d=0, and those cancelling terms are finite. What survives: one non-empty diagram, p x q rectangle with pq=k or its partial transposes.
 
-**Derivative-of-source cross term: yes, present.** For p!=q the pair has coefficient c_{-1}/d + c_0 and source D[A_Y](d)=W_0+d W_1, so the finite part contains c_{-1}W_1 as well as c_0 W_0. Result, for x_j=a_l-a_j:
+**Derivative-of-source cross term: yes, present.** For p!=q the pair has coefficient c_{-1}/d + c_0 and source D[A_Y] at d = W_0+d W_1, so the finite part contains c_{-1}W_1 as well as c_0 W_0. Result, for x_j=a_l-a_j:
 
 I_k^D = D_k applied to sum_l H_l(p',q') D[A_l(p',q')],                                      (1.2)
 H_l = prod_{j!=l} (x_j+ip')(x_j+iq')/(x_j(x_j+i(p'+q'))),

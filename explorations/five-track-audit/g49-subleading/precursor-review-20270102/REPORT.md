@@ -8,7 +8,7 @@
 |---|---|---|---|
 | [Giant-graviton localisation](../d425/GIANT-PAPER-DRAFT.md) | **PASS WITHIN STATED SCOPE**, seven edits | @@A_AFTER@@ | Yes, for one statement about the sphere-integrated correlator. Not for a flat-brane coefficient |
 | [Ramond sewing face in the IIB annulus](../thesis-synthesis-20270101/PAPER-DRAFT.md) | **REPAIRABLE** | @@B_AFTER@@ | Only for the local term and its sign. Never for a₁ = 1/8. The D3 argument doesn't need it |
-| [Mixed cut of the wrapped M5](../d414/M5-MIXED-CUT-PAPER-DRAFT.md) | **REPAIRABLE** | @@C_AFTER@@ | Only as a fixed-area cut in the leading effective theory, or as an example of the method failing at the next order |
+| [Mixed cut of the wrapped M5](../d414/M5-MIXED-CUT-PAPER-DRAFT.md) | **REPAIRABLE** | **PASS WITHIN STATED SCOPE**, with one stated assumption | Only as a fixed-area cut in the leading effective theory, or as an example of the method failing at the next order |
 
 **The main points**
 
@@ -97,8 +97,8 @@ One agent checked [what depends on what](D-DEPENDENCY.md). Another did the [prio
 
 **Still unresolved (irreducible blockers for a₁)**
 
-1. Does the self-sewn Ramond propagator carry the 𝒳₀ of the thesis's (2.173)?
-2. What happens to the term when the L₀ = 0 Ramond states are removed? The whole ordered term comes from them.
+1. Does the self-sewn Ramond propagator carry the 𝒳₀ of the thesis's (2.173)? The general construction in 1907.10632 says it should. No specialist has confirmed that it applies here.
+2. Is there a finite compensating term in the integral over the sixteen fermionic collective coordinates?
 3. Are there other interfaces or corners of the same size?
 4. Every measure factor and trace needs deriving in one prescription.
 
@@ -131,7 +131,7 @@ One agent checked [what depends on what](D-DEPENDENCY.md). Another did the [prio
 
 **Still unresolved**
 
-- The polynomial-numerator assumption, and a symmetric local regulator for a chiral tensor. Both are standard, neither is proved here.
+- The polynomial-numerator assumption, and a symmetric local regulator for a chiral tensor. Both are standard, neither is proved here. There's good support: a loop calculation that doesn't use the cut, with the vertices of an actual M5 action, gives the tensor's share as 13 and 45, as the cut does ([c_final_tensor_loop.py](c_final_tensor_loop.py)). Nobody has done the same for the fermions.
 - Anything at V → 0, where the M5 effective theory stops applying.
 
 **Self-contained?** Yes, for the fixed-area statement.
@@ -200,7 +200,7 @@ for s in a_*.py b_*.py c_*.py d_*.py; do python -B "$s" || echo "FAILED $s"; don
 
 ## 7. What this leaves open
 
-1. **Annulus:** does the self-sewn Ramond propagator carry 𝒳₀, and does the treatment of the L₀ = 0 states cancel the term? Someone who works on superstring field theory could probably answer the first part quickly.
+1. **Annulus:** derive the fermionic collective-coordinate integral using the same 𝒳₀ rule for every Ramond sewing. Does it contain a term that compensates the new one? A test that needs no target value: is the full sum free of L, and unchanged when the open punctures' coordinates are rescaled?
 2. **Annulus:** which position trace is right: −10L − π, −20L + 4π or −20L − 6π?
 3. **Giant:** can the finite-rank formula be proved equal to the spectral formula at every charge? The numbers say yes.
 4. **Giant to D3:** does the large-radius limit commute with the integral at nonzero charge? Without that, the giant result says nothing about a flat brane.
