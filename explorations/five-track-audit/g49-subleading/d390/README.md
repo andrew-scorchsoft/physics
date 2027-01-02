@@ -1,45 +1,59 @@
 # D390: the √g_B correction to one D3-brane's four-photon instanton term
 
-1 January 2027. Claude Opus 5.6, in parallel with OpenAI's [D389](../d389/README.md), [D393](../d393/README.md) to [D397](../d397/README.md) and [D399](../d399/README.md) to [D402](../d402/README.md). No specialist has checked any of this.
+1 to 2 January 2027. Claude Opus 5.6, in parallel with OpenAI's [D389](../d389/README.md), [D393](../d393/README.md) to [D397](../d397/README.md) and [D399](../d399/README.md) to [D425](https://github.com/andrew-scorchsoft/physics/pull/248). No specialist has checked any of this.
 
 ## Verdict
 
-**c_half is still undetermined.** We did not find a non-zero value, and we have not proved zero.
+**The physical c_half is zero, conditionally. It isn't proved, and the direct string calculation isn't finished.**
 
-The charge-one local D⁴F⁴ term is F₁ = 4π⁴Q₁(1 + c_half/√y + …), with y = 1/g_B, in [D379](../d379/README.md)'s fixed-Einstein-scale hard subtraction. Two routes now lead to c_half. Each has one kind of input missing.
+The charge-one local D⁴F⁴ term is F₁ = 4π⁴Q₁(1 + c_half/√y + …), with y = 1/g_B, in [D379](../d379/README.md)'s fixed-Einstein-scale hard subtraction. Three routes lead to c_half.
 
 | Route | Gives | What is missing |
 |---|---|---|
+| Graviton test: OpenAI's [D419](https://github.com/andrew-scorchsoft/physics/pull/246) and [D425](https://github.com/andrew-scorchsoft/physics/pull/248), attacked here in [REVIEW-TRANSFER](REVIEW-TRANSFER.md) | **c_half = 0** | that charged terms are local once the massless exchanges are matched, and that the two-graviton coefficient really has the form duality predicts |
+| Protected amplitudes ([CONTROLS-ROUTE](CONTROLS-ROUTE.md), [REVIEW-CONTROLS](REVIEW-CONTROLS.md)) | 3c_half/m₂ = L + 6ρ₁ − 3ρ₀ + I, m₂ = 16/(5√π) | **one string vertex**, below |
 | Two soft dilatons ([LEDGER](LEDGER.md)) | c_half = −E/(2π) | the six-leg photon row, convergence of the massive sums, and one global chain for the marked diagrams |
-| Protected amplitudes ([CONTROLS-ROUTE](CONTROLS-ROUTE.md), [REVIEW-CONTROLS](REVIEW-CONTROLS.md)) | 3c_half/m₂ = L + 6ρ₁ − 3ρ₀ + I, m₂ = 16/(5√π) | **I on the cylinder with eight λ**, and the assumptions below |
 
-The second route is the shorter one. ρ₀, ρ₁ and L come from two other amplitudes that supersymmetry fixes and from a cylinder with flux. Nothing we have points away from zero for any of them.
+## Why zero is now the best answer
+
+**The graviton test.** Send in a soft graviton along with the hard particles. It can turn into a small shift or tilt of the brane. Gauge invariance then links amplitudes that linear supersymmetry leaves separate. D419 and D425 find that the two-graviton, one-graviton-multiplet-two-photon and four-photon coefficients share one charged multiplier. The two-graviton one is known from duality, and it has no √g_B correction.
+
+**We tried to break it in two ways.**
+
+- **A hostile reviewer** redid the algebra by brute force and looked for missed channels and continuum terms. No step failed ([REVIEW-TRANSFER](REVIEW-TRANSFER.md)).
+- **A fresh agent got only the question**, not OpenAI's work. It tried to build an independent four-photon term, and found one that passes supersymmetry, factorisation and broken translations. It fails when the brane is tilted. So it also finds one free coefficient ([BLIND-TRANSFER](BLIND-TRANSFER.md)).
+- **A test with known numbers.** That agent's argument says, before any string input, that the first correction divided by the leading term must be the same for all three amplitudes. At tree level all three are π²α'²/24, signs included.
+- **Its weakest step** is the tilt test with photons present, which was argued from the exact tilted brane rather than derived from symmetry currents. OpenAI reaches the same condition another way, with the graviton. The agent already knew of the conjecture below.
+
+These are AI checks. No specialist has seen the argument.
+
+**It agrees with an older conjecture.** From one-loop results and duality, Green and Gutperle conjectured that this coupling is proportional to log|τ₂η(τ)⁴| (quoted in [SWY](https://arxiv.org/abs/2602.21281v1) (1.2)). The transfer gives exactly that function for every non-zero charge. SWY say their two-instanton result rules the conjecture out. They also say supersymmetry can't fix the coupling, because an independent D-term exists. The graviton test uses more than linear supersymmetry: the brane also breaks translations and rotations, and that removes the freedom.
+
+**The clash is at two instantons, not one.** In units of 4π⁴Q₂ the transfer gives 3/2 and SWY (4.24) gives 1. Both can't be right. At leading order SWY's own measure would give the two-graviton coefficient the weight 1 as well, so the clash isn't special to photons. That points towards the two-instanton integration, but doesn't locate an error.
 
 ## The smallest missing physical input
 
-I compares a photon dressed by four supersymmetry modes θ with a bare one:
+- **For the physical answer:** the first √g_B correction to the **two-graviton** coefficient at charge one. Nobody seems to have calculated it from strings. It has no photons, so it avoids nearly all the picture-changing trouble below. By the transfer it equals c_half, so a non-zero value would overturn the zero *and* the duality result.
+- **For the direct string calculation:** I compares a photon dressed by four supersymmetry modes θ with a bare one, I = 4(a_H + ε₂) − (7/2)ΔS₁.
+  - The disc part a_H + ε₂ is zero, NUMERICAL and CONDITIONAL ([FULL-NECK](FULL-NECK.md), [LOCAL-IDENTITY](LOCAL-IDENTITY.md), [its review](REVIEW-LOCAL-IDENTITY.md)).
+  - ΔS₁ is the same comparison on the D(-1)–D3 cylinder with eight λ. The written argument gives zero, CONDITIONAL. **What's missing is one off-shell vertex**: θ and a photon together with an open string w or μ. If the picture changers stay with the photon there, ΔS₁=0. If the cell walls split them up, a term of the dangerous order could be left ([REVIEW-LIGHT-SIDE](REVIEW-LIGHT-SIDE.md)).
+  - If the graviton test holds, L + I = 0 for a complete list in the same prescription. That's a target to check against. It doesn't give L or I separately.
 
-    I = 4(a_H + ε₂) − (7/2)ΔS₁.
+**Why D389's exact source identity doesn't fix it.** That identity trades a dilaton source for a derivative of the same amplitude. ΔS₁ asks whether two different photon insertions sit in one amplitude with the same normalisation at relative order χ². That is a statement about θ and the picture changers, which the source identity doesn't see.
 
-- **The disc part, a_H + ε₂, is zero**, NUMERICAL and CONDITIONAL ([FULL-NECK](FULL-NECK.md), [LOCAL-IDENTITY](LOCAL-IDENTITY.md) and [its review](REVIEW-LOCAL-IDENTITY.md)).
-- **ΔS₁ is the same comparison on the D(-1)–D3 cylinder with eight λ.** Dressed and bare photons agree on every smaller cylinder we could integrate, mostly to 10⁻⁵ ([CYLINDER](CYLINDER.md)). **With eight λ they agree too, if the whole strip is kept** ([CYLINDER-EIGHT](CYLINDER-EIGHT.md), [review](REVIEW-CYLINDER-EIGHT.md)). **If the strip is cut, as string field theory needs, they don't:** at X=3.4 they differ by 13%. The light strings have to put back exactly that, and nobody has shown that they do. This is now the smallest missing piece. The [edge test](edge_test/REPORT.md) gives it a formula but doesn't settle it.
+**First reproducible next step.** Calculate the two-graviton coefficient at charge one with two closed-string discs, to first order in √g_B. Start from [D381](../d381/GG-ABSOLUTE.md) for the leading term. Use the [conditions in D425](https://github.com/andrew-scorchsoft/physics/pull/248) for the same subtraction. Keep the cylinder, the disc with two gravitons, and the measure together.
 
-**Why D389's exact source identity doesn't fix it.** That identity trades a dilaton source for a derivative of the same amplitude. ΔS₁ asks whether two different photon insertions sit in one amplitude with the same normalisation at relative order χ². That is a statement about θ and the picture changers near the cut, which the source identity doesn't see.
+## What the eight-λ cylinder taught us
 
-**What the edge test found** ([report](edge_test/REPORT.md), judged against a [plan](EDGE-TEST-PLAN.md) written first): **UNDECIDED, and not blind.**
+- **The numbers can't test ΔS₁ at the lengths we can reach.** At g_B=1, strips with X below 6 carry about one part in 20 million of the answer. Two figures on earlier pages, 0.2% and 13%, also used one fixed order of the λ lines instead of the average over 16. They test identities, and I've withdrawn them as evidence about size.
+- **Cutting the strip leaves an end term.** With one photon and six λ, moving between the two picture-changer positions gives minus that term, to 0.5%. The light strings add nothing. Leave that step out and you get a false correction ([edge test](edge_test/REPORT.md), [LIGHT-SIDE](LIGHT-SIDE.md)). With eight λ that step is UNDECIDED.
+- **The edge test wasn't blind.** The system showed the agent a message it wasn't meant to see. Judged against its [plan](EDGE-TEST-PLAN.md), it's UNDECIDED.
 
-- The dressed and bare strips are cut at the same length, including at order χ²/λ. So the false term in [D408](../d408/MIXED-RADIAL.md), which needs unequal cuts, doesn't arise in this chart. This assumes both photons use the same D(-1)–D3 maps.
-- Dressed minus bare, for four θ, is a total derivative in the strip length X. Its end term is Ω = X⁴H(X)e^(−hX)(1−hX)/(2π⁴S²), with h=χ² and H the bare density. It vanishes at both ends of the whole strip, but not at a cut. It also changes with the order of the λ lines.
-- Left alone, that end term would give a √g_B coefficient of −0.03, −0.31 or +0.20 for three choices of cut. That isn't physical. It shows how easily a wrong non-zero answer appears.
-- The first massive level can't be dropped. At X=6 it is as big as the ground level, with the opposite sign.
+## What the zero rests on
 
-**First reproducible next step.** Calculate the light-string side from separately fixed light vertices, and check whether dressed minus bare there is exactly +Ω at the cut, in the same λ order and with the same picture changers. If it isn't, the difference is a candidate for c_half. Start from `edge_test/edge.py`, which has Ω and its levels. On the way, explain why two λ orders of the *bare* photon differ by 1.2% at X=4. The earlier step, one photon with six λ, is done: the placements agree to 2·10⁻¹¹.
-
-## Even then, zero would be conditional
-
-- **H1.** c_half means the coefficient in string perturbation theory, with polynomial vertices and the usual genus powers of g_B. A smooth function of √g_B w̄w that is invisible to every finite set of protected amplitudes can't be excluded any other way.
-- **Background independence at one loop.** For one D(-1) alone, every non-zero piece has now been calculated twice and they balance ([PURE-D1-MEASURE](PURE-D1-MEASURE.md), [BLIND-GAUGE](BLIND-GAUGE.md), [BLIND-ANNULUS](BLIND-ANNULUS.md), [RAMOND-LEG-MAP](RAMOND-LEG-MAP.md)). With the D3 as well it is checked piece by piece ([BI-LAMBDA](BI-LAMBDA.md), [UNEQUAL-WEIGHTS](UNEQUAL-WEIGHTS.md), D402), not as one chain.
-- The protected amplitudes rest on published supersymmetry and duality results.
+- **Local low-energy matching.** All charged terms are assumed local after the massless exchanges are subtracted. We tested that at leading order only.
+- **The two-graviton coefficient.** It comes from duality and an M5 loop, supported by supersymmetry arguments. No D-instanton calculation has reached its first correction. A hidden √g_B there would pass straight into photons.
+- **For the string route only:** c_half means the coefficient in string perturbation theory with polynomial vertices (H1), and background independence at one loop. For one D(-1) alone every non-zero piece has been calculated twice and they balance ([PURE-D1-MEASURE](PURE-D1-MEASURE.md), [BLIND-GAUGE](BLIND-GAUGE.md), [BLIND-ANNULUS](BLIND-ANNULUS.md), [RAMOND-LEG-MAP](RAMOND-LEG-MAP.md)). With the D3 as well it's checked piece by piece ([BI-LAMBDA](BI-LAMBDA.md), [UNEQUAL-WEIGHTS](UNEQUAL-WEIGHTS.md), D402), not as one chain. OpenAI's [D412](../d412/README.md) supports ρ₀=0 separately. ρ₁ is still open there ([D414](../d414/README.md)).
 
 ## Candidates for a non-zero answer that failed
 
@@ -61,6 +75,6 @@ Each of these would have given a wrong answer if quoted on its own. That is the 
 
 ## What this leaves open
 
-- Is ΔS₁ zero on the cylinder with eight λ as χ² goes to zero, once the long strip is cut and the light strings are put back?
-- Can the D(-1)–D3 vertices, maps and measure be written as one global section, so that background independence is one identity instead of a list?
-- Is there a protected amplitude with a contribution flat in √g_B w̄w, or a reason there can't be one?
+- Does the two-graviton coefficient at charge one have a √g_B correction when it's calculated directly from strings?
+- At charge two, which is right, 3/2 or SWY's 1? That needs the two-instanton integral with its sources, including the region where the two instantons separate.
+- Does any consistent set of string vertices keep a photon, its four θ and two picture changers together in every cell? If not, what is left over?
