@@ -6500,3 +6500,19 @@ searched = "2 January 2027: tools/active.py and related.py, primary SWY mixed sp
 notes = "explorations/five-track-audit/g49-subleading/d460/README.md"
 outcome = "R1354: exact tangent rank 4(C−1)≤4(P−1) by mixed forest incidence, maximal-rank two-BCC lower disks, P2 one-path case. R1355: every D447-admitted P0–4 disk class has a joint projected tangent Gaussian and degree-seven real retained jet in the specified regular common geometric hard-section/tame source chart, with explicit exterior moment margin. Other topologies and actual physical source matching remain."
 verdict = "partial"
+
+[[direction]]
+id = "D461"
+title = "Can the compact five-open gauge-marked disk be integrated in a common chosen section?"
+status = "done"
+question = "Can an explicit state-independent cyclic quartic/five-point section reduce the normal spectator gauge five-disk to its five compact boundary edges and exact local picture-changing transgression?"
+why = "D394 and D453 identified a nonzero detached vertical face and a failure of the naive external PCO marker. A concrete compact integral tests the microscopic gauge-period source behind the conditional D3 half-order theorem."
+first = "Match full SWY cubic sewing coordinate maps at the compact quartic endpoints, verify the five seam and orientation geometry, and evaluate the canonical one-vertical forms with exact Wick algebra and independent quadrature."
+kill = "Overlapping incompatible compact seams, a wrong attached antifield-radius sign, a failed detached ghost fixture or failure of independent quadrature convergence limits the construction."
+from = ["R1223", "R1339", "R1346"]
+spark = "Andrew requested continued native Dot research on the actual microscopic source; D394/D453 left the full compact gauge-marker vertex uncomputed."
+closest = "D394 EXCEPTIONAL-SIGN, D453 GAUGE-PENTAGON, D311 GHOST and D390 XI-WALL; SWY 2602.21281v1 (2.8–13), A.22–31, B.1–8; MSV 1907.10632v2 §2 and Sen 1408.0571 vertical integration."
+searched = "2 January 2027: tools/active.py and related.py under compact gauge-marker disk, antifield and vertical pentagon; primary SWY B.1 and MSV generalized sections. No priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d461/README.md"
+outcome = "R1356: exact chosen-SWY-cubic-compatible quartic maps join at the five cyclic corners, with an independent rational bound proving the q=1 seams form a simple counterclockwise pentagon and fixing the stripped kappa/vertical sign. R1357: actual compact normal spectator transgression is nonzero and stub dependent at alpha 3,5,8. Independent primary Schiffer and direct generic horizontal CFT audits repaired the relative single-b sign, withdrawing the raw-plus inference. Corrected sums reproduced by alternate quadratures. Full q<1 collar overlap/completion, other CP word, massive/retained/exceptional terms and physical parallel EOM/gauge map remain open."
+verdict = "partial"

@@ -7248,3 +7248,11 @@ why = "Specific coloured disk incidence/rank lemma useful for the charge-one har
 [[skip]]
 result = "R1355"
 why = "Conditional geometric disk-locality bound with the actual physical source matching still open. Established covariance and sewing machinery, no priority claim."
+
+[[skip]]
+result = "R1356"
+why = "Concrete compact seam construction and stripped relative ghost orientation using established Möbius and CFT Ward ingredients. No standalone priority claim; full sewn source remains open."
+
+[[skip]]
+result = "R1357"
+why = "Scoped numerical compact-vertex test using chosen generalized section. Stub dependence and uncomputed physical sewn/exceptional maps preclude an independent physical gauge correction or novelty claim."

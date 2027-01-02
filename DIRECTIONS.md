@@ -387,6 +387,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D458 · Can the one-pair marked annulus have a uniform hard jet in the charged locality test?](#d458) | Done | Can the actual P=1 W,Wbar plus one ordinary D3 wave annulus and its simultaneous mixed, NN, DD and closed collars have a tame real-displacement hard bound through seven external momentum derivatives? |
 | Not yet | [D459 · Does the actual extra large Killing gauge mark leave a target-space boundary in the hard tilt identity?](#d459) | Done | Can the D457 large anchored tilt parameter be removed in the actual extra metric-mark hard Ward amplitude after common light subtraction, or does a massless shell prevent this? |
 | Not yet | [D460 · How many independent ordinary momenta can a charged mixed disk carry?](#d460) | Done | For every D447-admitted disk with P≤4 external mixed pairs, can stable coloured sewing graphs and actual compact projector Gaussian estimates control all tangent integrations and degree-seven jets? |
+| Not yet | [D461 · Can the compact five-open gauge-marked disk be integrated in a common chosen section?](#d461) | Done | Can an explicit state-independent cyclic quartic/five-point section reduce the normal spectator gauge five-disk to its five compact boundary edges and exact local picture-changing transgression? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
 | Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
@@ -6006,6 +6007,22 @@ For every D447-admitted disk with P≤4 external mixed pairs, can stable coloure
 - **What we saw:** Andrew's continuing Dot research requested genuine physically motivated progress on D431 locality, not only restricted algebra.
 - **Closest published work:** D447, D449, D451–452, D456 P0-ANNULUS, D458 P1-ANNULUS; SWY 2602.21281v1; MSV 1907.10632v2 §§2,5. Searched: 2 January 2027: tools/active.py and related.py, primary SWY mixed spectrum/field weights and geometric open/closed sewing; inherited D458 real Gaussian review. No priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d460/README.md](explorations/five-track-audit/g49-subleading/d460/README.md)
+
+<a id="d461"></a>
+### D461 · Can the compact five-open gauge-marked disk be integrated in a common chosen section?
+
+**Not scored yet · Done**
+
+Can an explicit state-independent cyclic quartic/five-point section reduce the normal spectator gauge five-disk to its five compact boundary edges and exact local picture-changing transgression?
+
+- **Why it matters:** D394 and D453 identified a nonzero detached vertical face and a failure of the naive external PCO marker. A concrete compact integral tests the microscopic gauge-period source behind the conditional D3 half-order theorem.
+- **First step:** Match full SWY cubic sewing coordinate maps at the compact quartic endpoints, verify the five seam and orientation geometry, and evaluate the canonical one-vertical forms with exact Wick algebra and independent quadrature.
+- **What would kill it:** Overlapping incompatible compact seams, a wrong attached antifield-radius sign, a failed detached ghost fixture or failure of independent quadrature convergence limits the construction.
+- **How it ended:** R1356: exact chosen-SWY-cubic-compatible quartic maps join at the five cyclic corners, with an independent rational bound proving the q=1 seams form a simple counterclockwise pentagon and fixing the stripped kappa/vertical sign. R1357: actual compact normal spectator transgression is nonzero and stub dependent at alpha 3,5,8. Independent primary Schiffer and direct generic horizontal CFT audits repaired the relative single-b sign, withdrawing the raw-plus inference. Corrected sums reproduced by alternate quadratures. Full q<1 collar overlap/completion, other CP word, massive/retained/exceptional terms and physical parallel EOM/gauge map remain open.
+- **Grows from:** [R1223](RESULTS.md#r1223), [R1339](RESULTS.md#r1339), [R1346](RESULTS.md#r1346)
+- **What we saw:** Andrew requested continued native Dot research on the actual microscopic source; D394/D453 left the full compact gauge-marker vertex uncomputed.
+- **Closest published work:** D394 EXCEPTIONAL-SIGN, D453 GAUGE-PENTAGON, D311 GHOST and D390 XI-WALL; SWY 2602.21281v1 (2.8–13), A.22–31, B.1–8; MSV 1907.10632v2 §2 and Sen 1408.0571 vertical integration. Searched: 2 January 2027: tools/active.py and related.py under compact gauge-marker disk, antifield and vertical pentagon; primary SWY B.1 and MSV generalized sections. No priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d461/README.md](explorations/five-track-audit/g49-subleading/d461/README.md)
 
 <a id="d47"></a>
 ### D47 · Do the B and C contributions agree exactly at finite rank?
