@@ -7492,3 +7492,47 @@ why = "Exact fixed horizontal reference-domain Cauchy integral using standard di
 [[skip]]
 result = "R1419"
 why = "Explicit geometric puncture contact and scale comparison clarifying cutoff dependence, not an integrated physical amplitude."
+
+[[skip]]
+result = "R1420"
+why = "Explicit finite-momentum refinement and normalized continuum check of the actual local two-BCC map, established free-field machinery and earlier ground factor; no physical priority claim."
+
+[[skip]]
+result = "R1421"
+why = "Selected canonical momentum-lift magnitude and trace diagnostic with unresolved full phases/quantum partners, not a complete physical amplitude."
+
+[[skip]]
+result = "R1422"
+why = "Exact explicit transport of one mixed source reference using standard BRST vertical/Stokes geometry; no independent novelty or physical complete Ward claim."
+
+[[skip]]
+result = "R1423"
+why = "Exact B.1 geometric collar and local picture-assignment component; remaining canonical projected state family and physical source not determined."
+
+[[skip]]
+result = "R1424"
+why = "Specific pure-spin sign calibration using standard local supercurrent/BV picture algebra, tied to the earlier finite-q magnitude; no full quantum or priority claim."
+
+[[skip]]
+result = "R1426"
+why = "Specific actual pure upper free source and positive-level BRST homotopy using established CFT/BRST principles, not a physical amplitude or priority claim."
+
+[[skip]]
+result = "R1427"
+why = "Complete fixed horizontal lower pairing and exact local integral using standard ghost/matter CFT; no fully glued physical source claim."
+
+[[skip]]
+result = "R1428"
+why = "Exact finite-p extension of the known relative picture-zero pole argument and selected level-ground occupancy, not a new physical amplitude or priority claim."
+
+[[skip]]
+result = "R1429"
+why = "Specific actual doubled-coordinate local trace completion using known BV algebra and earlier signed map; full quantum/physical density not computed."
+
+[[skip]]
+result = "R1430"
+why = "Actual opposite ghost probe by exact reflected compatible chain of existing D481 result; specified chart only."
+
+[[skip]]
+result = "R1431"
+why = "Conditional regular-map consistency of two actual marked ghost/vector probes, not a physical quantum Haar source."
