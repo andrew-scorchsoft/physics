@@ -7602,3 +7602,14 @@ searched = "2 January 2027: prior repo c F mixed anti, gauge Y cubic, spectator 
 notes = "explorations/five-track-audit/g49-subleading/d529/README.md"
 outcome = "R1488: actual on-shell linear mixed c(FW)W* disk and conjugate in the common chart, whole mixed h0 projection removed, finite coefficient −2logα relative to leading raw gauge law times actual Euclidean photon mass insertion. R1489: independent separated stretched-state cubic rate r(h)=r0 α^(−2h), exactly matching mass derivative and F-linear row. No physical gauge period or full source map."
 verdict = "partial"
+
+[[direction]]
+id = "D532"
+title = "Common mass-stub trivial BV symmetry and transported charge-one phase patches"
+status = "active"
+question = "Do the independently measured mixed photon and spectator mass-stub EOM companions admit one regular BV coordinate transformation, and what gauge quotient/source contact does it require?"
+why = "D529 and D530 measure the same mass derivative. D502 period referee leaves omega-invariance of the divided integral open. A genuine finite-model gauge-patch contact and co-transport test can narrow this gap without identifying the raw period with the physical one."
+first = "Derive the common actual-field canonical generator, transport the patch partition, source and measure, evaluate SWY leading saturated radial bounds and compare the conditional D506 scalar fit."
+kill = "Wrong graded flow or FP sign, omitted patch boundary or frozen spectator source, unjustified equality of measured raw and physical period, or promoted model claim invalidates the scope."
+from = ["R1488", "R1489", "R1490", "R1491"]
+notes = "explorations/five-track-audit/g49-subleading/d532/README.md"
