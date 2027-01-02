@@ -371,6 +371,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D443 · Can the T-dual marked worldline control both scalar and angular tails?](#d443) | Done | Does the actual leading four-photon marked finite Fourier-band T-dual quantum mechanics admit a joint scalar and holonomy bound beyond the bounded-light result of D442? |
 | Not yet | [D444 · Is the one-instanton D3 amplitude analytic in momenta beyond leading order?](#d444) | Idea | After massless graphs are removed, is the charge-one amplitude with one bulk scalar and three open strings a polynomial through degree seven at the first correction in the coupling? |
 | Not yet | [D445 · Does the next four-photon term on a D3-brane share the curvature function?](#d445) | Idea | At order D⁶F⁴, is the coefficient of stu the same modular function E_{3/2} that LSWY find for D⁴RF²? |
+| Not yet | [D446 · Can the joint marked rank-two worldline bound survive continuum Fourier removal?](#d446) | Done | Can the global real rank-two marked D0/D4 bound of D443 be made uniform in Fourier cutoff, or can a specific remaining ultraviolet or longitudinal obstruction be exhibited? |
 | Not yet | [D45 · How much randomness do the two Bell settings need?](#d45) | Done | For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
@@ -5735,6 +5736,22 @@ At order D⁶F⁴, is the coefficient of stu the same modular function E_{3/2} t
 - **What we saw:** Translation and tilt fix every D⁶F⁴ structure except stu, and the disk still gives ζ(3) against ζ(3)/4.
 - **Closest published work:** LSWY 1503.02077v3 (3.14) for D⁴RF². D367 D6F4 has the leading charge-one stu term. Searched: 2 January 2027: related.py and D431 TRANSFER-ATTACK §4. No prediction for the stu function found.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d431/TRANSFER-ATTACK.md](explorations/five-track-audit/g49-subleading/d431/TRANSFER-ATTACK.md)
+
+<a id="d446"></a>
+### D446 · Can the joint marked rank-two worldline bound survive continuum Fourier removal?
+
+**Not scored yet · Done**
+
+Can the global real rank-two marked D0/D4 bound of D443 be made uniform in Fourier cutoff, or can a specific remaining ultraviolet or longitudinal obstruction be exhibited?
+
+- **Why it matters:** This isolates the field-theory continuum step towards a real contour premise of the physical G49 discrepancy, without assuming the divisor sum or the string source map.
+- **First step:** Replace divergent finite-band energy sublevels by scalar-dependent Gaussian and fermion determinant estimates; test the scalar-adapted frame on rough periodic paths, then attempt joint tail bounds.
+- **What would kill it:** A nonuniform ultraviolet mode estimate, failed rough-path frame transport, or explicit integrated escape defeats the respective proof. Distinguish these.
+- **How it ended:** R1323 gives cutoff-uniform rank-one marked real continuum control and an independent Hamiltonian local normalization benchmark. R1324 controls a rank-two unbounded tangent sector with all other static coordinates bounded, using matched Gaussian determinants and a skew shear. The full joint rank-two far-center/holonomy continuum and physical string source/phase remain open.
+- **Grows from:** [R1313](RESULTS.md#r1313)
+- **What we saw:** Andrew authorised successive native Dot swarms after D443.
+- **Closest published work:** D443, D442, D440, G49 B1; Sethi 2612.45589v1 §§2.1–2.2, Appendix A and J.2–J.5; Makeenko hep-th/9903030, Hwang–Yi 1704.08285v2, Dorey–Hollowood–Khoze hep-th/0105090. Searched: 2 January 2027: D443 and linked prior work, live branch scan, primary sources and focused public search for marked D0/D4 heat kernel and holonomy. No exhaustive priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d446/README.md](explorations/five-track-audit/g49-subleading/d446/README.md)
 
 <a id="d45"></a>
 ### D45 · How much randomness do the two Bell settings need?

@@ -11211,3 +11211,21 @@ checked = "again"
 claim = "At relative order g_B, the five listed contributions to the charge-one amplitude that would signal a correction to D⁴F⁴ are +1, +3, −4, +6 and −6 in common units. They sum to zero."
 why = "Exact Grassmann integrals at random momenta. A second agent derived all five values with separate code before seeing these, and checked the massless exchange graphs at tree level."
 weak = "Supersymmetry relates the terms, so this is a consistency check, not separate evidence. The list is not proved complete: the massive-string annulus with photon legs was argued away, not computed. Assumes no supersymmetry boundary term. The first run was non-zero and had two bugs, which the second agent found were forced corrections. It says nothing about R², higher charge or higher order."
+
+[[result]]
+id = "R1323"
+exploration = "explorations/five-track-audit/g49-subleading/d446/README.md"
+status = "conditional"
+checked = "read"
+claim = "The stipulated leading real rank-one periodic D0/D4 W⁴ marked worldline has a normalized absolute six-center tail O(L⁻⁶) uniform in Fourier band and short circumference. An independent gauge-projected Hamiltonian heat-kernel calculation in Sethi's conventions gives local normalization one and moment-map characteristic exp(iJ·ζ′−J²/2)."
+why = "Exact matched Gaussian determinant and Pfaffian estimates, good/bad path tails, plus a separate heat-kernel derivation with λ and ψ parity saturation. Hostile readers checked both. Three scripts check scoped algebra and scaling."
+weak = "Leading real model only; the known rank-one bulk value is a calibration. No absolute SWY/OSFT normalization or physical contour transfer follows. Rank-two simultaneous unbounded scalar and holonomy sectors are not covered."
+
+[[result]]
+id = "R1324"
+exploration = "explorations/five-track-audit/g49-subleading/d446/TANGENT-RANK-TWO.md"
+status = "conditional"
+checked = "read"
+claim = "For the leading real rank-two marked D0/D4 worldline, the unbounded tangent separation sector with all other static variables bounded has a normalized absolute O(L⁻⁴) tail uniform in Fourier band and sufficiently small circumference."
+why = "Exact tangent SVD orbit factor, covariant conditional Gaussian and fully matched root mass, free skew shear with polynomial low-row control, and rare-path estimates. Hostile review checked the scoped argument and script verifies exact algebra."
+weak = "Constants depend on the bounds on all other static coordinates including the entire holonomy logarithm. No joint far-transverse or unbounded holonomy theorem. Standard oscillator and determinant ingredients; no physical string claim."

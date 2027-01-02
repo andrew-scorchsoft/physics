@@ -6260,3 +6260,19 @@ spark = "Translation and tilt fix every D⁶F⁴ structure except stu, and the d
 closest = "LSWY 1503.02077v3 (3.14) for D⁴RF². D367 D6F4 has the leading charge-one stu term."
 searched = "2 January 2027: related.py and D431 TRANSFER-ATTACK §4. No prediction for the stu function found."
 notes = "explorations/five-track-audit/g49-subleading/d431/TRANSFER-ATTACK.md"
+
+[[direction]]
+id = "D446"
+title = "Can the joint marked rank-two worldline bound survive continuum Fourier removal?"
+status = "done"
+question = "Can the global real rank-two marked D0/D4 bound of D443 be made uniform in Fourier cutoff, or can a specific remaining ultraviolet or longitudinal obstruction be exhibited?"
+why = "This isolates the field-theory continuum step towards a real contour premise of the physical G49 discrepancy, without assuming the divisor sum or the string source map."
+first = "Replace divergent finite-band energy sublevels by scalar-dependent Gaussian and fermion determinant estimates; test the scalar-adapted frame on rough periodic paths, then attempt joint tail bounds."
+kill = "A nonuniform ultraviolet mode estimate, failed rough-path frame transport, or explicit integrated escape defeats the respective proof. Distinguish these."
+from = ["R1313"]
+spark = "Andrew authorised successive native Dot swarms after D443."
+closest = "D443, D442, D440, G49 B1; Sethi 2612.45589v1 §§2.1–2.2, Appendix A and J.2–J.5; Makeenko hep-th/9903030, Hwang–Yi 1704.08285v2, Dorey–Hollowood–Khoze hep-th/0105090."
+searched = "2 January 2027: D443 and linked prior work, live branch scan, primary sources and focused public search for marked D0/D4 heat kernel and holonomy. No exhaustive priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d446/README.md"
+outcome = "R1323 gives cutoff-uniform rank-one marked real continuum control and an independent Hamiltonian local normalization benchmark. R1324 controls a rank-two unbounded tangent sector with all other static coordinates bounded, using matched Gaussian determinants and a skew shear. The full joint rank-two far-center/holonomy continuum and physical string source/phase remain open."
+verdict = "partial"

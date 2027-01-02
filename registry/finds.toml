@@ -7124,3 +7124,11 @@ why = "A consistency check of values that modular invariance already predicts. N
 [[skip]]
 result = "R1322"
 why = "A conditional consistency check that supersymmetry already implies. No priority claim."
+
+[[skip]]
+result = "R1323"
+why = "Scoped continuum control and an independent benchmark of an already known rank-one bulk value; credit Sethi, DHK and prior D0/D4 index work. Focused, not exhaustive priority search."
+
+[[skip]]
+result = "R1324"
+why = "Scoped cutoff-uniform marked tangent-sector estimate using known oscillator and determinant ingredients; Sethi 2612.45589 develops the related energy comparison. Full rank-two joint continuum and physical source matching open."
