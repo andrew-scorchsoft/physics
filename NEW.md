@@ -5097,6 +5097,8 @@ Every result that still stands is either above or here.
 | [R1332](RESULTS.md#r1332) | Independent confirmation of D431 neutral consistency coefficients using known EFT matching and anticipated modular totals. Not a charged result or novelty claim. |
 | [R1333](RESULTS.md#r1333) | Scoped exact free-source transport diagnostics built from known SWY Clifford and MSV homotopy ingredients; no physical marked matching or priority claim. |
 | [R1334](RESULTS.md#r1334) | Scoped compact canonical ghost norm using standard bosonisation, free-ghost determinants and Gaussian bounds; not a proof of the full physical quantum chain and no priority claim. |
+| [R1335](RESULTS.md#r1335) | Sufficient local soft-embedding and exchange diagnostic, using standard soft symmetry and Landau–Yang; physical string source representative not proved. |
+| [R1337](RESULTS.md#r1337) | Known Sen/SWY finite exceptional treatment and a direct Gaussian scaling application to the retained polynomial ledger; no claim of original normalisation or exhaustive priority search. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |

@@ -11319,3 +11319,29 @@ checked = "read"
 claim = "On compact safe canonical lower sphere/disk/annulus cells, meromorphic beta-gamma Wick recursion and separated PCO residues give Gaussian-polynomial oscillator coefficient tensors with a normalised absolute majorant after sufficiently long positive-level stubs. Adaptive compact vertical packets share the bound. The R dual zero occupations satisfy linear positive-level bounds from the integrated or boundary ghost-number anomaly, allowing temporary zero-mode damping to be undone with reserved true-level stubs."
 why = "Explicit vacuum Green uniqueness, ordinary probe recursion, disjoint exact ghost residues and finite parts, compact safe paths, factorial-normalised Bargmann and exterior Gaussian bounds, canonical picture anomaly counts. Two independent hostile readers checked the scoped derivation; exact fixture script passed."
 weak = "Compact safe-cell and canonical picture assumptions only; not a proof of common physical section safety as stubs vary, degeneration-collar uniformity, interacting matter-twist vertices or marked source transport. Standard BCFT/Gaussian ingredients, no priority claim."
+
+[[result]]
+id = "R1335"
+exploration = "explorations/five-track-audit/g49-subleading/d452/TILT.md"
+status = "conditional"
+checked = "read"
+claim = "For a manifestly embedding-covariant local one-bulk-scalar/two-photon polynomial H, its first soft displacement jet at fixed hard photons is iP_i(k)H(P0)+O(k²), independent of ordinary ambient shell or tangent conservation extension. Maxwell and Landau–Yang prohibit the relevant pure-open virtual cubic quotients, and an allowed local scalar-to-virtual-displacement inverse-kinetic mixing can be removed covariantly with its contact."
+why = "Direct tangent/normal frame differentiation and recoil cancellation, exact cubic current constraints, codimension-six restricted bulk free two-point integral. Separate hostile reader independently checked scope and scripts, including directly projected momentum fixtures."
+weak = "Requires a common physical local embedding-covariant representative and proper matched source/LSZ subtraction; not a derivation of that representative from D-instanton SFT or an exact loop-level operator-mixing theorem. Standard symmetry ingredients; no priority claim."
+
+[[result]]
+id = "R1336"
+exploration = "explorations/five-track-audit/g49-subleading/d452/COUNTEREXAMPLE.md"
+status = "false"
+claim = "Full physical covariance and vanishing lower on-shell amplitudes guarantee the affine tilt identity for an arbitrarily defined hard-only coefficient."
+why = "A local noncovariant redefinition of an embedding variable in a covariant parent theory leaves the full contact/exchange amplitude identically zero but the finite stub split gives a nonzero explicit degree-seven hard-only slope -256i in the chosen units. Its complementary long inverse-kinetic quotient cancels it. Separate hostile reader reproduced the exact fixture."
+weak = "Formal local EFT counterexample to an inference, not a supersymmetric D3 physical counterterm or evidence of a defect in the true source chart."
+
+[[result]]
+id = "R1337"
+exploration = "explorations/five-track-audit/g49-subleading/d452/EXCEPTIONAL.md"
+status = "proved"
+checked = "read"
+claim = "Within the known coincident DD exceptional quartet and SWY normalised auxiliary contour, the Gaussian ratio is exp(-J²/C_D), J=±u/4 gives the real leading quartic damping, and every finite auxiliary moment of order m scales ε^(2m) in the retained weak-coupling chart. Canonical quartet vertices are finite fixed OPE coefficient extractions."
+why = "Direct primary Sen/SWY conventions and local BRST/BPZ check, exact Gaussian moment/scaling algebra, 45 independent complex-source numerical contour moments and separate hostile reader."
+weak = "Known quadratic finite-packet physics and its scoped bookkeeping consequence; no original normalisation or priority claim, no global positivity for arbitrary complex source and no transported beyond-leading physical gauge/measure proof."

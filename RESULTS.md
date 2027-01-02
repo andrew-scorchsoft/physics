@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (128 records)
+- [R1201-1400](RESULTS-1201-1400.md) (131 records)
 
 ## Index
 
@@ -1303,6 +1303,9 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1332"></a> [R1332](RESULTS-1201-1400.md#r1332) | Independent leading noncompact D3 EFT matching reproduces D431's six neutral logarithmic coefficients: in the D⁴F⁴, D²RF² and R² channels the open loop… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d450/NEUTRAL-LOGS-AUDIT.md) |
 | <a id="r1333"></a> [R1333](RESULTS-1201-1400.md#r1333) | In the exact separated free mixed D(-1)/D3 common-DD oscillator family, the complete retained mixed level projector is covariantly fixed and the Ramond… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d451/SOURCE.md) |
 | <a id="r1334"></a> [R1334](RESULTS-1201-1400.md#r1334) | On compact safe canonical lower sphere/disk/annulus cells, meromorphic beta-gamma Wick recursion and separated PCO residues give Gaussian-polynomial… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d451/GHOST-NORM.md) |
+| <a id="r1335"></a> [R1335](RESULTS-1201-1400.md#r1335) | For a manifestly embedding-covariant local one-bulk-scalar/two-photon polynomial H, its first soft displacement jet at fixed hard photons is… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d452/TILT.md) |
+| <a id="r1336"></a> [R1336](RESULTS-1201-1400.md#r1336) | Full physical covariance and vanishing lower on-shell amplitudes guarantee the affine tilt identity for an arbitrarily defined hard-only coefficient. | ❌ False |  | [notes](explorations/five-track-audit/g49-subleading/d452/COUNTEREXAMPLE.md) |
+| <a id="r1337"></a> [R1337](RESULTS-1201-1400.md#r1337) | Within the known coincident DD exceptional quartet and SWY normalised auxiliary contour, the Gaussian ratio is exp(-J²/C_D), J=±u/4 gives the real… | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d452/EXCEPTIONAL.md) |
 
 ## Details
 

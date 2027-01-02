@@ -378,6 +378,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D45 · How much randomness do the two Bell settings need?](#d45) | Done | For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other? |
 | Not yet | [D450 · Do the missed scalar disk and neutral logarithm checks survive common sewing and independent normalization?](#d450) | Done | Does the D431 half-order repair's two-scalar mixed disk remain momentum independent when its physical D3 and mixed collars and PCO transition are retained, and do the three neutral logarithms have the stated open/bulk normalization? |
 | Not yet | [D451 · Can the separated mixed string source and compact ghost sewing be transported together?](#d451) | Done | Can all finite-stub derivatives of the separated mixed NS/R free source be controlled in common canonical frames, and can compact-cell superghost sewing admit compatible all-level oscillator bounds? |
+| Not yet | [D452 · Does the affine displacement identity hold in an arbitrary hard source scheme?](#d452) | Done | Can the local mixed photon/scalar amplitude's first soft tilt jet be derived including off-shell recoil and exchanges, and do the actual exceptional finite ghost packets enlarge the retained polynomial class? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
 | Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
@@ -5853,6 +5854,22 @@ Can all finite-stub derivatives of the separated mixed NS/R free source be contr
 - **What we saw:** Andrew authorised continued parallel native Dot investigations of the physical theorem.
 - **Closest published work:** D383 BV-BACKGROUND, D386 SEAM-UNIFORM, D410 SOURCE-TRANSPORT, D447–D449; SWY 2602.21281v1, MSV 1907.10632v2. Searched: 2 January 2027: live branch and prior repo inspection, primary literature; no priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d451/README.md](explorations/five-track-audit/g49-subleading/d451/README.md)
+
+<a id="d452"></a>
+### D452 · Does the affine displacement identity hold in an arbitrary hard source scheme?
+
+**Not scored yet · Done**
+
+Can the local mixed photon/scalar amplitude's first soft tilt jet be derived including off-shell recoil and exchanges, and do the actual exceptional finite ghost packets enlarge the retained polynomial class?
+
+- **Why it matters:** D431's conditional graviton/photon protection argument requires the affine symmetry of the physically matched amplitude, not just that of one off-shell contact or diagram.
+- **First step:** Derive the embedding-covariant local vertex jet and abelian finite-momentum cubic current identities; try a hard-scheme counterexample, and reconstruct the exceptional quartet and exact auxiliary completion.
+- **What would kill it:** An actual covariant physical counterexample with regular on-shell matching, or a hard-scheme contact surviving only because an inverse-propagator long exchange was omitted, distinguishes the relevant claims.
+- **How it ended:** R1335: sufficient exact embedding-covariant contact tilt/finite virtual cubic test. R1336: arbitrary hard-only scheme tilt inference disproved by explicit degree-seven noncovariant field redefinition and long inverse-propagator contact. R1337: known Sen/SWY exceptional quartet plus normalised auxiliary contour moments fit the D447 retained jet when completed first. The actual common physical source, soft LSZ contact transport and noncompact measure remain open.
+- **Grows from:** [R1314](RESULTS.md#r1314), [R1315](RESULTS.md#r1315), [R1325](RESULTS.md#r1325), [R1329](RESULTS.md#r1329), [R1330](RESULTS.md#r1330), [R1333](RESULTS.md#r1333), [R1334](RESULTS.md#r1334)
+- **What we saw:** Andrew's request for parallel native follow-up research alongside the broader protection work. D449 and D451 isolate physical source transport and compact hard matching.
+- **Closest published work:** D425 TRANSFER, D431 NOTE/TRANSFER-ATTACK, D449 SHELL and D451; Hashimoto hep-th/9909095v3 §4, Guerrieri et al. 1705.10078, Sen 2104.11109 §§4.2–4.4, SWY 2602.21281v1 §§2, A/B. Searched: 2 January 2027: repository and related.py searches under affine soft embedding, field redefinition, inverse-propagator exchange and exceptional ghosts; primary papers opened. No novelty claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d452/README.md](explorations/five-track-audit/g49-subleading/d452/README.md)
 
 <a id="d47"></a>
 ### D47 · Do the B and C contributions agree exactly at finite rank?

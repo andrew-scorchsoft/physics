@@ -6356,3 +6356,19 @@ searched = "2 January 2027: live branch and prior repo inspection, primary liter
 notes = "explorations/five-track-audit/g49-subleading/d451/README.md"
 outcome = "R1333: exact separated geometric free mixed source Hessian, differentiated canonical homotopy and angular Yukawa transport test. R1334: compact safe-cell canonical ghost coefficient majorant with exact PCO contact recursion, vertical packets and R zero-mode level bound. Actual complete interacting marked quantum section and physical source normalisation remain open."
 verdict = "partial"
+
+[[direction]]
+id = "D452"
+title = "Does the affine displacement identity hold in an arbitrary hard source scheme?"
+status = "done"
+question = "Can the local mixed photon/scalar amplitude's first soft tilt jet be derived including off-shell recoil and exchanges, and do the actual exceptional finite ghost packets enlarge the retained polynomial class?"
+why = "D431's conditional graviton/photon protection argument requires the affine symmetry of the physically matched amplitude, not just that of one off-shell contact or diagram."
+first = "Derive the embedding-covariant local vertex jet and abelian finite-momentum cubic current identities; try a hard-scheme counterexample, and reconstruct the exceptional quartet and exact auxiliary completion."
+kill = "An actual covariant physical counterexample with regular on-shell matching, or a hard-scheme contact surviving only because an inverse-propagator long exchange was omitted, distinguishes the relevant claims."
+from = ["R1314", "R1315", "R1325", "R1329", "R1330", "R1333", "R1334"]
+spark = "Andrew's request for parallel native follow-up research alongside the broader protection work. D449 and D451 isolate physical source transport and compact hard matching."
+closest = "D425 TRANSFER, D431 NOTE/TRANSFER-ATTACK, D449 SHELL and D451; Hashimoto hep-th/9909095v3 §4, Guerrieri et al. 1705.10078, Sen 2104.11109 §§4.2–4.4, SWY 2602.21281v1 §§2, A/B."
+searched = "2 January 2027: repository and related.py searches under affine soft embedding, field redefinition, inverse-propagator exchange and exceptional ghosts; primary papers opened. No novelty claim."
+notes = "explorations/five-track-audit/g49-subleading/d452/README.md"
+outcome = "R1335: sufficient exact embedding-covariant contact tilt/finite virtual cubic test. R1336: arbitrary hard-only scheme tilt inference disproved by explicit degree-seven noncovariant field redefinition and long inverse-propagator contact. R1337: known Sen/SWY exceptional quartet plus normalised auxiliary contour moments fit the D447 retained jet when completed first. The actual common physical source, soft LSZ contact transport and noncompact measure remain open."
+verdict = "partial"
