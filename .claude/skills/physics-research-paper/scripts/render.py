@@ -42,19 +42,36 @@ def main():
     if not sep or not first.startswith("# "):
         p.error("source must begin with one plain Markdown title (# ...)")
     title = first[2:].strip()
-    # Preserve all scientific text. Only add a blank line before a Markdown pipe
-    # table where needed for Pandoc (never inside a fenced code block).
+    # GitHub's fenced math is a display equation, not a code listing in LaTeX.
+    # Preserve its contents exactly, and normalize block boundaries on this copy.
     lines = body.splitlines()
     normalized = []
-    fenced = False
+    fence = None
+    math_fence = False
     for i, line in enumerate(lines):
-        if re.match(r"^\s*[`~]{3,}", line):
-            fenced = not fenced
-        if (not fenced and line.lstrip().startswith("|") and i+1 < len(lines)
+        marker = re.match(r"^ {0,3}([`]{3,}|~{3,})(.*)$", line)
+        if marker:
+            run, info = marker.groups()
+            if fence is None:
+                fence = run
+                math_fence = info.strip() in ("math", "{.math}")
+                if normalized and normalized[-1].strip():
+                    normalized.append("")
+                normalized.append("$$" if math_fence else line)
+                continue
+            if run[0] == fence[0] and len(run) >= len(fence) and not info.strip():
+                normalized.append("$$" if math_fence else line)
+                normalized.append("")
+                fence = None
+                math_fence = False
+                continue
+        if (fence is None and line.lstrip().startswith("|") and i+1 < len(lines)
                 and re.match(r"^\s*\|\s*:?-{3,}", lines[i+1])
                 and normalized and normalized[-1].strip()):
             normalized.append("")
         normalized.append(line)
+    if fence is not None:
+        p.error("unclosed Markdown fence; fix source or use a rendering copy")
     body = "\n".join(normalized) + "\n"
     if args.repo_path:
         def relative(match):
@@ -77,7 +94,7 @@ def main():
         (out/(name+".tex")).write_text(data, encoding="utf-8")
     tex = out/(src.stem+".tex")
     subprocess.run(["pandoc", "-f", "markdown+tex_math_dollars+tex_math_single_backslash",
-                    "--to=latex", "--standalone", "--shift-heading-level-by=-1",
+                    "--to=latex", "--standalone", "--no-highlight", "--shift-heading-level-by=-1",
                     "-V", "papersize=a4", "-V", "fontsize=11pt",
                     "-V", "geometry:margin=22mm,top=21mm,bottom=18mm,headheight=15pt,headsep=8mm",
                     "-V", "colorlinks=true", "-V", "linkcolor=teal", "-V", "urlcolor=teal",

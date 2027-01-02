@@ -5081,6 +5081,7 @@ Every result that still stands is either above or here.
 | [R1310](RESULTS.md#r1310) | Known sharp Hermitian inequality (Monnier 2005, Alekseev–Petrov 2003); independent elementary cut proof and complex extension are useful checks, no priority claim. |
 | [R1311](RESULTS.md#r1311) | Conditional all-fixed-rank extension of actual regulator continuity, relying on earlier H1/B1 estimates; the JK arithmetic is known, physical cycle and source transport are open, and the final application has no exhaustive priority check. |
 | [R1312](RESULTS.md#r1312) | Scoped geometric assignment of an already known equivariant character to rank-three quotient ends, extending D435. Useful as a regulator test, but no complete novelty search or physical matching; credit Carron, Carlsson–Okounkov, DHK and R748. |
+| [R1313](RESULTS.md#r1313) | Scoped conditional finite-band marked worldline estimate extending the known D0/D4 and H-saddle mechanisms; full continuum and physical transport open, focused rather than exhaustive priority search. |
 | [R1318](RESULTS.md#r1318) | A conditional selection-rule check with one computed disk, whose repaired form has had no separate referee. Useful as evidence, no priority claim. |
 | [R1320](RESULTS.md#r1320) | A consistency check of values that modular invariance already predicts. No separate check. |
 | [R1322](RESULTS.md#r1322) | A conditional consistency check that supersymmetry already implies. No priority claim. |
