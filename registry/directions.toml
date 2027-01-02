@@ -7014,3 +7014,17 @@ searched = "2 January 2027: prior current reflection and heavy ghost ray, primar
 notes = "explorations/five-track-audit/g49-subleading/d492/README.md"
 outcome = "R1418: exact reflected fixed-horizontal upper-half-plane finite part and circular-hole correction series. R1419: explicit nonzero B.1 geometric shape contacts and scale comparison. Full inherited PCO/source/physical retained subtraction remains uncomputed."
 verdict = "partial"
+
+[[direction]]
+id = "D506"
+title = "Does the completed marked CP parameter map change the relative D-instanton gauge-period determinant?"
+status = "active"
+question = "Compute the real infinitesimal determinant on the U(k)×U(1) true-centre quotient for the five D482 marked coefficients, preserving the actual raw D3-fixed gauge slice and the field-dependent centre transport."
+why = "At charge one the separately nonzero vector and ghost rows need not equal a physical relative gauge-volume correction. The newly completed c and h probes distinguish the true mixed phase from a raw centre lift."
+first = "Derive the exact truncated rank-one correction and general real Hermitian-space determinant, compare raw B=0 and true F3=0 complements, and test independent exact matrices."
+kill = "A false centre-preserving assumption, incorrect complex-to-real multiplicity, forgetting the centre-frame Jacobian, or identifying a conditional reduced map with full BV Haar would invalidate the physical inference."
+from = ["R1398", "R1399", "R1410", "R1411", "R1432", "R1433"]
+spark = "D490/D498/D499 complete the two neutral and oriented ghost probes, permitting a rank/determinant synthesis."
+closest = "SWY 2602.21281v1 (1.1),(2.8–10); Sen 2012.11624 §6.4; D482, D468, D485, D469, D480, D481, D488, D490, D498, D499."
+searched = "2 January 2027: earlier gauge-period/parameter determinant, CP centre and Haar source work; elementary determinant lemma applied to existing marked disk rows. No priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d506/README.md"
