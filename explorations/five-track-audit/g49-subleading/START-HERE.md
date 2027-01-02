@@ -1,8 +1,10 @@
 # G49 research map — start here
 
-**Snapshot: 2 January 2027, merged PR #312 (`b31a33012904d9a38f124d1a9b735e704cadd455`) plus D521–525 in this update.** This is the maintained, selective entry point for the D(-1)/D3 follow-up, not a new proof. All results are AI-derived/AI-checked; no specialist validation. See the linked manuscripts for exact assumptions, signs, formulas and executable tests. Do not read the entire exploration or the global generated registries.
+**Snapshot: 2 January 2027, merged PR #314 (`d02b4636d4be004b16e36bed05693f79ebbdc7ce`) plus this cross-track index.** This is the maintained, selective entry point for the D(-1)/D3 follow-up, not a new proof. All results are AI-derived/AI-checked; no specialist validation. See the linked manuscripts for exact assumptions, signs, formulas and executable tests. Do not read the entire exploration or the global generated registries.
 
 **[Lessons worth keeping](LESSONS.md):** the 80/20 lessons, failed shortcuts and what to test first.
+
+**[Cross-track bridges](BRIDGES.md):** shared divisor spectra and marked Gaussian responses, direct tree-to-annulus reuse, finite M5/IIB contact mechanisms, and geometric/measure matching.
 
 ## 1. What are we trying to decide?
 
@@ -52,6 +54,6 @@ D519 additionally proves the ordinary disk topology filter in an **absolute** CP
 3. State which H-obligation (or distinct secondary target) the proposed calculation would actually discharge, what counterexample would falsify it, the physical section/contour/source normalization, and what is still assumed. If the target is already covered, use the existing result or park the route.
 4. Keep independent reviews actually independent: give blind agents the question and primary sources, not the desired answer or the sections that contain it. Verify final revised text and code. Preserve failed models, signs, caveats, and exact provenance.
 5. Claim one non-overlapping direction as specified in CLAUDE.md. Finish with the smallest surviving *physical* gap or a concrete obstruction, not another unspecific sufficient theorem. Publish a research branch and unmerged PR; no researcher contact or release.
-6. **Maintenance:** if a result changes the decision, removes/creates a blocker, invalidates an earlier shortcut or establishes a genuinely better route, update this file or the relevant route row in the same PR. Replace superseded text rather than appending a running diary. Date the snapshot and preserve links to the underlying proofs. Do not add routine checks or each new script. Target at most ~1,200 words here; route detail belongs in ROUTES, full calculations in the original directions.
+6. **Maintenance:** if a result changes the decision, removes/creates a blocker, invalidates an earlier shortcut or establishes a genuinely better route, update this file, the relevant route row, or a meaningful [bridge](BRIDGES.md) in the same PR. Replace superseded text rather than appending a running diary. Date the snapshot and preserve links to the underlying proofs. Do not add routine checks or each new script. Target at most ~1,200 words here; route detail belongs in ROUTES, full calculations in the original directions.
 
 For expert readers, the original [D295 exploration](README.md) preserves the early normalization and counterexamples. It is an archive, not the current status.
