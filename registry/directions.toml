@@ -7570,3 +7570,17 @@ spark = "The relative half-order classification was repeated two weights higher 
 closest = "D310 and D431 in the repository; Green and Gutperle hep-th/0002011; SWY 2602.21281 §5."
 searched = "2 January 2027: PRIOR.md in the D502 folder; no computed relative correction found."
 notes = "explorations/five-track-audit/g49-subleading/d502/referees/superspace/REPORT.md"
+
+[[direction]]
+id = "D531"
+title = "Full raised mixed K lower NS sewing and inherited ghost/PCO contact"
+status = "active"
+question = "Can the actual missing D503 lower raised mixed Ramond K four-open disk be calculated with its full bilocal source and retained projector?"
+why = "D507 evaluated a distinct double ordinary ray, not the raised mixed K source and its lower ghost seam."
+first = "Use actual B.1 glued pure NS daughter and mixed R lower bridge, all bilocal K modes and explicit PCO/retained source contacts."
+kill = "A missed PCO branch, retained inverse or common phase spoils the specified local finite result."
+from = ["R1434","R1435"]
+spark = "D503 specifies a missing integrated four-open lower action row; D500, D504, D507 supply exact compatible maps and moving forms."
+closest = "SWY B.1 and A.28; MSV geometric BV; D503, D486, D494, D500, D504, D507."
+searched = "2 January 2027; checked actual current D503 and independent earlier lower source computations; no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d531/README.md"
