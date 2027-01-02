@@ -1,0 +1,82 @@
+# D529 — actual mixed-string gauge/one-photon disk row and the separated mass-stub derivative
+
+**Decision (raw chart, not H2).** In the explicit compatible SWY B.1–D461/D463 tree prescription at coincidence, the disk with the raw Dinst gauge ghost, one on-shell D3 photon, one physical mixed NS ground and its absolute antifield dual is particularly simple. The complete PCO vertical zero-form vanishes by superghost charge. The horizontal one-form in a fused picture choice is the known mixed photon cubic times one local log-radius differential. Its full ordinary truncated tree integral has the single retained mixed-ground logarithm and an exact finite remainder. Relative to the signed retained-log coefficient the finite part is \(2\log\alpha\); in leading normalized Euclidean kinetic and gauge-source conventions this gives
+\[
+ \delta(sW)_{\rm hard}
+ =-2\log\alpha\ r_0\, c\,M_F W . \tag{1}
+\]
+Here \(sW=r_0cW\) at leading order, \(S_F=\bar W M_F W\) is the leading actual Euclidean source-action matrix of the on-shell active photon, and the usual raw gauge-parameter sign is \(r_0=-1/4\) (as calibrated below). The complementary conjugate has the opposite gauge charge and the corresponding right-acting mass matrix. An independent calculation of the raw separated gauge cubic at stretch weight \(h\) gives \(r(h)=r_0\alpha^{-2h}\): its first mass derivative is exactly the coefficient in (1). This is a concrete source/EOM-companion diagnostic, not a proof of the physical gauge period modulo trivial symmetries or a physical half-order coefficient.
+
+Prior and normalization: SWY [2602.21281v1](https://arxiv.org/pdf/2602.21281v1) (2.8–16),(3.7), Appendix A.28–29,A.36–40,B.1; Sen [1408.0571v4](https://arxiv.org/pdf/1408.0571v4) (2.5–6),(2.10),(2.12–13),(3.13–19), actual Schiffer sign; MSV [1907.10632v2](https://arxiv.org/pdf/1907.10632v2) §4 (4.3–8), open BV dual and component ordering. D461 SIGN-AUDIT and exact maps, D463/D469 full sewn tree and radius/fixed-q distinctions, D489 literal-vs-oscillator dual signs, D506 conditional marked gauge-parameter quotient and D508 momentum-resolved source, Claude D502 [README §10](../d502/README.md) and period referee identify this previously missing F-linear row. Sen's [2012.11624](https://arxiv.org/abs/2012.11624) §6.4 motivates the trivial-transformation issue, not a theorem of the divided integral when this triplet companion is nonzero. We use standard CFT, Schiffer, CP and Gaussian contraction conventions; no priority claim.
+
+## 1. Exact word, BRST and picture constraint
+
+Use the actual active D3 and active Dinst only; let \(W\) be the relative mixed physical NS ground \(c e^{-\phi}\Delta S_{\dot\alpha}\) in matrix block \(E_{03}\), \(\bar W\) its conjugate in \(E_{30}\), \(Y=c\partial\xi e^{-2\phi}\) the raw Dinst gauge parameter in \(E_{00}\), and \(A\) a pure \(E_{33}\) ordinary NS photon \(c e^{-\phi}e_\mu\psi^\mu e^{ikX}\) at a generic fixed **nonzero complex null tangent momentum** with \(e\cdot k=0\). Select the active chiral flux component, with the physical tensor of SWY (3.7). \(\widehat{\bar W}\) denotes the absolute mixed dual, here in literal local convention \(c\partial c\,e^{-\phi}\bar\Delta \bar S\); its component is the antifield of \(W\). The CP trace gives precisely one cyclic ordering for these four labels:
+\[
+ [\widehat{\bar W},Y,W,A],\quad (E_{30},E_{00},E_{03},E_{33}).
+\]
+The conjugate cyclic word is \([\bar W,Y,\widehat W,A]\) with the absolute dual now at the other mixed leg. Each trace is one. This counts both orientations of the active mixed gauge law, not a pure D3 gauge ghost.
+
+At coincidence \(W,\bar W,Y\) are BRST-closed relative level grounds. The absolute dual is also closed: \(Q_B c_0 W=[Q_B,c_0]W\) on \(Q_BW=0\), and the quadratic positive-index ghost terms annihilate the canonical ghost-free mixed relative ground. The ordinary photon is closed for the stated null transverse kinematics. The ghost numbers of the four external states are \(2,0,1,1\), so the real one-dimensional disk chain has the correct top degree. Bare \(\phi\) charge is \(-5\), and there are two PCOs. A vertical zero-form with one \(\xi\) difference has only one remaining PCO; its largest possible \(\phi\) charge is \(+2\), insufficient to achieve \(-2\). Therefore **all vertical zero-forms vanish** in this word, not just the value at one chosen endpoint. This uses canonical NS pictures and actual external state inventory; it does not apply to D508's nonclosed finite-momentum vector antifield tester.
+
+By BRST closedness the total one-form is closed. On allowed paths in PCO configurations its purely vertical component vanishes as just shown. Consequently the horizontal one-form at fixed puncture/local-germ motion can be evaluated in the attached reference \(X_0Y=+1/4\) times the identity, with the other PCO attached to the ordinary photon. This equality includes the actual seam endpoint changes of PCO in the compatible lower product sections; it is not obtained by silently changing the inherited four-vertex PCOs at a finite boundary. In this reference the photon \(\phi=0\) matter branch is the only surviving picture-raised term (the \(\eta e^\phi\) ghost branch fails \(\phi\) charge). Its \(\partial X\) single contraction is proportional to \(k\cdot e=0\) in the coincident mixed twist ground pair, and the \(\psi^\mu\psi^\nu\) spin current gives the actual tensor \(e_\mu k_\nu (\bar w\bar\sigma^{\mu\nu}w)\). After removing the identity and reducing the dual to its relative partner, the ordered three-point matter/ghost correlation is **exactly** SWY's leading mixed-photon disk (3.7) in its cyclic order. We denote the corresponding Euclidean source-action coefficient by \(M_F\), so all spin/cocycle and photon normalizations are inherited from that actual cubic rather than inferred from a desired four-point Ward identity. The mixed plane-wave radius factor is \(L^{\alpha'k^2}=1\) at fixed null \(k\), and the phase \(e^{ik\cdot x_{\rm inst}}\) is the usual one.
+
+## 2. Actual one-form and two sewn tails
+
+Set punctures \(\widehat{\bar W},Y,W,A=0,x,1,\infty\), with real \(0<x<1\), increasing orientation. After fusing \(Y\) even its translation antighost acts on the identity and vanishes. All other puncture centers are fixed; their local-coordinate tangents have only \(b_n\), \(n\geq0\). The relative \(W\) and the surviving matter part of \(X_0 A\) are killed by these insertions. Only the radius tangent of the absolute \(\widehat{\bar W}\) can act. Literal \(c\partial c=-c_0c\), so \(b_0\widehat{\bar W}=-\bar W\). The actual Schiffer vector of a positive local log-radius variation has the minus sign of Sen 1408.0571 equations (2.5)–(6). Thus the actual radius antighost gives \(+d\log a_0\) times the relative state for this test-first order (no crossing preceding odd states). Apart from the constant known cubic, the complete selected horizontal one-form is just \(d\log a_0\). Higher local jets do not contribute. The absolute \(c\partial c\) dual is itself primary at weight zero, since the inhomogeneous transformation of the derivative of \(c\) contributes a second \(c\) and vanishes.
+
+Use the exact SWY B.1 cubics in a common stub parameter \(\alpha\):
+\[
+ f_1(w)=\frac{2w}{2\alpha+w},\quad
+ f_2(w)=\frac{2\alpha+w}{2\alpha-w},\quad
+ f_3(w)=\frac{w-2\alpha}{2w},\qquad w w'=-q.
+\]
+Construct the left collar precisely as D463: \(G=f_2\circ(-q/w)\circ f_2^{-1}\), \(P(z)=1-G(\infty)/z\), four maps \(P G f_3,P G f_1,P f_3,P f_1\). The right collar is their cyclic transform \(z\mapsto1-x_L/z\). Direct Möbius algebra gives
+\[
+ x_L=\frac{16\alpha^2q}{(4\alpha^2+q)^2},\quad x_R=1-x_L,\qquad
+ a_{0,L}=\frac{16\alpha q}{(4\alpha^2-q)(4\alpha^2+q)},\quad
+ a_{0,R}=\frac{4\alpha^2-q}{\alpha(4\alpha^2+q)} .
+\]
+The central compact D461 quartic has radius \(a_0=R x\), \(R=(4\alpha^2+1)/[\alpha(4\alpha^2-1)]\), and \(a_1=R(1-x)\) at the fixed puncture at 1 (we label the radii by their positions here). The fixture verifies full equality of all four maps at both \(q=1\) joins. Thus no leftover compact-vertex integral or chart discontinuity can be appended to the integral of this exact differential.
+
+The full ordinary chain cut at the same actual plumbing \(q_c=e^{-T}\) on each side gives
+\[
+ \int_{\Gamma_\alpha(T)}d\log a_0
+ =\log\frac{(4\alpha^2-q_c)^2}{16\alpha^2q_c}
+ =T+2\log\alpha+2\log(1-q_c/(4\alpha^2)). \tag{2}
+\]
+This is an exact conformal-geometry calculation, not a finite-cut fit. All four external weight-zero states and the null source have been kept fixed as \(T\) is varied; no off-shell continuation of this equation is asserted.
+
+## 3. Retained subtraction, absolute relative sign and conjugate
+
+The two stable ordinary separating cuts have daughters \([\widehat{\bar W},Y]\) and \([Y,W]\) respectively (the complementary pairs are fixed). Their open internal sectors are both mixed NS; there is no independent 33 momentum strip, DD channel or exceptional non-Siegel pure DD auxiliary. A cubic needs total vertex ghost number three. The former daughter has external sum two and needs a relative mixed gh1, present. The latter has external sum one and needs mixed relative gh2, absent at level zero. Thus the only ordinary retained logarithm is the left channel, whose cubic pair is precisely the raw gauge action and mixed photon mass insertion. All positive-level modes and the compact vertex are included by the actual conformal sewing calculation in (2). Subtract the **whole** retained \(b_0P_0 T\) contribution, not just an asymptotic logarithm from a separately transformed chart. The remainder is exactly \(2\log\alpha\) times the signed \(T\) coefficient. The power remainder \(O(e^{-T})\) in (2) gives convergence directly.
+
+The robust absolute relative sign can be fixed without inferring it from a target tensor. SWY (2.14–16) normalizes the mixed bosonic Euclidean kinetic term as \(h\bar w w\), and the actual two cubic vertices are the leading gauge law \(sW=r_0 cW\) and the physical photon source \(S_F=\bar W M_F W\). Contract them in the retained channel using that same Euclidean inverse kinetic normalization. With even commuting intermediate mixed bosonic variables \(Z,\bar Z\), the relevant terms of the action are
+\[
+ h\bar Z Z+JZ+\bar Z K,\qquad
+ J\propto W^* c r_0,\qquad K=M_F W .
+\]
+(The product of the odd antifield and odd ghost is even.) Eliminating \(Z,\bar Z\) gives \(-JK/h\) exactly. The sign of extracting the gauge law from \(J\) is the same as in the original cubic, so the retained-log term in the law is \(-T r_0 cM_F W\). Equations (2) and the one-form calculation fix the finite term to have exactly the same sign per unit length and hence (1). This calibration uses \(S_F\) as an actual **action** source, not as the opposite-signed disk scattering correlator. SWY fixes the leading raw angle by \(d\vartheta=-4i\,d\vartheta_0\) in (2.10); a unit positively charged mixed string transforms by \(i\,d\vartheta_0 W\), giving the stated \(r_0=-1/4\) in this raw convention. Equation (1) is equally unambiguous if the ghost is renamed/rescaled: the coefficient **relative to the same leading gauge law and mass insertion** is \(-2\log\alpha\). On the active W* component in the SWY raw convention it is \(+\tfrac12\log\alpha\) multiplying \(c M_F W\).
+
+For the conjugate word \([\bar W,Y,\widehat W,A]\), keep the relative and absolute mixed centers at 0 and 1. The radius of the absolute end is \(a_1(x)=a_0(1-x)\) by the exact cyclic maps. Its integral is the negative of (2). The radius antighost now crosses one preceding odd physical mixed state, giving the opposite raw sign. Finally the two odd component coefficients (the raw \(c\) and the conjugate antifield) each cross \(\bar W\), restoring their combined sign, and exchanging \(c\bar W^*\) to antifield-first order gives the expected minus relative gauge charge. Equivalently the positive Euclidean kinetic contraction on the conjugate gauge law yields \(+2\log\alpha\ r_0 \bar W M_F c\), with the appropriate covariant right action. No additional CP word supplies an independent same-charge correction.
+
+A useful fixed-q sweep check distinguishes ordinary and boundary sewing: at the left and right ends \(\partial_{\log\alpha}\log a_{0,L}\to-3\) and \(\partial_{\log\alpha}\log a_{0,R}\to-1\). The difference is \(2\), exactly the derivative of the hard finite part. The right-boundary contribution is not zero just because its ordinary relative gh2 mixed channel is absent: at a fixed-length boundary sewing the two inserted states have bare BPZ ghost sum 3, allowing the absolute mixed dual. This contact is already included by the exact boundary values of the one-form, not an extra term. The same reasoning applies with reversed signs to the conjugate. No diagram with the ordinary long edge or this no-b endpoint has been added twice.
+
+## 4. Independent actual mass-stub derivative
+
+The separated leading stretched NS ground has true weight
+\[
+ h=\frac{|\delta x|^2}{4\pi^2\alpha'}
+\]
+and positive kinetic normalization \(h\bar w w\) (SWY 2.16). The raw three-point gauge probe contains \(\widehat{\bar W}(h),Y,W(h)\) of weights \(h,0,h\). This is now **off shell** when \(h\ne0\); do not invoke the previous four-point BRST/PCO argument off shell. Instead its bare \(\phi\) charge is \(-4\) and a single ordinary PCO must use precisely the \(+2\) pure-superghost branch. The ghost factor is independent of stretch. The mixed matter two-point is its BPZ-normalized conjugate pairing, and the absolute \(c\partial c\) partner has the same weight \(h\) as the relative state. Thus in the actual fixed cubic PCO orbit any stretch dependence from local radii is the product of the two \(h\)-weights. In SWY B.1 all three normalized derivatives are \(1/\alpha\) in the coordinates 0,1 and \(-1/z\) at infinity; the PCO orbit locations themselves are independent of \(\alpha\). The matter two-point in the 0,1,∞ normalization introduces no additional factor of separation. Its unit kinetic normalization is already included. The PCO-dependent pure ghost coefficient is the same at all \(h\). Therefore,
+\[
+ r(h;\alpha)=r_0\,\alpha^{-2h},\qquad
+ \partial_h r(0;\alpha)=-2\log\alpha\ r_0. \tag{3}
+\]
+This is a separate calculation of the actual raw mass-dependent cubic, not the four-point integration or a required relation imposed on it. Its sign and magnitude exactly agree with (1) when the mass insertion is \(M_F\). In particular a canonical radius-dependent mass/EOM effect of this magnitude is present in the raw mixed row.
+
+This equality does not show that the entire physical gauge correction is a trivial symmetry: the other off-shell \(D,\chi,\mu,\lambda\) companion and heavy/source-measure maps must be compared in the same full chart, and the mixed-string rate is not the spectator Dinst period. D506's conditional homogeneous quotient gives a separate W² rate comparison at zero flux, and D508 shows actual localized momentum-resolved D3 sources may not be that homogeneous map. We do **not** compare numerical coefficients in those different reduced tests, or infer a physical violation/confirmation of the extra H2 condition, without common normalization and the active mixed/spectator source transport. Claude's period referee likewise distinguishes uniqueness in the stated finite action from the additional invariance of the divided integral. Here one concrete previously missing physical-source vertex has been calculated in the specified raw chart.
+
+## Reproduction and limits
+
+Run `python -B check_mixed_flux_row.py`. It independently constructs the two SWY sewn maps, checks their exact compact joins and log-radius ratio, verifies the fixed-q endpoint derivatives and the cubic weights, picture/ghost channel census and conjugate parity, a nonzero complex null ASD source example, and the exact Euclidean Schur contraction sign. It does not simulate a physical independent gauge period or off-shell source family. Two distinct calculations (the attached four-open one-form and the separated mass-weight derivative) agree within the displayed compatible chain and normalization. An independent hostile Dot reader verified both actual orientations, the whole retained-log sign, the fixed-q boundary terms, the off-shell cubic picture and normalization, and reran the exact fixture; no scientific repair was needed. No complete quantum mixed Ward or H2, H7, H8, physical \(c_{1/2}\), or specialist review follows.

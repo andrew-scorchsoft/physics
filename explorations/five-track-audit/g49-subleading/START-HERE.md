@@ -1,6 +1,6 @@
 # G49 research map — start here
 
-**Snapshot: 2 January 2027, merged PR #314 (`d02b4636d4be004b16e36bed05693f79ebbdc7ce`) plus this cross-track index.** This is the maintained, selective entry point for the D(-1)/D3 follow-up, not a new proof. All results are AI-derived/AI-checked; no specialist validation. See the linked manuscripts for exact assumptions, signs, formulas and executable tests. Do not read the entire exploration or the global generated registries.
+**Snapshot: 2 January 2027, merged PR #315 (`df71c69c89561474bf9ba63f352109c45d6c0bb6`) plus D528–529 in this update.** This is the maintained, selective entry point for the D(-1)/D3 follow-up, not a new proof. All results are AI-derived/AI-checked; no specialist validation. See the linked manuscripts for exact assumptions, signs, formulas and executable tests. Do not read the entire exploration or the global generated registries.
 
 **[Lessons worth keeping](LESSONS.md):** the 80/20 lessons, failed shortcuts and what to test first.
 
@@ -39,7 +39,7 @@ The physical-premise checklist is [D502](d502/README.md), section 7, with the lo
 Use the stable H-labels from that checklist, with the following distinctions:
 
 - **H1/H5/H6:** actual open-closed SFT master equation, exact symmetries and leading normalization. Standard ingredients, not permission to assume a physical reduced action.
-- **H2:** physical BV cycle, compact U(1) period and normalised Haar density, with the gauge-ghost normalization and collective-coordinate frame. An exact BV change can alter the body density; its compensation matters. The raw spectator charge rate does not fix the period: [D502](d502/README.md) §5 gives a counterexample and the one assumption that remains, and the live claim D528 tests it.
+- **H2:** physical BV cycle, compact U(1) period and normalised Haar density, with the gauge-ghost normalization and collective-coordinate frame. An exact BV change can alter the body density; its compensation matters. [D502](d502/README.md) §5 leaves invariance under trivial symmetries open. [D528](d528/README.md) changes a raw ghost-frame coefficient with the true period unchanged; [D529](d529/README.md) calculates a chart-specific mixed gauge/flux row, not the period.
 - **H3:** genuine quantum BV integration over complement and frozen source/bulk modes. Include canonical and auxiliary sectors, closed exceptional Ramond modes, correct graded pairing and field-dependent source transport.
 - **H4:** common massless-continuum subtraction, all exceptional delta-supported packets and sewn boundaries. Positive ordinary chain degrees do not dispose of distributions at zero momentum.
 - **H7:** physically calibrated, finite-momentum on-shell photon source equals the reduced constant-flux source for this local coefficient, with endpoint/contact terms, closed compensator and normalised collective-coordinate frame. A coordinate or soft Ward identity in a model is not the microscopic match.

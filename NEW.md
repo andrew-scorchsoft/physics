@@ -5246,6 +5246,10 @@ Every result that still stands is either above or here.
 | [R1483](RESULTS.md#r1483) | Conditional on six physical hypotheses, and the cohomology method is known. Revisit if the hypotheses are proved. |
 | [R1484](RESULTS.md#r1484) | Extends a known rule of Sen and SWY with a condition we have not derived. Revisit if the next-order period is settled. |
 | [R1485](RESULTS.md#r1485) | Current-algebra calculation that agrees with D496. It is not a physical coefficient. |
+| [R1486](RESULTS.md#r1486) | Known gauge-frame covariance applied explicitly to actual U2 Dinst ghost spectator; no generic BV invention or actual physical period correction. |
+| [R1487](RESULTS.md#r1487) | Exact companion determinant and spectator normal trace distinction, not a physical source/measure identification. |
+| [R1488](RESULTS.md#r1488) | Scoped actual mixed open source row using standard PCO, Schiffer and SWY B.1 tree geometry; no priority claim, physical gauge period or half-order. |
+| [R1489](RESULTS.md#r1489) | Specific raw local-coordinate mass derivative and independent physical photon cubic match; not a new general source or BV-period theorem. |
 | [R157](RESULTS.md#r157) | A simulation that checks how far R155 and R156 reach. It backs up the paper, but nobody would look for it on its own. |
 | [R175](RESULTS.md#r175) | Useful application of known horizon and spherical potential results. Existing weighted design inequalities already imply the isotropic cases. |
 | [R200](RESULTS.md#r200) | The phase distinction follows from a standard oscillator kick. The mass substitution is specific to R197. Useful illustration, insufficient reason for a separate find. |

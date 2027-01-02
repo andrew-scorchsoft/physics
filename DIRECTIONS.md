@@ -40,7 +40,7 @@ See the numeric pages for every unabridged record. Existing links to this index 
 - [D0201-0300](DIRECTIONS-0201-0300.md) (100 directions)
 - [D0301-0400](DIRECTIONS-0301-0400.md) (73 directions)
 - [D0401-0500](DIRECTIONS-0401-0500.md) (75 directions)
-- [D0501-0600](DIRECTIONS-0501-0600.md) (27 directions)
+- [D0501-0600](DIRECTIONS-0501-0600.md) (29 directions)
 ## All candidates
 
 | Score | Direction | Status | The question |
@@ -468,6 +468,8 @@ See the numeric pages for every unabridged record. Existing links to this index 
 | Not yet | <a id="d525"></a> [D525 · Can a supersymmetric finite-momentum coherent D3 photon background probe the constant-flux response?](DIRECTIONS-0501-0600.md#d525) | Done | Test whether the constant compensated dotted charge can extend along a regular pure-photon coherent family at generic null momenta and nonzero four-field-strength polarization. |
 | Not yet | <a id="d526"></a> [D526 · What fixes the gauge period of a D-instanton when its spectator string has a field-dependent charge?](DIRECTIONS-0501-0600.md#d526) | Idea | Sen and SWY divide by the gauge volume, with the period read from a string ending on a spectator brane. At the next order that string's charge depends on the other fields, and the raw rate changes under c z*z̄*. Does adding a trivial symmetry to the gauge law leave the gauge-divided integral unchanged, as independence of the string vertices would require? |
 | Not yet | <a id="d527"></a> [D527 · What are the three constants that fix the order-g_B correction to charge-one D⁴F⁴?](DIRECTIONS-0501-0600.md#d527) | Idea | At relative order g_B the finite algebra leaves eight classes, so symmetry does not force zero. What are the disk (F·F)² coefficient, the one-loop F·F coefficient and the order-g_B normalisation for one D(-1) on one D3? |
+| Not yet | <a id="d528"></a> [D528 · Spectator ghost-frame covariance and the true compact period](DIRECTIONS-0501-0600.md#d528) | Done | Can an actual equivariant BV transformation change the raw coincident-reference spectator ghost algebra rate without changing the physical compact phase, and what source/measure transport is required? |
+| Not yet | <a id="d529"></a> [D529 · Does the mixed-string c(Fw)w* disk row match the raw separated mass-stub gauge derivative?](DIRECTIONS-0501-0600.md#d529) | Done | Compute the actual on-shell linear active-flux gauge-antifield four-open row and its conjugate on the compatible SWY B.1 tree chain, with whole retained mixed projector removed. Compare independently with the raw separated stretched-state gauge cubic at variable mass. |
 | Not yet | <a id="d53"></a> [D53 · Bound the second derivatives in the charged horizon problem](DIRECTIONS-0001-0100.md#d53) | Done | Under D42 with the Maxwell coefficient bounded above and away from zero, do globally bounded second derivatives of both the potential and Maxwell coefficient force finitely many horizon areas? |
 | Not yet | <a id="d54"></a> [D54 · Does the typical detector fail at the mean-square critical constant?](DIRECTIONS-0001-0100.md#d54) | Done | In the D51 experiment take X = a log T for a fixed positive a. Is there any a, or any sequence inside this band, for which the variance diverges while the reading still converges in probability? |
 | Not yet | <a id="d55"></a> [D55 · What is the leading weak-noise point rate with signed count weights?](DIRECTIONS-0001-0100.md#d55) | Done | Do the upper and lower late-time RMS exponents have the same leading coefficient as the true-volume rule in G13 Theorem 4 as ε tends to zero? |

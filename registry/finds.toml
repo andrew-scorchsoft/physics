@@ -7752,3 +7752,19 @@ why = "Extends a known rule of Sen and SWY with a condition we have not derived.
 [[skip]]
 result = "R1485"
 why = "Current-algebra calculation that agrees with D496. It is not a physical coefficient."
+
+[[skip]]
+result = "R1486"
+why = "Known gauge-frame covariance applied explicitly to actual U2 Dinst ghost spectator; no generic BV invention or actual physical period correction."
+
+[[skip]]
+result = "R1487"
+why = "Exact companion determinant and spectator normal trace distinction, not a physical source/measure identification."
+
+[[skip]]
+result = "R1488"
+why = "Scoped actual mixed open source row using standard PCO, Schiffer and SWY B.1 tree geometry; no priority claim, physical gauge period or half-order."
+
+[[skip]]
+result = "R1489"
+why = "Specific raw local-coordinate mass derivative and independent physical photon cubic match; not a new general source or BV-period theorem."
