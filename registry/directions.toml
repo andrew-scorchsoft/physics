@@ -7206,3 +7206,17 @@ searched = "2 January 2027: earlier gauge-period/parameter determinant, CP centr
 notes = "explorations/five-track-audit/g49-subleading/d506/README.md"
 outcome = "R1442: exact real relative determinant, full-centre scaling and exact true-D3-fixed frame transport for the specified CP map. R1443: measured conditional five-row fit cancels this W² relative parameter determinant at k=1, not generally k>1; SWY spectator-versus-relative and homogeneous-versus-local D3 gauge parameter, full BV/source/Haar identification remain unresolved."
 verdict = "partial"
+
+[[direction]]
+id = "D514"
+title = "Can a uniform rank-one weak-coupling remainder control justify the half-order integrated expansion?"
+status = "active"
+question = "Derive sufficient unmarked and four-source uniform remainder and exterior-tail estimates for the actual leading SWY rank-one real measure; identify which physical hypotheses still lack proof."
+why = "The finite QME cohomology approach requires a justified integrated expansion (D502 premise H8); formal polynomial truncation alone cannot settle the physical coefficient."
+first = "Use the DR mixed charged-field ideal, exact odd saturation and anisotropic large-chi scaling; test uniform residual Taylor estimates, exterior regions and large-W coercivity."
+kill = "A permitted same-order nonuniform physical region or a failure of the common source/measure charged-field and analytic remainder premises prevents promotion to a proof of H8."
+from = ["R1345","R1375","R1380","R1388"]
+spark = "Claude D502 premise H8 explicitly unresolved; earlier D447 radial moment ledger and D475 odd-saturated invariants provide tools but not uniformity."
+closest = "SWY 2602.21281v1 (2.14–2.26),(3.7–3.16); D447,D449,D465,D466,D471,D475,D478; D502/premise/PREMISE.md."
+searched = "2 January 2027: repository related queries uniform remainder and rank-one radial/retained tails; primary rank-one action and earlier exact polynomial/ghost estimates. No novelty claim."
+notes = "explorations/five-track-audit/g49-subleading/d514/README.md"
