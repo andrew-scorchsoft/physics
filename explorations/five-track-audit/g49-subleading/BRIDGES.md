@@ -1,6 +1,6 @@
 # G49 research bridges — connections worth revisiting
 
-**Last updated: 2 January 2027. Baseline: merged PR #319, `71e9a5a1e967ae12432171ef1d4d4172b60c69a6`; examples through D536.** Four independent AI agents traced selected links through the existing reports. This is a selective cross-track index for future experiments, not new physics or specialist validation. Read [START-HERE](START-HERE.md) for the main decision. The links below distinguish actual reused calculations, mathematical correspondences and method-level analogies.
+**Last updated: 2 January 2027. Baseline: merged PR #320, `081e743274bd900a59d55191a6fdc3fc80535259`; examples through D540.** Four independent AI agents traced selected links through the existing reports. This is a selective cross-track index for future experiments, not new physics or specialist validation. Read [START-HERE](START-HERE.md) for the main decision. The links below distinguish actual reused calculations, mathematical correspondences and method-level analogies.
 
 | Connection | What actually carries across | Falsifiable next use / limit |
 | --- | --- | --- |
@@ -14,5 +14,7 @@
 | **A method shared with the wider gravity work** | [D280 protected response](../../protected-response/README.md) uses independent controlled loads to identify a common finite-device Hamiltonian scaling where a single response can be fooled. [D425 TRANSFER](d425/TRANSFER.md) similarly requires additional displacement/ray data to identify physical coefficients that a weaker comparison cannot separate. | Vary independent controls/directions and explicitly enumerate the invisible degrees of freedom. This is an inverse-rigidity strategy, not an equation linking emergent gravity and D3 dynamics. |
 
 The most immediate high-value bridge for half-order is the *actual* source/measure pair: use the exact finite-source and geometric/auxiliary results to test the physical period and extended master equation. The arithmetic and radial correspondences provide independent benchmarks, while the mixed-end identity supplies a concrete alternative worldsheet calculation. Do not treat a repeated known divisor spectrum, common Gaussian shape or shared technique as a new universal physical law.
+
+**Prior-art controls, not transfer theorems:** [Kim, §§8.3, 9–10](https://arxiv.org/abs/2601.08973) removes mismatched-PCO artifacts while retaining a nonzero annulus/Möbius component with open zero modes omitted; [Eniceicu et al., §§5.4–5.5](https://arxiv.org/abs/2210.11473) retain a finite +1/2 correction from an improved Stokes form, matching the matrix model.
 
 Maintain this page by replacing or refining meaningful links, adding a date and exact baseline. Label conjectural applications; do not accumulate every analogy.

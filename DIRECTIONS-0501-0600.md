@@ -563,3 +563,67 @@ Compare the same CP ghost-bracket image and neutral mixed-spectator phase using 
 - **What we saw:** D534 corrected the signed raw neutral and actual active scalar rates; ask whether the physical localized D3 output alone can restore the measured neutral row.
 - **Closest published work:** SWY 2602.21281v1 (2.8–16), A.25–32,B.1; MSV 1907.10632v2 §2.6, §4; D482,D490,D508,D529,D532,D534. Searched: 2 January 2027: exact published D508 ghost/Fourier and B.1 sampling, D482 field-dependent bracket, D534 calibrated factorization signs; no novelty or physical coefficient claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d536/README.md](explorations/five-track-audit/g49-subleading/d536/README.md)
+
+<a id="d537"></a>
+### D537 · Does the actual finite-momentum C3 auxiliary tester complete D508's longitudinal gauge source?
+
+**Not scored yet · Done**
+
+Evaluate the actual canonical C3 relative ghost-two tester on the same four-open finite-momentum D508 mixed source, including Y-attached and cyclic PCO sections, and determine its signed relation to the actual pure D3 vector source.
+
+- **Why it matters:** D536's strict localized map obstruction leaves the exceptional D3 gauge/source partner as a concrete possible missing term. Its canonical state and BRST momentum coefficients are known, but its actual disk source should be measured and co-transported rather than assumed.
+- **First step:** Derive literal C and U* attached Wick phases in the same small-Hilbert convention, exact cyclic transgression using QC and QU*, actual fixed-length mixed boundary census and B cubic orbit, and check BPZ output momentum signs.
+- **What would kill it:** Mismatched explicit xi reference, nonclosed tester contact omitted, false absence of absolute mixed boundary, or treating a free Q-exact source packet as a full physical gauge quotient.
+- **How it ended:** R1504: exact actual Y-attached and cyclic finite-p C3 source, including surviving literal vertical form and fixed-cut homotopy, gives I_C=−2k·I_U in D508's common convention. R1505: opposite literal BPZ pair signs and output momentum reversal yield the full specified auxiliary/vector response QY(−p)λ_S; independent QB exact-tester check vanishes at both actual b0-less B-cubic seams. λ_S chart dependent; no physical gauge-map or half-order proof.
+- **Grows from:** [R1446](RESULTS.md#r1446), [R1447](RESULTS.md#r1447), [R1488](RESULTS.md#r1488), [R1498](RESULTS.md#r1498), [R1499](RESULTS.md#r1499)
+- **What we saw:** D508 actual localized top ghost and longitudinal vector source plus D536 strict localized map audit.
+- **Closest published work:** SWY 2602.21281v1 (A.22–29),(2.14–16),B.1; MSV 1907.10632v2 (1.13–14),§2.6,App A; D452,D463,D489,D508 VECTOR. Searched: 2 January 2027: actual finite momentum D3 pure NS packet, inherited cyclic four-open geometry and exception cubic, primary SWY and MSV. Standard BRST descent applied to specified source, no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d537/README.md](explorations/five-track-audit/g49-subleading/d537/README.md)
+
+<a id="d538"></a>
+### D538 · Actual longitudinal NS source inverse and co-transported localized gauge sampling
+
+**Not scored yet · Done**
+
+Does the actual D537 QY vector/auxiliary packet give an independent correction to D536's localized mixed anchor upon ordinary NS sewing?
+
+- **Why it matters:** The relative vector alone is killed by b0, whereas the actual non-Siegel auxiliary completes QY and supplies a canceled inverse contact.
+- **First step:** Derive actual pointwise mixed cube and NS projected inverse, finite-volume source normalization, and matching source-fixed gauge reframe.
+- **What would kill it:** Missing auxiliary or zero packet, wrong actual BPZ sign, double counting or a physical period inference from an off-shell contact.
+- **How it ended:** R1506 exact actual mixed cubic longitudinal auxiliary cancellation and full QY ordinary inverse with actual Y mixed gauge sample and zero packet. R1507 actual signed raw cyclic source comparison, finite-volume/continuum long-contact scalar and common source-fixed reframe preserving D536 strict defect. No physical gauge period.
+- **Grows from:** [R1504](RESULTS.md#r1504), [R1505](RESULTS.md#r1505), [R1502](RESULTS.md#r1502), [R1503](RESULTS.md#r1503)
+- **What we saw:** D537 actual longitudinal vector/auxiliary packet and D536 localized strict-map anchor.
+- **Closest published work:** MSV 1907.10632 App A; SWY A.25–29,B.1; D508,D536,D537,D521. Searched: 2 January 2027; primary NS BRST/propagator, actual D508/D537 momentum sources and localized strict-map comparison; no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d538/README.md](explorations/five-track-audit/g49-subleading/d538/README.md)
+
+<a id="d539"></a>
+### D539 · Can the actual D535 mixed Ramond source face be signed without assuming the master equation?
+
+**Not scored yet · Done**
+
+Calibrate the surviving mixed N1M4 separating face against its leading source cubic in the actual common SWY/MSV chart.
+
+- **Why it matters:** D535's referee reports matching magnitudes but leaves the absolute action sign open.
+- **First step:** Derive the outward moduli orientation and canonical graded BPZ/Darboux coefficient conversion independently of the predicted Ward relation.
+- **What would kill it:** Unsupported parity/cocycle bridge, uncalibrated BPZ or defining the sign by the desired relation.
+- **How it ended:** R1508: independent exact outward face orientation and fixed literal graded extraction, including the needed common NS cocycle regrading. R1509: opposite Darboux sign of the actual ghost and mixed antifield basis with equal kinetic-normalized literal BPZ norms fixes the surviving D535 source coefficient to minus its lower T2 integral over C_D; conditional on D535's chart and face completeness, this gives +8P/C_D. No new physical H1, H2 or half-order theorem.
+- **Grows from:** [R1492](RESULTS.md#r1492), [R1493](RESULTS.md#r1493), [R1498](RESULTS.md#r1498)
+- **What we saw:** D535 exact referee report at a5eaf0acecc86c363a88949145d7e35ca90c39fe.
+- **Closest published work:** MSV 1907.10632v2 (4.3–6); SWY 2602.21281v1 A.23–40; D461,D481,D534,D535. Searched: 2 January 2027: primary orientation, BPZ and graded component extraction.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d539/README.md](explorations/five-track-audit/g49-subleading/d539/README.md)
+
+<a id="d540"></a>
+### D540 · Exact reflected pure upper face of the massive mixed Ramond row
+
+**Not scored yet · Done**
+
+Construct reflection-compatible inherited pure upper cells and test exact limiting W,mu-face exchange parity with matched cutoffs.
+
+- **Why it matters:** D535 referee condition B found this face nonzero and sampled exchange-even, but had not constructed a reflection-symmetric pure section.
+- **First step:** Use actual B.1 lower maps, MSV relative PCO geometry and the literal rational D535 beta kernel to derive compact-face fusion and compare reflected orientations.
+- **What would kill it:** An unpaired lower product, wrong literal cyclic coefficient or reflection orientation, or a claim about joint corners based only on a compact-face limit.
+- **How it ended:** R1510 exact compact pure-daughter face fusion shows exchange-even kernel with nonzero rational fixture. R1511 explicit inherited reflected generalized-section pair, native ordered orientation and mirror signs yield cancellation of the matched limiting face difference at each compact daughter cutoff; no full simultaneous corner or relative absolute action sign.
+- **Grows from:** [R1492](RESULTS.md#r1492), [R1493](RESULTS.md#r1493)
+- **What we saw:** D535 interim a5eaf0a referee condition B, the omitted W,mu pure upper face.
+- **Closest published work:** D461 D465 D496 D531 D535 referee; SWY B.1; MSV section 2; Sen-Witten vertical integration. Searched: 2 January 2027: exact D535 kernel and raw signs, actual B.1 and D461/D496 reflected lower cells, MSV relative decorated disk construction; no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d540/README.md](explorations/five-track-audit/g49-subleading/d540/README.md)

@@ -6796,3 +6796,77 @@ checked = "again"
 claim = "The actual D508 all-closed Fourier ghost-five output and SWY leading B.1 mixed cubic sample c_loc(V)=4C_D/(C3 V)Σ_p P3(α′p²)(4α)^(-α′p²). At α3 every summand is strictly positive by exact positive polynomial coefficients in the compact and tail densities; the finite decompactified value is approximately 1.74964217158112. This contradicts the full-map c=0 and separately frozen c=8P<0 under the specified strict localized commuting body-map assumptions. A compatible ghost-only cotangent reframe shifts c_loc and the fitted scalar equally, leaving the defect invariant."
 why = "Exact CP ghost-bracket derivative and normalization by the same leading cubic; finite tangent volume D476, exact D508 rational positive densities and Gaussian continuum integral; independent D469 negative P bound and direct full/frozen checks; independent hostile review."
 weak = "No new string vertex, no nonclosed D508 vector inference. Falsifies only the joint strict single-trace body-map and source-identification assumptions; extra field/source/auxiliary/EOM or general quantum BV transport may evade. No physical gauge/Haar or half-order verdict."
+
+[[result]]
+id = "R1504"
+exploration = "explorations/five-track-audit/g49-subleading/d537/README.md"
+status = "proved"
+checked = "again"
+claim = "In the actual D508 finite-p compatible B.1 four-open word [C3(p),Wbar,Y0,W], C=cη, the Y-attached scalar form is +B∞ L^h d(t/P)/4 in the same no-explicit-xiref convention as the vector. Actual orbit means and sewn radii give I_C(att)=+h B∞ F_att(h)/8. The cyclic section homotopy moves only the Y-containing cubic; its opposite C/W ordinary gh0 mixed endpoint is absent, and the other permitted C/W vertical endpoint is unchanged. QC=−hD and QU*=kD give exact I_C(cyc)=+4h B∞P3(h)=−2k·I_U(cyc), including actual vertical transgression."
+why = "Independent ordered attached ghost determinant (including surviving C vertical), exact inherited PCO tail means and common cutoff, primary literal BRST signs, true b0-less endpoint ghost census and canonical gap at fixed momentum; D508 independently evaluated full vector density. Independent hostile direct Wick, transgression and endpoint checks passed."
+weak = "Specified actual four-open chart, fixed finite Euclidean momentum and leading external source; not full quantum physical source transport or gauge period. No independent arbitrary-section equality or half-order claim."
+
+[[result]]
+id = "R1505"
+exploration = "explorations/five-track-audit/g49-subleading/d537/README.md"
+status = "proved"
+checked = "again"
+claim = "In the same specified D508 attached/cyclic packet, C+2k·U*=−2QB is an independent exact tester. Both actual fixed-length mixed endpoints factor the B3(p)/mixed/mixed pure +2 cubic with normalized symmetric PCO orbit mean zero and PCO-independent finite momentum factor. Opposite literal C/B and U*/U BPZ signs and reversal to output momentum give sB(−p)=2k·sU(−p)=−h λ_S, with sU(−p)=−k λ_S; the measured vector plus auxiliary source is exactly QY(−p)λ_S (λ_S chart dependent). No independent auxiliary scalar rate in this measured packet."
+why = "Primary literal Q packet and independent QB endpoint Wick factorization, D489 exact relative BPZ pair signs, finite-volume common source norm and D508 measured transverse zero, independently audited."
+weak = "A free canonical source-direction result for the computed companion, not actual complete gauge map/BRST closure with other fields, physical divided source, H2 or c_half. Other auxiliary, field, antifield and longitudinal source partners may remain."
+
+
+[[result]]
+id = "R1506"
+exploration = "explorations/five-track-audit/g49-subleading/d538/README.md"
+status = "proved"
+checked = "again"
+claim = "In the actual B.1 mixed cubic the direct longitudinal vector coefficient is B∞K kμ(1−2/P)/2 and B auxiliary B∞K(1−2/P)/4 by literal ordered matter/ghost signs; k·U=h B pointwise, so QY,W,Wbar vanishes (cyclic averages also zero). The complete D537 source QY=kU−hB instead has b0QY=hY; ordinary NS short/long inverses produce (1−e^−Th)Yλ and e^−Th Yλ at p≠0, whose actual mixed Y,W,W* sample is leading K=(4α)^−h. Whole p0 projection is zero, δ gauge parameter QYδ=0 and affine derivative δ is retained vector, not continuum inverse."
+why = "Independent ordered bc/φ/spin and exact split +2 derivations, BRST closed physical mixed cubic, actual MSV signed propagator and canonical/tilde NS G=1, literal b0 packet and actual projected source."
+weak = "This is the particular free localized NS source and leading mixed sampling, not interacting BV/schema source, all other massless contact or affine boundary conditions."
+
+[[result]]
+id = "R1507"
+exploration = "explorations/five-track-audit/g49-subleading/d538/README.md"
+status = "proved"
+checked = "again"
+claim = "In the existing shared literal cyclic BPZ/extraction chart D508/D537 independently give λ_S=−c_g. The signed canceled inverse sample is −(c_loc−c0) on the finite tangent torus, c0=4C_D P3(0)/(C3 V), and continuum −c_loc=−1.74964217158…; the matched long magnitude is π²∫J/(ℓ+T)^2 with T² limit 4π²P3(0). Fixing that longitudinal source via c3′=c3+λ_S V c_D W induces the same regular ghost reframe on neutral fit and top-ghost anchor so its consistently transported strict defect is unchanged."
+why = "Actual U*/D inverse BPZ/coupling and odd component signs in D508/D537, signed output momentum, known B.1 leading gauge sample and exact Gaussian integration, whole zero-mode handling, D536 actual common reframe algebra. Independently reviewed."
+weak = "Raw chart and restricted source-fixed ghost/cotangent reframe only; not an independently adjustable physical auxiliary or proof against general BV/physical source/period equivalence."
+
+[[result]]
+id = "R1508"
+exploration = "explorations/five-track-audit/g49-subleading/d539/README.md"
+status = "proved"
+checked = "again"
+claim = "For the actual D535 specified mixed separating face with lower D=0,W=1,mu=2,Y=t and bulk z=2+q(cot theta+i), the positive projective chart g(x)=[Re z−|z|²/x]/Im z has Jacobian (1+cot² theta)|z|⁴/(2q³t²) and outward orientation −dtheta∧dt. The referee's literal −leading cubic∧T2 becomes +T2 relative to the leading oriented cube before Darboux conversion. Regrading the surrogate bottom O=e^-phi Delta S to physical even parity and extracting actual components changes both literal amplitudes by equal signs."
+why = "Primary MSV/Barman mixed orientation, SWY fermionic twist and beta-gamma parity, explicit projective Jacobian, fixed-order Wick inversion accounting and independent hostile check."
+weak = "Exact sign geometry and relative parity for the stated surviving chart face, not proof of the complete D535 primitive bounds, other faces or physical master equation."
+
+[[result]]
+id = "R1509"
+exploration = "explorations/five-track-audit/g49-subleading/d539/README.md"
+status = "conditional"
+checked = "again"
+claim = "MSV (4.5) canonical NS antifield insertion has opposite parity sign for literal D=c∂cη (odd) and N*=c∂c e^-phi Delta S (even), whose SWY kinetic-normalized literal BPZ norms both equal −C_D. With arbitrary gauge phase, c*c insertion factor is −1/C_D and the canonical mixed dual equals the ordinary mixed field normalization. Thus the surviving D535 canonical source face is −T2/C_D, giving +8P(alpha)/C_D if its stated lower word difference and other-face cancellation hold, matching the D534 scalar rate with opposite sign. No expected Ward relation used for sign."
+why = "Actual primary graded dual expansion and normalized BPZ, explicit NS doubled canonical reduction, outward orientation, same source cubic and physical component order; independent hostile review and exact fixture."
+weak = "Common chart and surviving face; D535's other face cancellation, uniformity and physical light-space source assumptions remain. Not an independent complete master identity, physical gauge period, source map or c_half."
+
+
+[[result]]
+id = "R1510"
+exploration = "explorations/five-track-audit/g49-subleading/d540/README.md"
+status = "proved"
+checked = "again"
+claim = "For the omitted D535 W,mu face, take the actual mixed R collar, with x,r approaching the same node and the true seam normalized contour. Move seam PCO to W first: difference of x/r columns makes bc determinant O(epsilon), canceling H's sole x-r factor; the far-eta xi endpoint difference is O(sqrt epsilon). In remaining two terms the X+2 fusion on W has b(p) cofactor -Cminor/(p-x), F=(p-x)^2 G with G containing x-r. The split derivative supplies its finite residue and cancels signed x-r exactly, 2 partial_eta term vanishing. Kernel at x=r=n independent of mixed-pair offset/order, hence exactly exchange-even on compact pure daughter. Nonzero exact rational fixture -293449/6400."
+why = "Literal D535 determinant and phi charge, exact pole/cofactor, true Schiffer tangent scaling and local fusion, no inference from Ward target."
+weak = "Only compact pure-daughter limiting face with actual contour; not simultaneously shrinking other corners or full absolute action phase."
+
+[[result]]
+id = "R1511"
+exploration = "explorations/five-track-audit/g49-subleading/d540/README.md"
+status = "proved"
+checked = "again"
+claim = "SWY B.1 reflections 1-f1(-w)=f2(w), 1-f3(-w)=f3(w), the cyclic PCO cloud, D461 reflected quartic and D496 affine N1M1 seed support a relative D465 genus-zero pure section in each N1M2 and N1M3 chamber, prescribing the reflected partner with transported real PCO endpoints and conjugation-invariant true contour labels. Raw beta has coordinate scaling degree zero; the mirror difference pulls back with minus under reflected closed slots. Both native ordered open t charts have outward t decreasing at this face and positive pure rescaling area, while pure reflection reverses orientation. The regulated limiting raw face integrals equal and cancel in the word1-word2 difference at every reflected compact pure cutoff."
+why = "Actual lower maps and common inherited section, geometric relative compact fill, direct homogeneity and preserved-charge mirror sign, native t orientations and cyclic extraction; exact fixture and independent hostile checks."
+weak = "One chosen common generalized-section pair; previous incompatible fixed charts must be transported throughout. No joint finite-depth corner estimate, conjugate row, other D535 faces, master equation absolute sign, physical period or half-order proof."

@@ -5262,6 +5262,14 @@ Every result that still stands is either above or here.
 | [R1499](RESULTS.md#r1499) | Explicit signed correction of earlier raw-to-action conversions and conditional determinant comparison; no physical gauge-period, half-order or priority claim. |
 | [R1502](RESULTS.md#r1502) | Exact derivative refinement of previous repository CP body-map comparison, no physical or priority claim. |
 | [R1503](RESULTS.md#r1503) | Specified actual ghost output sampled in a strict conditional map, not a physical gauge-period theorem or priority claim. |
+| [R1504](RESULTS.md#r1504) | Specific actual exceptional-source Wick and BRST transport in inherited diagram chart; standard descent, no priority or physical gauge theorem. |
+| [R1505](RESULTS.md#r1505) | Scoped measured free auxiliary-vector packet and exact b0-less check, not full physical gauge-period or half-order result. |
+| [R1506](RESULTS.md#r1506) | Actual specified NS cube and canceled inverse of one localized source; not a new generic BRST theorem or physical amplitude. |
+| [R1507](RESULTS.md#r1507) | Scoped raw shared-chart source contact and common reframe diagnostic, not physical period or half-order determination. |
+| [R1508](RESULTS.md#r1508) | Application of known mixed SFT geometry and graded conventions to the specific D535 sign problem. |
+| [R1509](RESULTS.md#r1509) | Specific canonical source sign calibration conditional on complete face bookkeeping, not a new general BV theorem or physical coefficient. |
+| [R1510](RESULTS.md#r1510) | Scoped literal D535 compact-face fusion identity, not new general worldsheet factorization. |
+| [R1511](RESULTS.md#r1511) | Specific reflected generalized-section and paired limiting-face cancellation, not global source/physical Ward theorem. |
 | [R157](RESULTS.md#r157) | A simulation that checks how far R155 and R156 reach. It backs up the paper, but nobody would look for it on its own. |
 | [R175](RESULTS.md#r175) | Useful application of known horizon and spherical potential results. Existing weighted design inequalities already imply the isotropic cases. |
 | [R200](RESULTS.md#r200) | The phase distinction follows from a standard oscillator kick. The mass substitution is specific to R197. Useful illustration, insufficient reason for a separate find. |
