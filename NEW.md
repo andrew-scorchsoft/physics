@@ -5085,6 +5085,7 @@ Every result that still stands is either above or here.
 | [R1318](RESULTS.md#r1318) | A conditional selection-rule check with one computed disk, whose repaired form has had no separate referee. Useful as evidence, no priority claim. |
 | [R1320](RESULTS.md#r1320) | A consistency check of values that modular invariance already predicts. No separate check. |
 | [R1322](RESULTS.md#r1322) | A conditional consistency check that supersymmetry already implies. No priority claim. |
+| [R1325](RESULTS.md#r1325) | A scoped local momentum-jet and ordinary threshold bound built from prior ingredients. The physical hard uniformity and source matching remain open; no priority claim. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |
