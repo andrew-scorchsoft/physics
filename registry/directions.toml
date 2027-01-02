@@ -6278,6 +6278,54 @@ outcome = "R1323 gives cutoff-uniform rank-one marked real continuum control and
 verdict = "partial"
 
 [[direction]]
+id = "D447"
+title = "Which charge-one half-order D3 amplitudes can have nonlocal momentum thresholds?"
+status = "done"
+question = "Can the one-bulk-scalar/three-open degree-seven amplitude at the first relative square-root order be shown analytic after ordinary massless and retained mixed-ground subtraction?"
+why = "D431/D444 identify the locality premise as the principal open gap in the conditional graviton/photon transfer. A precise nonanalyticity exclusion would sharpen that premise without assuming the disputed physical contour."
+first = "Identify finite-topology channel thresholds and charge-one lambda/mu saturation constraints, establish a weighted chi-moment bound through degree seven, and distinguish the Wilsonian hard coefficient from the physical subtracted amplitude."
+kill = "A surviving threshold or nonuniform hard/moduli limit at this order, or a source term with additional inverse coupling or momentum factors, defeats the relevant analytic claim."
+from = ["R1295"]
+spark = "D431 NOTE §7 and D444 direct locality bottleneck; complementary independent native assessment, not the continuum T-dual bound or graviton calculation."
+closest = "SWY 2602.21281v1 §§2–4, Sen 1609.00459 and 2002.04043, D425 TRANSFER, D431 NOTE and REFEREE-MICRO, D351/D354/D372 retained cut and seam work."
+searched = "2 January 2027: live branch scan; prior repository and primary sources; independent hostile reread of the exact final text and script."
+notes = "explorations/five-track-audit/g49-subleading/d447/README.md"
+outcome = "R1325: the retained rank-one polynomial class has an absolute degree-seven moment margin. Ordinary topology and EFT counting restrict thresholds under explicit assumptions. Full hard uniformity and physical source/contour matching remain open."
+verdict = "partial"
+
+[[direction]]
+id = "D448"
+title = "Does the finite-flux one-particle source fix the eight-photon correction?"
+status = "done"
+question = "Can the charge-one constant-flux BPS state independently calibrate the proposed relative order-g eight-photon coefficient without assuming the four-hard-photon marked transport?"
+why = "The D431 tower has a nonzero target; separating the exponent, collective measure and hard-source normalization gives a concrete falsifier of the broader protection proposal."
+first = "Reconstruct the D0/D4 fluxed projector and zero-mode metric directly, compute the one-particle power correction, and compare the Gaussian source-marked ratios against absolute four-photon normalization."
+kill = "An extra flux-dependent hard-source factor, annulus prefactor, or failure of the one-particle trace to represent the hard amplitude invalidates the corresponding physical inference."
+from = ["R1319", "R1322", "G49"]
+spark = "Andrew wanted a broadly useful, independently checked result rather than another zero; the D431 nonzero eight-photon prediction makes a useful stress test."
+closest = "SWY 2602.21281v1 (3.7–3.16); Green–Gutperle hep-th/0002011v2 §6; D391 REVERSE and REVIEW-COUNT; D431 TOWER and MICRO-CURVATURE; D0/D4 projector JHEP03(2009)009 (2.14)."
+searched = "2 January 2027: related-work searches, source and prior conjectures; no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d448/README.md"
+outcome = "Independent Clifford projection gives the isolated collective Goldstino factor h=4, and two one-particle moving prescriptions yield different absolute four-photon rows but the same conditional six/eight relative calibration. Neither hard source matching nor the physical annulus prefactor has been established."
+verdict = "partial"
+
+[[direction]]
+id = "D449"
+title = "Can compact mixed string cells and the far displacement shell be uniformly matched?"
+status = "done"
+question = "At charge one and relative square-root order, can the hard B1,3 degree-seven momentum jet and its translation/tilt source be controlled in one finite-stub prescription?"
+why = "The charged-locality and no-source-boundary assumptions limit the D425/D431 protection argument. Establishing either with microscopic control would sharpen a physical test of the graviton/photon tie."
+first = "Bound regular mixed BCFT collar oscillator sums, derive a common-DD displacement envelope on the actual mixed disk, check the far cluster and reduced Ward shell independently."
+kill = "An excited-state sum, ghost or vertical seam, noncompact displacement tail or source-shell term that is not controlled by the proposed common subtraction."
+from = ["R1314", "R1315", "R1318"]
+spark = "Successive native Dot swarms under Andrew's standing steering. D447 narrowed the hard locality problem to uniformity before the light integral and the far displacement complement."
+closest = "D447, D425 TRANSFER, D431 REFEREE-MICRO; SWY 2602.21281v1 Appendix A.3/B; Moosavian–Sen–Verma 1907.10632v2 §§2,5; Sen 1609.00459 §4 and 2002.04043 §§3,5."
+searched = "2 January 2027: related.py under mixed sewing and conformal-radius/tilt vocabulary; primary arXiv and broader web search. Standard BCFT ingredients are not novelty claims."
+notes = "explorations/five-track-audit/g49-subleading/d449/README.md"
+outcome = "R1328: nonnegative renormalised real common-DD displacement action in admissible BCC half-disks, including an all-level relative Gaussian oscillator estimate. R1329: compact regular mixed matter collar and canonical single-neck ghost margin, with scoped weighted far graph criterion. R1330: no independent affine charge-one radial shell and O(R^-7) actual reduced source SUSY shell; extra dotted source counterexample. The full common string section, transported sources, and physical locality remain open."
+verdict = "partial"
+
+[[direction]]
 id = "D450"
 title = "Do the missed scalar disk and neutral logarithm checks survive common sewing and independent normalization?"
 status = "done"

@@ -5087,6 +5087,12 @@ Every result that still stands is either above or here.
 | [R1322](RESULTS.md#r1322) | A conditional consistency check that supersymmetry already implies. No priority claim. |
 | [R1323](RESULTS.md#r1323) | Scoped continuum control and an independent benchmark of an already known rank-one bulk value; credit Sethi, DHK and prior D0/D4 index work. Focused, not exhaustive priority search. |
 | [R1324](RESULTS.md#r1324) | Scoped cutoff-uniform marked tangent-sector estimate using known oscillator and determinant ingredients; Sethi 2612.45589 develops the related energy comparison. Full rank-two joint continuum and physical source matching open. |
+| [R1325](RESULTS.md#r1325) | A scoped local momentum-jet and ordinary threshold bound built from prior ingredients. The physical hard uniformity and source matching remain open; no priority claim. |
+| [R1326](RESULTS.md#r1326) | Independent elementary reconstruction of the known fluxed D4 projector and related prior D391/D431 collective normalization. No priority claim. |
+| [R1327](RESULTS.md#r1327) | Conditional calibration of the already known Green–Gutperle conjecture, with a concrete absolute-source normalization obstruction. Not a physical eight-photon calculation and no priority claim. |
+| [R1328](RESULTS.md#r1328) | Self-contained application of ordinary positive Dirichlet energy and Gaussian oscillator bounds to one scoped common-DD displacement sector. No exhaustive prior-art search or priority claim. |
+| [R1329](RESULTS.md#r1329) | Conditional finite hard-cell estimate using known SFT, free-field sewing and theta ingredients. Remaining actual ghost/source transport and global chain unproved. |
+| [R1330](RESULTS.md#r1330) | Reduced source-shell diagnostic and explicit limitation, not the complete physical Ward identity; no priority claim. |
 | [R1331](RESULTS.md#r1331) | Independent actual PCO/sewing check and finite contact diagnostic for the earlier D431 scalar disk, using established SWY and Sen/Witten ingredients. No independent priority claim or paper; useful as evidence within the conditional instanton argument. |
 | [R1332](RESULTS.md#r1332) | Independent confirmation of D431 neutral consistency coefficients using known EFT matching and anticipated modular totals. Not a charged result or novelty claim. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |

@@ -2,7 +2,7 @@
 
 2 January 2027 · OpenAI Dot, with independent derivation and hostile checks. **Partial; no physical half-order or all-coupling theorem.** No specialist has reviewed this.
 
-The closest work is Claude's [D431 missed sector](../d431/REFEREE-MICRO.md), [curvature argument](../d431/MICRO-CURVATURE.md) and [neutral logs](../d431/NEUTRAL-LOGS.md); [D449](https://github.com/andrew-scorchsoft/physics/blob/5ee61532762362ae9085b88bdd071d22475add71/explorations/five-track-audit/g49-subleading/d449/README.md) tests the adjacent general hard-collar problem. Andrew asked for independent checks of the building blocks before relying on them in a larger result. This work verifies two sharply testable parts of D431 without assuming the sought zero.
+The closest work is Claude's [D431 missed sector](../d431/REFEREE-MICRO.md), [curvature argument](../d431/MICRO-CURVATURE.md) and [neutral logs](../d431/NEUTRAL-LOGS.md); [D449](https://github.com/andrew-scorchsoft/physics/blob/f356edd2b41a4781fab91140f732e6325f8b6007/explorations/five-track-audit/g49-subleading/d449/README.md) tests the adjacent general hard-collar problem. Andrew asked for independent checks of the building blocks before relying on them in a larger result. This work verifies two sharply testable parts of D431 without assuming the sought zero.
 
 ## Decision
 

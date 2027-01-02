@@ -372,6 +372,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D444 · Is the one-instanton D3 amplitude analytic in momenta beyond leading order?](#d444) | Idea | After massless graphs are removed, is the charge-one amplitude with one bulk scalar and three open strings a polynomial through degree seven at the first correction in the coupling? |
 | Not yet | [D445 · Does the next four-photon term on a D3-brane share the curvature function?](#d445) | Idea | At order D⁶F⁴, is the coefficient of stu the same modular function E_{3/2} that LSWY find for D⁴RF²? |
 | Not yet | [D446 · Can the joint marked rank-two worldline bound survive continuum Fourier removal?](#d446) | Done | Can the global real rank-two marked D0/D4 bound of D443 be made uniform in Fourier cutoff, or can a specific remaining ultraviolet or longitudinal obstruction be exhibited? |
+| Not yet | [D447 · Which charge-one half-order D3 amplitudes can have nonlocal momentum thresholds?](#d447) | Done | Can the one-bulk-scalar/three-open degree-seven amplitude at the first relative square-root order be shown analytic after ordinary massless and retained mixed-ground subtraction? |
+| Not yet | [D448 · Does the finite-flux one-particle source fix the eight-photon correction?](#d448) | Done | Can the charge-one constant-flux BPS state independently calibrate the proposed relative order-g eight-photon coefficient without assuming the four-hard-photon marked transport? |
+| Not yet | [D449 · Can compact mixed string cells and the far displacement shell be uniformly matched?](#d449) | Done | At charge one and relative square-root order, can the hard B1,3 degree-seven momentum jet and its translation/tilt source be controlled in one finite-stub prescription? |
 | Not yet | [D45 · How much randomness do the two Bell settings need?](#d45) | Done | For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other? |
 | Not yet | [D450 · Do the missed scalar disk and neutral logarithm checks survive common sewing and independent normalization?](#d450) | Done | Does the D431 half-order repair's two-scalar mixed disk remain momentum independent when its physical D3 and mixed collars and PCO transition are retained, and do the three neutral logarithms have the stated open/bulk normalization? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
@@ -5753,6 +5756,54 @@ Can the global real rank-two marked D0/D4 bound of D443 be made uniform in Fouri
 - **What we saw:** Andrew authorised successive native Dot swarms after D443.
 - **Closest published work:** D443, D442, D440, G49 B1; Sethi 2612.45589v1 §§2.1–2.2, Appendix A and J.2–J.5; Makeenko hep-th/9903030, Hwang–Yi 1704.08285v2, Dorey–Hollowood–Khoze hep-th/0105090. Searched: 2 January 2027: D443 and linked prior work, live branch scan, primary sources and focused public search for marked D0/D4 heat kernel and holonomy. No exhaustive priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d446/README.md](explorations/five-track-audit/g49-subleading/d446/README.md)
+
+<a id="d447"></a>
+### D447 · Which charge-one half-order D3 amplitudes can have nonlocal momentum thresholds?
+
+**Not scored yet · Done**
+
+Can the one-bulk-scalar/three-open degree-seven amplitude at the first relative square-root order be shown analytic after ordinary massless and retained mixed-ground subtraction?
+
+- **Why it matters:** D431/D444 identify the locality premise as the principal open gap in the conditional graviton/photon transfer. A precise nonanalyticity exclusion would sharpen that premise without assuming the disputed physical contour.
+- **First step:** Identify finite-topology channel thresholds and charge-one lambda/mu saturation constraints, establish a weighted chi-moment bound through degree seven, and distinguish the Wilsonian hard coefficient from the physical subtracted amplitude.
+- **What would kill it:** A surviving threshold or nonuniform hard/moduli limit at this order, or a source term with additional inverse coupling or momentum factors, defeats the relevant analytic claim.
+- **How it ended:** R1325: the retained rank-one polynomial class has an absolute degree-seven moment margin. Ordinary topology and EFT counting restrict thresholds under explicit assumptions. Full hard uniformity and physical source/contour matching remain open.
+- **Grows from:** [R1295](RESULTS.md#r1295)
+- **What we saw:** D431 NOTE §7 and D444 direct locality bottleneck; complementary independent native assessment, not the continuum T-dual bound or graviton calculation.
+- **Closest published work:** SWY 2602.21281v1 §§2–4, Sen 1609.00459 and 2002.04043, D425 TRANSFER, D431 NOTE and REFEREE-MICRO, D351/D354/D372 retained cut and seam work. Searched: 2 January 2027: live branch scan; prior repository and primary sources; independent hostile reread of the exact final text and script.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d447/README.md](explorations/five-track-audit/g49-subleading/d447/README.md)
+
+<a id="d448"></a>
+### D448 · Does the finite-flux one-particle source fix the eight-photon correction?
+
+**Not scored yet · Done**
+
+Can the charge-one constant-flux BPS state independently calibrate the proposed relative order-g eight-photon coefficient without assuming the four-hard-photon marked transport?
+
+- **Why it matters:** The D431 tower has a nonzero target; separating the exponent, collective measure and hard-source normalization gives a concrete falsifier of the broader protection proposal.
+- **First step:** Reconstruct the D0/D4 fluxed projector and zero-mode metric directly, compute the one-particle power correction, and compare the Gaussian source-marked ratios against absolute four-photon normalization.
+- **What would kill it:** An extra flux-dependent hard-source factor, annulus prefactor, or failure of the one-particle trace to represent the hard amplitude invalidates the corresponding physical inference.
+- **How it ended:** Independent Clifford projection gives the isolated collective Goldstino factor h=4, and two one-particle moving prescriptions yield different absolute four-photon rows but the same conditional six/eight relative calibration. Neither hard source matching nor the physical annulus prefactor has been established.
+- **Grows from:** [R1319](RESULTS.md#r1319), [R1322](RESULTS.md#r1322), [G49](PAPERS.md#g49)
+- **What we saw:** Andrew wanted a broadly useful, independently checked result rather than another zero; the D431 nonzero eight-photon prediction makes a useful stress test.
+- **Closest published work:** SWY 2602.21281v1 (3.7–3.16); Green–Gutperle hep-th/0002011v2 §6; D391 REVERSE and REVIEW-COUNT; D431 TOWER and MICRO-CURVATURE; D0/D4 projector JHEP03(2009)009 (2.14). Searched: 2 January 2027: related-work searches, source and prior conjectures; no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d448/README.md](explorations/five-track-audit/g49-subleading/d448/README.md)
+
+<a id="d449"></a>
+### D449 · Can compact mixed string cells and the far displacement shell be uniformly matched?
+
+**Not scored yet · Done**
+
+At charge one and relative square-root order, can the hard B1,3 degree-seven momentum jet and its translation/tilt source be controlled in one finite-stub prescription?
+
+- **Why it matters:** The charged-locality and no-source-boundary assumptions limit the D425/D431 protection argument. Establishing either with microscopic control would sharpen a physical test of the graviton/photon tie.
+- **First step:** Bound regular mixed BCFT collar oscillator sums, derive a common-DD displacement envelope on the actual mixed disk, check the far cluster and reduced Ward shell independently.
+- **What would kill it:** An excited-state sum, ghost or vertical seam, noncompact displacement tail or source-shell term that is not controlled by the proposed common subtraction.
+- **How it ended:** R1328: nonnegative renormalised real common-DD displacement action in admissible BCC half-disks, including an all-level relative Gaussian oscillator estimate. R1329: compact regular mixed matter collar and canonical single-neck ghost margin, with scoped weighted far graph criterion. R1330: no independent affine charge-one radial shell and O(R^-7) actual reduced source SUSY shell; extra dotted source counterexample. The full common string section, transported sources, and physical locality remain open.
+- **Grows from:** [R1314](RESULTS.md#r1314), [R1315](RESULTS.md#r1315), [R1318](RESULTS.md#r1318)
+- **What we saw:** Successive native Dot swarms under Andrew's standing steering. D447 narrowed the hard locality problem to uniformity before the light integral and the far displacement complement.
+- **Closest published work:** D447, D425 TRANSFER, D431 REFEREE-MICRO; SWY 2602.21281v1 Appendix A.3/B; Moosavian–Sen–Verma 1907.10632v2 §§2,5; Sen 1609.00459 §4 and 2002.04043 §§3,5. Searched: 2 January 2027: related.py under mixed sewing and conformal-radius/tilt vocabulary; primary arXiv and broader web search. Standard BCFT ingredients are not novelty claims.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d449/README.md](explorations/five-track-audit/g49-subleading/d449/README.md)
 
 <a id="d45"></a>
 ### D45 · How much randomness do the two Bell settings need?
