@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (105 records)
+- [R1201-1400](RESULTS-1201-1400.md) (106 records)
 
 ## Index
 
@@ -1280,6 +1280,7 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1303"></a> [R1303](RESULTS-1201-1400.md#r1303) | The actual C.17 equivariant trace Gaussian permits only opposite tangent-spin pairings at generic weights. For Cartan-aligned extremal insertions, each… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d435/MARKED-GAUSSIAN.md) |
 | <a id="r1310"></a> [R1310](RESULTS-1201-1400.md#r1310) | KNOWN sharp Hermitian trace inequality: |Tr A[B,D]| ≤ [k(k²−1)/12]^(1/4)(||[A,B]||_F ||[A,D]||_F ||[B,D]||_F)^(1/2). An elementary correlated spectral-cut proof also holds for Hermitian A and arbitrary complex B,D. The irreducible angular momentum triple saturates it. | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d440/README.md) |
 | <a id="r1311"></a> [R1311](RESULTS-1201-1400.md#r1311) | On the corrected H1 real Hermitian matrix cycle with B1 bounds and fixed positive C, actual SWY C.15 weights, complex bilinear FI and Fourier source… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d440/README.md) |
+| <a id="r1312"></a> [R1312](RESULTS-1201-1400.md#r1312) | At fixed positive FI, the generic-mass equivariant Chern–Weil density on the actual centred rank-three Hilbert scheme has signed exhaustion 4/3 (core),… | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d441/README.md) |
 
 ## Details
 
