@@ -363,6 +363,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D430 · Does the two-graviton term of one D-instanton on a D3-brane have a √g_B correction?](#d430) | Idea | At charge one, calculated directly from strings, is there a first correction of relative size √g_B to the curvature-squared coupling of one D3-brane? |
 | Not yet | [D435 · Does the actual pre-localisation regulator cross a charge-two boundary?](#d435) | Done | Can one identify, without replacing the marked physical scattering contour, the exact real-matrix-to-equivariant boundary term that differs by half at charge two in SWY Appendix C? |
 | Not yet | [D44 · When does a direct signal run out of links?](#d44) | Done | For two extended spacetime windows at increasing distance and density, what law governs the count of direct links, including the transition between silence and concentration? |
+| Not yet | [D440 · Does the actual C.15 real-contour regulator commute with removal at every fixed charge?](#d440) | Done | Can the rank-two C.15 continuity argument of D435 be extended to every fixed rank, with the actual odd masses and a controlled combined limit of the coupling and regulator? |
 | Not yet | [D45 · How much randomness do the two Bell settings need?](#d45) | Done | For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
@@ -5601,6 +5602,22 @@ For two extended spacetime windows at increasing distance and density, what law 
 - **What we saw:** G13 distinguishes direct from repeated propagation. An outgoing signal only samples a thin neighbourhood of the light cone.
 - **Closest published work:** Dowker, Henson and Sorkin (1009.3058, sections 3 and 4) already anticipate signal loss for a worldline source. Searched: 27 December 2026. Direct links, detector fluctuations and critical Poisson limits on arXiv and the web.
 - **Working notes:** [explorations/finite-detectors](explorations/finite-detectors)
+
+<a id="d440"></a>
+### D440 · Does the actual C.15 real-contour regulator commute with removal at every fixed charge?
+
+**Not scored yet · Done**
+
+Can the rank-two C.15 continuity argument of D435 be extended to every fixed rank, with the actual odd masses and a controlled combined limit of the coupling and regulator?
+
+- **Why it matters:** An all-rank distinction between real-cycle and JK limits would locate the scope of the original charge-two discrepancy and constrain future localisation calculations, rather than simply reproduce the same residue.
+- **First step:** Apply an exact Hermitian trace-commutator inequality to the corrected action, construct orthogonal hierarchical colour traces and count deleted Pfaffian rows before taking the scaled small-regulator limit.
+- **What would kill it:** A non-integrable deleted row, wrong auxiliary orientation, noncompact source envelope, or a physical-cycle change would invalidate the corresponding claim.
+- **How it ended:** The sharp known matrix inequality admits a direct spectral-cut proof also for arbitrary complex second and third matrices. The actual C.15 deformation is uniformly removable for each fixed rank on the corrected H1 cycle, with jointly entire fixed-C integral, controlled scaled limit and the known all-charge JK discrepancy. Marked physical OSFT cycle, sources and boundary transport remain open.
+- **Grows from:** [R1301](RESULTS.md#r1301), [G49](PAPERS.md#g49)
+- **What we saw:** Andrew asked whether the original discrepancy could lead to a more generally useful method or result instead of a single-charge correction.
+- **Closest published work:** SWY 2602.21281v1 Appendix C; D435 actual regulator; G49 all-charge H1 proof; D308 JK polynomial; Monnier JHEP 08 (2005) 062, eq. 3.2, citing Alekseev–Petrov (2003). Searched: 2 January 2027. Related-work tool with equivariant regulator and Pfaffian boundary synonyms; primary-source review, G49/D308/D435 links, and independent hostile reviewers.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d440/README.md](explorations/five-track-audit/g49-subleading/d440/README.md)
 
 <a id="d45"></a>
 ### D45 · How much randomness do the two Bell settings need?

@@ -11096,3 +11096,21 @@ checked = "read"
 claim = "The actual C.17 equivariant trace Gaussian permits only opposite tangent-spin pairings at generic weights. For Cartan-aligned extremal insertions, each single degree-four wave integrates to zero and the paired waves remove the Pfaffian. A genuinely factorised identical source completion cancels against its marked disconnected product."
 why = "Source spin-weight enumeration from SWY C.5-C.17, exact exterior arithmetic and independent review of projections and opposite-spin pairing."
 weak = "The trace Gaussian and formal source insertions do not establish transport through C.15 to C.16 or the physical hard and reducible cuts. The local factorisation is an explicit sufficient hypothesis, not a computed marked boundary."
+
+[[result]]
+id = "R1310"
+exploration = "explorations/five-track-audit/g49-subleading/d440/README.md"
+status = "proved"
+checked = "read"
+claim = "KNOWN sharp Hermitian trace inequality: |Tr A[B,D]| ≤ [k(k²−1)/12]^(1/4)(||[A,B]||_F ||[A,D]||_F ||[B,D]||_F)^(1/2). An elementary correlated spectral-cut proof also holds for Hermitian A and arbitrary complex B,D. The irreducible angular momentum triple saturates it."
+why = "Alekseev–Petrov (2003), as reported in Monnier (2005) eq. 3.2, already gives the equivalent Hermitian sharp sum-of-squares inequality; positive rescaling proves the product version. The independent direct Cauchy–Schwarz proof and exact Gaussian-integer and irreducible SU(2) checks establish the stated extension."
+weak = "Not a novelty claim about the inequality or elementary proof, nor an equality-classification claim. The broader complex version was not located in the limited search; original 2003 chapter unavailable. No fixed-rank estimate is asserted uniform in k; Pauli block copies obstruct that."
+
+[[result]]
+id = "R1311"
+exploration = "explorations/five-track-audit/g49-subleading/d440/README.md"
+status = "conditional"
+checked = "read"
+claim = "On the corrected H1 real Hermitian matrix cycle with B1 bounds and fixed positive C, actual SWY C.15 weights, complex bilinear FI and Fourier source give a jointly entire integral at every fixed rank. Relative trace masses preserve strict negative dyadic shell exponents. The undeformed limit is compact-uniform when C^(1/4)δ→0 and scaled FI/source stay compact. It disagrees with the known C.24 JK polynomial F_k(c)/c for real c>0 and k≥2."
+why = "Exact cubic even damping via the sharp trace bound, orthogonal hierarchical colour decomposition, full Pfaffian mass-edge expansion with actual χ and fundamental row deletions, and homogeneous ordinary/Berezin rescaling. Independently hostile-read and exact arithmetic checked. D308's already known JK polynomial yields the comparison."
+weak = "Assumes corrected H1/B1 action, cohomological source match and fixed normalised auxiliary orientation, not literal printed mixed coupling. No C→∞-first comparison, uniform rank claim, physical marked source, OSFT cycle, complete boundary current or half-order decision. No novelty or specialist validation claim."

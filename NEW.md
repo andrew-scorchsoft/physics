@@ -5037,6 +5037,8 @@ Every result that still stands is either above or here.
 | [R1301](RESULTS.md#r1301) | A controlled comparison on one specified real-cycle completion, using earlier H1 and known residue arithmetic. Physical cycle/source matching and priority remain open. |
 | [R1302](RESULTS.md#r1302) | Known Euler and bulk values, with a refined explicit generic-weight quotient representative and cutoff control. No priority or physical matrix-cycle claim. |
 | [R1303](RESULTS.md#r1303) | Restricted formal trace selection and conditional connected subtraction. No computed physical marked boundary residue or priority claim. |
+| [R1310](RESULTS.md#r1310) | Known sharp Hermitian inequality (Monnier 2005, Alekseev–Petrov 2003); independent elementary cut proof and complex extension are useful checks, no priority claim. |
+| [R1311](RESULTS.md#r1311) | Conditional all-fixed-rank extension of actual regulator continuity, relying on earlier H1/B1 estimates; the JK arithmetic is known, physical cycle and source transport are open, and the final application has no exhaustive priority check. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |
