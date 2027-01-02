@@ -7602,3 +7602,35 @@ searched = "2 January 2027: prior repo c F mixed anti, gauge Y cubic, spectator 
 notes = "explorations/five-track-audit/g49-subleading/d529/README.md"
 outcome = "R1488: actual on-shell linear mixed c(FW)W* disk and conjugate in the common chart, whole mixed h0 projection removed, finite coefficient −2logα relative to leading raw gauge law times actual Euclidean photon mass insertion. R1489: independent separated stretched-state cubic rate r(h)=r0 α^(−2h), exactly matching mass derivative and F-linear row. No physical gauge period or full source map."
 verdict = "partial"
+
+[[direction]]
+id = "D530"
+title = "Microscopic reduced spectator triplet and its Hubbard auxiliary ambiguity"
+status = "done"
+question = "What actual physical worldsheet row corresponds to the D-dependent triplet spectator rate, and does the common gauge-volume chart allow it to be read as a literal D insertion?"
+why = "D502's period referee suggests a c D z z* disk, but SWY D is an auxiliary Gaussian. D480 computed same-polarization spectator only; the actual antisymmetric tangent triplet five-open row can be compared to D529 mass-stub transport."
+first = "Derive the triplet spin factor and reference Fierz, calculate both D480 physical spectator words with common sewn cutoff, match signed leading SWY quartic Hessian and normalized auxiliary completion."
+kill = "A missing antisymmetric matter branch, wrong CP/BPZ/Schiffer orientation, uncancelled corner, or interpreting the Hubbard auxiliary as an independent string ground invalidates the proposed scope."
+from = ["R1486", "R1487", "R1488", "R1489"]
+spark = "Actual microscopic triplet companion requested by D526 period referee, distinct from ghost frame."
+closest = "D461,D463,D469,D480,D498 exact oriented spectator trees; D478 auxiliary source identity; D529 actual mixed flux mass-stub derivative; SWY 2602.21281v1 (4.10–13), (2.4),(4.1), A.28,A.36–40."
+searched = "2 January 2027: actual bosonization and Fierz triplet, two CP words and common cutoff, published quartic Hessian and pure DD normalization, D502 final period report; prior known auxiliary/BV methods credited."
+notes = "explorations/five-track-audit/g49-subleading/d530/README.md"
+outcome = "R1490: actual reduced antisymmetric spectator gauge source first word0, second T/32+logα/16 per common spin tensor, whole normalised retained finite/log coefficient equals −2logα times leading rate and actual SWY triplet Hessian, both CP orientations. R1491: exact auxiliary conditional mean and canonical D-EOM extension shows literal cD coefficient is not uniquely fixed by reduced microscopic triplet; source Wick contact must travel. H2 actual physical quotient unresolved."
+verdict = "partial"
+
+[[direction]]
+id = "D531"
+title = "Full raised mixed K lower NS sewing and inherited ghost/PCO contact"
+status = "done"
+question = "Can the actual missing D503 lower raised mixed Ramond K four-open disk be calculated with its full bilocal source and retained projector?"
+why = "D507 computed a distinct double ordinary ray, not the raised mixed K source and its lower ghost seam."
+first = "Use actual B.1 glued pure NS daughter and mixed R lower bridge, all bilocal K modes and explicit PCO/retained source contacts."
+kill = "A missed PCO branch, retained inverse or common phase spoils the specified local finite result."
+from = ["R1434","R1435"]
+spark = "D503 specifies a missing integrated four-open lower action row; D500, D504, D507 give exact compatible maps and moving forms."
+closest = "SWY B.1 and A.28; MSV geometric BV; D503, D486, D494, D500, D504, D507."
+searched = "2 January 2027: current merged D503 and actual B.1/ghost/seam sources, D500/D504/D507 prior lower words; no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d531/README.md"
+outcome = "R1492 complete selected attached-upper K lower four-open tree in explicit common chart, full bilocal and exact retained Y/C projection, moving PCO and finite joins. R1493 actual upper collar ξ primitive and relative b0 correction, explicit b-less retained NS parent kernel and finite raw check; raw full K_vert lower, absolute paired normalization and other master partners remain."
+verdict = "partial"

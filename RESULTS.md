@@ -31,7 +31,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
 - [R1201-1400](RESULTS-1201-1400.md) (193 records)
-- [R1401-1600](RESULTS-1401-1600.md) (88 records)
+- [R1401-1600](RESULTS-1401-1600.md) (92 records)
 
 ## Index
 
@@ -1457,6 +1457,10 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1487"></a> [R1487](RESULTS-1401-1600.md#r1487) | For the actual D528 ghost-coordinate direction c'=Fχ c, det_real F=r² on the U2 diagonal slice, odd field Ber=r^-2, full odd cotangent Ber=r^-4 and old… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d528/README.md) |
 | <a id="r1488"></a> [R1488](RESULTS-1401-1600.md#r1488) | For the specified compatible SWY B.1–D461/D463 ordinary tree at coincidence with one transverse null D3 photon, the mixed absolute dual, raw Dinst… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d529/README.md) |
 | <a id="r1489"></a> [R1489](RESULTS-1401-1600.md#r1489) | In the same B.1 normalized cubic gauge probe with a separated mixed pair of true conformal weight h, the sole PCO is a pure +2 superghost by φ charge.… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d529/README.md) |
+| <a id="r1490"></a> [R1490](RESULTS-1401-1600.md#r1490) | In the actual compatible D469/D480 pure DD physical spectator gauge five-open tree, antisymmetric tangent polarization has bottom spin ratio iσ G(t),… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d530/README.md) |
+| <a id="r1491"></a> [R1491](RESULTS-1401-1600.md#r1491) | SWY D^c is introduced HS Gaussian, not a dotted-triplet L0 ground: S_D=−2C_D Tr(D−D0)^2+Tr(M²)/(16C_D), D0=M/(4sqrt2 C_D), M=W+iηbar[a,a]. In the normalized Es0 spectator orientation M_D=+iηbar(D00−Dss)/sqrt2 averages to R1490's actual reduced M_trip. One natural offshell mass-stub lift therefore has a nonzero cD row. But a regular weight-six ghost−1 K=cD*·L_z triplet trivial generator (ΔK=0 trace generators) shifts c L_z·(D−D0) and its companion D* spectator EOM, changing the literal D coefficient while leaving its unmarked conditional reduction zero. With literal e^(J·D) the missing Wick contact is −J/(4C_D) times the auxiliary characteristic, for active D with spectator auxiliary fixed. The actual reduced five-open triplet and a raw cD extension are not interchangeable. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d530/README.md) |
+| <a id="r1492"></a> [R1492](RESULTS-1401-1600.md#r1492) | The complete chosen-chart lower four-open disk for the entire D503 attached-upper mixed K source has the D504 local two-PCO determinant with… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d531/README.md) |
+| <a id="r1493"></a> [R1493](RESULTS-1401-1600.md#r1493) | The actual pure-upper sewn PCO collar has ξ(g±(0))−ξ(y) primitive with q=0 endpoint O(q²), integrand O(q), and an admissible q1 attached-fill homotopy.… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d531/README.md) |
 
 ## Details
 

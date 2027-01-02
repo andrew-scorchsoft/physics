@@ -6687,3 +6687,39 @@ checked = "again"
 claim = "In the same B.1 normalized cubic gauge probe with a separated mixed pair of true conformal weight h, the sole PCO is a pure +2 superghost by φ charge. Its ghost tensor and BPZ-normalized matter pairing are independent of h, and the two primary mixed external weights give r(h)=r0 α^(−2h). Thus its zero-mass derivative is −2logα r0, exactly the independently calculated on-shell photon mass-insertion gauge row of R1488."
 why = "Actual off-shell separated state weights and canonical mixed BPZ normalization (SWY 2.14–16), fixed B.1 local derivatives and picture inventory; no BRST-invariance assumption for h≠0. Independent hostile reviewer checked derivation and exact fixtures."
 weak = "A raw chart mass/source companion identity, not proof that the whole charge-rate difference is a trivial symmetry nor that the physical spectator-normalized divided integral is invariant."
+
+[[result]]
+id = "R1490"
+exploration = "explorations/five-track-audit/g49-subleading/d530/README.md"
+status = "proved"
+checked = "again"
+claim = "In the actual compatible D469/D480 pure DD physical spectator gauge five-open tree, antisymmetric tangent polarization has bottom spin ratio iσ G(t), G=1/(2sqrt(t(t−1))), and the raised W-pair attached reference triplet vanishes by Fierz. J_trip=G J_normal+Gt dlog a*/16. Exact axis maps, α-sweep and half-Laurent corner control give first CP word zero and second T/32+logα/16+o(1), common spin tensor stripped. Lower physical four-point triplet is −1/8 in the same stripped orientation. Removing the whole retained spectator logarithm in the same q chart gives relative signed law δs z=−2logα r0 c M_trip z, with actual SWY normalized z=Es0 r0=+1/4 and M_trip,μν=+iηbar^c_μν W^c/(8C_D); conjugate E0s has opposite charge and transposed M. This precisely agrees with the separated pure-DD gauge cubic r(h)=r0 α^-2h and its mass derivative, independently of D529 mixed-photon derivation."
+why = "Exact ordered matter spin and Fierz, known same labelled lower cyclic axes and real reflected geometry, actual shared plumbing cutoff, independent lower four-triplet endpoints, SWY4.2/4.12/4.13 kinetic and Hessian normalization and Euclidean inverse Schur, two hostile readers and exact fixtures."
+weak = "Raw compatible chosen tree, not a physical gauge-period/density or complete H2. No literal D string state or full source map. Primitive i2 log is not its own ordinary propagator (actual Y/s* retained channel in second physical word). Other chart choices transport all companions."
+
+[[result]]
+id = "R1491"
+exploration = "explorations/five-track-audit/g49-subleading/d530/README.md"
+status = "proved"
+checked = "again"
+claim = "SWY D^c is introduced HS Gaussian, not a dotted-triplet L0 ground: S_D=−2C_D Tr(D−D0)^2+Tr(M²)/(16C_D), D0=M/(4sqrt2 C_D), M=W+iηbar[a,a]. In the normalized Es0 spectator orientation M_D=+iηbar(D00−Dss)/sqrt2 averages to R1490's actual reduced M_trip. One natural offshell mass-stub lift therefore has a nonzero cD row. But a regular weight-six ghost−1 K=cD*·L_z triplet trivial generator (ΔK=0 trace generators) shifts c L_z·(D−D0) and its companion D* spectator EOM, changing the literal D coefficient while leaving its unmarked conditional reduction zero. With literal e^(J·D) the missing Wick contact is −J/(4C_D) times the auxiliary characteristic, for active D with spectator auxiliary fixed. The actual reduced five-open triplet and a raw cD extension are not interchangeable."
+why = "Actual SWY 4.1/4.10–13 auxiliary identity on imaginary normalized real Gaussian, invariant CP/rotation triplet cotangent generator and EOM antisymmetry, exact marked Gaussian and independently hostile signs."
+weak = "Auxiliary canonical family at prescribed leading Gaussian, not that any particular MSV CFT section chooses this representative or a proof real physical divided integral invariant under all omega maps. If spectator is integrated its variance sums; do not infer its loop in physical one-instanton density. No H2 or c_half claim."
+
+[[result]]
+id = "R1492"
+exploration = "explorations/five-track-audit/g49-subleading/d531/README.md"
+status = "proved"
+checked = "again"
+claim = "The complete chosen-chart lower four-open disk for the entire D503 attached-upper mixed K source has the D504 local two-PCO determinant with independent ghost Y and correlated J,O in a single Möbius germ. The actual pure NS left cut requires whole Y/C ground subtraction M_K/(4α) dr/r in both words, while the ordinary mixed R right ground is absent. Exact fused reference tails, full cyclic/true-X0 lower integrals with both finite ξ joins and numerical convergence give nonzero raw finite coefficients in the specified contour, not D507's double ordinary ray."
+why = "Free CFT determinant/infinity and exact split fused-Pco checks, true composed B.1 germs, actual Qclosed pure daughter ground projection and ghost inventory, whole-source series for M_K, residual-stub sewing gap, independent relative signs and numerical contour/cut variation."
+weak = "Only attached K in the specified off-shell section, not K_vert upper seam/relative correction, absolute BPZ action coefficient, master companions or physical half-order; numerical finite values not rigorous interval certificate."
+
+[[result]]
+id = "R1493"
+exploration = "explorations/five-track-audit/g49-subleading/d531/README.md"
+status = "proved"
+checked = "again"
+claim = "The actual pure-upper sewn PCO collar has ξ(g±(0))−ξ(y) primitive with q=0 endpoint O(q²), integrand O(q), and an admissible q1 attached-fill homotopy. Unlike K, b0 K_vert carries an extra one-c source, requiring X0 K_vert−Q_B H, H=X0 b0 K_vert/L0. The resulting b-less NS parent D_node,H,μbar has an explicit factorized split +2 ghost kernel and joint λq majorant; an independent raw numerical check is nonzero."
+why = "Actual upper B.1 node maps and contour deformation, literal b0 exterior contractions, MSV retained boundary ghost inventory, exact parent eta-xi determinant double zero and bc/φ split derivative, actual retained Möbius map and cut-stable parent quadrature."
+weak = "Raw retained parent only; the complete two-X raw K_vert lower integrals, common upper/pure daughter BPZ factors and signed total including other b-less R/master partners are still required. No physical residual claim."
