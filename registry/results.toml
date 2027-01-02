@@ -11720,3 +11720,21 @@ checked = "again"
 claim = "For the actual common-Q rank-one representation, invariant triangular coordinate χ'=sχ, s=1+ηu_raw, has six-normal Berezinian s^6 and proper BV cotangent lift. Its pushed measure produces +6log s in the dimensionless exponent, arbitrary W² masslike density at first order, plus the mandatory even/odd/source companions. The pushed Q divergence is +6η Q0u_raw/s, canceled exactly by the induced log-Jacobian variation −6η Q0u_raw/s. Thus preserved homogeneous classical Q alone cannot determine a standalone quantum density W² coefficient."
 why = "Exact finite equivariant field and antifield transformation with ΔG=6ηu_raw for G=ηu_raw Σχ*χ; explicit pushforward Jacobian and divergence, known D465/D471 companion radial map, independent hostile algebra and symbolic tests."
 weak = "Inference countermodel in the actual reduced field representation, not the calculated quantum string coordinate, extra physical mass or nonzero half-order. A physical invariant observable must carry all source/density partners. Standard BV and field-redefinition machinery credited; no priority or specialist claim."
+
+[[result]]
+id = "R1380"
+exploration = "explorations/five-track-audit/g49-subleading/d475/README.md"
+status = "proved"
+checked = "again"
+claim = "In the specified rank-one SWY source-free homogeneous weight-six scalar polynomial disk class after normalized auxiliary completion, Spin(6)×dotted SU(2)×CP symmetry excludes λ²χ³ and λ⁴; hence the candidate h²/u and h/u² powers that would logarithmically diverge at m=0 are absent. Pure mixed fermion insertions saturate to zero. The unique CP-neutral dotted-singlet λ²μbarμ contraction (with explicit epsilon convention) has normalized leading odd expectation −20/u; the unique λ²χWbarW contraction as normalized has −16ih, and the two leading λμ contractions each 4i before h/u marks. The only added inverse scalar power in this finite class is 1/u."
+why = "Exact SWY (2.26), Table 1 and A.6–9 representations and Clifford/Fierz matrices, skew Cauchy λ exterior decompositions, CP charge and bosonic symmetry selection, independent exact Grassmann polynomial top coefficients and skew covariance. Three frames, including general complex w and all-six-direction chi, 5,820 exact pair/four-coefficient comparisons and explicit invariant fixtures; hostile review."
+weak = "Pure normal-source-free, flat W=0 disk line, finite homogeneous polynomial class with chiral theta extracted and normalized auxiliary. Does not establish actual string vertex coefficients, additional SUSY exclusions, arbitrary marked external tensor/odd/angular class or global source/measure. Standard representation/Grassmann ingredients; no priority or specialist claim."
+
+[[result]]
+id = "R1381"
+exploration = "explorations/five-track-audit/g49-subleading/d475/README.md"
+status = "proved"
+checked = "again"
+claim = "For rho_m=u^(4+m)exp(−hu−cu²), the regular weighted polynomial nilpotent shift δw=i epsilon λμ and δbarw=−i epsilon λbarμ induces saturated mean 4w/u,4barw/u in the stated conventions. Its normalized reduced divergence is (10+2m)/u−2h−4cu, with vanishing small-u and large-u boundaries for m>=0. Together with D471's four cubic radial divergences this spans the rank-five kernel in six rows (h,u,h²u,hu²,u³,1/u). The one-dimensional integrated invariant is D471 I_m plus 2c t/(m+2) for the inverse-u coefficient t; three-parameter common mark-independent pattern survives, and a shared normalized nilpotent map E imposes t(m)−t(0)=2mE."
+why = "Exact polynomial Yukawa variation −2V4, explicit general pair covariance and normalized δu=8, original finite complexified nilpotent derivative identity, absolute radial boundary and Gamma moment ratio, rank-five minor 192c(m+2)(m+5). Executable exact exterior and covariance fixtures; independent hostile review."
+weak = "Formal finite complexified polynomial field divergence on the unchanged real body, not the actual physical reality-preserving quantum BV map. Restricted saturated source-free scalar rows only; no coefficient of actual SFT λ²μbarμ, gauge/measure or source proof. Mark-dependent fermion/angle/θ and additional string corrections not classified; no half-order, priority or specialist claim."

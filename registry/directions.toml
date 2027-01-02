@@ -6694,3 +6694,19 @@ searched = "2 January 2027: primary common ADHM supersymmetry, mixed chiral hype
 notes = "explorations/five-track-audit/g49-subleading/d472/README.md"
 outcome = "R1378: actual common eight-charge homogeneous stationary local action/on-shell Ward excludes an independent coincident scalar W mass; asymmetric mixed R picture and genuine double-R annulus corner expose the missing PCO/retained/source boundary. R1379: proper equivariant finite position-coordinate/density transform generates arbitrary masslike W² at target order while pushed Q and quantum density remain invariant; no physical hard P1 or half-order conclusion."
 verdict = "partial"
+
+[[direction]]
+id = "D475"
+title = "Which source-free odd scalar half-order terms survive rank-one representation selection and Berezin saturation?"
+status = "done"
+question = "Can the possible inverse radial scalar terms from homogeneous weight-six λ/μ vertices be classified and the D471 saturated scalar coordinate quotient extended without admitting a false logarithmic tail?"
+why = "D471 proved a pure even codimension-one quotient but power counting alone allowed more singular odd-induced inverse radial rows. Actual Spin(6)/dotted SU(2)/phase symmetry and the exact rank-one SWY odd kernel test whether they occur and which integrated scalar obstruction remains."
+first = "Use SWY Table 1 and A.6–9 spin conventions to classify the pure source-free scalar weight-six monomials by CP charge and representation. Compute allowed odd saturation independently by full exact Grassmann polynomial and inverted skew covariance; test a regular odd-polynomial field change and its radial boundary."
+kill = "An allowed λ²χ³ or λ⁴ scalar invariant, a missed CP-neutral contraction, failed exact Berezin coefficient or surviving reduced boundary would invalidate the proposed extended scalar quotient."
+from = ["R1374", "R1375", "R1372", "R1373"]
+spark = "Andrew requested successive independent native Dot attacks on the actual physical source and broader exact mathematical checks before claiming a protection result."
+closest = "SWY 2602.21281v1 (2.21–26), Table 1 (A.4–9); D447, D456, D465, D470, D471; standard skew Cauchy and rank-one Gaussian moment identities."
+searched = "2 January 2027: actual SWY representations and Clifford matrices, earlier charged cutoff and scalar-quotient notes; standard representation/Gaussian/coordinate ingredients credited, no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d475/README.md"
+outcome = "R1380: exact pure source-free homogeneous weight-six scalar odd classification excludes λ²χ³ and λ⁴ and their potentially logarithmic m=0 powers. The unique CP-neutral λ²μbarμ contraction has nonzero normalized saturation −20/u; other surviving two-fermion rows reduce to h or u. R1381: one regular raw nilpotent odd-mixed coordinate change generates the 1/u reduced scalar direction; extended six-row quotient still codim1 with a single exact moment invariant and common radial mark constraints. Actual SFT coefficients, full physical source marks/odd/angular terms, quantum measure and Ward remain open."
+verdict = "partial"

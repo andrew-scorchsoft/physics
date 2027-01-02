@@ -400,6 +400,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D470 · Calibrate the separated mixed quartic curvature and the coincident position contact](#d470) | Done | Can the actual rank-one mixed W4 disk at finite normal displacement be differentiated and matched to the coincident two-normal-scalar contact, distinguishing the geometric boundary-current coordinate from the canonical quantum position/source map? |
 | Not yet | [D471 · Can a regular collective-position equivalence bypass explicit calculation of its unknown coordinate coefficient?](#d471) | Done | Does a true projected massive gap near coincident Dinst/D3 establish the marked finite-chi background equivalence, and which exact scalar jet combination survives cubic coordinate/density transport? |
 | Not yet | [D472 · Does the common eight-charge Ward exclude the coincident annulus W-pair mass?](#d472) | Done | Can the actual D(-1)/D3 common Q and mixed representations exclude a target-order source-free quadratic W-pair contribution, distinguishing a homogeneous physical action/on-shell Ward from quantum density and hard subtraction? |
+| Not yet | [D475 · Which source-free odd scalar half-order terms survive rank-one representation selection and Berezin saturation?](#d475) | Done | Can the possible inverse radial scalar terms from homogeneous weight-six λ/μ vertices be classified and the D471 saturated scalar coordinate quotient extended without admitting a false logarithmic tail? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
 | Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
 | Not yet | [D52 · Where is the centre of the mean-square transition?](#d52) | Done | With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it? |
@@ -6225,6 +6226,22 @@ Can the actual D(-1)/D3 common Q and mixed representations exclude a target-orde
 - **What we saw:** Direct microscopic source-matching research: distinguish the actual common supersymmetry constraint from a bare masslike quantum density.
 - **Closest published work:** Green–Gutperle hep-th/0002011v2 (3.13–16),(3.20); Billo et al hep-th/0211250v1 (2.28–38) and footnote to (2.32); Hollowood–Khoze hep-th/9908035v2 §3.2; SWY 2602.21281v1 (2.14–26), A.28,A.44,(4.11); D465/D467/D468/D470/D471. Searched: 2 January 2027: primary common ADHM supersymmetry, mixed chiral hypermultiplet, D0/D4 and D5/D9 reduction, canonical zero-momentum RNS vertex and quantum BV source. Established facts credited, no priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d472/README.md](explorations/five-track-audit/g49-subleading/d472/README.md)
+
+<a id="d475"></a>
+### D475 · Which source-free odd scalar half-order terms survive rank-one representation selection and Berezin saturation?
+
+**Not scored yet · Done**
+
+Can the possible inverse radial scalar terms from homogeneous weight-six λ/μ vertices be classified and the D471 saturated scalar coordinate quotient extended without admitting a false logarithmic tail?
+
+- **Why it matters:** D471 proved a pure even codimension-one quotient but power counting alone allowed more singular odd-induced inverse radial rows. Actual Spin(6)/dotted SU(2)/phase symmetry and the exact rank-one SWY odd kernel test whether they occur and which integrated scalar obstruction remains.
+- **First step:** Use SWY Table 1 and A.6–9 spin conventions to classify the pure source-free scalar weight-six monomials by CP charge and representation. Compute allowed odd saturation independently by full exact Grassmann polynomial and inverted skew covariance; test a regular odd-polynomial field change and its radial boundary.
+- **What would kill it:** An allowed λ²χ³ or λ⁴ scalar invariant, a missed CP-neutral contraction, failed exact Berezin coefficient or surviving reduced boundary would invalidate the proposed extended scalar quotient.
+- **How it ended:** R1380: exact pure source-free homogeneous weight-six scalar odd classification excludes λ²χ³ and λ⁴ and their potentially logarithmic m=0 powers. The unique CP-neutral λ²μbarμ contraction has nonzero normalized saturation −20/u; other surviving two-fermion rows reduce to h or u. R1381: one regular raw nilpotent odd-mixed coordinate change generates the 1/u reduced scalar direction; extended six-row quotient still codim1 with a single exact moment invariant and common radial mark constraints. Actual SFT coefficients, full physical source marks/odd/angular terms, quantum measure and Ward remain open.
+- **Grows from:** [R1374](RESULTS.md#r1374), [R1375](RESULTS.md#r1375), [R1372](RESULTS.md#r1372), [R1373](RESULTS.md#r1373)
+- **What we saw:** Andrew requested successive independent native Dot attacks on the actual physical source and broader exact mathematical checks before claiming a protection result.
+- **Closest published work:** SWY 2602.21281v1 (2.21–26), Table 1 (A.4–9); D447, D456, D465, D470, D471; standard skew Cauchy and rank-one Gaussian moment identities. Searched: 2 January 2027: actual SWY representations and Clifford matrices, earlier charged cutoff and scalar-quotient notes; standard representation/Gaussian/coordinate ingredients credited, no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d475/README.md](explorations/five-track-audit/g49-subleading/d475/README.md)
 
 <a id="d48"></a>
 ### D48 · Can we bound the signed point growth rate tightly at fixed smearing?

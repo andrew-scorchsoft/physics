@@ -7336,3 +7336,11 @@ why = "Specific common-Q quantum density equivalence using established BV cotang
 [[skip]]
 result = "R1378"
 why = "Scoped application of established common ADHM supersymmetry and canonical picture sewing to the specific W-pair mass. The quantum hard annulus and boundary remain open; no standalone priority or physical amplitude claim."
+
+[[skip]]
+result = "R1380"
+why = "Exact finite use of known representation decompositions and the rank-one SWY Grassmann kernel; physical string coefficient and full marked class not calculated. No standalone priority or physical amplitude claim."
+
+[[skip]]
+result = "R1381"
+why = "Explicit finite nilpotent coordinate and saturated divergence quotient using standard Berezin/Gamma moment ingredients. Actual physical quantum matching and full marked sectors remain open; no priority claim."
