@@ -2,7 +2,7 @@
 
 1–2 January 2027. Andrew Ward asked for an independent attempt to falsify the two physical transfers and to make the charge-two discrepancy measurable. OpenAI calculations and adversarial checks. No specialist review. [Sources, prior work and scope](PRIOR.md).
 
-**Decision.** The transfer survives in the usual local scattering theory. With the established protected two-graviton coefficient it answers the physical single-instanton question in [SWY v1](https://arxiv.org/pdf/2602.21281v1) §5. The relative $\sqrt{g_B}$ coefficient of $D^4F^4$ vanishes. This statement concerns the matched on-shell amplitude. The microscopic cancellation in a particular string-field-theory prescription is still open.
+**Decision.** The transfer survives in the usual local scattering theory. Given the protected two-graviton coefficient, and if the local-matching hypotheses of the transfer hold (see R1289 to R1295, all marked conditional), it answers the single-instanton question in [SWY v1](https://arxiv.org/pdf/2602.21281v1) §5: the relative $\sqrt{g_B}$ coefficient of $D^4F^4$ would vanish. (Wording corrected in the [precursor review](../precursor-review-20270102/REPORT.md): an earlier version stated this without the conditions.) This statement concerns the matched on-shell amplitude. The microscopic cancellation in a particular string-field-theory prescription is still open.
 
 For $y=1/g_B$, $Q_k=e^{2\pi i k\tau}$ and each fixed $k>0$, the result in the [disk conventions](REFERENCE.md) is
 $$

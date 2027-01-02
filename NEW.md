@@ -4737,7 +4737,7 @@ The strongest case comes first. None of these is ready yet.
 - **Closest earlier work:** Brown, Galvagno and Wen 2403.17263v2 §6, Brown, Dorigoni and Wen 2603.20083v2 (25–28), (33–34) and conclusion, Chester et al. 1912.13365 §3.3 and Appendix B, Fucito, Morales and Poghossian 1507.05426 (2.30–31).
 - **What we add:** The divisor coefficients were predicted. We found no earlier example of this direct derivation using the polynomially inserted rectangle sum, rank difference and Hermite projection, including the traceless determinant at every fixed positive charge.
 - **What we searched:** 1–2 January 2027. INSPIRE citing sets, arXiv papers and references, repository and indexed GitHub and Zenodo searches. D425 PRIOR lists the scope and the Zenodo API limitation.
-- **Weak point:** Depends on the composite sphere insertion and its subtraction. No uniform-in-charge or finite-rank modular theorem. A proposed polynomial contour shift was invalid and replaced.
+- **Weak point:** For composite k the blind derivation checked the rectangle weights by computer only, up to k = 14. Above charge one the source weight is an input from the instanton-counting literature. Depends on the composite sphere insertion and its subtraction. No uniform-in-charge or finite-rank modular theorem. A proposed polynomial contour shift was invalid and replaced.
 - **Paper:** Check the composite derivative prescription and the traceless projection independently before relying on this as a stand-alone proof. It covers only the leading charged large-rank term.
 - **Who might want to know:** Relevant to the all-instanton question of Brown, Dorigoni and Wen. Watching only. No specialist review or outreach in this work.
 - **The full record:** [R1292](RESULTS.md#r1292)

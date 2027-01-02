@@ -121,7 +121,7 @@ The open loop gives a log in each channel, and bulk exchange between two disks g
 1. The power k^(−7/2) in (4.14) should be k^(−5/2), by clustering of their own measure (4.4).
 2. The residues give 3/2 + x/2, where x depends on how the regulators go to zero. Their order gives x = 1. The extra half is a pair of distant instantons whose relative zero modes the regulator has lifted. [D435](../d435/README.md) and [D440](../d440/README.md) show that SWY's original regulator gives 3/2 on an assumed real contour, for the corrected action. The change enters when it is replaced by a Gaussian.
 
-The bulk value 3/2 and the boundary ½ are DHK's, not ours. This trace is not proof that the string picks that contour. A third calculation, OpenAI's large-N giant-graviton count in [D425](../d425/HOLOGRAPHY.md), also gives 3/2 under its own assumptions.
+The bulk value 3/2 and the boundary ½ are DHK's, not ours. This trace is not proof that the string picks that contour. OpenAI's giant-graviton count ([D425](../d425/GIANT.md)) also has σ₋₁(k), but for a correlator on a sphere. A [separate review](../precursor-review-20270102/REPORT.md) warns that it can't be read as a flat-brane coefficient without a probe limit nobody has controlled, so we don't count it as evidence here.
 
 **All fixed k.** σ₋₁(k), exactly in y. Nothing is claimed if k grows with N or with y.
 
