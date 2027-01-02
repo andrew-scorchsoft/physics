@@ -12,8 +12,6 @@
 4. **The master equation asks for exactly that size.** The algebra says the row must be −g1, and D534 measures g1 = −8P. **This is weaker than it sounds.** Both rows reduce to the same lower integral, so P drops out of the comparison. What is tested is that no other face, pole or massive remainder spoils the row.
 5. **c_half is still unproved.** Nothing here bears on the gauge period (H2), the sources, or the size of the half-order term. No bar has been met.
 
-<!--SIGN-->**In progress:** the relative sign of the two rows is being checked.
-
 ## 1. Signs of the upper source
 
 Full derivation: [collar](collar/REPORT.md). With K and K_v as in [CONVENTIONS](CONVENTIONS.md),
@@ -76,7 +74,14 @@ The reference configuration has Ω = 0 exactly, by φ charge. The face list chan
 
 ## 5. The two gaps the referee found
 
-<!--GAPS-->**In progress:** the relative sign, and the {W,μ | Λ,D,Y} face with the conjugate row.
+**The relative sign. Settled** ([sign](sign/REPORT.md)). An agent that had not been told what to expect worked from literal operator strings and MSV's conventions.
+
+- Write r_X = (row w\*cww w̄)/(w\*cw) and r_A = (row γ c c\* μ̄w)/(w̄\*γμ̄). Then r_A/r_X = −1, from the worldsheet and from the antibracket. (NUMERICAL, at one chain point for each word)
+- Its factorisation rule was first tried on 13 unrelated channels, and on leading-order relations whose answer is known.
+- With D534's calibration, r_X = −8P u/C_D once its own log term is removed, so r_A has the opposite sign, as required.
+- **This is bookkeeping, not a test of the physics.** Given factorisation, both rows are faces of one chain, so the ratio is forced by ∂² = 0.
+
+<!--FACE-->**In progress:** the {W,μ | Λ,D,Y} face and the conjugate row.
 
 ## 6. What is tested and what is not
 
