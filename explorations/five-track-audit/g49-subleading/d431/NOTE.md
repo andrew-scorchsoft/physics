@@ -85,7 +85,9 @@ This resolves an obstruction we hit earlier ([D399](../d399/MACRO-SCOUT.md)). Th
 
 ### 3.2 A size bound at charge one
 
-@@SIZE@@
+If c_half were not zero, the amplitude for τ with four photons of the helicity that soaks up fermion modes would be of order y^{-3/2}e^{2πiτ}. Take two of the photons soft, as a constant null flux. Supersymmetry then moves the eight fermion modes onto the other legs. In SWY's scaling every surviving arrangement is of order y^{-2} or smaller, **except one**. There both hard photons become scalars and the bulk leg takes four modes. Its coefficient is the α′k₁·k₂ term of one disc, with two scalars and a w, w̄ pair. That disc is exactly −½ times V₁·V₂ for all momenta, so the term vanishes and c_half = 0.
+
+Status: CONDITIONAL on finite string vertices and no supersymmetry boundary term. It does not use (T), S-duality or the transfer. Our first proof missed the exceptional arrangement and was FALSE as written; a hostile referee found it and the disc ([REFEREE-MICRO](REFEREE-MICRO.md)). The bound does not work for R². For R² a separate argument from the dissolved instanton also gives zero, with an analyticity assumption ([MICRO-CURVATURE](MICRO-CURVATURE.md)).
 
 ### 3.3 Neutral logarithms
 
