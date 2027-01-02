@@ -293,3 +293,83 @@ Verify the unrestricted and allowed closed classes using all source multiplet in
 - **What we saw:** D519 found the true disk topology predicate scope; Claude finite source code uses random compression.
 - **Closest published work:** D502 check_flux_multiplet.py and cohomology.py at bad55bf1; elementary exact sparse linear algebra. Searched: 2 January 2027: exact code, existing D502 source complex and D519 audit; no priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d520/README.md](explorations/five-track-audit/g49-subleading/d520/README.md)
+
+<a id="d521"></a>
+### D521 · Finite-null flux compensator and its actual longitudinal source contact
+
+**Not scored yet · Done**
+
+Can the constant-F rank-one compensator reproduce the actual finite-null open gaugino projection, and what closed BRST descendant must be transported?
+
+- **Why it matters:** D513 showed the free finite-k parameter is not Killing; the linear source should be checked against the actual N1M1 and fully sewn N1M2 canonical states, including cancelled massless inverse contacts.
+- **First step:** Derive finite-null chiral BRST, actual spinor and disk ghost/picture projections, common contour and raw phase normalization; test the off-null b0 G/h descendant limit.
+- **What would kill it:** A missing PCO endpoint, wrong current/BPZ sign, additional retained R ghost branch or nonuniform physical source subtraction invalidates the proposed scope.
+- **How it ended:** R1472 finite-null linear source projection and full tree compensator matches constant-F spin relation, but closed longitudinal Q variation nonzero; R1473 exact gaugino ground cancelled inverse and short/long contact. Full nonlinear hard source/physical H7 unresolved.
+- **Grows from:** [R1460](RESULTS.md#r1460), [R1461](RESULTS.md#r1461), [R1462](RESULTS.md#r1462), [R1463](RESULTS.md#r1463)
+- **What we saw:** Actual linear finite-null open source compensation and exact descendant contact, targeted H7.
+- **Closest published work:** D459 canonical broken disk, D474/D497 actual absolute/relative R, D496/D510 upper sources, D511 current, D513 finite-k source; SWY 2602.21281v1 (2.11),A.44; MSV 1907.10632v2 (1.5),(1.14–17), Billò hep-th/0211250 (2.20–23). Searched: 2 January 2027: actual primary current supersymmetry/gluing, finite-null ghost/picture state census, contour endpoints and common raw normalization, exact off-null contact. Standard supersymmetry credited.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d521/README.md](explorations/five-track-audit/g49-subleading/d521/README.md)
+
+<a id="d522"></a>
+### D522 · Pure D3 quadratic photon source and complete Ramond ground projection
+
+**Not scored yet · Done**
+
+Does the actual finite-momentum two-photon pure D3 gaugino source require a quadratic flux compensator or leave an additional ground contact?
+
+- **Why it matters:** D521 fixed the linear compensator and a nonzero cancelled inverse; the first nonlinear photon order needs the full paired tree and bare ground census.
+- **First step:** Audit the D3 discrete charge action and Spin6 irreps, canonical and bare tilde Ramond ground at finite tangential momentum, and common reflected MSV sewing/vertical contacts.
+- **What would kill it:** A wrong CP/ghost eigenphase, an allowed opposite-chirality ground, non-equivariant source chart, or unmatched propagator contact invalidates the claimed scope.
+- **How it ended:** R1474: exact complete bare and canonical quadratic pure D3 Ramond ground zero, with all even photon orders excluded for the common dotted ghost; R1475: actual paired disk boundary incidence and cancellation extends to matched inverse-propagator and vertical contacts. Odd nonlinear orders and full source/H7 open.
+- **Grows from:** [R1472](RESULTS.md#r1472), [R1473](RESULTS.md#r1473)
+- **What we saw:** Extend D521 actual pure D3 H7 source to two photon marks without assuming the constant flux result.
+- **Closest published work:** D370 discrete T, D465 common relative geometry, D474/D497 R zero modes, D510 and D521; Klebanov-Witten hep-th/9807080v3 (22-23); SWY 2602.21281v1 (2.21); MSV 1907.10632v2 secs 2,6. Searched: 2 January 2027: primary discrete D3 charge conjugation, finite tangent spin and superghost/BPZ census, related D370/D465/D521, actual disk moduli and paired cuts. Established charge conjugation credited.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d522/README.md](explorations/five-track-audit/g49-subleading/d522/README.md)
+
+<a id="d523"></a>
+### D523 · Pure-D3 zero-momentum affine source packet and polynomial tilde repair
+
+**Not scored yet · Done**
+
+Can the actual target P0 exceptional affine delta packet be treated by finite ghost projection and polynomial BRST repair rather than continuum inversion?
+
+- **Why it matters:** D517 closes an ordinary W² neutral delta packet, but an affine source can have a relative Ramond delta derivative.
+- **First step:** Audit pure boundary topology and ghost grades, literal free zero-mode X0, and the first-jet affine tilde source.
+- **What would kill it:** An allowed unsolved exceptional ground component or failure of the stated BRST/PCO/representation projection defeats the scoped repair.
+- **How it ended:** R1476: D521 exact single-wave coefficient transfers to the regular linear affine first jet by actual isotropic spin projection; entire bare pure33 tilde affine ghost1 packet after canonical compensation has explicit polynomial Q primitive with identically zero X0. R1477: target P0 pure33 separating leaf census including mixed-loop core, unfluxed upper bare zero and equivariant neutral g_B gamma shift; single ordinary closed tangent-jet IR multiplier. Full physical source and H4 remain conditional.
+- **Grows from:** [R1454](RESULTS.md#r1454), [R1455](RESULTS.md#r1455), [R1464](RESULTS.md#r1464), [R1465](RESULTS.md#r1465)
+- **What we saw:** D502 H4 and D517 selected separating packet leave the pure affine source condition.
+- **Closest published work:** MSV 1907.10632; SWY 2602.21281; D370 T selection; D496,D497,D510,D515,D517. Searched: 2 January 2027; primary BRST, picture and zero-mode sources, existing affine, relative tower, pure33 topology and T selection; no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d523/README.md](explorations/five-track-audit/g49-subleading/d523/README.md)
+
+<a id="d524"></a>
+### D524 · Can the actual separated P0 massless annulus pole spoil the marked exterior H8 remainder?
+
+**Not scored yet · Done**
+
+Determine the actual large-normal-separation massless closed exchange of a D-instanton and flat D3 with constant active ASD flux, with all retained dotted Goldstino marks, and test its coefficient in the D514 exterior shell.
+
+- **Why it matters:** H8 needs a physical exterior bound beyond finite-weight cohomology. The pure connected P0 cylinder is a specific source sector, independently of global raw-W saddle questions.
+- **First step:** Use the exact bosonic constant-flux disk source and linear massless Dinst supersymmetry ladder; derive the six-normal Green derivative, finite heat split, and leading mixed-Gaussian shell powers.
+- **What would kill it:** A source with inverse soft momenta or unmatched analytic/contact and source frame cannot be identified with the physical massless pole; do not infer the entire annulus or exact exterior measure.
+- **How it ended:** R1478: exact normalized D3 constant ASD massless currents at most quadratic, direct third/fourth source derivative of separated P0 physical massless residue zero. R1479: actual Dinst massless even broken-spin derivative degree l/2, finite heat-split bound, exterior leading SWY weighting r^(l−11) ≤ r^-3 and selected four-source ε22 shell with r^-7 worst power.
+- **Grows from:** [R1458](RESULTS.md#r1458), [R1459](RESULTS.md#r1459)
+- **What we saw:** D514 H8 exterior envelope and D519 absolute CP disk ideal; actual separated mixed topology with no external BCC.
+- **Closest published work:** Green–Gutperle hep-th/9701093 (30),(35),(48–51), hep-th/9604091 (50),(51), Gutperle hep-th/9712156 (12); SWY 2602.21281v1; D456, D514, D519. Searched: 2 January 2027: Dinst massless disk supermultiplet Goldstino derivative ladder, constant flux boundary state and separated D3 cylinder. Application to fixed H8 shell, no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d524/README.md](explorations/five-track-audit/g49-subleading/d524/README.md)
+
+<a id="d525"></a>
+### D525 · Can a supersymmetric finite-momentum coherent D3 photon background probe the constant-flux response?
+
+**Not scored yet · Done**
+
+Test whether the constant compensated dotted charge can extend along a regular pure-photon coherent family at generic null momenta and nonzero four-field-strength polarization.
+
+- **Why it matters:** The finite formal BV source algebra is established but H7/H3 need physical finite-momentum source equivalence; a BPS background shortcut may erase the very tensor measured.
+- **First step:** Use primary D3 kappa projector, fixed target Killing spinor, complex ASD spinor matrix and explicit momentum-conserving polarization test; check known marginal-wave and open-closed background results.
+- **What would kill it:** A genuine regular photon-only coherent family with common active dotted supercharge and nonzero bottom quartic polarization, or an actual physical open-closed quantum source theorem covering the needed map, defeats the scoped no-go.
+- **How it ended:** R1480: fixed nonzero active dotted charge forces pure varying planar probe flux onto an affine complex null line (linearized exact Fourier condition; full derivative-free DBI Cayley proof). R1481: zero four-wave quartic polarization even around fixed nonnull constant flux, explicit generic nonzero momentum-conserving counterconfiguration. No actual H7/H3 source map from existing κ/SFT results, compensated D521 Ward remains distinct.
+- **Grows from:** [R1456](RESULTS.md#r1456), [R1468](RESULTS.md#r1468), [R1471](RESULTS.md#r1471)
+- **What we saw:** D520 proves finite source algebra; ask whether a physical coherent supersymmetric background can supply H7 instead of a co-varying source Ward.
+- **Closest published work:** D513, D510, D454–455, D519–520; Bergshoeff et al. hep-th/9705040 §§3–4, Gibbons–Papadopoulos hep-th/9803163 §3, Sen1711.08468, Erler1610.03251, MSV1907.10632. Searched: 2 January 2027: primary kappa IIB projector and fixed Killing spinor condition, exact travelling D-brane wave backgrounds and scope of open/closed SFT background equivalence; no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d525/README.md](explorations/five-track-audit/g49-subleading/d525/README.md)
