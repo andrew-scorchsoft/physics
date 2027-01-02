@@ -40,7 +40,7 @@ See the numeric pages for every unabridged record. Existing links to this index 
 - [D0201-0300](DIRECTIONS-0201-0300.md) (100 directions)
 - [D0301-0400](DIRECTIONS-0301-0400.md) (73 directions)
 - [D0401-0500](DIRECTIONS-0401-0500.md) (75 directions)
-- [D0501-0600](DIRECTIONS-0501-0600.md) (29 directions)
+- [D0501-0600](DIRECTIONS-0501-0600.md) (31 directions)
 ## All candidates
 
 | Score | Direction | Status | The question |
@@ -471,6 +471,8 @@ See the numeric pages for every unabridged record. Existing links to this index 
 | Not yet | <a id="d528"></a> [D528 · Spectator ghost-frame covariance and the true compact period](DIRECTIONS-0501-0600.md#d528) | Done | Can an actual equivariant BV transformation change the raw coincident-reference spectator ghost algebra rate without changing the physical compact phase, and what source/measure transport is required? |
 | Not yet | <a id="d529"></a> [D529 · Does the mixed-string c(Fw)w* disk row match the raw separated mass-stub gauge derivative?](DIRECTIONS-0501-0600.md#d529) | Done | Compute the actual on-shell linear active-flux gauge-antifield four-open row and its conjugate on the compatible SWY B.1 tree chain, with whole retained mixed projector removed. Compare independently with the raw separated stretched-state gauge cubic at variable mass. |
 | Not yet | <a id="d53"></a> [D53 · Bound the second derivatives in the charged horizon problem](DIRECTIONS-0001-0100.md#d53) | Done | Under D42 with the Maxwell coefficient bounded above and away from zero, do globally bounded second derivatives of both the potential and Maxwell coefficient force finitely many horizon areas? |
+| Not yet | <a id="d530"></a> [D530 · Microscopic reduced spectator triplet and its Hubbard auxiliary ambiguity](DIRECTIONS-0501-0600.md#d530) | Done | What actual physical worldsheet row corresponds to the D-dependent triplet spectator rate, and does the common gauge-volume chart allow it to be read as a literal D insertion? |
+| Not yet | <a id="d531"></a> [D531 · Full raised mixed K lower NS sewing and inherited ghost/PCO contact](DIRECTIONS-0501-0600.md#d531) | Done | Can the actual missing D503 lower raised mixed Ramond K four-open disk be calculated with its full bilocal source and retained projector? |
 | Not yet | <a id="d54"></a> [D54 · Does the typical detector fail at the mean-square critical constant?](DIRECTIONS-0001-0100.md#d54) | Done | In the D51 experiment take X = a log T for a fixed positive a. Is there any a, or any sequence inside this band, for which the variance diverges while the reading still converges in probability? |
 | Not yet | <a id="d55"></a> [D55 · What is the leading weak-noise point rate with signed count weights?](DIRECTIONS-0001-0100.md#d55) | Done | Do the upper and lower late-time RMS exponents have the same leading coefficient as the true-volume rule in G13 Theorem 4 as ε tends to zero? |
 | Not yet | <a id="d56"></a> [D56 · Does the root mean square have a limiting rate at fixed weak noise?](DIRECTIONS-0001-0100.md#d56) | Idea | For the two lists in G13 Theorem 15, does the liminf equal the limsup for every sufficiently small fixed positive ε? |

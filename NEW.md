@@ -5250,6 +5250,10 @@ Every result that still stands is either above or here.
 | [R1487](RESULTS.md#r1487) | Exact companion determinant and spectator normal trace distinction, not a physical source/measure identification. |
 | [R1488](RESULTS.md#r1488) | Scoped actual mixed open source row using standard PCO, Schiffer and SWY B.1 tree geometry; no priority claim, physical gauge period or half-order. |
 | [R1489](RESULTS.md#r1489) | Specific raw local-coordinate mass derivative and independent physical photon cubic match; not a new general source or BV-period theorem. |
+| [R1490](RESULTS.md#r1490) | Exact actual raw chart triplet/EOM source calculation, not a physical higher-order period or generic new principle. |
+| [R1491](RESULTS.md#r1491) | Known auxiliary/BV covariance applied explicitly to SWY moment matrix and probe source; no physical full H2 conclusion. |
+| [R1492](RESULTS.md#r1492) | Actual chosen lower tree for a particular attached source primitive, not a complete physical SFT Ward or new generic theorem. |
+| [R1493](RESULTS.md#r1493) | Explicit local collar and required relative-projector ghost boundary with uncomputed paired normalization and remaining source cells. |
 | [R157](RESULTS.md#r157) | A simulation that checks how far R155 and R156 reach. It backs up the paper, but nobody would look for it on its own. |
 | [R175](RESULTS.md#r175) | Useful application of known horizon and spherical potential results. Existing weighted design inequalities already imply the isotropic cases. |
 | [R200](RESULTS.md#r200) | The phase distinction follows from a standard oscillator kick. The mass substitution is specific to R197. Useful illustration, insufficient reason for a separate find. |

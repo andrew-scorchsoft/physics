@@ -467,3 +467,35 @@ Compute the actual on-shell linear active-flux gauge-antifield four-open row and
 - **What we saw:** Claude D502 section 10 and period referee report; D506 marked quotient and D508 actual momentum-resolved source.
 - **Closest published work:** SWY 2602.21281v1 (2.14–16),(3.7), A.28–40, B.1; D461 SIGN-AUDIT/maps, D463, D469, D489, D506, D508, D502 period report. Searched: 2 January 2027: prior repo c F mixed anti, gauge Y cubic, spectator and source maps, actual B.1 sewn chart. Application of standard Schiffer/BRST and open-tree sewing, no priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d529/README.md](explorations/five-track-audit/g49-subleading/d529/README.md)
+
+<a id="d530"></a>
+### D530 · Microscopic reduced spectator triplet and its Hubbard auxiliary ambiguity
+
+**Not scored yet · Done**
+
+What actual physical worldsheet row corresponds to the D-dependent triplet spectator rate, and does the common gauge-volume chart allow it to be read as a literal D insertion?
+
+- **Why it matters:** D502's period referee suggests a c D z z* disk, but SWY D is an auxiliary Gaussian. D480 computed same-polarization spectator only; the actual antisymmetric tangent triplet five-open row can be compared to D529 mass-stub transport.
+- **First step:** Derive the triplet spin factor and reference Fierz, calculate both D480 physical spectator words with common sewn cutoff, match signed leading SWY quartic Hessian and normalized auxiliary completion.
+- **What would kill it:** A missing antisymmetric matter branch, wrong CP/BPZ/Schiffer orientation, uncancelled corner, or interpreting the Hubbard auxiliary as an independent string ground invalidates the proposed scope.
+- **How it ended:** R1490: actual reduced antisymmetric spectator gauge source first word0, second T/32+logα/16 per common spin tensor, whole normalised retained finite/log coefficient equals −2logα times leading rate and actual SWY triplet Hessian, both CP orientations. R1491: exact auxiliary conditional mean and canonical D-EOM extension shows literal cD coefficient is not uniquely fixed by reduced microscopic triplet; source Wick contact must travel. H2 actual physical quotient unresolved.
+- **Grows from:** [R1486](RESULTS.md#r1486), [R1487](RESULTS.md#r1487), [R1488](RESULTS.md#r1488), [R1489](RESULTS.md#r1489)
+- **What we saw:** Actual microscopic triplet companion requested by D526 period referee, distinct from ghost frame.
+- **Closest published work:** D461,D463,D469,D480,D498 exact oriented spectator trees; D478 auxiliary source identity; D529 actual mixed flux mass-stub derivative; SWY 2602.21281v1 (4.10–13), (2.4),(4.1), A.28,A.36–40. Searched: 2 January 2027: actual bosonization and Fierz triplet, two CP words and common cutoff, published quartic Hessian and pure DD normalization, D502 final period report; prior known auxiliary/BV methods credited.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d530/README.md](explorations/five-track-audit/g49-subleading/d530/README.md)
+
+<a id="d531"></a>
+### D531 · Full raised mixed K lower NS sewing and inherited ghost/PCO contact
+
+**Not scored yet · Done**
+
+Can the actual missing D503 lower raised mixed Ramond K four-open disk be calculated with its full bilocal source and retained projector?
+
+- **Why it matters:** D507 computed a distinct double ordinary ray, not the raised mixed K source and its lower ghost seam.
+- **First step:** Use actual B.1 glued pure NS daughter and mixed R lower bridge, all bilocal K modes and explicit PCO/retained source contacts.
+- **What would kill it:** A missed PCO branch, retained inverse or common phase spoils the specified local finite result.
+- **How it ended:** R1492 complete selected attached-upper K lower four-open tree in explicit common chart, full bilocal and exact retained Y/C projection, moving PCO and finite joins. R1493 actual upper collar ξ primitive and relative b0 correction, explicit b-less retained NS parent kernel and finite raw check; raw full K_vert lower, absolute paired normalization and other master partners remain.
+- **Grows from:** [R1434](RESULTS.md#r1434), [R1435](RESULTS.md#r1435)
+- **What we saw:** D503 specifies a missing integrated four-open lower action row; D500, D504, D507 give exact compatible maps and moving forms.
+- **Closest published work:** SWY B.1 and A.28; MSV geometric BV; D503, D486, D494, D500, D504, D507. Searched: 2 January 2027: current merged D503 and actual B.1/ghost/seam sources, D500/D504/D507 prior lower words; no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d531/README.md](explorations/five-track-audit/g49-subleading/d531/README.md)
