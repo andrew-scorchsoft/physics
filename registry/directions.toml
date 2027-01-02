@@ -7602,3 +7602,14 @@ searched = "2 January 2027: prior repo c F mixed anti, gauge Y cubic, spectator 
 notes = "explorations/five-track-audit/g49-subleading/d529/README.md"
 outcome = "R1488: actual on-shell linear mixed c(FW)W* disk and conjugate in the common chart, whole mixed h0 projection removed, finite coefficient −2logα relative to leading raw gauge law times actual Euclidean photon mass insertion. R1489: independent separated stretched-state cubic rate r(h)=r0 α^(−2h), exactly matching mass derivative and F-linear row. No physical gauge period or full source map."
 verdict = "partial"
+
+[[direction]]
+id = "D533"
+title = "All five active omega transformations on the leading charge-one phase patches"
+status = "active"
+question = "Does D532 phase-patch covariance cover the entire five-dimensional active gamma-free omega space of D502, including its odd modes?"
+why = "The period referee assumes active omega invariance; D532 treated only the bosonic mass companion. The remaining actual directions have distinct antifield slots that can be tested directly on the gauge-fixing Lagrangian."
+first = "Independent representation census and exact D502 basis check; compute all BV first jets and Δ, restrict to W-only phase gauge fermions, use D532 actual marked boundary estimates for the surviving direction."
+kill = "A missing invariant generator, nonzero restricted odd-sector Hamiltonian vector or source-normalization mismatch invalidates the proposed scope."
+from = ["R1494", "R1495"]
+notes = "explorations/five-track-audit/g49-subleading/d533/README.md"
