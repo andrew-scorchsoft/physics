@@ -5180,7 +5180,48 @@ Every result that still stands is either above or here.
 | [R1417](RESULTS.md#r1417) | Exact conditional auxiliary canonical/Schwinger-Dyson companion of the chart variation; full quantum density unestablished. |
 | [R1418](RESULTS.md#r1418) | Exact fixed horizontal reference-domain Cauchy integral using standard distribution machinery; no physical glued-source claim. |
 | [R1419](RESULTS.md#r1419) | Explicit geometric puncture contact and scale comparison clarifying cutoff dependence, not an integrated physical amplitude. |
+| [R1420](RESULTS.md#r1420) | Explicit finite-momentum refinement and normalized continuum check of the actual local two-BCC map, established free-field machinery and earlier ground factor; no physical priority claim. |
+| [R1421](RESULTS.md#r1421) | Selected canonical momentum-lift magnitude and trace diagnostic with unresolved full phases/quantum partners, not a complete physical amplitude. |
+| [R1422](RESULTS.md#r1422) | Exact explicit transport of one mixed source reference using standard BRST vertical/Stokes geometry; no independent novelty or physical complete Ward claim. |
+| [R1423](RESULTS.md#r1423) | Exact B.1 geometric collar and local picture-assignment component; remaining canonical projected state family and physical source not determined. |
+| [R1424](RESULTS.md#r1424) | Specific pure-spin sign calibration using standard local supercurrent/BV picture algebra, tied to the earlier finite-q magnitude; no full quantum or priority claim. |
+| [R1426](RESULTS.md#r1426) | Specific actual pure upper free source and positive-level BRST homotopy using established CFT/BRST principles, not a physical amplitude or priority claim. |
+| [R1427](RESULTS.md#r1427) | Complete fixed horizontal lower pairing and exact local integral using standard ghost/matter CFT; no fully glued physical source claim. |
+| [R1428](RESULTS.md#r1428) | Exact finite-p extension of the known relative picture-zero pole argument and selected level-ground occupancy, not a new physical amplitude or priority claim. |
+| [R1429](RESULTS.md#r1429) | Specific actual doubled-coordinate local trace completion using known BV algebra and earlier signed map; full quantum/physical density not computed. |
+| [R1430](RESULTS.md#r1430) | Actual opposite ghost probe by exact reflected compatible chain of existing D481 result; specified chart only. |
+| [R1431](RESULTS.md#r1431) | Conditional regular-map consistency of two actual marked ghost/vector probes, not a physical quantum Haar source. |
+| [R1432](RESULTS.md#r1432) | Actual selected neutral D3 row and shared-continuum projection, not a complete physical string coefficient or priority claim. |
+| [R1433](RESULTS.md#r1433) | Scoped reduced EOM invariant, not complete physical Haar or gauge. |
+| [R1434](RESULTS.md#r1434) | Explicit proper local sewn lower component using known B.1/BRST geometry; no priority or complete physical transport claim. |
+| [R1435](RESULTS.md#r1435) | Exact finite selected off-shell lower tree in its stated section; full all-level and physical source remain unresolved. |
+| [R1436](RESULTS.md#r1436) | Exact genuine local contour refinement of known two-BCC theta and Schottky machinery; not a complete physical oscillator amplitude or priority claim. |
+| [R1437](RESULTS.md#r1437) | Relative local generating trace and independent ground check plus numerical diagnostic with unresolved physical quantum/source completion. |
+| [R1438](RESULTS.md#r1438) | Exact full local source projection, ghost and vertical forms on a specified inherited tree via standard CFT/BRST; no completed physical source or novelty claim. |
+| [R1439](RESULTS.md#r1439) | Numerical selected full J tower/lowest A lower chart diagnostic, not a full quantum physical Ward or theorem. |
 | [R144](RESULTS.md#r144) | Short conditional consequence of the point-rate result on a separate branch. Keep with the detector work until that input is reviewed. |
+| [R1440](RESULTS.md#r1440) | Actual compact Schottky collar and inherited contour bounds implementing known gluing machinery, not a new general BV theorem. |
+| [R1441](RESULTS.md#r1441) | Local matched geometric response with numerical CFT diagnostic, no complete physical quantum measure or priority claim. |
+| [R1442](RESULTS.md#r1442) | Elementary determinant lemma and exact coordinate-frame transport applied to the earlier D482 CP parameter-map class; scoped algebra, no priority or physical contour claim. |
+| [R1443](RESULTS.md#r1443) | Conditional combination of independently computed α3 marked tree rows; physical homogeneous D3/source and gauge-period normalization remain unproved. |
+| [R1444](RESULTS.md#r1444) | Exact full ordinary double-source local tree and elementary primitive in one inherited chart, using standard BPZ/BRST/local CFT; no completed physical Ward or priority claim. |
+| [R1445](RESULTS.md#r1445) | Numerical selected two-ray off-shell chart value, not full quantum physical source or a half-order proof. |
+| [R1446](RESULTS.md#r1446) | Established CFT/BV machinery in a specified marked chart; no priority or physical claim. |
+| [R1447](RESULTS.md#r1447) | Conditional matched-source diagnostic, not the physical extended algebra or full density. |
+| [R1448](RESULTS.md#r1448) | Complementary relative Gaussian determinant and selected collision coefficient with known local BPZ normalization; not physical complete annulus result. |
+| [R1449](RESULTS.md#r1449) | Exact selected mixed-end flux and uniform relative image estimate, conditional physical projector/source identification not established. |
+| [R1450](RESULTS.md#r1450) | Known current/BV homotopy machinery applied to this actual open-closed cone source and ghost census; no complete physical Ward or priority claim. |
+| [R1451](RESULTS.md#r1451) | Specific actual rank-one allowed higher-antifield Wick component and source incidence, not a whole physical master coefficient. |
+| [R1452](RESULTS.md#r1452) | Known current and BRST homotopy machinery in actual selected free states; no priority or physical complete Ward claim. |
+| [R1453](RESULTS.md#r1453) | Specific local cone/source diagnostics, not the full quantum extended master or physical amplitude. |
+| [R1454](RESULTS.md#r1454) | Actual ghost/projector IR census of ordinary simple chains, not complete physical source or priority claim. |
+| [R1455](RESULTS.md#r1455) | Scoped target topology and earlier actual finite auxiliary δ-packet caveat, not full pushed-forward master theorem. |
+| [R1456](RESULTS.md#r1456) | Elementary Maxwell boundary identity applied to the actual SWY leading source; scoped regulator condition, not a new physical coefficient or priority claim. |
+| [R1457](RESULTS.md#r1457) | Explicit free canonical BRST/source condition and earlier D367 tensor quotient; does not establish the physical interacting Ward or half-order theorem. |
+| [R1458](RESULTS.md#r1458) | Conditional application of known Gaussian/Taylor/Cauchy domination to the actual rank-one scaling and earlier polynomial bound; physical uniform hard/source estimates and H8 remain unproved. |
+| [R1459](RESULTS.md#r1459) | Explicit mathematical necessity tests for the sufficient criterion, not physical SFT counterterms or a publication priority claim. |
+| [R1460](RESULTS.md#r1460) | Established BZ picture dependence and x0 cohomology, applied to a selected actual RR source with explicit primitive; no priority or full physical reduction claim. |
+| [R1461](RESULTS.md#r1461) | Basic BV restriction identity and scoped finite countermodel; not an actual physical anomaly or half-order result. |
 | [R157](RESULTS.md#r157) | A simulation that checks how far R155 and R156 reach. It backs up the paper, but nobody would look for it on its own. |
 | [R175](RESULTS.md#r175) | Useful application of known horizon and spherical potential results. Existing weighted design inequalities already imply the isotropic cases. |
 | [R200](RESULTS.md#r200) | The phase distinction follows from a standard oscillator kick. The mass substitution is specific to R197. Useful illustration, insufficient reason for a separate find. |
