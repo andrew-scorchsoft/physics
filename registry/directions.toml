@@ -7683,3 +7683,17 @@ notes = "explorations/five-track-audit/g49-subleading/d534/README.md"
 outcome = "R1498: exact missing all-active adjacent-Y marked tree and independent retained action phase; known mass-stub component removed gives active scalar rate equal to pure DD spectator at alpha3. R1499: correct D490/D499 neutral signed conversions by their own retained factorization; old D506 conditional cancellation withdrawn, strict homogeneous map now differs from the direct active row. Raw integrals unchanged; no physical H2/Haar or half-order verdict."
 verdict = "partial"
 
+
+[[direction]]
+id = "D537"
+title = "Does the actual finite-momentum C3 auxiliary tester complete D508's longitudinal gauge source?"
+status = "active"
+question = "Evaluate the actual canonical C3 relative ghost-two tester on the same four-open finite-momentum D508 mixed source, including Y-attached and cyclic PCO sections, and determine its signed relation to the actual pure D3 vector source."
+why = "D536's strict localized map obstruction leaves the exceptional D3 gauge/source partner as a concrete possible missing term. Its canonical state and BRST momentum coefficients are known, but its actual disk source should be measured and co-transported rather than assumed."
+first = "Derive literal C and U* attached Wick phases in the same small-Hilbert convention, exact cyclic transgression using QC and QU*, actual fixed-length mixed boundary census and B cubic orbit, and check BPZ output momentum signs."
+kill = "Mismatched explicit xi reference, nonclosed tester contact omitted, false absence of absolute mixed boundary, or treating a free Q-exact source packet as a full physical gauge quotient."
+from = ["R1446", "R1447", "R1488", "R1498", "R1499"]
+spark = "D508 actual localized top ghost and longitudinal vector source plus D536 strict localized map audit."
+closest = "SWY 2602.21281v1 (A.22–29),(2.14–16),B.1; MSV 1907.10632v2 (1.13–14),§2.6,App A; D452,D463,D489,D508 VECTOR."
+searched = "2 January 2027: actual finite momentum D3 pure NS packet, inherited cyclic four-open geometry and exception cubic, primary SWY and MSV. Standard BRST descent applied to specified source, no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d537/README.md"
