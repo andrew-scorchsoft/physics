@@ -6116,3 +6116,17 @@ spark = "The search for D390 found that this method already gives one deformatio
 closest = "Drummond and Kerstan hep-th/0407145 and hep-th/0412149 §6, which expects the same for branes of low codimension and proposes the curved extension. Drummond, Heslop, Howe and Kerstan hep-th/0305202 for the linear superspace term."
 searched = "2 January 2027: D390 PRIOR-TRANSFER. No D3 or curved-space version found."
 notes = "explorations/five-track-audit/g49-subleading/d390/PRIOR-TRANSFER.md"
+
+[[direction]]
+id = "D435"
+title = "Does the actual pre-localisation regulator cross a charge-two boundary?"
+status = "active"
+question = "Can one identify, without replacing the marked physical scattering contour, the exact real-matrix-to-equivariant boundary term that differs by half at charge two in SWY Appendix C?"
+why = "The authors' charge-two localisation discrepancy may be traced to the gauge-fermion change rather than the formal order of limits. Distinguish a controlled unmarked real cycle from a physical marked amplitude."
+first = "Compare C.15 on a fixed corrected H1 Hermitian cycle against C.16 and the C.24 residues; independently build the generic equivariant Eguchi-Hanson relative representative and check the actual extremal trace completion."
+kill = "A nonintegrable deleted Pfaffian row or omitted transport could defeat the real-contour continuity, and an unmatched marked source can change the full physical conclusion."
+from = ["G49", "R1293", "R1294"]
+spark = "Andrew asked to return independently to the original charge-two boundary question while Claude pursued the larger theorem."
+closest = "SWY 2602.21281v1 Appendix C; Dorey, Hollowood and Khoze hep-th/0105090; Carlsson and Okounkov 0801.2565. D308 and the earlier G49 radial profile isolate the known discrepancy, not this fixed-C comparison."
+searched = "2 January 2027. Native agents opened the actual SWY weights and integrand, DHK quotient calculation, earlier G49/D308/D381 and D425 ledgers. Not a priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d435/README.md"
