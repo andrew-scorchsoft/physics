@@ -6276,3 +6276,17 @@ searched = "2 January 2027: D443 and linked prior work, live branch scan, primar
 notes = "explorations/five-track-audit/g49-subleading/d446/README.md"
 outcome = "R1323 gives cutoff-uniform rank-one marked real continuum control and an independent Hamiltonian local normalization benchmark. R1324 controls a rank-two unbounded tangent sector with all other static coordinates bounded, using matched Gaussian determinants and a skew shear. The full joint rank-two far-center/holonomy continuum and physical string source/phase remain open."
 verdict = "partial"
+
+[[direction]]
+id = "D458"
+title = "Can the one-pair marked annulus have a uniform hard jet in the charged locality test?"
+status = "active"
+question = "Can the actual P=1 W,Wbar plus one ordinary D3 wave annulus and its simultaneous mixed, NN, DD and closed collars have a tame real-displacement hard bound through seven external momentum derivatives?"
+why = "This covers a source-bearing topology outside D456 P0, and tests the physical locality premise in the D425/D431 protection route without presuming zero."
+first = "Enumerate coloured cycle and bridge momentum restrictions; derive the actual projected mixed boundary and bulk Gaussian from free-field local radii and compare with the full real compact Green covariance."
+kill = "A missing independent continuous momentum, unsupported Gaussian/radius factor, surviving retained pole, or large-separation source transport defect defeats the proposed uniform hard envelope."
+from = ["R1325"]
+spark = "Andrew asked for further native Dot work towards the strongest useful physical result; D456's P0 bound left actual source-bearing P≥1 annuli open."
+closest = "D447, D449, D450, D451, D454, D456; SWY 2602.21281v1 (2.14–17), (A.36–40), (B.1); MSV 1907.10632v2 §§2,5; Sen 1609.00459 §4."
+searched = "2 January 2027: related.py under mixed annulus/source locality and D-instanton projected seam momentum, D447–D456 and cited primary BCFT/SFT normalization. No standalone priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d458/README.md"
