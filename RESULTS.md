@@ -31,7 +31,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
 - [R1201-1400](RESULTS-1201-1400.md) (193 records)
-- [R1401-1600](RESULTS-1401-1600.md) (84 records)
+- [R1401-1600](RESULTS-1401-1600.md) (88 records)
 
 ## Index
 
@@ -1453,6 +1453,10 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1483"></a> [R1483](RESULTS-1401-1600.md#r1483) | In the same complex, a weight-six term that obeys the one-boundary rule (at order 1/g_B a D3 source appears only with a D(-1)–D3 string, in absolute… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d502/README.md) |
 | <a id="r1484"></a> [R1484](RESULTS-1401-1600.md#r1484) | For one D(-1) on one D3 at relative order √g_B, the spectator's raw charge rate does not fix the gauge volume: the allowed generator c z*z̄* shifts it… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d502/README.md) |
 | <a id="r1485"></a> [R1485](RESULTS-1401-1600.md#r1485) | The pure mixed-boundary Ramond source for one preserved supersymmetry ghost is ¼[cJ(iκ)−cJ(−iκ)]|0>, with only odd levels, in agreement with D496. For the mixed disk with its picture-changing operator attached to one open string, the source closed by its two Ramond seams equals a charge residue minus Q_B K, with K nonzero and dependent on the filling section. The row it feeds, γ c c*(μ̄w, w̄μ), is moved by exactly two of 92 invariant generators, and both have zero net response. | ✅ Proved | ⚪ No separate check | [notes](explorations/five-track-audit/g49-subleading/d503/README.md) |
+| <a id="r1486"></a> [R1486](RESULTS-1401-1600.md#r1486) | In the actual leading U(2) DD gauge sector, sχ=[c,χ], sc=c² at γ=0. The CP/Spin6-invariant weight-six ghost−1 canonical generator K=ηTr(c* Σ_a adχ_a² c) gives c'=Fχ c, Fχ=exp(ηΣadχ_a²). For diagonal χ0,χs let d²=|χ0−χs|², r=exp(ηd²). The exact offdiagonal ghost structure row is sc'0s=r^-1(c'00−c'ss)c'0s, although the physical CP charge of c' is unchanged by equivariance and diagonal raw parameter labels agree on the slice. The actual physical source representative Fχ A for a fixed generator A=diag(1,0) has derivative −(r−1) Δχ·Z/d² in the 0s direction, yielding +(r−1)ε along the genuine gauge tangent Z=−Δχ ε; this accounts for the field-dependent structure-coefficient frame contact. Thus the leading calibrated physical interval is unchanged by this specific map although the raw ghost-spectator reading would rescale it by r. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d528/README.md) |
+| <a id="r1487"></a> [R1487](RESULTS-1401-1600.md#r1487) | For the actual D528 ghost-coordinate direction c'=Fχ c, det_real F=r² on the U2 diagonal slice, odd field Ber=r^-2, full odd cotangent Ber=r^-4 and old… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d528/README.md) |
+| <a id="r1488"></a> [R1488](RESULTS-1401-1600.md#r1488) | For the specified compatible SWY B.1–D461/D463 ordinary tree at coincidence with one transverse null D3 photon, the mixed absolute dual, raw Dinst… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d529/README.md) |
+| <a id="r1489"></a> [R1489](RESULTS-1401-1600.md#r1489) | In the same B.1 normalized cubic gauge probe with a separated mixed pair of true conformal weight h, the sole PCO is a pure +2 superghost by φ charge.… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d529/README.md) |
 
 ## Details
 

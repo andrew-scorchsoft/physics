@@ -435,3 +435,35 @@ At relative order g_B the finite algebra leaves eight classes, so symmetry does 
 - **What we saw:** The relative half-order classification was repeated two weights higher and did not come out empty.
 - **Closest published work:** D310 and D431 in the repository; Green and Gutperle hep-th/0002011; SWY 2602.21281 §5. Searched: 2 January 2027: PRIOR.md in the D502 folder; no computed relative correction found.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d502/referees/superspace/REPORT.md](explorations/five-track-audit/g49-subleading/d502/referees/superspace/REPORT.md)
+
+<a id="d528"></a>
+### D528 · Spectator ghost-frame covariance and the true compact period
+
+**Not scored yet · Done**
+
+Can an actual equivariant BV transformation change the raw coincident-reference spectator ghost algebra rate without changing the physical compact phase, and what source/measure transport is required?
+
+- **Why it matters:** D502 final flags H2 and its added spectator-trivial-symmetry hypothesis. The Sen/SWY leading comparison must distinguish the true CP action from structure coefficients in a field-dependent ghost frame.
+- **First step:** Read Sen 2012.11624 §6.4 and 2101.08566, SWY 2.9–10; test actual U(2) diagonal and offdiagonal gauge ghost frame with the complete cotangent and quantum density transformation.
+- **What would kill it:** A missing CP or BV parity condition, an actual physical change of diagonal group period, or a proof the raw spectator structure coefficient is invariant invalidates the claimed scope.
+- **How it ended:** R1486 exact actual leading U2 field-dependent ghost frame changes raw ghost-spectator structure coefficient by r^-1 without changing true unit phase; physical parameter extension explicit. R1487 exact odd field/cotangent determinant and enlarged-versus-true U1 normal trace, distinguishing external probe transport from physical loop measure. H2 physical source/period cure unresolved.
+- **Grows from:** [R1460](RESULTS.md#r1460), [R1461](RESULTS.md#r1461), [R1462](RESULTS.md#r1462), [R1463](RESULTS.md#r1463)
+- **What we saw:** D502 final §5/7 D526 open period modulo trivial symmetry, distinct from the c(Fw) row.
+- **Closest published work:** D468, D481, D485, D491, D506, D502 final §5, SWY 2602.21281v1 2.8–10 and (4.9); Sen 2012.11624v2 §6.4, 2101.08566v2 §3, Barman et al. 2606.06596v1 §6.8. Searched: 2 January 2027: primary Sen/SWY and Barman actual spectator calibration, Claude final D502 and subsequent period referee b0d223, full U2 gauge/ghost frame; standard BV geometry credited.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d528/README.md](explorations/five-track-audit/g49-subleading/d528/README.md)
+
+<a id="d529"></a>
+### D529 · Does the mixed-string c(Fw)w* disk row match the raw separated mass-stub gauge derivative?
+
+**Not scored yet · Done**
+
+Compute the actual on-shell linear active-flux gauge-antifield four-open row and its conjugate on the compatible SWY B.1 tree chain, with whole retained mixed projector removed. Compare independently with the raw separated stretched-state gauge cubic at variable mass.
+
+- **Why it matters:** Claude D502's H2 condition requires distinguishing a spectator gauge-period rescaling from trivial mixed EOM triplet transformations. Existing W-squared marked maps at zero F cannot measure this row.
+- **First step:** Use CP order, ghost/picture and BRST closure to evaluate the complete four-point radius one-form, derive exact two sewn radii, calibrate its sign to the retained physical mixed kinetic and photon cubic, and test the separated cubic mass dependence.
+- **What would kill it:** A missing vertical, off-shell or mixed-retained contribution invalidates the finite coefficient; do not infer a physical gauge-volume identity from a raw chart-dependent coefficient.
+- **How it ended:** R1488: actual on-shell linear mixed c(FW)W* disk and conjugate in the common chart, whole mixed h0 projection removed, finite coefficient −2logα relative to leading raw gauge law times actual Euclidean photon mass insertion. R1489: independent separated stretched-state cubic rate r(h)=r0 α^(−2h), exactly matching mass derivative and F-linear row. No physical gauge period or full source map.
+- **Grows from:** [R1442](RESULTS.md#r1442), [R1443](RESULTS.md#r1443), [R1446](RESULTS.md#r1446), [R1447](RESULTS.md#r1447)
+- **What we saw:** Claude D502 section 10 and period referee report; D506 marked quotient and D508 actual momentum-resolved source.
+- **Closest published work:** SWY 2602.21281v1 (2.14–16),(3.7), A.28–40, B.1; D461 SIGN-AUDIT/maps, D463, D469, D489, D506, D508, D502 period report. Searched: 2 January 2027: prior repo c F mixed anti, gauge Y cubic, spectator and source maps, actual B.1 sewn chart. Application of standard Schiffer/BRST and open-tree sewing, no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d529/README.md](explorations/five-track-audit/g49-subleading/d529/README.md)

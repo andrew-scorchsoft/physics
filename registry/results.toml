@@ -6651,3 +6651,39 @@ checked = "author"
 claim = "The pure mixed-boundary Ramond source for one preserved supersymmetry ghost is ¼[cJ(iκ)−cJ(−iκ)]|0>, with only odd levels, in agreement with D496. For the mixed disk with its picture-changing operator attached to one open string, the source closed by its two Ramond seams equals a charge residue minus Q_B K, with K nonzero and dependent on the filling section. The row it feeds, γ c c*(μ̄w, w̄μ), is moved by exactly two of 92 invariant generators, and both have zero net response."
 why = "Derived from SWY and MSV before D496 was opened. Exact checks against every test state of matter level 0 to 6, and exact linear algebra for the row."
 weak = "The integrated four-open lower disk and its vertical seam term are not evaluated. One sub-agent did the mixed-disk part and nobody has refereed it."
+
+[[result]]
+id = "R1486"
+exploration = "explorations/five-track-audit/g49-subleading/d528/README.md"
+status = "proved"
+checked = "again"
+claim = "In the actual leading U(2) DD gauge sector, sχ=[c,χ], sc=c² at γ=0. The CP/Spin6-invariant weight-six ghost−1 canonical generator K=ηTr(c* Σ_a adχ_a² c) gives c'=Fχ c, Fχ=exp(ηΣadχ_a²). For diagonal χ0,χs let d²=|χ0−χs|², r=exp(ηd²). The exact offdiagonal ghost structure row is sc'0s=r^-1(c'00−c'ss)c'0s, although the physical CP charge of c' is unchanged by equivariance and diagonal raw parameter labels agree on the slice. The actual physical source representative Fχ A for a fixed generator A=diag(1,0) has derivative −(r−1) Δχ·Z/d² in the 0s direction, yielding +(r−1)ε along the genuine gauge tangent Z=−Δχ ε; this accounts for the field-dependent structure-coefficient frame contact. Thus the leading calibrated physical interval is unchanged by this specific map although the raw ghost-spectator reading would rescale it by r."
+why = "Actual leading full U2 gauge and CP action, exact covariant frame derivative, regular odd cotangent transformation, primary Sen/SWY ghost and physical spectator comparison; exact exterior-algebra fixture and independent hostile review."
+weak = "This is a possible canonical chart, not a calculated SWY vertex/PCO deformation or general proof of H2. True co-moving normal coincidence gives d²=0; coincident reference BCFT with χ fluctuations is distinct. This is the full ghost/vector frame, not D502's physical hypermultiplet trivial K or c(Fw) row."
+
+[[result]]
+id = "R1487"
+exploration = "explorations/five-track-audit/g49-subleading/d528/README.md"
+status = "proved"
+checked = "again"
+claim = "For the actual D528 ghost-coordinate direction c'=Fχ c, det_real F=r² on the U2 diagonal slice, odd field Ber=r^-2, full odd cotangent Ber=r^-4 and old flat Dc=r² Dc'. In the new-coordinate e^-S/g density the term is −g log det F; ΔK=−2ηd² in the standard field-first odd Laplacian convention. On the genuine U1 theory adχ=0 so K and Δ_U1K vanish identically. Taking the full U2 trace before freezing the spectator would instead retain a field-dependent term −2ηχ² for χ_s=0. An external calibration spectator therefore needs transported ghost-frame/source comparison, not an extra untransported spectator-loop determinant or a raw structure-rate inverse-volume factor."
+why = "Exact determinant of two real root modes, odd ghost/cotangent signs and SU(k) adjoint trace, actual CP generator and external calibration vs integrated trace distinction; independent exact hostile check."
+weak = "No actual quantum spectator elimination or physical gauge-volume proof; this does not solve the period referee's separate omega-type invariance premise or compute a physical half-order correction."
+
+[[result]]
+id = "R1488"
+exploration = "explorations/five-track-audit/g49-subleading/d529/README.md"
+status = "proved"
+checked = "again"
+claim = "For the specified compatible SWY B.1–D461/D463 ordinary tree at coincidence with one transverse null D3 photon, the mixed absolute dual, raw Dinst ghost and mixed ground have no PCO vertical zero-form by φ charge. The actual horizontal mixed-flux gauge row reduces to the leading photon cubic times dlog of the absolute-dual radius. The two sewn endpoint radii give T+2logα+2log(1−e^(−T)/(4α²)); projecting the sole ordinary retained mixed ground leaves δsW=−2logα r0 c M_F W, where r0 is the leading raw gauge rate and S_F=Wbar M_F W the normalized Euclidean photon source. Conjugate charge and fixed-q boundary slopes are determined consistently."
+why = "Explicit external CP/BRST/ghost/PCO census, actual Schiffer sign, exact B.1 Möbius maps matching the compact vertex, Euclidean mixed propagator product sign and independent hostile review."
+weak = "Selected raw compatible tree chart and on-shell linear photon row, not global physical source/LSZ transport, remaining auxiliary/fermion EOM partners, physical period or gauge-divided measure; no H2/H7 or half-order proof."
+
+[[result]]
+id = "R1489"
+exploration = "explorations/five-track-audit/g49-subleading/d529/README.md"
+status = "proved"
+checked = "again"
+claim = "In the same B.1 normalized cubic gauge probe with a separated mixed pair of true conformal weight h, the sole PCO is a pure +2 superghost by φ charge. Its ghost tensor and BPZ-normalized matter pairing are independent of h, and the two primary mixed external weights give r(h)=r0 α^(−2h). Thus its zero-mass derivative is −2logα r0, exactly the independently calculated on-shell photon mass-insertion gauge row of R1488."
+why = "Actual off-shell separated state weights and canonical mixed BPZ normalization (SWY 2.14–16), fixed B.1 local derivatives and picture inventory; no BRST-invariance assumption for h≠0. Independent hostile reviewer checked derivation and exact fixtures."
+weak = "A raw chart mass/source companion identity, not proof that the whole charge-rate difference is a trivial symmetry nor that the physical spectator-normalized divided integral is invariant."
