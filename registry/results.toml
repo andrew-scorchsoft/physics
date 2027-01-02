@@ -6165,3 +6165,57 @@ checked = "again"
 claim = "Both directly calculated oriented marked ghost ratios in the common chart equal −4P u/C_D, with their own leading opposite-charge cubes; their sum equals the D480 vector ratio −8P u/C_D, consistent with D482's conditional regular single-trace a=b map."
 why = "Exact relative graded component/cube extraction and CP orientation, actual D481 and D498 independently reflected probe results, D480 independent parallel vector row, hostile checks on common normalization."
 weak = "Scoped marked-probe consistency, not an identification of the quantum physical gauge map, Haar density, other D3 blocks or half-order."
+
+[[result]]
+id = "R1432"
+exploration = "explorations/five-track-audit/g49-subleading/d499/README.md"
+status = "proved"
+checked = "again"
+claim = "In the specified D3-neutral four-BCC oriented tree at alpha=3 the shared double-NN projected vector block vanishes by the transverse orbital identity, with a p² fallback convergence bound; actual compatible full noncompact projected raw rows are A_al=−P3, A_orth=0, B_al=−log(3)/16 and B_orth=−log(3)/8."
+why = "Ordered CP and spin phase, shared NN momentum Gaussian with actual volume normalization, exact compact/tail orbit and DD potential checks, and independent numerical and algebraic hostile audit."
+weak = "Selected true-projector genus-zero marked row in the stated chart, not a full quantum measure, physical gauge Jacobian or half-order coefficient."
+
+[[result]]
+id = "R1433"
+exploration = "explorations/five-track-audit/g49-subleading/d499/README.md"
+status = "conditional"
+checked = "again"
+claim = "Within the reduced EOM and gauge point-map comparison of the specified marked rows, the remaining neutral D3 invariant is h=8P3=2e."
+why = "Combine the independently derived aligned/orthogonal raw rows with their common normalized leading pure D3 cube and actual EOM ledger."
+weak = "The reduction does not fix physical Haar normalization, arbitrary chart transport or the complete BV source."
+
+[[result]]
+id = "R1434"
+exploration = "explorations/five-track-audit/g49-subleading/d500/README.md"
+status = "proved"
+checked = "again"
+claim = "For the two selected lowest weight-one J,A lower M4 words D,J00,A,μ and D,A,J33,μ, the smooth chart form in (0,t,1,∞) is W[(1/u)dlog a0+d(1/u)] with W=a1 a2/(1−t), up to the common signed component phase. Ordered raw matter signs flip but action extraction flips them back. The actual left R X0 parent contour mean (1+r_s)/2 and NS daughter mean (1+r_s)(1+3r_s)/(8r_s) give identical regular tail 2 dr_s/[α²(1−r_s²)]; true right R contour gives zero. No ordinary retained relative pole for these required gh0/2 or negative-ghost channels."
+why = "Ordered bc/eta-ξ determinant, finite ξ difference and exact PSL covariance, primary B.1 composed local maps, actual Laurent R mode and NS cyclic orbit, relative ghost/CP/BPZ inventory; independent hostile derivations."
+weak = "Selected lowest J and mixed A external source pair and chosen actual ordinary four-open chart. Other all-level primitive components and full source/measure Ward transport not computed; no physical amplitude claim."
+
+[[result]]
+id = "R1435"
+exploration = "explorations/five-track-audit/g49-subleading/d500/README.md"
+status = "proved"
+checked = "again"
+claim = "For α≥3, r0=1/(4α²), t0=4r0/(1+r0)^2, R=(1+r0)/(α(1−r0)), both complete specified-chart lower L1 trees including compact cyclic PCO, smooth fibres and both vertical joins give I_R=(5+2r0−27r0²)/[16α²(1−r0)^2]+α^-2 log[(1+r0)/(1−r0)]−R²/2 log[(1+t0)/(2−t0)] and I_NS=I_R−(1−r0)/[2α²(1+r0)], strictly positive and constructive in the same action-component convention. α3 values .0766352898262496 and .0240827372736971."
+why = "Explicit inherited B.1 local radii and R/NS PCO means, compact rational primitive and finite endpoint ξ transfers. Rigorous positivity of compact/left and both joins. Independent exact rational/log/contour and coefficient-sign review."
+weak = "Complete specified lower L1-L1 ordinary massive tree only, not the full upper J or mixed A tower, physical extended gauge source, quantum BV map or c_half. Common absolute phase not asserted; off-shell section dependence remains."
+
+[[result]]
+id = "R1436"
+exploration = "explorations/five-track-audit/g49-subleading/d501/README.md"
+status = "proved"
+checked = "again"
+claim = "For the symmetric actual D483 pure-slot germs with residual Q≤1/4, Schottky multiplier λ, multiplicative mixed gap η and K=Ω(∞), the genuine local-X0 mean of D473 single Ramond spin factor is Fbar2=r[P1(z)+4πi Σ_{j≥1}(1−η^(-2j))K^(2j)/(1−λ^(2j))], r=θ2(0)/θ2(z). Its first excess over uniform torus mean is 4πi (2√y/(1+y)) (1−y²) A∞² B² Q²+O(Q³), nonzero."
+why = "Exact corrected reciprocal-coordinate Schottky map, fixed-root inversion K K_b=λη, uniform safe actual local contour, theta2 elliptic residues and constant term series. Independent high-precision direct local angular quadratures and asymptotic checks passed."
+weak = "Single-R moving-point factor at safe residual true stubs, not a statement about Q=1 or the complete oscillator coefficient; other scalar/measure/geometry powers can have Q-linear terms."
+
+[[result]]
+id = "R1437"
+exploration = "explorations/five-track-audit/g49-subleading/d501/README.md"
+status = "conditional"
+checked = "again"
+claim = "For the specified ordinary compact precomposition radius self-contraction, the canonical spin trace differs from the exactly zero both-W-raised reference by the actual single-R vertical derivative. Using D373's support-restricted scalar determinant and correct prime/oscillator factors gives relative generating trace ∂σP∂gℓ−∂gP∂σℓ, with P as defined in the note. Its independently normalized level-ground primitive π²[−coth(g/4)/2]/[S−logQ−4log cosh(g/4)]² reproduces D497 exactly. Two-resolution finite-stub evaluations have nonzero higher-level residuals."
+why = "Actual gluing-local PCO move only in ν2, genuine Schottky mean, exact known relative scalar Fredholm product and fused ghost spin powers; independent canonical D3 ground overlap, B0 and paired half normalization, exact derivative check and converged numerical determinant derivative samples."
+weak = "Selected ordinary relative generating form in the specified compact geometric family, not an independently completed absolute full quantum SFT source or all collar sum. Numerical higher-level residuals are not certified analytic first massive coefficients or physical mass. Other boundary words and arbitrary gauge/source pullbacks remain."
