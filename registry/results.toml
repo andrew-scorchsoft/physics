@@ -11231,6 +11231,33 @@ why = "Exact tangent SVD orbit factor, covariant conditional Gaussian and fully 
 weak = "Constants depend on the bounds on all other static coordinates including the entire holonomy logarithm. No joint far-transverse or unbounded holonomy theorem. Standard oscillator and determinant ingredients; no physical string claim."
 
 [[result]]
+id = "R1325"
+exploration = "explorations/five-track-audit/g49-subleading/d447/README.md"
+status = "conditional"
+checked = "read"
+claim = "In the charge-one corrected rank-one polynomial zero-mode measure, every retained monomial at the one-bulk/three-open half-order has radial density O(ρ^(-7+E)) with E≤−2, hence a real C⁷ external momentum jet. The ordinary topology budget allows at most one nontrivial continuous external channel."
+why = "Exact dotted/mixed saturation counts and four-real-dimensional Gaussian fundamental moments, combined with canonical external and BCC string powers. The independent hostile reader passed the complete exact manuscript and independently reproduced all finite arithmetic checks. D425 derivative counting excludes degree-seven charged ordinary thresholds provided no lower charged local vertices."
+weak = "Conditional on complete common ground/auxiliary/ghost and ordinary massless subtraction, finite regular polynomial hard vertices and a matched real source chart. Full excited-state/vertical-cell sum, physical large-distance uniformity, lower charged vertex locality and complex-momentum matching still unproved; no physical half-order decision or priority claim."
+
+[[result]]
+id = "R1326"
+exploration = "explorations/five-track-audit/g49-subleading/d448/README.md"
+status = "proved"
+checked = "read"
+claim = "Within the standard equal-flux IIA D4 Clifford projector, the compressed anti-D0 charge has eigenvalues −M0 and M0(1−f²)/(1+f²), each eightfold, and the momentum overlap is 1/sqrt(1+f²). The fixed-charge isolated BPS collective measure has the factor (1+f²)^4 and the translational leading mass M0."
+why = "Independent elementary projector decomposition and exact rational 32×32 Clifford tests, source comparison and separate hostile algebra review."
+weak = "Known projector and related D391/D431 state-count normalization, not a priority claim. The Goldstino factor is a fixed collective-coordinate convention, not a physical marked string measure or proof of absence of a flux-dependent relative annulus."
+
+[[result]]
+id = "R1327"
+exploration = "explorations/five-track-audit/g49-subleading/d448/README.md"
+status = "conditional"
+checked = "read"
+claim = "In the common analytic hard-source family with BPS exponent a u/(1+u), leading prefactor 1+h u, and a=4πy, the order-1/a coefficient relative to the four-photon row is [−(n−2)(n−3)+(h−4)(n−2)]/a for 2n marks. The isolated-state h=4 gives the known conjectured eight-photon −2/a, but two moving particle trace prescriptions give opposite nonzero absolute four-photon corrections ±4/a while agreeing on these relative ratios."
+why = "Physical leading SWY W-Gaussian canonical source normalization, exact Taylor coefficient arithmetic, independently derived BPS Clifford/dispersion input, and the Gaussian momentum integral with either the fixed broken block or moving eigenvalue. Independently hostile-read, exact symbolic checks."
+weak = "Assumes the entire hard family is a common analytic source with no independent contacts, nonuniform light contribution or other flux prefactor; these are open. Relative ratios cannot settle the absolute four-photon normalization. Prior Green–Gutperle derivative conjecture already gives the eight-photon target. No physical marked order-g calculation."
+
+[[result]]
 id = "R1328"
 exploration = "explorations/five-track-audit/g49-subleading/d449/DISPLACEMENT.md"
 status = "proved"

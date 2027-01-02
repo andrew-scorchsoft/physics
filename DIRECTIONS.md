@@ -372,6 +372,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D444 · Is the one-instanton D3 amplitude analytic in momenta beyond leading order?](#d444) | Idea | After massless graphs are removed, is the charge-one amplitude with one bulk scalar and three open strings a polynomial through degree seven at the first correction in the coupling? |
 | Not yet | [D445 · Does the next four-photon term on a D3-brane share the curvature function?](#d445) | Idea | At order D⁶F⁴, is the coefficient of stu the same modular function E_{3/2} that LSWY find for D⁴RF²? |
 | Not yet | [D446 · Can the joint marked rank-two worldline bound survive continuum Fourier removal?](#d446) | Done | Can the global real rank-two marked D0/D4 bound of D443 be made uniform in Fourier cutoff, or can a specific remaining ultraviolet or longitudinal obstruction be exhibited? |
+| Not yet | [D447 · Which charge-one half-order D3 amplitudes can have nonlocal momentum thresholds?](#d447) | Done | Can the one-bulk-scalar/three-open degree-seven amplitude at the first relative square-root order be shown analytic after ordinary massless and retained mixed-ground subtraction? |
+| Not yet | [D448 · Does the finite-flux one-particle source fix the eight-photon correction?](#d448) | Done | Can the charge-one constant-flux BPS state independently calibrate the proposed relative order-g eight-photon coefficient without assuming the four-hard-photon marked transport? |
 | Not yet | [D449 · Can compact mixed string cells and the far displacement shell be uniformly matched?](#d449) | Done | At charge one and relative square-root order, can the hard B1,3 degree-seven momentum jet and its translation/tilt source be controlled in one finite-stub prescription? |
 | Not yet | [D45 · How much randomness do the two Bell settings need?](#d45) | Done | For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
@@ -5753,6 +5755,38 @@ Can the global real rank-two marked D0/D4 bound of D443 be made uniform in Fouri
 - **What we saw:** Andrew authorised successive native Dot swarms after D443.
 - **Closest published work:** D443, D442, D440, G49 B1; Sethi 2612.45589v1 §§2.1–2.2, Appendix A and J.2–J.5; Makeenko hep-th/9903030, Hwang–Yi 1704.08285v2, Dorey–Hollowood–Khoze hep-th/0105090. Searched: 2 January 2027: D443 and linked prior work, live branch scan, primary sources and focused public search for marked D0/D4 heat kernel and holonomy. No exhaustive priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d446/README.md](explorations/five-track-audit/g49-subleading/d446/README.md)
+
+<a id="d447"></a>
+### D447 · Which charge-one half-order D3 amplitudes can have nonlocal momentum thresholds?
+
+**Not scored yet · Done**
+
+Can the one-bulk-scalar/three-open degree-seven amplitude at the first relative square-root order be shown analytic after ordinary massless and retained mixed-ground subtraction?
+
+- **Why it matters:** D431/D444 identify the locality premise as the principal open gap in the conditional graviton/photon transfer. A precise nonanalyticity exclusion would sharpen that premise without assuming the disputed physical contour.
+- **First step:** Identify finite-topology channel thresholds and charge-one lambda/mu saturation constraints, establish a weighted chi-moment bound through degree seven, and distinguish the Wilsonian hard coefficient from the physical subtracted amplitude.
+- **What would kill it:** A surviving threshold or nonuniform hard/moduli limit at this order, or a source term with additional inverse coupling or momentum factors, defeats the relevant analytic claim.
+- **How it ended:** R1325: the retained rank-one polynomial class has an absolute degree-seven moment margin. Ordinary topology and EFT counting restrict thresholds under explicit assumptions. Full hard uniformity and physical source/contour matching remain open.
+- **Grows from:** [R1295](RESULTS.md#r1295)
+- **What we saw:** D431 NOTE §7 and D444 direct locality bottleneck; complementary independent native assessment, not the continuum T-dual bound or graviton calculation.
+- **Closest published work:** SWY 2602.21281v1 §§2–4, Sen 1609.00459 and 2002.04043, D425 TRANSFER, D431 NOTE and REFEREE-MICRO, D351/D354/D372 retained cut and seam work. Searched: 2 January 2027: live branch scan; prior repository and primary sources; independent hostile reread of the exact final text and script.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d447/README.md](explorations/five-track-audit/g49-subleading/d447/README.md)
+
+<a id="d448"></a>
+### D448 · Does the finite-flux one-particle source fix the eight-photon correction?
+
+**Not scored yet · Done**
+
+Can the charge-one constant-flux BPS state independently calibrate the proposed relative order-g eight-photon coefficient without assuming the four-hard-photon marked transport?
+
+- **Why it matters:** The D431 tower has a nonzero target; separating the exponent, collective measure and hard-source normalization gives a concrete falsifier of the broader protection proposal.
+- **First step:** Reconstruct the D0/D4 fluxed projector and zero-mode metric directly, compute the one-particle power correction, and compare the Gaussian source-marked ratios against absolute four-photon normalization.
+- **What would kill it:** An extra flux-dependent hard-source factor, annulus prefactor, or failure of the one-particle trace to represent the hard amplitude invalidates the corresponding physical inference.
+- **How it ended:** Independent Clifford projection gives the isolated collective Goldstino factor h=4, and two one-particle moving prescriptions yield different absolute four-photon rows but the same conditional six/eight relative calibration. Neither hard source matching nor the physical annulus prefactor has been established.
+- **Grows from:** [R1319](RESULTS.md#r1319), [R1322](RESULTS.md#r1322), [G49](PAPERS.md#g49)
+- **What we saw:** Andrew wanted a broadly useful, independently checked result rather than another zero; the D431 nonzero eight-photon prediction makes a useful stress test.
+- **Closest published work:** SWY 2602.21281v1 (3.7–3.16); Green–Gutperle hep-th/0002011v2 §6; D391 REVERSE and REVIEW-COUNT; D431 TOWER and MICRO-CURVATURE; D0/D4 projector JHEP03(2009)009 (2.14). Searched: 2 January 2027: related-work searches, source and prior conjectures; no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d448/README.md](explorations/five-track-audit/g49-subleading/d448/README.md)
 
 <a id="d449"></a>
 ### D449 · Can compact mixed string cells and the far displacement shell be uniformly matched?
