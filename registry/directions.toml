@@ -7667,6 +7667,7 @@ notes = "explorations/five-track-audit/g49-subleading/d533/README.md"
 outcome = "R1496: exact census of the five actual gamma-free active omega tensors, Delta zero termwise and mutual BV brackets zero; four have zero full first jet on W-only gauge-fixing graph, so action/mark/source restriction unchanged pointwise. R1497: entire five-direction active omega space in actual leading SWY marked patch quotient has only D532's W line overlap contact, which cancels by co-transport with verified joint W/chi bounds. Physical MSV spectator/quotient and other sectors remain unresolved."
 verdict = "partial"
 
+[[direction]]
 id = "D535"
 title = "The vertical upper Ramond source in the charge-one four-open disk, and its master-equation partners"
 status = "active"
