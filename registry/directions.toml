@@ -7110,3 +7110,15 @@ searched = "2 January 2027: actual ordered ghost and reflected canonical chain i
 notes = "explorations/five-track-audit/g49-subleading/d498/README.md"
 outcome = "R1430: exact opposite finite projected ghost words −P,0. R1431: both actual marked ratios −4P match the conditional a=b probe and sum to earlier vector ratio; full quantum gauge map/Haar density undetermined."
 verdict = "partial"
+
+[[direction]]
+id = "D505"
+title = "Can the actual compact quantum annulus cell absorb the sewn radius deformation?"
+status = "active"
+question = "Construct an embedded finite quantum annulus deformation band from D501's actual Schottky local coordinates and physical intrinsic R contour, and compute its oriented response."
+why = "A nonzero selected all-level sewn radius term needs a matching quantum-cell transport, not a bare determinant interpretation."
+first = "Prove injective smooth local base coordinates, preserve the contour in its safe homotopy class, and evaluate finite boundary change against the D501 generating form."
+kill = "Overlap in the base chart, a contour crossing, orientation error or unproved global extension invalidates the corresponding compensation."
+from = ["R1436", "R1437"]
+spark = "Finite compact geometric transport of the actual selected oscillator trace."
+closest = "D483 radius chart, D484 quartet transport, D497 relative trace, D501 Schottky generating form; MSV 1907.10632 geometric BV."
