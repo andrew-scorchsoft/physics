@@ -7736,3 +7736,19 @@ why = "Application of established kappa projector and spinor algebra to restrict
 [[skip]]
 result = "R1481"
 why = "Exact polarization diagnostic and scoped no-go for a BPS-background shortcut, not a new physical scattering result."
+
+[[skip]]
+result = "R1482"
+why = "The method is known. A finite-algebra warning inside a conditional argument, useful to the G49 work and not a priority claim."
+
+[[skip]]
+result = "R1483"
+why = "Conditional on six physical hypotheses, and the cohomology method is known. Revisit if the hypotheses are proved."
+
+[[skip]]
+result = "R1484"
+why = "Extends a known rule of Sen and SWY with a condition we have not derived. Revisit if the next-order period is settled."
+
+[[skip]]
+result = "R1485"
+why = "Current-algebra calculation that agrees with D496. It is not a physical coefficient."
