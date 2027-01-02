@@ -6551,9 +6551,57 @@ outcome = "R1360: at fixed generic hard K, finite-q physical BRST decoupling, S,
 verdict = "partial"
 
 [[direction]]
+id = "D466"
+title = "Can the actual mixed external radius rescaling preserve the retained geometric source envelope?"
+status = "done"
+question = "What finite mixed field, density, scalar/photon and auxiliary/source companions accompany an additional B.1 external coordinate dilation, and can a lone inverse source factor spoil the real radial integral?"
+why = "D449/D458/D462 identified untransported external inverse stubs as an exact threat to the physical locality premise. A finite canonical chart theorem distinguishes this from the still missing nonlinear physical background/source map."
+first = "Use actual SWY W and mu weights, canonical separated NS/R Gaussian and rank-one quartic/Yukawa, derive the full density pushforward and physical geometric source derivatives, then try a frozen-map radial counterexample."
+kill = "A missing Berezin/field Jacobian, sign error in the source derivative or BV cotangent lift, or divergence in the consistently transformed real retained coefficient defeats the stated chart equivalence."
+from = ["R1325", "R1349", "R1359"]
+spark = "Andrew requested successive native Dot work on remaining physical source assumptions; after D462 the external mixed radius map is a definite residual local test."
+closest = "D449 DISPLACEMENT/SHELL, D450 DISK-AUDIT, D451 SOURCE, D454/D455, D457 PUSHFORWARD, D458, D462; SWY 2602.21281v1 (2.14–18),(2.22–27),(3.3),(3.7), B.1; Billo et al hep-th/0511036v2 §3.3.1(3.37)."
+searched = "2 January 2027: related.py under mixed external stub dilation and retained Berezin source transport, direct primary SWY and Billo state conventions and existing SFT/BV contact literature. Standard change-of-variable ingredients credited; no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d466/README.md"
+outcome = "R1362: exact finite geometric external mixed radius chart comparison preserves integrated retained coefficient with mixed density Jacobian e^(4Lh), transformed action/auxiliary and scalar/photon derivative partners. R1363: frozen inverse-source-only factor e^(2Lr²) changes actual integrable r^-9 scalar-mark tail to divergent. Pure radius comparison is not an unavoidable obstacle in a chosen admissible geometric chart; physical nonlinear coincident OSFT-to-separated BCFT map, common fixed-kinetic SFT gluing and higher source transport still open."
+verdict = "partial"
+
+[[direction]]
+id = "D465"
+title = "Can one actual tame canonical geometric sewing family be chosen without a frozen physical source?"
+status = "done"
+question = "Can canonical ghost-only sewing and a constructive relative vertical fill remove the inherited PCO margin gap in the finite charge-one geometric hard family, and what precisely remains of the physical collective coordinate/source map?"
+why = "D449–D462's momentum and oscillator bounds require a common regular geometric family. An explicit relative construction removes a separate geometric presumption without assuming the nonlinear physical BV density."
+first = "Use true lower canonical ghost vacua and Ramond dual seam kernels to prove absolute baseline sewing; extend fixed inherited endpoint chains through a compact local hub contraction, and test leading-normalization inference by an exact transported position chart."
+kill = "A noncanonical zero-mode tower, compulsory inherited ghost pole, incompatible vertical endpoint fill or omitted physical measure under the coordinate map defeats the corresponding inference."
+from = ["R1328", "R1333", "R1358", "R1359", "R1362"]
+spark = "Andrew requested further independent Dot work on the genuine remaining protection assumptions rather than multiplying conditional results."
+closest = "Sen–Zwiebach 2405.19421v2 §§3.1,7.11; MSV 1907.10632v2 §§2,5; Sen–Witten 1504.00609 §§3.2–3.6; Sen 2002.04043v2 §§3.1–3.3; SWY 2602.21281v1 (2.11),(2.26–27); D449/D451/D452/D453/D462/D466."
+searched = "2 January 2027: related.py under inherited canonical ghost sewing, relative vertical integration and open collective coordinates; read primary sewing, geometric BV, marginal-coordinate and instanton Jacobian references. Established geometric ingredients credited; no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d465/README.md"
+outcome = "R1364: chosen regular ordinary uncoloured canonical family at fixed separated BCFT under standard compatible MSV base geometry; absolute pure ghost inherited baseline and relative endpoint-additive cubical fill. R1365: explicit tame identity-linear position redefinition demonstrates a spurious relative epsilon-squared coefficient when the induced density Jacobian is omitted, while the complete normalized saturated leading integral is invariant. Physical nonlinear finite-separation light BV/source/LSZ and uniform integration still open."
+verdict = "partial"
+
+[[direction]]
+id = "D463"
+title = "Complete the ordinary sewn marked five-disk and calibrate the leading quartic in the chosen chart"
+status = "done"
+question = "Can D461's compact gauge-marked disk be extended to the full ordinary relative Siegel tree and compared with the known physical leading W4 normalization without assuming an untransported gauge period?"
+why = "D461 calculated a compact vertex only. The missing ordinary sewing, retained contacts and auxiliary redistribution are directly relevant to the charge-one nonlinear gauge density and D431's conditional half-order theorem."
+first = "Extend the actual chosen cubic/quartic maps and orbit down to a common finite collar cutoff; classify ground channels, independently derive both cyclic W4 endpoint terms with their 33 continuum, and quantify any finite-chart transport obstruction."
+kill = "A wrong retained pole, topology, Schiffer sign or W4 relative normalization, or unstable finite-cut quadrature would preclude a physical gauge coefficient."
+from = ["R1356", "R1357"]
+spark = "Andrew requested successively completing the actual microscopic source with independent Dot agents alongside Claude rather than relying on a speculative protection theorem."
+closest = "D311 GHOST, D394 EXCEPTIONAL-SIGN, D453 GAUGE-PENTAGON, D461 SIGN-AUDIT; SWY 2602.21281v1 B.1–11, Sen 1408.0571v4 sections 2–3, Mattiello–Sachs 1803.07500 (47),(86),(123–124)."
+searched = "2 January 2027: primary SWY and Mattiello–Sachs exact twist correlator, known Sen vertical integration and earlier marked/source registry. No priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d463/README.md"
+outcome = "R1366: in the chosen ordinary sewn first-word chart the two retained polynomial coefficients A2,A1 vanish exactly; independently calibrates both cyclic W4 words at fixed alpha and full sewn cutoff, including continuous 33 channel, with the averaged exceptional cubic zero and known u²/(16C_D) result. R1367: finite cutoff and nonzero weighted residue diagnostic independently reproduced; no converged A0, second word, complete b0-less contact or physical gauge transport."
+verdict = "partial"
+
+[[direction]]
 id = "D468"
 title = "Can a direct rigid Chan–Paton Haar quotient bypass the finite gauge ghost normalization?"
-status = "active"
+status = "done"
 question = "At charge one, does exact linear CP conjugation with known compact phase period determine the same quantum reduced gauge density in a fixed canonical geometric SFT chart, without the nonlinear marked gauge-row map?"
 why = "D463 and D466 isolate a difficult interacting source/measure comparison. A genuinely canonical direct gauge quotient would be a shortcut to the physical half-order test; a precise obstruction prevents skipping the finite measure."
 first = "Compare the actual CP/BV generator and period, construct or falsify a direct Haar quantum density, verify the actual separated mixed cubic radius dependence and prior SFT spectator normalization."
@@ -6562,3 +6610,7 @@ from = ["R1346", "R1356", "R1357"]
 spark = "Andrew asked for serious parallel progress toward the physical protection result; use the established compact phase to test whether the remaining microscopic gauge calculation can be bypassed."
 closest = "D311 GHOST, D345 NEUTRAL, D394 EXCEPTIONAL-SIGN, D453 GAUGE-PENTAGON, D463 and D466; SWY 2602.21281v1; Sen 2002.04043v2 §§3.1–3.3, 2012.11624v2 §6.4; Agmon et al. 2205.00609v1 Appendix C.1; MSV 1907.10632v2."
 searched = "2 January 2027: related.py under gauge normalization and ghost Jacobian synonyms, active check and coordinated branch IDs, primary spectator and geometric SFT sources; no priority claim."
+
+notes = "explorations/five-track-audit/g49-subleading/d468/README.md"
+outcome = "R1370: exact CP-invariant proper quantum BV model, even with quantum-BV-exact phase generator and equal compact orbits, has a nontrivial induced Haar density and distinct normalized expectation. R1371: actual separated mixed W/W* gauge cubic in selected attached SWY B.1 chart has relative alpha^(-2h), precisely a free-EOM finite contact not a physical gauge period. Known Sen field-dependent gauge Jacobian mechanism credited; physical nonlinear D463 gauge row or equivalent quantum source/density pushforward remains necessary."
+verdict = "partial"
