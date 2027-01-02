@@ -6975,3 +6975,19 @@ why = "Known physical prediction. The proposed microscopic derivation depends on
 [[skip]]
 result = "R1288"
 why = "The target is known. The formal overlap argument uses the graded Koszul contraction and Sen’s global Ward method with an open residual space. The physical application needs joint specialist review. No priority claim."
+
+[[skip]]
+result = "R1295"
+why = "The same tie was derived first in our own D419 and D425, and the modular function was conjectured by Green and Gutperle in 2000. This is an independent check of it. The find is logged with those results."
+
+[[skip]]
+result = "R1296"
+why = "A check inside one string-field prescription. It supports the method and has no use on its own."
+
+[[skip]]
+result = "R1297"
+why = "A limit on what our own numbers can show."
+
+[[skip]]
+result = "R1298"
+why = "The total 1/8 was already predicted. The wall may be worth a question to the author (contact W01) but rests on a list of diagrams nobody has shown to be complete."

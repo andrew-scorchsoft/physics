@@ -263,10 +263,9 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D331 · Can the stabilized rectangular tachyon core be treated with its full supersymmetric boundary evolution?](DIRECTIONS.md#d331) 🌱 Ours | Not linked to one yet |
 | [D384 · Test the D⁶F⁴ source against the mixed two-open amplitude](DIRECTIONS.md#d384) 🌱 Ours | Not linked to one yet |
 | [D387 · Does the physical eight-trace Ward test have exactly the separated scalar-pole flux?](DIRECTIONS.md#d387) 🌱 Ours | Not linked to one yet |
-| [D390 · Match the actual marked real-dilaton source and finish the physical fixed-charge axion Ward](DIRECTIONS.md#d390) 🌱 Ours | Not linked to one yet |
-| [D392 · Independent hostile audit of the D389 source algebra, and a reverse attack on the two real marks](DIRECTIONS.md#d392) 🌱 Ours | Not linked to one yet |
 | [D398 · Can inertia, gravity and a universal speed limit arise from the same microscopic rule?](DIRECTIONS.md#d398) 🌱 Ours | Not linked to one yet |
 | [D409 · Does the fixed-action single D-instanton saddle admit a common position cutoff?](DIRECTIONS.md#d409) 🌱 Ours | Not linked to one yet |
+| [D428 · Does the two-graviton term of one D-instanton on a D3-brane have a √g_B correction?](DIRECTIONS.md#d428) 🌱 Ours | Not linked to one yet |
 
 ## By area
 
