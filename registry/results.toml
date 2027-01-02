@@ -11345,3 +11345,21 @@ checked = "read"
 claim = "Within the known coincident DD exceptional quartet and SWY normalised auxiliary contour, the Gaussian ratio is exp(-J²/C_D), J=±u/4 gives the real leading quartic damping, and every finite auxiliary moment of order m scales ε^(2m) in the retained weak-coupling chart. Canonical quartet vertices are finite fixed OPE coefficient extractions."
 why = "Direct primary Sen/SWY conventions and local BRST/BPZ check, exact Gaussian moment/scaling algebra, 45 independent complex-source numerical contour moments and separate hostile reader."
 weak = "Known quadratic finite-packet physics and its scoped bookkeeping consequence; no original normalisation or priority claim, no global positivity for arbitrary complex source and no transported beyond-leading physical gauge/measure proof."
+
+[[result]]
+id = "R1338"
+exploration = "explorations/five-track-audit/g49-subleading/d453/ANCHORED.md"
+status = "proved"
+checked = "again"
+claim = "An anchored affine rotation about the fixed D-instanton preserves the actual mixed ground gap. The physical free boundary tilt in the ND/DD strip has an exact nonzero ground-to-pair matrix element even at coincidence. Its co-moving short retained-to-excited matter factor includes the projector endpoint −f_T(h)J_e0 and is square summable uniformly h,T,N on the stated row; freezing the projector retains a false log² N norm divergence."
+why = "Actual SWY picture-raised scalar, tree geometric LSZ and mixed bosonic/fermionic Green overlap, finite-mode contact and Duhamel/sewing identities; two independent hostile readers reconstructed the transition and endpoint algebra. Exact symbolic and separate numerical projected-row/Laplace tests."
+weak = "Free real BCFT matter row in a transported spectral/picture chart, not the full heavy trace or ghost sum. Geometry is exact on co-moving finite cells, but the physical marked moduli chain, exceptional and vertical source contacts, nonlinear quantum LSZ and complete noncompact limits remain open. No physical half-order or priority claim."
+
+[[result]]
+id = "R1339"
+exploration = "explorations/five-track-audit/g49-subleading/d453/GAUGE-PENTAGON.md"
+status = "proved"
+checked = "read"
+claim = "The natural inherited external-mark lift of the canonical five-point cubic/quartic PCO occupation cloud differs from the target uncoloured edge cloud by total variation 1/3; two of 27 canonical three-cubic corner configurations have no external PCO. The detached canonical vertical spectator edge also has nonzero finite parts even for a parallel spectator."
+why = "Exact enumeration of edge and corner occupations, canonical ghost charge selection and ordered rational D394 fusion/parallel-spin calculation, finite-part fixture in both exterior orders and independent exact arithmetic execution."
+weak = "The discrete test rules out only the stated natural external-mark scheme, not existence of a complete uncoloured vertical section. Stripped detached coordinate finite parts are not physical common plumbing/CP/BV/retained contact or full gauge coefficient. No priority claim."

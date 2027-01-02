@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (131 records)
+- [R1201-1400](RESULTS-1201-1400.md) (133 records)
 
 ## Index
 
@@ -1306,6 +1306,8 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1335"></a> [R1335](RESULTS-1201-1400.md#r1335) | For a manifestly embedding-covariant local one-bulk-scalar/two-photon polynomial H, its first soft displacement jet at fixed hard photons is… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d452/TILT.md) |
 | <a id="r1336"></a> [R1336](RESULTS-1201-1400.md#r1336) | Full physical covariance and vanishing lower on-shell amplitudes guarantee the affine tilt identity for an arbitrarily defined hard-only coefficient. | ❌ False |  | [notes](explorations/five-track-audit/g49-subleading/d452/COUNTEREXAMPLE.md) |
 | <a id="r1337"></a> [R1337](RESULTS-1201-1400.md#r1337) | Within the known coincident DD exceptional quartet and SWY normalised auxiliary contour, the Gaussian ratio is exp(-J²/C_D), J=±u/4 gives the real… | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d452/EXCEPTIONAL.md) |
+| <a id="r1338"></a> [R1338](RESULTS-1201-1400.md#r1338) | An anchored affine rotation about the fixed D-instanton preserves the actual mixed ground gap. The physical free boundary tilt in the ND/DD strip has… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d453/ANCHORED.md) |
+| <a id="r1339"></a> [R1339](RESULTS-1201-1400.md#r1339) | The natural inherited external-mark lift of the canonical five-point cubic/quartic PCO occupation cloud differs from the target uncoloured edge cloud… | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d453/GAUGE-PENTAGON.md) |
 
 ## Details
 

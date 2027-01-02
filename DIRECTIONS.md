@@ -379,6 +379,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D450 · Do the missed scalar disk and neutral logarithm checks survive common sewing and independent normalization?](#d450) | Done | Does the D431 half-order repair's two-scalar mixed disk remain momentum independent when its physical D3 and mixed collars and PCO transition are retained, and do the three neutral logarithms have the stated open/bulk normalization? |
 | Not yet | [D451 · Can the separated mixed string source and compact ghost sewing be transported together?](#d451) | Done | Can all finite-stub derivatives of the separated mixed NS/R free source be controlled in common canonical frames, and can compact-cell superghost sewing admit compatible all-level oscillator bounds? |
 | Not yet | [D452 · Does the affine displacement identity hold in an arbitrary hard source scheme?](#d452) | Done | Can the local mixed photon/scalar amplitude's first soft tilt jet be derived including off-shell recoil and exchanges, and do the actual exceptional finite ghost packets enlarge the retained polynomial class? |
+| Not yet | [D453 · Does the actual affine mixed strip select the covariant retained source?](#d453) | Done | Can a physical anchored D3 affine shape perturbation in mixed D3/D(-1) BCFT be related to the co-moving hard source, and what endpoint contacts must a marked gauge five-cell carry? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
 | Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
@@ -5870,6 +5871,22 @@ Can the local mixed photon/scalar amplitude's first soft tilt jet be derived inc
 - **What we saw:** Andrew's request for parallel native follow-up research alongside the broader protection work. D449 and D451 isolate physical source transport and compact hard matching.
 - **Closest published work:** D425 TRANSFER, D431 NOTE/TRANSFER-ATTACK, D449 SHELL and D451; Hashimoto hep-th/9909095v3 §4, Guerrieri et al. 1705.10078, Sen 2104.11109 §§4.2–4.4, SWY 2602.21281v1 §§2, A/B. Searched: 2 January 2027: repository and related.py searches under affine soft embedding, field redefinition, inverse-propagator exchange and exceptional ghosts; primary papers opened. No novelty claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d452/README.md](explorations/five-track-audit/g49-subleading/d452/README.md)
+
+<a id="d453"></a>
+### D453 · Does the actual affine mixed strip select the covariant retained source?
+
+**Not scored yet · Done**
+
+Can a physical anchored D3 affine shape perturbation in mixed D3/D(-1) BCFT be related to the co-moving hard source, and what endpoint contacts must a marked gauge five-cell carry?
+
+- **Why it matters:** D452 gives an embedding-covariant local tilt theorem but not the microscopic source chart. Exact ND/DD transition rows can distinguish a genuine transported source from a frozen retained projector and expose a mode-limit failure.
+- **First step:** Rotate the actual boundary conditions about the fixed instanton, reconstruct the scalar current and old-frame mixed strip from free modes, and independently audit the projected short contact and the five-puncture PCO occupation/vertical edge.
+- **What would kill it:** A nonzero shifted ground mass in the anchored family, an inconsistent source normalisation or a missing retained or picture contact would falsify the proposed co-moving identification.
+- **How it ended:** R1338: exact anchored BCFT rotation and tree scalar current; the true short mixed retained-to-excited matter row is uniformly square summable, while freezing its projector produces a log-squared norm divergence and misses a nonzero contact at coincidence. R1339: explicit five-point edge/corner PCO mark occupancy obstruction and nonzero separated vertical spectator test. The full physical soft insertion chain, gauge endpoint transport, quantum LSZ and half-order coefficient remain open.
+- **Grows from:** [R1333](RESULTS.md#r1333), [R1334](RESULTS.md#r1334), [R1335](RESULTS.md#r1335), [R1336](RESULTS.md#r1336), [R1337](RESULTS.md#r1337)
+- **What we saw:** Andrew authorised successive native Dot swarms. D451 exposed a separated source transport defect; D452 identified the need for an actual embedding-covariant hard source representative.
+- **Closest published work:** SWY 2602.21281v1 §§2, A/B; Hashimoto hep-th/9909095v3 §4; Moosavian–Sen–Verma 1907.10632v2 §§2,5 and Appendix A; Sen–Witten 1504.00609; D425/D431, D394, D449–452. Searched: 2 January 2027: tools/active.py and related.py using mixed-strip affine and projected contact vocabulary; actual primary source read. No exhaustive priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d453/README.md](explorations/five-track-audit/g49-subleading/d453/README.md)
 
 <a id="d47"></a>
 ### D47 · Do the B and C contributions agree exactly at finite rank?

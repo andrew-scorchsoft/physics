@@ -6372,3 +6372,19 @@ searched = "2 January 2027: repository and related.py searches under affine soft
 notes = "explorations/five-track-audit/g49-subleading/d452/README.md"
 outcome = "R1335: sufficient exact embedding-covariant contact tilt/finite virtual cubic test. R1336: arbitrary hard-only scheme tilt inference disproved by explicit degree-seven noncovariant field redefinition and long inverse-propagator contact. R1337: known Sen/SWY exceptional quartet plus normalised auxiliary contour moments fit the D447 retained jet when completed first. The actual common physical source, soft LSZ contact transport and noncompact measure remain open."
 verdict = "partial"
+
+[[direction]]
+id = "D453"
+title = "Does the actual affine mixed strip select the covariant retained source?"
+status = "done"
+question = "Can a physical anchored D3 affine shape perturbation in mixed D3/D(-1) BCFT be related to the co-moving hard source, and what endpoint contacts must a marked gauge five-cell carry?"
+why = "D452 gives an embedding-covariant local tilt theorem but not the microscopic source chart. Exact ND/DD transition rows can distinguish a genuine transported source from a frozen retained projector and expose a mode-limit failure."
+first = "Rotate the actual boundary conditions about the fixed instanton, reconstruct the scalar current and old-frame mixed strip from free modes, and independently audit the projected short contact and the five-puncture PCO occupation/vertical edge."
+kill = "A nonzero shifted ground mass in the anchored family, an inconsistent source normalisation or a missing retained or picture contact would falsify the proposed co-moving identification."
+from = ["R1333", "R1334", "R1335", "R1336", "R1337"]
+spark = "Andrew authorised successive native Dot swarms. D451 exposed a separated source transport defect; D452 identified the need for an actual embedding-covariant hard source representative."
+closest = "SWY 2602.21281v1 §§2, A/B; Hashimoto hep-th/9909095v3 §4; Moosavian–Sen–Verma 1907.10632v2 §§2,5 and Appendix A; Sen–Witten 1504.00609; D425/D431, D394, D449–452."
+searched = "2 January 2027: tools/active.py and related.py using mixed-strip affine and projected contact vocabulary; actual primary source read. No exhaustive priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d453/README.md"
+outcome = "R1338: exact anchored BCFT rotation and tree scalar current; the true short mixed retained-to-excited matter row is uniformly square summable, while freezing its projector produces a log-squared norm divergence and misses a nonzero contact at coincidence. R1339: explicit five-point edge/corner PCO mark occupancy obstruction and nonzero separated vertical spectator test. The full physical soft insertion chain, gauge endpoint transport, quantum LSZ and half-order coefficient remain open."
+verdict = "partial"
