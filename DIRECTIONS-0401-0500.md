@@ -905,7 +905,7 @@ Test the field-dependent covariant parameter bracket and connected tree CP inven
 - **Why it matters:** The raw vector and ghost coefficients differ by a factor of two; a regular gauge-parameter basis can make this entirely consistent but leaves a D3 block that affects the physical mixed phase.
 - **First step:** Derive the actual parameter-label bracket with equivariance derivatives, enumerate CP words, compare both normalized rows and isolate remaining c,e,h and EOM probes.
 - **What would kill it:** An incorrect field-dependent bracket sign, failure of reality or connected-tree assumptions, actual opposite oriented ghost or D3 relative phase failure would invalidate the proposed common map.
-- **How it ended:** R1398: exact conditional-map bracket and sum of two oriented ghost coefficients. R1399: real/unitary-map compatibility of actual vector −8P and ghost −4P, independent uncomputed D3 block and opposite ghost prediction. Actual quantum gauge-source map and Haar measure remain unproved.
+- **How it ended:** R1398 exact bracket/CP algebra unchanged. D536 refines the R1399 neutral comparison: full field derivative has I_A=c−2a1,I_B=h−2e, while c,h are the invariants only for separately excluded frozen probes. D534 signed raw corrigenda preserved; D536 localized anchor excludes the strict joint fit, not physical gauge invariance.
 - **Grows from:** [R1394](RESULTS.md#r1394), [R1395](RESULTS.md#r1395), [R1396](RESULTS.md#r1396), [R1397](RESULTS.md#r1397)
 - **What we saw:** Independent reconciliation of the two distinct marked probes before using them in the physical density.
 - **Closest published work:** SWY 2602.21281v1 (2.8–2.14),(4.10–13); Sen 2012.11624 §6.4; D311,D468,D469,D480,D481. Searched: 2 January 2027: standard field-dependent gauge parameter bracket, CP completeness and actual normalizations separately checked. No priority claim.
@@ -1033,7 +1033,7 @@ Evaluate the actual neutral aligned and orthogonal four-BCC gauge mark with full
 - **Why it matters:** The raw active spectator coefficients leave the D3 relative block c unknown; this actual independently normalized neutral probe tests it without assuming a physical Haar density.
 - **First step:** Derive the signed four-twist/spin tensor and CP extraction, evaluate exact compact and sewn orbit axes with continuous NN control, and compare the two polarizations in the restricted reduced EOM map.
 - **What would kill it:** Missed finite 33 continuum, wrong mixed matter/BPZ or action sign, unmatched retained/corner term, or treating the restricted EOM relation as the actual full physical map.
-- **How it ended:** R1414 raw aligned −P(3) and orthogonal zero unchanged; D534 corrects signed conversion and R1415 conditional invariant to c=−(a+b), not c=a+b. Historical relative zero withdrawn. Actual quantum/Haar map stays open.
+- **How it ended:** R1414 raw aligned −P(3), orthogonal zero unchanged; D534 corrects signed conversion. D536 refines R1415: I_A=8P=c−2a in full derivative (c=0), or c=8P for separately excluded frozen probe. Physical map/period unresolved.
 - **Grows from:** [R1394](RESULTS.md#r1394), [R1395](RESULTS.md#r1395), [R1398](RESULTS.md#r1398), [R1399](RESULTS.md#r1399), [R1410](RESULTS.md#r1410), [R1411](RESULTS.md#r1411)
 - **What we saw:** Direct independent neutral-gauge block probe of the common raw relative phase.
 - **Closest published work:** D469,D476,D480,D482,D488; SWY 2602.21281v1 (2.14–16),B.1; Mattiello–Sachs 1803.07500; HSS 0911.5168. Searched: 2 January 2027: prior repository orbit, normalized mixed BPZ and continuum identities, primary SWY and four-twist/spin conventions. No priority claim.
@@ -1177,7 +1177,7 @@ Evaluate both D3 marked neutral spectator words at alpha=3 in the same true-proj
 - **Why it matters:** D490 charged and neutral D-instanton rows alone do not fix the neutral D3 contribution. Two sewn NN momenta are shared rather than independently integrated.
 - **First step:** Derive the ordered marked forms and exact NN shared-momentum current, evaluate the compact and tail orbits with genuine local maps, and reduce their EOM combination.
 - **What would kill it:** Incorrect CP or phase order, independent Gaussian damping for a common momentum, discarding actual NN continuum, or unjustified projector subtraction invalidates the row.
-- **How it ended:** R1432 raw shared double-NN and finite alpha3 rows unchanged. D534 calibrates the action phase by actual retained lower Hessian, correcting R1433 to h=−2e, not h=2e. No full physical Haar or quantum density.
+- **How it ended:** R1432 raw shared double-NN and finite α3 rows unchanged. D534 calibrates action phase; D536 refines R1433 to I_B=−8P3=h−2e in full derivative (h=0), or h=−2e in separately frozen probe. Physical map/period unresolved.
 - **Grows from:** [R1414](RESULTS.md#r1414), [R1415](RESULTS.md#r1415), [R1402](RESULTS.md#r1402), [R1403](RESULTS.md#r1403)
 - **What we saw:** Complete the corresponding D3-neutral marked-point map.
 - **Closest published work:** D490 mixed four-BCC form, D488 radius/collar potentials, D476 pure D3 volume; SWY 2602.21281v1 B.1–3. Searched: 2 January 2027: actual lower disk maps and primary free matter and ghost correlators; previous projection and orbit techniques credited.

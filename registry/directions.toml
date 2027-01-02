@@ -6852,7 +6852,7 @@ spark = "Independent reconciliation of the two distinct marked probes before usi
 closest = "SWY 2602.21281v1 (2.8–2.14),(4.10–13); Sen 2012.11624 §6.4; D311,D468,D469,D480,D481."
 searched = "2 January 2027: standard field-dependent gauge parameter bracket, CP completeness and actual normalizations separately checked. No priority claim."
 notes = "explorations/five-track-audit/g49-subleading/d482/README.md"
-outcome = "R1398: exact conditional-map bracket and sum of two oriented ghost coefficients. R1399: real/unitary-map compatibility of actual vector −8P and ghost −4P, independent uncomputed D3 block and opposite ghost prediction. Actual quantum gauge-source map and Haar measure remain unproved."
+outcome = "R1398 exact bracket/CP algebra unchanged. D536 refines the R1399 neutral comparison: full field derivative has I_A=c−2a1,I_B=h−2e, while c,h are the invariants only for separately excluded frozen probes. D534 signed raw corrigenda preserved; D536 localized anchor excludes the strict joint fit, not physical gauge invariance."
 verdict = "partial"
 
 [[direction]]
@@ -6980,7 +6980,7 @@ spark = "Direct independent neutral-gauge block probe of the common raw relative
 closest = "D469,D476,D480,D482,D488; SWY 2602.21281v1 (2.14–16),B.1; Mattiello–Sachs 1803.07500; HSS 0911.5168."
 searched = "2 January 2027: prior repository orbit, normalized mixed BPZ and continuum identities, primary SWY and four-twist/spin conventions. No priority claim."
 notes = "explorations/five-track-audit/g49-subleading/d490/README.md"
-outcome = "R1414 raw aligned −P(3) and orthogonal zero unchanged; D534 corrects signed conversion and R1415 conditional invariant to c=−(a+b), not c=a+b. Historical relative zero withdrawn. Actual quantum/Haar map stays open."
+outcome = "R1414 raw aligned −P(3), orthogonal zero unchanged; D534 corrects signed conversion. D536 refines R1415: I_A=8P=c−2a in full derivative (c=0), or c=8P for separately excluded frozen probe. Physical map/period unresolved."
 verdict = "partial"
 
 [[direction]]
@@ -7124,7 +7124,7 @@ spark = "Complete the corresponding D3-neutral marked-point map."
 closest = "D490 mixed four-BCC form, D488 radius/collar potentials, D476 pure D3 volume; SWY 2602.21281v1 B.1–3."
 searched = "2 January 2027: actual lower disk maps and primary free matter and ghost correlators; previous projection and orbit techniques credited."
 notes = "explorations/five-track-audit/g49-subleading/d499/README.md"
-outcome = "R1432 raw shared double-NN and finite alpha3 rows unchanged. D534 calibrates the action phase by actual retained lower Hessian, correcting R1433 to h=−2e, not h=2e. No full physical Haar or quantum density."
+outcome = "R1432 raw shared double-NN and finite α3 rows unchanged. D534 calibrates action phase; D536 refines R1433 to I_B=−8P3=h−2e in full derivative (h=0), or h=−2e in separately frozen probe. Physical map/period unresolved."
 verdict = "partial"
 
 [[direction]]
@@ -7204,7 +7204,7 @@ spark = "D490/D498/D499 complete the two neutral and oriented ghost probes, perm
 closest = "SWY 2602.21281v1 (1.1),(2.8–10); Sen 2012.11624 §6.4; D482, D468, D485, D469, D480, D481, D488, D490, D498, D499."
 searched = "2 January 2027: earlier gauge-period/parameter determinant, CP centre and Haar source work; elementary determinant lemma applied to existing marked disk rows. No priority claim."
 notes = "explorations/five-track-audit/g49-subleading/d506/README.md"
-outcome = "R1442 exact relative determinant and centre/frame transport unchanged. D534 corrects c,h signed inputs and R1443, withdrawing the old k=1 cancellation: strict conditional relative correction 2δsu at k=1 and δ(k+1)sN generally, inconsistent with direct active scalar s. Physical spectator/source/Haar identification remains unresolved."
+outcome = "R1442 algebra intact. D534 signed correction withdraws historic k1 zero; frozen neutral interpretation gives δ(k+1)sN, D536 full-field derivative instead gives scalar-only δksN. D536 localized anchor excludes both strict joint fits. Physical source/Haar unresolved."
 verdict = "partial"
 
 [[direction]]
@@ -7680,6 +7680,22 @@ spark = "Actual active counterpart of the D490/D499 marked gauge source and the 
 closest = "SWY 2602.21281v1 (2.8–16),(4.2),(4.10–13), B.1; MSV 1907.10632v2 §§1.13–14,2.6, App A; D461,D463,D469,D480,D482,D490,D499,D506,D508,D529,D530,D532."
 searched = "2 January 2027: exact prior raw four-BCC axes, primary signed 1PI action and sewn factorization, normalized SWY quartic; no priority claim."
 notes = "explorations/five-track-audit/g49-subleading/d534/README.md"
-outcome = "R1498: exact missing all-active adjacent-Y marked tree and independent retained action phase; known mass-stub component removed gives active scalar rate equal to pure DD spectator at alpha3. R1499: correct D490/D499 neutral signed conversions by their own retained factorization; old D506 conditional cancellation withdrawn, strict homogeneous map now differs from the direct active row. Raw integrals unchanged; no physical H2/Haar or half-order verdict."
+outcome = "R1498 actual active and calibrated phase rows unchanged. R1499 signed D490/D499 corrections valid; scalar-only 2s vs s disagreement applies to frozen neutral probes, not full D482 derivative (D536 c=h=0). D536 separately contradicts strict joint fit using localized all-closed ghost anchor. No physical gauge/Haar or half-order result."
 verdict = "partial"
 
+
+[[direction]]
+id = "D536"
+title = "Does the actual localized D3 ghost output anchor the corrected neutral mixed-source rate?"
+status = "done"
+question = "Compare the same CP ghost-bracket image and neutral mixed-spectator phase using the true finite-volume D3 Fourier response and leading B.1 sampling, rather than a homogeneous D3 gauge parameter."
+why = "D534 corrected the charged scalar and neutral relative phases; its strict frozen-probe interpretation needs the full matrix derivative; D508 provides an independently computed localized all-closed gauge-ghost kernel."
+first = "Derive strict localized single-trace equivariant bracket identity before inserting the signed rows; convolve the actual D508 output with the B.1 mixed cubic, establish sign and finite-volume normalization, and distinguish actual source-map escape routes."
+kill = "A common source partner, non-body gauge algebra/EOM correction, invalid relative phase, or different physical mixed sampling removes the strict identification; a sign contradiction under fixed strict assumptions rules out that map, not physical gauge invariance."
+from = ["D482","D508","D534"]
+spark = "D534 corrected the signed raw neutral and actual active scalar rates; ask whether the physical localized D3 output alone can restore the measured neutral row."
+closest = "SWY 2602.21281v1 (2.8–16), A.25–32,B.1; MSV 1907.10632v2 §2.6, §4; D482,D490,D508,D529,D532,D534."
+searched = "2 January 2027: exact published D508 ghost/Fourier and B.1 sampling, D482 field-dependent bracket, D534 calibrated factorization signs; no novelty or physical coefficient claim."
+notes = "explorations/five-track-audit/g49-subleading/d536/README.md"
+outcome = "R1502: exact full U2 mixed matrix derivative supplies the overlooked spectator offdiagonal term; corrected signed scalar rows fit c=h=0 (the distinct frozen probe gives historical D534 fit). R1503: measured all-closed localized D3 ghost kernel sampled by actual mixed cubic is strictly positive, contradicting either strict joint fit; co-transported localized ghost-only reframe preserves defect. No physical Haar or c_half decision."
+verdict = "partial"

@@ -5260,6 +5260,8 @@ Every result that still stands is either above or here.
 | [R1497](RESULTS.md#r1497) | Finite leading marked gauge-patch invariance extends D532 to the five actual active directions; no physical MSV/source or full H2 proof. |
 | [R1498](RESULTS.md#r1498) | Specified actual active chart gauge/source vertex and normalized retained factorization, independent mass-stub comparison; not a priority or physical H2 claim. |
 | [R1499](RESULTS.md#r1499) | Explicit signed correction of earlier raw-to-action conversions and conditional determinant comparison; no physical gauge-period, half-order or priority claim. |
+| [R1502](RESULTS.md#r1502) | Exact derivative refinement of previous repository CP body-map comparison, no physical or priority claim. |
+| [R1503](RESULTS.md#r1503) | Specified actual ghost output sampled in a strict conditional map, not a physical gauge-period theorem or priority claim. |
 | [R157](RESULTS.md#r157) | A simulation that checks how far R155 and R156 reach. It backs up the paper, but nobody would look for it on its own. |
 | [R175](RESULTS.md#r175) | Useful application of known horizon and spherical potential results. Existing weighted design inequalities already imply the isotropic cases. |
 | [R200](RESULTS.md#r200) | The phase distinction follows from a standard oscillator kick. The mass substitution is specific to R197. Useful illustration, insufficient reason for a separate find. |
