@@ -6340,3 +6340,19 @@ searched = "2 January 2027: related.py with alternate names, primary mixed disk/
 notes = "explorations/five-track-audit/g49-subleading/d450/README.md"
 outcome = "The actual mixed scalar singlet is constant in a sewn on-shell projection, with a necessary nonzero vertical seam and exact level-zero D3 inverse-propagator contact in SWY B.1 plumbing. Independent EFT neutral logs agree. Curvature interpolation holds conditionally; full physical charged source and relative annulus remain open (R1331, R1332)."
 verdict = "partial"
+
+[[direction]]
+id = "D451"
+title = "Can the separated mixed string source and compact ghost sewing be transported together?"
+status = "done"
+question = "Can all finite-stub derivatives of the separated mixed NS/R free source be controlled in common canonical frames, and can compact-cell superghost sewing admit compatible all-level oscillator bounds?"
+why = "D449 narrowed the physical B1,3 locality and Ward boundary obstruction to actual common source transport and the remaining mixed ghost degeneration corners. This advances two concrete free and compact ingredients without assuming the physical source identification."
+first = "Differentiate the exact free mixed BRST homotopy, retaining Ramond numerator and stub marks; independently examine the compact beta-gamma Green operator with vertical insertions and weighted oscillator sums."
+kill = "A nonuniform ghost zero-mode count, noncovariant frame derivative, or missing finite-stub source companion defeats the respective scoped claim."
+from = ["G49"]
+spark = "Andrew authorised continued parallel native Dot investigations of the physical theorem."
+closest = "D383 BV-BACKGROUND, D386 SEAM-UNIFORM, D410 SOURCE-TRANSPORT, D447–D449; SWY 2602.21281v1, MSV 1907.10632v2."
+searched = "2 January 2027: live branch and prior repo inspection, primary literature; no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d451/README.md"
+outcome = "R1333: exact separated geometric free mixed source Hessian, differentiated canonical homotopy and angular Yukawa transport test. R1334: compact safe-cell canonical ghost coefficient majorant with exact PCO contact recursion, vertical packets and R zero-mode level bound. Actual complete interacting marked quantum section and physical source normalisation remain open."
+verdict = "partial"

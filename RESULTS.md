@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (126 records)
+- [R1201-1400](RESULTS-1201-1400.md) (128 records)
 
 ## Index
 
@@ -1301,6 +1301,8 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1330"></a> [R1330](RESULTS-1201-1400.md#r1330) | At charge one the affine co-moving cutoff variation is the same translation radial shell with a derivative momentum delta and recoil term. For the… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d449/SHELL.md) |
 | <a id="r1331"></a> [R1331](RESULTS-1201-1400.md#r1331) | For the ordered on-shell coincident D3/D(−1) two-scalar mixed NS singlet disk, the full matched stripped amplitude is −1/2, with no linear momentum… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d450/DISK-AUDIT.md) |
 | <a id="r1332"></a> [R1332](RESULTS-1201-1400.md#r1332) | Independent leading noncompact D3 EFT matching reproduces D431's six neutral logarithmic coefficients: in the D⁴F⁴, D²RF² and R² channels the open loop… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d450/NEUTRAL-LOGS-AUDIT.md) |
+| <a id="r1333"></a> [R1333](RESULTS-1201-1400.md#r1333) | In the exact separated free mixed D(-1)/D3 common-DD oscillator family, the complete retained mixed level projector is covariantly fixed and the Ramond… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d451/SOURCE.md) |
+| <a id="r1334"></a> [R1334](RESULTS-1201-1400.md#r1334) | On compact safe canonical lower sphere/disk/annulus cells, meromorphic beta-gamma Wick recursion and separated PCO residues give Gaussian-polynomial… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d451/GHOST-NORM.md) |
 
 ## Details
 

@@ -7164,3 +7164,11 @@ why = "Independent actual PCO/sewing check and finite contact diagnostic for the
 [[skip]]
 result = "R1332"
 why = "Independent confirmation of D431 neutral consistency coefficients using known EFT matching and anticipated modular totals. Not a charged result or novelty claim."
+
+[[skip]]
+result = "R1333"
+why = "Scoped exact free-source transport diagnostics built from known SWY Clifford and MSV homotopy ingredients; no physical marked matching or priority claim."
+
+[[skip]]
+result = "R1334"
+why = "Scoped compact canonical ghost norm using standard bosonisation, free-ghost determinants and Gaussian bounds; not a proof of the full physical quantum chain and no priority claim."

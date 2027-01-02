@@ -11301,3 +11301,21 @@ checked = "again"
 claim = "Independent leading noncompact D3 EFT matching reproduces D431's six neutral logarithmic coefficients: in the D⁴F⁴, D²RF² and R² channels the open loop and bulk exchange each give (2π⁴,π/2,1/2), with the mixed bulk exchanged terms π/3 and π/6. All total ratios to the respective disk slopes are 6/(πy)."
 why = "Independent DBI, unitarity/anomaly, crossed graviton and bulk two-form tensor calculation, exact parameter/angular integral controls and separate read of the original D431 calculation. The two-form term was checked, not fitted to the target."
 weak = "Neutral leading low-energy log with stipulated common canonical normalization and noncompact matching. Not a string annulus finite-part calculation or charged coefficient. Cutoff-to-modulus matching remains conditional; the totals were anticipated by modular invariance. No novelty or specialist claim."
+
+[[result]]
+id = "R1333"
+exploration = "explorations/five-track-audit/g49-subleading/d451/SOURCE.md"
+status = "conditional"
+checked = "read"
+claim = "In the exact separated free mixed D(-1)/D3 common-DD oscillator family, the complete retained mixed level projector is covariantly fixed and the Ramond picture map is affine in displacement. The differentiated finite-stub homotopy fixes the complementary endpoint and numerator contacts; the geometric scalar NS and R mass Hessians cancel. A nonzero angular inverse-matrix/Yukawa derivative is lost by freezing sources when making the normal mass constant."
+why = "Actual SWY (2.16–26), (A.5–7), (A.44) and MSV canonical open homotopy; exact Clifford and determinant matrix calculation, Gaussian source derivative and transported dual-frame identities. Independent hostile reader verified the homotopy and angular inverse sign."
+weak = "Free quadratic geometry only. Physical finite-wave source matching, full interacting massive/vertical vertices, exceptional DD sector and arbitrary nonuniform cuts not established. No priority or physical half-order claim."
+
+[[result]]
+id = "R1334"
+exploration = "explorations/five-track-audit/g49-subleading/d451/GHOST-NORM.md"
+status = "conditional"
+checked = "read"
+claim = "On compact safe canonical lower sphere/disk/annulus cells, meromorphic beta-gamma Wick recursion and separated PCO residues give Gaussian-polynomial oscillator coefficient tensors with a normalised absolute majorant after sufficiently long positive-level stubs. Adaptive compact vertical packets share the bound. The R dual zero occupations satisfy linear positive-level bounds from the integrated or boundary ghost-number anomaly, allowing temporary zero-mode damping to be undone with reserved true-level stubs."
+why = "Explicit vacuum Green uniqueness, ordinary probe recursion, disjoint exact ghost residues and finite parts, compact safe paths, factorial-normalised Bargmann and exterior Gaussian bounds, canonical picture anomaly counts. Two independent hostile readers checked the scoped derivation; exact fixture script passed."
+weak = "Compact safe-cell and canonical picture assumptions only; not a proof of common physical section safety as stubs vary, degeneration-collar uniformity, interacting matter-twist vertices or marked source transport. Standard BCFT/Gaussian ingredients, no priority claim."

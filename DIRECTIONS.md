@@ -377,6 +377,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D449 · Can compact mixed string cells and the far displacement shell be uniformly matched?](#d449) | Done | At charge one and relative square-root order, can the hard B1,3 degree-seven momentum jet and its translation/tilt source be controlled in one finite-stub prescription? |
 | Not yet | [D45 · How much randomness do the two Bell settings need?](#d45) | Done | For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other? |
 | Not yet | [D450 · Do the missed scalar disk and neutral logarithm checks survive common sewing and independent normalization?](#d450) | Done | Does the D431 half-order repair's two-scalar mixed disk remain momentum independent when its physical D3 and mixed collars and PCO transition are retained, and do the three neutral logarithms have the stated open/bulk normalization? |
+| Not yet | [D451 · Can the separated mixed string source and compact ghost sewing be transported together?](#d451) | Done | Can all finite-stub derivatives of the separated mixed NS/R free source be controlled in common canonical frames, and can compact-cell superghost sewing admit compatible all-level oscillator bounds? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
 | Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
@@ -5836,6 +5837,22 @@ Does the D431 half-order repair's two-scalar mixed disk remain momentum independ
 - **What we saw:** D431's referee found a missing half-order sector and left its own repair without a second reader. D449 isolates the need for actual common collar transport.
 - **Closest published work:** D431 REFEREE-MICRO, MICRO-CURVATURE and NEUTRAL-LOGS; D449 COLLARS; D315; SWY 2602.21281v1, Sen/Witten 1504.00609, LSWY 1503.02077v3. Searched: 2 January 2027: related.py with alternate names, primary mixed disk/twist, OSFT vertical integration, Born–Infeld and neutral EFT sources.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d450/README.md](explorations/five-track-audit/g49-subleading/d450/README.md)
+
+<a id="d451"></a>
+### D451 · Can the separated mixed string source and compact ghost sewing be transported together?
+
+**Not scored yet · Done**
+
+Can all finite-stub derivatives of the separated mixed NS/R free source be controlled in common canonical frames, and can compact-cell superghost sewing admit compatible all-level oscillator bounds?
+
+- **Why it matters:** D449 narrowed the physical B1,3 locality and Ward boundary obstruction to actual common source transport and the remaining mixed ghost degeneration corners. This advances two concrete free and compact ingredients without assuming the physical source identification.
+- **First step:** Differentiate the exact free mixed BRST homotopy, retaining Ramond numerator and stub marks; independently examine the compact beta-gamma Green operator with vertical insertions and weighted oscillator sums.
+- **What would kill it:** A nonuniform ghost zero-mode count, noncovariant frame derivative, or missing finite-stub source companion defeats the respective scoped claim.
+- **How it ended:** R1333: exact separated geometric free mixed source Hessian, differentiated canonical homotopy and angular Yukawa transport test. R1334: compact safe-cell canonical ghost coefficient majorant with exact PCO contact recursion, vertical packets and R zero-mode level bound. Actual complete interacting marked quantum section and physical source normalisation remain open.
+- **Grows from:** [G49](PAPERS.md#g49)
+- **What we saw:** Andrew authorised continued parallel native Dot investigations of the physical theorem.
+- **Closest published work:** D383 BV-BACKGROUND, D386 SEAM-UNIFORM, D410 SOURCE-TRANSPORT, D447–D449; SWY 2602.21281v1, MSV 1907.10632v2. Searched: 2 January 2027: live branch and prior repo inspection, primary literature; no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d451/README.md](explorations/five-track-audit/g49-subleading/d451/README.md)
 
 <a id="d47"></a>
 ### D47 · Do the B and C contributions agree exactly at finite rank?
