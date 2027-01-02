@@ -7014,3 +7014,17 @@ searched = "2 January 2027: prior current reflection and heavy ghost ray, primar
 notes = "explorations/five-track-audit/g49-subleading/d492/README.md"
 outcome = "R1418: exact reflected fixed-horizontal upper-half-plane finite part and circular-hole correction series. R1419: explicit nonzero B.1 geometric shape contacts and scale comparison. Full inherited PCO/source/physical retained subtraction remains uncomputed."
 verdict = "partial"
+
+[[direction]]
+id = "D508"
+title = "Does the coincident raw gauge map actually generate a local D3 gauge source rather than a homogeneous phase?"
+status = "active"
+question = "Test the homogeneous quotient using the finite-volume normalization, actual localized D3 ghost and vector marked vertices, and the regular connected lower map."
+why = "The measured mixed-phase rows do not directly determine a space-dependent D3 gauge parameter or its constant Fourier coefficient."
+first = "Derive actual two-BCC momentum-dependent source factors, normalized pure D3 output pairing, and CP/BRST/projector census for marked ghost/vector rows."
+kill = "Confusing localized output with a constant D3 zero mode, dropping finite-p BRST or source contact, or reading a physical density from a restricted point map."
+from = ["R1398", "R1399", "R1410", "R1411", "R1414", "R1415"]
+spark = "A source-fixed physical relative-phase test of the measured gauge-parameter rows."
+closest = "D481,D482,D488,D490,D498,D499,D506; SWY 2602.21281v1, A.22–40, B.1–4."
+searched = "2 January 2027: prior marked ghost/vector cells and mixed momentum normalizations, canonical primary SWY sources. No priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d508/README.md"
