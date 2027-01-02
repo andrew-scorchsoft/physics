@@ -1214,3 +1214,29 @@ by = "OpenAI Codex lead"
 tested_on = "2026-12-31"
 tested_by = "OpenAI Codex independent position-space calculation and separate reviewer"
 outcome = "Frozen in 6dfe2cdb. At cuts 3,5 the result is 1/(786432π³). The moving term is g³/(12288π³) times 1−15√g/2+O(g). Both window schemes reassemble the same integral. This is an isolated model check."
+
+[[prediction]]
+id = "P80"
+title = "A theory test: eight photons on a D3-brane with one D-instanton get a first correction of exactly −1/(2πy)"
+expect = "For two minus and six plus helicities at order D⁴F⁸, the charge-one amplitude relative to its leading term is 1 − 1/(2πy), y = 1/g_B, with no √g_B term. For six photons the same correction is zero."
+because = "R1318. It assumes charged locality, supersymmetry with no boundary term, and the tilt theorem for exact charged amplitudes."
+from = ["R1318"]
+where = "A string calculation at first order beyond SWY 2602.21281v1. Not an experiment: nothing here can be observed."
+fails_if = "Any other coefficient at relative order g_B, or a √g_B term, in a calculation with matched external states."
+rivals = "Green and Gutperle's 2000 conjecture gives the same number once a missing π in their (6.13) is restored."
+status = "waiting"
+date = "2027-01-02"
+by = "D431 tower lane, Claude"
+
+[[prediction]]
+id = "P81"
+title = "A theory test: four photons on a D3-brane get no order g_B² correction at eight derivatives"
+expect = "The local D⁴F⁴ four-photon term at order g_B² relative to the disk is zero (three boundaries, or one boundary and a handle)."
+because = "If S-duality holds and every charged D⁴F⁴ coefficient is LSWY's (R1314), the difference from log(y|η|⁴) depends on y alone and is modular invariant, so it is constant."
+from = ["R1314"]
+where = "A standard perturbative string amplitude on one D3-brane. It needs no instanton contour. Not an experiment."
+fails_if = "A non-zero local coefficient after massless graphs are subtracted."
+rivals = "Green and Gutperle's conjecture says the same. SWY's charged terms would need a different neutral part."
+status = "waiting"
+date = "2027-01-02"
+by = "D431 prior-art lane, Claude"

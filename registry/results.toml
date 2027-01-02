@@ -10671,7 +10671,7 @@ status = "conditional"
 checked = "again"
 claim = "For holomorphic minimal surfaces in flat ambient geometry within the stated pure quartic second-fundamental-form basis, a χ-normalized hypersurface/product contrast separates the quartic curvature term from Euler ambiguity; raw Euler and signature Hilbert-point index contrasts do not reproduce the required scattering calibration."
 why = "Exact Gauss/Ricci contractions, rational shape fixtures, index generating series and primary source checks."
-weak = "Other CY/compactification source terms, physical marked geometric free energy and contact/massless determinant subtraction not established."
+weak = "Other CY/compactification source terms, physical marked geometric free energy and contact/massless determinant subtraction not established. The Hilbert-point obstruction is removed in R1316, which uses the count for a rank-two normal bundle."
 
 [[result]]
 id = "R1257"
@@ -11123,3 +11123,73 @@ checked = "read"
 claim = "At fixed positive FI, the generic-mass equivariant Chern–Weil density on the actual centred rank-three Hilbert scheme has signed exhaustion 4/3 (core), 3c/2 (2+1 end), and c²/6 (fully separated cone), with c=(a−M)(b−M)/(ab). Fixed separated rank-four 2+2 and 2+1+1 tubes give 9c/8 and 3c²/4."
 why = "Carron's QALE product charts, equivariant connection and torus-form transgression, explicit anisotropic EH tightness, weighted Jacobi Gaussian and disjoint angular partition. A hostile AI reader checked the comparison and requested smoothing and counting clarifications; arithmetic checks cover the angular powers and coefficients."
 weak = "The total partition polynomial is known from Carlsson–Okounkov and the bulk divisor sum from DHK and R748; the additional assignment is signed geometric boundary weight. Rank-four tube limits are iterated, not a full exhaustion; generic-mass absolute variation, full all-rank recursion and physical finite-C pushforward are not proved. Final textual refinements not separately reviewed; no specialist review."
+
+[[result]]
+id = "R1313"
+exploration = "explorations/five-track-audit/g49-subleading/d431/UNIQUENESS.md"
+status = "conditional"
+checked = "again"
+claim = "On one flat D3-brane, if charge-k amplitudes at four derivatives beyond leading order are local, gauge invariant and supersymmetric, the charged R² coefficient is a constant times e^{2πikτ}. It has no power series in the coupling. S-duality is not used."
+why = "One supersymmetric vertex per chirality fixes the one-axiodilaton amplitudes. The only way their mixed derivatives could disagree is a term built from a primitive of p₁(T)−p₁(N), and for two gravitons no gauge-invariant one exists. A second agent reached the same equation from LSWY alone, and two referees rechecked the algebra."
+weak = "Charged locality is assumed, and given it the result is a short corollary. LSWY already had R² harmonic with S-duality. The first proof had a gap that would have proved too much; the repair is the version claimed here. No Green–Schwarz-type cancellation is argued, not proved. No specialist check."
+
+[[result]]
+id = "R1314"
+exploration = "explorations/five-track-audit/g49-subleading/d431/NOTE.md"
+status = "conditional"
+checked = "read"
+claim = "If the brane may also be tilted, the charged D⁴F⁴ coefficient is LSWY's function: F_k = 4π⁴σ₋₁(k)e^{2πikτ} at every fixed k and coupling. The charge-one half-order is zero and the charge-two ratio is 3/2. With S-duality this needs no matrix integral or contour."
+why = "The soft-graviton transfer of D419 and D425 (OpenAI) joined to LSWY (3.11) and R1313. A hostile referee recomputed SWY's charge-one value and the tilt step and found no counterexample."
+weak = "Assumes charged locality, supersymmetry with no boundary term and the first-order soft theorem for exact charged amplitudes. It says what must fail if SWY's charge-two number is right. It does not prove that number wrong. Green and Gutperle conjectured the function in 2000."
+
+[[result]]
+id = "R1315"
+exploration = "explorations/five-track-audit/g49-subleading/d431/INDEX-EXACT.md"
+status = "proved"
+checked = "again"
+claim = "For a holomorphic surface in a Ricci-flat Kähler space, the disk-level D3 curvature density of Bachas, Bain and Green equals 32π²(c₂(T)−c₂(N)) at every point."
+why = "Direct expansion for one to three normal directions, flat and curved ambient space, with a bundle argument. Separate agents and scripts."
+weak = "Elementary once asked. The parity-odd partner was proposed by Compagnin and Schachner (5.12)."
+
+[[result]]
+id = "R1316"
+exploration = "explorations/five-track-audit/g49-subleading/d431/INDEX-EXACT.md"
+status = "conditional"
+checked = "again"
+claim = "Wrapping the D3 on K3, on a theta divisor in flat T⁶ or on a rigid ℙ² turns the charged coefficient into a count of D0-branes bound to a D4. The known counts all agree with σ₋₁(k) at every coupling: at charge two 324, 27 and 2, where weights 1 and 2 would give 312 and 336, 24 and 30, 3/2 and 5/2. This removes the obstruction of R1256, which used the wrong count for a rank-two normal bundle."
+why = "K3 and T⁶ indices, a direct published count for T⁶ to charge three, and the Carlsson–Okounkov integral."
+weak = "Assumes the log of the count is the local action with scattering coefficients, which is more than charged locality. The rows are one formula at several values, not separate tests. K3 and T⁶ alone leave an Euler loophole. Using Carlsson–Okounkov as the physical index is assumed."
+
+[[result]]
+id = "R1317"
+exploration = "explorations/five-track-audit/g49-subleading/d431/REFEREE-MICRO.md"
+status = "conditional"
+checked = "read"
+claim = "A direct size estimate of the one-instanton amplitude for one axiodilaton and four photons leaves a single term that could give a √g_B correction to D⁴F⁴. Its coefficient is one disk with two scalars and a stretched pair, which is exactly constant in momentum. So the correction vanishes, without S-duality or the graviton transfer."
+why = "Selection rules, SWY's scaling and an exact integral, rederived separately by the lead agent."
+weak = "Assumes finite string vertices, analyticity at this order and no supersymmetry boundary term. The first version claimed that no coefficient was needed and was FALSE: a referee found the missing term. It says nothing about R². No further referee has checked the repair."
+
+[[result]]
+id = "R1318"
+exploration = "explorations/five-track-audit/g49-subleading/d431/TOWER.md"
+status = "conditional"
+checked = "read"
+claim = "For two minus helicities and 2n photons at order D⁴F²ⁿ, the charge-k coefficient is σ₋₁(k)e^{2πikτ}P_{n−2}(4πky) with Σ P_m(a)u^m/m! = exp(au/(1+u)). Four and six photons get no correction. Eight photons get exactly one, −1/(2πky)."
+why = "Covariant derivatives of the four-photon function, the energy of a dissolved instanton, and a numerical check of the disk version. A referee could not break it."
+weak = "Green and Gutperle conjectured the six- and eight-photon functions. Linear supersymmetry alone does not give the rule: extra superspace terms exist, and from eight photons only the tilt theorem removes the one we found. No microscopic calculation beyond leading order."
+
+[[result]]
+id = "R1319"
+exploration = "explorations/five-track-audit/g49-subleading/d431/NEUTRAL-LOGS.md"
+status = "conditional"
+checked = "software"
+claim = "On one D3-brane the one-loop logarithms of R², D²RF² and D⁴F⁴ are all 6/(πy) times their disk terms. In each channel half comes from the open loop and half from bulk exchange between two disks."
+why = "Unitarity cuts, the Weyl anomaly of the photon multiplet and tree exchange, compared with the disks."
+weak = "One agent. One piece of D²RF² was found after a mismatch pointed to it. It tests the neutral sector only, and modular invariance already predicts the totals."
+
+[[result]]
+id = "R1320"
+exploration = "explorations/five-track-audit/g49-subleading/d431/check_primitive.py"
+status = "false"
+claim = "Broken translations alone exclude a non-harmonic D⁴F⁴ coefficient on a D3-brane."
+why = "The quartic primitive of p₁(T)−p₁(N) has one derivative on its barest leg, so it is invariant under constant shifts. A tilt changes it. Exact symbolic check. Our own earlier wording and one referee's said otherwise."
