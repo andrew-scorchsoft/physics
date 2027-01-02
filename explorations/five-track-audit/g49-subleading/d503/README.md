@@ -49,6 +49,7 @@ So a nonzero number in this row is a statement about coordinates. It becomes phy
 
 - No integrated four-open number. The seam term K_vert has a formula but is not expanded, and the moving local frame in the attached-PCO lower form is not evaluated.
 - No direct proof at the level of string amplitudes that K cancels against the contact cells. MSV's main identity implies it (CONJECTURE here as an explicit amplitude statement).
+- **Correction, 2 January 2027 ([D535](../d535/README.md)).** The relative sign is minus: the source is X₀(K − K_vert), plus a b-less contact. The four-open number below is now evaluated. It depends on the chart, so it is not the test. The complete row is.
 - **Smallest direct test:** the four-open functional on X₀(K+K_vert), with the moving frame, ρ_p and both orders of Y and Y\*. Compare its c\*c γμ̄W coefficient with the w\*c w²w̄ and γcλ\*wλ\*-type partner rows that D502 ties to it. A mismatch would refute the pushed-forward master equation. `check_lower_pairing.py` prints the kernel and antighost determinants needed.
 
 ## Reproduce

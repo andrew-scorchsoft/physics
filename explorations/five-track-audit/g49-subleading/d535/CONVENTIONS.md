@@ -6,7 +6,7 @@ Everything is stripped of one common overall phase (spin/cocycle, disk normalisa
 V=cJ, Y=cY_d, W=cO. External lower states D=c∂cη (ghost 3), Y (ghost 0), μ=c e^{-φ/2}ΔbarΘ (ghost 1).
 PCO (SWY A.28): X=−½e^φG + c∂ξ − ¼e^{2φ}∂η b − ¼∂(e^{2φ}ηb); the last two are written −(∂_a+2∂_A)/4 acting on η(A)e^{2φ}(a)b(a) at A=a. X·Y → +¼.
 Matter/φ/spin powers: e^{q1φ}(z)e^{q2φ}(w) ~ (z−w)^{−q1q2}; after spin/twist powers the products are rational:
-J–O: (z−x)^{-1}; J–Y_d: (z−y)^{-1}; O–Y_d: (x−y)^{-2}; J–μ, O–μ: (·)^{-1}; Y_d–Y_d: (·)^{-4}; Y_d–μ: (·)^{-1}; D carries no φ charge;
+J–O: (z−x)^{-1}; J–Y_d: (y−z)^{-1} (corrected 2 January 2027: the first version had (z−y)^{-1}, which gives X·Y = −¼); O–Y_d: (x−y)^{-2}; J–μ, O–μ: (·)^{-1}; Y_d–Y_d: (·)^{-4}; Y_d–μ: (·)^{-1}; D carries no φ charge;
 e^{2φ}(a) with J: (a−z), with O: (a−x)^2, with Y_d: (a−y)^4, with μ: (a−r), with another e^{2φ}(p): (a−p)^{-4}.
 
 **Upper disk, outgoing-node ket frame** (α=3, t=1/(2α), ρ_U=1/6):
