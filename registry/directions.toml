@@ -7570,3 +7570,15 @@ spark = "The relative half-order classification was repeated two weights higher 
 closest = "D310 and D431 in the repository; Green and Gutperle hep-th/0002011; SWY 2602.21281 §5."
 searched = "2 January 2027: PRIOR.md in the D502 folder; no computed relative correction found."
 notes = "explorations/five-track-audit/g49-subleading/d502/referees/superspace/REPORT.md"
+
+[[direction]]
+id = "D530"
+title = "Microscopic reduced spectator triplet and its Hubbard auxiliary ambiguity"
+status = "active"
+question = "What actual physical worldsheet row corresponds to the D-dependent triplet spectator rate, and does the common gauge-volume chart allow it to be read as a literal D insertion?"
+why = "D502's period referee suggests a c D z z* disk, but SWY D is an auxiliary Gaussian. D480 computed same-polarization spectator only; the actual antisymmetric tangent triplet five-open row can be compared to D529 mass-stub transport."
+first = "Derive the triplet spin factor and reference Fierz, calculate both D480 physical spectator words with common sewn cutoff, match signed leading SWY quartic Hessian and normalized auxiliary completion."
+kill = "A missing antisymmetric matter branch, wrong CP/BPZ/Schiffer orientation, uncancelled corner, or interpreting the Hubbard auxiliary as an independent string ground invalidates the proposed scope."
+from = ["R1486", "R1487", "R1488", "R1489"]
+spark = "Actual microscopic triplet companion requested by D526 period referee, distinct from ghost frame."
+closest = "D461,D463,D469,D480,D498 exact oriented spectator trees; D478 auxiliary source identity; D529 actual mixed flux mass-stub derivative; SWY 2602.21281v1 (4.10–13), (2.4),(4.1), A.28,A.36–40."
