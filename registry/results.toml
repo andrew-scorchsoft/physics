@@ -6273,3 +6273,57 @@ checked = "again"
 claim = "D480/D481/D498/D490/D488/D499 at α3 fit a=b=−4P,c=a+b,e=4P3,h=2e in the D482 reduced point-map class. Its k=1 raw B=0 relative W² parameter determinant correction is zero, its raw simultaneous centre is not trivial, and the actual raw centre normalized B=1 has A=1+δeN. The exact transported true-D3-fixed frame gives the same result; k>1 conditionally gives correction −8δP(k−1)N."
 why = "Insert independently oriented ghost/vector and two-polarization reduced neutral probes into true relative map; exact algebra R1442 and independent real-coordinate checks distinguish spectator s from relative s−c."
 weak = "Measured reduced coincident rows are conditional on homogeneous regular point map and EOM reduction. SWY leading spectator gauge-period rule has not been transported to this relative quotient; local D3 functions may have vanishing homogeneous Fourier projection. Physical gauge/source, heavy fibre and quantum BV Haar identification remain open; no c_half claim."
+
+[[result]]
+id = "R1444"
+exploration = "explorations/five-track-audit/g49-subleading/d507/README.md"
+status = "proved"
+checked = "again"
+claim = "For the full D496 pure upper R ray and D486 ordinary mixed NS positive-level A ray in the actual D504/D500 lower tree, transporting A by x=f_A(u), f′_A(u) and du/4 exactly retains all descendants; its entire A integral is elementary by the quadratic numerator over (x−z)(x−y)^2, including finite vertical pieces. The joint positive-stub lower seam estimate is uniform in both upper local radii, and the normalized action-extracted double-ray total tends to −i(I_R+I_NS)/8 as σ,t_A→0, with D500 I_R,I_NS strictly positive; thus sufficiently small positive upper coordinate radii give a nonzero selected chart component."
+why = "Actual D486 cubic and b0/L0 ray, full D504 rational Schiffer/ξ form and nonaffine transport, exact shifted compact L1/L3 and arbitrary quadratic partial fractions, actual canonical lower positive level gap and analytic joint cutoff, independently derived exact logarithmic primitive and limiting normalization; two independent hostile reviews."
+weak = "Selected ordinary double-source lower chart only; not the raised mixed R branch or complete extended BV Ward and physical source/density. Nonzero theorem is for sufficiently small positive upper local-coordinate radii, not certified sign at arbitrary finite stubs or physical coefficient."
+
+[[result]]
+id = "R1445"
+exploration = "explorations/five-track-audit/g49-subleading/d507/README.md"
+status = "numerical"
+checked = "again"
+claim = "At α=3, σ=t_A=1/6, the full two ordinary source rays on the stipulated lower chart have normalized raw A-average coefficients approximately −0.00638587543 i,+0.00201479351 i. Multiplying by actual mixed-ray t_A/4 and extracting their relative action sign gives selected total −0.000350027872 i in the shared stripped convention. This includes both ordinary tails, compact Möbius, both moving PCOs and finite ξ joins."
+why = "Converged actual mapped double-source integrals, exact leading full-A omitted s interval, independent elementary A integration matching all five pieces of the direct triple quadrature, 12 analytic spots and independent 45-digit shifted tail/vertical fixtures with alternative R Laurent contour, cutoff scans."
+weak = "Numerical selected off-shell section, not a rigorous interval sign certificate at σ=1/6 nor a physical Ward anomaly, quantum gauge density or c_half. Full raised R source and other BRST/quantum transport remain."
+
+[[result]]
+id = "R1446"
+exploration = "explorations/five-track-audit/g49-subleading/d508/README.md"
+status = "proved"
+checked = "again"
+claim = "For the specified compatible cyclic charge-one two-BCC tree the actual D3 ghost bracket output mode has Gaussian mixture magnitude 4 P3(h) u/(C3 V), h=α′p², P3 defined in section 5, no ordinary retained zero-level or 33 seam. Independent actual vector disk longitudinal coefficient has the same weighted density with free √(α′/2)p factor in magnitude, and exact transverse cancellation at all real p."
+why = "Exact BRST top ghost, CP/ghost/projector census, analytic unit K, signed lower orbit and corner homotopy, independent raw vector/ghost finite checks."
+weak = "Chosen compatible marked cells; raw probe/source normalization not common full physical BV chart or amplitude."
+
+[[result]]
+id = "R1447"
+exploration = "explorations/five-track-audit/g49-subleading/d508/README.md"
+status = "conditional"
+checked = "again"
+claim = "Constant Fourier output scales O(1/V), unlike finite local momentum mixture sampled with mixed cubic smearing; strict regular reduced closed signed anchor would require matching g=κ p_out c_g, whereas chosen raw marks with their audited signs and momentum reversal disagree. This is a matched-source/extended-algebra diagnostic, not physical gauge failure."
+why = "Actual normalized Gaussian mixture and finite volume Fourier projection, independent vector/ghost signed finite rows and conditional scalar-anchor comparison."
+weak = "Actual common source transport, auxiliary/open algebra, physical gauge volume and half-order unproved."
+
+[[result]]
+id = "R1448"
+exploration = "explorations/five-track-audit/g49-subleading/d509/README.md"
+status = "proved"
+checked = "again"
+claim = "On the actual neutral lower germs at remaining Q≤1/16, the complementary projected pure-NN logarithmic covariance gives an exact independently normalized Dirichlet-arc Fredholm determinant, with normalized correction trace norm O(d²) uniformly ell≥ell0. The D501 selected vertical primitive is C_N(Q)/d+O(d/ell²), C_N=−π² θ2(0)^4/(8 ell² η_Ded^12), with no finite constant remainder."
+why = "Exact compression modulo boundary constant, cosine logarithm diagonalization, uniform smooth covariance estimate, D476 finite-volume zero-momentum BPZ and heat normalization, theta expansions and direct independent determinant cross-check."
+weak = "The singular term is an attached-PCO collision on the selected relative form, not an ordinary physical negative-weight propagator or complete retained-packet subtraction. Actual inherited separating PCO/aux/source matching remains."
+
+[[result]]
+id = "R1449"
+exploration = "explorations/five-track-audit/g49-subleading/d509/README.md"
+status = "proved"
+checked = "again"
+claim = "The selected mixed-end primitive in the actual D483 pure-slot germs tends P_inf=−M² J/(2(1+x)), x=4v/(1+v)^2, v=Q/(4α²), p=2v/(1+v), M=π/(2K(1−x)), J=1−2x/(1−x)+4p²/(1−p²). Periodic-image energy-dual rank-one estimates show relative determinant and P/P_inf=1+O(exp(−g/2)) uniformly even Q→0. The raw mixed side is finite nonzero, and subtracting both specified endpoint primitives commonly leaves vanishing joint side and long-stub flux."
+why = "Actual Schottky and theta limits, D490 exact first-D four-bottom strip normalization, positive image energy with uniform relative trace norm, oriented moving-band boundary and complementary covariance on middle interval. Independent hostile derivation and direct Fredholm, joint-length and side numerical fixtures passed."
+weak = "Selected relative-form subtraction in the stated PCO continuation, not full physical mixed h0 projector or actual global inherited lower PCO/exceptional auxiliary and source matching. No complete quantum action or half-order result."

@@ -7584,3 +7584,27 @@ why = "Elementary determinant lemma and exact coordinate-frame transport applied
 [[skip]]
 result = "R1443"
 why = "Conditional combination of independently computed α3 marked tree rows; physical homogeneous D3/source and gauge-period normalization remain unproved."
+
+[[skip]]
+result = "R1444"
+why = "Exact full ordinary double-source local tree and elementary primitive in one inherited chart, using standard BPZ/BRST/local CFT; no completed physical Ward or priority claim."
+
+[[skip]]
+result = "R1445"
+why = "Numerical selected two-ray off-shell chart value, not full quantum physical source or a half-order proof."
+
+[[skip]]
+result = "R1446"
+why = "Established CFT/BV machinery in a specified marked chart; no priority or physical claim."
+
+[[skip]]
+result = "R1447"
+why = "Conditional matched-source diagnostic, not the physical extended algebra or full density."
+
+[[skip]]
+result = "R1448"
+why = "Complementary relative Gaussian determinant and selected collision coefficient with known local BPZ normalization; not physical complete annulus result."
+
+[[skip]]
+result = "R1449"
+why = "Exact selected mixed-end flux and uniform relative image estimate, conditional physical projector/source identification not established."

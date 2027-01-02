@@ -31,7 +31,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
 - [R1201-1400](RESULTS-1201-1400.md) (193 records)
-- [R1401-1600](RESULTS-1401-1600.md) (42 records)
+- [R1401-1600](RESULTS-1401-1600.md) (48 records)
 
 ## Index
 
@@ -1411,6 +1411,12 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1441"></a> [R1441](RESULTS-1401-1600.md#r1441) | Under the specified local compatible completion, the actual compact elementary quantum-cell gain is exactly the opposite of the sewn loss for D501's… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d505/README.md) |
 | <a id="r1442"></a> [R1442](RESULTS-1401-1600.md#r1442) | For D482's specified regular truncated equivariant U(k)×U(1) parameter map, the true-centre quotient in raw B=0 has real determinant ∏_i d_i[1−δcΣ_i λ_i/d_i]∏_{i<j}|1+δ(aλ_i+bλ_j)|², d_i=1+δ(a+b)λ_i, with first correction δ[k(a+b)−c]tr M. Exactly det G=Z_B det F for Z=F^-1(I,1); the true F3=0 frame shift and any alternate linear raw complement have the displayed exact rank-one determinant identities. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d506/README.md) |
 | <a id="r1443"></a> [R1443](RESULTS-1401-1600.md#r1443) | D480/D481/D498/D490/D488/D499 at α3 fit a=b=−4P,c=a+b,e=4P3,h=2e in the D482 reduced point-map class. Its k=1 raw B=0 relative W² parameter determinant… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d506/README.md) |
+| <a id="r1444"></a> [R1444](RESULTS-1401-1600.md#r1444) | For the full D496 pure upper R ray and D486 ordinary mixed NS positive-level A ray in the actual D504/D500 lower tree, transporting A by x=f_A(u),… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d507/README.md) |
+| <a id="r1445"></a> [R1445](RESULTS-1401-1600.md#r1445) | At α=3, σ=t_A=1/6, the full two ordinary source rays on the stipulated lower chart have normalized raw A-average coefficients approximately… | 🔢 Numerical | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d507/README.md) |
+| <a id="r1446"></a> [R1446](RESULTS-1401-1600.md#r1446) | For the specified compatible cyclic charge-one two-BCC tree the actual D3 ghost bracket output mode has Gaussian mixture magnitude 4 P3(h) u/(C3 V),… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d508/README.md) |
+| <a id="r1447"></a> [R1447](RESULTS-1401-1600.md#r1447) | Constant Fourier output scales O(1/V), unlike finite local momentum mixture sampled with mixed cubic smearing; strict regular reduced closed signed… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d508/README.md) |
+| <a id="r1448"></a> [R1448](RESULTS-1401-1600.md#r1448) | On the actual neutral lower germs at remaining Q≤1/16, the complementary projected pure-NN logarithmic covariance gives an exact independently… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d509/README.md) |
+| <a id="r1449"></a> [R1449](RESULTS-1401-1600.md#r1449) | The selected mixed-end primitive in the actual D483 pure-slot germs tends P_inf=−M² J/(2(1+x)), x=4v/(1+v)^2, v=Q/(4α²), p=2v/(1+v), M=π/(2K(1−x)),… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d509/README.md) |
 
 ## Details
 
