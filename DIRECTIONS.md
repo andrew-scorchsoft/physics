@@ -386,6 +386,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D457 · Does the closed Killing gauge parameter identify the physical anchored scalar source?](#d457) | Done | Can the actual RNS open-closed gauge law and descended Killing current derive the anchored D3 affine scalar, and does quantum BV light integration preserve the full source transformation? |
 | Not yet | [D458 · Can the one-pair marked annulus have a uniform hard jet in the charged locality test?](#d458) | Done | Can the actual P=1 W,Wbar plus one ordinary D3 wave annulus and its simultaneous mixed, NN, DD and closed collars have a tame real-displacement hard bound through seven external momentum derivatives? |
 | Not yet | [D459 · Does the actual extra large Killing gauge mark leave a target-space boundary in the hard tilt identity?](#d459) | Done | Can the D457 large anchored tilt parameter be removed in the actual extra metric-mark hard Ward amplitude after common light subtraction, or does a massless shell prevent this? |
+| Not yet | [D460 · How many independent ordinary momenta can a charged mixed disk carry?](#d460) | Done | For every D447-admitted disk with P≤4 external mixed pairs, can stable coloured sewing graphs and actual compact projector Gaussian estimates control all tangent integrations and degree-seven jets? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
 | Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
@@ -5989,6 +5990,22 @@ Can the D457 large anchored tilt parameter be removed in the actual extra metric
 - **What we saw:** Andrew wanted continuing parallel native research towards the real physical light–gravity proof; D457's local Killing current and incomplete quantum source exposed an actual large-gauge limit.
 - **Closest published work:** D447, D449, D451, D452, D453, D456 P0, D457 KILLING; MSV 1907.10632v2 §§1–2,5; Sen 1609.00459 §4, 2002.04043 §§2–3, 1508.02481 (2.34–38); SWY 2602.21281v1. Searched: 2 January 2027: targeted prior repository source/locality paths and primary SFT Wilsonian, free ghost and Ward sources. Known Fourier/Green and Goldstino ingredients; no priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d459/README.md](explorations/five-track-audit/g49-subleading/d459/README.md)
+
+<a id="d460"></a>
+### D460 · How many independent ordinary momenta can a charged mixed disk carry?
+
+**Not scored yet · Done**
+
+For every D447-admitted disk with P≤4 external mixed pairs, can stable coloured sewing graphs and actual compact projector Gaussian estimates control all tangent integrations and degree-seven jets?
+
+- **Why it matters:** D458 provides an exact P1 Gaussian and general local-circle covariance. P2 and the source-free higher BCC disks may have multiple mixed arcs and ordinary NN bridges without topological graph loops.
+- **First step:** Contract DD/mixed edges, use cyclic BCC incidence and the mixed forest to count Dinst-bearing components, prove exact tangent incidence rank and P2 lower-disk classification, and combine with actual internal-radius covariance and retained source budget.
+- **What would kill it:** A stable disk tree with more than P−1 independent NN momenta, a P2 maximal-rank lower mixed disk with more than two BCC, or a remaining projected Gaussian/source-weight obstruction in the stated chart.
+- **How it ended:** R1354: exact tangent rank 4(C−1)≤4(P−1) by mixed forest incidence, maximal-rank two-BCC lower disks, P2 one-path case. R1355: every D447-admitted P0–4 disk class has a joint projected tangent Gaussian and degree-seven real retained jet in the specified regular common geometric hard-section/tame source chart, with explicit exterior moment margin. Other topologies and actual physical source matching remain.
+- **Grows from:** [R1328](RESULTS.md#r1328), [R1334](RESULTS.md#r1334), [R1344](RESULTS.md#r1344), [R1349](RESULTS.md#r1349), [R1350](RESULTS.md#r1350)
+- **What we saw:** Andrew's continuing Dot research requested genuine physically motivated progress on D431 locality, not only restricted algebra.
+- **Closest published work:** D447, D449, D451–452, D456 P0-ANNULUS, D458 P1-ANNULUS; SWY 2602.21281v1; MSV 1907.10632v2 §§2,5. Searched: 2 January 2027: tools/active.py and related.py, primary SWY mixed spectrum/field weights and geometric open/closed sewing; inherited D458 real Gaussian review. No priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d460/README.md](explorations/five-track-audit/g49-subleading/d460/README.md)
 
 <a id="d47"></a>
 ### D47 · Do the B and C contributions agree exactly at finite rank?

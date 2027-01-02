@@ -5114,6 +5114,8 @@ Every result that still stands is either above or here.
 | [R1351](RESULTS.md#r1351) | Explicit large-gauge Fourier/Green and massless-subtraction diagnostic for D457's unresolved boundary, using standard kernels and moments. It rules out a shortcut, not an actual charged anomaly or a priority claim. |
 | [R1352](RESULTS.md#r1352) | Conditional extra-mark moment and regular hard topology bound extends earlier scoped D447/D456 estimates; physical quantum source/contour and full marked section open. |
 | [R1353](RESULTS.md#r1353) | Independent tree relative normalization of the established ghost/Goldstino projection mechanism (Sen, Billo and SWY). Not an independent priority or physical quantum claim. |
+| [R1354](RESULTS.md#r1354) | Specific coloured disk incidence/rank lemma useful for the charge-one hard graph proof; ordinary graph arithmetic, no standalone priority or amplitude claim. |
+| [R1355](RESULTS.md#r1355) | Conditional geometric disk-locality bound with the actual physical source matching still open. Established covariance and sewing machinery, no priority claim. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |

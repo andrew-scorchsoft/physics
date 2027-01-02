@@ -6484,3 +6484,19 @@ searched = "2 January 2027: targeted prior repository source/locality paths and 
 notes = "explorations/five-track-audit/g49-subleading/d459/README.md"
 outcome = "Exact longitudinal massless torque dipole survives the large gauge shell; full common short subtraction restores its vanishing, with additional tangent-delta, packet and shrinking-gap limit diagnostics. The extra unscaled B2,2 finite-polynomial retained moment and regular P0 hard graph bound suffice for an anchored or jointly tested Gaussian shell under stated assumptions. The canonical Goldstino tree dual disk independently checks relative magnitude and reflected signs. Full quantum physical Ward and matching remain open (R1351–53)."
 verdict = "partial"
+
+[[direction]]
+id = "D460"
+title = "How many independent ordinary momenta can a charged mixed disk carry?"
+status = "done"
+question = "For every D447-admitted disk with P≤4 external mixed pairs, can stable coloured sewing graphs and actual compact projector Gaussian estimates control all tangent integrations and degree-seven jets?"
+why = "D458 provides an exact P1 Gaussian and general local-circle covariance. P2 and the source-free higher BCC disks may have multiple mixed arcs and ordinary NN bridges without topological graph loops."
+first = "Contract DD/mixed edges, use cyclic BCC incidence and the mixed forest to count Dinst-bearing components, prove exact tangent incidence rank and P2 lower-disk classification, and combine with actual internal-radius covariance and retained source budget."
+kill = "A stable disk tree with more than P−1 independent NN momenta, a P2 maximal-rank lower mixed disk with more than two BCC, or a remaining projected Gaussian/source-weight obstruction in the stated chart."
+from = ["R1328", "R1334", "R1344", "R1349", "R1350"]
+spark = "Andrew's continuing Dot research requested genuine physically motivated progress on D431 locality, not only restricted algebra."
+closest = "D447, D449, D451–452, D456 P0-ANNULUS, D458 P1-ANNULUS; SWY 2602.21281v1; MSV 1907.10632v2 §§2,5."
+searched = "2 January 2027: tools/active.py and related.py, primary SWY mixed spectrum/field weights and geometric open/closed sewing; inherited D458 real Gaussian review. No priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d460/README.md"
+outcome = "R1354: exact tangent rank 4(C−1)≤4(P−1) by mixed forest incidence, maximal-rank two-BCC lower disks, P2 one-path case. R1355: every D447-admitted P0–4 disk class has a joint projected tangent Gaussian and degree-seven real retained jet in the specified regular common geometric hard-section/tame source chart, with explicit exterior moment margin. Other topologies and actual physical source matching remain."
+verdict = "partial"

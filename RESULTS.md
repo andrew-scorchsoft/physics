@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (147 records)
+- [R1201-1400](RESULTS-1201-1400.md) (149 records)
 
 ## Index
 
@@ -1322,6 +1322,8 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1351"></a> [R1351](RESULTS-1201-1400.md#r1351) | For the large anchored rotation λ_R=ρ(r/R) Ωx, a longitudinal massless torque-dipole tensor with divergence −Ω′∂δ gives exact shell −2 Tr(ΩᵀΩ′) even… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d459/README.md) |
 | <a id="r1352"></a> [R1352](RESULTS-1201-1400.md#r1352) | For the extra unscaled metric B2,2 tilt mark in the stated canonical finite polynomial chart, explicit exponent r≥0 and relative budget two give E≤2,… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d459/README.md) |
 | <a id="r1353"></a> [R1353](RESULTS-1201-1400.md#r1353) | The zero-momentum canonical raised Ramond antifield on the mixed closed gauge/open D-instanton disk yields a nonzero Goldstino source projection of… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d459/GOLDSTINO.md) |
+| <a id="r1354"></a> [R1354](RESULTS-1201-1400.md#r1354) | For a stable open degeneration tree of an actual mixed disk with 2P external BCC and at most one bulk mark, contract DD/mixed edges. There are C≤P… | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d460/DISK-TREES.md) |
+| <a id="r1355"></a> [R1355](RESULTS-1201-1400.md#r1355) | All P0–4 disk classes permitted by D447's finite power budget have jointly controlled projected tangent q Gaussian and degree-seven real retained jets… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d460/DISK-TREES.md) |
 
 ## Details
 

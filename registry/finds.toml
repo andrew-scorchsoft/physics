@@ -7240,3 +7240,11 @@ why = "Conditional extra-mark moment and regular hard topology bound extends ear
 [[skip]]
 result = "R1353"
 why = "Independent tree relative normalization of the established ghost/Goldstino projection mechanism (Sen, Billo and SWY). Not an independent priority or physical quantum claim."
+
+[[skip]]
+result = "R1354"
+why = "Specific coloured disk incidence/rank lemma useful for the charge-one hard graph proof; ordinary graph arithmetic, no standalone priority or amplitude claim."
+
+[[skip]]
+result = "R1355"
+why = "Conditional geometric disk-locality bound with the actual physical source matching still open. Established covariance and sewing machinery, no priority claim."
