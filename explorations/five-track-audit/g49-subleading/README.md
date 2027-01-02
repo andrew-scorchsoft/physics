@@ -1,5 +1,7 @@
 # D295: first subleading single-instanton D4F4 correction
 
+**Current research status and reading order:** use [START-HERE.md](START-HERE.md) and the relevant [ROUTES.md](ROUTES.md) row. The D295 text below is the preserved historical starting point, not the current proof status.
+
 31 December 2026. Five native OpenAI Dot investigations, followed by fresh independent reviewers of the modular deformation, power counting, radial response and metric-cancellation proof. Starts from merged [#157](https://github.com/andrew-scorchsoft/physics/pull/157). No human specialist check, no physical coefficient claimed. The reason to do this is to test a genuinely independent prediction of Green–Gutperle rather than to repeat the leading-order boundary calculation.
 
 ## Decision

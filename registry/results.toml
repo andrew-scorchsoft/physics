@@ -6525,3 +6525,93 @@ checked = "again"
 claim = "In the specified D502 full constant-source invariant rank-one cone complex, exact Q and original-prime ranks agree: projected dimension C0=740, rank d^-1=164, rank d^0=572, unrestricted H0=4; stacked true topology constraint rank626, rank BA=50, allowed dimension114. Every one of 212 lifted exact allowed-closed generators (98 projection redundancies) has an explicit exact image preimage; all quotient redundancies annihilate differential and forbidden projection. No nontrivial topology-allowed class."
 why = "Same fully uncompressed characteristic-zero and finite-prime certificates, exact cone evaluation, kernel redundancy and explicit preimage verification, independent hostile review."
 weak = "Formal specified projected finite multiplet only, not full physical gauge/closed/source chart, quantum QME, spectator complex or c_half."
+
+[[result]]
+id = "R1472"
+exploration = "explorations/five-track-audit/g49-subleading/d521/README.md"
+status = "proved"
+checked = "again"
+claim = "At a single active tangent-null photon u=Fdot s⊗t is slash-k closed. Canonical finite-k closed RNS/NSR gh1 gauge parameter is nevertheless not Q_Bclosed (Y→kV injective); no higher-level free regular completion in that picture. Actual N1M1 broken D3 source has unchanged null Koba normalization −½ cR in the common raw convention, and descendant QΛ's whole open tilde gh2 ground projection vanishes by uΓk=0. Full on-shell N1M2 tree with Λ_-(0),A(k),G t0(-k) and X0Y attached gives πi/2 q contour; actual no-b R endpoint gh3/ground and massive inventory permits the transport. Using raw tilde A=2sqrt(2α′)A_phys and SWY A.44, u=πα′FΓΓγ/2=i f·σγ cancels the open gaugino ground source at finite null k."
+why = "Exact chiral null spinor and ghost/picture census, actual D459/D510 disk dual and reflection, BRST-closed absolute t0 at h0, canonical contour and positive-level decay, T-dual SWY normalizations; independent hostile review."
+weak = "Single photon linear pure D3 tree, not a finite-k closed Killing parameter, general nonlinear flux background, hard-only subcell, physical H7/LSZ or full Ward. Common orientation/phase must be transported."
+
+[[result]]
+id = "R1473"
+exploration = "explorations/five-track-audit/g49-subleading/d521/README.md"
+status = "proved"
+checked = "again"
+claim = "For actual small off-null pure D3 N1M1 source T=P_ground[Λ_+;]^o the bare tilde gh1 ground has only absolute t1=c0β0R, so Gb0T=0 identically at finite momentum. No-base-moduli MSV Ward sign yields P[QΛ;]^o=Q_BT. At h=α′k²≠0 the exact cancelled propagator b0G P[QΛ;]^o/h=GT, not zero. The complementary short/long factors are (1−e^(-T_s h))GT and e^(-T_s h)GT: the finite contact changes allocation with order of limits but their sum is fixed."
+why = "Actual canonical gh2 tester φ/bc census, D474/D497 finite-p X0 relative β1 vanishing, MSV gauge covariance and {Q,b0}=L0, exact fixture and independent hostile signs."
+weak = "Selected pure D3 ground bridge in a common linear source chart; other physical closed/mixed/quantum cells and nonlocal soft graphs remain. Not a half-order result or double-counted additional improvement."
+
+[[result]]
+id = "R1474"
+exploration = "explorations/five-track-audit/g49-subleading/d522/README.md"
+status = "proved"
+checked = "again"
+claim = "On the flat pure D3 BCFT with tangent photon marks only, T=Ω(-1)^F_L gives dotted Λ_- +i, Λ_+ −i, photon −1. Normal Spin(6) restricts the ghost's normal Weyl rep N to pair with testers Nbar. All canonical R gh1 and gh2 ground testers Nbar have phase +i: c0 invariant, relative γ0 branch spans by generic off-null tangent slash Q_B−h c0 and phase extends to null. Hence in a common T- and Spin(6)-equivariant MSV tree, the complete bare tilde gh1 ground of direct Λ_- A1 A2 and linear-compensator Λ_+[F_i] A_j vanishes, including the canonical X0 image. The QΛ_+ A_j descendant's complete tilde gh2 ground similarly vanishes. More generally direct even and broken odd additional photon counts are forbidden; the D521 linear broken contact is still allowed."
+why = "Actual D370 Goldstino disk calibration and normal chirality, SWY 2.21, KW central charge action, complete canonical/tilde ground and generic slash invertibility, exact fixture and independent hostile review."
+weak = "Pure D3 tangent photon-only perturbations about zero background and common equivariant source/geometry. No claim that positive-level packets, mixed/closed/charged source or cubic actual finite-momentum source vanish, nor physical H7."
+
+[[result]]
+id = "R1475"
+exploration = "explorations/five-track-audit/g49-subleading/d522/README.md"
+status = "proved"
+checked = "again"
+claim = "The oriented N1M3 pure D3 one-ghost/two-photon/dual-R disk has two PCOs, three pair and three full-cluster faces per cyclic ordering (hexagonal angle-gap compactification), six nested corners with their actual R/NS seam X0 counts; N1M2 has two paired R endpoints. Starting with invariant lower vertices and the common D465 relative fill, reflection averages higher decorated extensions while retaining prescribed sewing boundary. Each sewn, vertical and cancelled L0 inverse term has the external T and Spin(6) phase after full paired contraction; R1474's forbidden projection cancels at any reflection-matched finite cutoff and hence in the common permitted null limit, including the quadratic use of D521's nonzero linear cancelled contact."
+why = "Exact stable angular-gap cut topology and picture/ghost counts, MSV reflected geometric sewing and D465 relative average, equivariant full BPZ inverses, projectors, Q_B, b0 and X0; independently hostile checked."
+weak = "Conditional common decorated geometry/source transport at fixed flat BCFT. No claim any single ordered term, arbitrary hard-only cut or untransported off-shell action obeys the selection; excluded unreflected contacts must not be dropped. Higher odd and full physical source/measure open."
+
+[[result]]
+id = "R1476"
+exploration = "explorations/five-track-audit/g49-subleading/d523/README.md"
+status = "proved"
+checked = "again"
+claim = "For the actual regular first-jet pure33 upper tilde Ramond source U=u+c0 beta v (ghost1), u may be a derivative of delta, while v is delta-supported by the opposite-chirality constant-A intertwiner count. In rescaled free zero modes Q(-c0 beta²u/2)=u+c0 beta G u; X0 annihilates the primitive identically at all momentum. The residual c0 beta(v−G u) is delta-supported and X0 is injective there. The smooth same-tree canonical first jet has only p·A scalar and active antisymmetric triplet; D521 fixes the triplet, giving γ_+=(πα′/2)FΓΓγ also on the affine first jet. After this actual canonical compensation the whole bare affine packet is Q-exact without dividing delta or its derivative by p²."
+why = "Literal SWY zero-mode BRST/PCO, D474 finite absolute lift, complete open tilde ghost1 ground census, Spin4×SU4 source representation and explicit distribution identities. D496 regular massive upper repair, MSV open gauge law and finite BPZ source normalization. Independent hostile sign and scope checks; exact symbolic fixture."
+weak = "Specified regular tree first-jet source after solving the actual gaugino projection, not its nonlinear flux coefficient in arbitrary SFT or finite-wave chart, global affine boundary/LSZ, closed RR, or full H4."
+
+[[result]]
+id = "R1477"
+exploration = "explorations/five-track-audit/g49-subleading/d523/README.md"
+status = "proved"
+checked = "again"
+claim = "At target P0 the even mixed CP-edge subgraph is empty on a disk tree or the sole cycle on an open-annulus degeneration; called-for pure33 delta bridges are separating pure-D3 tree leaves. The unfluxed N1M1 common reflected upper disk has whole tilde ground zero in D496's chart, and both pure33 tilde ghost1 constant g_B gamma loop slots vanish in a complete zero-flux T-equivariant source. A single ordinary closed D3 tangent first-jet delta has well-defined common T cutoff kernel with continuous-normal error O(T^-2), b0-less endpoint O(T^-3), rather than a full-momentum delta/p²."
+why = "Exact Euler/CP graph census including mixed cycle, actual D496 bare reflected source and D370 T/BPZ phases, actual pure33 spin and ghost census. Real six-normal-dimensional radial estimate and momentum delta-derivative product with homogeneous scalar L0. Independently checked."
+weak = "Specified ordinary leaf and equivariant-source claims, not every shifted vacuum, pure closed affine or mixed loop packet, arbitrary non-equivariant chart, physical constant-F correspondence, H8 or complete H4. No specialist claim."
+
+[[result]]
+id = "R1478"
+exploration = "explorations/five-track-audit/g49-subleading/d524/README.md"
+status = "proved"
+checked = "again"
+claim = "For the exact flat constant active ASD D3 boundary condensate, every bosonic massless closed one-point current is of degree at most two in the raw flux. The normalized NS tangent gluing is (1−s)I−2f, normalized transverse gluing proportional to (1+s)I, RR spin gluing and Einstein DBI/WZ currents likewise polynomial of degree ≤2. Thus the physical P0 Dinst–D3 massless cylinder pole has zero direct fourth ASD-flux derivative for every Dinst dotted Goldstino mark."
+why = "Actual constant-flux normalized boundary state and elementary ASD identity f²=−sI; independent primary-source and algebra review, exact all fourth partial fixtures."
+weak = "Physical massless pole in the constant bosonic ASD source family, not full finite-flux annulus or its off-shell analytic contact terms, source products, finite-momentum H7, or the half-order coefficient."
+
+[[result]]
+id = "R1479"
+exploration = "explorations/five-track-audit/g49-subleading/d524/README.md"
+status = "proved"
+checked = "again"
+claim = "The actual pure Dinst bosonic massless disk residue with even l≤8 retained dotted Goldstino marks has momentum degree l/2 (Green–Gutperle Eq51). After uniform D3 tangent projection, its normal Green coefficient decays as r^(-4−l/2), uniformly under the fixed polynomial massless heat split. With D514 exterior leading SWY mixed-Gaussian weighting its radial majorant is ε14 r^(l−11) ≤ ε14 r^-3. Distribute four scaled ASD marks between this cylinder (n≤2) and the leading mixed source bilinears: selected exterior shell is bounded by ε22 ∫ r^(l−11−2(4−n)) dr, worst r^-7."
+why = "Physical linearized massless disk supersymmetry ladder and conserved potential/gauge projection, exact Green10→Green6, gamma integral derivative bound and actual leading exterior Jacobian; independent hostile check and fixture pass."
+weak = "One actual connected massless P0 pole in the leading exterior weighting, fixed separation cutoff and constant source frame. Does not prove common full nonlinear physical exterior measure, massive/contact sums, large-W saddle exclusion or complete H7/H8."
+
+[[result]]
+id = "R1480"
+exploration = "explorations/five-track-audit/g49-subleading/d525/README.md"
+status = "proved"
+checked = "again"
+claim = "In the planar D3 flat-target photon-only probe with fixed nonzero active dotted common supersymmetry parameter, the actual linearized IIB κ projector forces each nonzero Fourier component of the chiral active field strength to annihilate the same two-spinor. The full derivative-free ASD DBI spin-Cayley relation v=H(f)u gives the corresponding exact affine condition for profiles. Over the complex numbers the traceless matrices annihilating a nonzero spinor form one nilpotent null line; in real Euclidean signature every such traceless anti-Hermitian difference is zero."
+why = "Primary IIB κ projector (hep-th/9705040 eq33–40), fixed flat-target Killing spinor (hep-th/9803163 §3), exact continued Clifford/Cayley/spinor rank and independent hostile review."
+weak = "Restricted flat planar active-dotted pure photon probe; derivative-free nonlinear formula, robust linearized finite-null condition in regular weak-coupling soft limit. Does not prohibit general coupled closed/scalar profiles, source-transforming Ward identity or prove any physical coefficient."
+
+[[result]]
+id = "R1481"
+exploration = "explorations/five-track-audit/g49-subleading/d525/README.md"
+status = "proved"
+checked = "again"
+claim = "Every such coherent fixed-active-charge finite-momentum photon family has zero polarized bottom (F·F)^2 tensor: all wave spinors share the same dotted line, giving all [ij]=0; at fixed nonnull constant background the wave-amplitude polynomial has degree at most two, so four-wave polarization remains zero. With no zero mode a bounded exact scoped null-line profile cannot approach a nonnull constant active flux. An explicit generic analytic four-null-momentum conserving fixture gives bottom polarization48 in the chosen spinor normalization, hence the restricted coherent BPS family cannot test the generic nonzero tensor."
+why = "Exact chiral nilpotent line and polarization algebra, real-vs-complex continuation distinction, four-spinor nonzero conserving fixture and independent hostile review."
+weak = "Limitation of one coherent background shortcut, not an obstruction to full matched source Ward/H7 or a physical anomaly; D521 finite-null co-varying contact separate. No background independence or quantum mixed measure proof."
