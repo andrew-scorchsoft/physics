@@ -1,4 +1,4 @@
-# D534 shared conventions (so independently derived pieces can be compared)
+# D535 shared conventions (so independently derived pieces can be compared)
 
 Everything is stripped of one common overall phase (spin/cocycle, disk normalisation). Relative signs and factors are NOT stripped.
 

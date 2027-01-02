@@ -7784,3 +7784,19 @@ why = "Actual chosen lower tree for a particular attached source primitive, not 
 [[skip]]
 result = "R1493"
 why = "Explicit local collar and required relative-projector ghost boundary with uncomputed paired normalization and remaining source cells."
+
+[[skip]]
+result = "R1494"
+why = "Known BV trivial-symmetry algebra applied to actual calibrated mixed and spectator masses; not an actual full string canonical map or physical period."
+
+[[skip]]
+result = "R1495"
+why = "Explicit finite leading phase-patch/marked-integral contact from standard BV change of variables and Stokes; no new generic theorem, physical gauge anomaly or full H2 claim."
+
+[[skip]]
+result = "R1496"
+why = "Standard BV and representation theory applied to the actual five reduced active generators, no generic original theorem or physical period."
+
+[[skip]]
+result = "R1497"
+why = "Finite leading marked gauge-patch invariance extends D532 to the five actual active directions; no physical MSV/source or full H2 proof."
