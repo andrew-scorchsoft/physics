@@ -6276,3 +6276,17 @@ searched = "2 January 2027: D443 and linked prior work, live branch scan, primar
 notes = "explorations/five-track-audit/g49-subleading/d446/README.md"
 outcome = "R1323 gives cutoff-uniform rank-one marked real continuum control and an independent Hamiltonian local normalization benchmark. R1324 controls a rank-two unbounded tangent sector with all other static coordinates bounded, using matched Gaussian determinants and a skew shear. The full joint rank-two far-center/holonomy continuum and physical string source/phase remain open."
 verdict = "partial"
+
+[[direction]]
+id = "D451"
+title = "Can the separated mixed string source and compact ghost sewing be transported together?"
+status = "active"
+question = "Can all finite-stub derivatives of the separated mixed NS/R free source be controlled in common canonical frames, and can compact-cell superghost sewing admit compatible all-level oscillator bounds?"
+why = "D449 narrowed the physical B1,3 locality and Ward boundary obstruction to actual common source transport and the remaining mixed ghost degeneration corners. This advances two concrete free and compact ingredients without assuming the physical source identification."
+first = "Differentiate the exact free mixed BRST homotopy, retaining Ramond numerator and stub marks; independently examine the compact beta-gamma Green operator with vertical insertions and weighted oscillator sums."
+kill = "A nonuniform ghost zero-mode count, noncovariant frame derivative, or missing finite-stub source companion defeats the respective scoped claim."
+from = ["G49"]
+spark = "Andrew authorised continued parallel native Dot investigations of the physical theorem."
+closest = "D383 BV-BACKGROUND, D386 SEAM-UNIFORM, D410 SOURCE-TRANSPORT, D447–D449; SWY 2602.21281v1, MSV 1907.10632v2."
+searched = "2 January 2027: live branch and prior repo inspection, primary literature; no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d451/README.md"
