@@ -397,6 +397,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D468 · Can a direct rigid Chan–Paton Haar quotient bypass the finite gauge ghost normalization?](#d468) | Done | At charge one, does exact linear CP conjugation with known compact phase period determine the same quantum reduced gauge density in a fixed canonical geometric SFT chart, without the nonlinear marked gauge-row map? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
 | Not yet | [D470 · Calibrate the separated mixed quartic curvature and the coincident position contact](#d470) | Done | Can the actual rank-one mixed W4 disk at finite normal displacement be differentiated and matched to the coincident two-normal-scalar contact, distinguishing the geometric boundary-current coordinate from the canonical quantum position/source map? |
+| Not yet | [D471 · Can a regular collective-position equivalence bypass explicit calculation of its unknown coordinate coefficient?](#d471) | Done | Does a true projected massive gap near coincident Dinst/D3 establish the marked finite-chi background equivalence, and which exact scalar jet combination survives cubic coordinate/density transport? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
 | Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
 | Not yet | [D52 · Where is the centre of the mean-square transition?](#d52) | Done | With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it? |
@@ -6174,6 +6175,22 @@ Can the actual rank-one mixed W4 disk at finite normal displacement be different
 - **What we saw:** Andrew asked for independent parallel progress on the actual remaining microscopic source/measure matching alongside Claude.
 - **Closest published work:** SWY 2602.21281v1 Appendix B and A.22–40; Mattiello–Sachs 1803.07500; Kiermaier–Okawa 0708.3394; D450/D463/D465/D466/D468. Searched: 2 January 2027: mixed W4 twist, finite transverse separation, boundary displacement current, local source and primary twist/marginal deformation literature. No priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d470/README.md](explorations/five-track-audit/g49-subleading/d470/README.md)
+
+<a id="d471"></a>
+### D471 · Can a regular collective-position equivalence bypass explicit calculation of its unknown coordinate coefficient?
+
+**Not scored yet · Done**
+
+Does a true projected massive gap near coincident Dinst/D3 establish the marked finite-chi background equivalence, and which exact scalar jet combination survives cubic coordinate/density transport?
+
+- **Why it matters:** D465 constructs one regular geometric family and D466 the exact linear radius map. D470 supplies a real separated quartic curvature and a noncommuting endpoint contact, while D468 leaves the nonlinear gauge density open. A finite reparametrization quotient can isolate a falsifiable common-source target without assuming an unknown coefficient.
+- **First step:** Derive the exact saturated rank-one scalar degree-six action and degree-two density quotient under equivariant cubic changes; use actual SWY normalization and Gamma moments, then examine what BV heavy transfer proves without an independently established quantum background equivalence.
+- **What would kill it:** A singular heavy or retained inverse, nonvanishing coordinate shell, or independent light deformation class defeats inference from regularity alone; scalar rank/moment mismatch defeats the proposed quotient.
+- **How it ended:** R1374: exact five-dimensional scalar correction jet modulo rank-four cubic equivariant divergences has one-dimensional invariant equal to normalized integrated moment I_m; explicit same-chart D470/D468 two-row diagnostic and common mark constraints. R1375: regular finite separated heavy jet and conditional BV transport erase unknown coordinate coefficients under the inherited shell ledger only if an actual common regular equivalence is established; gap/QME alone leaves a projected density class. Actual complete canonical six-open and gauge/source partners, nonlinear physical measure, odd/angular classes and local Ward remain open.
+- **Grows from:** [R1364](RESULTS.md#r1364), [R1365](RESULTS.md#r1365), [R1362](RESULTS.md#r1362), [R1370](RESULTS.md#r1370), [R1371](RESULTS.md#r1371), [R1372](RESULTS.md#r1372), [R1373](RESULTS.md#r1373)
+- **What we saw:** Andrew requested successive independent native Dot work on the genuinely remaining protection assumptions and stronger cross-checks rather than repeating a conditional claim.
+- **Closest published work:** D465 SOURCE-CHART, D466 EXTERNAL-STUB, D468, D470; SWY 2602.21281v1 (2.23),(2.26),(3.3),(3.7), B.11; existing D311 gauge moment; Sen–Zwiebach 2405.19421v2 §§5.5–6,6.7; MSV 1907.10632v2 §1; Kiermaier–Okawa 0708.3394 and Kishimoto–Takahashi hep-th/0506240. Searched: 2 January 2027: related.py under background independence, homological transfer and finite displacement field redefinition; primary classical marginal and quantum background/measure sources. Standard change-of-variables and Gaussian moment ingredients credited; no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d471/README.md](explorations/five-track-audit/g49-subleading/d471/README.md)
 
 <a id="d48"></a>
 ### D48 · Can we bound the signed point growth rate tightly at fixed smearing?

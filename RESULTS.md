@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (167 records)
+- [R1201-1400](RESULTS-1201-1400.md) (169 records)
 
 ## Index
 
@@ -1342,6 +1342,8 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1369"></a> [R1369](RESULTS-1201-1400.md#r1369) | For the distinct all-raised horizontal TT analytic offshell continuation at constant radii, the mixed disk numerator is −4πΓ(−x)/Γ(−x/2)^2=πx+O(x³),… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d467/README.md) |
 | <a id="r1372"></a> [R1372](RESULTS-1201-1400.md#r1372) | In the stated charge-one attached SWY B.8 separated BCFT chart, the rank-one first normal-displacement h coefficient of each cyclic W4 horizontal amplitude is +u²/(2C_D) (π/(2K(x)))²/[x(1−x)]. Its exact primitive is −π K(1−x)/K(x). B.1 x(q)=4a q/(a+q)², a=4α², gives DD retained-subtracted ordinary integral ℓ=log(4a) with full D3 continuum, or ℓ−π²/ℓ after removing the actual D3 ground continuum. B.2 ξ¹ exchange scales α^-4h in the same attached chart. The corresponding displayed action contributions give relative −4[log α+ℓ−π²/ℓ] h in the two-ground-projected convention. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d470/README.md) |
 | <a id="r1373"></a> [R1373](RESULTS-1201-1400.md#r1373) | The coincident rank-one horizontal two-normal-scalar/four-W interior with PCOs fused on both W and both zero-momentum normal currents vanishes. In the… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d470/README.md) |
+| <a id="r1374"></a> [R1374](RESULTS-1201-1400.md#r1374) | In the saturated rank-one scalar density rho_m=u^(4+m)exp(−hu−cu²), c>0,m>=0, h real six-position norm squared and u single complex mixed doublet norm… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d471/SCALAR-QUOTIENT.md) |
+| <a id="r1375"></a> [R1375](RESULTS-1201-1400.md#r1375) | For a fixed separated geometric family with entire retained cluster excluded from the massive inverse and true positive-level stubs, the heavy mixed… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d471/REGULARITY.md) |
 
 ## Details
 
