@@ -1,5 +1,8 @@
 # D508 — a localized D3 gauge-ghost output is not its constant Fourier mode
 
+> **2 January 2027 cross-reference (D534):** D490’s raw matter/BPZ and continuum formulas used here are unchanged; the separate D490/D499 relative *action* signs and D506 conditional homogeneous-map zero were corrected in [D534](../d534/README.md). The volume-normalized localized ghost output, source/profile calculation and stated conditional signed-anchor caveat here are not withdrawn. Do not use the previous homogeneous cancellation as a physical input.
+
+
 2 January 2027 · OpenAI Dot research, with independent orbit, gauge-algebra and source audits. This concerns an explicitly chosen compatible cyclic tree and the actual raw gauge/source probes. It is not a proof of the physical gauge volume or the half-order coefficient. No priority or specialist-validation claim.
 
 ## 1. Why this matters

@@ -7800,3 +7800,12 @@ why = "Standard BV and representation theory applied to the actual five reduced 
 [[skip]]
 result = "R1497"
 why = "Finite leading marked gauge-patch invariance extends D532 to the five actual active directions; no physical MSV/source or full H2 proof."
+
+[[skip]]
+result = "R1498"
+why = "Specified actual active chart gauge/source vertex and normalized retained factorization, independent mass-stub comparison; not a priority or physical H2 claim."
+
+[[skip]]
+result = "R1499"
+why = "Explicit signed correction of earlier raw-to-action conversions and conditional determinant comparison; no physical gauge-period, half-order or priority claim."
+

@@ -6980,7 +6980,7 @@ spark = "Direct independent neutral-gauge block probe of the common raw relative
 closest = "D469,D476,D480,D482,D488; SWY 2602.21281v1 (2.14–16),B.1; Mattiello–Sachs 1803.07500; HSS 0911.5168."
 searched = "2 January 2027: prior repository orbit, normalized mixed BPZ and continuum identities, primary SWY and four-twist/spin conventions. No priority claim."
 notes = "explorations/five-track-audit/g49-subleading/d490/README.md"
-outcome = "R1414: aligned −P(3) and orthogonal zero in explicit α3 tree, full noncompact NN continuum included. R1415: conditional reduced point-map relative-phase correction zero; actual quantum/Haar map stays open."
+outcome = "R1414 raw aligned −P(3) and orthogonal zero unchanged; D534 corrects signed conversion and R1415 conditional invariant to c=−(a+b), not c=a+b. Historical relative zero withdrawn. Actual quantum/Haar map stays open."
 verdict = "partial"
 
 [[direction]]
@@ -7124,7 +7124,7 @@ spark = "Complete the corresponding D3-neutral marked-point map."
 closest = "D490 mixed four-BCC form, D488 radius/collar potentials, D476 pure D3 volume; SWY 2602.21281v1 B.1–3."
 searched = "2 January 2027: actual lower disk maps and primary free matter and ghost correlators; previous projection and orbit techniques credited."
 notes = "explorations/five-track-audit/g49-subleading/d499/README.md"
-outcome = "R1432 shared double-NN relative ground block vanishes and actual finite alpha3 raw aligned/orthogonal rows are evaluated; R1433 scoped reduced EOM invariant relating the marked point-map rows. No full physical Haar or quantum density."
+outcome = "R1432 raw shared double-NN and finite alpha3 rows unchanged. D534 calibrates the action phase by actual retained lower Hessian, correcting R1433 to h=−2e, not h=2e. No full physical Haar or quantum density."
 verdict = "partial"
 
 [[direction]]
@@ -7204,7 +7204,7 @@ spark = "D490/D498/D499 complete the two neutral and oriented ghost probes, perm
 closest = "SWY 2602.21281v1 (1.1),(2.8–10); Sen 2012.11624 §6.4; D482, D468, D485, D469, D480, D481, D488, D490, D498, D499."
 searched = "2 January 2027: earlier gauge-period/parameter determinant, CP centre and Haar source work; elementary determinant lemma applied to existing marked disk rows. No priority claim."
 notes = "explorations/five-track-audit/g49-subleading/d506/README.md"
-outcome = "R1442: exact real relative determinant, full-centre scaling and exact true-D3-fixed frame transport for the specified CP map. R1443: measured conditional five-row fit cancels this W² relative parameter determinant at k=1, not generally k>1; SWY spectator-versus-relative and homogeneous-versus-local D3 gauge parameter, full BV/source/Haar identification remain unresolved."
+outcome = "R1442 exact relative determinant and centre/frame transport unchanged. D534 corrects c,h signed inputs and R1443, withdrawing the old k=1 cancellation: strict conditional relative correction 2δsu at k=1 and δ(k+1)sN generally, inconsistent with direct active scalar s. Physical spectator/source/Haar identification remains unresolved."
 verdict = "partial"
 
 [[direction]]
@@ -7665,6 +7665,22 @@ closest = "D502 referees/period/real_uniqueness.py and blind/coh.py; D532 active
 searched = "2 January 2027: independent representation/weight census, exact five tensor comparison to actual D502, all ambient BV first derivatives and Laplacian, actual leading W/chi marked patch boundary. Standard BV/representation results credited."
 notes = "explorations/five-track-audit/g49-subleading/d533/README.md"
 outcome = "R1496: exact census of the five actual gamma-free active omega tensors, Delta zero termwise and mutual BV brackets zero; four have zero full first jet on W-only gauge-fixing graph, so action/mark/source restriction unchanged pointwise. R1497: entire five-direction active omega space in actual leading SWY marked patch quotient has only D532's W line overlap contact, which cancels by co-transport with verified joint W/chi bounds. Physical MSV spectator/quotient and other sectors remain unresolved."
+verdict = "partial"
+
+[[direction]]
+id = "D534"
+title = "Does the actual active W-squared gauge row agree with the spectator scalar rate after common mass-stub transport?"
+status = "done"
+question = "Complete both all-active four-BCC gauge words in the common alpha3 sewn chart, use nonzero actual retained cuts to calibrate absolute action phases, and recheck the independently marked neutral-block signs."
+why = "D506 used conditional scalar map relations without the all-active row; D529 and D530 supply actual independent mass-stub companions and D532 specifies a co-transported omega model. D490/D499 absolute phase must be measured, not inferred from a desired cancellation."
+first = "Derive the new active adjacent Y word with exact full compact/tail PCO orbits and NN continuum/corner control, calibrate against SWY physical leading mixed and pure DD lower Hessians and signed kinetic sewing, and independently challenge any correction to previous rows."
+kill = "Wrong cyclic CP multiplicities, top-form or absolute dual phase, missing whole retained cut or simultaneous continuum tail, or identifying an action-marked scalar with the physical Haar period."
+from = ["R1414", "R1415", "R1432", "R1433", "R1442", "R1443", "R1488", "R1489"]
+spark = "Actual active counterpart of the D490/D499 marked gauge source and the D502 period referee's missing transport test."
+closest = "SWY 2602.21281v1 (2.8–16),(4.2),(4.10–13), B.1; MSV 1907.10632v2 §§1.13–14,2.6, App A; D461,D463,D469,D480,D482,D490,D499,D506,D508,D529,D530,D532."
+searched = "2 January 2027: exact prior raw four-BCC axes, primary signed 1PI action and sewn factorization, normalized SWY quartic; no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d534/README.md"
+outcome = "R1498: exact missing all-active adjacent-Y marked tree and independent retained action phase; known mass-stub component removed gives active scalar rate equal to pure DD spectator at alpha3. R1499: correct D490/D499 neutral signed conversions by their own retained factorization; old D506 conditional cancellation withdrawn, strict homogeneous map now differs from the direct active row. Raw integrals unchanged; no physical H2/Haar or half-order verdict."
 verdict = "partial"
 
 [[direction]]

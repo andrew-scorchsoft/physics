@@ -1033,7 +1033,7 @@ Evaluate the actual neutral aligned and orthogonal four-BCC gauge mark with full
 - **Why it matters:** The raw active spectator coefficients leave the D3 relative block c unknown; this actual independently normalized neutral probe tests it without assuming a physical Haar density.
 - **First step:** Derive the signed four-twist/spin tensor and CP extraction, evaluate exact compact and sewn orbit axes with continuous NN control, and compare the two polarizations in the restricted reduced EOM map.
 - **What would kill it:** Missed finite 33 continuum, wrong mixed matter/BPZ or action sign, unmatched retained/corner term, or treating the restricted EOM relation as the actual full physical map.
-- **How it ended:** R1414: aligned −P(3) and orthogonal zero in explicit α3 tree, full noncompact NN continuum included. R1415: conditional reduced point-map relative-phase correction zero; actual quantum/Haar map stays open.
+- **How it ended:** R1414 raw aligned −P(3) and orthogonal zero unchanged; D534 corrects signed conversion and R1415 conditional invariant to c=−(a+b), not c=a+b. Historical relative zero withdrawn. Actual quantum/Haar map stays open.
 - **Grows from:** [R1394](RESULTS.md#r1394), [R1395](RESULTS.md#r1395), [R1398](RESULTS.md#r1398), [R1399](RESULTS.md#r1399), [R1410](RESULTS.md#r1410), [R1411](RESULTS.md#r1411)
 - **What we saw:** Direct independent neutral-gauge block probe of the common raw relative phase.
 - **Closest published work:** D469,D476,D480,D482,D488; SWY 2602.21281v1 (2.14–16),B.1; Mattiello–Sachs 1803.07500; HSS 0911.5168. Searched: 2 January 2027: prior repository orbit, normalized mixed BPZ and continuum identities, primary SWY and four-twist/spin conventions. No priority claim.
@@ -1177,7 +1177,7 @@ Evaluate both D3 marked neutral spectator words at alpha=3 in the same true-proj
 - **Why it matters:** D490 charged and neutral D-instanton rows alone do not fix the neutral D3 contribution. Two sewn NN momenta are shared rather than independently integrated.
 - **First step:** Derive the ordered marked forms and exact NN shared-momentum current, evaluate the compact and tail orbits with genuine local maps, and reduce their EOM combination.
 - **What would kill it:** Incorrect CP or phase order, independent Gaussian damping for a common momentum, discarding actual NN continuum, or unjustified projector subtraction invalidates the row.
-- **How it ended:** R1432 shared double-NN relative ground block vanishes and actual finite alpha3 raw aligned/orthogonal rows are evaluated; R1433 scoped reduced EOM invariant relating the marked point-map rows. No full physical Haar or quantum density.
+- **How it ended:** R1432 raw shared double-NN and finite alpha3 rows unchanged. D534 calibrates the action phase by actual retained lower Hessian, correcting R1433 to h=−2e, not h=2e. No full physical Haar or quantum density.
 - **Grows from:** [R1414](RESULTS.md#r1414), [R1415](RESULTS.md#r1415), [R1402](RESULTS.md#r1402), [R1403](RESULTS.md#r1403)
 - **What we saw:** Complete the corresponding D3-neutral marked-point map.
 - **Closest published work:** D490 mixed four-BCC form, D488 radius/collar potentials, D476 pure D3 volume; SWY 2602.21281v1 B.1–3. Searched: 2 January 2027: actual lower disk maps and primary free matter and ghost correlators; previous projection and orbit techniques credited.
