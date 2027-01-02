@@ -6041,7 +6041,7 @@ verdict = "partial"
 [[direction]]
 id = "D425"
 title = "Where would the charge-two discrepancy enter the graviton conversion test?"
-status = "active"
+status = "done"
 question = "At charge two can the SWY v1 four-photon coefficient factorise with the protected curvature coefficient in the same nonsoft two-form and soft graviton experiment?"
 why = "The candidate multipliers are 1 and 3/2. A surviving physical term could also invalidate the transfer of the charge-one half-order."
 first = "Measure the two-form conversion residue in the one-bulk three-open amplitude on the charge-two cycle, and its first displacement derivative with the mixed amplitude subtracted. Keep the two separated centres and the reducible closed channel through that subtraction."
@@ -6051,3 +6051,19 @@ spark = "The first derivative in D419 fixes the polynomial left free by the cons
 closest = "D387 tests the charge-two transverse boundary. D419 tests the physical graviton and open conversion poles. SWY 2602.21281v1 (4.24), (5.3) and Compagnin and Schachner 2612.31208 §5.2."
 searched = "1 January 2027. D419 PRIOR and searches for charge-two, two-instanton and graviton amplitudes. No common charge-two conversion measurement found."
 notes = "explorations/five-track-audit/g49-subleading/d425/README.md"
+outcome = "The two ratios agree under the stated scattering assumptions. With lower weight 3/2 the photon weights 1 and 2 fail by opposite four-ray residuals ±48/5. The directly computed sphere coefficient is −3 at charge two. Its flat interpretation requires the integrated probe limit. A sourced flat-cycle calculation remains open."
+verdict = "partial"
+
+[[direction]]
+id = "D426"
+title = "Can the integrated maximal-giant amplitude hide a charged endpoint term?"
+status = "idea"
+question = "At fixed positive instanton charge can the large-radius expansion be integrated through the light-light collision and the two heavy-light endpoints at order N⁰ in the connected giant observable?"
+why = "The angular projection fixes the separated charged contact. An extra −1 at charge two after stripping the exponential would let the sphere answer −3 coexist with flat curvature weight 1."
+first = "Insert cutoffs in the radial and angular integral before taking large rank. Use the defect and bulk OPE with the half-BPS light exchanges removed. Match the mass derivative of the composite determinant to the regulated integral, keeping any contact distribution."
+kill = "A bound uniform in the cutoffs after subtracting the light exchanges and a source identity with no charged distribution would rule out this loophole. Convergence of a single contact diagram alone would not."
+from = ["R1292", "R1293"]
+spark = "D425 determines the highest angular coefficient before integration and computes the independent integrated charge-two coefficient. These operations need an order-of-limits check."
+closest = "Brown, Dorigoni and Wen 2603.20083v2, Chen, Jiang and Zhou 2602.13570v1 §5, Alday, Virally and Zhou 2611.06679v1 §4 and Chen, Du, Paul and Zhou 2607.25054v2."
+searched = "2 January 2027. Giant graviton integrated correlator, instanton, contact ambiguity, defect expansion and the citing sets in D425 PRIOR. We found no uniform charged endpoint calculation."
+notes = "explorations/five-track-audit/g49-subleading/d425/HOLOGRAPHY.md"

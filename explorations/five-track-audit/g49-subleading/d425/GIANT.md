@@ -178,7 +178,7 @@ $$
  R(z+u)-1-r\left(\frac{(-z/u)^N}{z+u}
                 -\frac{(-(z+C)/u)^N}{z+C+u}\right).
 $$
-The first part gives $\mathrm{Res}_{z=0}\,C R(z)^N/(z(z+C))$. The two tail terms give $-T$ and $1-T$, respectively, with $T=(B^{N+2}-A^{N+2})/((B-A)C^{N+1})$. For example the second uses $[z^N](z+B)^{N+1}/(z+C)=1-(A/C)^{N+1}$ and its exchange. Thus
+The first part gives $\mathrm{Res}_{z=0}\,C R(z)^N/(z(z+C))$. The two tail terms give $-T$ and $1-T$, respectively, with $T=(B^{N+2}-A^{N+2})/((B-A)C^{N+1})$. For example the second uses $[z^N]\,(z+B)^{N+1}/(z+C)=1-(A/C)^{N+1}$ and its exchange. Thus
 $$
  J_N^{(0)}
  =1+\sum_{j=0}^N \binom Nj\binom{2j}j\left(-\frac{AB}{C^2}\right)^j

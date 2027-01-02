@@ -6975,3 +6975,30 @@ why = "Known physical prediction. The proposed microscopic derivation depends on
 [[skip]]
 result = "R1288"
 why = "The target is known. The formal overlap argument uses the graded Koszul contraction and Sen’s global Ward method with an open residual space. The physical application needs joint specialist review. No priority claim."
+
+[[skip]]
+result = "R1291"
+why = "Independent reconstruction and quantitative falsifier of the D419 proposal, with a separate protected physical input. No separate priority claim."
+
+[[find]]
+id = "N329"
+title = "Fixed instanton number in the maximal-giant sphere correlator"
+size = "useful"
+results = ["R1292"]
+use = "Researchers testing integrated giant correlators can compare the large-rank Fourier coefficient directly with the instanton sum, without a modular spectral ansatz."
+closest = "Brown, Galvagno and Wen 2403.17263v2 §6, Brown, Dorigoni and Wen 2603.20083v2 (25–28), (33–34) and conclusion, Chester et al. 1912.13365 §3.3 and Appendix B, Fucito, Morales and Poghossian 1507.05426 (2.30–31)."
+ours = "The divisor coefficients were predicted. We found no earlier example of this direct derivation using the polynomially inserted rectangle sum, rank difference and Hermite projection, including the traceless determinant at every fixed positive charge."
+search = "full"
+searched = "1–2 January 2027. INSPIRE citing sets, arXiv papers and references, repository and indexed GitHub and Zenodo searches. D425 PRIOR lists the scope and the Zenodo API limitation."
+paper = "maybe"
+paper_note = "Check the composite derivative prescription and the traceless projection independently before relying on this as a stand-alone proof. It covers only the leading charged large-rank term."
+tell = "Relevant to the all-instanton question of Brown, Dorigoni and Wen. Watching only. No specialist review or outreach in this work."
+notes = "explorations/five-track-audit/g49-subleading/d425/GIANT.md"
+
+[[skip]]
+result = "R1293"
+why = "Conditional physical interpretation of a known modular prediction. The endpoint hypothesis still needs a separate test."
+
+[[skip]]
+result = "R1294"
+why = "Local check of a primary patch. The full cyclic integral remains open."

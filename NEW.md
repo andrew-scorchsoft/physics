@@ -243,6 +243,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N324](#n324) | How many mixed D3 contact amplitudes survive a Goldstino soft test? | ✅ Proved | 🔎 Full search | Worth a paper |
 | [N326](#n326) | A transverse brane scalar tests the mixed D⁴F⁴ D-term after a physical pole comparison | 🔗 Conditional | 🔍 Light search | Maybe a paper |
 | [N327](#n327) | The marked one-D3 integral from an undeformed pure D-instanton boundary | 🔗 Conditional | 🔎 Full search | Worth a paper |
+| [N329](#n329) | Fixed instanton number in the maximal-giant sphere correlator | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -4709,6 +4710,21 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R1139](RESULTS.md#r1139), [R1140](RESULTS.md#r1140), [R1142](RESULTS.md#r1142), [R1143](RESULTS.md#r1143), [R1148](RESULTS.md#r1148)
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d381/README.md](explorations/five-track-audit/g49-subleading/d381/README.md)
 
+<a id="n329"></a>
+### N329 · Fixed instanton number in the maximal-giant sphere correlator
+
+🔗 Conditional · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Researchers testing integrated giant correlators can compare the large-rank Fourier coefficient directly with the instanton sum, without a modular spectral ansatz.
+- **Closest earlier work:** Brown, Galvagno and Wen 2403.17263v2 §6, Brown, Dorigoni and Wen 2603.20083v2 (25–28), (33–34) and conclusion, Chester et al. 1912.13365 §3.3 and Appendix B, Fucito, Morales and Poghossian 1507.05426 (2.30–31).
+- **What we add:** The divisor coefficients were predicted. We found no earlier example of this direct derivation using the polynomially inserted rectangle sum, rank difference and Hermite projection, including the traceless determinant at every fixed positive charge.
+- **What we searched:** 1–2 January 2027. INSPIRE citing sets, arXiv papers and references, repository and indexed GitHub and Zenodo searches. D425 PRIOR lists the scope and the Zenodo API limitation.
+- **Weak point:** Depends on the composite sphere insertion and its subtraction. No uniform-in-charge or finite-rank modular theorem. A proposed polynomial contour shift was invalid and replaced.
+- **Paper:** Check the composite derivative prescription and the traceless projection independently before relying on this as a stand-alone proof. It covers only the leading charged large-rank term.
+- **Who might want to know:** Relevant to the all-instanton question of Brown, Dorigoni and Wen. Watching only. No specialist review or outreach in this work.
+- **The full record:** [R1292](RESULTS.md#r1292)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d425/GIANT.md](explorations/five-track-audit/g49-subleading/d425/GIANT.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -4993,6 +5009,9 @@ Every result that still stands is either above or here.
 | [R1286](RESULTS.md#r1286) | Scoped finite-cell calculation, independent reproduction or conditional physical diagnostic; primary ingredients credited, no priority or complete physical half-order claim. |
 | [R1287](RESULTS.md#r1287) | Known physical prediction. The proposed microscopic derivation depends on a global scattering hypothesis and needs specialist review. No priority claim. |
 | [R1288](RESULTS.md#r1288) | The target is known. The formal overlap argument uses the graded Koszul contraction and Sen’s global Ward method with an open residual space. The physical application needs joint specialist review. No priority claim. |
+| [R1291](RESULTS.md#r1291) | Independent reconstruction and quantitative falsifier of the D419 proposal, with a separate protected physical input. No separate priority claim. |
+| [R1293](RESULTS.md#r1293) | Conditional physical interpretation of a known modular prediction. The endpoint hypothesis still needs a separate test. |
+| [R1294](RESULTS.md#r1294) | Local check of a primary patch. The full cyclic integral remains open. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |
