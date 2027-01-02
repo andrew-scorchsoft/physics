@@ -112,14 +112,14 @@ For $U_n$ deform the contour to $w=u-c/2$ after subtracting the constant one fro
 $$
  U_n=\frac1{2\pi i\rho}\int_{\mathbb R}(\langle F_u\rangle_n-1)\,du .
 $$
-Expanding the Slater determinants gives $\langle F_u\rangle_n=\det T_n$ where $T_n$ compresses $f(u-\cdot)$ to levels $0,\ldots,n-1$. Define
+Expanding the Slater determinants gives $\langle F_u\rangle_n=\det \mathsf{T}_n$ where $\mathsf{T}_n$ compresses $f(u-\cdot)$ to levels $0,\ldots,n-1$. Define
 $$
  M_n(u)=\int L(u-t)K_n(t)\,dt,\qquad
  m_n(u)=\int L(u-t)\psi_n(t)^2\,dt .
 $$
-The singular values $s_j$ of $T_n$ are at most one and $\sum(1-s_j^2)\ge\gamma M_n$ by projecting after multiplication. Therefore $|\det T_n|$ and $\|\mathrm{adj}(T_n)\|$ are at most $e^{1/2} e^{-\gamma M_n/2}$, using the product of all but the smallest singular value for the adjugate. In bordering $T_n$ to form $T_{n+1}$ the new diagonal differs from one by at most $K m_n$, and each off-diagonal vector has squared norm at most $K^2m_n$ by projection of $(f-1)\psi_n$. Expanding the bordered determinant gives
+The singular values $s_j$ of $\mathsf{T}_n$ are at most one and $\sum(1-s_j^2)\ge\gamma M_n$ by projecting after multiplication. Therefore $|\det \mathsf{T}_n|$ and $\|\mathrm{adj}(\mathsf{T}_n)\|$ are at most $e^{1/2} e^{-\gamma M_n/2}$, using the product of all but the smallest singular value for the adjugate. In bordering $\mathsf{T}_n$ to form $\mathsf{T}_{n+1}$ the new diagonal differs from one by at most $K m_n$, and each off-diagonal vector has squared norm at most $K^2m_n$ by projection of $(f-1)\psi_n$. Expanding the bordered determinant gives
 $$
- |\det T_{n+1}-\det T_n|\le C e^{-\gamma M_n/2} m_n.
+ |\det \mathsf{T}_{n+1}-\det \mathsf{T}_n|\le C e^{-\gamma M_n/2} m_n.
 $$
 On $|u|\le(2-\eta)\sigma\sqrt n$ the exponential tends uniformly to zero. Outside, $m_n(u)du/\pi$ is the law of a level-$n$ oscillator coordinate plus an independent unit Cauchy variable. Its scaled limit is the same arcsine law by estimate 2. Letting $\eta\downarrow0$ proves that the integral of this bound tends to zero. This establishes $J_N\to1$ locally uniformly, proving the stated fixed-coupling limits from (1).
 
