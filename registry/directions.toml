@@ -7683,3 +7683,15 @@ notes = "explorations/five-track-audit/g49-subleading/d534/README.md"
 outcome = "R1498: exact missing all-active adjacent-Y marked tree and independent retained action phase; known mass-stub component removed gives active scalar rate equal to pure DD spectator at alpha3. R1499: correct D490/D499 neutral signed conversions by their own retained factorization; old D506 conditional cancellation withdrawn, strict homogeneous map now differs from the direct active row. Raw integrals unchanged; no physical H2/Haar or half-order verdict."
 verdict = "partial"
 
+
+[[direction]]
+id = "D540"
+title = "Does the remaining pure upper face of the marked mixed Ramond row cancel in a reflected common section?"
+status = "active"
+question = "Construct reflection-compatible inherited pure upper cells and test exact limiting W,mu-face exchange parity with matched cutoffs."
+why = "The D535 referee found this face nonzero and numerically exchange-even, but no reflection-symmetric pure section was constructed."
+first = "Use actual B.1 lower maps, MSV relative PCO geometry, and the literal rational D535 beta kernel to prove compact-face limits and compare reflected orientations."
+kill = "Unpaired lower geometry or PCO contours, incompatible spin/CP reflection, or nonuniform corner limit used without control."
+from = ["R1492", "R1493"]
+closest = "D461 D465 D496 D531 D535 referee; SWY B.1; MSV section 2; Sen-Witten vertical integration."
+notes = "explorations/five-track-audit/g49-subleading/d540/README.md"
