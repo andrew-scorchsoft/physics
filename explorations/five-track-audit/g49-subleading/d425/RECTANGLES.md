@@ -6,7 +6,18 @@ $$
 $$
 for the **summed**, polynomially inserted fixed-charge contribution. Only the Nekrasov fixed-point expression is continued. No physical squashed-sphere definition of the giant is needed.
 
-Here is the regularity justification. Work at generic Coulomb parameters. The paired numerator in (B.1) is the equivariant Euler class of the tangent bundle tensored with a mass character, the denominator the ordinary tangent Euler class. A finite polynomial in the chiral traces is an equivariant class by the universal character. The smooth framed ADHM space maps projectively to its affine quotient, with torus action and tangent weights as in [Nakajima and Yoshioka](https://arxiv.org/pdf/math/0306198) §2, (2.3)–(2.5) and Theorem 2.11. The fixed locus for simultaneous dilation of the two planes is proper. Indeed on the affine quotient $(B_1,B_2,I,J)\mapsto(tB_1,tB_2,I,t^2J)$ is equivalent by a central gauge transformation to scaling all four data by $t$, contracting the quotient to zero. The fixed locus therefore lies in the projective fibre over zero. Localise first for this diagonal torus (or together with the framing torus), then inside its compact fixed components for the residual torus. On each component only moving normal weights occur in the first denominator. None vanishes on restriction to the smaller torus. The second localisation reconstructs the ordinary isolated fixed-point sum and its apparent poles at $e=f$ cancel within the component. This argument also works for products of the polynomial insertions. The summed answer is polynomial in $u$ and regular near $(u,\delta)=(0,0)$, establishing the identity. Individual diagrams need not be regular there.
+For regularity, one can control even coincident real eigenvalues. Take the smooth framed ADHM space $M=M(N,k)$ and its projective map to the affine quotient $M_0$. See [Nakajima and Yoshioka](https://arxiv.org/pdf/math/0306198) Corollary 2.2, (2.3)–(2.5), Lemma 2.8, Proposition 2.9 and Theorem 2.11. With framing weights $i x_j$, plane weights $e,f$ and their row index our column index, the tangent weights occur in pairs $E,2-E$ in the notation of (B.1). Twisting the tangent Euler class by $-1-im$ gives the numerator, since $(E-1-im)(1-E-im)=-((E-1)^2+m^2)$. The chiral character is the equivariant virtual bundle
+$$
+ W^*-(1-t_1)(1-t_2)V^* ,
+$$
+with $W,V$ the framing and tautological bundles and $t_1,t_2$ the plane characters. Indeed the proof of Theorem 2.11, after (2.13), gives $V^*$ the box weights $-i x_j+(a-1)e+(b-1)f$ in column $a$, row $b$. Thus each power sum is a scalar multiple of one graded part of the Chern character. Products and the finite polynomial defining the normal-ordered giant give honest equivariant classes. Write $L$ for this insertion times the twisted Euler class.
+
+Embed $M_0$ equivariantly into a finite-dimensional representation $D_0$ using finitely many homogeneous torus eigenfunctions generating its coordinate ring, omitting constants. Each coordinate of the embedding has strictly positive weight under simultaneous dilation of the two planes. Indeed $(B_1,B_2,I,J)\mapsto(tB_1,tB_2,I,t^2J)$ on the affine quotient is equivalent by central gauge transformation to scaling all four entries by $t$. Hence every weight of $D_0$ has the form $n_1 e+n_2 f+i\sum b_j x_j$ with $n_1+n_2>0$. The composite $\pi:M\to D_0$ is proper and maps all fixed points to zero. Apply [Edidin and Graham](https://arxiv.org/pdf/alg-geom/9508001) Theorem 2 on $M$, push forward to $D_0$, and restrict to zero. The self-intersection formula gives
+$$
+ \sum_{Y}\frac{L|_Y}{e_T(T_Y M)}
+ =\frac{(\pi_* L)|_0}{e_T(D_0)}.
+$$
+The numerator on the right is polynomial in the equivariant parameters. This uses only proper pushforward to $D_0$, so compactness of $M$ is unnecessary. At fixed rank and charge the finitely many denominator weights have real parts bounded away from zero on a complex neighbourhood of $\delta=0$, uniformly in real Coulomb parameters. The sum is polynomial in $u$, holomorphic there and of at most polynomial growth in the real eigenvalues. This proves the claimed evaluation, also after Gaussian integration and with products of traces. Individual diagrams can be singular.
 
 Take generic $e/f$. At $u=-\delta^2$ every removable corner has a self zero, since its weight has $E=f$ in $W(E)=((E-1)^2+u)/(E(E-2))$. One derivative can survive only for a **single nonempty colour with a single rectangle**, of width $p$ and height $q$, $pq=k$. This avoids an assumption about cancellations among partial transpositions after confluence. For self arm and leg indices $0\le h<p$, $0\le v<q$, write $X_{hv}=vf-he$. At this mass the box factor is
 $$
@@ -26,7 +37,7 @@ and a square contributes $-2J_N(p,p;y)/p$. This reproduces [GIANT](GIANT.md) (1)
 $$
  \lim_{N\to\infty}C_{k,N}(y)=-2\sum_{p\mid k}p^{-1}.
 $$
-There is no interchange with an infinite sum over charges. The argument concerns the integrated $U(N)$ observable only.
+There is no interchange with an infinite sum over charges. The same proof holds for the integrated traceless observable by the free-trace argument. This inference concerns neither a sum over charges nor a flat-space limit.
 
 Run [check_allk.py](check_allk.py) to compare the two limiting paths and the rectangle sum against all coloured partitions at 90 decimal digits. The check uses elementary symmetric coefficients from the power sums, before integration. It does not infer the general result from a finite set of samples.
 
