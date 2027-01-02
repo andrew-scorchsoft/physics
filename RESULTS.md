@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (116 records)
+- [R1201-1400](RESULTS-1201-1400.md) (117 records)
 
 ## Index
 
@@ -1291,6 +1291,7 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1320"></a> [R1320](RESULTS-1201-1400.md#r1320) | On one D3-brane the one-loop logarithms of R², D²RF² and D⁴F⁴ are all 6/(πy) times their disk terms. In each channel half comes from the open loop and… | 🔗 Conditional | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-subleading/d431/NEUTRAL-LOGS.md) |
 | <a id="r1321"></a> [R1321](RESULTS-1201-1400.md#r1321) | Broken translations alone exclude a non-harmonic D⁴F⁴ coefficient on a D3-brane. | ❌ False |  | [notes](explorations/five-track-audit/g49-subleading/d431/check_primitive.py) |
 | <a id="r1322"></a> [R1322](RESULTS-1201-1400.md#r1322) | At relative order g_B, the five listed contributions to the charge-one amplitude that would signal a correction to D⁴F⁴ are +1, +3, −4, +6 and −6 in… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d431/ORDER-G-SUM.md) |
+| <a id="r1325"></a> [R1325](RESULTS-1201-1400.md#r1325) | In the charge-one corrected rank-one polynomial zero-mode measure, every retained monomial at the one-bulk/three-open half-order has radial density… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d447/README.md) |
 
 ## Details
 
