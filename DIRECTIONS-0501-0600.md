@@ -213,3 +213,83 @@ Does the D502 extended QME premise follow from the doubled Ramond cohomology and
 - **What we saw:** Hostile audit of the amended D502 rank-one extended master premise.
 - **Closest published work:** D474,D497 zero-level tilde R; D510/D511 free current and actual cross RR bracket; D485,D491 density; D502 PREMISE; BZ hep-th/9711087v2 §§3–4; MSV 1907.10632v2 (1.18–23), comment 6, (5.5). Searched: 2 January 2027: actual primary PDF and HTML equation numbering, fixed momentum and x0 BRST modules, finite-p G map, paired BV restriction; prior-art credit, no priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d515/README.md](explorations/five-track-audit/g49-subleading/d515/README.md)
+
+<a id="d516"></a>
+### D516 · Normal BV contraction of frozen constant closed sources
+
+**Not scored yet · Done**
+
+Does the actual MSV normal closed-sector bracket and trace vanish through the target relative weight on the rank-one cone when the nonzero continuum is genuinely pushed forward?
+
+- **Why it matters:** D515 isolates the general restriction defect; a correctly normalized frozen homogeneous-mode projection may suppress the localized disk contractions and leaves actual sphere residue checks.
+- **First step:** Derive the volume-normalization and topology/ghost ledger directly from MSV, test the sphere and Ramond projectors, and state exactly the uniform cutoff hypothesis needed.
+- **What would kill it:** Volume-enhanced or unmatched distributional sources, an omitted normal contraction or a nonzero ground sphere projection invalidates the conditional reduction.
+- **How it ended:** R1462: conditional homogeneous closed volume/actual sphere projection repair incl. O(R^-1) matched sphere packet test; R1463 finite closed ghost/Δ/topology census through relative ε². Full nonzero continuum, source, normal open F and uniformity remain independent hypotheses.
+- **Grows from:** [R1460](RESULTS.md#r1460), [R1461](RESULTS.md#r1461)
+- **What we saw:** Actual MSV closed normal source ledger rather than generic frozen-coordinate toy.
+- **Closest published work:** D510,D511,D474,D497 canonical q and R projector; D515 frozen source; D459 gauge cutoff, D447,D465 hard geometry, D513 finite F; MSV 1907.10632v2 (1.9),(4.8),(4.11),(5.4). Searched: 2 January 2027: actual primary closed antibracket/Δ powers, fixed-ground ghost and Euler/weight classification, Gaussian normalization and cutoff estimates; no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d516/README.md](explorations/five-track-audit/g49-subleading/d516/README.md)
+
+<a id="d517"></a>
+### D517 · Does the actual inherited neutral 33 delta packet complete the relative endpoint?
+
+**Not scored yet · Done**
+
+Resolve the D509 selected neutral collision with actual separately inherited NS and R PCOs and the D476 finite auxiliary packet, at the target W² topology.
+
+- **Why it matters:** A delta-supported contractible source cannot be handled by the continuum inverse or physical-cohomology census alone.
+- **First step:** Compute spinwise separating ghost/aux elliptic relation for different placements, match actual B.1 product contours and finite-volume BPZ, and audit target ground-state inventory.
+- **What would kill it:** Wrong pure spin branch, missing inherited point or X0 contour, wrong sew weight, ordinary q=0 inverse or broader physical conclusion invalidates the result.
+- **How it ended:** R1464 spinwise separating ghost/aux identity at different inherited placements and actual cyclic neutral cancellation with uniform joint endpoint remainder. R1465 finite-volume target W² pure33 ordinary leading delta packet closed in stated inherited chart, other affine/mixed/global source classes not established.
+- **Grows from:** [R1448](RESULTS.md#r1448), [R1449](RESULTS.md#r1449), [R1454](RESULTS.md#r1454), [R1455](RESULTS.md#r1455), [R1386](RESULTS.md#r1386), [R1387](RESULTS.md#r1387)
+- **What we saw:** Complete the specific neutral q=0 endpoint correction in H4.
+- **Closest published work:** D473 spin kernel, D476 auxiliary, D483 neutral composed B.1 germs, D501/509 relative form; SWY 2602.21281v1, MSV 1907.10632v2. Searched: 2 January 2027: actual B.1 lower PCO products, known genus-one prime-form identities, finite-volume source and relative contour matching; prior D473/D476/D509 normalization credited.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d517/README.md](explorations/five-track-audit/g49-subleading/d517/README.md)
+
+<a id="d518"></a>
+### D518 · Can the M5 compact-direction scalar-spurion D-term contaminate the local four-mode forward coefficient?
+
+**Not scored yet · Done**
+
+At fixed positive torus area in the abelian M5 worldvolume, test the six-point p12 D-term with four zero-KK ordinary legs and the conjugate massive KK pair. Does the simplest compact-mass scalar-primary sector survive the scalar soft Ward and feed the p8 forward trace?
+
+- **Why it matters:** D362 excludes strictly six-dimensional Lorentz invariant local counterterms but explicitly leaves compact-direction spurions. The bounded adjacent test applies finite algebraic classification without claiming the quantum chiral tensor BV problem is solved.
+- **First step:** Classify Spin(5) scalar pairings with two distinguished heavy legs; compute the complete hard Grassmann forward trace and exact soft constraints in conserving mixed kinematics.
+- **What would kill it:** A nonzero trace failing even a homogeneous zero-mode scalar Adler Ward cannot be an independent physical local contact in the specified translational frame.
+- **How it ended:** R1466: exact scalar seed forward trace and two-row nonforward Adler obstruction. R1467: nested mixed conserving soft path forces the same functional to vanish; no polynomial prepotential repair with a positive ordinary-soft spinor degree can restore that trace. Unclassified hard tensor/fermion seeds and physical compact source completions remain open.
+- **Grows from:** [R916](RESULTS.md#r916), [R938](RESULTS.md#r938), [R1045](RESULTS.md#r1045)
+- **What we saw:** Andrew's question about reusing finite algebraic BV-style classification on the wrapped M5; D362 SUBGRAPH section 5 already names the compact-direction spurion loophole.
+- **Closest published work:** D358–363, D362 SUBGRAPH and scalar D-term checks; scalar pairing algebra and standard 6D supervertices, LSWY 1508.07305, HSW 1710.02170, CDI 1602.01217. Searched: 2 January 2027: M5, compactification, KK supervertices, soft scalar and chiral-tensor BRST deformation searches. No priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d518/README.md](explorations/five-track-audit/g49-subleading/d518/README.md)
+
+<a id="d519"></a>
+### D519 · Does the source-bearing disk charged ideal survive BV pushforward and finite source transport?
+
+**Not scored yet · Done**
+
+Establish the scope of the absolute CP disk ideal used in the new D502 full-source cohomology, including auxiliary and gauge coordinates and the role of compensated closed supersymmetry.
+
+- **Why it matters:** CF topology is crucial to excluding the newly surviving formal F^4 cohomology class; a source coefficient is not always an ordinary D3 open puncture.
+- **First step:** Prove mixed-edge forest and Euler charge topology, test classical BV/quantum canonical maps and actual finite-flux closed-parameter pullback, derive the exact even-weight center symmetry.
+- **What would kill it:** A physical disk contribution at fixed genuine source independent of all mixed letters defeats the literal disk predicate; coordinate-only violations require an admissible representative and exact source map.
+- **How it ended:** R1468: true CP disk split survives ordinary connected open tree sewing, regulates compatible auxiliary/BV maps and quantum cost; R1469: actual compensated closed source exception, explicit chart counterexample and even weighted degree in the specified invariant multiplet. D520 separately audits exact finite ranks. Physical source map remains open.
+- **Grows from:** [R1388](RESULTS.md#r1388), [R1458](RESULTS.md#r1458)
+- **What we saw:** D502 commit bad55bf1 includes the constant D3 gaugino and scalar multiplet; the new disk rule needs a true-source topology proof.
+- **Closest published work:** D447,D460,D462,D465,D466,D478,D510,D514; SWY 2602.21281v1 and MSV 1907.10632v2; Claude D502 check_flux_multiplet.py. Searched: 2 January 2027: D502 full-source and spectator scripts, existing CP-tree and BV transport analyses; exact algebra/topology, no novelty claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d519/README.md](explorations/five-track-audit/g49-subleading/d519/README.md)
+
+<a id="d520"></a>
+### D520 · Deterministic exact certificate of D502's new topology-restricted full-source cohomology
+
+**Not scored yet · Done**
+
+Verify the unrestricted and allowed closed classes using all source multiplet invariant vectors and exact uncompressed kernel/image inclusion, with rank-one cone and characteristic-zero scope.
+
+- **Why it matters:** Random compressed matrix ranks are powerful evidence but do not alone certify the new formal topology-filtered class vanishing.
+- **First step:** Use exact source files at bad55bf1 and sparse deterministic rational/modular elimination; verify all invariance and nilpotence and every allowed closed vector.
+- **What would kill it:** A genuine allowed closed vector outside the exact unrestricted image, or failure of the stated finite complex's identities, invalidates the claimed finite classification.
+- **How it ended:** R1470: exact free-ghost full-source finite cohomology and restricted kernel inclusion, all 113 image certificates; R1471: exact rank-one cone full-source finite cohomology and restricted kernel inclusion, all 212 lifted preimages, 114 independent. Both Fraction Q and original prime agree; physical source and QME remain open.
+- **Grows from:** [R1468](RESULTS.md#r1468), [R1469](RESULTS.md#r1469)
+- **What we saw:** D519 found the true disk topology predicate scope; Claude finite source code uses random compression.
+- **Closest published work:** D502 check_flux_multiplet.py and cohomology.py at bad55bf1; elementary exact sparse linear algebra. Searched: 2 January 2027: exact code, existing D502 source complex and D519 audit; no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d520/README.md](explorations/five-track-audit/g49-subleading/d520/README.md)

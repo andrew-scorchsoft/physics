@@ -5222,6 +5222,16 @@ Every result that still stands is either above or here.
 | [R1459](RESULTS.md#r1459) | Explicit mathematical necessity tests for the sufficient criterion, not physical SFT counterterms or a publication priority claim. |
 | [R1460](RESULTS.md#r1460) | Established BZ picture dependence and x0 cohomology, applied to a selected actual RR source with explicit primitive; no priority or full physical reduction claim. |
 | [R1461](RESULTS.md#r1461) | Basic BV restriction identity and scoped finite countermodel; not an actual physical anomaly or half-order result. |
+| [R1462](RESULTS.md#r1462) | Specific conditional application of standard BPZ normalization and actual known free sphere/BRST identities, not a global physical source theorem. |
+| [R1463](RESULTS.md#r1463) | Finite ghost/topology ledger in actual MSV conventions, no complete physical H3/half-order claim. |
+| [R1464](RESULTS.md#r1464) | Exact inherited local spin comparison and uniform selected neutral endpoint, not a full annulus or new general elliptic theorem. |
+| [R1465](RESULTS.md#r1465) | Specified finite-volume ordinary neutral W² auxiliary packet, no complete quantum source or priority claim. |
+| [R1466](RESULTS.md#r1466) | Scoped explicit application of standard scalar pairings and D362 Grassmann supervertex algebra to a compact spurion; bounded prior-art search, no priority claim or physical coefficient. |
+| [R1467](RESULTS.md#r1467) | Restricted nested-soft exclusion using the existing D362 and primary M5/6D Ward technology; not a classification of all compact deformations or proof of the physical IIB observable. |
+| [R1468](RESULTS.md#r1468) | Standard exact Euler, CP and formal BV algebra applied to current source topology predicate; physical representative still open, no priority claim. |
+| [R1469](RESULTS.md#r1469) | Finite center/coordinate diagnostic, actual source identification remains conditional; no physical coefficient claim. |
+| [R1470](RESULTS.md#r1470) | Deterministic certification of existing finite cohomology calculation, not new string amplitude theorem or priority claim. |
+| [R1471](RESULTS.md#r1471) | Deterministic characteristic-zero certificate of the known specified cone calculation, physical source and QME remain conditional. |
 | [R157](RESULTS.md#r157) | A simulation that checks how far R155 and R156 reach. It backs up the paper, but nobody would look for it on its own. |
 | [R175](RESULTS.md#r175) | Useful application of known horizon and spherical potential results. Existing weighted design inequalities already imply the isotropic cases. |
 | [R200](RESULTS.md#r200) | The phase distinction follows from a standard oscillator kick. The mass substitution is specific to R197. Useful illustration, insufficient reason for a separate find. |
