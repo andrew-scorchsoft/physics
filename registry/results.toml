@@ -6778,3 +6778,20 @@ claim = "D499 actual neutral mixed retained logs −T/32 and −T/16 with positi
 why = "Independent SWY two-color Pauli trace, positive normalized Euclidean kinetic Schur and actual complete retained NN companion of D499; same matter and cubic normalization with opposite ordered ghost coefficient extraction in D490. Independently verified D480/D488 and D481/D498 phases, exact determinant/center fixtures. D490/D499/D506 historical reports preserved with dated corrigenda."
 weak = "Signed raw marked tree corrections and conditional restricted EOM/point-map comparison, not actual common homogeneous gauge map or quantum Haar. D508 localized D3 source, external spectator calibration and full physical source transport remain unresolved. No physical nonzero half-order inference."
 
+[[result]]
+id = "R1508"
+exploration = "explorations/five-track-audit/g49-subleading/d539/README.md"
+status = "proved"
+checked = "again"
+claim = "For the actual D535 specified mixed separating face with lower D=0,W=1,mu=2,Y=t and bulk z=2+q(cot theta+i), the positive projective chart g(x)=[Re z−|z|²/x]/Im z has Jacobian (1+cot² theta)|z|⁴/(2q³t²) and outward orientation −dtheta∧dt. The referee's literal −leading cubic∧T2 becomes +T2 relative to the leading oriented cube before Darboux conversion. Regrading the surrogate bottom O=e^-phi Delta S to physical even parity and extracting actual components changes both literal amplitudes by equal signs."
+why = "Primary MSV/Barman mixed orientation, SWY fermionic twist and beta-gamma parity, explicit projective Jacobian, fixed-order Wick inversion accounting and independent hostile check."
+weak = "Exact sign geometry and relative parity for the stated surviving chart face, not proof of the complete D535 primitive bounds, other faces or physical master equation."
+
+[[result]]
+id = "R1509"
+exploration = "explorations/five-track-audit/g49-subleading/d539/README.md"
+status = "conditional"
+checked = "again"
+claim = "MSV (4.5) canonical NS antifield insertion has opposite parity sign for literal D=c∂cη (odd) and N*=c∂c e^-phi Delta S (even), whose SWY kinetic-normalized literal BPZ norms both equal −C_D. With arbitrary gauge phase, c*c insertion factor is −1/C_D and the canonical mixed dual equals the ordinary mixed field normalization. Thus the surviving D535 canonical source face is −T2/C_D, giving +8P(alpha)/C_D if its stated lower word difference and other-face cancellation hold, matching the D534 scalar rate with opposite sign. No expected Ward relation used for sign."
+why = "Actual primary graded dual expansion and normalized BPZ, explicit NS doubled canonical reduction, outward orientation, same source cubic and physical component order; independent hostile review and exact fixture."
+weak = "Common chart and surviving face; D535's other face cancellation, uniformity and physical light-space source assumptions remain. Not an independent complete master identity, physical gauge period, source map or c_half."

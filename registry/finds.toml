@@ -7809,3 +7809,10 @@ why = "Specified actual active chart gauge/source vertex and normalized retained
 result = "R1499"
 why = "Explicit signed correction of earlier raw-to-action conversions and conditional determinant comparison; no physical gauge-period, half-order or priority claim."
 
+[[skip]]
+result = "R1508"
+why = "Application of known mixed SFT geometry and graded conventions to the specific D535 sign problem."
+
+[[skip]]
+result = "R1509"
+why = "Specific canonical source sign calibration conditional on complete face bookkeeping, not a new general BV theorem or physical coefficient."
