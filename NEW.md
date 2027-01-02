@@ -5163,6 +5163,12 @@ Every result that still stands is either above or here.
 | [R1401](RESULTS.md#r1401) | Explicit chart dependence of the specified off-shell action clarifies the required source/measure transport, not a physical invariant finding. |
 | [R1402](RESULTS.md#r1402) | Explicit local generator realization in D483's chart with D390's known radius map relation and conditional higher-cell transport; no novel physical source claim. |
 | [R1403](RESULTS.md#r1403) | Exact shifted Gaussian and canonical companion check of an existing finite off-shell deformation; other physical source/density terms remain. |
+| [R1404](RESULTS.md#r1404) | Standard finite canonical/BV pushforward machinery specialised to the scalar ghost-density comparison; conditional hypotheses only. |
+| [R1405](RESULTS.md#r1405) | Exact finite countermodel and actual permitted local Wick component; no novelty priority or integrated physical claim. |
+| [R1406](RESULTS.md#r1406) | Actual chart-specific positive-level ghost normalisation/ray and picture projection using established BRST homotopy; no complete physical gauge map. |
+| [R1407](RESULTS.md#r1407) | Exact fixed-horizontal lower correlator and finite local ray integral using established CFT; full vertical/glued physical result absent. |
+| [R1408](RESULTS.md#r1408) | Actual specified pure-DD off-shell ghost quartic and cut benchmark, using known ghost/BRST framework. |
+| [R1409](RESULTS.md#r1409) | Raw auxiliary gauge-proxy ratio in one specified scheme, no physical Haar or half-order claim. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |
 | [R144](RESULTS.md#r144) | Short conditional consequence of the point-rate result on a separate branch. Keep with the detector work until that input is reviewed. |
 | [R157](RESULTS.md#r157) | A simulation that checks how far R155 and R156 reach. It backs up the paper, but nobody would look for it on its own. |

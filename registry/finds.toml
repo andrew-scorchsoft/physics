@@ -7428,3 +7428,27 @@ why = "Explicit local generator realization in D483's chart with D390's known ra
 [[skip]]
 result = "R1403"
 why = "Exact shifted Gaussian and canonical companion check of an existing finite off-shell deformation; other physical source/density terms remain."
+
+[[skip]]
+result = "R1404"
+why = "Standard finite canonical/BV pushforward machinery specialised to the scalar ghost-density comparison; conditional hypotheses only."
+
+[[skip]]
+result = "R1405"
+why = "Exact finite countermodel and actual permitted local Wick component; no novelty priority or integrated physical claim."
+
+[[skip]]
+result = "R1406"
+why = "Actual chart-specific positive-level ghost normalisation/ray and picture projection using established BRST homotopy; no complete physical gauge map."
+
+[[skip]]
+result = "R1407"
+why = "Exact fixed-horizontal lower correlator and finite local ray integral using established CFT; full vertical/glued physical result absent."
+
+[[skip]]
+result = "R1408"
+why = "Actual specified pure-DD off-shell ghost quartic and cut benchmark, using known ghost/BRST framework."
+
+[[skip]]
+result = "R1409"
+why = "Raw auxiliary gauge-proxy ratio in one specified scheme, no physical Haar or half-order claim."

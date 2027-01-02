@@ -6886,3 +6886,51 @@ searched = "2 January 2027: local geometric BRST/BV deformation and earlier expl
 notes = "explorations/five-track-audit/g49-subleading/d484/README.md"
 outcome = "R1402: actual relative normalized quartet map and its projected co-transported five-leg gauge row. R1403: exceptional-sector semidensity and inverse-volume/shifted Gaussian cancellation with an induced same-order quintic. Physical full measure, other maps and constant not decided."
 verdict = "partial"
+
+[[direction]]
+id = "D485"
+title = "Does the mixed rigid-ghost and supersymmetry Ward determine the reduced physical gauge density?"
+status = "done"
+question = "Relate the actual normalized rigid gauge ghost to the common scalar Weil/BV charge and its heavy-mode pushforward; find the independent mixed source contact."
+why = "The ordinary ghost proxy and exact compact phase do not alone identify a quantum density or rectified common supersymmetry."
+first = "Derive the extended ghost law, canonical Haar Jacobian and covariance pushforward, test a regular strict-parent negative control, and identify the actual canonical mixed ghost-antifield disk."
+kill = "A graded sign or incorrect heavy-slice Jacobian, an omitted rigid/BRST distinction or proof of physical charge closure would change the diagnosis."
+from = ["R1398", "R1399", "R1402", "R1403"]
+spark = "Microscopic physical gauge-density and extended common charge matching."
+closest = "D312 GHOST; D369 BV-CHARGE; D468; D478; SWY 2602.21281v1 (2.4–14), A.24–29; MSV 1907.10632v2; DHK hep-th/0011247."
+searched = "2 January 2027: repository canonical ghost, BV pushforward and common scalar charge results and primary SWY/BRST conventions. Established finite BV machinery credited; no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d485/README.md"
+outcome = "R1404: exact finite scalar Haar/Weil covariance and divergence identities. R1405: regular nonzero covariance defect despite vanishing linear raw projected gauge shift, with one actual allowed mixed horizontal Wick component. Complete source and physical charge rectification remain open."
+verdict = "partial"
+
+[[direction]]
+id = "D486"
+title = "Can the actual mixed positive-level ghost fibre be made independent of the retained gauge and supersymmetry ghosts?"
+status = "done"
+question = "Find actual canonical mixed ghost body couplings and their propagated/current companions rather than presuming D485's ghost-independent heavy hypothesis."
+why = "A raw gauge cubic at finite stubs may excite a massive ghost/antighost pair; removing that coupling can induce a finite mixed master-action source contact."
+first = "Read the actual relative ghost basis, derive the B.1 attached ghost ray and finite strip endpoint, apply common current and picture raising, evaluate the fixed lower horizontal component including all PCOs."
+kill = "Wrong relative ghost number, a retained zero-level pole, vanishing BPZ pairing, incorrect picture or matter/ghost sign would invalidate the proposed actual channel."
+from = ["R1404", "R1405", "R1398"]
+spark = "Concrete physical input to the finite extended BV covariance criterion rather than another abstract obstruction."
+closest = "D350 PARAMETER; D370 TRACE-INVENTORY; D468; D472; D485; SWY 2602.21281v1 A.22–44,B.1; MSV 1907.10632v2."
+searched = "2 January 2027: prior relative ghost/projector and physical raising work, actual primary SWY ghost/current and cubic conventions. No novelty claim."
+notes = "explorations/five-track-audit/g49-subleading/d486/README.md"
+outcome = "R1406: exact massive relative ghost cubic, all-descendant ray and raised-current endpoint. R1407: complete fixed-horizontal PCO allocation sum and exact integral along a sample local ray. Full inherited lower moduli/vertical and quantum contact remain open."
+verdict = "partial"
+
+[[direction]]
+id = "D487"
+title = "What is the actual exceptional ξ¹ dependence of the raw spectator ghost generator?"
+status = "done"
+question = "Calculate D400's missing gauge-angle auxiliary slope as an explicit canonical pure-DD marked quartic in the common B.1 tree chart."
+why = "D485's finite covariance mechanism needs the actual gauge parameter dependence on the exceptional Gaussian, not its mean-zero saddle alone."
+first = "Evaluate both allowed pure-DD CP words, actual X+2 ghost contractions, compact and glued product-tail cells, canonical retained T subtraction and same cubic normalization."
+kill = "Incorrect ghost/cyclic/BPZ sign, nonmatching retained subtraction or assertion that a raw chart-dependent auxiliary coefficient is a physical gauge angle invalidates the inference."
+from = ["R1402", "R1403", "R1404", "R1405", "R1396", "R1397"]
+spark = "Microscopic exceptional and gauge-source completion."
+closest = "D400 MEASURE-WARD §4; D452; D461,D463,D469,D481,D485; SWY 2602.21281v1 (2.4–14), A.28,B.1–4; Sen 2104.11109,2012.11624; MSV 1907.10632v2."
+searched = "2 January 2027: prior pure-DD quartet and cyclic ghost calculations plus primary SWY/Sen/MSV conventions. No priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d487/README.md"
+outcome = "R1408: exact actual pure-DD ghost auxiliary chart and cut control. R1409: nonzero raw ratio a_z*=4A4, strongly stub-dependent, not a physical gauge period or Haar correction."
+verdict = "partial"
