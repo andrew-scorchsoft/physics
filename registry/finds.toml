@@ -7809,3 +7809,11 @@ why = "Specified actual active chart gauge/source vertex and normalized retained
 result = "R1499"
 why = "Explicit signed correction of earlier raw-to-action conversions and conditional determinant comparison; no physical gauge-period, half-order or priority claim."
 
+
+[[skip]]
+result = "R1504"
+why = "Specific actual exceptional-source Wick and BRST transport in inherited diagram chart; standard descent, no priority or physical gauge theorem."
+
+[[skip]]
+result = "R1505"
+why = "Scoped measured free auxiliary-vector packet and exact b0-less check, not full physical gauge-period or half-order result."

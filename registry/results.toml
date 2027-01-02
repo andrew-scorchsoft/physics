@@ -6778,3 +6778,21 @@ claim = "D499 actual neutral mixed retained logs −T/32 and −T/16 with positi
 why = "Independent SWY two-color Pauli trace, positive normalized Euclidean kinetic Schur and actual complete retained NN companion of D499; same matter and cubic normalization with opposite ordered ghost coefficient extraction in D490. Independently verified D480/D488 and D481/D498 phases, exact determinant/center fixtures. D490/D499/D506 historical reports preserved with dated corrigenda."
 weak = "Signed raw marked tree corrections and conditional restricted EOM/point-map comparison, not actual common homogeneous gauge map or quantum Haar. D508 localized D3 source, external spectator calibration and full physical source transport remain unresolved. No physical nonzero half-order inference."
 
+
+[[result]]
+id = "R1504"
+exploration = "explorations/five-track-audit/g49-subleading/d537/README.md"
+status = "proved"
+checked = "again"
+claim = "In the actual D508 finite-p compatible B.1 four-open word [C3(p),Wbar,Y0,W], C=cη, the Y-attached scalar form is +B∞ L^h d(t/P)/4 in the same no-explicit-xiref convention as the vector. Actual orbit means and sewn radii give I_C(att)=+h B∞ F_att(h)/8. The cyclic section homotopy moves only the Y-containing cubic; its opposite C/W ordinary gh0 mixed endpoint is absent, and the other permitted C/W vertical endpoint is unchanged. QC=−hD and QU*=kD give exact I_C(cyc)=+4h B∞P3(h)=−2k·I_U(cyc), including actual vertical transgression."
+why = "Independent ordered attached ghost determinant (including surviving C vertical), exact inherited PCO tail means and common cutoff, primary literal BRST signs, true b0-less endpoint ghost census and canonical gap at fixed momentum; D508 independently evaluated full vector density. Independent hostile direct Wick, transgression and endpoint checks passed."
+weak = "Specified actual four-open chart, fixed finite Euclidean momentum and leading external source; not full quantum physical source transport or gauge period. No independent arbitrary-section equality or half-order claim."
+
+[[result]]
+id = "R1505"
+exploration = "explorations/five-track-audit/g49-subleading/d537/README.md"
+status = "proved"
+checked = "again"
+claim = "In the same specified D508 attached/cyclic packet, C+2k·U*=−2QB is an independent exact tester. Both actual fixed-length mixed endpoints factor the B3(p)/mixed/mixed pure +2 cubic with normalized symmetric PCO orbit mean zero and PCO-independent finite momentum factor. Opposite literal C/B and U*/U BPZ signs and reversal to output momentum give sB(−p)=2k·sU(−p)=−h λ_S, with sU(−p)=−k λ_S; the measured vector plus auxiliary source is exactly QY(−p)λ_S (λ_S chart dependent). No independent auxiliary scalar rate in this measured packet."
+why = "Primary literal Q packet and independent QB endpoint Wick factorization, D489 exact relative BPZ pair signs, finite-volume common source norm and D508 measured transverse zero, independently audited."
+weak = "A free canonical source-direction result for the computed companion, not actual complete gauge map/BRST closure with other fields, physical divided source, H2 or c_half. Other auxiliary, field, antifield and longitudinal source partners may remain."
