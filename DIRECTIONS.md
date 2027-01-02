@@ -371,6 +371,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D443 · Can the T-dual marked worldline control both scalar and angular tails?](#d443) | Done | Does the actual leading four-photon marked finite Fourier-band T-dual quantum mechanics admit a joint scalar and holonomy bound beyond the bounded-light result of D442? |
 | Not yet | [D444 · Is the one-instanton D3 amplitude analytic in momenta beyond leading order?](#d444) | Idea | After massless graphs are removed, is the charge-one amplitude with one bulk scalar and three open strings a polynomial through degree seven at the first correction in the coupling? |
 | Not yet | [D445 · Does the next four-photon term on a D3-brane share the curvature function?](#d445) | Idea | At order D⁶F⁴, is the coefficient of stu the same modular function E_{3/2} that LSWY find for D⁴RF²? |
+| Not yet | [D448 · Does the finite-flux one-particle source fix the eight-photon correction?](#d448) | Done | Can the charge-one constant-flux BPS state independently calibrate the proposed relative order-g eight-photon coefficient without assuming the four-hard-photon marked transport? |
 | Not yet | [D45 · How much randomness do the two Bell settings need?](#d45) | Done | For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
@@ -5735,6 +5736,22 @@ At order D⁶F⁴, is the coefficient of stu the same modular function E_{3/2} t
 - **What we saw:** Translation and tilt fix every D⁶F⁴ structure except stu, and the disk still gives ζ(3) against ζ(3)/4.
 - **Closest published work:** LSWY 1503.02077v3 (3.14) for D⁴RF². D367 D6F4 has the leading charge-one stu term. Searched: 2 January 2027: related.py and D431 TRANSFER-ATTACK §4. No prediction for the stu function found.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d431/TRANSFER-ATTACK.md](explorations/five-track-audit/g49-subleading/d431/TRANSFER-ATTACK.md)
+
+<a id="d448"></a>
+### D448 · Does the finite-flux one-particle source fix the eight-photon correction?
+
+**Not scored yet · Done**
+
+Can the charge-one constant-flux BPS state independently calibrate the proposed relative order-g eight-photon coefficient without assuming the four-hard-photon marked transport?
+
+- **Why it matters:** The D431 tower has a nonzero target; separating the exponent, collective measure and hard-source normalization gives a concrete falsifier of the broader protection proposal.
+- **First step:** Reconstruct the D0/D4 fluxed projector and zero-mode metric directly, compute the one-particle power correction, and compare the Gaussian source-marked ratios against absolute four-photon normalization.
+- **What would kill it:** An extra flux-dependent hard-source factor, annulus prefactor, or failure of the one-particle trace to represent the hard amplitude invalidates the corresponding physical inference.
+- **How it ended:** Independent Clifford projection gives the isolated collective Goldstino factor h=4, and two one-particle moving prescriptions yield different absolute four-photon rows but the same conditional six/eight relative calibration. Neither hard source matching nor the physical annulus prefactor has been established.
+- **Grows from:** [R1319](RESULTS.md#r1319), [R1322](RESULTS.md#r1322), [G49](PAPERS.md#g49)
+- **What we saw:** Andrew wanted a broadly useful, independently checked result rather than another zero; the D431 nonzero eight-photon prediction makes a useful stress test.
+- **Closest published work:** SWY 2602.21281v1 (3.7–3.16); Green–Gutperle hep-th/0002011v2 §6; D391 REVERSE and REVIEW-COUNT; D431 TOWER and MICRO-CURVATURE; D0/D4 projector JHEP03(2009)009 (2.14). Searched: 2 January 2027: related-work searches, source and prior conjectures; no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d448/README.md](explorations/five-track-audit/g49-subleading/d448/README.md)
 
 <a id="d45"></a>
 ### D45 · How much randomness do the two Bell settings need?

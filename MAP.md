@@ -799,6 +799,8 @@ Red outline: failed. Dashed outline: superseded.
 | [R1314](RESULTS.md#r1314) On one flat D3-brane, if charge-k amplitudes at four derivatives beyond leading order are local, gauge invariant and supersymmetric, the charged R² coefficient is a constant times e^{2πikτ}. It has no power series in the coupling. S-duality is not used. | None | [D444](DIRECTIONS.md#d444) |
 | [R1315](RESULTS.md#r1315) If the brane may also be tilted, the charged D⁴F⁴ coefficient is LSWY's function: F_k = 4π⁴σ₋₁(k)e^{2πikτ} at every fixed k and coupling. The charge-one half-order is zero and the charge-two ratio is 3/2. With S-duality this needs no matrix integral or contour. | None | [D444](DIRECTIONS.md#d444), [D445](DIRECTIONS.md#d445) |
 | [R1318](RESULTS.md#r1318) A direct size estimate of the one-instanton amplitude for one axiodilaton and four photons leaves a single term that could give a √g_B correction to D⁴F⁴. Its coefficient is one disk with two scalars and a stretched pair, which is exactly constant in momentum. So the correction vanishes, without S-duality or the graviton transfer. | None | [D444](DIRECTIONS.md#d444) |
+| [R1319](RESULTS.md#r1319) For two minus helicities and 2n photons at order D⁴F²ⁿ, the charge-k coefficient is σ₋₁(k)e^{2πikτ}P_{n−2}(4πky) with Σ P_m(a)u^m/m! = exp(au/(1+u)). Four and six photons get no correction. Eight photons get exactly one, −1/(2πky). | None | [D448](DIRECTIONS.md#d448) |
+| [R1322](RESULTS.md#r1322) At relative order g_B, the five listed contributions to the charge-one amplitude that would signal a correction to D⁴F⁴ are +1, +3, −4, +6 and −6 in common units. They sum to zero. | None | [D448](DIRECTIONS.md#d448) |
 
 ## The thread running through it
 
