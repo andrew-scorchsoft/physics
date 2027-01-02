@@ -6774,3 +6774,35 @@ searched = "2 January 2027: related.py and previous D367/D369/D370/D425 reports 
 notes = "explorations/five-track-audit/g49-subleading/d478/README.md"
 outcome = "R1388: within a common actual leading off-shell Q and manifest neutral scalar polynomial completion, exact neutral weight-six auxiliary Q census excludes the D369 borderline primitive and yields strict fundamental-ideal or explicit affine F boundary suppression, including finite auxiliary-source marks. R1389: exact conditional H Gaussian triangle and Wick contacts; a leading weight-four Q-exact H² toy has zero full H-source moments but nonzero bare u^(2n) marks. Actual physical off-shell rectification, finite-flux source/LSZ, quantum Haar density and uniform remainder remain open."
 verdict = "partial"
+
+[[direction]]
+id = "D479"
+title = "Independently calibrate the ND4 annulus internal theta phase from the physical GSO trace"
+status = "done"
+question = "Can the already known D373 flat horizontal two-BCC internal mass spin sum and the Coudarchet–Partouche relative internal odd phase be checked from the actual integer-moded ND occupation parity without choosing a sign by requiring supersymmetric mass cancellation?"
+why = "A missing odd-spin normalization can make an apparent massive contribution survive; a direct parity check is independent of the desired Ward result."
+first = "Use the actual mixed dotted ground chirality, exterior charge-lattice trace with BCC intertwiners and canonical temporal parity, compare same/opposite spectator identities and finite-momentum spin-factor distinction."
+kill = "Wrong physical GSO parity, CP cocycle or branch assignment would spoil the independent theta sign derivation. Do not infer a complete hard projected amplitude from the horizontal row."
+from = ["R1018", "R1368", "R1378"]
+spark = "Microscopic open-string source and annulus phase verification."
+closest = "D373 SPIN/D310; Coudarchet–Partouche 2011.13725 (3.13–15),(4.52),(5.8),(5.11),(5.18),(5.23); Abel–Goodsell hep-th/0512072v3; SWY 2602.21281v1 A.28,B.3; Billo hep-th/0211250v1 and hep-th/0511036v2; D454,D472."
+searched = "2 January 2027: primary ND two-BCC annulus, GSO oscillator trace, excited spin charges and exact theta identities. Prior D373 and primary compact calculations credited; no novelty claim."
+notes = "explorations/five-track-audit/g49-subleading/d479/README.md"
+outcome = "R1390: independent physical exterior Hamiltonian charge-lattice parity derivation of the plus internal shifted odd theta term and the known flat D373 horizontal zero. Same/opposite spectator and odd-global/shifted-internal distinction checked; actual projected inherited chain and full kinetic/source/density not computed."
+verdict = "partial"
+
+[[direction]]
+id = "D477"
+title = "Can the actual B.1 mixed auxiliary annulus self-sew and retained bubble be evaluated without a straight-cylinder PCO substitute?"
+status = "done"
+question = "What exact finite ordinary massive tadpole tail survives the true local B.1 winding contour and ground subtraction, and how does it match the two auxiliary exchange parts of the retained W-pair loop?"
+why = "D473 found a nonzero retained NS quartic contraction despite the horizontal annulus spin zero. D390 and D402 used a flat contour and D403 computed the corresponding nonconcentric mixed bubble; actual local maps can resolve the remaining explicit sewn diagnostic."
+first = "Derive exact Schottky multiplier and inherited PCO contour weight, apply the mixed vacuum spin/ghost normalization, integrate the actual finite Q-cut tail, and compare retained tree and separating/bubble factors without assuming the desired answer."
+kill = "A spurious pole on an asserted safe contour, a wrong local X0 angular weight, a lost geometric/proper-time shift or incorrect canonical signs invalidates the ordinary tail comparison."
+from = ["R1382", "R1383", "R1384", "R1387"]
+spark = "Andrew requested continued actual source and retained-seam calculations through native independent Dot waves."
+closest = "D390 RHO-PARTNERS/XI-WALL, D402 FLUX-TADPOLE, D403 XI2-MIXED, D473/D474/D476; SWY 2602.21281v1 (2.1),(2.14–18), A.28–40, B.1–4/B.11; MSV 1907.10632v2; Sen 1408.0571v4."
+searched = "2 January 2027: prior straight-cylinder annulus, mixed auxiliary disk and Schottky/PCO sources, canonical SWY sewing. D390, D402 and D403 explicitly credited, no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d477/README.md"
+outcome = "R1392: exact B.1 self-sew multiplier, safe exterior PCO and Schottky weighted contour H=(1−qk)/(1+qk), ordinary mixed auxiliary massive remainder Fξ(α) after removing the ground at the true Q length. R1393: exact retained separating/bubble split, generalized unlike-boundary DD local auxiliary matching and common-chart bare finite sewing diagnostic with prior D403. Full compact W² loop, quantum measure and finite seam/physical source remain open."
+verdict = "partial"

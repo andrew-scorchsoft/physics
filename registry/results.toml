@@ -5805,3 +5805,30 @@ checked = "again"
 claim = "For the actual rank-one leading SWY normalized auxiliary contour D=iH with H real, conditional H has Gaussian mean ig0 W and covariance v, where a=2C_D, b=−1/sqrt(2), v=1/(2a), g0=b/(2a), c=b²/(4a). H radial moments are triangular in u²=W·W; vanishing all corrected H marks implies vanishing even radial W marks for an H-independent correction. For H-dependent polynomial f the exact source expectation includes the shifted Wick polynomial exp(v Delta_H/2)f evaluated at ig0 W+vJ. In the leading joint Gaussian the full H covariance is zero; Q-exact f=H² (grade4 toy) vanishes against all H marks but its reduced bare u^(2n) relative moment is −2n v (−4v for u⁴). This exactly falsifies source transfer without Wick/contact partners."
 why = "Primary SWY (4.10–19),(3.12–13) real Hopf and auxiliary Gaussian, prior D370/D425 literal imaginary source sign, exact Fourier completion, three-dimensional noncentral Gaussian moments and null H covariance. Independent symbolic fixture and hostile review of signs/normalization; explicit grade4 toy caveat."
 weak = "Exact finite leading normalized model and conditional source bridge, not a relative weight6 physical deformation or a physical photon coefficient. The full canonical finite-flux source must be identified with transported auxiliary/FI source including contacts, quantum measure and LSZ; D454/455/466/470 do not supply all corrected rows. No priority or specialist claim."
+
+[[result]]
+id = "R1390"
+exploration = "explorations/five-track-audit/g49-subleading/d479/README.md"
+status = "proved"
+checked = "again"
+claim = "For the flat rank-one coincident two-BCC horizontal tangent-raised annulus, the actual ND4 dotted ground selects odd integer zero-mode occupation; exterior charge n∈Z+a temporal parity (-1)^{b(n−a)} gives phase exp(−iπab) relative to each characteristic theta trace with conjugate BCC spin pair. Two integer ND planes give −1 in the common even NS parity sector shifted to internal theta1, which combines with the common GSO minus to give the plus internal theta1² term. The known D373 pure-reference horizontal internal mass cancellation follows for both spectator labels, without choosing Coudarchet–Partouche's ρ from the desired supersymmetric mass zero."
+why = "Actual SWY/Billo mixed GSO chirality, doubled strip gluing and exterior charge-lattice trace with local inverse-pair cocycles, two-plane parity, excited spin charge and standard Jacobi addition. Two independent hostile readers verified phase, D373 half-period agreement and odd-global unsaturation; exact independent trace/theta fixtures pass."
+weak = "Independent reproduction/phase calibration of a known horizontal row, not a new zero theorem. The kinetic compact/flat distinction and canonical inherited PCO/retained/exceptional corners, actual massive projected P1 coefficient, quantum source/density and full physical half-order remain open. Established primary and repo results credited; no priority or specialist claim."
+
+[[result]]
+id = "R1392"
+exploration = "explorations/five-track-audit/g49-subleading/d477/README.md"
+status = "proved"
+checked = "again"
+claim = "The actual zero-displacement SWY B.1 mixed auxiliary ordinary self-sew has multiplier λ=r(2−r)/(1−r²), r(1−r)=2Q/(4α²−Q), q=√λ, k=(1+r)/(2−r). Its safe original exterior local X0 angular mean is −iπ H, H=(1−qk)/(1+qk), not the straight-cylinder mean −iπ. In units of positive canonical ground +½, the ordinary massive tail after the actual Q-length ground subtraction is Fξ=log(αq0)+∫₀^q0(H/θ4^4−1)dq/q, Fξ~7/α."
+why = "Exact Schottky geometry and Apollonius-safe contour, Jacobi theta product and transformed dv/v residue, generalized elliptic ghost identity, SWY B.2 BPZ/trace normalization and geometric/proper-time offset. Independent hostile proof, direct complex v-contour and two independent finite-variable integrations pass."
+weak = "Actual chosen one-sided ordinary self-sewn auxiliary annulus only. D390 and D402 prior flat-cylinder tadpoles credited; compact source and compensating vertex/PCO/gauge/measure and global physical mass not computed. No specialist or priority claim."
+
+[[result]]
+id = "R1393"
+exploration = "explorations/five-track-audit/g49-subleading/d477/README.md"
+status = "conditional"
+checked = "again"
+claim = "In the attached B.1 auxiliary chart the canonical retained W² quartic contraction splits as +D u/(4C_D) separating tadpole and +D u/(8C_D) mixed/auxiliary bubble. The first has the corresponding exact leading local unlike-boundary DD vertical companion by the generalized zero-sum-weight elliptic relation. Before compensating contacts, combining the two ordinary sewn pieces in this common chart gives finite diagnostic u/C_D [Fξ/2−2v_tail], with prior D403 v_tail, nonzero and α-dependent."
+why = "Exact same-cubic literal BPZ convention, two-complex-mode Gaussian and algebraic Pξ, independently checked local D_a/pure auxiliary relation and sector factors; D403 actual nonconcentric B.1 mixed bubble already calibrated, and reproducible finite tail/split fixtures."
+weak = "Two raw ordinary exchange cells before the local separating and other finite compact/ghost/gauge/source partners, not a complete joined physical mass. No assertion full annulus or c_half determined, nor independent priority for D403."
