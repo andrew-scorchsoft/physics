@@ -6276,3 +6276,17 @@ searched = "2 January 2027: D443 and linked prior work, live branch scan, primar
 notes = "explorations/five-track-audit/g49-subleading/d446/README.md"
 outcome = "R1323 gives cutoff-uniform rank-one marked real continuum control and an independent Hamiltonian local normalization benchmark. R1324 controls a rank-two unbounded tangent sector with all other static coordinates bounded, using matched Gaussian determinants and a skew shear. The full joint rank-two far-center/holonomy continuum and physical string source/phase remain open."
 verdict = "partial"
+
+[[direction]]
+id = "D462"
+title = "Can the residual charged higher-topology hard graphs have finite momentum ranks and compact ghost margins?"
+status = "active"
+question = "Can the residual P0/P1/P2 annuli and Euler-minus-one source-free components in D447's cost ledger have an exact finite continuum rank and compact genus-two canonical ghost coefficient bound?"
+why = "D456, D458 and D460 controlled individual disk/annulus topologies. The remaining conditional locality premise needs joint graph ranks, actual compact ghost normalization and one definite source-transport test, not another assumed cancellation."
+first = "Derive the closed/open incidence theorem with contracted DD/mixed cycles, then reconstruct the general-genus beta-gamma line bundle, compact theta margin and vertical endpoint constraints in the canonical pictures."
+kill = "A missing momentum integration, theta divisor unavoidable in the admitted compact chart, or uncontrolled physical external source inverse stub defeats the corresponding locality inference."
+from = ["R1325"]
+spark = "Andrew asked to use independent Dot research to progressively close the same physical assumptions before giving specialists a result."
+closest = "D447, D449, D451, D456, D458, D460; SWY 2602.21281v1 (2.1–3),(2.16–18); Witten 1209.5461 §§3.6,5.4,10.3.3; Bhattacharya 2205.01323v3 (11–13); Lechtenfeld Phys. Lett. B232 (1989) 193–198 (15–17),(25),(28); MSV 1907.10632v2."
+searched = "2 January 2027: related.py under Euler momentum incidence and compact genus-two ghost normalization, primary general-genus bosonization and supermoduli sources. Established free BCFT and RR ingredients credited; no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d462/README.md"
