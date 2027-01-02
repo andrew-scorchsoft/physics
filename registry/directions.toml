@@ -6148,3 +6148,19 @@ searched = "2 January 2027. Related-work tool with equivariant regulator and Pfa
 notes = "explorations/five-track-audit/g49-subleading/d440/README.md"
 outcome = "The sharp known matrix inequality admits a direct spectral-cut proof also for arbitrary complex second and third matrices. The actual C.15 deformation is uniformly removable for each fixed rank on the corrected H1 cycle, with jointly entire fixed-C integral, controlled scaled limit and the known all-charge JK discrepancy. Marked physical OSFT cycle, sources and boundary transport remain open."
 verdict = "partial"
+
+[[direction]]
+id = "D441"
+title = "Can generic-mass equivariant escape be assigned to individual quotient strata?"
+status = "done"
+question = "For the positive-FI centred rank-one Hilbert scheme, can the collapsing generic-mass Euler representative be decomposed geometrically into separate cluster contributions rather than merely expanded as a partition polynomial?"
+why = "The known total equivariant character does not identify where its mass escapes. Resolving the boundary representative would give a sharp quotient-side test for any proposed matching of the microscopic regulator."
+first = "Use the actual Nakajima metric product charts, the explicit rank-two boundary calculation and common equivariant Chern-Weil transgression to calculate the rank-three 2+1 and fully separated channels, then test equal-size clusters."
+kill = "A finite signed remainder from a hierarchical region, an unaccounted mass in the transgression, or an overlap-counting error would defeat the claimed decomposition."
+from = ["R748"]
+spark = "D435 resolves the anisotropic rank-two escape on the quotient. R748 gives the bulk Euler integral independently; Carlsson–Okounkov gives the whole equivariant character. Neither assigns its generic-mass escape to actual rank-three ends."
+closest = "Carron 0811.3870 Theorem B and §3, Carlsson–Okounkov 0801.2565 Corollary 1, Dorey–Hollowood–Khoze hep-th/0105090 (4.8–4.10), and repository g49-all-k/PROOF.md, D308 and D435."
+searched = "2 January 2027: repository related searches for Hilbert scheme, boundary clusters, Gauss–Bonnet and divisor sums; primary-source readback and public search of QALE, Hilbert schemes, bulk Euler density and asymptotic strata."
+notes = "explorations/five-track-audit/g49-subleading/d441/README.md"
+outcome = "The actual rank-three QALE metric admits a signed generic-mass boundary replacement in one common representative. The 2+1 contribution is 3c/2 and the fully separated cone c²/6; the remaining core 4/3 agrees with the already known R748. Fixed separated rank-four tubes give 9c/8 and 3c²/4. A recursive all-stratum extension is a roadmap only."
+verdict = "PARTIAL. Rank-three signed exhaustion and rank-four separated tubes. No full rank-four or physical regulator claim."
