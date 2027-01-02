@@ -1,0 +1,4 @@
+# caches written while the checks run
+*.pkl
+*.out
+__pycache__/
