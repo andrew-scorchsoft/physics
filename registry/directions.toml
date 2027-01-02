@@ -7268,3 +7268,17 @@ spark = "D502 commit bad55bf1 includes the constant D3 gaugino and scalar multip
 closest = "D447,D460,D462,D465,D466,D478,D510,D514; SWY 2602.21281v1 and MSV 1907.10632v2; Claude D502 check_flux_multiplet.py."
 searched = "2 January 2027: D502 full-source and spectator scripts, existing CP-tree and BV transport analyses; exact algebra/topology, no novelty claim."
 notes = "explorations/five-track-audit/g49-subleading/d519/README.md"
+
+[[direction]]
+id = "D520"
+title = "Deterministic exact certificate of D502's new topology-restricted full-source cohomology"
+status = "active"
+question = "Verify the unrestricted and allowed closed classes using all source multiplet invariant vectors and exact uncompressed kernel/image inclusion, with rank-one cone and characteristic-zero scope."
+why = "Random compressed matrix ranks are powerful evidence but do not alone certify the new formal topology-filtered class vanishing."
+first = "Use exact source files at bad55bf1 and sparse deterministic rational/modular elimination; verify all invariance and nilpotence and every allowed closed vector."
+kill = "A genuine allowed closed vector outside the exact unrestricted image, or failure of the stated finite complex's identities, invalidates the claimed finite classification."
+from = ["R1468","R1469"]
+spark = "D519 found the true disk topology predicate scope; Claude finite source code uses random compression."
+closest = "D502 check_flux_multiplet.py and cohomology.py at bad55bf1; elementary exact sparse linear algebra."
+searched = "2 January 2027: exact code, existing D502 source complex and D519 audit; no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d520/README.md"
