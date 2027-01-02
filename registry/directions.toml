@@ -7254,3 +7254,14 @@ searched = "2 January 2027: actual prior B.1 germs, primary four-twist normaliza
 notes = "explorations/five-track-audit/g49-subleading/d509/README.md"
 outcome = "R1448 exact complementary covariance/neutral collision and uniform projected remainder; R1449 exact selected mixed boundary elliptic value and uniform joint image trace-norm bound, both raw sides nonzero and common selected subtraction removes corner. Actual physical PCO/projector/sources still unpaired."
 verdict = "partial"
+
+[[direction]]
+id = "D516"
+title = "Normal BV contraction of frozen constant closed sources"
+status = "active"
+question = "Does the actual MSV normal closed-sector bracket and trace vanish through the target relative weight on the rank-one cone when the nonzero continuum is genuinely pushed forward?"
+why = "D515 isolates the general restriction defect; a correctly normalized frozen homogeneous-mode projection may suppress the localized disk contractions and leaves actual sphere residue checks."
+first = "Derive the volume-normalization and topology/ghost ledger directly from MSV, test the sphere and Ramond projectors, and state exactly the uniform cutoff hypothesis needed."
+kill = "Volume-enhanced or unmatched distributional sources, an omitted normal contraction or a nonzero ground sphere projection invalidates the conditional reduction."
+from = ["R1460", "R1461"]
+notes = "explorations/five-track-audit/g49-subleading/d516/README.md"
