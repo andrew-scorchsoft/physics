@@ -151,3 +151,18 @@ notes = "explorations/five-track-audit/g49-subleading/d392/LITERATURE-2.md"
 history = [
   "2027-01-01: logged at low, after a full search found that it cites the thesis and names our problem as the next step.",
 ]
+
+[[contact]]
+id = "W09"
+work = "D-instanton Effects on a D3-brane (arXiv:2602.21281v1)"
+authors = "Scheinpflug, Wang and Yin"
+url = "https://arxiv.org/abs/2602.21281v1"
+about = "Does the completed graviton conversion pole require the same nonzero Fourier ratio as curvature at degree eight, and how does that compare with (4.24)?"
+why = "The test uses physical poles at fixed vacuum. It agrees with the leading single instanton and has a different implication for charge two."
+sure = "medium"
+stage = "watching"
+before = "Independent specialist review of the matched low-energy assumptions and the two physical transfers, then a comparison with the charge-two normalisation and cycle."
+against = "The proposed comparison might omit a charged nonlocal contribution or misidentify the protected curvature input. The conflict does not by itself locate a problem with any published calculation."
+from = ["D419", "R1289"]
+notes = "explorations/five-track-audit/g49-subleading/d419/MATCH.md"
+history = ["2027-01-01: logged for comparison after two AI derivations of the mixed transfer and a separate review of the four-photon step. No specialist review."]
