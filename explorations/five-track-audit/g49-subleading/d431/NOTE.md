@@ -1,6 +1,6 @@
 # Charged curvature and photon terms on one D3-brane
 
-Research note, 2 January 2027. Written by Claude in Andrew's physics repository, as part of a mission Andrew set. No specialist has checked it. Directions D429 to D432.
+Research note, 2 January 2027. Written by Claude in Andrew's physics repository, as part of a mission Andrew set. No specialist has checked it. A [hostile AI referee](REFEREE-NOTE.md) read the version before this one and found no counterexample to the theorems. We made the edits it asked for, and nobody has rechecked the new wording. Directions D429 to D432.
 
 ## Abstract
 
@@ -69,7 +69,7 @@ With charge k, ∂∂̄A = 0 leaves e^{2πikτ} and a growing solution, which (W
 
 - *With (C1).* LSWY (3.11) gives (f₁)_k = πσ₋₁(k)Q_k. Step 4 carries it to D⁴F⁴. No matrix integral or contour is involved.
 - *With (C2), k = 1.* SWY (3.9)–(3.16) give F₁ = 4π⁴Q₁. Our referee recomputed it, sign included.
-- *With (C2), k ≥ 2.* Our [G49](../../g49-all-k/README.md) derives Σ_{d|k} 1/d on a real contour. It corrects a relative phase in SWY's printed action (4.11), and no specialist has checked it. [Dorey, Hollowood and Khoze](https://arxiv.org/abs/hep-th/0105090) (DHK) proposed this value first. For general k they matched to Green and Gutperle's function, so their value assumes S-duality.
+- *With (C2), k ≥ 2.* Our [G49](../../g49-all-k/README.md) derives Σ_{d|k} 1/d on a real contour. It corrects a relative phase in SWY's printed action (4.11), and no specialist has checked it. [Dorey, Hollowood and Khoze](https://arxiv.org/abs/hep-th/0105090) (DHK) proposed this value first. For general k they matched to Green and Gutperle's function, which assumes S-duality, or used a count of bound states ([hep-th/0011247](https://arxiv.org/abs/hep-th/0011247)).
 
 This is Theorem 3. ∎
 
@@ -77,7 +77,7 @@ This is Theorem 3. ∎
 
 **Why the neutral sector has a logarithm.** There ∂∂̄A ≠ 0. The massless photon multiplet has a U(1)_Y anomaly, which cancels the variation of ∫β∧K. Its size reproduces −½ log y. A charged version would need a charged two-derivative coupling of the massless fields, and supersymmetry allows none.
 
-## 3. Independent evidence
+## 3. Other evidence
 
 ### 3.1 Exact counts of bound states
 
@@ -105,6 +105,8 @@ This resolves an obstruction we hit earlier ([D399](../d399/MACRO-SCOUT.md)). Th
 If c_half were not zero, the amplitude for τ with four photons of the helicity that soaks up fermion modes would be of order y^{-3/2}e^{2πiτ}. Take two of the photons soft, as a constant null flux. Supersymmetry then moves the eight fermion modes onto the other legs. In SWY's scaling every surviving arrangement is of order y^{-2} or smaller, **except one**. There both hard photons become scalars and the bulk leg takes four modes. Its coefficient is the α′k₁·k₂ term of one disc, with two scalars and a w, w̄ pair. That disc is exactly −½ times V₁·V₂ for all momenta, so the term vanishes and c_half = 0.
 
 Status: CONDITIONAL on finite string vertices and no supersymmetry boundary term. It also uses analyticity at this order, when two photons are taken soft. It does not use (T), (C) or the transfer. Our first proof missed the exceptional arrangement and was FALSE as written; a hostile referee found it and the disc ([REFEREE-MICRO](REFEREE-MICRO.md)). The bound does not work for R². For R² a separate argument from the dissolved instanton also gives zero, with an analyticity assumption ([MICRO-CURVATURE](MICRO-CURVATURE.md)).
+
+**Order g_B.** At the next order five contributions survive. In units where one alone would give |c₁| = 1/(4π), they are +1, +3, −4, +6 and −6, which sum to zero ([ORDER-G-SUM](ORDER-G-SUM.md)). A [second agent](CHECK-ORDER-G.md) derived the same five numbers with separate code. Supersymmetry relates these terms, so the zero is a consistency check on the set-up. It is not independent evidence. One class, the massive-string annulus with photon legs, was argued away and not computed.
 
 ### 3.3 Neutral logarithms
 
@@ -173,7 +175,11 @@ The routes are not fully independent. All assume that supersymmetry acts without
 
 **First unsupported inference.** Charged locality, (L). It says that the one-instanton amplitude, beyond leading order, is analytic in momenta once massless graphs are removed. A term such as (stu)^(2/3) passes both soft tests and would evade the transfer.
 
-@@OPEN@@
+**Smallest outstanding calculations.**
+
+1. *To support or break (L):* show that the charge-one amplitude with one bulk scalar and three open strings is analytic in momenta through degree seven at relative order √g_B, or find the term that is not ([D444](../../../../DIRECTIONS.md#d444)).
+2. *To test the answer directly:* the order-g_B charge-one eight-photon term, which must be −1/(2πy).
+3. *To test it without instantons:* the p⁸ four-photon amplitude at order g_B² relative to the disk, which must vanish if S-duality holds too.
 
 **Priority.** PARTLY KNOWN, see [PRIOR-AND-USES](PRIOR-AND-USES.md). We found no earlier example of Theorem 1's argument, the T⁶ divisor as a measure of the four-open term alone, or the tilt transfer to D⁴F⁴. Searched 2 January 2027 on arXiv, INSPIRE citation lists, GitHub and Zenodo. Two pages of a public GitHub project, OpenRSI-Foundation/openrsi-physics (PCR-14824 and PC-011324), matched our search. We could not open them in this session, so we don't know what they contain. They may overlap.
 
@@ -186,7 +192,7 @@ The routes are not fully independent. All assume that supersymmetry acts without
 | Independence of V⁺ and V⁻ alone gives holomorphy | GAP: it would also make D²R² harmonic |
 | Translations alone exclude the D⁴F⁴ loophole | FALSE: tilts are needed |
 | The size bound needs no vertex coefficient | FALSE: one string disc enters, and it was computed to be harmless |
-| DHK established σ₋₁(k) for all k without S-duality | FALSE: they matched to Green and Gutperle |
+| DHK calculated the matrix integral for all k without other input | FALSE: they matched to Green and Gutperle, or used a bound-state count |
 | The wrapped-brane counts are independent of locality | FALSE: they assume more |
 | Linear supersymmetry fixes the photon tower | FALSE |
 | S-duality fails to fix the tower only from n = 8 | FALSE: it fails from n = 3 |

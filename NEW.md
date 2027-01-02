@@ -5083,6 +5083,7 @@ Every result that still stands is either above or here.
 | [R1312](RESULTS.md#r1312) | Scoped geometric assignment of an already known equivariant character to rank-three quotient ends, extending D435. Useful as a regulator test, but no complete novelty search or physical matching; credit Carron, Carlsson–Okounkov, DHK and R748. |
 | [R1317](RESULTS.md#r1317) | A conditional selection-rule check with one computed disk, whose repaired form has had no separate referee. Useful as evidence, no priority claim. |
 | [R1319](RESULTS.md#r1319) | A consistency check of values that modular invariance already predicts. No separate check. |
+| [R1321](RESULTS.md#r1321) | A conditional consistency check that supersymmetry already implies. No priority claim. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |

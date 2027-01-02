@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (114 records)
+- [R1201-1400](RESULTS-1201-1400.md) (115 records)
 
 ## Index
 
@@ -1289,6 +1289,7 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1318"></a> [R1318](RESULTS-1201-1400.md#r1318) | For two minus helicities and 2n photons at order D⁴F²ⁿ, the charge-k coefficient is σ₋₁(k)e^{2πikτ}P_{n−2}(4πky) with Σ P_m(a)u^m/m! = exp(au/(1+u)).… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d431/TOWER.md) |
 | <a id="r1319"></a> [R1319](RESULTS-1201-1400.md#r1319) | On one D3-brane the one-loop logarithms of R², D²RF² and D⁴F⁴ are all 6/(πy) times their disk terms. In each channel half comes from the open loop and… | 🔗 Conditional | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-subleading/d431/NEUTRAL-LOGS.md) |
 | <a id="r1320"></a> [R1320](RESULTS-1201-1400.md#r1320) | Broken translations alone exclude a non-harmonic D⁴F⁴ coefficient on a D3-brane. | ❌ False |  | [notes](explorations/five-track-audit/g49-subleading/d431/check_primitive.py) |
+| <a id="r1321"></a> [R1321](RESULTS-1201-1400.md#r1321) | At relative order g_B, the five listed contributions to the charge-one amplitude that would signal a correction to D⁴F⁴ are +1, +3, −4, +6 and −6 in… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d431/ORDER-G-SUM.md) |
 
 ## Details
 

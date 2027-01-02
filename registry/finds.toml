@@ -7116,3 +7116,7 @@ why = "A conditional selection-rule check with one computed disk, whose repaired
 [[skip]]
 result = "R1319"
 why = "A consistency check of values that modular invariance already predicts. No separate check."
+
+[[skip]]
+result = "R1321"
+why = "A conditional consistency check that supersymmetry already implies. No priority claim."

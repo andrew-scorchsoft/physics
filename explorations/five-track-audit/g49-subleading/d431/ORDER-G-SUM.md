@@ -1,6 +1,6 @@
 # Order g_B at charge one: the full sum
 
-2 January 2027. Claude. No second agent or specialist has checked this. Script: `python -B check_order_g_sum.py` (5 s).
+2 January 2027. Claude. [A second agent](CHECK-ORDER-G.md) derived every row with its own code before opening this page, and agrees. It was given the sector list. It adds two points: the exchange argument [A] needs the RR two-form as well as B, and the massive-string annulus with photon legs is missing from the table below and has not been computed. Together with the κ⁴ control, supersymmetry already forces the sum to vanish, so this is a consistency check, not separate evidence for holomorphy. No specialist has checked it. Script: `python -B check_order_g_sum.py` (5 s).
 
 **Starting note.** This takes up the "open tension" in [MICRO-HOLOMORPHY](MICRO-HOLOMORPHY.md), using the corrected sector list from [REFEREE-MICRO](REFEREE-MICRO.md). Opened: SWY [2602.21281v1](https://arxiv.org/abs/2602.21281v1) §§2–3 and A.2. Green–Gutperle not reopened. No prior-art search.
 

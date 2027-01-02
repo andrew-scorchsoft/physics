@@ -11193,3 +11193,12 @@ exploration = "explorations/five-track-audit/g49-subleading/d431/check_primitive
 status = "false"
 claim = "Broken translations alone exclude a non-harmonic D⁴F⁴ coefficient on a D3-brane."
 why = "The quartic primitive of p₁(T)−p₁(N) has one derivative on its barest leg, so it is invariant under constant shifts. A tilt changes it. Exact symbolic check. Our own earlier wording and one referee's said otherwise."
+
+[[result]]
+id = "R1321"
+exploration = "explorations/five-track-audit/g49-subleading/d431/ORDER-G-SUM.md"
+status = "conditional"
+checked = "again"
+claim = "At relative order g_B, the five listed contributions to the charge-one amplitude that would signal a correction to D⁴F⁴ are +1, +3, −4, +6 and −6 in common units. They sum to zero."
+why = "Exact Grassmann integrals at random momenta. A second agent derived all five values with separate code before seeing these, and checked the massless exchange graphs at tree level."
+weak = "Supersymmetry relates the terms, so this is a consistency check, not separate evidence. The list is not proved complete: the massive-string annulus with photon legs was argued away, not computed. Assumes no supersymmetry boundary term. The first run was non-zero and had two bugs, which the second agent found were forced corrections. It says nothing about R², higher charge or higher order."
