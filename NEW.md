@@ -5147,6 +5147,11 @@ Every result that still stands is either above or here.
 | [R1385](RESULTS.md#r1385) | Actual ordered B.1 relative contact diagnostics; incomplete graded and continuum Ward sum, no priority claim. |
 | [R1386](RESULTS.md#r1386) | Finite-volume canonical BPZ and heat-trace normalization benchmark, not a new continuum theorem. |
 | [R1387](RESULTS.md#r1387) | Leading local pure-33 separating companion in a specified matched chart, physical finite seam remains uncomputed. |
+| [R1388](RESULTS.md#r1388) | Finite explicit neutral representation/Q census and shell refinement of prior known equivariant localization and D369 boundary test. Physical common quantum charge/source measure still conditional; no standalone priority or full amplitude claim. |
+| [R1389](RESULTS.md#r1389) | Exact ordinary Gaussian source transport and a finite leading counterexample to an untransported bare mark. Actual physical flux/source identification remains missing; no priority claim. |
+| [R1390](RESULTS.md#r1390) | Independent physical GSO trace calibration of the known D373/D310 horizontal mass spin zero and Coudarchet–Partouche theta identity. Standard parity/bosonization machinery; no physical complete annulus or novelty claim. |
+| [R1392](RESULTS.md#r1392) | Exact B.1 local-contour refinement and finite ordinary tadpole benchmark using established ghost/annulus machinery; no physical integrated priority claim. |
+| [R1393](RESULTS.md#r1393) | Retained and finite sewing diagnostic combining previous D403 and explicit corresponding local contact; other physical chart partners remain open. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |
 | [R144](RESULTS.md#r144) | Short conditional consequence of the point-rate result on a separate branch. Keep with the detector work until that input is reviewed. |

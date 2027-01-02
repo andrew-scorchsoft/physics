@@ -7368,3 +7368,23 @@ why = "Finite-volume canonical BPZ and heat-trace normalization benchmark, not a
 [[skip]]
 result = "R1387"
 why = "Leading local pure-33 separating companion in a specified matched chart, physical finite seam remains uncomputed."
+
+[[skip]]
+result = "R1388"
+why = "Finite explicit neutral representation/Q census and shell refinement of prior known equivariant localization and D369 boundary test. Physical common quantum charge/source measure still conditional; no standalone priority or full amplitude claim."
+
+[[skip]]
+result = "R1389"
+why = "Exact ordinary Gaussian source transport and a finite leading counterexample to an untransported bare mark. Actual physical flux/source identification remains missing; no priority claim."
+
+[[skip]]
+result = "R1390"
+why = "Independent physical GSO trace calibration of the known D373/D310 horizontal mass spin zero and Coudarchet–Partouche theta identity. Standard parity/bosonization machinery; no physical complete annulus or novelty claim."
+
+[[skip]]
+result = "R1392"
+why = "Exact B.1 local-contour refinement and finite ordinary tadpole benchmark using established ghost/annulus machinery; no physical integrated priority claim."
+
+[[skip]]
+result = "R1393"
+why = "Retained and finite sewing diagnostic combining previous D403 and explicit corresponding local contact; other physical chart partners remain open."

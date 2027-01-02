@@ -404,6 +404,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D474 · What are the actual zero-level no-b0 Ramond seam contacts in the asymmetric annulus Ward?](#d474) | Done | Does X0 annihilation of the asymmetric physical mixed R primary remove all retained and vertical Ramond boundary terms? |
 | Not yet | [D475 · Which source-free odd scalar half-order terms survive rank-one representation selection and Berezin saturation?](#d475) | Done | Can the possible inverse radial scalar terms from homogeneous weight-six λ/μ vertices be classified and the D471 saturated scalar coordinate quotient extended without admitting a false logarithmic tail? |
 | Not yet | [D476 · Can the leading ordinary pure D3 separating auxiliary contact be matched with its true 33 momentum normalization?](#d476) | Done | Does the D473 local separating ghost/auxiliary identity survive the NN zero-momentum channel, before decompactifying the pure D3 annulus? |
+| Not yet | [D477 · Can the actual B.1 mixed auxiliary annulus self-sew and retained bubble be evaluated without a straight-cylinder PCO substitute?](#d477) | Done | What exact finite ordinary massive tadpole tail survives the true local B.1 winding contour and ground subtraction, and how does it match the two auxiliary exchange parts of the retained W-pair loop? |
+| Not yet | [D478 · Can the genuine off-shell scalar ADHM Q test close the neutral auxiliary primitive boundary loophole?](#d478) | Done | In the centred rank-one actual leading equivariant ADHM model, can manifest scalar off-shell auxiliary selection exclude D369's borderline homotopy primitive and establish an absolute finite polynomial Ward theorem including auxiliary source marks? |
+| Not yet | [D479 · Independently calibrate the ND4 annulus internal theta phase from the physical GSO trace](#d479) | Done | Can the already known D373 flat horizontal two-BCC internal mass spin sum and the Coudarchet–Partouche relative internal odd phase be checked from the actual integer-moded ND occupation parity without choosing a sign by requiring supersymmetric mass cancellation? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
 | Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
 | Not yet | [D52 · Where is the centre of the mean-square transition?](#d52) | Done | With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it? |
@@ -6293,6 +6296,54 @@ Does the D473 local separating ghost/auxiliary identity survive the NN zero-mome
 - **What we saw:** Andrew asked continued actual annulus source closure by separate independent routes.
 - **Closest published work:** D473, D474, D470, D463; SWY 2602.21281v1 (2.14–16), A.31–40, B.1–4; MSV 1907.10632v2; Sen 1408.0571v4. Searched: 2 January 2027: primary canonical compact NN/DD normalization, cyclic disk BPZ and continuum tadpole; previous local separating contact credited. No priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d476/README.md](explorations/five-track-audit/g49-subleading/d476/README.md)
+
+<a id="d477"></a>
+### D477 · Can the actual B.1 mixed auxiliary annulus self-sew and retained bubble be evaluated without a straight-cylinder PCO substitute?
+
+**Not scored yet · Done**
+
+What exact finite ordinary massive tadpole tail survives the true local B.1 winding contour and ground subtraction, and how does it match the two auxiliary exchange parts of the retained W-pair loop?
+
+- **Why it matters:** D473 found a nonzero retained NS quartic contraction despite the horizontal annulus spin zero. D390 and D402 used a flat contour and D403 computed the corresponding nonconcentric mixed bubble; actual local maps can resolve the remaining explicit sewn diagnostic.
+- **First step:** Derive exact Schottky multiplier and inherited PCO contour weight, apply the mixed vacuum spin/ghost normalization, integrate the actual finite Q-cut tail, and compare retained tree and separating/bubble factors without assuming the desired answer.
+- **What would kill it:** A spurious pole on an asserted safe contour, a wrong local X0 angular weight, a lost geometric/proper-time shift or incorrect canonical signs invalidates the ordinary tail comparison.
+- **How it ended:** R1392: exact B.1 self-sew multiplier, safe exterior PCO and Schottky weighted contour H=(1−qk)/(1+qk), ordinary mixed auxiliary massive remainder Fξ(α) after removing the ground at the true Q length. R1393: exact retained separating/bubble split, generalized unlike-boundary DD local auxiliary matching and common-chart bare finite sewing diagnostic with prior D403. Full compact W² loop, quantum measure and finite seam/physical source remain open.
+- **Grows from:** [R1382](RESULTS.md#r1382), [R1383](RESULTS.md#r1383), [R1384](RESULTS.md#r1384), [R1387](RESULTS.md#r1387)
+- **What we saw:** Andrew requested continued actual source and retained-seam calculations through native independent Dot waves.
+- **Closest published work:** D390 RHO-PARTNERS/XI-WALL, D402 FLUX-TADPOLE, D403 XI2-MIXED, D473/D474/D476; SWY 2602.21281v1 (2.1),(2.14–18), A.28–40, B.1–4/B.11; MSV 1907.10632v2; Sen 1408.0571v4. Searched: 2 January 2027: prior straight-cylinder annulus, mixed auxiliary disk and Schottky/PCO sources, canonical SWY sewing. D390, D402 and D403 explicitly credited, no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d477/README.md](explorations/five-track-audit/g49-subleading/d477/README.md)
+
+<a id="d478"></a>
+### D478 · Can the genuine off-shell scalar ADHM Q test close the neutral auxiliary primitive boundary loophole?
+
+**Not scored yet · Done**
+
+In the centred rank-one actual leading equivariant ADHM model, can manifest scalar off-shell auxiliary selection exclude D369's borderline homotopy primitive and establish an absolute finite polynomial Ward theorem including auxiliary source marks?
+
+- **Why it matters:** D369 proved the pair homotopy but its own audit left neutral auxiliary primitivization at the borderline. D475 eliminated dangerous pure scalar odd powers; a direct off-shell neutral Q census tests whether the previously conditional polynomial argument can be made strict without assuming the actual physical source is already rectified.
+- **First step:** Use actual DHK/SWY pair action and Billo normal supercharge, enumerate all pure neutral manifest scalar off-shell weight-six terms, test their exact Qχ variation, apply the fundamental-ideal shell bound and derive the exact auxiliary source Gaussian contacts.
+- **What would kill it:** A missed neutral scalar invariant, vanishing Dλ³ test, unpaired auxiliary or nonzero boundary in the claimed finite class defeats the corresponding conditional theorem; untransported W mark must not be identified with an auxiliary-source Ward.
+- **How it ended:** R1388: within a common actual leading off-shell Q and manifest neutral scalar polynomial completion, exact neutral weight-six auxiliary Q census excludes the D369 borderline primitive and yields strict fundamental-ideal or explicit affine F boundary suppression, including finite auxiliary-source marks. R1389: exact conditional H Gaussian triangle and Wick contacts; a leading weight-four Q-exact H² toy has zero full H-source moments but nonzero bare u^(2n) marks. Actual physical off-shell rectification, finite-flux source/LSZ, quantum Haar density and uniform remainder remain open.
+- **Grows from:** [R1374](RESULTS.md#r1374), [R1375](RESULTS.md#r1375), [R1380](RESULTS.md#r1380), [R1381](RESULTS.md#r1381)
+- **What we saw:** Andrew asked independent Dot research to attack the remaining physical protection premises and use exact checks; revisit earlier D369's neutral boundary gap using the new scalar classification.
+- **Closest published work:** D369 COHOMOLOGY/AUDIT-INTEGRATED, D370 EFFECTIVE-TRACE/AUDIT, D425 CHARGE, D367, D466, D470, D475; DHK hep-th/0011247v2 §4 (4.1–7); SWY 2602.21281v1 (2.26),(4.10–19), C.7/C.10–13; Billo hep-th/0211250v1 (2.28). Searched: 2 January 2027: related.py and previous D367/D369/D370/D425 reports under equivariant Q and neutral auxiliary boundary, direct primary DHK/SWY/Billo pair conventions and prior Gaussian sign; existing localization and Gaussian algebra credited.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d478/README.md](explorations/five-track-audit/g49-subleading/d478/README.md)
+
+<a id="d479"></a>
+### D479 · Independently calibrate the ND4 annulus internal theta phase from the physical GSO trace
+
+**Not scored yet · Done**
+
+Can the already known D373 flat horizontal two-BCC internal mass spin sum and the Coudarchet–Partouche relative internal odd phase be checked from the actual integer-moded ND occupation parity without choosing a sign by requiring supersymmetric mass cancellation?
+
+- **Why it matters:** A missing odd-spin normalization can make an apparent massive contribution survive; a direct parity check is independent of the desired Ward result.
+- **First step:** Use the actual mixed dotted ground chirality, exterior charge-lattice trace with BCC intertwiners and canonical temporal parity, compare same/opposite spectator identities and finite-momentum spin-factor distinction.
+- **What would kill it:** Wrong physical GSO parity, CP cocycle or branch assignment would spoil the independent theta sign derivation. Do not infer a complete hard projected amplitude from the horizontal row.
+- **How it ended:** R1390: independent physical exterior Hamiltonian charge-lattice parity derivation of the plus internal shifted odd theta term and the known flat D373 horizontal zero. Same/opposite spectator and odd-global/shifted-internal distinction checked; actual projected inherited chain and full kinetic/source/density not computed.
+- **Grows from:** [R1018](RESULTS.md#r1018), [R1368](RESULTS.md#r1368), [R1378](RESULTS.md#r1378)
+- **What we saw:** Microscopic open-string source and annulus phase verification.
+- **Closest published work:** D373 SPIN/D310; Coudarchet–Partouche 2011.13725 (3.13–15),(4.52),(5.8),(5.11),(5.18),(5.23); Abel–Goodsell hep-th/0512072v3; SWY 2602.21281v1 A.28,B.3; Billo hep-th/0211250v1 and hep-th/0511036v2; D454,D472. Searched: 2 January 2027: primary ND two-BCC annulus, GSO oscillator trace, excited spin charges and exact theta identities. Prior D373 and primary compact calculations credited; no novelty claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d479/README.md](explorations/five-track-audit/g49-subleading/d479/README.md)
 
 <a id="d48"></a>
 ### D48 · Can we bound the signed point growth rate tightly at fixed smearing?

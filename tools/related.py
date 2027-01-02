@@ -4,6 +4,7 @@ Prints the closest results, directions, papers, old ideas, open problems and fol
 Each word matches the start of a word, so "graviton" finds "gravitons". Put phrases in quotes.
 Rare words count for more. Run it twice with different words: the same idea often has another name here."""
 import math, pathlib, re, signal, sys, tomllib
+from registry_io import load
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SHOW = {"result": 8, "direction": 5, "paper": 3, "old idea": 5, "open problem": 4, "folder": 4}   # lines per kind
@@ -15,7 +16,7 @@ def items():
         for v in tomllib.loads(path.read_text(encoding="utf-8")).values():
             if isinstance(v, list): yield from (r for r in v if isinstance(r, dict))
     def words(r, *keys): return " ".join(str(r.get(k, "")) for k in keys)
-    for r in rows(reg / "results.toml"):
+    for r in load("results")["result"]:
         yield "result", r["id"], r["status"], r["claim"], words(r, "claim", "why", "weak", "exploration")
     for r in rows(reg / "directions.toml"):
         yield "direction", r["id"], r.get("status", ""), r["title"], words(r, "title", "question", "why", "spark", "outcome", "verdict")

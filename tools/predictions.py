@@ -1,5 +1,6 @@
 """Build PREDICTIONS.md from registry/predictions.toml. Called by tools/build.py and tools/ideas.py."""
 import tomllib
+from registry_io import load
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -13,7 +14,7 @@ NEED = ("id", "title", "expect", "because", "where", "fails_if", "rivals", "stat
 
 def problems(ideas):
     bad, ids = [], [p["id"] for p in ALL]
-    known = ids + list(ideas) + [r["id"] for n in ("results", "anomalies") for r in next(iter(tomllib.loads((ROOT / f"registry/{n}.toml").read_text()).values()), [])]
+    known = ids + list(ideas) + [r["id"] for n in ("results", "anomalies") for r in next(iter(load(n).values()), [])]
     bad += [f"duplicate id {i}" for i in set(ids) if ids.count(i) > 1]
     for p in ALL:
         bad += [f'{p["id"]}: missing {k}' for k in NEED if not p.get(k)]
