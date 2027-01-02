@@ -31,7 +31,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
 - [R1201-1400](RESULTS-1201-1400.md) (193 records)
-- [R1401-1600](RESULTS-1401-1600.md) (92 records)
+- [R1401-1600](RESULTS-1401-1600.md) (96 records)
 
 ## Index
 
@@ -1461,6 +1461,10 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1491"></a> [R1491](RESULTS-1401-1600.md#r1491) | SWY D^c is introduced HS Gaussian, not a dotted-triplet L0 ground: S_D=−2C_D Tr(D−D0)^2+Tr(M²)/(16C_D), D0=M/(4sqrt2 C_D), M=W+iηbar[a,a]. In the normalized Es0 spectator orientation M_D=+iηbar(D00−Dss)/sqrt2 averages to R1490's actual reduced M_trip. One natural offshell mass-stub lift therefore has a nonzero cD row. But a regular weight-six ghost−1 K=cD*·L_z triplet trivial generator (ΔK=0 trace generators) shifts c L_z·(D−D0) and its companion D* spectator EOM, changing the literal D coefficient while leaving its unmarked conditional reduction zero. With literal e^(J·D) the missing Wick contact is −J/(4C_D) times the auxiliary characteristic, for active D with spectator auxiliary fixed. The actual reduced five-open triplet and a raw cD extension are not interchangeable. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d530/README.md) |
 | <a id="r1492"></a> [R1492](RESULTS-1401-1600.md#r1492) | The complete chosen-chart lower four-open disk for the entire D503 attached-upper mixed K source has the D504 local two-PCO determinant with… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d531/README.md) |
 | <a id="r1493"></a> [R1493](RESULTS-1401-1600.md#r1493) | The actual pure-upper sewn PCO collar has ξ(g±(0))−ξ(y) primitive with q=0 endpoint O(q²), integrand O(q), and an admissible q1 attached-fill homotopy.… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d531/README.md) |
+| <a id="r1494"></a> [R1494](RESULTS-1401-1600.md#r1494) | D529 and D530 normalized opposite-charge mass laws both arise in the same explicit finite reduced BV family K=c Ω^{ij} X_i* X_j*/2, Ω=logα… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d532/README.md) |
+| <a id="r1495"></a> [R1495](RESULTS-1401-1600.md#r1495) | For the actual leading charge-one real W∈C² phase quotient use f_i=Im w_i=0, Re w_i=x_i>0, FP x_i, invariant partition θ_i=|w_i|²/u. R1494's active… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d532/README.md) |
+| <a id="r1496"></a> [R1496](RESULTS-1401-1600.md#r1496) | The exact D502 gamma-free active charge-one weight-six omega space has five invariant tensors c ws bs, chi ls^2 c, chi ms ns c, b ns ls c, w ms ls c.… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d533/README.md) |
+| <a id="r1497"></a> [R1497](RESULTS-1401-1600.md#r1497) | Any combination of the five R1496 active omega directions restricts on the W-phase gauge-fixing patches to D532's constant W*barW* line with arbitrary… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d533/README.md) |
 
 ## Details
 

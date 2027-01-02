@@ -5254,6 +5254,10 @@ Every result that still stands is either above or here.
 | [R1491](RESULTS.md#r1491) | Known auxiliary/BV covariance applied explicitly to SWY moment matrix and probe source; no physical full H2 conclusion. |
 | [R1492](RESULTS.md#r1492) | Actual chosen lower tree for a particular attached source primitive, not a complete physical SFT Ward or new generic theorem. |
 | [R1493](RESULTS.md#r1493) | Explicit local collar and required relative-projector ghost boundary with uncomputed paired normalization and remaining source cells. |
+| [R1494](RESULTS.md#r1494) | Known BV trivial-symmetry algebra applied to actual calibrated mixed and spectator masses; not an actual full string canonical map or physical period. |
+| [R1495](RESULTS.md#r1495) | Explicit finite leading phase-patch/marked-integral contact from standard BV change of variables and Stokes; no new generic theorem, physical gauge anomaly or full H2 claim. |
+| [R1496](RESULTS.md#r1496) | Standard BV and representation theory applied to the actual five reduced active generators, no generic original theorem or physical period. |
+| [R1497](RESULTS.md#r1497) | Finite leading marked gauge-patch invariance extends D532 to the five actual active directions; no physical MSV/source or full H2 proof. |
 | [R157](RESULTS.md#r157) | A simulation that checks how far R155 and R156 reach. It backs up the paper, but nobody would look for it on its own. |
 | [R175](RESULTS.md#r175) | Useful application of known horizon and spherical potential results. Existing weighted design inequalities already imply the isotropic cases. |
 | [R200](RESULTS.md#r200) | The phase distinction follows from a standard oscillator kick. The mass substitution is specific to R197. Useful illustration, insufficient reason for a separate find. |

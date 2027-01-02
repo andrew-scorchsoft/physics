@@ -6723,3 +6723,39 @@ checked = "again"
 claim = "The actual pure-upper sewn PCO collar has ξ(g±(0))−ξ(y) primitive with q=0 endpoint O(q²), integrand O(q), and an admissible q1 attached-fill homotopy. Unlike K, b0 K_vert carries an extra one-c source, requiring X0 K_vert−Q_B H, H=X0 b0 K_vert/L0. The resulting b-less NS parent D_node,H,μbar has an explicit factorized split +2 ghost kernel and joint λq majorant; an independent raw numerical check is nonzero."
 why = "Actual upper B.1 node maps and contour deformation, literal b0 exterior contractions, MSV retained boundary ghost inventory, exact parent eta-xi determinant double zero and bc/φ split derivative, actual retained Möbius map and cut-stable parent quadrature."
 weak = "Raw retained parent only; the complete two-X raw K_vert lower integrals, common upper/pure daughter BPZ factors and signed total including other b-less R/master partners are still required. No physical residual claim."
+
+[[result]]
+id = "R1494"
+exploration = "explorations/five-track-audit/g49-subleading/d532/README.md"
+status = "proved"
+checked = "again"
+claim = "D529 and D530 normalized opposite-charge mass laws both arise in the same explicit finite reduced BV family K=c Ω^{ij} X_i* X_j*/2, Ω=logα diag(J_W,−J_z), J real phase rotation, X=(positive-charge W, negative-charge Es0 spectator z), real convention w=x+iy. Active pullback gives δX=−cΩX*, δc*=−ΩX*X*/2 and δR=−Ω∇S_E with ΔK=0. It exactly produces −2logα times each leading gauge rate times its actual physical mass matrix; unlike an equivariant body dilation it is a trivial EOM symmetry. Full leading scalar/Yukawa and extended antifield companions travel. A literal external spectator source B·z adds −Ω_z B to the rate, so a forced stationary Legendre section removes the EOM term but is not established to be Sen's physical probe."
+why = "Actual D529/D530 independently calibrated masses and opposite CP charges, canonical right-flow signs and weight/ghost/trace check, Euclidean gradient fixture and independent hostile review."
+weak = "An explicit common reduced candidate, not the full actual MSV canonical source map. D506 conditional EOM-quotiented relative scalar coefficient cannot be substituted as raw active W² law; no physical spectator period or H2 proof."
+
+[[result]]
+id = "R1495"
+exploration = "explorations/five-track-audit/g49-subleading/d532/README.md"
+status = "proved"
+checked = "again"
+claim = "For the actual leading charge-one real W∈C² phase quotient use f_i=Im w_i=0, Re w_i=x_i>0, FP x_i, invariant partition θ_i=|w_i|²/u. R1494's active omega pullback induces δx_i=−logα barc c on the nonminimal gauge-fixing graph, unit Berezinian. With co-transported physical mark but frozen θ_i the response is −logα sum ∫∂xi θ_i ρ=−2logα∫(d⁴W/2π)ρ/u, since sum (∂xi θ_i)/x_i=2/u, including angular marks. Co-transport θ supplies exactly the opposite and the total is a vanishing patchwise derivative. Actual SWY u⁴ saturated density, six-χ Gaussian u^−3 and F^j j=0,2,4 source yield radial u^{2+j}exp(−a u²), a=1/(16C_D); all derivative and small-u boundary estimates are integrable. Frozen relative response is −logα (4sqrt(a)/sqrtπ)(1,2/3,8/15), not physical. Those ratios share the inverse-u radial scaling of the D502 Pfχ diagnostic, not unique proof of identical mechanisms."
+why = "Exact FP and graded signs, two genuine phase sections and partition derivative, actual leading SWY Gaussian/saturation and boundary estimates, exact fixture and independent hostile review."
+weak = "Finite leading model specific constant omega and co-transported cutoffs/source. Does not show the actual MSV divided integral implements this patched observable, nor spectator source/physical normalization, all omega maps, higher uniformity, H2 or c_half."
+
+[[result]]
+id = "R1496"
+exploration = "explorations/five-track-audit/g49-subleading/d533/README.md"
+status = "proved"
+checked = "again"
+claim = "The exact D502 gamma-free active charge-one weight-six omega space has five invariant tensors c ws bs, chi ls^2 c, chi ms ns c, b ns ls c, w ms ls c. Independent SU2×SU4/charge/parity/weight enumeration and explicit 2,12,12,8,8 monomial tensors exactly match scalar multiples of the actual D502 invariant basis. Delta K vanishes termwise for all, and their mutual BV brackets vanish since all have c and no c*. The last four each contain two duals of odd physical modes and hence have identically zero full ambient first jet on the W-only gauge-fixing Lagrangian Psi=barc Im w_i, where mu*, barmu*, lambda*=0. Their Hamiltonian vector fixes the graph pointwise: action, density and co-transported mark/source restriction unchanged before all integrations."
+why = "Independent representation/weight census, actual D502 basis comparison, exact 40 group raising/lowering tests and graded derivative, paired Delta and first-jet fixtures; independent hostile review."
+weak = "Specific active gamma-free finite leading reduced complex and chosen physical-field phase graph, not full nonlinear source/auxiliary/BV space or spectator omega; no physical MSV gauge division proof."
+
+[[result]]
+id = "R1497"
+exploration = "explorations/five-track-audit/g49-subleading/d533/README.md"
+status = "proved"
+checked = "again"
+claim = "Any combination of the five R1496 active omega directions restricts on the W-phase gauge-fixing patches to D532's constant W*barW* line with arbitrary coefficient L_W, because the other four Hamiltonian vectors vanish there. The sole frozen overlap defect for actual leading F^j (j=0,2,4) marks is −2L_W times the quotient integral rho/u; co-transporting theta_i=|W_i|^2/u and all marks/cuts gives its exact opposite. Actual leading SWY saturated u^4, chi Gaussian u^-3, quartic e^-au^2 and F^j radial u^{2+j} yield the verified D532 joint W/chi bounds. Thus every active omega in the named finite leading space leaves that co-transported marked phase-patch quotient invariant at the target order; four already vanish before integration."
+why = "Exact first-jet theorem and commuting bracket structure of actual five tensors plus D532 physically normalized one-line patch calculation, source/Berezinian signs and actual leading boundary bounds."
+weak = "Specific co-transported finite leading gauge quotient and body flux marks, not proof that physical MSV gauge division implements this patch observable or that external spectator omega/source/physical period is invariant. No proof H2, H3, H7, uniform higher remainders or c_half."

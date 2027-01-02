@@ -499,3 +499,35 @@ Can the actual missing D503 lower raised mixed Ramond K four-open disk be calcul
 - **What we saw:** D503 specifies a missing integrated four-open lower action row; D500, D504, D507 give exact compatible maps and moving forms.
 - **Closest published work:** SWY B.1 and A.28; MSV geometric BV; D503, D486, D494, D500, D504, D507. Searched: 2 January 2027: current merged D503 and actual B.1/ghost/seam sources, D500/D504/D507 prior lower words; no priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d531/README.md](explorations/five-track-audit/g49-subleading/d531/README.md)
+
+<a id="d532"></a>
+### D532 · Common mass-stub trivial BV symmetry and transported charge-one phase patches
+
+**Not scored yet · Done**
+
+Do the independently measured mixed photon and spectator mass-stub EOM companions admit one regular BV coordinate transformation, and what gauge quotient/source contact does it require?
+
+- **Why it matters:** D529 and D530 measure the same mass derivative. D502 period referee leaves omega-invariance of the divided integral open. A genuine finite-model gauge-patch contact and co-transport test can narrow this gap without identifying the raw period with the physical one.
+- **First step:** Derive the common actual-field canonical generator, transport the patch partition, source and measure, evaluate SWY leading saturated radial bounds and compare the conditional D506 scalar fit.
+- **What would kill it:** Wrong graded flow or FP sign, omitted patch boundary or frozen spectator source, unjustified equality of measured raw and physical period, or promoted model claim invalidates the scope.
+- **How it ended:** R1494: one regular weight-six reduced omega generator matches both measured mass companions, with other scalar/Yukawa/ghost/source partners required. R1495: actual leading SWY two-complex-W phase patches have exact frozen-partition response −2logα <1/u>, canceled by the explicit co-transport; same inverse-u ratios 1:2/3:8/15 as the period referee. External spectator source and common scalar/parameter map not proved; no full H2.
+- **Grows from:** [R1488](RESULTS.md#r1488), [R1489](RESULTS.md#r1489), [R1490](RESULTS.md#r1490), [R1491](RESULTS.md#r1491)
+- **What we saw:** D502 period referee and shared D529/D530 actual independent mass-stub derivatives.
+- **Closest published work:** D466 external coefficient transport, D528 regular ghost frame, D506 conditional relative determinant, D508 localized D3 source, D502 period referee; SWY 2602.21281v1 (2.9–18),(2.26),(3.3),(3.7),(4.2),(4.10–13), B.1; Sen 2012.11624 §6.4. Searched: 2 January 2027: direct comparison of actual retained mass rows, extended canonical field/source partners, two phase patches and exact marked saturated radial integrals. Standard BV/Stokes/patch covariance credited.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d532/README.md](explorations/five-track-audit/g49-subleading/d532/README.md)
+
+<a id="d533"></a>
+### D533 · All five active omega transformations on the leading charge-one phase patches
+
+**Not scored yet · Done**
+
+Does D532 phase-patch covariance cover the entire five-dimensional active gamma-free omega space of D502, including its odd modes?
+
+- **Why it matters:** The period referee assumes active omega invariance; D532 treated only the bosonic mass companion. The remaining actual directions have distinct antifield slots that can be tested directly on the gauge-fixing Lagrangian.
+- **First step:** Independent representation census and exact D502 basis check; compute all BV first jets and Delta, restrict to W-only phase gauge fermions, use D532 actual marked boundary estimates for the surviving direction.
+- **What would kill it:** A missing invariant generator, nonzero restricted odd-sector Hamiltonian vector or source-normalization mismatch invalidates the proposed scope.
+- **How it ended:** R1496: exact census of the five actual gamma-free active omega tensors, Delta zero termwise and mutual BV brackets zero; four have zero full first jet on W-only gauge-fixing graph, so action/mark/source restriction unchanged pointwise. R1497: entire five-direction active omega space in actual leading SWY marked patch quotient has only D532's W line overlap contact, which cancels by co-transport with verified joint W/chi bounds. Physical MSV spectator/quotient and other sectors remain unresolved.
+- **Grows from:** [R1494](RESULTS.md#r1494), [R1495](RESULTS.md#r1495)
+- **What we saw:** D502 period referee section 3 five actual active omega directions, and D532's explicit transported W-patch correction.
+- **Closest published work:** D502 referees/period/real_uniqueness.py and blind/coh.py; D532 active common mass-stub and patched quotient; SWY 2602.21281v1 (2.8–18),(2.26),(3.3); Sen 2012.11624 section 6.4. Searched: 2 January 2027: independent representation/weight census, exact five tensor comparison to actual D502, all ambient BV first derivatives and Laplacian, actual leading W/chi marked patch boundary. Standard BV/representation results credited.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d533/README.md](explorations/five-track-audit/g49-subleading/d533/README.md)
