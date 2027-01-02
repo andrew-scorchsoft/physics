@@ -390,6 +390,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D461 · Can the compact five-open gauge-marked disk be integrated in a common chosen section?](#d461) | Done | Can an explicit state-independent cyclic quartic/five-point section reduce the normal spectator gauge five-disk to its five compact boundary edges and exact local picture-changing transgression? |
 | Not yet | [D462 · Can the residual charged higher-topology hard graphs have finite momentum ranks and compact ghost margins?](#d462) | Done | Can the residual P0/P1/P2 annuli and Euler-minus-one source-free components in D447's cost ledger have an exact finite continuum rank and compact genus-two canonical ghost coefficient bound? |
 | Not yet | [D464 · Can finite-momentum graviton decoupling fix the displacement soft jets without a large affine Ward?](#d464) | Done | In the D425 B1,3 comparison, can the actual finite-q BRST Ward and a single continuous reduced B2,2 soft remainder replace a separately normalized quantum affine scalar source and full Taylor expansion of B2,2? |
+| Not yet | [D465 · Can one actual tame canonical geometric sewing family be chosen without a frozen physical source?](#d465) | Done | Can canonical ghost-only sewing and a constructive relative vertical fill remove the inherited PCO margin gap in the finite charge-one geometric hard family, and what precisely remains of the physical collective coordinate/source map? |
 | Not yet | [D466 · Can the actual mixed external radius rescaling preserve the retained geometric source envelope?](#d466) | Done | What finite mixed field, density, scalar/photon and auxiliary/source companions accompany an additional B.1 external coordinate dilation, and can a lone inverse source factor spoil the real radial integral? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
@@ -6058,6 +6059,22 @@ In the D425 B1,3 comparison, can the actual finite-q BRST Ward and a single cont
 - **What we saw:** Andrew asked for successive native Dot swarms directed at the physical light–gravity protection gap.
 - **Closest published work:** D425 TRANSFER, D431 TRANSFER-ATTACK/NOTE, D447, D456, D457, D459; LSWY 1503.02077v3 (2.24–30),(2.48–49); Sen 1508.02481v2 §4.2; MSV 1907.10632v2 §5 and Sen 2407.06278v2. Searched: 2 January 2027: related.py under soft graviton and gauge Ward, primary finite-momentum SFT and D3 superamplitude sources. No separate priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d464/README.md](explorations/five-track-audit/g49-subleading/d464/README.md)
+
+<a id="d465"></a>
+### D465 · Can one actual tame canonical geometric sewing family be chosen without a frozen physical source?
+
+**Not scored yet · Done**
+
+Can canonical ghost-only sewing and a constructive relative vertical fill remove the inherited PCO margin gap in the finite charge-one geometric hard family, and what precisely remains of the physical collective coordinate/source map?
+
+- **Why it matters:** D449–D462's momentum and oscillator bounds require a common regular geometric family. An explicit relative construction removes a separate geometric presumption without assuming the nonlinear physical BV density.
+- **First step:** Use true lower canonical ghost vacua and Ramond dual seam kernels to prove absolute baseline sewing; extend fixed inherited endpoint chains through a compact local hub contraction, and test leading-normalization inference by an exact transported position chart.
+- **What would kill it:** A noncanonical zero-mode tower, compulsory inherited ghost pole, incompatible vertical endpoint fill or omitted physical measure under the coordinate map defeats the corresponding inference.
+- **How it ended:** R1364: chosen regular ordinary uncoloured canonical family at fixed separated BCFT under standard compatible MSV base geometry; absolute pure ghost inherited baseline and relative endpoint-additive cubical fill. R1365: explicit tame identity-linear position redefinition demonstrates a spurious relative epsilon-squared coefficient when the induced density Jacobian is omitted, while the complete normalized saturated leading integral is invariant. Physical nonlinear finite-separation light BV/source/LSZ and uniform integration still open.
+- **Grows from:** [R1328](RESULTS.md#r1328), [R1333](RESULTS.md#r1333), [R1358](RESULTS.md#r1358), [R1359](RESULTS.md#r1359), [R1362](RESULTS.md#r1362)
+- **What we saw:** Andrew requested further independent Dot work on the genuine remaining protection assumptions rather than multiplying conditional results.
+- **Closest published work:** Sen–Zwiebach 2405.19421v2 §§3.1,7.11; MSV 1907.10632v2 §§2,5; Sen–Witten 1504.00609 §§3.2–3.6; Sen 2002.04043v2 §§3.1–3.3; SWY 2602.21281v1 (2.11),(2.26–27); D449/D451/D452/D453/D462/D466. Searched: 2 January 2027: related.py under inherited canonical ghost sewing, relative vertical integration and open collective coordinates; read primary sewing, geometric BV, marginal-coordinate and instanton Jacobian references. Established geometric ingredients credited; no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d465/README.md](explorations/five-track-audit/g49-subleading/d465/README.md)
 
 <a id="d466"></a>
 ### D466 · Can the actual mixed external radius rescaling preserve the retained geometric source envelope?

@@ -7276,3 +7276,7 @@ why = "Finite-momentum canonical NSNS ghost/antifield shell adaptation of D456 a
 [[skip]]
 result = "R1362"
 why = "Exact finite mixed radius density comparison using known BCFT weights, finite change-of-coordinate and Gaussian/Berezin integration. Useful to separate a source-envelope chart objection from the unresolved physical nonlinear map, not a standalone priority or physical coefficient claim."
+
+[[skip]]
+result = "R1364"
+why = "Explicit finite canonical application of known convergent CFT sewing, MSV compatible quantum geometry and Sen–Witten relative endpoint vertical algebra. Physical integrated source chart still conditional; no standalone priority or physical coefficient claim."
