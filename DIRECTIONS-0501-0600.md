@@ -117,3 +117,99 @@ Extend D501/D505 selected contour and determinant to actual D483 neutral/mixed d
 - **What we saw:** Actual degeneration endpoint of compact radius transport.
 - **Closest published work:** D483 neutral/mixed sewn germs, D490 four-bottom twist, D373 determinant, D476 projected NN identity, D501 Schottky and D505 band; SWY 2602.21281v1 and MSV 1907.10632v2. Searched: 2 January 2027: actual prior B.1 germs, primary four-twist normalization already pinned in D490, free Gaussian boundary covariance, theta products and geometric sewing. Prior determinant and physical contact machinery credited.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d509/README.md](explorations/five-track-audit/g49-subleading/d509/README.md)
+
+<a id="d510"></a>
+### D510 · Does the actual raised mixed Ramond source and ordinary double-ray descent close the second-order extended supersymmetry Ward?
+
+**Not scored yet · Done**
+
+Map D486's actual raised Ramond mixed companion and D507's ordinary double-ray BRST endpoints to the required second-order rigid supersymmetry source/master cell; determine the exact missing incidence and normalization or closure.
+
+- **Why it matters:** A finite extended BV cohomology calculation is physically decisive only if the actual quantum source satisfies the master identity through second order in common SUSY ghosts.
+- **First step:** Use primary SWY/MSV, the actual mixed source ray and free conserved-current OPE, and track ghost/picture/CP incidence, relative R inverse and vertical endpoints; distinguish the genuine extended Ward from a generic off-shell Stokes identity.
+- **What would kill it:** Inconsistent R or ghost occupancy, wrong Q_B/Q_s or BPZ sign, a missing actual γ² vertex, or identifying a selected source cell with complete quantum closure.
+- **How it ended:** R1450: actual closed vector/RR ghost sphere projections, free canonical cone repair and retained active-source Goldstino shift. R1451: precise ordinary double-ray Ward incidence and a nonzero rank-one higher-antifield local horizontal component. Full interacting quantum extended premise remains open.
+- **Grows from:** [R1404](RESULTS.md#r1404), [R1406](RESULTS.md#r1406), [R1407](RESULTS.md#r1407), [R1426](RESULTS.md#r1426), [R1427](RESULTS.md#r1427), [R1438](RESULTS.md#r1438), [R1439](RESULTS.md#r1439), [R1444](RESULTS.md#r1444), [R1445](RESULTS.md#r1445)
+- **What we saw:** Actual second-order extended SUSY master premise, raised mixed companion and ordinary endpoints.
+- **Closest published work:** D350,D472,D478,D485,D486,D496,D507; SWY 2602.21281v1; MSV 1907.10632v2; Erler 1610.03251; Sen 1508.02481. Searched: 2 January 2027: actual free mixed/Ramond source, known cyclic pure-open closure and extended BV cohomology premise; no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d510/README.md](explorations/five-track-audit/g49-subleading/d510/README.md)
+
+<a id="d511"></a>
+### D511 · Does the actual common dotted two-current supercharge supply the second-order BV premise?
+
+**Not scored yet · Done**
+
+Normalize the current anticommutator, exact canonical-picture homotopy, and the actual second-order sewn source contact; separate free closure from nonlinear quantum Ward.
+
+- **Why it matters:** The conditional scalar cohomology theorem requires the extended master equation through two supersymmetry ghosts, not just the one-current on-shell identity.
+- **First step:** Read actual SWY common charges and spin OPE, derive canonical NS/R double charge and picture-zero current including BRST ghost contact, then test short/long sewing and retained-state boundary.
+- **What would kill it:** Wrong spin/gluing phase, treating a picture-changed current as equal off shell without its homotopy, or claiming a nonlinear quantum Ward from free contour algebra.
+- **How it ended:** R1452: actual free common current canonical/doubled square and retained EOM homotopy, leading phase normalization; rank-one vector defect zero. R1453: actual local unrestricted marked source components with cone vector vanishing, finite-angle rank-one factor and regular five-fermion current. Full nonlinear quantum premise unproved.
+- **Grows from:** [R1344](RESULTS.md#r1344), [R1345](RESULTS.md#r1345), [R1347](RESULTS.md#r1347), [R1348](RESULTS.md#r1348)
+- **What we saw:** Actual primary two-current identity behind the conditional scalar Ward theorem.
+- **Closest published work:** D370,D451,D456,D457,D459; SWY 2602.21281v1 (2.21),A.25–44; MSV 1907.10632v2; Sen 1508.02481v2. Searched: 2 January 2027: prior affine supersymmetry and parity tests, actual primary current/BRST and sewing conventions. No priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d511/README.md](explorations/five-track-audit/g49-subleading/d511/README.md)
+
+<a id="d512"></a>
+### D512 · Does the actual ground-state sewing establish the H4 massless chain bound?
+
+**Not scored yet · Done**
+
+Audit D502 H4 at target relative weight using ordinary massless 33 and bulk canonical ghost/projector states, true zero-momentum Lambda PCO numerator, shared loop momenta and delta-supported hole/auxiliary sources.
+
+- **Why it matters:** Engineering dimensions alone do not ensure products of massless inverse operators are integrable.
+- **First step:** Derive exact ghost and matter parity on valence-two vertices, enumerate bounded chain degrees including the special closed hole, identify remaining zero-momentum projector and contact conditions.
+- **What would kill it:** Missing relative or exceptional state, shared momentum or delta constraint, wrong ghost budget, or treating a selected ordinary chain as the full physical H4 invalidates the corresponding inference.
+- **How it ended:** R1454 exact conservative ordinary shared 33 and pure six-normal bulk valence-two degree bound, one hole and one no-b0 endpoint; R1455 scoped target topology and actual delta-supported contractible source caveat. Full physical H4/source/LSZ not proved.
+- **Grows from:** [R1428](RESULTS.md#r1428), [R1429](RESULTS.md#r1429), [R1432](RESULTS.md#r1432), [R1448](RESULTS.md#r1448), [R1449](RESULTS.md#r1449)
+- **What we saw:** Independent audit of D502 unrefereed infrared hypothesis.
+- **Closest published work:** D474, D476, D497 finite Ramond lift, D499 shared NN, D509 endpoint bound; SWY 2602.21281v1; MSV 1907.10632v2. Searched: 2 January 2027: MSV actual open/closed propagators and hole rules, SWY PCO and primary spin/ghost conventions, comparison of earlier ordinary shared-continuum and exceptional packet calculations.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d512/README.md](explorations/five-track-audit/g49-subleading/d512/README.md)
+
+<a id="d513"></a>
+### D513 · What source boundary and finite-momentum Ward identities are needed for the constant-F to hard p^8 transfer?
+
+**Not scored yet · Done**
+
+Audit Claude D502 H7 on the actual SWY dipole and rank-one flux compensator: does constant affine potential reproduce the amputated soft photon source without an omitted surface term, and can the constant compensator be used as a finite-momentum Killing parameter?
+
+- **Why it matters:** The finite weight-six cohomology only controls the transported constant-flux functional; the physical charge-one hard coefficient requires the same source, collective frame and Ward limit.
+- **First step:** Derive exact Maxwell dipole surface and fixed-potential frame compensation, explicitly test canonical free RNS finite-k compensator Q, and state a sufficient theta-shift/source and bottom coefficient Ward criterion.
+- **What would kill it:** Identifying an untransported finite-energy difference with amplitude, assuming constant ghost cone cancels finite-k BRST source, or using integrated Ward alone to infer the constant-flux response.
+- **How it ended:** R1456: exact leading SWY dipole affine Maxwell surface and its fixed-potential harmonic compensation. R1457: explicit finite-k RNS compensator BRST component and sufficient transported broken-shift/bottom-source Ward criterion; actual H7 physical source and boundary transport remain unresolved.
+- **Grows from:** [R1398](RESULTS.md#r1398), [R1399](RESULTS.md#r1399), [R1432](RESULTS.md#r1432), [R1433](RESULTS.md#r1433)
+- **What we saw:** Claude D502 H7 premise audit and D508 actual localized D3 source map.
+- **Closest published work:** SWY 2602.21281v1 (3.7–8), A.25–29, D367 SOURCE, D368 AUDIT-FLUX-I1, D347 GEOMETRY, D356 RESIDUAL, D452, D464, D508. Searched: 2 January 2027: prior constant flux/soft source and affine Ward; actual leading dipole and elementary Maxwell boundary identity, D367 tensor and D508 free BRST. No priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d513/README.md](explorations/five-track-audit/g49-subleading/d513/README.md)
+
+<a id="d514"></a>
+### D514 · Can a uniform rank-one weak-coupling remainder control justify the half-order integrated expansion?
+
+**Not scored yet · Done**
+
+Derive sufficient unmarked and four-source uniform remainder and exterior-tail estimates for the actual leading SWY rank-one real measure; identify which physical hypotheses still lack proof.
+
+- **Why it matters:** The finite QME cohomology approach requires a justified integrated expansion (D502 premise H8); formal polynomial truncation alone cannot settle the physical coefficient.
+- **First step:** Use the mixed charged-field ideal, exact odd saturation and anisotropic large-chi scaling; test uniform residual Taylor estimates, exterior regions and large-W coercivity.
+- **What would kill it:** A permitted same-order nonuniform physical region or a failure of the common source/measure charged-field and analytic remainder premises prevents promotion to a proof of H8.
+- **How it ended:** R1458: sufficient uniform weighted Taylor/coercivity and exterior envelope theorem with exact rank-one moment and four-source Cauchy estimates; R1459: illustrative necessity diagnostics for excluded pure-disk degree-eight and uncontrolled global real saddle. Actual common physical coefficients, source/measure map and H8 remain open.
+- **Grows from:** [R1345](RESULTS.md#r1345), [R1375](RESULTS.md#r1375), [R1380](RESULTS.md#r1380), [R1388](RESULTS.md#r1388)
+- **What we saw:** Claude D502 premise H8 explicitly unresolved; earlier D447 radial moment ledger and D475 odd-saturated invariants provide tools but not uniformity.
+- **Closest published work:** SWY 2602.21281v1 (2.14–2.26),(3.7–3.16); D447,D449,D465,D466,D471,D475,D478; D502/premise/PREMISE.md. Searched: 2 January 2027: related queries uniform remainder and rank-one radial/retained tails; primary rank-one action and earlier exact polynomial/ghost estimates. Known analytic tools, no novelty claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d514/README.md](explorations/five-track-audit/g49-subleading/d514/README.md)
+
+<a id="d515"></a>
+### D515 · Fixed-momentum Ramond cohomology and the frozen-source BV reduction
+
+**Not scored yet · Done**
+
+Does the D502 extended QME premise follow from the doubled Ramond cohomology and frozen closed source reduction at zero momentum?
+
+- **Why it matters:** The rank-one supersymmetry cone removes the vector bracket but not an actual bare RR sphere packet; the semirelative picture map and source restriction require separate checks.
+- **First step:** Compare BZ and MSV primary zero-mode complexes, explicitly solve the RR packet in x0 cohomology, and test the reduced QME after freezing a canonical source pair.
+- **What would kill it:** An omitted semirelative projector, an incorrect x0 primitive, or a direct physical BV pushforward showing all discarded trace and boundary terms vanish changes the scope.
+- **How it ended:** R1460: correct open absolute cohomology, inequivalent fixed-p0 semirelative closed RR and explicit normal x0 primitive for selected actual cone-surviving cross packet, G kills it at all p. R1461: exact frozen-slice QME restriction defect and symmetry/weight-compatible one-ghost countermodel to automatic inference; full source/Δ pushforward open.
+- **Grows from:** [R1384](RESULTS.md#r1384), [R1385](RESULTS.md#r1385)
+- **What we saw:** Hostile audit of the amended D502 rank-one extended master premise.
+- **Closest published work:** D474,D497 zero-level tilde R; D510/D511 free current and actual cross RR bracket; D485,D491 density; D502 PREMISE; BZ hep-th/9711087v2 §§3–4; MSV 1907.10632v2 (1.18–23), comment 6, (5.5). Searched: 2 January 2027: actual primary PDF and HTML equation numbering, fixed momentum and x0 BRST modules, finite-p G map, paired BV restriction; prior-art credit, no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d515/README.md](explorations/five-track-audit/g49-subleading/d515/README.md)

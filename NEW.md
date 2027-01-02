@@ -5210,6 +5210,18 @@ Every result that still stands is either above or here.
 | [R1447](RESULTS.md#r1447) | Conditional matched-source diagnostic, not the physical extended algebra or full density. |
 | [R1448](RESULTS.md#r1448) | Complementary relative Gaussian determinant and selected collision coefficient with known local BPZ normalization; not physical complete annulus result. |
 | [R1449](RESULTS.md#r1449) | Exact selected mixed-end flux and uniform relative image estimate, conditional physical projector/source identification not established. |
+| [R1450](RESULTS.md#r1450) | Known current/BV homotopy machinery applied to this actual open-closed cone source and ghost census; no complete physical Ward or priority claim. |
+| [R1451](RESULTS.md#r1451) | Specific actual rank-one allowed higher-antifield Wick component and source incidence, not a whole physical master coefficient. |
+| [R1452](RESULTS.md#r1452) | Known current and BRST homotopy machinery in actual selected free states; no priority or physical complete Ward claim. |
+| [R1453](RESULTS.md#r1453) | Specific local cone/source diagnostics, not the full quantum extended master or physical amplitude. |
+| [R1454](RESULTS.md#r1454) | Actual ghost/projector IR census of ordinary simple chains, not complete physical source or priority claim. |
+| [R1455](RESULTS.md#r1455) | Scoped target topology and earlier actual finite auxiliary δ-packet caveat, not full pushed-forward master theorem. |
+| [R1456](RESULTS.md#r1456) | Elementary Maxwell boundary identity applied to the actual SWY leading source; scoped regulator condition, not a new physical coefficient or priority claim. |
+| [R1457](RESULTS.md#r1457) | Explicit free canonical BRST/source condition and earlier D367 tensor quotient; does not establish the physical interacting Ward or half-order theorem. |
+| [R1458](RESULTS.md#r1458) | Conditional application of known Gaussian/Taylor/Cauchy domination to the actual rank-one scaling and earlier polynomial bound; physical uniform hard/source estimates and H8 remain unproved. |
+| [R1459](RESULTS.md#r1459) | Explicit mathematical necessity tests for the sufficient criterion, not physical SFT counterterms or a publication priority claim. |
+| [R1460](RESULTS.md#r1460) | Established BZ picture dependence and x0 cohomology, applied to a selected actual RR source with explicit primitive; no priority or full physical reduction claim. |
+| [R1461](RESULTS.md#r1461) | Basic BV restriction identity and scoped finite countermodel; not an actual physical anomaly or half-order result. |
 | [R157](RESULTS.md#r157) | A simulation that checks how far R155 and R156 reach. It backs up the paper, but nobody would look for it on its own. |
 | [R175](RESULTS.md#r175) | Useful application of known horizon and spherical potential results. Existing weighted design inequalities already imply the isotropic cases. |
 | [R200](RESULTS.md#r200) | The phase distinction follows from a standard oscillator kick. The mass substitution is specific to R197. Useful illustration, insufficient reason for a separate find. |
