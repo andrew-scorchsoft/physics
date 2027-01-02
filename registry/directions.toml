@@ -7254,3 +7254,17 @@ searched = "2 January 2027: actual prior B.1 germs, primary four-twist normaliza
 notes = "explorations/five-track-audit/g49-subleading/d509/README.md"
 outcome = "R1448 exact complementary covariance/neutral collision and uniform projected remainder; R1449 exact selected mixed boundary elliptic value and uniform joint image trace-norm bound, both raw sides nonzero and common selected subtraction removes corner. Actual physical PCO/projector/sources still unpaired."
 verdict = "partial"
+
+[[direction]]
+id = "D518"
+title = "Can the M5 compact-direction scalar-spurion D-term contaminate the local four-mode forward coefficient?"
+status = "active"
+question = "At fixed positive torus area in the abelian M5 worldvolume, test the six-point p12 D-term with four zero-KK ordinary legs and the conjugate massive KK pair. Does the simplest compact-mass scalar-primary sector survive the scalar soft Ward and feed the p8 forward trace?"
+why = "D362 excludes strictly six-dimensional Lorentz invariant local counterterms but explicitly leaves compact-direction spurions. The bounded adjacent test applies the D502 algebraic classification strategy without claiming the quantum chiral tensor BV problem is solved."
+first = "Classify the Spin(5) scalar pairings with two distinguished heavy legs; compute the complete hard Grassmann forward trace and exact soft constraints in conserving mixed kinematics."
+kill = "A nonzero trace failing even a homogeneous zero-mode scalar Adler Ward cannot be an independent physical local contact in the specified translational frame."
+from = ["R916", "R938", "R1045"]
+spark = "Andrew's question about reusing finite algebraic BV-style classification on the wrapped M5; D362 SUBGRAPH section 5 already names the compact-direction spurion loophole."
+closest = "D358–363, D362 SUBGRAPH and scalar D-term checks; scalar pairing algebra and standard 6D supervertices, LSWY 1508.07305, HSW 1710.02170, CDI 1602.01217."
+searched = "2 January 2027: M5, compactification, KK supervertices, soft scalar and chiral-tensor BRST deformation searches. No priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d518/README.md"
