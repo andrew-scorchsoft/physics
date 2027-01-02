@@ -7158,3 +7158,14 @@ searched = "2 January 2027: actual marked free annulus scalar determinant/ghost-
 notes = "explorations/five-track-audit/g49-subleading/d501/README.md"
 outcome = "R1436: exact genuine single-R Schottky angular mean and nonzero Q² excess over uniform torus contour. R1437: selected relative all-level ordinary compact trace via actual single-R vertical difference with ground normalization and converged numerical higher-level residual; other quantum/source cells and physical coefficient unresolved."
 verdict = "partial"
+
+[[direction]]
+id = "D515"
+title = "Fixed-momentum Ramond cohomology and the frozen-source BV reduction"
+status = "active"
+question = "Does the D502 extended QME premise follow from the doubled Ramond cohomology and frozen closed source reduction at zero momentum?"
+why = "The rank-one supersymmetry cone removes the vector bracket but not an actual bare RR sphere packet; the semirelative picture map and source restriction require separate checks."
+first = "Compare BZ and MSV primary zero-mode complexes, explicitly solve the RR packet in x0 cohomology, and test the reduced QME after freezing a canonical source pair."
+kill = "An omitted semirelative projector, an incorrect x0 primitive, or a direct physical BV pushforward showing all discarded trace and boundary terms vanish changes the scope."
+from = ["R1384", "R1385"]
+notes = "explorations/five-track-audit/g49-subleading/d515/README.md"
