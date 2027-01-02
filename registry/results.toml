@@ -11702,3 +11702,21 @@ checked = "again"
 claim = "For the same compatible oriented normal-spectator first cyclic word, exact axis and joint-corner analysis fixes the additive constant: A0(α)=P(α), for α≥3. At α3 all generic compact and tail limits are finite rational one-forms, i1/i2 cancel in matched cyclic orientation and i3 exactly compensates surplus radius term. The common rational endpoint primitive has finite Laurent lower bounds in both neck variables; dJ has nonnegative spectra and tangential finite axis limits exclude mixed negative terms. Pure poles/log coefficients occur identically in axis limits, so actual minus axis integrals are O(q_c(1+T)). Their full limit is P3, and R1376 transports it."
 why = "Generic analytic edge0, exact QQ(x) compact and tracked-precision QQ(q′) tail identities with exact cyclic PCO orbit reduction; simultaneous full-orbit exact rational fixtures and endpoint-additive vertical homotopy, monomial-unit separation at least common ancestor, canonical sewing and two-variable Laurent comparison. Three independent AI hostile readers accepted final proof after explicit removal of closed-primitive ambiguity."
 weak = "The compatible first normal-spectator chain only, no proof of degree-one global physical covering, physical canonical BV normalization or full gauge density. Separate second word and parallel/EOM completion remain. Does not prove c_half or constitute specialist validation."
+
+[[result]]
+id = "R1378"
+exploration = "explorations/five-track-audit/g49-subleading/d472/README.md"
+status = "conditional"
+checked = "again"
+claim = "At coincident fluxless rank one, under a homogeneous preserved-common-eight Q action Ward about an invariant stationary background and regular local fields, an independent scalar W² action mass is excluded by δw=ξbar μ, no same-chirality mixed fermion singlet, and absence of an FI triplet or separation vector. The degree-two Wμ variation cannot come from regular Q1S0 on zero auxiliary/neutral slice. For a finite Ward-complete on-shell two-state functional, the actual conserved-charge R→W simple pole is surjective, while reverse W→R canonical physical X0 at χ=0 is zero; hence its W² bilinear vanishes. The actual P1 annulus double-R bubble has zero lower cubic PCOs and two seam X0 insertions, so moving one to the external asymmetric R state requires the finite sewing transgression, not a trivial zero."
+why = "Primary Green–Gutperle and Billo common Q and CP/chiral field content, actual RNS spin and superghost OPEs, SWY A.28,A.44, exact field-degree Ward projection, canonical picture and CP inventory, QB-K_T finite projected identity. Independent hostile reader confirms physical vs dual-antifield X0, all eight spin-pole pairs and stationary source caveat; exact fixture passes."
+weak = "Homogeneous regular stationary action or finite Ward-complete physical two-state functional only; the actual hard retained-subtracted P1 contact, massive/ghost and shifted vacuum/source boundary are uncomputed. Not a priority claim or a physical c_half proof."
+
+[[result]]
+id = "R1379"
+exploration = "explorations/five-track-audit/g49-subleading/d472/README.md"
+status = "proved"
+checked = "again"
+claim = "For the actual common-Q rank-one representation, invariant triangular coordinate χ'=sχ, s=1+ηu_raw, has six-normal Berezinian s^6 and proper BV cotangent lift. Its pushed measure produces +6log s in the dimensionless exponent, arbitrary W² masslike density at first order, plus the mandatory even/odd/source companions. The pushed Q divergence is +6η Q0u_raw/s, canceled exactly by the induced log-Jacobian variation −6η Q0u_raw/s. Thus preserved homogeneous classical Q alone cannot determine a standalone quantum density W² coefficient."
+why = "Exact finite equivariant field and antifield transformation with ΔG=6ηu_raw for G=ηu_raw Σχ*χ; explicit pushforward Jacobian and divergence, known D465/D471 companion radial map, independent hostile algebra and symbolic tests."
+weak = "Inference countermodel in the actual reduced field representation, not the calculated quantum string coordinate, extra physical mass or nonzero half-order. A physical invariant observable must carry all source/density partners. Standard BV and field-redefinition machinery credited; no priority or specialist claim."

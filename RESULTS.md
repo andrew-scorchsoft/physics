@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (171 records)
+- [R1201-1400](RESULTS-1201-1400.md) (173 records)
 
 ## Index
 
@@ -1346,6 +1346,8 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1375"></a> [R1375](RESULTS-1201-1400.md#r1375) | For a fixed separated geometric family with entire retained cluster excluded from the massive inverse and true positive-level stubs, the heavy mixed… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d471/REGULARITY.md) |
 | <a id="r1376"></a> [R1376](RESULTS-1201-1400.md#r1376) | For the specified compatible oriented first normal-spectator marked tree chain in D463, the actual fixed-q bare-BPZ α sweep yields… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d469/README.md) |
 | <a id="r1377"></a> [R1377](RESULTS-1201-1400.md#r1377) | For the same compatible oriented normal-spectator first cyclic word, exact axis and joint-corner analysis fixes the additive constant: A0(α)=P(α), for… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d469/ABSOLUTE.md) |
+| <a id="r1378"></a> [R1378](RESULTS-1201-1400.md#r1378) | At coincident fluxless rank one, under a homogeneous preserved-common-eight Q action Ward about an invariant stationary background and regular local… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d472/README.md) |
+| <a id="r1379"></a> [R1379](RESULTS-1201-1400.md#r1379) | For the actual common-Q rank-one representation, invariant triangular coordinate χ'=sχ, s=1+ηu_raw, has six-normal Berezinian s^6 and proper BV… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d472/README.md) |
 
 ## Details
 

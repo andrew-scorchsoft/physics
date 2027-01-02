@@ -6678,3 +6678,19 @@ searched = "2 January 2027: direct canonical ghost/BPZ/Schiffer and prior primar
 notes = "explorations/five-track-audit/g49-subleading/d469/README.md"
 outcome = "R1376: relative first-word chart difference equals P(α2)−P(α1), with exact elementary rational/log potential; confirmed nonzero. R1377: independently fixes absolute first normal-word finite coefficient A0=P(α), using exact axis rational identities, parent/daughter orbit reductions and compatible joint-corner monomial-unit Laurent proof. Physical second word, parallel spectator, gauge measure and half-order correction remain open."
 verdict = "partial"
+
+[[direction]]
+id = "D472"
+title = "Does the common eight-charge Ward exclude the coincident annulus W-pair mass?"
+status = "done"
+question = "Can the actual D(-1)/D3 common Q and mixed representations exclude a target-order source-free quadratic W-pair contribution, distinguishing a homogeneous physical action/on-shell Ward from quantum density and hard subtraction?"
+why = "D467 removes one ordinary long massless source in a common chart but not the compact/massive P1 annulus. A precise common-charge and PCO test is needed before inferring a full zero."
+first = "Use the actual primary common-charge transformations and mixed vertex OPE, classify invariant body quadratic terms, test a proper quantum coordinate equivalence and identify the inherited asymmetric Ramond sewing obstruction."
+kill = "A source/retained Ward boundary, quantum divergence, shifted Goldstino or allowed central/FI spurion defeats the standalone homogeneous mass inference."
+from = ["R1362", "R1365", "R1368", "R1369", "R1370", "R1372", "R1373", "R1374", "R1375"]
+spark = "Direct microscopic source-matching research: distinguish the actual common supersymmetry constraint from a bare masslike quantum density."
+closest = "Green–Gutperle hep-th/0002011v2 (3.13–16),(3.20); Billo et al hep-th/0211250v1 (2.28–38) and footnote to (2.32); Hollowood–Khoze hep-th/9908035v2 §3.2; SWY 2602.21281v1 (2.14–26), A.28,A.44,(4.11); D465/D467/D468/D470/D471."
+searched = "2 January 2027: primary common ADHM supersymmetry, mixed chiral hypermultiplet, D0/D4 and D5/D9 reduction, canonical zero-momentum RNS vertex and quantum BV source. Established facts credited, no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d472/README.md"
+outcome = "R1378: actual common eight-charge homogeneous stationary local action/on-shell Ward excludes an independent coincident scalar W mass; asymmetric mixed R picture and genuine double-R annulus corner expose the missing PCO/retained/source boundary. R1379: proper equivariant finite position-coordinate/density transform generates arbitrary masslike W² at target order while pushed Q and quantum density remain invariant; no physical hard P1 or half-order conclusion."
+verdict = "partial"

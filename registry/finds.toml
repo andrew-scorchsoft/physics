@@ -7328,3 +7328,11 @@ why = "Exact relative coordinate/stub-family transport in a chosen off-shell mar
 [[skip]]
 result = "R1377"
 why = "Absolute coefficient of one prescribed normal-spectator cyclic word only, with exact corner control. The physical completed observable remains open; not a standalone physical claim."
+
+[[skip]]
+result = "R1379"
+why = "Specific common-Q quantum density equivalence using established BV cotangent and Berezinian identities, tied to D465/D471. This does not calculate the actual physical W² mass or a priority result."
+
+[[skip]]
+result = "R1378"
+why = "Scoped application of established common ADHM supersymmetry and canonical picture sewing to the specific W-pair mass. The quantum hard annulus and boundary remain open; no standalone priority or physical amplitude claim."
