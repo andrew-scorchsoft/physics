@@ -151,3 +151,33 @@ notes = "explorations/five-track-audit/g49-subleading/d392/LITERATURE-2.md"
 history = [
   "2027-01-01: logged at low, after a full search found that it cites the thesis and names our problem as the next step.",
 ]
+
+[[contact]]
+id = "W09"
+work = "D-instanton Effects on a D3-brane (arXiv:2602.21281v1)"
+authors = "Scheinpflug, Wang and Yin"
+url = "https://arxiv.org/abs/2602.21281v1"
+about = "Does the completed graviton conversion pole require the same nonzero Fourier ratio as curvature at degree eight, and how does that compare with (4.24)?"
+why = "The test uses physical poles at fixed vacuum. It agrees with the leading single instanton and has a different implication for charge two."
+sure = "medium"
+stage = "watching"
+before = "Independent specialist review of the matched low-energy assumptions and the two physical transfers, then a comparison with the charge-two normalisation and cycle."
+against = "A charged nonlocal contribution, the protected curvature identification or the integrated giant limit could change the inference. The disagreement does not by itself locate an error in a published calculation or physical amplitude."
+from = ["D419", "R1289", "D425", "R1291"]
+notes = "explorations/five-track-audit/g49-subleading/d425/README.md"
+history = ["2027-01-01: logged for comparison after two AI derivations of the mixed transfer and a separate review of the four-photon step. No specialist review.", "2027-01-02: D425 tested the four rays and the independent giant observable. The flat sourced cycle is unresolved."]
+
+[[contact]]
+id = "W10"
+work = "Giant graviton integrated correlators at finite coupling and all orders in 1/N (arXiv:2603.20083v2)"
+authors = "Brown, Dorigoni and Wen"
+url = "https://arxiv.org/abs/2603.20083v2"
+about = "Can the leading charged large-rank prediction be obtained at every fixed instanton number directly with determinant insertions?"
+why = "The proposed rank difference and projection give the stated divisor coefficient without spectral reconstruction."
+sure = "medium"
+stage = "watching"
+before = "Independent review of the sphere composite source, the traceless Gaussian projection and the fixed-charge proof against the full literature."
+against = "The target value is known. The proof uses the stated connected insertion convention and covers a restricted large-rank question."
+from = ["D425", "R1292", "N329"]
+notes = "explorations/five-track-audit/g49-subleading/d425/GIANT.md"
+history = ["2027-01-02: logged for comparison after direct low-rank tests and AI checks of the projections. No specialist review."]

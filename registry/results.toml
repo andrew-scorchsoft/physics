@@ -10961,3 +10961,57 @@ checked = "read"
 claim = "At first relative order a single residual translation Ward identity with independent even and odd physical gradients makes the positive-wave coefficients of the formal D(−1) density translation covariant by a reparametrisation. The only marked change at the reference fibre is the positive even trace. With regular MSV sewing and the specified stabiliser prescription, the D407 scattering increment gives a₁ = 1/8 in both representatives."
 why = "Graded contraction homotopy, projected hard sphere plus exact hard compensation, ordered Chan–Paton ghost algebra, and a finite mixed disc strip. Independent hostile checks and direct column replacements. No protected input fixes an entry."
 weak = "A formal scattering construction in a tadpole-cancelled vacuum with regular factorising vertices and the coincident rigid quotient. It does not establish convergence of finite raw field shifts, arbitrary off-shell source schemes, or the unmarked vacuum measure. No specialist check."
+
+[[result]]
+id = "R1289"
+exploration = "explorations/five-track-audit/g49-subleading/d419/README.md"
+status = "conditional"
+checked = "read"
+claim = "Under local D3/IIB massless matching, graviton gauge invariance fixes the constant and linear displacement jets after lower matching. Physical open conversion then equates the nonzero Fourier ratios to the disk of R², D²RF² and D⁴F⁴. With the protected curvature reference the charge-one relative half-order is zero."
+why = "Two reconstructions of the mixed residue, an independent regularity argument at intersecting soft poles, unequal-invariant RR disk checks and an independent challenge to the one-bulk polynomial and tilt constraint."
+weak = "Requires a complete neutral leading action, local hard matching, no extra singular sector and the protected curvature identification for the absolute answer. The implied higher-charge ratio conflicts with SWY v1 (4.24). No specialist review."
+
+[[result]]
+id = "R1290"
+exploration = "explorations/five-track-audit/g49-subleading/d419/SOURCE.md"
+status = "conditional"
+checked = "software"
+claim = "Two endpoint profiles give finite relative odd disk terms differing by one half per end. The geometric singleton and crossed-pair transport cancel the projected term at w=9/10 under the specified tree and moment assumptions."
+why = "Free spin charges, two principal-value orders, regulated mixed pole subtraction, exact moment identities and a separate normal-collision integral with circular and elliptical excisions."
+weak = "Local prescription only. Joint shrinking necks, finite source and measure calibration and quantum sewing remain open. The on-shell comparison uses none of these finite parts."
+
+[[result]]
+id = "R1291"
+exploration = "explorations/five-track-audit/g49-subleading/d425/TRANSFER.md"
+status = "conditional"
+checked = "read"
+claim = "In the stated local one-D3 scattering theory, the two-graviton, one-bulk two-open and four-photon coefficients at excess four have equal nonzero Fourier ratios to their disk terms. For lower multiplier 3/2, four null graviton directions give a residual 96(3/2−r)/5 for photon multiplier r. With the protected curvature input the relative charge-one half-order vanishes."
+why = "Independent reconstructions, complex regularity and recoil argument, full-state residue check and explicit Ward test of weights 1, 3/2 and 2."
+weak = "Requires complete light states, normalised sources and local hard matching. A common shift survives without a separate lower input. No direct matched two-instanton string computation."
+
+[[result]]
+id = "R1292"
+exploration = "explorations/five-track-audit/g49-subleading/d425/GIANT.md"
+status = "conditional"
+checked = "read"
+claim = "For the connected normal-ordered maximal determinant in the specified sphere localisation prescription, the leading charged large-rank coefficient at any fixed y > 0 and positive charge k is −2 σ₋₁(k) after stripping the exponential, in both the full and traceless Gaussian ensembles."
+why = "A proper equivariant pushforward controls the summed mass derivative. Rectangles retain the derivative of the determinant. A rank difference and two Hermite projections vanish. Direct coloured sums, exact weak coefficients and quadratures check the reductions."
+weak = "Depends on the composite sphere insertion and its subtraction. No uniform-in-charge or finite-rank modular theorem. A proposed polynomial contour shift was invalid and replaced."
+
+[[result]]
+id = "R1293"
+exploration = "explorations/five-track-audit/g49-subleading/d425/HOLOGRAPHY.md"
+status = "conditional"
+checked = "read"
+claim = "In the specified large-radius probe expansion the top transverse angular coefficient fixes the charged stress-tensor multiplet answer at this order. With integrated matching the physical curvature weight is −1/2 times the leading charged giant observable, giving 3/2 at charge two."
+why = "The R-symmetry Ward polynomial removes lower angular solutions. Transverse traceless derivatives select the flat term. The disk and the two sphere normalisations agree."
+weak = "Requires the protected light exchanges, neutral leading loops, a smooth local probe expansion, no extra charged collision term and control at integrated endpoints."
+
+[[result]]
+id = "R1294"
+exploration = "explorations/five-track-audit/g49-subleading/d425/CAP.md"
+status = "conditional"
+checked = "read"
+claim = "In the specified shrinking mixed primary patch the second PCO vertical term cancels the finite first wall and the paired horizontal term is suppressed by the scale ratio."
+why = "Two vertical paths and independent horizontal quartic interpolation give the same cancellation. The raw term is nonzero."
+weak = "No gluing of the full cyclic domain, exceptional states or simultaneous additional collisions. This does not evaluate the complete D390 sum."

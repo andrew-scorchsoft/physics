@@ -1,0 +1,9 @@
+# D424 — distinguish relative Sen calibration from an absolute central gauge map
+
+1 January 2027 · independent native Dot mathematical and hostile source checks.
+
+[ENDPOINT](ENDPOINT.md) gives (i) exact associative ordered CP composition test, (ii) physical winding-block + small-momentum longitudinal endpoint calibration condition, (iii) explicit h P0 Tr(C)I countermodel invisible to adjoint and finite-momentum tests, and (iv) independent hostile refinement of the **actual Sen operational prescription**.
+
+The extra central reparametrization does not change the relative angle θ_e measured by the E12 state with raw E11 generator and auxiliary spectator. Sen (4.41–45) defines its period as 2π. In this same sourced stationary coincident prescription, measure factor f(J)/f(0) is unaffected by h, provided the single-brane ghost is exactly the all-11 raw retained ghost with matching source and on-shell normal coordinates. D417's one-boundary tree restriction supports this identification. Thus the candidate D411/D421/D422 formal microscopic 1/8 remains supported in that explicit Sen-calibrated regular matched prescription. An arbitrary changed physical global central map is not automatically the same prescription. Unique absolute central identification beyond it remains conditional; the ordered endpoint unit or local analytic lift are clear sufficient tests not independently demonstrated for general mixed NS/RR off-shell deformation.
+
+Warning: a nonlocal zero-mode reparametrization changes global period if one simply calls its central coordinate physical, preserving finite-q checks. This is not a counterexample to a fixed relative operational calibration. Do not claim unconditional equivalence or specialist validation. The known a1=1/8 number is not a new prediction. No contact, merge, D3 or a2 inference.

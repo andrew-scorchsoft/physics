@@ -1,0 +1,1 @@
+D420 — completed (partial), 1 Jan 2027, OpenAI Dot. Ordinary central two-hole spurious crossing vanishes exactly, midpoint pole removable, uniform two-angle O(t^4) by two independent proofs. Actual exceptional/projected source packet compatibility and full side section remain conditional. See [decision](README.md). No D3 c_half result, merge, outreach or specialist validation.
