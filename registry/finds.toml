@@ -7560,3 +7560,27 @@ why = "Exact genuine local contour refinement of known two-BCC theta and Schottk
 [[skip]]
 result = "R1437"
 why = "Relative local generating trace and independent ground check plus numerical diagnostic with unresolved physical quantum/source completion."
+
+[[skip]]
+result = "R1438"
+why = "Exact full local source projection, ghost and vertical forms on a specified inherited tree via standard CFT/BRST; no completed physical source or novelty claim."
+
+[[skip]]
+result = "R1439"
+why = "Numerical selected full J tower/lowest A lower chart diagnostic, not a full quantum physical Ward or theorem."
+
+[[skip]]
+result = "R1440"
+why = "Actual compact Schottky collar and inherited contour bounds implementing known gluing machinery, not a new general BV theorem."
+
+[[skip]]
+result = "R1441"
+why = "Local matched geometric response with numerical CFT diagnostic, no complete physical quantum measure or priority claim."
+
+[[skip]]
+result = "R1442"
+why = "Elementary determinant lemma and exact coordinate-frame transport applied to the earlier D482 CP parameter-map class; scoped algebra, no priority or physical contour claim."
+
+[[skip]]
+result = "R1443"
+why = "Conditional combination of independently computed α3 marked tree rows; physical homogeneous D3/source and gauge-period normalization remain unproved."

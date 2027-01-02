@@ -7158,3 +7158,51 @@ searched = "2 January 2027: actual marked free annulus scalar determinant/ghost-
 notes = "explorations/five-track-audit/g49-subleading/d501/README.md"
 outcome = "R1436: exact genuine single-R Schottky angular mean and nonzero Q² excess over uniform torus contour. R1437: selected relative all-level ordinary compact trace via actual single-R vertical difference with ground normalization and converged numerical higher-level residual; other quantum/source cells and physical coefficient unresolved."
 verdict = "partial"
+
+[[direction]]
+id = "D504"
+title = "Does the full pure Ramond upper bilocal remain nonzero against the lowest mixed primitive on the actual inherited lower tree?"
+status = "done"
+question = "Compute D496's entire positive-level upper pure Ramond source against the lowest mixed A primitive on D500's actual lower Möbius charts with all PCO fibres, R/NS tails and vertical joins."
+why = "D500 closes the lower L1 case, but the full upper ray includes higher ghost and matter descendants with actual transported nonprimary jets."
+first = "Derive the complete moving two-PCO lower one-form, validate exact Schiffer and ξ endpoint signs, and integrate the actual glued compact and tail sections with uniform positive-gap estimates."
+kill = "Wrong relative phase, omitted local-coordinate or PCO transport, a hidden retained level or a map-dependent coefficient mistaken for full physical Ward."
+from = ["R1406", "R1407", "R1426", "R1427"]
+spark = "Full pure positive-level Ramond source tower in actual inherited lower tree."
+closest = "D461,D465,D486,D496,D500; SWY 2602.21281v1 Appendix B.1; MSV 1907.10632v2; Sen 1408.0571."
+searched = "2 January 2027: primary sewing and picture conventions and actual lower tree coefficients; no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d504/README.md"
+outcome = "R1438: complete moving all-PCO, full Möbius jet source one-form and integrable sewn tower. R1439: numerically nonzero selected full inherited lower J × A coefficients, not full physical Ward."
+verdict = "partial"
+
+[[direction]]
+id = "D505"
+title = "Can the actual compact quantum annulus cell absorb the sewn radius deformation?"
+status = "done"
+question = "Construct an embedded finite quantum annulus deformation band from D501's actual Schottky local coordinates and physical intrinsic R contour, and compute its oriented response."
+why = "A nonzero selected all-level sewn radius term needs a matching quantum-cell transport, not a bare determinant interpretation."
+first = "Prove injective smooth local base coordinates, preserve the contour in its safe homotopy class, and evaluate finite boundary change against the D501 generating form."
+kill = "Overlap in the base chart, a contour crossing, orientation error or unproved global extension invalidates the corresponding compensation."
+from = ["R1436", "R1437"]
+spark = "Finite compact geometric transport of the actual selected oscillator trace."
+closest = "D483 radius chart, D484 quartet transport, D497 relative trace, D501 Schottky generating form; MSV 1907.10632 geometric BV, Sen–Witten 1504.00609 vertical sections."
+searched = "2 January 2027: actual Schottky coordinate, primary geometric BV boundary law and inherited contour prescriptions; known geometric theorem and previous determinant credited."
+notes = "explorations/five-track-audit/g49-subleading/d505/README.md"
+outcome = "R1440 actual compact embedded base and full scaled inherited X0 homotopy; R1441 finite local quantum band equals opposite sewn change with exact moving-boundary orientation and nonzero numerical relative CFT fixture. Full quantum chart and source not established."
+verdict = "partial"
+
+[[direction]]
+id = "D506"
+title = "Does the completed marked CP parameter map change the relative D-instanton gauge-period determinant?"
+status = "done"
+question = "Compute the real infinitesimal determinant on the U(k)×U(1) true-centre quotient for the five D482 marked coefficients, preserving the actual raw D3-fixed gauge slice and the field-dependent centre transport."
+why = "At charge one the separately nonzero vector and ghost rows need not equal a physical relative gauge-volume correction. The newly completed c and h probes distinguish the true mixed phase from a raw centre lift."
+first = "Derive the exact truncated rank-one correction and general real Hermitian-space determinant, compare raw B=0 and true F3=0 complements, and test independent exact matrices."
+kill = "A false centre-preserving assumption, incorrect complex-to-real multiplicity, forgetting the centre-frame Jacobian, or identifying a conditional reduced map with full BV Haar would invalidate the physical inference."
+from = ["R1398", "R1399", "R1410", "R1411", "R1432", "R1433"]
+spark = "D490/D498/D499 complete the two neutral and oriented ghost probes, permitting a rank/determinant synthesis."
+closest = "SWY 2602.21281v1 (1.1),(2.8–10); Sen 2012.11624 §6.4; D482, D468, D485, D469, D480, D481, D488, D490, D498, D499."
+searched = "2 January 2027: earlier gauge-period/parameter determinant, CP centre and Haar source work; elementary determinant lemma applied to existing marked disk rows. No priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d506/README.md"
+outcome = "R1442: exact real relative determinant, full-centre scaling and exact true-D3-fixed frame transport for the specified CP map. R1443: measured conditional five-row fit cancels this W² relative parameter determinant at k=1, not generally k>1; SWY spectator-versus-relative and homogeneous-versus-local D3 gauge parameter, full BV/source/Haar identification remain unresolved."
+verdict = "partial"

@@ -430,6 +430,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D499 · Does the neutral D3 spectator four-BCC gauge row admit a finite shared NN projection?](#d499) | Done | Evaluate both D3 marked neutral spectator words at alpha=3 in the same true-projected B.1 tree and determine the double-NN shared continuum corner and the aligned/orthogonal raw map. |
 | Not yet | [D500 · Do the actual sewn lower level-one Ramond and mixed ghost primitive trees cancel?](#d500) | Done | For D496's selected lowest ghost-zero J and A=O pair, construct the ordinary full four-open B.1 sewn tree in both allowed pure and mixed cyclic words, with true R X0/NS picture placement, local radii, smooth PCO transport and compact vertical joins. Is their signed finite component zero? |
 | Not yet | [D501 · What positive oscillator-level trace does the actual compact radius generator produce under genuine open sewing?](#d501) | Done | In the D497 outer-NN compact chart, derive the actual intrinsic Ramond seam X0 contour, compare with the both-W-raised full spin reference, and compute an all-level relative generating trace or isolate a concrete missing kernel. |
+| Not yet | [D504 · Does the full pure Ramond upper bilocal remain nonzero against the lowest mixed primitive on the actual inherited lower tree?](#d504) | Done | Compute D496's entire positive-level upper pure Ramond source against the lowest mixed A primitive on D500's actual lower Möbius charts with all PCO fibres, R/NS tails and vertical joins. |
+| Not yet | [D505 · Can the actual compact quantum annulus cell absorb the sewn radius deformation?](#d505) | Done | Construct an embedded finite quantum annulus deformation band from D501's actual Schottky local coordinates and physical intrinsic R contour, and compute its oriented response. |
+| Not yet | [D506 · Does the completed marked CP parameter map change the relative D-instanton gauge-period determinant?](#d506) | Done | Compute the real infinitesimal determinant on the U(k)×U(1) true-centre quotient for the five D482 marked coefficients, preserving the actual raw D3-fixed gauge slice and the field-dependent centre transport. |
 | Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
 | Not yet | [D52 · Where is the centre of the mean-square transition?](#d52) | Done | With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it? |
 | Not yet | [D53 · Bound the second derivatives in the charged horizon problem](#d53) | Done | Under D42 with the Maxwell coefficient bounded above and away from zero, do globally bounded second derivatives of both the potential and Maxwell coefficient force finitely many horizon areas? |
@@ -6734,6 +6737,54 @@ In the D497 outer-NN compact chart, derive the actual intrinsic Ramond seam X0 c
 - **What we saw:** Actual local massive open oscillator/PCO transport beyond level ground.
 - **Closest published work:** D373 SPIN/TWIST/DET-RATIO; D473 annulus vertical; D477 weighted Schottky; D483, D493, D495, D497; SWY 2602.21281v1; MSV 1907.10632v2; Sen 1408.0571v4; Bhattacharya 2205.01323v3. Searched: 2 January 2027: actual marked free annulus scalar determinant/ghost-spin correlator, prior Schottky and signed ground map. No priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d501/README.md](explorations/five-track-audit/g49-subleading/d501/README.md)
+
+<a id="d504"></a>
+### D504 · Does the full pure Ramond upper bilocal remain nonzero against the lowest mixed primitive on the actual inherited lower tree?
+
+**Not scored yet · Done**
+
+Compute D496's entire positive-level upper pure Ramond source against the lowest mixed A primitive on D500's actual lower Möbius charts with all PCO fibres, R/NS tails and vertical joins.
+
+- **Why it matters:** D500 closes the lower L1 case, but the full upper ray includes higher ghost and matter descendants with actual transported nonprimary jets.
+- **First step:** Derive the complete moving two-PCO lower one-form, validate exact Schiffer and ξ endpoint signs, and integrate the actual glued compact and tail sections with uniform positive-gap estimates.
+- **What would kill it:** Wrong relative phase, omitted local-coordinate or PCO transport, a hidden retained level or a map-dependent coefficient mistaken for full physical Ward.
+- **How it ended:** R1438: complete moving all-PCO, full Möbius jet source one-form and integrable sewn tower. R1439: numerically nonzero selected full inherited lower J × A coefficients, not full physical Ward.
+- **Grows from:** [R1406](RESULTS.md#r1406), [R1407](RESULTS.md#r1407), [R1426](RESULTS.md#r1426), [R1427](RESULTS.md#r1427)
+- **What we saw:** Full pure positive-level Ramond source tower in actual inherited lower tree.
+- **Closest published work:** D461,D465,D486,D496,D500; SWY 2602.21281v1 Appendix B.1; MSV 1907.10632v2; Sen 1408.0571. Searched: 2 January 2027: primary sewing and picture conventions and actual lower tree coefficients; no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d504/README.md](explorations/five-track-audit/g49-subleading/d504/README.md)
+
+<a id="d505"></a>
+### D505 · Can the actual compact quantum annulus cell absorb the sewn radius deformation?
+
+**Not scored yet · Done**
+
+Construct an embedded finite quantum annulus deformation band from D501's actual Schottky local coordinates and physical intrinsic R contour, and compute its oriented response.
+
+- **Why it matters:** A nonzero selected all-level sewn radius term needs a matching quantum-cell transport, not a bare determinant interpretation.
+- **First step:** Prove injective smooth local base coordinates, preserve the contour in its safe homotopy class, and evaluate finite boundary change against the D501 generating form.
+- **What would kill it:** Overlap in the base chart, a contour crossing, orientation error or unproved global extension invalidates the corresponding compensation.
+- **How it ended:** R1440 actual compact embedded base and full scaled inherited X0 homotopy; R1441 finite local quantum band equals opposite sewn change with exact moving-boundary orientation and nonzero numerical relative CFT fixture. Full quantum chart and source not established.
+- **Grows from:** [R1436](RESULTS.md#r1436), [R1437](RESULTS.md#r1437)
+- **What we saw:** Finite compact geometric transport of the actual selected oscillator trace.
+- **Closest published work:** D483 radius chart, D484 quartet transport, D497 relative trace, D501 Schottky generating form; MSV 1907.10632 geometric BV, Sen–Witten 1504.00609 vertical sections. Searched: 2 January 2027: actual Schottky coordinate, primary geometric BV boundary law and inherited contour prescriptions; known geometric theorem and previous determinant credited.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d505/README.md](explorations/five-track-audit/g49-subleading/d505/README.md)
+
+<a id="d506"></a>
+### D506 · Does the completed marked CP parameter map change the relative D-instanton gauge-period determinant?
+
+**Not scored yet · Done**
+
+Compute the real infinitesimal determinant on the U(k)×U(1) true-centre quotient for the five D482 marked coefficients, preserving the actual raw D3-fixed gauge slice and the field-dependent centre transport.
+
+- **Why it matters:** At charge one the separately nonzero vector and ghost rows need not equal a physical relative gauge-volume correction. The newly completed c and h probes distinguish the true mixed phase from a raw centre lift.
+- **First step:** Derive the exact truncated rank-one correction and general real Hermitian-space determinant, compare raw B=0 and true F3=0 complements, and test independent exact matrices.
+- **What would kill it:** A false centre-preserving assumption, incorrect complex-to-real multiplicity, forgetting the centre-frame Jacobian, or identifying a conditional reduced map with full BV Haar would invalidate the physical inference.
+- **How it ended:** R1442: exact real relative determinant, full-centre scaling and exact true-D3-fixed frame transport for the specified CP map. R1443: measured conditional five-row fit cancels this W² relative parameter determinant at k=1, not generally k>1; SWY spectator-versus-relative and homogeneous-versus-local D3 gauge parameter, full BV/source/Haar identification remain unresolved.
+- **Grows from:** [R1398](RESULTS.md#r1398), [R1399](RESULTS.md#r1399), [R1410](RESULTS.md#r1410), [R1411](RESULTS.md#r1411), [R1432](RESULTS.md#r1432), [R1433](RESULTS.md#r1433)
+- **What we saw:** D490/D498/D499 complete the two neutral and oriented ghost probes, permitting a rank/determinant synthesis.
+- **Closest published work:** SWY 2602.21281v1 (1.1),(2.8–10); Sen 2012.11624 §6.4; D482, D468, D485, D469, D480, D481, D488, D490, D498, D499. Searched: 2 January 2027: earlier gauge-period/parameter determinant, CP centre and Haar source work; elementary determinant lemma applied to existing marked disk rows. No priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d506/README.md](explorations/five-track-audit/g49-subleading/d506/README.md)
 
 <a id="d51"></a>
 ### D51 · Can a typical detector still be right when the variance diverges?
