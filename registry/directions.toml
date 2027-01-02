@@ -6196,3 +6196,17 @@ searched = "2 January 2027: D442/D440/D441 and live branch scan, transverse T-du
 notes = "explorations/five-track-audit/g49-subleading/d443/README.md"
 outcome = "R1313: conditional full joint O(L^-6) leading marked tail at ranks one and two in a fixed finite band on the chosen nonresonant angular lift. Longitudinal counterexample to naive weights, repaired by scalar and odd frames. At higher ranks moderate-scale bounds only. Independent bounded-light Fourier-band, wrapped-source and normalized quotient-fibre diagnostics sharpen the remaining joint continuum/physical matching problem."
 verdict = "partial"
+
+[[direction]]
+id = "D447"
+title = "Which charge-one half-order D3 amplitudes can have nonlocal momentum thresholds?"
+status = "active"
+question = "Can the one-bulk-scalar/three-open degree-seven amplitude at the first relative square-root order be shown analytic after ordinary massless and retained mixed-ground subtraction?"
+why = "D431/D444 identify the locality premise as the principal open gap in the conditional graviton/photon transfer. A precise nonanalyticity exclusion would sharpen that premise without assuming the disputed physical contour."
+first = "Identify finite-topology channel thresholds and charge-one lambda/mu saturation constraints, establish a weighted chi-moment bound through degree seven, and distinguish the Wilsonian hard coefficient from the physical subtracted amplitude."
+kill = "A surviving threshold or nonuniform hard/moduli limit at this order, or a source term with additional inverse coupling or momentum factors, defeats the relevant analytic claim."
+from = ["R1295"]
+spark = "D431 NOTE §7 and D444 direct locality bottleneck; complementary independent native assessment, not the continuum T-dual bound or graviton calculation."
+closest = "SWY 2602.21281v1 §§2–4, Sen 1609.00459 and 2002.04043, D425 TRANSFER, D431 NOTE and REFEREE-MICRO, D351/D354/D372 retained cut and seam work."
+searched = "2 January 2027: live branch scan; prior repository and primary sources; independent hostile count and degree tests ongoing."
+notes = "explorations/five-track-audit/g49-subleading/d447/README.md"
