@@ -7683,3 +7683,17 @@ notes = "explorations/five-track-audit/g49-subleading/d534/README.md"
 outcome = "R1498: exact missing all-active adjacent-Y marked tree and independent retained action phase; known mass-stub component removed gives active scalar rate equal to pure DD spectator at alpha3. R1499: correct D490/D499 neutral signed conversions by their own retained factorization; old D506 conditional cancellation withdrawn, strict homogeneous map now differs from the direct active row. Raw integrals unchanged; no physical H2/Haar or half-order verdict."
 verdict = "partial"
 
+
+[[direction]]
+id = "D538"
+title = "Actual longitudinal NS source inverse and co-transported localized gauge sampling"
+status = "active"
+question = "Does the actual D537 QY vector/auxiliary packet give an independent correction to D536's localized mixed anchor upon ordinary NS sewing?"
+why = "The relative vector alone is killed by b0, whereas the actual non-Siegel auxiliary completes QY and may supply a cancelled inverse contact."
+first = "Derive the actual pointwise mixed cube and NS projected inverse, finite-volume source normalization, and matching source-fixed gauge reframe."
+kill = "Missing auxiliary or zero packet, wrong actual BPZ sign, double counting or a physical period inference from an off-shell contact."
+from = ["R1504","R1505","R1502","R1503"]
+spark = "D537 exact pure D3 vector/auxiliary packet and D536 localized strict-map anchor."
+closest = "MSV 1907.10632 App A; SWY A.25–29,B.1; D508,D536,D537,D521."
+searched = "2 January 2027; primary NS Schiffer/BRST/propagator, actual D508/D537 momentum sources, related localized map and source frames."
+notes = "explorations/five-track-audit/g49-subleading/d538/README.md"
