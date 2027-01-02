@@ -62,6 +62,7 @@ history = [
   "2027-01-01: a fresh Claude agent worked out the sign blind, two ways, and agrees with ours. D406 supports the wall with both vertices, but can't rule out an extra constant in the total.",
   "2027-01-01: still medium. D404 reconciled the sign. D405–6 matched the regular cutoff changes. D407 resolves the divergent two-vertex test and gets 1/8 from physical spinors under a common position integral. The protected check fixes the total only.",
   "2027-01-01: still medium. D411 constructs the marked formal overlap using a single translation Ward identity. The local strip and the rigid quotient were checked separately. The result is scoped to the stated scattering prescription.",
+  "2027-01-02: still medium for the wall, lower for the total. A separate review (precursor-review-20270102) read the whole thesis and got the wall again, sign included. It also found that the wall alone moves the printed number further from 1/8, and it disagrees with our position entry by 10 pi. Say nothing about 1/8 until that is settled.",
 ]
 
 [[contact]]
@@ -194,4 +195,4 @@ before = "Independent review of the sphere composite source, the traceless Gauss
 against = "The target value is known. The proof uses the stated connected insertion convention and covers a restricted large-rank question."
 from = ["D425", "R1292", "N329"]
 notes = "explorations/five-track-audit/g49-subleading/d425/GIANT.md"
-history = ["2027-01-02: logged for comparison after direct low-rank tests and AI checks of the projections. No specialist review."]
+history = ["2027-01-02: logged for comparison after direct low-rank tests and AI checks of the projections. No specialist review.", "2027-01-02: still medium. A separate blind derivation agrees, and 120 finite-rank values match. Two agents also find that the overlap printed in arXiv v1 and v2 seems to lack an overall factor of minus 2, though the stated results are right. Check the published version, PRL 137, 101601, before raising that."]

@@ -11,7 +11,7 @@ We log a paper here as soon as our work might matter to its authors, even if we'
 | ID | Work | Authors | How sure we are | Stage | Last changed |
 | --- | --- | --- | --- | --- | --- |
 | [W02](#w02) | [Black hole entropy from the Bethe–Cardy map (arXiv:2612.35637)](https://arxiv.org/abs/2612.35637) | Eghrari, Fazzi and Krawczyk | ⚪ Not rated | 🔎 Ready for the last checks | 2027-01-01 |
-| [W01](#w01) | [D-instantons and String Field Theory (Harvard thesis, 2023)](https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763) | Agmon | 🟡 Medium | 👀 Watching | 2027-01-01 |
+| [W01](#w01) | [D-instantons and String Field Theory (Harvard thesis, 2023)](https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763) | Agmon | 🟡 Medium | 👀 Watching | 2027-01-02 |
 | [W09](#w09) | [D-instanton Effects on a D3-brane (arXiv:2602.21281v1)](https://arxiv.org/abs/2602.21281v1) | Scheinpflug, Wang and Yin | 🟡 Medium | 👀 Watching | 2027-01-02 |
 | [W10](#w10) | [Giant graviton integrated correlators at finite coupling and all orders in 1/N (arXiv:2603.20083v2)](https://arxiv.org/abs/2603.20083v2) | Brown, Dorigoni and Wen | 🟡 Medium | 👀 Watching | 2027-01-02 |
 | [W08](#w08) | [Instanton-Induced Closed-String Amplitudes in Minimal Superstring Theory at Subleading Order (arXiv:2606.06596)](https://arxiv.org/abs/2606.06596) | Barman, Kaushik, Mahajan, Murdia and Sen | 🔴 Low | 👀 Watching | 2027-01-01 |
@@ -88,6 +88,7 @@ Agmon · [Read it](https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763)
   - 2027-01-01: a fresh Claude agent worked out the sign blind, two ways, and agrees with ours. D406 supports the wall with both vertices, but can't rule out an extra constant in the total.
   - 2027-01-01: still medium. D404 reconciled the sign. D405–6 matched the regular cutoff changes. D407 resolves the divergent two-vertex test and gets 1/8 from physical spinors under a common position integral. The protected check fixes the total only.
   - 2027-01-01: still medium. D411 constructs the marked formal overlap using a single translation Ward identity. The local strip and the rigid quotient were checked separately. The result is scoped to the stated scattering prescription.
+  - 2027-01-02: still medium for the wall, lower for the total. A separate review (precursor-review-20270102) read the whole thesis and got the wall again, sign included. It also found that the wall alone moves the printed number further from 1/8, and it disagrees with our position entry by 10 pi. Say nothing about 1/8 until that is settled.
 
 <a id="w09"></a>
 ### W09 · D-instanton Effects on a D3-brane (arXiv:2602.21281v1)
@@ -120,6 +121,7 @@ Brown, Dorigoni and Wen · [Read it](https://arxiv.org/abs/2603.20083v2)
 - **Comes from:** [D425](DIRECTIONS.md#d425), [R1292](RESULTS.md#r1292), [N329](NEW.md#n329) and [the notes](explorations/five-track-audit/g49-subleading/d425/GIANT.md)
 - **How it's changed:**
   - 2027-01-02: logged for comparison after direct low-rank tests and AI checks of the projections. No specialist review.
+  - 2027-01-02: still medium. A separate blind derivation agrees, and 120 finite-rank values match. Two agents also find that the overlap printed in arXiv v1 and v2 seems to lack an overall factor of minus 2, though the stated results are right. Check the published version, PRL 137, 101601, before raising that.
 
 <a id="w08"></a>
 ### W08 · Instanton-Induced Closed-String Amplitudes in Minimal Superstring Theory at Subleading Order (arXiv:2606.06596)
