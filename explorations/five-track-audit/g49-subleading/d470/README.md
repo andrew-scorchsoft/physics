@@ -1,0 +1,69 @@
+# D470 — separated four-mixed-field normal curvature and its endpoint contact
+
+**Decision.** In a fixed attached-PCO, cubic-stub chart, the rank-one four-mixed-NS disk has an exact first normal-separation derivative. It is not the derivative of the coincident horizontal integrand with all pictures fused first. An elementary boundary-current/PCO endpoint contact reproduces the new contribution in the geometric marginal deformation. This gives an explicit benchmark for the proposed finite-displacement map, including the ordinary DD and D3 zero-level projections. It does **not** compute the physical nonlinear map, its BV density, the actual completed canonical six-open amplitude, or `c_half`.
+
+Primary conventions: [SWY v1](https://arxiv.org/html/2602.21281v1) (2.11), (2.14–2.18), (2.26), A.22, A.26–29, A.31, A.36–40, B.1–11; [Mattiello–Sachs 1803.07500](https://arxiv.org/abs/1803.07500) (47),(86),(123–124) for the four-real-ND twist correlator (also independently used in D463). See D450 for the tangent regular Green factor and exact B.1 plumbing, D466 for linear geometric radius transport, D468 for off-shell companion radii, and D465's source-map countermodel. Standard finite boundary-current deformation/normal-ordering is not claimed as new (see [Kiermaier–Okawa 0708.3394](https://arxiv.org/abs/0708.3394)); their classical marginal construction is not the mixed quantum BV chart at issue here.
+
+## 1. Actual separated horizontal correlator
+
+Use the dimensionless geometric displacement `r=(X_Dinst-X_D3)/(2π√α′)`, `h=r²`, and `u=bar w w` in SWY's normalized mixed variables; to leading order `tilde X=√8 r`. For the common-DD directions one may T-dualize locally, obtaining opposite boundary plane waves with doubled chiral charge `d=2r/√α′`, weight `α′d²/4=h`. This is a description of the real separated BCFT, not a promise about the nonlinear coincident string-field coordinate.
+
+Fix the DN mixed fields W at 0,1, the ND conjugates at x,R with R→∞, 0<x<1, as in B.8. Attach the two PCOs to the W fields throughout. Their normal matter term at finite displacement follows from A.28: the `e^φ` factor has simple zero against `e^-φ`, and the `i∂X` OPE with `exp(idX)` has coefficient `α′d/(2z)`. Thus the normal branch of each raised W is `c (r·ψ) ΔS exp(idX)/√2`, up to the same common sign convention for both fields. The tangential branch is the B.3 excited twist. The single normal/tangent cross term vanishes (one common-DD fermion and no other such fermions); the ghost terms have the wrong φ charge. In a rank-one commuting polarization the B.9 tangent tensor has `ε^{βδ}` on the same unraised conjugate polarization and is zero pointwise. This remains true with the separated normal Koba–Nielsen scalar factor and arbitrary smooth conformal radii. Its derivative therefore vanishes. The normal-normal term is already O(h), so to first order neither those factors nor their radius derivatives contribute to it.
+
+The four-real-ND twist ground correlator has magnitude `[x(1−x)]^{-1/2}(π/(2K(x)))²` after the insertion at infinity is normalized, with elliptic parameter x. The equal chirality/polarization spin charges can be chosen `s,-s,s,-s`, `s²=1/2`; their Wick factor adds `[x(1−x)]^{-1/2}`. The BCC cocycle phase is fixed by the DD pair OPE A.40 and the adjacent rank-one contractions, positive `u²/(xR)` for x→0. The horizontal derivative kernel is thus
+
+    G(x) = (π/(2K(x)))²/[x(1−x)].
+
+Absolute sign check: in the ordered product `cψA, e^-φ B, cψC, c e^-φ D`, A–D denote the fermionic grouped twist/spin fields. Regrouping all odd factors to bc, φ, normal ψ, BCC has 19 inversions. The three-c factor tends to −R², the two `e^-φ` factor to −1/R, and the normal ψ(0)ψ(1) factor to −1. The matter disk normalization is −C, C=C_{D^2}, the single disk constant in SWY, not its square. Four mixed-state factors are C^-2, with the additional B.8 amplitude minus sign. The result per cyclic word is **+h u² G(x)/(2C) dx**. The two B.8 cyclic words add, not cancel, for this rank-one normal branch. As a separate normalization check, the adjacent DD ground residue is the square of the mixed mass derivative ∂h/∂tilde X=r/√2, with kinetic propagator coefficient C^-1. No expected higher-order target is used as input.
+
+The sign of the action is the negative of the labelled amplitude with identical-field factor 1/(2!2!). Accordingly the normal branch contributes
+
+    δS4^ord = −h u² I/(4C),
+    S4(0) = u²/(16C),
+
+where I is the selected, common-subtracted integral of G. In particular this is a **relative −4h I**, before other vertices/density/source transport. No all-h integral claim follows: all displayed derivatives below are first coefficients at fixed finite cut, with the limits taken coefficientwise after whole-level subtraction.
+
+## 2. Both physical momentum regions in the attached chart
+
+Use the same stub parameter α as SWY B.1 (not α′); let `a=4α²`, `xα=4a/(a+1)²`, `ℓ=log(4a)`. Exact B.5–7 gives `x=4aq/(a+q)²` at the pure DD end. A cyclically relabelled B.1 gluing at the pure D3 end gives `1−x=4aq/(a+q)²`. For disjoint collars take `a>3+2√2` (then xα<1/2). The compact section can have smooth admissible external radii matching both inherited charts; the PCO locations are attached at W on both lower disks. At this order their radii do not affect the normal branch and the tangent term already vanishes. The usual b-modulus insertion converts the moving unraised Wbar into its integrated vertex; the relative ground state has b0=0, so external scale variation does not produce an extra horizontal form. This is an explicitly selected horizontal section, not an identification with an arbitrary previous PCO orbit.
+
+The elliptic Legendre relation gives exactly
+
+    R(x)=K(1−x)/K(x),
+    dR/dx=−π/[4x(1−x) K(x)²],
+    ∫_[x1,x2] G dx=π [R(x1)−R(x2)].
+
+At DD q→0, `πR(x(q))=log(4a/q)+o(1)`. The ordinary pure-DD scalar is retained, with q^-1 coefficient exactly unity in G units; no tangent branch contributes to this rank-one projection. Removing the **whole** level-zero exchange in the coefficientwise q integral gives
+
+    I_DD^massive = ℓ − πR(xα).
+
+At the D3 end the continuum is real four-dimensional momentum p, not a discrete pole. Use T=−log q and v=√α′p. For fixed h coefficient, the two scalar-cubic tangent normal-order factors are 4^-v² apiece (D450, regular coincident boundary Green =α′log2); B.1 internal radii supply α^-v² apiece. The pure scalar level-zero propagator thus has the exact factor `exp[-(T+ℓ)v²]`. The 4D Gaussian integral is `π²/(T+ℓ)²` in G units: same constant is confirmed by the independent D3 elliptic end `K(x)~½ log(16/(1−x))`. The cubic normal momentum factor is independent of p, because the normal polarization contracts the lifted mixed normal PCO branch. Independently, the attached tangent-branch W–Wbar–D3 vector cubic carries `p_ν (barσ^ν)^{dotα β}(σ^μ)_β^{dotβ}` (the excited-twist contraction with the internal tangent wave is proportional to p). Sewing the vector μ gives the two-sigma Fierz tensor proportional to `ε_{βδ} ε^{dotβ dotδ}`, so the unraised identical commuting Wbar pair kills it for each real p, not merely after the continuum integral. Its whole projected integral is
+
+    I_33^level0 = ∫_0^∞ π²/(T+ℓ)² dT = π²/ℓ.
+
+With D3 continuum integrated to its actual endpoint, the ordinary DD-projected sum of both tails and compact interval is simply ℓ. If the D3 whole massless level is also removed, the corresponding sum is **I = ℓ−π²/ℓ**. The separate compact part is π[R(xα)−R(1−xα)], and D3 ordinary collar all levels is πR(1−xα). The strict D3 finite matching term must be restored if switching between these hard conventions. This does not use a nonzero external tangent momentum to regulate the isolated instanton retained scalar.
+
+At finite displacement the separate B.2 exceptional ξ¹ cubic has the same matter/ghost factor as at h=0 times α^-2h from its two mixed external conformal radii. The ξ¹ state and propagator in this chart are pure DD and unchanged. Its B.4 contribution to S4 thus multiplies by α^-4h, relative derivative −4log α. This is consistent with the attached PCO cubic, not with D463's cyclic average where the auxiliary contribution by itself is zero. The **displayed pair of ordinary projected and B.2/B.4 exceptional contributions** consequently yields relative coefficient `−4[log α+ℓ−π²/ℓ]` in the DD-and-D3-projected convention (omit the last term if D3 is restored). This is a chart coefficient, not an invariant observable; it excludes any different exceptional-state prescription, canonical coordinate/density transfer and further induced interactions. In particular the logarithmic dependence on α is not a prediction for a physical amplitude. D466 explains why deleting the accompanying transport fails even for a linear external-radius change.
+
+## 3. Coincident six-open interior and exact endpoint contact
+
+At h=0 take two normal zero-momentum χ states and the four mixed ground W fields. An interior horizontal picture assignment attaches its four PCOs to both W at 0,1 and both χ. The χ picture-zero matter current is pure `i∂X` in the common-DD direction (no zero-momentum ψ term); its ghost branch, like the W ghost branch, has the wrong total φ charge. The normal correlator and ND tangent excited-twist correlator factor. The B.9 rank-one tensor still vanishes pointwise, including all positions of the two χ currents. So **this interior alone gives zero**. This is not a zero theorem for the six-open hard vertex: its corners, collars, picture changes and auxiliary exchanges are essential off-shell.
+
+The geometric meaning is particularly direct if one does not fuse the W PCO before integrating the normal displacement. In the chosen orientation the Dinst arcs are (x,1) and (R,0) (the latter wrapping infinity). Let J=i∂X in the doubled T-dual normal direction. The boundary exponential of `d∫J` on these arcs is the product of chiral waves with charges `+d` at 0,1 and `−d` at x,R, since `∫_a^b J=i[X(b)−X(a)]`. Use the ordinary free-current contraction
+
+    <J(z)J(y)>=α′/[2(z−y)²],
+    <J(z) d∫_arcs J>= (α′d/2)[1/z−1/(z−x)+1/(z−1)−1/(z−R)].
+
+The contraction of the PCO supercurrent with the integrated displacement is the simple-pole primitive of this double pole, with the displayed plus sign at both W endpoints. Let b be either W endpoint, z=b+s on the adjacent arc, and truncate the incoming DD integration at b−δ. With the `e^φ(z)e^-φ(b)` simple zero, its singular part becomes
+
+    (α′d/2) s/(s+δ).
+
+Thus δ→0 followed by s→0 reproduces exactly the normal PCO coefficient `r/√2`, whereas the reverse (fuse-first interior) gives zero. At fixed δ/s=c the factor is 1/(1+c). This relative geometric cutoff ratio is unchanged at leading order under any smooth invertible local conformal map s=f′ζ+O(ζ²), δ=f′η+O(η²). At second order the two contractions hitting the two W PCOs give two assignments cancelling the expansion 1/2!. Other contractions either multiply the zero rank-one tangential tensor or leave a single unmatched normal fermion. This is the geometric boundary-exponential contact origin of the **entire normal elliptic kernel** in §1. It is an actual OPE calculation; taking the two limits in the other order would miss the finite contribution.
+
+Ordinary coincident normal-current/W fusion in the interior has no such pole (unshifted W has zero momentum in this normal direction). The contact involves the PCO supercurrent kept apart during boundary deformation. The geometric construction uses normal ordering of the integrated current exponential, not arbitrary SFT vertex weights. Inclusion and normalization of this contact in **the canonical unintegrated six-open OSFT chain** requires its own collision/vertical sections, ordinary retained-state projection, exceptional terms, and lower-vertex/source transport. The current computation does not prove that those operations reproduce the geometric order of limits at fixed canonical fields.
+
+## 4. What this calibrates (and what it cannot fix)
+
+In raw coincident light-field variables `u_raw=u/C`, the symmetry-allowed nonlinear change `r_geo=r_SFT(1+κ u_raw)+…` agrees on the W=0 moduli line and leaves the leading mixed mass unchanged. Yet at the quartic-curvature order it shifts the leading `h u` term by `2κ h u²/C` (up to the inverse-map sign if defined oppositely). Its six-dimensional position Jacobian is nontrivial and must transform the density, other source/fermion terms and observation map simultaneously (D465/D466). Pure classical marginal solutions, the mixed quadratic spectrum, or an unmarked W=0 closed boundary observable cannot determine this κ. A comparison must fix the same explicit geometric and canonical fields, and compute the completed two-χ/four-W coincident hard coefficient together with the marked transport; the geometric half of this discriminator is now explicit. Interior six-point zero is not evidence κ=0, and the nonzero geometric normal derivative is not evidence the physical half-order is nonzero. It is a precise locator for missing endpoint/retained contacts.
+
+`check_w4_curvature.py` tests the elementary signs/combinatorics, both B.1 collar maps, elliptic primitive and independent finite-range quadratures, two exact asymptotic subtractions including the four-dimensional Gaussian, and symbolic collision primitive/double endpoint factors. These are reproductions of the displayed chart calculation, not a computation of a general off-shell superstring vertex, density or full microscopic Ward identity. An independent hostile OpenAI reviewer reproduced the absolute PCO/ghost sign, rank-one Fierz removal, elliptic/stub subtractions, action factor and endpoint collision. No specialist review or priority claim. A focused primary-literature search on separated mixed four-point disks, twist amplitudes and boundary marginal deformations was made; priority for this specific chart derivative is not asserted.

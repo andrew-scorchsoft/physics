@@ -6630,3 +6630,51 @@ searched = "2 January 2027: related.py under tadpole, Schiffer, mixed mass and d
 notes = "explorations/five-track-audit/g49-subleading/d467/README.md"
 outcome = "R1368: entire ordinary level-zero massless D3 boundary-source disk gives zero W-pair mass at coincidence in a specified symmetric B.1 inherited chart, including NSNS tensor, antisymmetric ghost scalar, RR and algebraic exceptional partners. R1369: a distinct all-raised horizontal continuation yields slope pi x, exhibiting a finite canceled-propagator contact of target order; ordinary charged diagonal LSZ shifts are too high in the stated regular source ledger. Actual hard massive annulus, complete physical quantum vacuum/source chart and uniform separation remain open."
 verdict = "partial"
+
+[[direction]]
+id = "D470"
+title = "Calibrate the separated mixed quartic curvature and the coincident position contact"
+status = "done"
+question = "Can the actual rank-one mixed W4 disk at finite normal displacement be differentiated and matched to the coincident two-normal-scalar contact, distinguishing the geometric boundary-current coordinate from the canonical quantum position/source map?"
+why = "D465 supplies a finite source-map countermodel and D466 a pure radius transport. A direct worldsheet curvature and endpoint contact can calibrate the missing nonlinear relative position map."
+first = "Calculate the attached SWY B.8 four-BCC normal branch and both projected seams, with explicit current-PCO endpoint order of limits; compare the coincident six-open interior."
+kill = "A different scalar residue or physical completed canonical endpoint term would defeat the proposed map identification; the actual density/source partners must not be omitted."
+from = ["R1362", "R1365", "R1366", "R1371"]
+spark = "Andrew asked for independent parallel progress on the actual remaining microscopic source/measure matching alongside Claude."
+closest = "SWY 2602.21281v1 Appendix B and A.22–40; Mattiello–Sachs 1803.07500; Kiermaier–Okawa 0708.3394; D450/D463/D465/D466/D468."
+searched = "2 January 2027: mixed W4 twist, finite transverse separation, boundary displacement current, local source and primary twist/marginal deformation literature. No priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d470/README.md"
+outcome = "R1372: exact separated attached horizontal rank-one W4 derivative via normal-normal PCO branch, elliptic integral, pure DD retained logarithm and actual D3 continuum ground subtraction; explicit exceptional ξ¹ radius contribution in the same chosen chart. R1373: coincident fused-χ six-open interior vanishes, but exact geometric boundary-current endpoint order of limits supplies the full normal branch; canonical unintegrated six-open completed contact, nonlinear quantum density and source map remain open."
+verdict = "partial"
+
+[[direction]]
+id = "D471"
+title = "Can a regular collective-position equivalence bypass explicit calculation of its unknown coordinate coefficient?"
+status = "done"
+question = "Does a true projected massive gap near coincident Dinst/D3 establish the marked finite-chi background equivalence, and which exact scalar jet combination survives cubic coordinate/density transport?"
+why = "D465 constructs one regular geometric family and D466 the exact linear radius map. D470 supplies a real separated quartic curvature and a noncommuting endpoint contact, while D468 leaves the nonlinear gauge density open. A finite reparametrization quotient can isolate a falsifiable common-source target without assuming an unknown coefficient."
+first = "Derive the exact saturated rank-one scalar degree-six action and degree-two density quotient under equivariant cubic changes; use actual SWY normalization and Gamma moments, then examine what BV heavy transfer proves without an independently established quantum background equivalence."
+kill = "A singular heavy or retained inverse, nonvanishing coordinate shell, or independent light deformation class defeats inference from regularity alone; scalar rank/moment mismatch defeats the proposed quotient."
+from = ["R1364", "R1365", "R1362", "R1370", "R1371", "R1372", "R1373"]
+spark = "Andrew requested successive independent native Dot work on the genuinely remaining protection assumptions and stronger cross-checks rather than repeating a conditional claim."
+closest = "D465 SOURCE-CHART, D466 EXTERNAL-STUB, D468, D470; SWY 2602.21281v1 (2.23),(2.26),(3.3),(3.7), B.11; existing D311 gauge moment; Sen–Zwiebach 2405.19421v2 §§5.5–6,6.7; MSV 1907.10632v2 §1; Kiermaier–Okawa 0708.3394 and Kishimoto–Takahashi hep-th/0506240."
+searched = "2 January 2027: related.py under background independence, homological transfer and finite displacement field redefinition; primary classical marginal and quantum background/measure sources. Standard change-of-variables and Gaussian moment ingredients credited; no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d471/README.md"
+outcome = "R1374: exact five-dimensional scalar correction jet modulo rank-four cubic equivariant divergences has one-dimensional invariant equal to normalized integrated moment I_m; explicit same-chart D470/D468 two-row diagnostic and common mark constraints. R1375: regular finite separated heavy jet and conditional BV transport erase unknown coordinate coefficients under the inherited shell ledger only if an actual common regular equivalence is established; gap/QME alone leaves a projected density class. Actual complete canonical six-open and gauge/source partners, nonlinear physical measure, odd/angular classes and local Ward remain open."
+verdict = "partial"
+
+[[direction]]
+id = "D469"
+title = "Determine the chart dependence and absolute first normal-spectator sewn gauge word"
+status = "done"
+question = "Can D463's exact bare-BPZ fixed-cut transport be completed, and can the first normal-spectator word's finite coefficient be obtained without fitting unstable large-cutoff data?"
+why = "The true quantum gauge-source map must distinguish off-shell coordinate dependence from physical density, and D463's retained polynomial cancellation left the finite ordinary coefficient open."
+first = "Derive the actual no-length-antighost ghost components and relative Schiffer signs, prove the common α-sweep relation, then test the absolute primitive using both compatible seam limits and joint-corner Laurent control."
+kill = "Unmatched canonical ghost orbits, nonuniform mixed corner singularities, or a wrong finite contact would prevent an absolute evaluation."
+from = ["R1356", "R1357", "R1366", "R1367"]
+spark = "Andrew requested continued microscopic native Dot research on the half-order source, with independent cross-checks."
+closest = "D394 EXCEPTIONAL-SIGN, D453 GAUGE-PENTAGON, D461 SIGN-AUDIT, D463 independent calibration; SWY 2602.21281v1 and Sen vertical sewing."
+searched = "2 January 2027: direct canonical ghost/BPZ/Schiffer and prior primary sewing checks. No priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d469/README.md"
+outcome = "R1376: relative first-word chart difference equals P(α2)−P(α1), with exact elementary rational/log potential; confirmed nonzero. R1377: independently fixes absolute first normal-word finite coefficient A0=P(α), using exact axis rational identities, parent/daughter orbit reductions and compatible joint-corner monomial-unit Laurent proof. Physical second word, parallel spectator, gauge measure and half-order correction remain open."
+verdict = "partial"

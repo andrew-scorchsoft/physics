@@ -11648,3 +11648,57 @@ checked = "again"
 claim = "For the distinct all-raised horizontal TT analytic offshell continuation at constant radii, the mixed disk numerator is −4πΓ(−x)/Γ(−x/2)^2=πx+O(x³), x=α' q²/2: its massless residue vanishes but the canceled-propagator contact survives at target ε². In the regular nonnegative marked-weight ledger the charge-one diagonal external corrections start ε⁸ and are above the listed B1,2, B1,3 and B2,2 targets; a neutral linear open-to-bulk cloud of order ε² must instead remain a matched light graph."
 why = "Actual half-integer boson and spin singlet correlators, normal momentum signs and exact beta integral, codimension-six Gaussian stubs, canonical disk/closed/W weights and protected one-particle conversion. Independent hostile review and symbolic tests."
 weak = "A chart-specific regular numerator and conditional source-order count, not actual missing mass correction. PCO, BRST defect and radius transport prevent adding this slope to R1368 unaltered; full physical LSZ and quantum vacuum still open."
+
+[[result]]
+id = "R1372"
+exploration = "explorations/five-track-audit/g49-subleading/d470/README.md"
+status = "proved"
+checked = "again"
+claim = "In the stated charge-one attached SWY B.8 separated BCFT chart, the rank-one first normal-displacement h coefficient of each cyclic W4 horizontal amplitude is +u²/(2C_D) (π/(2K(x)))²/[x(1−x)]. Its exact primitive is −π K(1−x)/K(x). B.1 x(q)=4a q/(a+q)², a=4α², gives DD retained-subtracted ordinary integral ℓ=log(4a) with full D3 continuum, or ℓ−π²/ℓ after removing the actual D3 ground continuum. B.2 ξ¹ exchange scales α^-4h in the same attached chart. The corresponding displayed action contributions give relative −4[log α+ℓ−π²/ℓ] h in the two-ground-projected convention."
+why = "Actual finite-separation normal PCO matter OPE, canonical ghost ordering and rank-one spin/twist tensor, independent scalar pole normalization, exact elliptic Legendre relation and Möbius plumbing, actual mixed-cubic regular Green and conformal radius Gaussian, direct tangent-vector Fierz zero. Independent hostile reader reproduced sign, factors and both continuum/logarithmic cuts; executable fixtures pass."
+weak = "Coefficientwise first h derivative of the selected off-shell horizontal chart and its displayed ordinary/projected and exceptional contributions, not a general off-shell vertex completion, canonical source/density transfer or physical amplitude. Chart-dependent stubs and retained finite contact must be transported; known twist/current machinery credited. No specialist or priority claim."
+
+[[result]]
+id = "R1373"
+exploration = "explorations/five-track-audit/g49-subleading/d470/README.md"
+status = "proved"
+checked = "again"
+claim = "The coincident rank-one horizontal two-normal-scalar/four-W interior with PCOs fused on both W and both zero-momentum normal currents vanishes. In the geometric T-dual boundary-current deformation, keeping each W PCO at z=b+s while truncating its incoming translated boundary arc at b−δ produces exact endpoint factor s/(s+δ); current double-pole integration and the fused ghost zero leave the normal PCO coefficient r/√2 if δ→0 before fusion, but zero if the order is reversed. Both endpoint contacts reproduce the entire separated elliptic kernel of R1372 with the second-order expansion factorial canceled by the two assignments."
+why = "Direct common-DD current and twist/spin factorization, orientation charges on the two Dinst arcs, exact primitive and local conformal coordinate cutoff ratio, independent hostile algebra/normalization check and symbolic limiting fixtures."
+weak = "Geometric normal-ordered marginal boundary deformation and one chosen coincident horizontal interior only. It does not prove the canonical unintegrated six-open completed SFT collision/vertical/retained/exceptional chain or actual W-dependent nonlinear physical position κ, its BV density and marked source. No physical c_half or priority claim."
+
+[[result]]
+id = "R1374"
+exploration = "explorations/five-track-audit/g49-subleading/d471/SCALAR-QUOTIENT.md"
+status = "proved"
+checked = "again"
+claim = "In the saturated rank-one scalar density rho_m=u^(4+m)exp(−hu−cu²), c>0,m>=0, h real six-position norm squared and u single complex mixed doublet norm squared, the five-dimensional relative correction (h,u,h²u,hu²,u³) modulo cubic equivariant radial divergences has codimension one. Its exact invariant per <u> is I_m=6c d_h/(m+2)+d_u+24c s1/(m+2)+3s2+(m+4)s3/(2c). Explicit rank-four inverse reconstructs a map iff I_m=0; the relevant shells vanish. For common m=4 SWY scalar density, displayed D470 row s2=4cK and D468 hypothetical standalone gauge row d_u=beta would contribute (64π/5)(beta+12cK) if those rows alone survived the same chart and subtraction. One common map imposes the explicit linear m-dependence of its marked source partners."
+why = "Exact real ten-variable divergence, polynomial symmetry restriction, rank-four minor determinant 96c(m+2), explicit inverse and Gaussian/Gamma moments. Independent D470 owner rederived rank and moment quotient; symbolic script executes the full algebra and 13 moment tests. Direct boundary estimates and actual SWY scaling."
+weak = "Finite saturated pure scalar density class, flat source-free W=0 disk line, no arbitrary odd, angular, antifield, source tensor or additional nonpolynomial corrections. D470 attached and D463 chosen cyclic charts cannot be combined without matching; beta and the complete canonical coefficients are not calculated. Known coordinate/IBP and Gaussian ingredients, not physical c_half, priority or specialist claim."
+
+[[result]]
+id = "R1375"
+exploration = "explorations/five-track-audit/g49-subleading/d471/REGULARITY.md"
+status = "conditional"
+checked = "again"
+claim = "For a fixed separated geometric family with entire retained cluster excluded from the massive inverse and true positive-level stubs, the heavy mixed weight N+chi·chi has a uniform complex near-coincident heat gap and admits finite local coefficient jets under the inherited projected state/continuum bounds. If full regular marked quantum BV equivalence exists, its divergence descends under heavy BV pushforward; the regular polynomial source ledger r>=6 gives vanishing transported chi shell through seven momentum derivatives and relative epsilon-squared order, without knowing a particular coordinate coefficient. The gap and QME alone do not imply the projected light density difference is exact; an analytic invariant u correction in a same-gap finite toy changes the integrated coefficient."
+why = "Canonical SWY stretched spectrum, D465 geometry and D449–D462 actual majorants, elementary complex heat estimate, finite BV product/integration rule, D447/D456 shell grading and the exact coordinate invariant R1374. Primary quantum background independence and open classical marginal constructions explicitly scoped. Independent hostile reader checked the regularity, BV divergence and charged-field derivative ledger condition."
+weak = "Assumes regular matched full marked BV map/measure, actual source/LSZ/gauge transport, positive-level reserve and uniform remainder. No construction of canonical six-open projected endpoint/density class or global far cycle, no physical L/S/T or protection theorem. Not a standalone priority claim."
+
+[[result]]
+id = "R1376"
+exploration = "explorations/five-track-audit/g49-subleading/d469/README.md"
+status = "proved"
+checked = "again"
+claim = "For the specified compatible oriented first normal-spectator marked tree chain in D463, the actual fixed-q bare-BPZ α sweep yields A0(α2)−A0(α1)=P(α2)−P(α1), P=(I−W)/4. The full ground-state ghost ledger includes absolute c0 states, i0 survives with the independently derived raw parent +1/4 coefficient, i1/i2 cancel in cyclic orientation, and other channels vanish. The exact lower rational orbit integrals give elementary rational/log potential; P3=−0.688173205561765493669, P5=−1.72605185772156827765, P8=−4.01258692530750473325."
+why = "Actual compatible chain Stokes, canonical nonnegative NS level expansion with compact/deep uniform bound O((1+T)e^(-T/2)), raw CFT W expression and normal BPZ/Schiffer sign, cyclic contact ledger. Independent exact symbolic central and universal tail antiderivative checks; independent 45-digit and Gauss full-interval integrals agree. No finite-cut numerical fit."
+weak = "Conditional on the explicit compatible prescribed chart, not general physical covering, absolute canonical source or gauge measure. The Δ theorem alone does not set the additive constant; R1377 addresses this separately. Second word, parallel/EOM and physical half-order remain open; no specialist or priority claim."
+
+[[result]]
+id = "R1377"
+exploration = "explorations/five-track-audit/g49-subleading/d469/ABSOLUTE.md"
+status = "proved"
+checked = "again"
+claim = "For the same compatible oriented normal-spectator first cyclic word, exact axis and joint-corner analysis fixes the additive constant: A0(α)=P(α), for α≥3. At α3 all generic compact and tail limits are finite rational one-forms, i1/i2 cancel in matched cyclic orientation and i3 exactly compensates surplus radius term. The common rational endpoint primitive has finite Laurent lower bounds in both neck variables; dJ has nonnegative spectra and tangential finite axis limits exclude mixed negative terms. Pure poles/log coefficients occur identically in axis limits, so actual minus axis integrals are O(q_c(1+T)). Their full limit is P3, and R1376 transports it."
+why = "Generic analytic edge0, exact QQ(x) compact and tracked-precision QQ(q′) tail identities with exact cyclic PCO orbit reduction; simultaneous full-orbit exact rational fixtures and endpoint-additive vertical homotopy, monomial-unit separation at least common ancestor, canonical sewing and two-variable Laurent comparison. Three independent AI hostile readers accepted final proof after explicit removal of closed-primitive ambiguity."
+weak = "The compatible first normal-spectator chain only, no proof of degree-one global physical covering, physical canonical BV normalization or full gauge density. Separate second word and parallel/EOM completion remain. Does not prove c_half or constitute specialist validation."

@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (165 records)
+- [R1201-1400](RESULTS-1201-1400.md) (171 records)
 
 ## Index
 
@@ -1340,6 +1340,12 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1371"></a> [R1371](RESULTS-1201-1400.md#r1371) | In a selected attached SWY B.1 mixed NS W/W* rigid gauge cubic with fixed canonical BPZ kinetic basis at common DD separation h, both W and c∂c dual… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d468/README.md) |
 | <a id="r1368"></a> [R1368](RESULTS-1201-1400.md#r1368) | In the specified coincident mixed W-pair tree disk with actual symmetric B.1 inherited PCOs, linear pure-disk germs and Möbius collar transport, the entire ordinary level-zero D3 boundary-source contribution vanishes. Its reflected NSNS matter tensor is proportional to cos(theta); its antisymmetric ghost scalar has one e^(±2i theta) matter branch and one exact −d[B_z(z−w)] Schiffer branch with equal endpoint constants 2. The normal momentum/radius factor (b_c/2)^x is constant; pure exceptional ghost partners have equal oriented finite constants and RR has an unpaired tangent twist. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d467/README.md) |
 | <a id="r1369"></a> [R1369](RESULTS-1201-1400.md#r1369) | For the distinct all-raised horizontal TT analytic offshell continuation at constant radii, the mixed disk numerator is −4πΓ(−x)/Γ(−x/2)^2=πx+O(x³),… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d467/README.md) |
+| <a id="r1372"></a> [R1372](RESULTS-1201-1400.md#r1372) | In the stated charge-one attached SWY B.8 separated BCFT chart, the rank-one first normal-displacement h coefficient of each cyclic W4 horizontal amplitude is +u²/(2C_D) (π/(2K(x)))²/[x(1−x)]. Its exact primitive is −π K(1−x)/K(x). B.1 x(q)=4a q/(a+q)², a=4α², gives DD retained-subtracted ordinary integral ℓ=log(4a) with full D3 continuum, or ℓ−π²/ℓ after removing the actual D3 ground continuum. B.2 ξ¹ exchange scales α^-4h in the same attached chart. The corresponding displayed action contributions give relative −4[log α+ℓ−π²/ℓ] h in the two-ground-projected convention. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d470/README.md) |
+| <a id="r1373"></a> [R1373](RESULTS-1201-1400.md#r1373) | The coincident rank-one horizontal two-normal-scalar/four-W interior with PCOs fused on both W and both zero-momentum normal currents vanishes. In the… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d470/README.md) |
+| <a id="r1374"></a> [R1374](RESULTS-1201-1400.md#r1374) | In the saturated rank-one scalar density rho_m=u^(4+m)exp(−hu−cu²), c>0,m>=0, h real six-position norm squared and u single complex mixed doublet norm… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d471/SCALAR-QUOTIENT.md) |
+| <a id="r1375"></a> [R1375](RESULTS-1201-1400.md#r1375) | For a fixed separated geometric family with entire retained cluster excluded from the massive inverse and true positive-level stubs, the heavy mixed… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d471/REGULARITY.md) |
+| <a id="r1376"></a> [R1376](RESULTS-1201-1400.md#r1376) | For the specified compatible oriented first normal-spectator marked tree chain in D463, the actual fixed-q bare-BPZ α sweep yields… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d469/README.md) |
+| <a id="r1377"></a> [R1377](RESULTS-1201-1400.md#r1377) | For the same compatible oriented normal-spectator first cyclic word, exact axis and joint-corner analysis fixes the additive constant: A0(α)=P(α), for… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d469/ABSOLUTE.md) |
 
 ## Details
 
