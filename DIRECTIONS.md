@@ -408,6 +408,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D478 · Can the genuine off-shell scalar ADHM Q test close the neutral auxiliary primitive boundary loophole?](#d478) | Done | In the centred rank-one actual leading equivariant ADHM model, can manifest scalar off-shell auxiliary selection exclude D369's borderline homotopy primitive and establish an absolute finite polynomial Ward theorem including auxiliary source marks? |
 | Not yet | [D479 · Independently calibrate the ND4 annulus internal theta phase from the physical GSO trace](#d479) | Done | Can the already known D373 flat horizontal two-BCC internal mass spin sum and the Coudarchet–Partouche relative internal odd phase be checked from the actual integer-moded ND occupation parity without choosing a sign by requiring supersymmetric mass cancellation? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
+| Not yet | [D480 · Do both actual spectator-vector CP words have the same finite parallel coefficient?](#d480) | Done | Complete the second normal and both parallel five-open gauge rows in the D469 chart and decide any retained logarithm by actual uniform source and sewn boundary calculation. |
+| Not yet | [D481 · Compute the actual ghost spectator five-open gauge row in the same B.1 cyclic chart](#d481) | Done | Does the ordinary projected ghost-algebra row with D,Ys,Yg,W,Wbar equal the vector probe or instead require a separate physical gauge-parameter map? |
+| Not yet | [D482 · Can an actual common gauge-parameter map explain vector and ghost spectator coefficients and fix the physical relative D3 phase?](#d482) | Done | Test the field-dependent covariant parameter bracket and connected tree CP inventory against the two separately calculated probes without assuming a physical Haar Jacobian. |
 | Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
 | Not yet | [D52 · Where is the centre of the mean-square transition?](#d52) | Done | With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it? |
 | Not yet | [D53 · Bound the second derivatives in the charged horizon problem](#d53) | Done | Under D42 with the Maxwell coefficient bounded above and away from zero, do globally bounded second derivatives of both the potential and Maxwell coefficient force finitely many horizon areas? |
@@ -6360,6 +6363,54 @@ For the six-layer count rule at ε = 0.03, can finite calculations give upper an
 - **What we saw:** Equation (H10) has no finite-size bias estimate. The certified 2.04 upper bound in (H11) drops cancellations between paths.
 - **Closest published work:** Complex directed polymers on trees admit sharper analysis using independent subtrees. Causal-set paths merge. Searched: See the 27 December 2026 searches in typical-values/PRIOR.md and d48prior.md.
 - **Working notes:** [explorations/named-problems/final-checks/typical-values](explorations/named-problems/final-checks/typical-values)
+
+<a id="d480"></a>
+### D480 · Do both actual spectator-vector CP words have the same finite parallel coefficient?
+
+**Not scored yet · Done**
+
+Complete the second normal and both parallel five-open gauge rows in the D469 chart and decide any retained logarithm by actual uniform source and sewn boundary calculation.
+
+- **Why it matters:** D469 reached the full first normal word; the physically parallel spectator is a distinct gauge normalization probe with nontrivial spin factor. Both words can test the claimed parameter normalization without importing a raw ghost identity.
+- **First step:** Use actual two-BCC spin and superdescendant pair, both allowed cyclic CP orderings, exact second-word parent/daughter maps, common proper strip cutoff and finite auxiliary projector.
+- **What would kill it:** A spin/cocycle or corner sign mistake, a missing retained term, or nonuniform endpoint relation invalidates the summed coefficient.
+- **How it ended:** R1394: both parallel words give P(α) and relative raw vector −8P u/C_D. R1395: normal first P, second retained T/32 plus finite P+logα/16 in this chart. Physical ghost/source transport still missing.
+- **Grows from:** [R1356](RESULTS.md#r1356), [R1366](RESULTS.md#r1366), [R1376](RESULTS.md#r1376), [R1377](RESULTS.md#r1377)
+- **What we saw:** Andrew asked for independent successive Dot calculations directing the actual physical gauge/measure gap.
+- **Closest published work:** SWY 2602.21281v1 A.28–40,B.1–4; Sen 1408.0571v4; MSV 1907.10632v2; D463,D469 and D468. D469 first-word proof explicitly credited. Searched: 2 January 2027: primary BCC spin correlator, canonical sewing and previous compact and actual CFT boundary calculations. No priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d480/README.md](explorations/five-track-audit/g49-subleading/d480/README.md)
+
+<a id="d481"></a>
+### D481 · Compute the actual ghost spectator five-open gauge row in the same B.1 cyclic chart
+
+**Not scored yet · Done**
+
+Does the ordinary projected ghost-algebra row with D,Ys,Yg,W,Wbar equal the vector probe or instead require a separate physical gauge-parameter map?
+
+- **Why it matters:** D311 identified this missing raw ghost normalization, D480 computes a distinct vector probe, and D468 rules out inference of the quantum Haar measure from exact CP action alone.
+- **First step:** Derive the zero-horizontal reference primitive, literal ghost and matter signs, actual C/B vertical daughter and both cyclic projected-word limits at the common sewn cutoff.
+- **What would kill it:** A wrong ghost BPZ or Schiffer sign, unresolved simultaneous corner, or unsafe inherited reference defeats the exact finite coefficient.
+- **How it ended:** R1396: exact ghost primitive, local daughter signs and common-cutoff endpoint products. R1397: ordinary projected words J1=−P, J2=0, giving raw −4P u/C_D in conjugate spectator CP. Actual physical gauge map/Haar density and opposite orientation remain open.
+- **Grows from:** [R1356](RESULTS.md#r1356), [R1366](RESULTS.md#r1366), [R1376](RESULTS.md#r1376), [R1377](RESULTS.md#r1377), [R1394](RESULTS.md#r1394)
+- **What we saw:** Independent actual ghost component calculation as requested in the ongoing D3 half-order effort.
+- **Closest published work:** D311 GHOST,D452,D463,D468,D469,D480; SWY 2602.21281v1 (2.5–14),A.28,B.1–4; Sen 2012.11624v2 §6.4 and App D, Sen 1408.0571v4; MSV 1907.10632v2. Searched: 2 January 2027: actual canonical ghost OPE, spectator normalization, cyclic CP and retained/exceptional sewing. Known prior framework credited.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d481/README.md](explorations/five-track-audit/g49-subleading/d481/README.md)
+
+<a id="d482"></a>
+### D482 · Can an actual common gauge-parameter map explain vector and ghost spectator coefficients and fix the physical relative D3 phase?
+
+**Not scored yet · Done**
+
+Test the field-dependent covariant parameter bracket and connected tree CP inventory against the two separately calculated probes without assuming a physical Haar Jacobian.
+
+- **Why it matters:** The raw vector and ghost coefficients differ by a factor of two; a regular gauge-parameter basis can make this entirely consistent but leaves a D3 block that affects the physical mixed phase.
+- **First step:** Derive the actual parameter-label bracket with equivariance derivatives, enumerate CP words, compare both normalized rows and isolate remaining c,e,h and EOM probes.
+- **What would kill it:** An incorrect field-dependent bracket sign, failure of reality or connected-tree assumptions, actual opposite oriented ghost or D3 relative phase failure would invalidate the proposed common map.
+- **How it ended:** R1398: exact conditional-map bracket and sum of two oriented ghost coefficients. R1399: real/unitary-map compatibility of actual vector −8P and ghost −4P, independent uncomputed D3 block and opposite ghost prediction. Actual quantum gauge-source map and Haar measure remain unproved.
+- **Grows from:** [R1394](RESULTS.md#r1394), [R1395](RESULTS.md#r1395), [R1396](RESULTS.md#r1396), [R1397](RESULTS.md#r1397)
+- **What we saw:** Independent reconciliation of the two distinct marked probes before using them in the physical density.
+- **Closest published work:** SWY 2602.21281v1 (2.8–2.14),(4.10–13); Sen 2012.11624 §6.4; D311,D468,D469,D480,D481. Searched: 2 January 2027: standard field-dependent gauge parameter bracket, CP completeness and actual normalizations separately checked. No priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d482/README.md](explorations/five-track-audit/g49-subleading/d482/README.md)
 
 <a id="d51"></a>
 ### D51 · Can a typical detector still be right when the variance diverges?

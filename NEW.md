@@ -5152,6 +5152,12 @@ Every result that still stands is either above or here.
 | [R1390](RESULTS.md#r1390) | Independent physical GSO trace calibration of the known D373/D310 horizontal mass spin zero and Coudarchet–Partouche theta identity. Standard parity/bosonization machinery; no physical complete annulus or novelty claim. |
 | [R1392](RESULTS.md#r1392) | Exact B.1 local-contour refinement and finite ordinary tadpole benchmark using established ghost/annulus machinery; no physical integrated priority claim. |
 | [R1393](RESULTS.md#r1393) | Retained and finite sewing diagnostic combining previous D403 and explicit corresponding local contact; other physical chart partners remain open. |
+| [R1394](RESULTS.md#r1394) | Explicit complete chart-specific parallel spectator-vector marked tree, standard string-field sewing and prior D469 potentials credited; no priority or physical gauge-density claim. |
+| [R1395](RESULTS.md#r1395) | Actual normal and parallel orientation/retained subtraction comparison in a specified chart; no universal physical coefficient. |
+| [R1396](RESULTS.md#r1396) | Exact local ghost/vertical and common cutoff matching using known BRST sewing framework; scoped to explicit B.1 chart. |
+| [R1397](RESULTS.md#r1397) | Raw specified-chart ghost gauge-generator benchmark, not physical Haar density or full integrated half-order. |
+| [R1398](RESULTS.md#r1398) | Standard equivariant parameter-map and CP algebra specialized to these probes; stated mathematical hypotheses only. |
+| [R1399](RESULTS.md#r1399) | Conditional compatibility diagnostic of two independently reviewed marked rows, with unresolved D3 phase and quantum map. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |
 | [R144](RESULTS.md#r144) | Short conditional consequence of the point-rate result on a separate branch. Keep with the detector work until that input is reviewed. |

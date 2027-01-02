@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (186 records)
+- [R1201-1400](RESULTS-1201-1400.md) (192 records)
 
 ## Index
 
@@ -1361,6 +1361,12 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1390"></a> [R1390](RESULTS-1201-1400.md#r1390) | For the flat rank-one coincident two-BCC horizontal tangent-raised annulus, the actual ND4 dotted ground selects odd integer zero-mode occupation;… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d479/README.md) |
 | <a id="r1392"></a> [R1392](RESULTS-1201-1400.md#r1392) | The actual zero-displacement SWY B.1 mixed auxiliary ordinary self-sew has multiplier λ=r(2−r)/(1−r²), r(1−r)=2Q/(4α²−Q), q=√λ, k=(1+r)/(2−r). Its safe… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d477/README.md) |
 | <a id="r1393"></a> [R1393](RESULTS-1201-1400.md#r1393) | In the attached B.1 auxiliary chart the canonical retained W² quartic contraction splits as +D u/(4C_D) separating tadpole and +D u/(8C_D) mixed/auxiliary bubble. The first has the corresponding exact leading local unlike-boundary DD vertical companion by the generalized zero-sum-weight elliptic relation. Before compensating contacts, combining the two ordinary sewn pieces in this common chart gives finite diagnostic u/C_D [Fξ/2−2v_tail], with prior D403 v_tail, nonzero and α-dependent. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d477/README.md) |
+| <a id="r1394"></a> [R1394](RESULTS-1201-1400.md#r1394) | In the actual specified B.1 compatible cyclic tree chart, the parallel coincident spectator-vector marked five-open row has two CP words, each with… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d480/README.md) |
+| <a id="r1395"></a> [R1395](RESULTS-1201-1400.md#r1395) | In that same ordinary projected coincident chart, the normal spectator first word has P(α), while the unsubtracted second word at matched strip cutoff… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d480/README.md) |
+| <a id="r1396"></a> [R1396](RESULTS-1201-1400.md#r1396) | The actual coincident spectator-ghost five-open proxy in the specified B.1 chart has two cyclic words and raw cubic +1/4, a zero-horizontal double-Y… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d481/README.md) |
+| <a id="r1397"></a> [R1397](RESULTS-1201-1400.md#r1397) | For the conjugate spectator orientation D=E0s,Ys=Es0 the completed ordinary projected ghost words obey J_g1(α)=−P(α), J_g2(α)=0, with… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d481/README.md) |
+| <a id="r1398"></a> [R1398](RESULTS-1201-1400.md#r1398) | For a regular CP-equivariant field-dependent linear parameter map F, the raw bracket is exactly [F(X),Y]+[X,F(Y)]−F⁻¹[F(X),F(Y)]. For F=1+εL the first-order correction is L([X,Y]); connected single-trace W,V quadratic maps have the stated five block coefficients. In this class the two oriented ghost relative coefficients a,b sum to the spectator-vector coefficient a+b. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d482/README.md) |
+| <a id="r1399"></a> [R1399](RESULTS-1201-1400.md#r1399) | Actual reviewed D480 vector correction −8P and D481 negative-charge ghost correction −4P in the same chart are consistent with the predicted common… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d482/README.md) |
 
 ## Details
 
