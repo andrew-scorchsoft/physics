@@ -1,8 +1,10 @@
 # G49 research map — start here
 
-**Snapshot: 2 January 2027, merged PR #312 (`b31a33012904d9a38f124d1a9b735e704cadd455`) plus D521–525 in this update.** This is the maintained, selective entry point for the D(-1)/D3 follow-up, not a new proof. All results are AI-derived/AI-checked; no specialist validation. See the linked manuscripts for exact assumptions, signs, formulas and executable tests. Do not read the entire exploration or the global generated registries.
+**Snapshot: 2 January 2027, merged PR #313 (`689d9bfe92b05c8c72f3292ca6ceec0abe16514c`) plus this cross-track index.** This is the maintained, selective entry point for the D(-1)/D3 follow-up, not a new proof. All results are AI-derived/AI-checked; no specialist validation. See the linked manuscripts for exact assumptions, signs, formulas and executable tests. Do not read the entire exploration or the global generated registries.
 
 **[Lessons worth keeping](LESSONS.md):** the 80/20 lessons, failed shortcuts and what to test first.
+
+**[Cross-track bridges](BRIDGES.md):** shared divisor spectra and marked Gaussian responses, direct tree-to-annulus reuse, finite M5/IIB contact mechanisms, and geometric/measure matching.
 
 ## 1. What are we trying to decide?
 
@@ -30,14 +32,14 @@ Read in this order (one page per row, not every subfolder):
 | Integrated remainder | Conditional uniform sufficient bounds and explicit failure examples distinguish a finite formal jet from its integral | Uniformity for the actual global physical measure | [D514](d514/README.md), [D524](d524/README.md) |
 | Independent dual probes | Wrapped M5 restricted seed cancellation and finite-volume localisation results | Full nonlinear M5 amplitude or flat D3 dynamics | [D518](d518/README.md), [D425](d425/README.md) |
 
-The underlying physical-premise checklist is [D502/PREMISE at the pinned working branch revision](https://github.com/andrew-scorchsoft/physics/blob/86f32144fa8b4f8c30317ba4b4a0b0f166c6fa03/explorations/five-track-audit/g49-subleading/d502/premise/PREMISE.md). This is **unmerged work at snapshot**; its early inert-flux result is superseded by the full source multiplet, not all its premise details are correct, and D520 audits the algebra rather than these physical claims. Check current live claims and the latest merged result before using it.
+The latest [D502 working write-up, §7](https://github.com/andrew-scorchsoft/physics/blob/70b0554cf83b4afec7d7a52a905cc4cfbd488f02/explorations/five-track-audit/g49-subleading/d502/README.md) lists six conditions: extended master equation, locality, spectator period, full source multiplet, constant-flux amplitude match, uniform integration. [PR #314](https://github.com/andrew-scorchsoft/physics/pull/314) is **unmerged and under review**. D520 checks the pinned finite algebra, not these physical claims. For detailed H-labels see the earlier [PREMISE](https://github.com/andrew-scorchsoft/physics/blob/86f32144fa8b4f8c30317ba4b4a0b0f166c6fa03/explorations/five-track-audit/g49-subleading/d502/premise/PREMISE.md).
 
 ## 3. The blocking proof obligations
 
 Use the stable H-labels from that checklist, with the following distinctions:
 
 - **H1/H5/H6:** actual open-closed SFT master equation, exact symmetries and leading normalization. Standard ingredients, not permission to assume a physical reduced action.
-- **H2:** physical BV cycle, compact U(1) period and normalised Haar density, with the gauge-ghost normalization and collective-coordinate frame. An exact BV change can alter the body density; its compensation matters.
+- **H2:** physical BV cycle, compact U(1) period and normalised Haar density, with the gauge-ghost normalization and collective-coordinate frame. An exact BV change can alter the body density; its compensation matters. D502 §5 proposes the coincident spectator period modulo trivial symmetries of all modes; raw spectator rates differ, and the proposed repair is unrefereed.
 - **H3:** genuine quantum BV integration over complement and frozen source/bulk modes. Include canonical and auxiliary sectors, closed exceptional Ramond modes, correct graded pairing and field-dependent source transport.
 - **H4:** common massless-continuum subtraction, all exceptional delta-supported packets and sewn boundaries. Positive ordinary chain degrees do not dispose of distributions at zero momentum.
 - **H7:** physically calibrated, finite-momentum on-shell photon source equals the reduced constant-flux source for this local coefficient, with endpoint/contact terms, closed compensator and normalised collective-coordinate frame. A coordinate or soft Ward identity in a model is not the microscopic match.
@@ -52,6 +54,6 @@ D519 additionally proves the ordinary disk topology filter in an **absolute** CP
 3. State which H-obligation (or distinct secondary target) the proposed calculation would actually discharge, what counterexample would falsify it, the physical section/contour/source normalization, and what is still assumed. If the target is already covered, use the existing result or park the route.
 4. Keep independent reviews actually independent: give blind agents the question and primary sources, not the desired answer or the sections that contain it. Verify final revised text and code. Preserve failed models, signs, caveats, and exact provenance.
 5. Claim one non-overlapping direction as specified in CLAUDE.md. Finish with the smallest surviving *physical* gap or a concrete obstruction, not another unspecific sufficient theorem. Publish a research branch and unmerged PR; no researcher contact or release.
-6. **Maintenance:** if a result changes the decision, removes/creates a blocker, invalidates an earlier shortcut or establishes a genuinely better route, update this file or the relevant route row in the same PR. Replace superseded text rather than appending a running diary. Date the snapshot and preserve links to the underlying proofs. Do not add routine checks or each new script. Target at most ~1,200 words here; route detail belongs in ROUTES, full calculations in the original directions.
+6. **Maintenance:** if a result changes the decision, removes/creates a blocker, invalidates an earlier shortcut or establishes a genuinely better route, update this file, the relevant route row, or a meaningful [bridge](BRIDGES.md) in the same PR. Replace superseded text rather than appending a running diary. Date the snapshot and preserve links to the underlying proofs. Do not add routine checks or each new script. Target at most ~1,200 words here; route detail belongs in ROUTES, full calculations in the original directions.
 
 For expert readers, the original [D295 exploration](README.md) preserves the early normalization and counterexamples. It is an archive, not the current status.
