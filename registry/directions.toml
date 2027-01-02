@@ -7430,3 +7430,17 @@ searched = "2 January 2027: exact code, existing D502 source complex and D519 au
 notes = "explorations/five-track-audit/g49-subleading/d520/README.md"
 outcome = "R1470: exact free-ghost full-source finite cohomology and restricted kernel inclusion, all 113 image certificates; R1471: exact rank-one cone full-source finite cohomology and restricted kernel inclusion, all 212 lifted preimages, 114 independent. Both Fraction Q and original prime agree; physical source and QME remain open."
 verdict = "partial"
+
+[[direction]]
+id = "D523"
+title = "Pure-D3 zero-momentum affine source packet and polynomial tilde repair"
+status = "active"
+question = "Can the actual target P0 exceptional affine delta packet be treated by finite ghost projection and polynomial BRST repair rather than continuum inversion?"
+why = "D517 closes an ordinary W² neutral delta packet, but the affine source can have a relative Ramond delta derivative."
+first = "Audit pure boundary topology and ghost grades, literal free zero-mode X0, and the first-jet affine tilde source."
+kill = "Find an allowed unsolved exceptional homogeneous component, or failure of the required BRST/PCO and representation projection."
+from = ["R1454","R1455","R1464","R1465"]
+spark = "D502 H4 and D517 selected separating packet leave the pure affine source condition."
+closest = "MSV 1907.10632; SWY 2602.21281; D496,D497,D510,D515,D517."
+searched = "2 January 2027; read primary free BRST and zero-mode source and existing related reports."
+notes = "explorations/five-track-audit/g49-subleading/d523/README.md"
