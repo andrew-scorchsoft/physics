@@ -1,0 +1,9 @@
+# D423 — three independent controls for the physical charged D3 amplitude
+
+1 January 2027 · three native high-reasoning agents independently derived these results without reading the live D419 branch; the agent calculating the final affine tilt was prompted to investigate the physical graviton/tilt direction without its expected polynomial. Not a full blind audit of a completed proof. No specialist validation.
+
+- [CURVATURE](CURVATURE.md): independent primary-source absolute two-graviton R² charge/disk ratio 6σ_-1(k) q^k/(π y), with Bessel ODE check of no relative half even if absolute modular uniqueness is relaxed. Published physical protected input and qualifications explicit; no inference from a low-energy M5 loop's unproved UV limit.
+- [CONTINUUM](CONTINUUM.md): independent complete soft-degree graph identity, neutral leading continuum at four excess derivatives, actual massless transverse integral and separate hard/LSZ caveats.
+- [TILT](TILT.md): exact one-bulk three-open scalar polynomial, conditional full nonlinear affine-embedding Ward of the difference with matched lower amplitude eliminates both coefficients; actual nonzero physical transverse two-form conversion detects the remaining pure four-open pole. Linear SUSY D-term counterexample is recorded rather than erased; it is not a counterexample respecting the additional tilt Ward. The needed physical p6 lower reference is protected f1 or a separately justified physical curvature transfer.
+
+Together these are independent supporting checks for a physical on-shell strategy for c_half=0, with meaningful assumptions: ordinary local homogeneous D3 matching in canonical scattering variables, common subtraction and lower physical amplitudes, exact nonlinear translation/Lorentz Ward, protected physical lower reference. They do not derive every microscopic integral or unconditionally prove the charge-one correction. D419 remains a separate task. No contact or merge.
