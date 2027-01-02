@@ -6468,3 +6468,17 @@ searched = "2 January 2027: related.py under mixed annulus/source locality and D
 notes = "explorations/five-track-audit/g49-subleading/d458/README.md"
 outcome = "R1349: source-bearing W,Wbar and one D3 wave annulus yields at most one continuous tangent four-vector (cycle/bridge), or closed normal six plus at most one tangent four-vector. Exact twisted and general compact real covariance-circle radius factors give strict projected internal momentum Gaussian. In a tame regular geometrical chart with full common projected subtraction, degree-seven local jet and r>=10,E<=-6 radial margin follow. Full coloured source/measure, other mixed topologies and complete L remain open."
 verdict = "partial"
+
+[[direction]]
+id = "D459"
+title = "Does the actual extra large Killing gauge mark leave a target-space boundary in the hard tilt identity?"
+status = "active"
+question = "Can the D457 large anchored tilt parameter be removed in the actual extra metric-mark hard Ward amplitude after common light subtraction, or does a massless shell prevent this?"
+why = "The physical light–gravity protection route needs a genuine tilt Ward identity, not only a tree boundary-current calibration or distributional Killing ghost. This tests a remaining target-space boundary independently of the retained instanton radial shell."
+first = "Derive a real Fourier Gaussian gauge regulator, exact massless torque-dipole shell and matched long/short fixture. Count the separate unscaled metric B2,2 retained budget and P0 tree topology, and independently check the canonical tree supersymmetry ghost disk."
+kill = "A nonzero supposedly hard shell after complete light subtraction with the stipulated regular coefficients, a wrong extra-mark coupling budget, or a failure of the canonical ghost pairing."
+from = ["R1344", "R1346", "R1348", "R1349"]
+spark = "Andrew wanted continuing parallel native research towards the real physical light–gravity proof; D457's local Killing current and incomplete quantum source exposed an actual large-gauge limit."
+closest = "D447, D449, D451, D452, D453, D456 P0, D457 KILLING; MSV 1907.10632v2 §§1–2,5; Sen 1609.00459 §4, 2002.04043 §§2–3, 1508.02481 (2.34–38); SWY 2602.21281v1."
+searched = "2 January 2027: targeted prior repository source/locality paths and primary SFT Wilsonian, free ghost and Ward sources. Known Fourier/Green and Goldstino ingredients; no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d459/README.md"
