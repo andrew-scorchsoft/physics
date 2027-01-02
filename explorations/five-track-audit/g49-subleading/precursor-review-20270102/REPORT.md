@@ -22,7 +22,7 @@
 | | Blind derivation | Hostile referee | Recheck after edits |
 |---|---|---|---|
 | Giant | [A-BLIND](A-BLIND.md) | [A-HOSTILE](A-HOSTILE.md) | [A-RECHECK](A-RECHECK.md) |
-| Annulus | [B-BLIND](B-BLIND.md) | [B-HOSTILE](B-HOSTILE.md) | [B-RECHECK](B-RECHECK.md) |
+| Annulus | [B-BLIND](B-BLIND.md) | [B-HOSTILE](B-HOSTILE.md) | [B-RECHECK](B-RECHECK.md), [B-ZERO-MODE-READ](B-ZERO-MODE-READ.md) |
 | M5 | [C-BLIND](C-BLIND.md) | [C-HOSTILE](C-HOSTILE.md) | [C-RECHECK](C-RECHECK.md), [C-FINAL-READ](C-FINAL-READ.md) |
 
 One agent checked [what depends on what](D-DEPENDENCY.md). Another did the [prior-art search](D-PRIOR-ART.md) and checked the citations.
@@ -185,25 +185,28 @@ Citing lists were mostly read by title, so an earlier example could have been mi
 
 ## 6. Checks run
 
-All from this folder unless stated. Every script exits with an error if a check fails.
+All run on 2 January 2027, several at a time on four cores, about two minutes in all.
 
 | Group | Scripts | Result |
 |---|---|---|
-| Giant, original | `../d425/check_giant.py`, `check_tail.py`, `check_allk.py` | @@RUN@@ |
-| Giant, review | `a_finite_rank.py`, `a_rank_limit.py`, `a_blind_compare.py`, `d_rectangle_formula.py`, `a_recheck_*.py` | @@RUN@@ |
-| Giant, blind | ten scripts in [a-blind](a-blind), which need `pip install python-flint` | @@RUN@@ |
-| Annulus, original | three in `../d404`, four in `../d405`, one in `../d406` | @@RUN@@ |
-| Annulus, review | `b_disc_ratio.py`, `b_torus_engine.py`, `b_cutoff.py`, `b_sources.py`, three `b_blind_*.py`, `b_recheck_*.py` | @@RUN@@ |
-| M5, original | `../d413/check_controls.py`, `../d414/check_supersum.py`, `../d416/check_controls.py` | @@RUN@@ |
-| M5, review | three `c_*.py`, four `c_blind_*.py`, two `c_recheck_*.py` | @@RUN@@ |
-| Limits the papers cite | `../d427/check_endpoint.py`, `../d428/check_source.py`, `check_spectral.py` | @@RUN@@ |
-| Repository | `tools/build.py`, `tools/check.py` | @@RUN@@ |
+| Giant, original | `../d425/`: `check_giant.py`, `check_tail.py`, `check_allk.py` | 3 of 3 pass |
+| Annulus, original | three in `../d404`, four in `../d405`, one in `../d406` | 8 of 8 pass |
+| M5, original | `../d413/check_controls.py`, `../d414/check_supersum.py`, `../d416/check_controls.py` | 3 of 3 pass |
+| Limits the papers cite | `../d427/check_endpoint.py`, `../d428/check_source.py`, `../d428/check_spectral.py` | 3 of 3 pass |
+| This review | every `a_`, `b_`, `c_` and `d_` script in this folder | @@NREV@@ pass |
+| Blind giant work | 11 in [a-blind](a-blind), which need `pip install python-flint` | 11 of 11 run without error |
+| Formulas | all 1,061 in the three manuscripts, parsed with KaTeX | no errors |
+| Repository | `tools/build.py`, `tools/check.py` | pass |
 
-To repeat the review's own:
+**What "pass" means.** The original scripts and the review's own stop with an error if a check fails. The blind giant scripts, and five of the blind annulus and M5 ones, only print numbers. Their reports quote those numbers, and [a_blind_compare.py](a_blind_compare.py) tests the giant ones properly.
+
+**Not done.** No house-style PDF was made, because XeLaTeX isn't installed here. We haven't looked at the pages as GitHub shows them.
+
+To repeat this review's checks:
 
 ~~~sh
 cd explorations/five-track-audit/g49-subleading/precursor-review-20270102
-for s in a_*.py b_*.py c_*.py d_*.py; do python -B "$s" || echo "FAILED $s"; done
+for s in a_*.py b_*.py c_*.py d_*.py; do python -B "$s" > /dev/null || echo "FAILED $s"; done
 ~~~
 
 ## 7. What this leaves open

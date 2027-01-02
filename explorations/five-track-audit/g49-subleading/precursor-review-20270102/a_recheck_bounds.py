@@ -44,7 +44,6 @@ from mpmath import mp, mpf, quad, exp as mexp, factorial, linspace
 mp.dps = 30
 def TN(N, A, B, sg):
     C = A+B
-    def dd(j): return sum(mpf(0) for _ in ())
     # tail form: T_N = AB * divided difference of the j>N tail of I
     def integrand(s):
         def tail(d):

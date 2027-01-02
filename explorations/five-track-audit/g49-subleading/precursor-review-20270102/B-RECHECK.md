@@ -59,6 +59,8 @@ This can be settled for the propagator. Two facts do it.
 
 **(a) The sewing boundary does not know about the projection.** Moosavian, Sen and Verma [3] sew open punctures by (2.8) with 𝒢 inserted, allow this on one surface in section 5, and choose the elementary vertex to fill the gap up to the s = 0 boundary (pp. 16–18, 29–31). The s = 0 term in their identity (5.5) is a sum over **all** open basis states with ⟨φ̃|𝒢|φ̃⟩. The L₀ = 0 states are in it. Gauge fixing comes later and acts only on the propagator, s > 0. KNOWN.
 
+> **Corrected later the same day.** The conclusion of (b) holds, but not the reason given. X₀ doesn't vanish on the whole L₀ = 0 level, and the last term starts at w¹, not w². What vanishes is b₀X₀. See [B-ZERO-MODE-READ](B-ZERO-MODE-READ.md). The manuscript uses the corrected argument.
+
 **(b) Those states contribute nothing to the propagator region once the changer is on the neck.** PROVED, for zero open-string momentum.
 
 - At L₀ = 0 and b₀ = 0, the picture −3/2 states are β₀ⁿ acting on c e^{−3φ/2}S, with ghost number 1 − n. The picture −1/2 states are γ₀ⁿ acting on c e^{−φ/2}S, with ghost number 1 + n.

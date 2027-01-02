@@ -1,7 +1,6 @@
 """Fresh check of the normalisation of arXiv:2603.20083v2, eqs (10),(14),(15),(33).
 
-Written without using the repository's other scripts.  Three separate tests of
-the overall constant, none of which uses the instanton character of 1507.05426:
+Written without using the repository's other scripts.  Three separate tests of the overall constant, none of which uses the instanton character of 1507.05426 (k=1 uses (A3)):
  (a) one-loop term of definition (7)-(8), worked out by Wick contraction;
  (b) residue at s=1 of the paper's own large-N data (21)-(22), against (25),(28);
  (c) one-instanton term of (7)-(8) with the paper's own weight (A3), done as a
@@ -104,5 +103,14 @@ for y0 in (mpf(1), mpf('0.7')):
     d = one_inst_U2(y0); s0 = spectral(gU, 2, 1, y0)
     print("   direct", mp.nstr(d, 15), " printed (10)+(33)", mp.nstr(s0, 15))
     ok(f"   factor at y={y0}", d/s0, -2, 1e-10)
+print("(d) two side checks on the same paper, for the record")
+# (32) at its weak-coupling pole s=-1 against the one-loop term of (12), coefficient of N lambda
+c = 2*residue(lambda s: (2*s-1)**2*(fl(s)+hl(s))*xi(2*s), mpf(-1))
+ok("  (32) as printed, with (lambda/4 pi^2)^-s: factor", 3*zeta(3)/(2*pi**2)/(c/(4*pi**2)), -2*pi, 1e-12)
+ok("  (32) with (lambda/4 pi)^-s, which is what (10) gives: factor", 3*zeta(3)/(2*pi**2)/(c/(4*pi)), -2, 1e-12)
+# (9) at N=2 in the units of (9), <tr a^2> = 3/2: <D>=0 needs +3/4, not -3/4
+ok("  (9), N=2: constant needed for <D>=0", mpf(1)/2*mpf(3)/2, mpf(3)/4, 1e-15)
+p2, p22, p4 = mpf(15)/2, mpf(255)/4, mpf(15*29)/16          # SU(4) Gaussian moments at sigma^2=1/2
+ok("  (9), N=4: <D> with the printed constants", -p4/4+p22/8-mpf(5)/16*p2+mpf(75)/64, 0, 1e-15)
 if bad: print("FAILED", bad); sys.exit(1)
 print("all passed: (10) with (14)-(15) or (33) must be multiplied by -2 (C(N) included)")

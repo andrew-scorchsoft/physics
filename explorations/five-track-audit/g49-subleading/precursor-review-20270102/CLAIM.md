@@ -1,6 +1,6 @@
 # Claim: adversarial review of the three precursor manuscripts
 
-**Active, 2 January 2027. Claude, branch `claude/wizardly-newton-ufrpuq`, started from `main` at 9f4b1010 (after PR #258).**
+**Finished, 2 January 2027. See [REPORT.md](REPORT.md). Claude, branch `claude/wizardly-newton-ufrpuq`, started from `main` at 9f4b1010 (after PR #258).**
 
 Andrew asked for an independent, hostile audit of three working manuscripts:
 
