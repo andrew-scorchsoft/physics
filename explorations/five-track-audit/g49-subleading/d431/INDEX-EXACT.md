@@ -1,8 +1,8 @@
 # D431 · What the exact D4-D0 index fixes on a D3
 
-2 January 2027, Claude (lane D). No specialist review, no referee yet. Run `check_index_exact.py` (about 1 s). It checks arithmetic and geometry, not the physical identification.
+2 January 2027, Claude (lane D). No specialist review. [Refereed](REFEREE-INDEX.md) by a separate agent: it stands as CONDITIONAL. Run `check_index_exact.py` (about 1 s). It checks arithmetic and geometry, not the physical identification.
 
-**Verdict.** Survives, as CONDITIONAL. One correction to the proposal: K3 and T⁶ do not isolate E_R and F. Each sees its coefficient *plus an Euler term* e_k. They therefore give F=E_R directly. The absolute value needs a third input (§4).
+**Verdict.** Survives, as CONDITIONAL. K3 and the T⁶ divisor alone do not fix the scattering coefficient: that claim is FALSE. A surface with a nontrivial rank-two normal bundle (§4), or [UNIQUENESS](UNIQUENESS.md), is needed as well. One correction to the proposal: K3 and T⁶ do not isolate E_R and F. Each sees its coefficient *plus an Euler term* e_k. They therefore give F=E_R directly. The absolute value needs a third input (§4).
 
 Write E_k for the Q^k coefficient of E_R, and F̂_k=F_k/4π⁴ in [D425](../d425/REFERENCE.md) units.
 
@@ -58,7 +58,9 @@ Take N=L₁⊕L₂ with L₁L₂=K. At fixed support, D0s on S in a fourfold hav
 $$\sum_n q^n\!\int e(E_{L_1})=\prod_n(1-q^n)^{(L_1,K-L_1)-\chi(S)}=\prod_n(1-q^n)^{-\int(c_2(T)-c_2(N))}.$$
 Rechecked by toric localisation through n=3, in 36 cases on P¹×P¹. So σ₋₁(k) multiplies the same density at *every* charge. For C₁×C₂ the count is exactly 1, while χ≠0 and the disk operator vanishes. Hence **e_k=0**. This replaces D399's obstruction, which used Hilbert-scheme Euler numbers. Those are wrong for a rank-two normal bundle.
 
-This count also gives K3 and T⁶ with no string duality. The dualities are then a cross-check.
+The referee's cleaner example is a rigid ℙ² with N=O(−1)⊕O(−2). There the density integrates to 1 and the count ∏(1−qⁿ)⁻¹ fixes the visible coefficient directly.
+
+This count also gives K3 and T⁶ with no string duality. For the T⁶ divisor, [1511.06978](https://arxiv.org/abs/1511.06978) also counts 12, 56, 208 brane vacua directly, which is the flux factor 2 times 6, 28, 104. The dualities are then a cross-check.
 
 Assumption: the physical index at fixed support is this virtual count. In T⁴×T⁴ the D4 moves in one spatial dimension, so no helicity trace defines it. Use a local fourfold.
 

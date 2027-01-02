@@ -1,10 +1,10 @@
 # What can the charged four-derivative action contain?
 
-2 January 2027, Claude (lane B). Script: `python -B check_uniqueness.py` (pointwise algebra, 6 s). Derivation not refereed. No specialist review.
+2 January 2027, Claude (lane B). Script: `python -B check_uniqueness.py` (pointwise algebra, 6 s). [Refereed](REFEREE-HOLOMORPHY.md) by a separate agent, which found two gaps; both repairs are below and marked. No specialist review.
 
 **Verdicts.**
 - **(E) Intrinsic Euler term: EXCLUDED.** PROVED under H1-H4.
-- **(D) Superspace volume: HARMLESS.** PROVED under H1-H4. It cannot hide from a supersymmetric surface, and it is allowed only if its coefficient is harmonic.
+- **(D) Superspace volume: HARMLESS, given broken translations.** PROVED under H1-H4. From linear supersymmetry alone the claim is FALSE. It cannot hide from a supersymmetric surface, and it is allowed only if its coefficient is harmonic.
 - **Unexpected consequence.** The same argument makes every charged curvature and four-open mode exactly $a_k e^{2\pi ik\tau}$, with no powers of $y$. This uses neither the graviton-photon tie nor S-duality.
 
 ## Hypotheses
@@ -21,6 +21,8 @@ H3 is the physical input. It excludes the vacuum-by-vacuum rescaling in [D379](.
 Count odd variables, with $\tau:0$, $h:4$, $\bar\tau:8$, open scalar: 2. Then $\tau hh$ and $\tau\phi^4$ both have grade 8. Eight $Q$'s multiply, so each is $\delta^8(Q)F$ with $F$ bosonic.
 
 *No poles.* An open channel has grade $g_1+g_2-4$ and a bulk channel has $g_1+g_2-8$. Every factor has grade at least 8, except $B_{1,1}$ with 6; the bulk cubic has 12. So no product reaches grade 8 with a charged vertex. No subtraction is needed.
+
+*Correction from the referee.* This count left out the bulk tadpole $B_1$ (grade 4). A charged vertex, a bulk cubic and $B_1$ do reach grade 8. That graph has a free transverse integral, so it enters four powers of length later and the conclusion survives.
 
 - $\tau hh$, degree 4: $F$ is a constant.
 - $\tau\phi^4$, degree 8: each open leg needs weight $\tilde\lambda_i^2$. That uses up the degree, so $F$ contains only square brackets. Bose symmetry leaves one choice, $[12]^2[34]^2+[13]^2[24]^2+[14]^2[23]^2$.
@@ -55,7 +57,16 @@ $$\frac{\delta S_4}{\delta\tau}=c\,V^-,\qquad \frac{\delta S_4}{\delta\bar\tau}=
 
 On these surfaces $V^+=0$ pointwise (orientation fixed by supersymmetry). For holomorphic surfaces $V^-=32(c_2(T)-c_2(N))$; for K3 it is Riem².
 
-**Integrability.** $S_4(X;\tau,\bar\tau)$ is an ordinary function, $\partial_{\bar\tau}S_4(X)=0$ and $\partial_\tau S_4(X)=c\int_X V^-$. So $c$ is holomorphic. Without choosing $X$: with coefficients $a_i(\tau,\bar\tau)$ of the five quartics, $\partial_\tau a_i=c\,v^-_i$ and $\partial_{\bar\tau}a_i=\tilde c\,v^+_i$. Since $v^\pm$ are linearly independent, $\partial_{\bar\tau}c=\partial_\tau\tilde c=0$.
+**Integrability.** $S_4(X;\tau,\bar\tau)$ is an ordinary function, $\partial_{\bar\tau}S_4(X)=0$ and $\partial_\tau S_4(X)=c\int_X V^-$. So $c$ is holomorphic.
+
+**GAP in the first version, now repaired.** I first wrote that independence of the quartics $v^\pm$ gives the same result "without choosing $X$". That is not enough. The same words would make $D^2R^2$ harmonic, and it is not. The repair:
+
+- The odd part is $V^--V^+\propto p_1(T)-p_1(N)=dK$. For **any** function $A(\tau,\bar\tau)$, the local functional $\int A\,E_{\rm even}-\int{*dA}\wedge K$ gives both one-axiodilaton amplitudes. So the mixed derivative is free unless no allowed $K$ exists.
+- For $R^2$, $K$ must be a Chern-Simons form, which is not invariant under graviton gauge transformations. Hence $\partial\bar\partial A=0$.
+- For $D^4F^4$, $K$ would have seven derivatives on four displacements. Broken translations need eight. Hence $\partial\bar\partial A=0$.
+- At degree six an invariant $K$ exists, so $E_{3/2}$-type functions are allowed there. That is the right place for the argument to stop.
+
+For $R^2$ this also derives the absence of a charged frame anomaly from H2 and graviton decoupling, so that part of H3 need not be assumed.
 
 Therefore, for $k>0$ with weak-coupling decay,
 

@@ -4,6 +4,8 @@
 
 **Answer: 3/2.** So (f₁)₂/Q₂ = 3π/2 in the table of [CHARGE](../d425/CHARGE.md). Status: CONDITIONAL on the matrix action and real contour listed at the end. SWY means [2602.21281v1](https://arxiv.org/abs/2602.21281v1).
 
+**Added after merging `main`.** [D435](../d435/README.md) and [D440](../d440/README.md) (OpenAI, same day, independent of this page) add a complementary statement, given the same matrix action (H1). On the corrected real contour, SWY's *actual* regulator (C.15) tends to the undeformed integral, 3/2, whatever the ratios of the parameters. The change comes at the next step, C.15 to C.16, where it is replaced by a Gaussian that also lifts the relative modes. Their c is our x. So §1(b) below describes the residue formula (C.24)–(C.27), not the regulator itself.
+
 The value and the bulk/boundary distinction are not ours ([credits](../../g49-all-k/README.md)). This page explains why the other two numbers are not physical.
 
 ## 1. Where SWY's number departs

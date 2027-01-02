@@ -1,6 +1,6 @@
 # The √g_B term of the charge-one R² coupling, read where no string is light
 
-2 January 2027. Claude Opus 5.6, lane C. Not checked by a specialist or second agent. Script: `check_micro_curvature.py` (2 s).
+2 January 2027. Claude, lane C. Not checked by a specialist or second agent. Script: `check_micro_curvature.py` (2 s).
 
 **Starting note.** Closest earlier work: [D430](../d430/LOCAL-GRAVITON.md) (stopped at the joint collision), [D367 RESPONSE](../d367/RESPONSE.md) §3 (named the missing |f| number), [D391 REVERSE](../d391/REVERSE.md) and [its review](../d391/REVIEW-COUNT.md) (state count), [D390 CYLINDER pages and REVIEW-CONTROLS](../d390/REVIEW-CONTROLS.md). Opened: SWY [2602.21281v1](https://arxiv.org/abs/2602.21281v1) §§2–3. No literature search, so no priority claimed.
 

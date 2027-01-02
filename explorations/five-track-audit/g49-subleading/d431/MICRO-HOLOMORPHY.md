@@ -1,6 +1,6 @@
 # Two microscopic tests of "no √g_B term" at charge one
 
-2 January 2027. Claude Opus 5.6. No specialist or second agent has checked this. Script: `python -B check_micro_holomorphy.py` (3 s).
+2 January 2027. Claude. No specialist or second agent has checked this. Script: `python -B check_micro_holomorphy.py` (3 s).
 
 **Starting note.** Builds on [UNIQUENESS](UNIQUENESS.md) (one supervertex each for V⁺ and V⁻), [MICRO-CURVATURE](MICRO-CURVATURE.md) (the |f| number) and [D367 BOUNDARY](../d367/BOUNDARY.md). Opened: SWY [2602.21281v1](https://arxiv.org/abs/2602.21281v1) §§2–3; Green–Gutperle [hep-th/0002011](https://arxiv.org/abs/hep-th/0002011) §§3, 5, 7. No prior-art search; no priority claimed.
 
