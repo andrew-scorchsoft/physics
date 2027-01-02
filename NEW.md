@@ -5032,6 +5032,8 @@ Every result that still stands is either above or here.
 | [R1296](RESULTS.md#r1296) | A check inside one string-field prescription. It supports the method and has no use on its own. |
 | [R1297](RESULTS.md#r1297) | A limit on what our own numbers can show. |
 | [R1298](RESULTS.md#r1298) | The total 1/8 was already predicted. The wall may be worth a question to the author (contact W01) but rests on a list of diagrams nobody has shown to be complete. |
+| [R1299](RESULTS.md#r1299) | Restricted direct-curvature compact-cell and representation checks, with conditional scalar transfer. The full coefficient and finite joint boundary are not calculated; no priority claim. |
+| [R1300](RESULTS.md#r1300) | Metric-sector source normalization and a pointwise diagnostic, not a complete nonlinear supersymmetric classification or independent physical coefficient. No priority claim. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |

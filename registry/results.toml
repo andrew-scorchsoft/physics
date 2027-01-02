@@ -11051,3 +11051,21 @@ checked = "blind"
 claim = "In the one-instanton annulus of Agmon's 2023 thesis, moving the picture changer carried by the Ramond open strip to the closed string gives a wall of size 16λ̃ − 8π in the thesis's units. With that wall and a few smaller corrected entries, the unwanted λ̃ cancels and the sum is 1/8, the value supersymmetry predicts, for two equivalent dilaton vertices."
 why = "Every entry has at least one match by an agent not shown our number. The wall and its size were found blind by OpenAI in D404. A fresh blind agent found its sign."
 weak = "Conditional on the thesis's list of diagrams plus this wall being complete, and on taking α large before λ̃. OpenAI's first blind answer had the opposite sign. The target was known, and an advance prediction for the second vertex failed before it was explained. No specialist check."
+
+[[result]]
+id = "R1299"
+exploration = "explorations/five-track-audit/g49-subleading/d430/LOCAL-GRAVITON.md"
+status = "conditional"
+checked = "read"
+claim = "In the charge-one two-graviton extremal tangent spin projection, each isolated BCC endpoint carrying m distinct equal-spin theta currents has a compact local small-arc bound O(r^(m/2)). After the singlet projection the ordinary standard-picture retained zero-momentum ground block cannot carry m ≥ 2. If regular contour transfer extends to the complete projected mixed-leg coefficient in the same finite subtraction, its scalar ratio has no zero-extra-momentum term."
+why = "Exact free-field charge products and all subset weight cancellations, standard-picture representation inventory, and radial moment factors; independent primary-source and hostile checks. The ordinary next-momentum ratio agrees with D381 without fitting a protected value."
+weak = "The double BCC confluence has no positive gain from the isolated arc bound. High-picture and exceptional states, finite cancelled-propagator terms, vacuum corrections, global PCO gluing and physical source normalization are open. Not a direct physical R² half-order result."
+
+[[result]]
+id = "R1300"
+exploration = "explorations/five-track-audit/g49-subleading/d429/INDUCED-WEYL.md"
+status = "conditional"
+checked = "read"
+claim = "For a Ricci-flat flux-free ambient metric with constant axiodilaton and a minimal D3 embedding, the independently normalized bosonic induced Weyl multiplet sources give the BBG metric invariant C_T² − R_N² + 2 S_0², including extrinsic-curvature terms. If the physical curvature coefficient is entirely the pure Weyl action, its charged holomorphic mode has no algebraic half-order prefactor."
+why = "Gauss and Jacobi trace identities, chiral SU(4) connection normalization and auxiliary mass source from the primary actions; exact noncommuting trace-free geometry check and independent hostile source review."
+weak = "A pointwise on-shell linear normal-jet discriminator is invisible to the induced linear Weyl sources. Independence modulo Codazzi, field redefinitions or integrations by parts is not established and no supersymmetric counterexample is claimed. Nonlinear induced source dictionary, flux completion, uniqueness and the relative cohomology remain open."

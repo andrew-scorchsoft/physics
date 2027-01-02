@@ -7036,3 +7036,11 @@ why = "A limit on what our own numbers can show."
 [[skip]]
 result = "R1298"
 why = "The total 1/8 was already predicted. The wall may be worth a question to the author (contact W01) but rests on a list of diagrams nobody has shown to be complete."
+
+[[skip]]
+result = "R1299"
+why = "Restricted direct-curvature compact-cell and representation checks, with conditional scalar transfer. The full coefficient and finite joint boundary are not calculated; no priority claim."
+
+[[skip]]
+result = "R1300"
+why = "Metric-sector source normalization and a pointwise diagnostic, not a complete nonlinear supersymmetric classification or independent physical coefficient. No priority claim."

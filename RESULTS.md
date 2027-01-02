@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (98 records)
+- [R1201-1400](RESULTS-1201-1400.md) (100 records)
 
 ## Index
 
@@ -1273,6 +1273,8 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1296"></a> [R1296](RESULTS-1201-1400.md#r1296) | On the D(-1)-D3 cylinder with one photon and six λ, a photon dressed by four θ leaves an end term when the strip is cut. Moving the picture changers… | 🔢 Numerical | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d390/LIGHT-SIDE.md) |
 | <a id="r1297"></a> [R1297](RESULTS-1201-1400.md#r1297) | The D(-1) state needs an average over 16 orders of the eight λ lines, and the massless closed level cancels in it. At g_B = 1 about 5·10⁻⁸ of the… | 🔢 Numerical | ⚪ No separate check | [notes](explorations/five-track-audit/g49-subleading/d390/REVIEW-LIGHT-SIDE.md) |
 | <a id="r1298"></a> [R1298](RESULTS-1201-1400.md#r1298) | In the one-instanton annulus of Agmon's 2023 thesis, moving the picture changer carried by the Ramond open strip to the closed string gives a wall of… | 🔢 Numerical | 👥 Found twice | [notes](explorations/five-track-audit/g49-subleading/d392/README.md) |
+| <a id="r1299"></a> [R1299](RESULTS-1201-1400.md#r1299) | In the charge-one two-graviton extremal tangent spin projection, each isolated BCC endpoint carrying m distinct equal-spin theta currents has a compact… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d430/LOCAL-GRAVITON.md) |
+| <a id="r1300"></a> [R1300](RESULTS-1201-1400.md#r1300) | For a Ricci-flat flux-free ambient metric with constant axiodilaton and a minimal D3 embedding, the independently normalized bosonic induced Weyl… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d429/INDUCED-WEYL.md) |
 
 ## Details
 
