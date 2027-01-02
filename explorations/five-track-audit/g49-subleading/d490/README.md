@@ -1,5 +1,8 @@
 # D490 — neutral mixed-spectator four-BCC gauge mark, with NN continuum
 
+> **2 January 2027 corrigendum (D534):** the raw aligned J=−P(3), orthogonal zero, continuum and projector results below are unchanged. The absolute phase conversion to the negative D3 leading cube is −4J/C_D, not +4J/C_D, as fixed independently by D499’s actual retained Schur channel and the active D534 channel. Thus the restricted D482 invariant is c=+8P=−(a+b), not c=a+b. The previously stated conditional relative zero is withdrawn. See [D534 phase audit](../d534/README.md). The historical report below is retained verbatim; no physical gauge-period conclusion.
+
+
 **Scope:** same compatible oriented genus-zero tree as D461/D463/D469/D480/D488, at α=3. This is a marked tree gauge-generator row, not a physical Haar period, not a full quantum BV source map. We compute two same-reference W spin polarizations using signed physical BPZ pair normalization; off-shell/nonminimal/loop/source transport remains open. No specialist review/priority.
 
 ## 1. Actual CP order and four-twist/spin matter

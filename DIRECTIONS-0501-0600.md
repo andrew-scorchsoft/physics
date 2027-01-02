@@ -96,7 +96,7 @@ Compute the real infinitesimal determinant on the U(k)×U(1) true-centre quotien
 - **Why it matters:** At charge one the separately nonzero vector and ghost rows need not equal a physical relative gauge-volume correction. The newly completed c and h probes distinguish the true mixed phase from a raw centre lift.
 - **First step:** Derive the exact truncated rank-one correction and general real Hermitian-space determinant, compare raw B=0 and true F3=0 complements, and test independent exact matrices.
 - **What would kill it:** A false centre-preserving assumption, incorrect complex-to-real multiplicity, forgetting the centre-frame Jacobian, or identifying a conditional reduced map with full BV Haar would invalidate the physical inference.
-- **How it ended:** R1442: exact real relative determinant, full-centre scaling and exact true-D3-fixed frame transport for the specified CP map. R1443: measured conditional five-row fit cancels this W² relative parameter determinant at k=1, not generally k>1; SWY spectator-versus-relative and homogeneous-versus-local D3 gauge parameter, full BV/source/Haar identification remain unresolved.
+- **How it ended:** R1442 exact relative determinant and centre/frame transport unchanged. D534 corrects c,h signed inputs and R1443, withdrawing the old k=1 cancellation: strict conditional relative correction 2δsu at k=1 and δ(k+1)sN generally, inconsistent with direct active scalar s. Physical spectator/source/Haar identification remains unresolved.
 - **Grows from:** [R1398](RESULTS.md#r1398), [R1399](RESULTS.md#r1399), [R1410](RESULTS.md#r1410), [R1411](RESULTS.md#r1411), [R1432](RESULTS.md#r1432), [R1433](RESULTS.md#r1433)
 - **What we saw:** D490/D498/D499 complete the two neutral and oriented ghost probes, permitting a rank/determinant synthesis.
 - **Closest published work:** SWY 2602.21281v1 (1.1),(2.8–10); Sen 2012.11624 §6.4; D482, D468, D485, D469, D480, D481, D488, D490, D498, D499. Searched: 2 January 2027: earlier gauge-period/parameter determinant, CP centre and Haar source work; elementary determinant lemma applied to existing marked disk rows. No priority claim.
@@ -531,3 +531,19 @@ Does D532 phase-patch covariance cover the entire five-dimensional active gamma-
 - **What we saw:** D502 period referee section 3 five actual active omega directions, and D532's explicit transported W-patch correction.
 - **Closest published work:** D502 referees/period/real_uniqueness.py and blind/coh.py; D532 active common mass-stub and patched quotient; SWY 2602.21281v1 (2.8–18),(2.26),(3.3); Sen 2012.11624 section 6.4. Searched: 2 January 2027: independent representation/weight census, exact five tensor comparison to actual D502, all ambient BV first derivatives and Laplacian, actual leading W/chi marked patch boundary. Standard BV/representation results credited.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d533/README.md](explorations/five-track-audit/g49-subleading/d533/README.md)
+
+<a id="d534"></a>
+### D534 · Does the actual active W-squared gauge row agree with the spectator scalar rate after common mass-stub transport?
+
+**Not scored yet · Done**
+
+Complete both all-active four-BCC gauge words in the common alpha3 sewn chart, use nonzero actual retained cuts to calibrate absolute action phases, and recheck the independently marked neutral-block signs.
+
+- **Why it matters:** D506 used conditional scalar map relations without the all-active row; D529 and D530 supply actual independent mass-stub companions and D532 specifies a co-transported omega model. D490/D499 absolute phase must be measured, not inferred from a desired cancellation.
+- **First step:** Derive the new active adjacent Y word with exact full compact/tail PCO orbits and NN continuum/corner control, calibrate against SWY physical leading mixed and pure DD lower Hessians and signed kinetic sewing, and independently challenge any correction to previous rows.
+- **What would kill it:** Wrong cyclic CP multiplicities, top-form or absolute dual phase, missing whole retained cut or simultaneous continuum tail, or identifying an action-marked scalar with the physical Haar period.
+- **How it ended:** R1498: exact missing all-active adjacent-Y marked tree and independent retained action phase; known mass-stub component removed gives active scalar rate equal to pure DD spectator at alpha3. R1499: correct D490/D499 neutral signed conversions by their own retained factorization; old D506 conditional cancellation withdrawn, strict homogeneous map now differs from the direct active row. Raw integrals unchanged; no physical H2/Haar or half-order verdict.
+- **Grows from:** [R1414](RESULTS.md#r1414), [R1415](RESULTS.md#r1415), [R1432](RESULTS.md#r1432), [R1433](RESULTS.md#r1433), [R1442](RESULTS.md#r1442), [R1443](RESULTS.md#r1443), [R1488](RESULTS.md#r1488), [R1489](RESULTS.md#r1489)
+- **What we saw:** Actual active counterpart of the D490/D499 marked gauge source and the D502 period referee's missing transport test.
+- **Closest published work:** SWY 2602.21281v1 (2.8–16),(4.2),(4.10–13), B.1; MSV 1907.10632v2 §§1.13–14,2.6, App A; D461,D463,D469,D480,D482,D490,D499,D506,D508,D529,D530,D532. Searched: 2 January 2027: exact prior raw four-BCC axes, primary signed 1PI action and sewn factorization, normalized SWY quartic; no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d534/README.md](explorations/five-track-audit/g49-subleading/d534/README.md)
