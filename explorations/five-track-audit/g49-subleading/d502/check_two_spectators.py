@@ -3,7 +3,8 @@
    D(-1) vector multiplet exactly as one charged hyper with an inert SU(2)_L index. Checked numerically, Grassmann parts by explicit matrices.
 2. Cochains bilinear in them: singlets of SU(2)_L need one 12 and one 21 letter contracted with epsilon, one contraction each, so the count and
    differential equal those of check_spectator.py flux. SU(2)_L also forbids mixing with the D-D_s vector multiplet and the D_s-D3 strings.
-3. The remaining danger, a term c_s* c r(X) (the spectator's own ghost moves with ours), is excluded by weight and by the one-boundary rule."""
+3. c_s* c r(X) has ghost number -1: it is a redefinition of the spectator's own ghost, not a term of the action. So z always measures our own parameter.
+Equal complexes do NOT make the raw rates equal: see check_raw_rate.py. They agree once the period is read modulo trivial symmetries."""
 import numpy as np, itertools
 rng=np.random.default_rng(4); ep=np.array([[0,1],[-1,0]])
 # ---- small Grassmann algebra on 4 generators as 16x16 matrices
@@ -52,6 +53,5 @@ for i,(x,y) in enumerate(S):
     if x: Jp[S.index((0,y)),i]+=1
     if y: Jp[S.index((x,0)),i]+=1
 assert 4-np.linalg.matrix_rank(np.vstack([Jz,Jp]))==1; print("PASS one SU(2)_L contraction per bilinear; a single undotted index cannot mix with the 1-s vector multiplet or s-D3 strings")
-# weights: c_s* (4) + c (0) + r(X). At relative weight two r has weight 2 at order 1/g and -2 at order g^0
-assert 6-4-0==2 and 6-4-0-4<0
-print("PASS c_s* c r(X): no annulus term at this weight; the order 1/g term has two D(-1) boundary labels and no 1-s string, which one boundary circle cannot do")
+# ghost number of c_s* (-2), c (+1), r(X) (0)
+assert -2+1+0==-1; print("PASS c_s* c r(X) is a change of variables (ghost number -1), not a possible term of the action")

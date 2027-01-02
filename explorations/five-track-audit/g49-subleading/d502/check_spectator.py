@@ -1,8 +1,9 @@
 """Does the charge rate of a string ending on a second (spectator) D3 admit a half-order deformation? Independent engine.
 Cochains are bilinear in the spectator strings, classical. That is enough at this weight: a one-loop bilinear of relative weight two
 is g z zbar, which has no antifield and so cannot change a charge rate.
-With an argument "flux" the full constant D3 multiplet is included, the spectator brane has no flux, and the disk rule is imposed."""
-import os, sys; FLUX=len(sys.argv)>1; os.environ["SPECTATOR"]="1"
+With an argument "flux" the full constant D3 multiplet is included, the spectator brane has no flux, and the disk rule is imposed.
+"flux cone" does the same on the rank-one cone gamma_aA = s_a t_A, where the disk rule is needed: without it 2 classes survive."""
+import os, sys; FLUX='flux' in sys.argv; CONE='cone' in sys.argv; os.environ["SPECTATOR"]="1"
 if FLUX: os.environ["D3MULT"]="2"
 from cohomology import *
 import enum_bv, functools
@@ -110,7 +111,32 @@ def cm(vs,m,seed):
             for h,q in zip(H[j],K[j]): col[int(h)]+=int(q)*c
         for h,c in col.items(): M[h,i]=c%P
     return M
-if __name__=="__main__":
+gix={bi[('g',a,A)]:(a,A) for a in range(2) for A in range(4)}
+def sg(x):
+    """restriction to the cone"""
+    r=defaultdict(int)
+    for (b,f),c in x.items():
+        st=[0]*6; bb=list(b)
+        for i,(a,A) in gix.items(): st[a]+=b[i]; st[2+A]+=b[i]; bb[i]=0
+        r[(tuple(bb)+tuple(st),f)]+=c
+    return {k:v%P for k,v in r.items() if v%P}
+def cone():
+    A,Bs=sp_space(12,-1),sp_space(12,0); n=len(Bs); dA=[sg(dd(x)) for x in A]; dB=[sg(dd(x)) for x in Bs]
+    rA=cm(dA,len(dA)+30,1).rank(); r0=cm([sg(x) for x in Bs],n+30,5).rank(); M2=cm(dB,n+30,2)
+    h=r0-M2.rank()-rA; print("cone: cochains",r0,"exact",rA,"classes without the disk rule",h)
+    M1=cm([sg({k:v for k,v in true(x).items() if forbidden(k)}) for x in Bs],n+30,3); M=flint.nmod_mat(2*(n+30),n,P)
+    for i in range(n+30):
+        for j in range(n): M[i,j]=M1[i,j]; M[i+n+30,j]=M2[i,j]
+    N,r=M.nullspace(); vec=[]
+    for c in range(r):
+        x={}
+        for j in range(n):
+            v=int(N[j,c])
+            if v: x=add_(x,Bs[j],v)
+        vec.append(sg(x))
+    new=cm(dA+vec,len(dA)+r+30,4).rank()-rA; print("cone classes obeying the disk rule",new); assert h==2 and new==0
+if __name__=="__main__" and CONE: cone()
+elif __name__=="__main__":
     res={}
     for w2 in ((12,) if FLUX else (4,8,12)):
         A,Bs=sp_space(w2,-1),sp_space(w2,0); print("dims",len(A),len(Bs),flush=True)
