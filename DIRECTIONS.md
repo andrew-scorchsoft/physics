@@ -372,7 +372,25 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D444 · Is the one-instanton D3 amplitude analytic in momenta beyond leading order?](#d444) | Idea | After massless graphs are removed, is the charge-one amplitude with one bulk scalar and three open strings a polynomial through degree seven at the first correction in the coupling? |
 | Not yet | [D445 · Does the next four-photon term on a D3-brane share the curvature function?](#d445) | Idea | At order D⁶F⁴, is the coefficient of stu the same modular function E_{3/2} that LSWY find for D⁴RF²? |
 | Not yet | [D446 · Can the joint marked rank-two worldline bound survive continuum Fourier removal?](#d446) | Done | Can the global real rank-two marked D0/D4 bound of D443 be made uniform in Fourier cutoff, or can a specific remaining ultraviolet or longitudinal obstruction be exhibited? |
+| Not yet | [D447 · Which charge-one half-order D3 amplitudes can have nonlocal momentum thresholds?](#d447) | Done | Can the one-bulk-scalar/three-open degree-seven amplitude at the first relative square-root order be shown analytic after ordinary massless and retained mixed-ground subtraction? |
+| Not yet | [D448 · Does the finite-flux one-particle source fix the eight-photon correction?](#d448) | Done | Can the charge-one constant-flux BPS state independently calibrate the proposed relative order-g eight-photon coefficient without assuming the four-hard-photon marked transport? |
+| Not yet | [D449 · Can compact mixed string cells and the far displacement shell be uniformly matched?](#d449) | Done | At charge one and relative square-root order, can the hard B1,3 degree-seven momentum jet and its translation/tilt source be controlled in one finite-stub prescription? |
 | Not yet | [D45 · How much randomness do the two Bell settings need?](#d45) | Done | For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other? |
+| Not yet | [D450 · Do the missed scalar disk and neutral logarithm checks survive common sewing and independent normalization?](#d450) | Done | Does the D431 half-order repair's two-scalar mixed disk remain momentum independent when its physical D3 and mixed collars and PCO transition are retained, and do the three neutral logarithms have the stated open/bulk normalization? |
+| Not yet | [D451 · Can the separated mixed string source and compact ghost sewing be transported together?](#d451) | Done | Can all finite-stub derivatives of the separated mixed NS/R free source be controlled in common canonical frames, and can compact-cell superghost sewing admit compatible all-level oscillator bounds? |
+| Not yet | [D452 · Does the affine displacement identity hold in an arbitrary hard source scheme?](#d452) | Done | Can the local mixed photon/scalar amplitude's first soft tilt jet be derived including off-shell recoil and exchanges, and do the actual exceptional finite ghost packets enlarge the retained polynomial class? |
+| Not yet | [D453 · Does the actual affine mixed strip select the covariant retained source?](#d453) | Done | Can a physical anchored D3 affine shape perturbation in mixed D3/D(-1) BCFT be related to the co-moving hard source, and what endpoint contacts must a marked gauge five-cell carry? |
+| Not yet | [D454 · What does the actual finite-angle mixed NS photon cubic say about physical source normalisation?](#d454) | Done | At fixed physical equal-magnitude active flux, does the ordinary finite-angle one-photon mixed NS disk agree with a common hard source derivative, and can its normalisation distinguish the absolute one-particle trace rows? |
+| Not yet | [D455 · Can the actual mixed-strip mode connection explain the finite-angle angular source?](#d455) | Done | Does the normalized free mixed NS strip mode cluster give the non-flat projected connection needed by D454, and can this transport be lifted to a common full Fock module? |
+| Not yet | [D456 · Can the actual separated-boundary hard annulus and marked SUSY radial shell be controlled?](#d456) | Done | Can the D447 P=0 separated Dinst/D3 annulus's one- and two-neck corners admit a common projected uniform degree-seven bound, and does the canonical chi-antifield/global supersymmetry primitive have a vanishing radial shell? |
+| Not yet | [D457 · Does the closed Killing gauge parameter identify the physical anchored scalar source?](#d457) | Done | Can the actual RNS open-closed gauge law and descended Killing current derive the anchored D3 affine scalar, and does quantum BV light integration preserve the full source transformation? |
+| Not yet | [D458 · Can the one-pair marked annulus have a uniform hard jet in the charged locality test?](#d458) | Done | Can the actual P=1 W,Wbar plus one ordinary D3 wave annulus and its simultaneous mixed, NN, DD and closed collars have a tame real-displacement hard bound through seven external momentum derivatives? |
+| Not yet | [D459 · Does the actual extra large Killing gauge mark leave a target-space boundary in the hard tilt identity?](#d459) | Done | Can the D457 large anchored tilt parameter be removed in the actual extra metric-mark hard Ward amplitude after common light subtraction, or does a massless shell prevent this? |
+| Not yet | [D460 · How many independent ordinary momenta can a charged mixed disk carry?](#d460) | Done | For every D447-admitted disk with P≤4 external mixed pairs, can stable coloured sewing graphs and actual compact projector Gaussian estimates control all tangent integrations and degree-seven jets? |
+| Not yet | [D461 · Can the compact five-open gauge-marked disk be integrated in a common chosen section?](#d461) | Done | Can an explicit state-independent cyclic quartic/five-point section reduce the normal spectator gauge five-disk to its five compact boundary edges and exact local picture-changing transgression? |
+| Not yet | [D462 · Can the residual charged higher-topology hard graphs have finite momentum ranks and compact ghost margins?](#d462) | Done | Can the residual P0/P1/P2 annuli and Euler-minus-one source-free components in D447's cost ledger have an exact finite continuum rank and compact genus-two canonical ghost coefficient bound? |
+| Not yet | [D464 · Can finite-momentum graviton decoupling fix the displacement soft jets without a large affine Ward?](#d464) | Done | In the D425 B1,3 comparison, can the actual finite-q BRST Ward and a single continuous reduced B2,2 soft remainder replace a separately normalized quantum affine scalar source and full Taylor expansion of B2,2? |
+| Not yet | [D466 · Can the actual mixed external radius rescaling preserve the retained geometric source envelope?](#d466) | Done | What finite mixed field, density, scalar/photon and auxiliary/source companions accompany an additional B.1 external coordinate dilation, and can a lone inverse source factor spoil the real radial integral? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
 | Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
@@ -5753,6 +5771,54 @@ Can the global real rank-two marked D0/D4 bound of D443 be made uniform in Fouri
 - **Closest published work:** D443, D442, D440, G49 B1; Sethi 2612.45589v1 §§2.1–2.2, Appendix A and J.2–J.5; Makeenko hep-th/9903030, Hwang–Yi 1704.08285v2, Dorey–Hollowood–Khoze hep-th/0105090. Searched: 2 January 2027: D443 and linked prior work, live branch scan, primary sources and focused public search for marked D0/D4 heat kernel and holonomy. No exhaustive priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d446/README.md](explorations/five-track-audit/g49-subleading/d446/README.md)
 
+<a id="d447"></a>
+### D447 · Which charge-one half-order D3 amplitudes can have nonlocal momentum thresholds?
+
+**Not scored yet · Done**
+
+Can the one-bulk-scalar/three-open degree-seven amplitude at the first relative square-root order be shown analytic after ordinary massless and retained mixed-ground subtraction?
+
+- **Why it matters:** D431/D444 identify the locality premise as the principal open gap in the conditional graviton/photon transfer. A precise nonanalyticity exclusion would sharpen that premise without assuming the disputed physical contour.
+- **First step:** Identify finite-topology channel thresholds and charge-one lambda/mu saturation constraints, establish a weighted chi-moment bound through degree seven, and distinguish the Wilsonian hard coefficient from the physical subtracted amplitude.
+- **What would kill it:** A surviving threshold or nonuniform hard/moduli limit at this order, or a source term with additional inverse coupling or momentum factors, defeats the relevant analytic claim.
+- **How it ended:** R1325: the retained rank-one polynomial class has an absolute degree-seven moment margin. Ordinary topology and EFT counting restrict thresholds under explicit assumptions. Full hard uniformity and physical source/contour matching remain open.
+- **Grows from:** [R1295](RESULTS.md#r1295)
+- **What we saw:** D431 NOTE §7 and D444 direct locality bottleneck; complementary independent native assessment, not the continuum T-dual bound or graviton calculation.
+- **Closest published work:** SWY 2602.21281v1 §§2–4, Sen 1609.00459 and 2002.04043, D425 TRANSFER, D431 NOTE and REFEREE-MICRO, D351/D354/D372 retained cut and seam work. Searched: 2 January 2027: live branch scan; prior repository and primary sources; independent hostile reread of the exact final text and script.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d447/README.md](explorations/five-track-audit/g49-subleading/d447/README.md)
+
+<a id="d448"></a>
+### D448 · Does the finite-flux one-particle source fix the eight-photon correction?
+
+**Not scored yet · Done**
+
+Can the charge-one constant-flux BPS state independently calibrate the proposed relative order-g eight-photon coefficient without assuming the four-hard-photon marked transport?
+
+- **Why it matters:** The D431 tower has a nonzero target; separating the exponent, collective measure and hard-source normalization gives a concrete falsifier of the broader protection proposal.
+- **First step:** Reconstruct the D0/D4 fluxed projector and zero-mode metric directly, compute the one-particle power correction, and compare the Gaussian source-marked ratios against absolute four-photon normalization.
+- **What would kill it:** An extra flux-dependent hard-source factor, annulus prefactor, or failure of the one-particle trace to represent the hard amplitude invalidates the corresponding physical inference.
+- **How it ended:** Independent Clifford projection gives the isolated collective Goldstino factor h=4, and two one-particle moving prescriptions yield different absolute four-photon rows but the same conditional six/eight relative calibration. Neither hard source matching nor the physical annulus prefactor has been established.
+- **Grows from:** [R1319](RESULTS.md#r1319), [R1322](RESULTS.md#r1322), [G49](PAPERS.md#g49)
+- **What we saw:** Andrew wanted a broadly useful, independently checked result rather than another zero; the D431 nonzero eight-photon prediction makes a useful stress test.
+- **Closest published work:** SWY 2602.21281v1 (3.7–3.16); Green–Gutperle hep-th/0002011v2 §6; D391 REVERSE and REVIEW-COUNT; D431 TOWER and MICRO-CURVATURE; D0/D4 projector JHEP03(2009)009 (2.14). Searched: 2 January 2027: related-work searches, source and prior conjectures; no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d448/README.md](explorations/five-track-audit/g49-subleading/d448/README.md)
+
+<a id="d449"></a>
+### D449 · Can compact mixed string cells and the far displacement shell be uniformly matched?
+
+**Not scored yet · Done**
+
+At charge one and relative square-root order, can the hard B1,3 degree-seven momentum jet and its translation/tilt source be controlled in one finite-stub prescription?
+
+- **Why it matters:** The charged-locality and no-source-boundary assumptions limit the D425/D431 protection argument. Establishing either with microscopic control would sharpen a physical test of the graviton/photon tie.
+- **First step:** Bound regular mixed BCFT collar oscillator sums, derive a common-DD displacement envelope on the actual mixed disk, check the far cluster and reduced Ward shell independently.
+- **What would kill it:** An excited-state sum, ghost or vertical seam, noncompact displacement tail or source-shell term that is not controlled by the proposed common subtraction.
+- **How it ended:** R1328: nonnegative renormalised real common-DD displacement action in admissible BCC half-disks, including an all-level relative Gaussian oscillator estimate. R1329: compact regular mixed matter collar and canonical single-neck ghost margin, with scoped weighted far graph criterion. R1330: no independent affine charge-one radial shell and O(R^-7) actual reduced source SUSY shell; extra dotted source counterexample. The full common string section, transported sources, and physical locality remain open.
+- **Grows from:** [R1314](RESULTS.md#r1314), [R1315](RESULTS.md#r1315), [R1318](RESULTS.md#r1318)
+- **What we saw:** Successive native Dot swarms under Andrew's standing steering. D447 narrowed the hard locality problem to uniformity before the light integral and the far displacement complement.
+- **Closest published work:** D447, D425 TRANSFER, D431 REFEREE-MICRO; SWY 2602.21281v1 Appendix A.3/B; Moosavian–Sen–Verma 1907.10632v2 §§2,5; Sen 1609.00459 §4 and 2002.04043 §§3,5. Searched: 2 January 2027: related.py under mixed sewing and conformal-radius/tilt vocabulary; primary arXiv and broader web search. Standard BCFT ingredients are not novelty claims.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d449/README.md](explorations/five-track-audit/g49-subleading/d449/README.md)
+
 <a id="d45"></a>
 ### D45 · How much randomness do the two Bell settings need?
 
@@ -5768,6 +5834,246 @@ For a fixed pure state and a prescribed statistical strength, how much informati
 - **What we saw:** F02 uses independence when it averages the information extracted by an advance measurement. A relative entropy comparison could account for that step.
 - **Closest published work:** Van Dam, Gill and Grünwald (quant-ph/0307125, definitions 5 and 6) distinguish correlated and independent games. Searched: 27 December 2026. Statistical strength, correlated questions, setting entropy and measurement dependence on arXiv and the web.
 - **Working notes:** [explorations/bell-settings](explorations/bell-settings)
+
+<a id="d450"></a>
+### D450 · Do the missed scalar disk and neutral logarithm checks survive common sewing and independent normalization?
+
+**Not scored yet · Done**
+
+Does the D431 half-order repair's two-scalar mixed disk remain momentum independent when its physical D3 and mixed collars and PCO transition are retained, and do the three neutral logarithms have the stated open/bulk normalization?
+
+- **Why it matters:** A compact disk alone can carry a spurious slope; a common sewn on-shell result can test one specific assumption of the charged amplitude argument without invoking duality. Independently checking neutral logarithms tests a different necessary consistency relation.
+- **First step:** Rebuild the mixed disk from SWY free matter, spin and twist fields and both gluing-compatible PCO sections. Independently derive the neutral EFT cut coefficients.
+- **What would kill it:** Nonzero surviving linear momentum term in the matched scalar singlet or a mismatch of any of the six neutral coefficients.
+- **How it ended:** The actual mixed scalar singlet is constant in a sewn on-shell projection, with a necessary nonzero vertical seam and exact level-zero D3 inverse-propagator contact in SWY B.1 plumbing. Independent EFT neutral logs agree. Curvature interpolation holds conditionally; full physical charged source and relative annulus remain open (R1331, R1332).
+- **Grows from:** [R1318](RESULTS.md#r1318), [R1320](RESULTS.md#r1320)
+- **What we saw:** D431's referee found a missing half-order sector and left its own repair without a second reader. D449 isolates the need for actual common collar transport.
+- **Closest published work:** D431 REFEREE-MICRO, MICRO-CURVATURE and NEUTRAL-LOGS; D449 COLLARS; D315; SWY 2602.21281v1, Sen/Witten 1504.00609, LSWY 1503.02077v3. Searched: 2 January 2027: related.py with alternate names, primary mixed disk/twist, OSFT vertical integration, Born–Infeld and neutral EFT sources.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d450/README.md](explorations/five-track-audit/g49-subleading/d450/README.md)
+
+<a id="d451"></a>
+### D451 · Can the separated mixed string source and compact ghost sewing be transported together?
+
+**Not scored yet · Done**
+
+Can all finite-stub derivatives of the separated mixed NS/R free source be controlled in common canonical frames, and can compact-cell superghost sewing admit compatible all-level oscillator bounds?
+
+- **Why it matters:** D449 narrowed the physical B1,3 locality and Ward boundary obstruction to actual common source transport and the remaining mixed ghost degeneration corners. This advances two concrete free and compact ingredients without assuming the physical source identification.
+- **First step:** Differentiate the exact free mixed BRST homotopy, retaining Ramond numerator and stub marks; independently examine the compact beta-gamma Green operator with vertical insertions and weighted oscillator sums.
+- **What would kill it:** A nonuniform ghost zero-mode count, noncovariant frame derivative, or missing finite-stub source companion defeats the respective scoped claim.
+- **How it ended:** R1333: exact separated geometric free mixed source Hessian, differentiated canonical homotopy and angular Yukawa transport test. R1334: compact safe-cell canonical ghost coefficient majorant with exact PCO contact recursion, vertical packets and R zero-mode level bound. Actual complete interacting marked quantum section and physical source normalisation remain open.
+- **Grows from:** [G49](PAPERS.md#g49)
+- **What we saw:** Andrew authorised continued parallel native Dot investigations of the physical theorem.
+- **Closest published work:** D383 BV-BACKGROUND, D386 SEAM-UNIFORM, D410 SOURCE-TRANSPORT, D447–D449; SWY 2602.21281v1, MSV 1907.10632v2. Searched: 2 January 2027: live branch and prior repo inspection, primary literature; no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d451/README.md](explorations/five-track-audit/g49-subleading/d451/README.md)
+
+<a id="d452"></a>
+### D452 · Does the affine displacement identity hold in an arbitrary hard source scheme?
+
+**Not scored yet · Done**
+
+Can the local mixed photon/scalar amplitude's first soft tilt jet be derived including off-shell recoil and exchanges, and do the actual exceptional finite ghost packets enlarge the retained polynomial class?
+
+- **Why it matters:** D431's conditional graviton/photon protection argument requires the affine symmetry of the physically matched amplitude, not just that of one off-shell contact or diagram.
+- **First step:** Derive the embedding-covariant local vertex jet and abelian finite-momentum cubic current identities; try a hard-scheme counterexample, and reconstruct the exceptional quartet and exact auxiliary completion.
+- **What would kill it:** An actual covariant physical counterexample with regular on-shell matching, or a hard-scheme contact surviving only because an inverse-propagator long exchange was omitted, distinguishes the relevant claims.
+- **How it ended:** R1335: sufficient exact embedding-covariant contact tilt/finite virtual cubic test. R1336: arbitrary hard-only scheme tilt inference disproved by explicit degree-seven noncovariant field redefinition and long inverse-propagator contact. R1337: known Sen/SWY exceptional quartet plus normalised auxiliary contour moments fit the D447 retained jet when completed first. The actual common physical source, soft LSZ contact transport and noncompact measure remain open.
+- **Grows from:** [R1314](RESULTS.md#r1314), [R1315](RESULTS.md#r1315), [R1325](RESULTS.md#r1325), [R1329](RESULTS.md#r1329), [R1330](RESULTS.md#r1330), [R1333](RESULTS.md#r1333), [R1334](RESULTS.md#r1334)
+- **What we saw:** Andrew's request for parallel native follow-up research alongside the broader protection work. D449 and D451 isolate physical source transport and compact hard matching.
+- **Closest published work:** D425 TRANSFER, D431 NOTE/TRANSFER-ATTACK, D449 SHELL and D451; Hashimoto hep-th/9909095v3 §4, Guerrieri et al. 1705.10078, Sen 2104.11109 §§4.2–4.4, SWY 2602.21281v1 §§2, A/B. Searched: 2 January 2027: repository and related.py searches under affine soft embedding, field redefinition, inverse-propagator exchange and exceptional ghosts; primary papers opened. No novelty claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d452/README.md](explorations/five-track-audit/g49-subleading/d452/README.md)
+
+<a id="d453"></a>
+### D453 · Does the actual affine mixed strip select the covariant retained source?
+
+**Not scored yet · Done**
+
+Can a physical anchored D3 affine shape perturbation in mixed D3/D(-1) BCFT be related to the co-moving hard source, and what endpoint contacts must a marked gauge five-cell carry?
+
+- **Why it matters:** D452 gives an embedding-covariant local tilt theorem but not the microscopic source chart. Exact ND/DD transition rows can distinguish a genuine transported source from a frozen retained projector and expose a mode-limit failure.
+- **First step:** Rotate the actual boundary conditions about the fixed instanton, reconstruct the scalar current and old-frame mixed strip from free modes, and independently audit the projected short contact and the five-puncture PCO occupation/vertical edge.
+- **What would kill it:** A nonzero shifted ground mass in the anchored family, an inconsistent source normalisation or a missing retained or picture contact would falsify the proposed co-moving identification.
+- **How it ended:** R1338: exact anchored BCFT rotation and tree scalar current; the true short mixed retained-to-excited matter row is uniformly square summable, while freezing its projector produces a log-squared norm divergence and misses a nonzero contact at coincidence. R1339: explicit five-point edge/corner PCO mark occupancy obstruction and nonzero separated vertical spectator test. The full physical soft insertion chain, gauge endpoint transport, quantum LSZ and half-order coefficient remain open.
+- **Grows from:** [R1333](RESULTS.md#r1333), [R1334](RESULTS.md#r1334), [R1335](RESULTS.md#r1335), [R1336](RESULTS.md#r1336), [R1337](RESULTS.md#r1337)
+- **What we saw:** Andrew authorised successive native Dot swarms. D451 exposed a separated source transport defect; D452 identified the need for an actual embedding-covariant hard source representative.
+- **Closest published work:** SWY 2602.21281v1 §§2, A/B; Hashimoto hep-th/9909095v3 §4; Moosavian–Sen–Verma 1907.10632v2 §§2,5 and Appendix A; Sen–Witten 1504.00609; D425/D431, D394, D449–452. Searched: 2 January 2027: tools/active.py and related.py using mixed-strip affine and projected contact vocabulary; actual primary source read. No exhaustive priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d453/README.md](explorations/five-track-audit/g49-subleading/d453/README.md)
+
+<a id="d454"></a>
+### D454 · What does the actual finite-angle mixed NS photon cubic say about physical source normalisation?
+
+**Not scored yet · Done**
+
+At fixed physical equal-magnitude active flux, does the ordinary finite-angle one-photon mixed NS disk agree with a common hard source derivative, and can its normalisation distinguish the absolute one-particle trace rows?
+
+- **Why it matters:** D448 obtains the same relative photon tower from two different absolute normalisations. An actual mixed disk can test a source-frame assumption without inferring a quantum density from tree data.
+- **First step:** Derive both diagonal and off-diagonal finite-angle mixed NS cubic currents including normal-order orbital terms, open metric and canonical hard-wave normalisation, then challenge the source-frame comparison.
+- **What would kill it:** An unpaired trace current, a finite-angle orbital/kinetic mismatch or failure of the local frame comparison.
+- **How it ended:** Actual equal-magnitude finite-angle mixed NS local primary current has orbital cancellation of the twist-shifted trace and the full chiral matrix scales by 1/(1+f²), up to a ladder rephase. Canonical hard waves scale by 1/sqrt(1+f²). If identified with the Cartesian spectral covariant derivative, angular current requires a non-flat projected connection. Tree data cannot fix absolute quantum normalisation (R1340, R1341).
+- **Grows from:** [R1315](RESULTS.md#r1315), [R1319](RESULTS.md#r1319)
+- **What we saw:** D448's contradictory absolute rows and D451's angular source transport show why a derivative of eigenvalues cannot replace the actual mixed current.
+- **Closest published work:** D345 SOURCE, D355 FLUX, D448, D450 DISK-AUDIT and D451 SOURCE; SWY 2602.21281v1; Pesando 1101.5898; Billo et al. hep-th/0511036. Searched: 2 January 2027: related.py with alternative names; primary mixed twist, electromagnetic form factor and constant-background DBI sources.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d454/README.md](explorations/five-track-audit/g49-subleading/d454/README.md)
+
+<a id="d455"></a>
+### D455 · Can the actual mixed-strip mode connection explain the finite-angle angular source?
+
+**Not scored yet · Done**
+
+Does the normalized free mixed NS strip mode cluster give the non-flat projected connection needed by D454, and can this transport be lifted to a common full Fock module?
+
+- **Why it matters:** D454's finite-angle local current and ordinary Cartesian spectral derivative disagree transversely. A genuine strip calculation can settle the relative source frame and expose any obstruction to extending it to all modes, without assuming the physical instanton measure.
+- **First step:** Construct the folded self-adjoint operator with changing flux domain, compute its whole light-cluster projection and endpoint Green form, then test the finite-band spin lift and naive full Fock implementation.
+- **What would kill it:** The normalized cluster connection yields a different current, the active spin lift changes its coefficient, or the claimed Fock criterion is contradicted by the actual cross-polarization modes.
+- **How it ended:** The changing-domain normalized free NS matter cluster gives the exact finite-angle projected connection required by D454, and the general endpoint form is the open-metric vielbein dressing. The noncentral finite-band Clifford lift is exact. Naive common periodic Fock transport instead fails the Hilbert–Schmidt criterion logarithmically. These results calibrate the relative free source and rule out one naive lift, not full interacting BRST/BPZ transport (R1342, R1343).
+- **Grows from:** [R1340](RESULTS.md#r1340), [R1341](RESULTS.md#r1341)
+- **What we saw:** D454's angular diagnostic asks whether another mode supplies the missing projected connection, during Andrew's parallel Dot request.
+- **Closest published work:** D345 SOURCE, D453, D454; Billo et al. hep-th/0511036v2 (3.27–33); Seiberg–Witten hep-th/9908142v3 (5.6, 5.11–13); Shale–Stinespring JMM 14 (1965), 315–322. Searched: 2 January 2027: related.py mixed NS flux spectral connection and twisted Clifford Berry frame, primary mixed gluing, interval and D-brane Berry sources, CAR implementability. Limited prior-art search, no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d455/README.md](explorations/five-track-audit/g49-subleading/d455/README.md)
+
+<a id="d456"></a>
+### D456 · Can the actual separated-boundary hard annulus and marked SUSY radial shell be controlled?
+
+**Not scored yet · Done**
+
+Can the D447 P=0 separated Dinst/D3 annulus's one- and two-neck corners admit a common projected uniform degree-seven bound, and does the canonical chi-antifield/global supersymmetry primitive have a vanishing radial shell?
+
+- **Why it matters:** D449 and D451 supplied compact matter/ghost estimates but not their long-corner combination. D452 checked actual exceptional packets and D453 exposed a missing microscopic endpoint contact. D431 requires L and S independently.
+- **First step:** Enumerate the actual P=0 annulus stable graphs with the finite marked budget, compute the exact normal momentum routing and shifted Gaussian bound, and derive the marked BV ghost/coupling shell ledger using the canonical dual normalization.
+- **What would kill it:** A noncompact unsuppressed mixed/closed ground, a remaining ordinary massless contact after full subtraction, an unbounded finite projected normal row, or an extra unbalanced ghost/coupling weight would invalidate this scoped bound.
+- **How it ended:** R1344: under regular common geometric sewing and projected canonical compact lower tensor inputs, actual separated P=0 annulus closed/open/compact corners obey a fixed external momentum jet and displacement envelope; strict finite projected both-short normal Gaussian from image and local-radii factors repairs a loose-stub argument. R1345: conditional canonical marked SUSY BV primitive retains r≥6 and shell R^-1 or better for j≤7, beyond epsilon^12 near fixed physical radius. Physical full source, global symmetry solution, remaining mixed sectors and matching remain open.
+- **Grows from:** [R1328](RESULTS.md#r1328), [R1329](RESULTS.md#r1329), [R1330](RESULTS.md#r1330), [R1334](RESULTS.md#r1334), [R1337](RESULTS.md#r1337), [R1338](RESULTS.md#r1338)
+- **What we saw:** Andrew wanted continuing native Dot attacks on the exact remaining physical hypotheses while independent source calculations progress.
+- **Closest published work:** D447, D449, D451–453 and D421 PROJECTED; SWY 2602.21281v1; MSV 1907.10632v2 §§2,5; Sen 1508.02481v2, 2407.06278v2; Sen–Zwiebach 2405.19421v2. Searched: 2 January 2027: tools/active.py and related.py, primary geometric sewing, D-instanton zero modes/ghost and supersymmetry, disk and sphere local radius bounds. No priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d456/README.md](explorations/five-track-audit/g49-subleading/d456/README.md)
+
+<a id="d457"></a>
+### D457 · Does the closed Killing gauge parameter identify the physical anchored scalar source?
+
+**Not scored yet · Done**
+
+Can the actual RNS open-closed gauge law and descended Killing current derive the anchored D3 affine scalar, and does quantum BV light integration preserve the full source transformation?
+
+- **Why it matters:** D453 established a free mixed-strip contact but not the physical marked scalar. A closed NSNS Killing parameter supplies a direct physical source and tests whether tree normalisation suffices at quantum order.
+- **First step:** Read the scope of actual background-independence and MSV gauge theorems; reconstruct the Killing state, stripped canonical disk, descended affine boundary current and effective BV source. Independently check the preserved-supercharge affine cohomology and nonlinear massless cubic ledger.
+- **What would kill it:** A BRST, GSO, disk orientation or scalar normalization mismatch, a nontransported effective gauge insertion, or an uncanceled regular Ward quotient would limit the physical inference.
+- **How it ended:** R1346: actual canonical closed Killing parameter is BRST closed as a first affine distributional jet and its tree one-open disk and closed descent have the same scalar translation normalization, including full anchored boundary shape+spin current. R1347: quantum BV pushforward exact conditional identity with an explicit countermodel to fixing the nonlinear gauge source by its tree shift. R1348: conditional preserved-S affine cohomology and regular cubic contact ledger. Complete physical marked chain, quantum LSZ/vacuum, large gauge and instanton boundaries remain open.
+- **Grows from:** [R1338](RESULTS.md#r1338), [R1339](RESULTS.md#r1339), [R1344](RESULTS.md#r1344), [R1345](RESULTS.md#r1345)
+- **What we saw:** Andrew requested successive native Dot attacks on the remaining microscopic source behind the conditional graviton/photon protection argument.
+- **Closest published work:** SWY 2602.21281v1 §§2–3, A.22–29, A.33–35; MSV 1907.10632v2 §1 points 6–9, (1.14), §2, §5; Sen 1711.08468 §3, Sen–Zwiebach hep-th/9311009 §8, Sen 1508.02481v2 §4.3; D370, D425, D451–456. Searched: 2 January 2027: primary published sources and related.py under Killing parameter and affine ghost vocabulary. No exhaustive priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d457/README.md](explorations/five-track-audit/g49-subleading/d457/README.md)
+
+<a id="d458"></a>
+### D458 · Can the one-pair marked annulus have a uniform hard jet in the charged locality test?
+
+**Not scored yet · Done**
+
+Can the actual P=1 W,Wbar plus one ordinary D3 wave annulus and its simultaneous mixed, NN, DD and closed collars have a tame real-displacement hard bound through seven external momentum derivatives?
+
+- **Why it matters:** This covers a source-bearing topology outside D456 P0, and tests the physical locality premise in the D425/D431 protection route without presuming zero.
+- **First step:** Enumerate coloured cycle and bridge momentum restrictions; derive the actual projected mixed boundary and bulk Gaussian from free-field local radii and compare with the full real compact Green covariance.
+- **What would kill it:** A missing independent continuous momentum, unsupported Gaussian/radius factor, surviving retained pole, or large-separation source transport defect defeats the proposed uniform hard envelope.
+- **How it ended:** R1349: source-bearing W,Wbar and one D3 wave annulus yields at most one continuous tangent four-vector (cycle/bridge), or closed normal six plus at most one tangent four-vector. Exact twisted and general compact real covariance-circle radius factors give strict projected internal momentum Gaussian. In a tame regular geometrical chart with full common projected subtraction, degree-seven local jet and r>=10,E<=-6 radial margin follow. Full coloured source/measure, other mixed topologies and complete L remain open.
+- **Grows from:** [R1325](RESULTS.md#r1325), [R1344](RESULTS.md#r1344)
+- **What we saw:** Andrew asked for further native Dot work towards the strongest useful physical result; D456's P0 bound left actual source-bearing P≥1 annuli open.
+- **Closest published work:** D447, D449, D450, D451, D454, D456; SWY 2602.21281v1 (2.14–17), (A.36–40), (B.1); MSV 1907.10632v2 §§2,5; Sen 1609.00459 §4. Searched: 2 January 2027: related.py under mixed annulus/source locality and D-instanton projected seam momentum, D447–D456 and cited primary BCFT/SFT normalization. No standalone priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d458/README.md](explorations/five-track-audit/g49-subleading/d458/README.md)
+
+<a id="d459"></a>
+### D459 · Does the actual extra large Killing gauge mark leave a target-space boundary in the hard tilt identity?
+
+**Not scored yet · Done**
+
+Can the D457 large anchored tilt parameter be removed in the actual extra metric-mark hard Ward amplitude after common light subtraction, or does a massless shell prevent this?
+
+- **Why it matters:** The physical light–gravity protection route needs a genuine tilt Ward identity, not only a tree boundary-current calibration or distributional Killing ghost. This tests a remaining target-space boundary independently of the retained instanton radial shell.
+- **First step:** Derive a real Fourier Gaussian gauge regulator, exact massless torque-dipole shell and matched long/short fixture. Count the separate unscaled metric B2,2 retained budget and P0 tree topology, and independently check the canonical tree supersymmetry ghost disk.
+- **What would kill it:** A nonzero supposedly hard shell after complete light subtraction with the stipulated regular coefficients, a wrong extra-mark coupling budget, or a failure of the canonical ghost pairing.
+- **How it ended:** Exact longitudinal massless torque dipole survives the large gauge shell; full common short subtraction restores its vanishing, with additional tangent-delta, packet and shrinking-gap limit diagnostics. The extra unscaled B2,2 finite-polynomial retained moment and regular P0 hard graph bound suffice for an anchored or jointly tested Gaussian shell under stated assumptions. The canonical Goldstino tree dual disk independently checks relative magnitude and reflected signs. Full quantum physical Ward and matching remain open (R1351–53).
+- **Grows from:** [R1344](RESULTS.md#r1344), [R1346](RESULTS.md#r1346), [R1348](RESULTS.md#r1348), [R1349](RESULTS.md#r1349)
+- **What we saw:** Andrew wanted continuing parallel native research towards the real physical light–gravity proof; D457's local Killing current and incomplete quantum source exposed an actual large-gauge limit.
+- **Closest published work:** D447, D449, D451, D452, D453, D456 P0, D457 KILLING; MSV 1907.10632v2 §§1–2,5; Sen 1609.00459 §4, 2002.04043 §§2–3, 1508.02481 (2.34–38); SWY 2602.21281v1. Searched: 2 January 2027: targeted prior repository source/locality paths and primary SFT Wilsonian, free ghost and Ward sources. Known Fourier/Green and Goldstino ingredients; no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d459/README.md](explorations/five-track-audit/g49-subleading/d459/README.md)
+
+<a id="d460"></a>
+### D460 · How many independent ordinary momenta can a charged mixed disk carry?
+
+**Not scored yet · Done**
+
+For every D447-admitted disk with P≤4 external mixed pairs, can stable coloured sewing graphs and actual compact projector Gaussian estimates control all tangent integrations and degree-seven jets?
+
+- **Why it matters:** D458 provides an exact P1 Gaussian and general local-circle covariance. P2 and the source-free higher BCC disks may have multiple mixed arcs and ordinary NN bridges without topological graph loops.
+- **First step:** Contract DD/mixed edges, use cyclic BCC incidence and the mixed forest to count Dinst-bearing components, prove exact tangent incidence rank and P2 lower-disk classification, and combine with actual internal-radius covariance and retained source budget.
+- **What would kill it:** A stable disk tree with more than P−1 independent NN momenta, a P2 maximal-rank lower mixed disk with more than two BCC, or a remaining projected Gaussian/source-weight obstruction in the stated chart.
+- **How it ended:** R1354: exact tangent rank 4(C−1)≤4(P−1) by mixed forest incidence, maximal-rank two-BCC lower disks, P2 one-path case. R1355: every D447-admitted P0–4 disk class has a joint projected tangent Gaussian and degree-seven real retained jet in the specified regular common geometric hard-section/tame source chart, with explicit exterior moment margin. Other topologies and actual physical source matching remain.
+- **Grows from:** [R1328](RESULTS.md#r1328), [R1334](RESULTS.md#r1334), [R1344](RESULTS.md#r1344), [R1349](RESULTS.md#r1349), [R1350](RESULTS.md#r1350)
+- **What we saw:** Andrew's continuing Dot research requested genuine physically motivated progress on D431 locality, not only restricted algebra.
+- **Closest published work:** D447, D449, D451–452, D456 P0-ANNULUS, D458 P1-ANNULUS; SWY 2602.21281v1; MSV 1907.10632v2 §§2,5. Searched: 2 January 2027: tools/active.py and related.py, primary SWY mixed spectrum/field weights and geometric open/closed sewing; inherited D458 real Gaussian review. No priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d460/README.md](explorations/five-track-audit/g49-subleading/d460/README.md)
+
+<a id="d461"></a>
+### D461 · Can the compact five-open gauge-marked disk be integrated in a common chosen section?
+
+**Not scored yet · Done**
+
+Can an explicit state-independent cyclic quartic/five-point section reduce the normal spectator gauge five-disk to its five compact boundary edges and exact local picture-changing transgression?
+
+- **Why it matters:** D394 and D453 identified a nonzero detached vertical face and a failure of the naive external PCO marker. A concrete compact integral tests the microscopic gauge-period source behind the conditional D3 half-order theorem.
+- **First step:** Match full SWY cubic sewing coordinate maps at the compact quartic endpoints, verify the five seam and orientation geometry, and evaluate the canonical one-vertical forms with exact Wick algebra and independent quadrature.
+- **What would kill it:** Overlapping incompatible compact seams, a wrong attached antifield-radius sign, a failed detached ghost fixture or failure of independent quadrature convergence limits the construction.
+- **How it ended:** R1356: exact chosen-SWY-cubic-compatible quartic maps join at the five cyclic corners, with an independent rational bound proving the q=1 seams form a simple counterclockwise pentagon and fixing the stripped kappa/vertical sign. R1357: actual compact normal spectator transgression is nonzero and stub dependent at alpha 3,5,8. Independent primary Schiffer and direct generic horizontal CFT audits repaired the relative single-b sign, withdrawing the raw-plus inference. Corrected sums reproduced by alternate quadratures. Full q<1 collar overlap/completion, other CP word, massive/retained/exceptional terms and physical parallel EOM/gauge map remain open.
+- **Grows from:** [R1223](RESULTS.md#r1223), [R1339](RESULTS.md#r1339), [R1346](RESULTS.md#r1346)
+- **What we saw:** Andrew requested continued native Dot research on the actual microscopic source; D394/D453 left the full compact gauge-marker vertex uncomputed.
+- **Closest published work:** D394 EXCEPTIONAL-SIGN, D453 GAUGE-PENTAGON, D311 GHOST and D390 XI-WALL; SWY 2602.21281v1 (2.8–13), A.22–31, B.1–8; MSV 1907.10632v2 §2 and Sen 1408.0571 vertical integration. Searched: 2 January 2027: tools/active.py and related.py under compact gauge-marker disk, antifield and vertical pentagon; primary SWY B.1 and MSV generalized sections. No priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d461/README.md](explorations/five-track-audit/g49-subleading/d461/README.md)
+
+<a id="d462"></a>
+### D462 · Can the residual charged higher-topology hard graphs have finite momentum ranks and compact ghost margins?
+
+**Not scored yet · Done**
+
+Can the residual P0/P1/P2 annuli and Euler-minus-one source-free components in D447's cost ledger have an exact finite continuum rank and compact genus-two canonical ghost coefficient bound?
+
+- **Why it matters:** D456, D458 and D460 controlled individual disk/annulus topologies. The remaining conditional locality premise needs joint graph ranks, actual compact ghost normalization and one definite source-transport test, not another assumed cancellation.
+- **First step:** Derive the closed/open incidence theorem with contracted DD/mixed cycles, then reconstruct the general-genus beta-gamma line bundle, compact theta margin and vertical endpoint constraints in the canonical pictures.
+- **What would kill it:** A missing momentum integration, theta divisor unavoidable in the admitted compact chart, or uncontrolled physical external source inverse stub defeats the corresponding locality inference.
+- **How it ended:** R1358: exact graph Euler/incidence ranks include P2 annulus q14, planar source-free chi=-1 q20 and one-handle pure Dinst q10. R1359: general-genus normalized canonical ghost kernel and compact genus2 local theta/contour margin, residual source/real moment ledger under stated geometric chart. Actual inherited coloured PCO/gluing compatibility, external mixed off-shell source and retained BV measure preserving the real displacement envelope, uniform weak-coupling expansion and full Ward theorem remain open.
+- **Grows from:** [R1325](RESULTS.md#r1325), [R1344](RESULTS.md#r1344), [R1349](RESULTS.md#r1349), [R1350](RESULTS.md#r1350)
+- **What we saw:** Andrew asked to use independent Dot research to progressively close the same physical assumptions before giving specialists a result.
+- **Closest published work:** D447, D449, D451, D456, D458, D460; SWY 2602.21281v1 (2.1–3),(2.16–18); Witten 1209.5461 §§3.6,5.4,10.3.3; Bhattacharya 2205.01323v3 (11–13); Lechtenfeld Phys. Lett. B232 (1989) 193–198 (15–17),(25),(28); MSV 1907.10632v2. Searched: 2 January 2027: related.py under Euler momentum incidence and compact genus-two ghost normalization, primary general-genus bosonization and supermoduli sources. Established free BCFT and RR ingredients credited; no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d462/README.md](explorations/five-track-audit/g49-subleading/d462/README.md)
+
+<a id="d464"></a>
+### D464 · Can finite-momentum graviton decoupling fix the displacement soft jets without a large affine Ward?
+
+**Not scored yet · Done**
+
+In the D425 B1,3 comparison, can the actual finite-q BRST Ward and a single continuous reduced B2,2 soft remainder replace a separately normalized quantum affine scalar source and full Taylor expansion of B2,2?
+
+- **Why it matters:** D457 and D459 exposed difficult nonlinear and large-Killing-source limits; a q-first finite-momentum criterion would directly narrow the remaining physical half-order test.
+- **First step:** Derive finite-q charge/ghost flux and the full local Ward mechanism, construct a covariant tree reference matching the lower germ, then verify all moving poles and four-ray constraints.
+- **What would kill it:** A surviving moving pole, discontinuous common soft remainder in a matched physical sector, additional massless residue or uncompensated local BRST boundary invalidates the proposed physical use.
+- **How it ended:** R1360: at fixed generic hard K, finite-q physical BRST decoupling, S, canonical conversion/LSZ and a jointly continuous moving-pole-subtracted B2,2 remainder suffice for the B1,3 two soft jets; local covariant reference matches f(s0),f-prime and D425 four rays force difference zero. R1361: unscaled finite-q gauge/χ* primitive r≥4, E≤−1 gives radial shell R^-8 at j=0 and R^-1 through j≤7. Physical complete Ward and common continuity, L/S and other tilt sectors remain open.
+- **Grows from:** [R1315](RESULTS.md#r1315), [R1345](RESULTS.md#r1345), [R1346](RESULTS.md#r1346), [R1347](RESULTS.md#r1347), [R1351](RESULTS.md#r1351)
+- **What we saw:** Andrew asked for successive native Dot swarms directed at the physical light–gravity protection gap.
+- **Closest published work:** D425 TRANSFER, D431 TRANSFER-ATTACK/NOTE, D447, D456, D457, D459; LSWY 1503.02077v3 (2.24–30),(2.48–49); Sen 1508.02481v2 §4.2; MSV 1907.10632v2 §5 and Sen 2407.06278v2. Searched: 2 January 2027: related.py under soft graviton and gauge Ward, primary finite-momentum SFT and D3 superamplitude sources. No separate priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d464/README.md](explorations/five-track-audit/g49-subleading/d464/README.md)
+
+<a id="d466"></a>
+### D466 · Can the actual mixed external radius rescaling preserve the retained geometric source envelope?
+
+**Not scored yet · Done**
+
+What finite mixed field, density, scalar/photon and auxiliary/source companions accompany an additional B.1 external coordinate dilation, and can a lone inverse source factor spoil the real radial integral?
+
+- **Why it matters:** D449/D458/D462 identified untransported external inverse stubs as an exact threat to the physical locality premise. A finite canonical chart theorem distinguishes this from the still missing nonlinear physical background/source map.
+- **First step:** Use actual SWY W and mu weights, canonical separated NS/R Gaussian and rank-one quartic/Yukawa, derive the full density pushforward and physical geometric source derivatives, then try a frozen-map radial counterexample.
+- **What would kill it:** A missing Berezin/field Jacobian, sign error in the source derivative or BV cotangent lift, or divergence in the consistently transformed real retained coefficient defeats the stated chart equivalence.
+- **How it ended:** R1362: exact finite geometric external mixed radius chart comparison preserves integrated retained coefficient with mixed density Jacobian e^(4Lh), transformed action/auxiliary and scalar/photon derivative partners. R1363: frozen inverse-source-only factor e^(2Lr²) changes actual integrable r^-9 scalar-mark tail to divergent. Pure radius comparison is not an unavoidable obstacle in a chosen admissible geometric chart; physical nonlinear coincident OSFT-to-separated BCFT map, common fixed-kinetic SFT gluing and higher source transport still open.
+- **Grows from:** [R1325](RESULTS.md#r1325), [R1349](RESULTS.md#r1349), [R1359](RESULTS.md#r1359)
+- **What we saw:** Andrew requested successive native Dot work on remaining physical source assumptions; after D462 the external mixed radius map is a definite residual local test.
+- **Closest published work:** D449 DISPLACEMENT/SHELL, D450 DISK-AUDIT, D451 SOURCE, D454/D455, D457 PUSHFORWARD, D458, D462; SWY 2602.21281v1 (2.14–18),(2.22–27),(3.3),(3.7), B.1; Billo et al hep-th/0511036v2 §3.3.1(3.37). Searched: 2 January 2027: related.py under mixed external stub dilation and retained Berezin source transport, direct primary SWY and Billo state conventions and existing SFT/BV contact literature. Standard change-of-variable ingredients credited; no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d466/README.md](explorations/five-track-audit/g49-subleading/d466/README.md)
 
 <a id="d47"></a>
 ### D47 · Do the B and C contributions agree exactly at finite rank?

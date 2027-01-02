@@ -11229,3 +11229,351 @@ checked = "read"
 claim = "For the leading real rank-two marked D0/D4 worldline, the unbounded tangent separation sector with all other static variables bounded has a normalized absolute O(L⁻⁴) tail uniform in Fourier band and sufficiently small circumference."
 why = "Exact tangent SVD orbit factor, covariant conditional Gaussian and fully matched root mass, free skew shear with polynomial low-row control, and rare-path estimates. Hostile review checked the scoped argument and script verifies exact algebra."
 weak = "Constants depend on the bounds on all other static coordinates including the entire holonomy logarithm. No joint far-transverse or unbounded holonomy theorem. Standard oscillator and determinant ingredients; no physical string claim."
+
+[[result]]
+id = "R1325"
+exploration = "explorations/five-track-audit/g49-subleading/d447/README.md"
+status = "conditional"
+checked = "read"
+claim = "In the charge-one corrected rank-one polynomial zero-mode measure, every retained monomial at the one-bulk/three-open half-order has radial density O(ρ^(-7+E)) with E≤−2, hence a real C⁷ external momentum jet. The ordinary topology budget allows at most one nontrivial continuous external channel."
+why = "Exact dotted/mixed saturation counts and four-real-dimensional Gaussian fundamental moments, combined with canonical external and BCC string powers. The independent hostile reader passed the complete exact manuscript and independently reproduced all finite arithmetic checks. D425 derivative counting excludes degree-seven charged ordinary thresholds provided no lower charged local vertices."
+weak = "Conditional on complete common ground/auxiliary/ghost and ordinary massless subtraction, finite regular polynomial hard vertices and a matched real source chart. Full excited-state/vertical-cell sum, physical large-distance uniformity, lower charged vertex locality and complex-momentum matching still unproved; no physical half-order decision or priority claim."
+
+[[result]]
+id = "R1326"
+exploration = "explorations/five-track-audit/g49-subleading/d448/README.md"
+status = "proved"
+checked = "read"
+claim = "Within the standard equal-flux IIA D4 Clifford projector, the compressed anti-D0 charge has eigenvalues −M0 and M0(1−f²)/(1+f²), each eightfold, and the momentum overlap is 1/sqrt(1+f²). The fixed-charge isolated BPS collective measure has the factor (1+f²)^4 and the translational leading mass M0."
+why = "Independent elementary projector decomposition and exact rational 32×32 Clifford tests, source comparison and separate hostile algebra review."
+weak = "Known projector and related D391/D431 state-count normalization, not a priority claim. The Goldstino factor is a fixed collective-coordinate convention, not a physical marked string measure or proof of absence of a flux-dependent relative annulus."
+
+[[result]]
+id = "R1327"
+exploration = "explorations/five-track-audit/g49-subleading/d448/README.md"
+status = "conditional"
+checked = "read"
+claim = "In the common analytic hard-source family with BPS exponent a u/(1+u), leading prefactor 1+h u, and a=4πy, the order-1/a coefficient relative to the four-photon row is [−(n−2)(n−3)+(h−4)(n−2)]/a for 2n marks. The isolated-state h=4 gives the known conjectured eight-photon −2/a, but two moving particle trace prescriptions give opposite nonzero absolute four-photon corrections ±4/a while agreeing on these relative ratios."
+why = "Physical leading SWY W-Gaussian canonical source normalization, exact Taylor coefficient arithmetic, independently derived BPS Clifford/dispersion input, and the Gaussian momentum integral with either the fixed broken block or moving eigenvalue. Independently hostile-read, exact symbolic checks."
+weak = "Assumes the entire hard family is a common analytic source with no independent contacts, nonuniform light contribution or other flux prefactor; these are open. Relative ratios cannot settle the absolute four-photon normalization. Prior Green–Gutperle derivative conjecture already gives the eight-photon target. No physical marked order-g calculation."
+
+[[result]]
+id = "R1328"
+exploration = "explorations/five-track-audit/g49-subleading/d449/DISPLACEMENT.md"
+status = "proved"
+checked = "read"
+claim = "For a real common-DD separation χ with admissible disjoint BCC coordinate half-disks on a bordered worldsheet, the ground-normal-ordered classical factor is e^{-Sren}≤1; extra positive stubs yield e^{-2PLh}, h=|χ|²/(4π²α'). The finite-cutoff normal-DD squeezed/coherent oscillator tensor has a relative uniform majorant after sufficient stubs, with linear term norm²≤4Sren."
+why = "Independent half-disk and reflected disk Green-energy arguments, Gaussian Dirichlet-to-Neumann complement and Bargmann norm; separate hostile readers checked signs, normalisations and finite oscillator factors. Exact rational and independent finite numerical script."
+weak = "Real common-DD sector only; geometry determinants, other sectors, all-mode global gluing, and transformed external mixed-source coordinates are not implied. Standard conformal-radius and Gaussian ingredients; no priority claim."
+
+[[result]]
+id = "R1329"
+exploration = "explorations/five-track-audit/g49-subleading/d449/COLLARS.md"
+status = "conditional"
+checked = "read"
+claim = "Regular compact mixed free-matter collars admit a summable stub level majorant; canonical single long Ramond self-sew with compact lower disk has a midpoint X₀ normalized theta margin (and ordinary compact endpoint choices under the stated movability condition). With common compatible ghost/vertical chains and weighted hard kernels a finite differentiated hard graph has a uniform degree-seven jet."
+why = "Explicit oscillator Cauchy and Gaussian bounds, Jacobi half-period/product estimates, actual canonical picture budget, Schwinger and finite graph weighted norms. Separate hostile agents checked restrictions and script reproduces selected algebra."
+weak = "Does not prove the complete mixed coloured physical quantum chain, simultaneous degeneration corners, exceptional ghost/asymmetric picture transports, weighted matched physical vertices or near/far gluing. Not a physical half-order proof."
+
+[[result]]
+id = "R1330"
+exploration = "explorations/five-track-audit/g49-subleading/d449/SHELL.md"
+status = "conditional"
+checked = "read"
+claim = "At charge one the affine co-moving cutoff variation is the same translation radial shell with a derivative momentum delta and recoil term. For the stipulated leading reduced DHK/SWY real transverse supersymmetry source class this shell is O(R^-7), with first normal phase derivative O(R^-6); general additional dotted sources can give R^6 instead."
+why = "Exact target rotation and cutoff differentiation, SWY/Billò reduced Berezin saturation and radial Gaussian moments, explicit artificial marked growing shell. Hostile checked; finite exact exponent tests."
+weak = "No proof of the finite-string source inventory, BV boundary-current transport or physical on-shell tilt theorem. Artificial extra-dotted insertion is not a physical scattering counterexample."
+
+[[result]]
+id = "R1331"
+exploration = "explorations/five-track-audit/g49-subleading/d450/DISK-AUDIT.md"
+status = "proved"
+checked = "again"
+claim = "For the ordered on-shell coincident D3/D(−1) two-scalar mixed NS singlet disk, the full matched stripped amplitude is −1/2, with no linear momentum term. Switching PCOs changes the horizontal integral to +1/2; the exact vertical form z^x/(1−r) corrects the difference. SWY B.1 plumbing gives z=q/(4α_s²) in the D3 collar and its level-zero inverse-propagator contact +δ^x/2. Removing that entire graph instead gives a nonzero hard-vertex slope −log δ/2, canceled only by its complementary matching."
+why = "Independent half-integer boson and integer fermion mode derivation, actual raised mixed operator and vertical ξη ghost correlator, two explicit SWY sewing maps, absolute displacement mass and cubic magnitude checks; independent hostile reader verified the signs, powers, pictures and normalization. Exact symbolic and separate numerical tests passed."
+weak = "This is the specific on-shell singlet disk needed by D431's repaired conditional sector argument. Not a full physical half-order result or proof of P2/P3, source transport, general contour, or common hard subtraction. The horizontal constant was already in D431; standard vertical and sewn CFT methods are known. No novelty or specialist claim."
+
+[[result]]
+id = "R1332"
+exploration = "explorations/five-track-audit/g49-subleading/d450/NEUTRAL-LOGS-AUDIT.md"
+status = "conditional"
+checked = "again"
+claim = "Independent leading noncompact D3 EFT matching reproduces D431's six neutral logarithmic coefficients: in the D⁴F⁴, D²RF² and R² channels the open loop and bulk exchange each give (2π⁴,π/2,1/2), with the mixed bulk exchanged terms π/3 and π/6. All total ratios to the respective disk slopes are 6/(πy)."
+why = "Independent DBI, unitarity/anomaly, crossed graviton and bulk two-form tensor calculation, exact parameter/angular integral controls and separate read of the original D431 calculation. The two-form term was checked, not fitted to the target."
+weak = "Neutral leading low-energy log with stipulated common canonical normalization and noncompact matching. Not a string annulus finite-part calculation or charged coefficient. Cutoff-to-modulus matching remains conditional; the totals were anticipated by modular invariance. No novelty or specialist claim."
+
+[[result]]
+id = "R1333"
+exploration = "explorations/five-track-audit/g49-subleading/d451/SOURCE.md"
+status = "conditional"
+checked = "read"
+claim = "In the exact separated free mixed D(-1)/D3 common-DD oscillator family, the complete retained mixed level projector is covariantly fixed and the Ramond picture map is affine in displacement. The differentiated finite-stub homotopy fixes the complementary endpoint and numerator contacts; the geometric scalar NS and R mass Hessians cancel. A nonzero angular inverse-matrix/Yukawa derivative is lost by freezing sources when making the normal mass constant."
+why = "Actual SWY (2.16–26), (A.5–7), (A.44) and MSV canonical open homotopy; exact Clifford and determinant matrix calculation, Gaussian source derivative and transported dual-frame identities. Independent hostile reader verified the homotopy and angular inverse sign."
+weak = "Free quadratic geometry only. Physical finite-wave source matching, full interacting massive/vertical vertices, exceptional DD sector and arbitrary nonuniform cuts not established. No priority or physical half-order claim."
+
+[[result]]
+id = "R1334"
+exploration = "explorations/five-track-audit/g49-subleading/d451/GHOST-NORM.md"
+status = "conditional"
+checked = "read"
+claim = "On compact safe canonical lower sphere/disk/annulus cells, meromorphic beta-gamma Wick recursion and separated PCO residues give Gaussian-polynomial oscillator coefficient tensors with a normalised absolute majorant after sufficiently long positive-level stubs. Adaptive compact vertical packets share the bound. The R dual zero occupations satisfy linear positive-level bounds from the integrated or boundary ghost-number anomaly, allowing temporary zero-mode damping to be undone with reserved true-level stubs."
+why = "Explicit vacuum Green uniqueness, ordinary probe recursion, disjoint exact ghost residues and finite parts, compact safe paths, factorial-normalised Bargmann and exterior Gaussian bounds, canonical picture anomaly counts. Two independent hostile readers checked the scoped derivation; exact fixture script passed."
+weak = "Compact safe-cell and canonical picture assumptions only; not a proof of common physical section safety as stubs vary, degeneration-collar uniformity, interacting matter-twist vertices or marked source transport. Standard BCFT/Gaussian ingredients, no priority claim."
+
+[[result]]
+id = "R1335"
+exploration = "explorations/five-track-audit/g49-subleading/d452/TILT.md"
+status = "conditional"
+checked = "read"
+claim = "For a manifestly embedding-covariant local one-bulk-scalar/two-photon polynomial H, its first soft displacement jet at fixed hard photons is iP_i(k)H(P0)+O(k²), independent of ordinary ambient shell or tangent conservation extension. Maxwell and Landau–Yang prohibit the relevant pure-open virtual cubic quotients, and an allowed local scalar-to-virtual-displacement inverse-kinetic mixing can be removed covariantly with its contact."
+why = "Direct tangent/normal frame differentiation and recoil cancellation, exact cubic current constraints, codimension-six restricted bulk free two-point integral. Separate hostile reader independently checked scope and scripts, including directly projected momentum fixtures."
+weak = "Requires a common physical local embedding-covariant representative and proper matched source/LSZ subtraction; not a derivation of that representative from D-instanton SFT or an exact loop-level operator-mixing theorem. Standard symmetry ingredients; no priority claim."
+
+[[result]]
+id = "R1336"
+exploration = "explorations/five-track-audit/g49-subleading/d452/COUNTEREXAMPLE.md"
+status = "false"
+claim = "Full physical covariance and vanishing lower on-shell amplitudes guarantee the affine tilt identity for an arbitrarily defined hard-only coefficient."
+why = "A local noncovariant redefinition of an embedding variable in a covariant parent theory leaves the full contact/exchange amplitude identically zero but the finite stub split gives a nonzero explicit degree-seven hard-only slope -256i in the chosen units. Its complementary long inverse-kinetic quotient cancels it. Separate hostile reader reproduced the exact fixture."
+weak = "Formal local EFT counterexample to an inference, not a supersymmetric D3 physical counterterm or evidence of a defect in the true source chart."
+
+[[result]]
+id = "R1337"
+exploration = "explorations/five-track-audit/g49-subleading/d452/EXCEPTIONAL.md"
+status = "proved"
+checked = "read"
+claim = "Within the known coincident DD exceptional quartet and SWY normalised auxiliary contour, the Gaussian ratio is exp(-J²/C_D), J=±u/4 gives the real leading quartic damping, and every finite auxiliary moment of order m scales ε^(2m) in the retained weak-coupling chart. Canonical quartet vertices are finite fixed OPE coefficient extractions."
+why = "Direct primary Sen/SWY conventions and local BRST/BPZ check, exact Gaussian moment/scaling algebra, 45 independent complex-source numerical contour moments and separate hostile reader."
+weak = "Known quadratic finite-packet physics and its scoped bookkeeping consequence; no original normalisation or priority claim, no global positivity for arbitrary complex source and no transported beyond-leading physical gauge/measure proof."
+
+[[result]]
+id = "R1338"
+exploration = "explorations/five-track-audit/g49-subleading/d453/ANCHORED.md"
+status = "proved"
+checked = "again"
+claim = "An anchored affine rotation about the fixed D-instanton preserves the actual mixed ground gap. The physical free boundary tilt in the ND/DD strip has an exact nonzero ground-to-pair matrix element even at coincidence. Its co-moving short retained-to-excited matter factor includes the projector endpoint −f_T(h)J_e0 and is square summable uniformly h,T,N on the stated row; freezing the projector retains a false log² N norm divergence."
+why = "Actual SWY picture-raised scalar, tree geometric LSZ and mixed bosonic/fermionic Green overlap, finite-mode contact and Duhamel/sewing identities; two independent hostile readers reconstructed the transition and endpoint algebra. Exact symbolic and separate numerical projected-row/Laplace tests."
+weak = "Free real BCFT matter row in a transported spectral/picture chart, not the full heavy trace or ghost sum. Geometry is exact on co-moving finite cells, but the physical marked moduli chain, exceptional and vertical source contacts, nonlinear quantum LSZ and complete noncompact limits remain open. No physical half-order or priority claim."
+
+[[result]]
+id = "R1339"
+exploration = "explorations/five-track-audit/g49-subleading/d453/GAUGE-PENTAGON.md"
+status = "proved"
+checked = "read"
+claim = "The natural inherited external-mark lift of the canonical five-point cubic/quartic PCO occupation cloud differs from the target uncoloured edge cloud by total variation 1/3; two of 27 canonical three-cubic corner configurations have no external PCO. The detached canonical vertical spectator edge also has nonzero finite parts even for a parallel spectator."
+why = "Exact enumeration of edge and corner occupations, canonical ghost charge selection and ordered rational D394 fusion/parallel-spin calculation, finite-part fixture in both exterior orders and independent exact arithmetic execution."
+weak = "The discrete test rules out only the stated natural external-mark scheme, not existence of a complete uncoloured vertical section. Stripped detached coordinate finite parts are not physical common plumbing/CP/BV/retained contact or full gauge coefficient. No priority claim."
+
+[[result]]
+id = "R1340"
+exploration = "explorations/five-track-audit/g49-subleading/d454/README.md"
+status = "proved"
+checked = "again"
+claim = "For the pair-normalised ordinary local mixed NS primary one-photon disk at equal-magnitude active flux, the normal-ordered orbital term cancels the spin-charge shift epsilon. The full chiral two-state current is its zero-flux value times 1/(1+f²), up to a unitary ladder rephase. The exact D3 DBI quadratic Hessian gives instead 1/sqrt(1+f²) for canonically normalised hard waves about that finite background."
+why = "Direct mixed oscillator and spin charge calculation, actual boundary/gluing factors, Pesando bosonic form factor and Billo spin twists, exact arbitrary DBI fluctuation determinant and external-wave residue. Independent hostile audit and exact symbolic checks."
+weak = "Specified BCFT primary correlation and on-shell D3 wave, not both finite-angle mixed states simultaneously on shell; external radius and source/PCO transport are distinct. Prior bosonic form factor, spin twists and DBI are known; no priority claim, full physical charged measure or specialist validation."
+
+[[result]]
+id = "R1341"
+exploration = "explorations/five-track-audit/g49-subleading/d454/README.md"
+status = "conditional"
+checked = "again"
+claim = "If the rephased finite-angle mixed cubic equals a covariant derivative of the Cartesian spectral matrix T=arctan|f| n·σ/π, its angular comparison requires A_i=i a(f)(n×e_i)·σ with a=f/3+O(f³); the origin transverse curvature 2i ε_ijk σ_k/3 cannot be removed by a smooth commuting ambiguity. A flat retained-only unitary connection does not suffice under this identification. A source-free quantum factor remains invisible to the relative D448 rows."
+why = "Exact spectral and cubic derivatives, Pauli commutator and curvature, invariant commuting ambiguity, independent hostile checks. Separate concurrent one-particle strip derivation agrees with the connection but is not an identification of physical Fock/BPZ transport."
+weak = "Conditional source dictionary in smooth Cartesian retained-state frame; not the physical Berry curvature or an obstruction to full-string transport. Requires higher-state, BRST and contact/source matching. No physical absolute ordinary or half-order coefficient, novelty or specialist claim."
+
+[[result]]
+id = "R1342"
+exploration = "explorations/five-track-audit/g49-subleading/d455/README.md"
+status = "proved"
+checked = "again"
+claim = "The normalized near-zero mixed NS folded-strip cluster at finite active flux has A=i{1−sin(2πt)/(2πt)}(n×dn)·S/2, t=arctan|f|/π. Its changing-domain Green form equals dM+[A,M]=df·S/[π(1+f²)], matching D454's relative local cubic. For any real skew flux F, the endpoint form is i(1−F²)^−1/2 dF (1−F²)^−1/2/π. The finite symmetric-band noncentral Clifford lift gives the same connection."
+why = "Exact normalized folded modes and changing-domain integration by parts, noncommuting Cayley differential, spin lifts and vacuum compression; two hostile independent readers checked signs, primary source conventions and scope. Integrated matrix and exact Clifford fixtures also pass."
+weak = "Free longitudinal matter problem in one fixed folded ambient Hilbert-space identification and finite-band relative spin transport. Known spectra, Green identities and Berry ingredients. No priority, full infinite Fock/BPZ, interacting SFT source or physical charged coefficient claim."
+
+[[result]]
+id = "R1343"
+exploration = "explorations/five-track-audit/g49-subleading/d455/README.md"
+status = "proved"
+checked = "again"
+claim = "The naive ambient-field identity comparing the periodic and twisted mixed NS fermion modules fails the full Fock-unitarity criterion: one-way cross-polarization square norm per shifted eigenvalue μ is sin²(πμ) log N/π²+O(1), or 4 sin²(πt) log N/π²+O(1) for the complexified real active rank-four cluster."
+why = "Exact Fourier coefficient and triangular multiplicity with harmonic asymptotic; two independent hostile reviews and numerical cutoff checks. Established Shale–Stinespring criterion."
+weak = "Comparison with the periodic reference at nonzero finite shift; scalar one-way convention. Different BCFT modules/renormalised BCC pairings can exist. Not a Lorentz anomaly, obstruction to all source prescriptions, or full physical string result."
+
+[[result]]
+id = "R1344"
+exploration = "explorations/five-track-audit/g49-subleading/d456/P0-ANNULUS.md"
+status = "conditional"
+checked = "read"
+claim = "For the actual D447 separated P=0 Dinst/D3 annulus topology in a regular common compact geometric sewing prescription, the one- or two-tube closed corners have precisely one independent normal six-momentum. After subtracting the complete ordinary long massless graph, shifted massive times and the exact local-radius Gaussian for finite short projector rows give a fixed external complex momentum jet and exponential normal displacement envelope. The all-mixed open cycle and compact core have respective stretched-gap and harmonic-capacity suppression under the stipulated lower tensor bounds."
+why = "Stable graph incidence, exact 10D momentum routing, canonical projected empty-hole functional, D449/D451 compact norms with internal actual-length reserves, finite projector inclusion-exclusion, UHP image and sphere nonoverlap radii bounds, and Gaussian shift estimates. Independent hostile reviewer repaired the both-short damping inference and checked exact amended proof; executable fixtures pass."
+weak = "Chosen regular common generalized section, canonical massless/retained projector and physical source normalization not derived for the full physical amplitude. No uniformity claim in all P>=1 external BCC sectors or arbitrary off-shell schemes; no numerical coefficient, complete L, priority or specialist claim."
+
+[[result]]
+id = "R1345"
+exploration = "explorations/five-track-audit/g49-subleading/d456/S-WARD.md"
+status = "conditional"
+checked = "read"
+claim = "In the regular canonical light BV chart the chi antifield inverse BPZ factor epsilon^4 and unscaled linear global supersymmetry ghost have opposite ghost excess and therefore share a connected effective component on the chosen physical gauge slice. The Ward primitive retains r>=6 and its coefficientwise radial shell is bounded by epsilon^(8+r+E-1) R^(-7+E+j), E<=-1 for j<=7 through epsilon^12, vanishing at least R^-1; at a fixed physical radius it is beyond epsilon^12."
+why = "Explicit canonical chi/dual and ghost insertion conventions, stable-moduli plus vertical ghost count, complete auxiliary quartet and retained Berezin scaling, finite-cutoff shell power check. Independent hostile readers checked the ghost and shell argument; 10,530 and 43,688 exact arithmetic cases pass."
+weak = "Requires actual regular transported marked BV density and source, unit-normalized global supersymmetry solution in the effective vacuum and uniform remainder/collar control; QME alone does not establish S or closure of the physical half-order theorem. No priority or specialist claim."
+
+[[result]]
+id = "R1346"
+exploration = "explorations/five-track-audit/g49-subleading/d457/KILLING.md"
+status = "proved"
+checked = "again"
+claim = "In the canonical real free RNS/MSV pictures, the closed ghost-number-one affine Killing jet is BRST closed as a distribution. The tree one-open disk shifts only the normal D3 scalar with absolute relative length C=π√(α'/2)/2 per unit parameter, equal to its closed translation descent. The descended affine one-form gives exactly the anchored D3 scalar boundary action insertion including its fermion partner, while it vanishes on the fixed D(-1)."
+why = "Actual SWY BRST and PCO OPE, MSV dimension-zero disk and relative BPZ contraction, exact contour, reflection and distribution algebra. Separate hostile reader independently rederived every sign/normalisation, affine source projection and boundary current. Exact arithmetic fixtures."
+weak = "Free canonical BCFT and leading tree source only, distributional large gauge parameter. The nonlinear physical MSV source, marked PCO and retained endpoint chain, quantum normalization/LSZ and regularity at noncompact boundaries remain unresolved; no priority or physical half-order claim."
+
+[[result]]
+id = "R1347"
+exploration = "explorations/five-track-audit/g49-subleading/d457/PUSHFORWARD.md"
+status = "false"
+claim = "An exact unmarked quantum BV measure with a correctly calibrated tree scalar shift suffices to fix its complete nonlinear effective gauge-source transformation after eliminating heavy modes."
+why = "Boundary-free finite Gaussian heavy BV gauge toy obeys QME exactly, tree/empty shift one, but quantum pushforward gives δy=1+ησ²x². Exact BV measure pushforward relates the effective generator to the heavy conditional gauge insertion; independent hostile degree/sign/Gaussian calculation and symbolic fixture."
+weak = "Counterexample to a logical inference, not a physical string term or Lorentz anomaly. A geometrically matched source and complete nonlinear contact transport could restore the desired physical identity."
+
+[[result]]
+id = "R1348"
+exploration = "explorations/five-track-audit/g49-subleading/d457/S-CONTACT.md"
+status = "conditional"
+checked = "again"
+claim = "In the regular real zero-momentum symmetry-equivariant chart, the stipulated preserved-supercharge affine vacuum cohomology slots vanish; the surviving nonlinear m=2 ordinary cubic U contacts at relative half order all obey E≤−2 in the stated power ledger and are canceled massless quotients to be included in a common matched Ward scheme."
+why = "Actual canonical Ramond ghost contact, central T and GSO/Spin4×SU4 semirelative representation count; independent canonical antifield power ledger, exact four cubic channel enumeration and short/long homotopy partition. Two hostile readers checked affine and nonlinear scope."
+weak = "Requires actual regular preserved parameter and T-equivariant measure, no omitted negative marked sectors, common hard analyticity, no-boundary integration and matched vacuum/tadpole/LSZ. This is the unbroken-S Ward contact ledger, not a proof of the broken tilt or full quantum self-sew. No physical coefficient or priority claim."
+
+[[result]]
+id = "R1349"
+exploration = "explorations/five-track-audit/g49-subleading/d458/P1-ANNULUS.md"
+status = "conditional"
+checked = "read"
+claim = "In the actual canonical P=1 mixed NS W,Wbar plus one D3 wave annulus in a tame regular common geometrical sewing chart, there is at most one independent NN four-vector (cycle or separating bridge), or one closed normal six-vector plus at most one tangent four-vector. The exact two-BCC mixed image/radius factors and a normalized real compact covariance-circle argument give strict Gaussian damping from actual internal stubs for finite short projected ordinary rows. Under the stipulated compact/retained projection and source chart, the hard coefficient has a fixed tangent momentum jet through degree seven and a sufficient real-normal envelope; the retained product budget is r>=10 and E<=-6."
+why = "Direct half-integer oscillator Green and lifted disjoint-radius inequalities, general real free covariance smearing and pure NN neutral constant-mode correction, coloured graph incidence, actual finite light projector/common subtraction, and D447 radial moments. Independent hostile reader repaired the bridge topology, rederived radius factors and incidence proof, checked amended covariance and reproduced fixtures."
+weak = "Conditional on regular common generalized-section and canonical retained projection, tame transported external BCC source and coefficientwise weak-coupling chart; no general external inverse-stub, full physical source, P>=2 or complete locality theorem. No amplitude value, priority or specialist claim."
+
+[[result]]
+id = "R1350"
+exploration = "explorations/five-track-audit/g49-subleading/d458/P1-ANNULUS.md"
+status = "proved"
+checked = "again"
+claim = "For free real Euclidean scalar fluctuations on a compact regular bordered surface and disjoint admissible local coordinate discs, the point-plane-wave ground normal-order covariance is positive semidefinite (on the neutral charge form for a wholly Neumann constant-mode sector). Actual inward coordinate stubs L add alpha' L per closed local diagonal and 2alpha' L per boundary NN diagonal. Thus real momentum projected ground rows have a strict Gaussian in independent momenta with a positive internal stub reserve."
+why = "Harmonic local circle averages, Neumann image reflection, the Jensen logarithmic mean, neutral one-variable Poisson correction/reference subtraction, and positivity of real smeared Gaussian covariance. Independent reader rederived singular coefficients and the zero-mode qualification; direct mixed sphere-cover radius cases and shifted-circle fixtures pass."
+weak = "Free real matter and regular admissible geometry only, not chiral superghost positivity, an arbitrary source/coordinate chart, full oscillator numerator, or a physical string coefficient. Elementary established harmonic/positive covariance ingredients; no priority claim."
+
+[[result]]
+id = "R1351"
+exploration = "explorations/five-track-audit/g49-subleading/d459/README.md"
+status = "proved"
+checked = "again"
+claim = "For the large anchored rotation λ_R=ρ(r/R) Ωx, a longitudinal massless torque-dipole tensor with divergence −Ω′∂δ gives exact shell −2 Tr(ΩᵀΩ′) even though the metric variation tends to zero on regular tests. In the Gaussian regulator, full common long propagation gives −2||Ω||²(1+2L/R²)^(−d/2−1), its matched short term O(R^−2). Fixed tangent delta before the gauge limit, plane-wave packet limits and shrinking gaps give concrete nonuniform counterchecks. Continuous hard coefficients with suitable real Gaussian-growth bounds have a vanishing metric shell in full anchored or jointly tested momentum space; C¹ suffices for the linear gauge derivative limit."
+why = "Exact skew tensor and angular/distribution identities, Gaussian Fourier moments and full light-propagator split, explicit packet and tangent-delta counterchecks, independently hostile checked with exact fixtures."
+weak = "Mathematical massless longitudinal fixture, not a measured physical charged amplitude or anomaly. Hard regularity and common light subtraction are necessary inputs; cannot restrict tangent momenta before the distributional limit. Fixed-coupling continuity alone is not a uniform physical weak-coupling estimate."
+
+[[result]]
+id = "R1352"
+exploration = "explorations/five-track-audit/g49-subleading/d459/README.md"
+status = "conditional"
+checked = "again"
+claim = "For the extra unscaled metric B2,2 tilt mark in the stated canonical finite polynomial chart, explicit exponent r≥0 and relative budget two give E≤2, hence absolute retained moments through j=3. Even conservative budget four gives continuity and one moment. The P0 annulus with up to two bulk leaves has ≤2 stable spheres and only one independent six-normal momentum; the regular common projected D456 graph bound extends to the finite extra gauge puncture and supplies the Gaussian-test majorant."
+why = "Separate tilt/source normalization and topology cost, D447 exact odd saturation, closed tree incidence, actual short radius and deep reserved stub bounds including off-path coherent rows. Independent hostile check and exact tests."
+weak = "Conditional on absence of new negative source powers, enlarged regular common sections, retained physical chart and full massless/ground projectors. Not seven-jet control for B2,2, not a proof of all nonlinear BV/antifield markings, and no completed interacting physical tilt Ward." 
+
+[[result]]
+id = "R1353"
+exploration = "explorations/five-track-audit/g49-subleading/d459/GOLDSTINO.md"
+status = "proved"
+checked = "again"
+claim = "The zero-momentum canonical raised Ramond antifield on the mixed closed gauge/open D-instanton disk yields a nonzero Goldstino source projection of magnitude 1/4 in raw open BPZ units, matching SWY's θ=2πi tildeθ contour magnitude π/2. The reflected chiral combinations give the known preserved/broken relative signs."
+why = "Direct exceptional X0 contact on c0-marked tilde dual, exact bc/φ/spin/η∂ξ exponents, BPZ and disk coupling ratio, primary reflection and independent hostile review of all spin weights."
+weak = "Tree disk magnitude and relative reflected signs only; common absolute odd BPZ/cocycle sign not independently fixed. Known Goldstino mechanism, not quantum gauge correction or physical all-order Ward." 
+
+[[result]]
+id = "R1354"
+exploration = "explorations/five-track-audit/g49-subleading/d460/DISK-TREES.md"
+status = "proved"
+checked = "read"
+claim = "For a stable open degeneration tree of an actual mixed disk with 2P external BCC and at most one bulk mark, contract DD/mixed edges. There are C≤P Dinst-bearing quotient components, and independent tangent momenta have exact real dimension 4(C−1), since the pure D3 incidence rows are independent. If C=P, each mixed lower disk carries exactly two BCC; in P2 the single free q is on the unique NN path and its mixed endpoint disks each have one q-bearing seam and two BCC."
+why = "Even cyclic BCC incidence and mixed-subforest external flag count, tree contraction and exact vertex-edge conservation rank, signed divergence path basis. Independent hostile reader checked proof and finite source inventory; 17,897 parity-compatible tree distributions and exact incidence/Gram fixtures pass."
+weak = "Stable disk graph at fixed common instanton center, ordinary canonical open labels and at most one bulk mark. Necessary topological restrictions, not a statement any graph contributes nonzero amplitude or that physical source transport is established. No priority or specialist claim."
+
+[[result]]
+id = "R1355"
+exploration = "explorations/five-track-audit/g49-subleading/d460/DISK-TREES.md"
+status = "conditional"
+checked = "read"
+claim = "All P0–4 disk classes permitted by D447's finite power budget have jointly controlled projected tangent q Gaussian and degree-seven real retained jets in a regular common canonical geometric hard-section/tame source chart. Local-circle covariance and actual internal radii control even nonmaximal P3/P4 multi-BCC vertices; signed path momenta satisfy Σ|Q_i|²≤2Δmax Σ_NN|k_e−k^0_e|². For products containing P≥1 disk r≥4P+2,E≤2−4P, p<4P−3 residual geometric polynomial growth suffices at j=7, and fixed physical exterior coefficient is O(ε^(14+r))."
+why = "R1354 rank and exact signed divergence basis, D458 compact real matter covariance and finite projector inclusion-exclusion, D449/D451 all-level tensor/deep collar attenuation and D452 auxiliary packets, D447 source/retained ledger. Independent hostile review and exact finite graph/rank/source-power checks."
+weak = "Regular sewn generalized section, actual canonical retained/ordinary massless projectors and tame external BCC source/measure are hypotheses; full physical source and uniform weak-coupling expansion, remaining annuli/higher source-free topologies and L/S/T not established. No standalone physical coefficient or priority claim."
+
+[[result]]
+id = "R1356"
+exploration = "explorations/five-track-audit/g49-subleading/d461/EDGE-AUDIT.md"
+status = "proved"
+checked = "again"
+claim = "For the stated state-independent SWY-cubic-compatible quartic maps with alpha≥3, the five q=1 seams match their full local coordinates at the cyclic corners and form a simple counterclockwise embedded pentagon. Each seam's own dihedral collapse coordinate is <1/8, incompatible adjacent coordinates >7/8, and the two compatible coordinate derivatives have absolute lower bounds .88 and .8, making compatible crossing unique. In the fixed stripped normal spectator convention the attached four-form coefficient is kappa=+1/4 and the D394 vertical phase is common."
+why = "Exact fractional Möbius map identities and rational derivative/Lipschitz bounds, actual transverse q orientation, supercurrent Ward and ordered fermion contractions. Separate OpenAI researchers independently checked 270 maps, 90 rational seam fixtures, two vertical fixture values and odd regrouping parity."
+weak = "The q=1 compact boundary, chosen local section and stripped ghost/matter signs only. Does not prove global q<1 collar disjointness or the physical BPZ/Chan–Paton phase, full gauge period or quantum source. No priority or specialist claim."
+
+[[result]]
+id = "R1357"
+exploration = "explorations/five-track-audit/g49-subleading/d461/README.md"
+status = "numerical"
+checked = "again"
+claim = "For the specified compact five-open normal spectator vertex and one stripped cyclic word, the closed two-form reduces to its attached radius boundary integral minus the literal raw detached one-vertical primitive (primary Schiffer sign; direct generic-coordinate horizontal CFT audit). The exact ghost algebra and three-stub quadrature give oriented compact sums −0.3247114352, −1.4117494046, −3.7316963869 at alpha 3,5,8, respectively, with independent node/chart/route checks agreeing within the stated 2e-7 or 3e-6 tolerances. The compact value is nonzero and strongly stub dependent."
+why = "Actual chosen state-independent cubic/quartic section, D394 ghost form and exact two-vertical charge vanishing, finite-field independent six-route and projective-covariance check. Separate reviewers reran the raw author scripts and independently resolved the Schiffer sign using primary Sen conventions and the generic rational direct horizontal identity; the corrected harness passes full alternate clustered/straight Node quadrature and exact fixtures. The prior raw-plus inference is withdrawn in SIGN-AUDIT."
+weak = "A numerical compact vertex fixture in one normal polarization and cyclic word, not a certified rigorous error bound. Missing massive exchanges, retained ground/exceptional packets, parallel spectator/EOM subtraction and common absolute signed CP/BPZ transport. Not physical T2/T0, gauge period, c_half or a priority claim."
+
+[[result]]
+id = "R1358"
+exploration = "explorations/five-track-audit/g49-subleading/d462/GRAPH-RANK.md"
+status = "proved"
+checked = "again"
+claim = "For a connected charged stable boundary-labelled disk/sphere sewing graph, A=E_c−V_s and beta=E_o+E_c−V_d−V_s+1 obey A+beta=1−chi_ws. Ordinary normal dimension is 6A and tangent dimension 4(C−1+beta−beta_nonNN), with C charged quotient components after DD/mixed contraction. The mixed external BCC and closed cluster bounds give at most P tangent four-vectors for annulus P>=1, one for P0, A normal six-vectors; planar source-free chi_ws=−1 gives up to 20 total, one-handle pure Dinst boundary up to 10. Genuine P2 annulus attains 14 in the stated routing topology."
+why = "Exact Euler and incidence identities, mixed cycle and pure DD closed-cluster inequalities, ordinary boundary-label restrictions and compact-refinement conservation. Independent hostile reader rederived rank proof and reran 7,072 exact coloured fixtures, including stable q10/q14/q20 cases."
+weak = "Ordinary continuum momentum counting in specified canonical coloured graphs, not a nonzero amplitude or proof of source/PCO compatibility. Standard graph and target momentum conservation ingredients; no priority or specialist claim."
+
+[[result]]
+id = "R1359"
+exploration = "explorations/five-track-audit/g49-subleading/d462/GHOST-GENUS2.md"
+status = "conditional"
+checked = "again"
+claim = "On compact regular canonical doubled genus-two cells with two independent movable Abel sites per denominator (including the small-Hilbert reference when needed), the normalized beta-gamma inverse has the general theta/prime/sigma expression and index-zero NS/R bundle degree G−1. A finite list of mixed endpoint and separated seam contour conditions has a local generic nonvanishing margin, using Abel rank and a lowest-weight polytorus monomial. With canonical projection/stubs, this extends the finite compact oscillator norm to the residual annulus/Euler-minus-one hard bounds in a tame geometric source chart. The unmarked odd genus-two vacuum has six common-DD matter zero modes unsaturated by two PCOs."
+why = "Actual general-genus bosonized large-Hilbert correlation and Witten Ramond line, independently derived normalized beta-gamma sign/weights and RR inverse; compact theta/Abel rank, local polytorus, adaptive endpoint integral and residual power ledger. Two independent hostile readers checked exact amended scope; 342 picture/index/weight and 20,928 omission cases pass."
+weak = "Local regular safe chart with actual independent PCO/reference variables and allowable contour radii only; not global sewing compatibility, arbitrary external BCC inverse stub, full source/measure transport, marked odd-spin cancellation or complete charged locality/protection. Established general genus ghost and geometric ingredients; no priority or specialist claim."
+
+[[result]]
+id = "R1360"
+exploration = "explorations/five-track-audit/g49-subleading/d464/README.md"
+status = "conditional"
+checked = "again"
+claim = "In the D425 B1,3 comparison, finite-q physical BRST decoupling, actual preserved 16-supercharge B1,2 amplitude line with fixed leading normalization, canonical conversion/LSZ and a single continuous reduced B2,2 soft remainder suffice for the two displacement jets at each generic hard point. A geometric tree reference matches the lower hard f(s0),f'(s0); moving poles then give o(1) on the selected real null rays. The four-ray identities force the difference constant and first soft jet to vanish. A separately transported quantum affine gauge source or six-variable hard Taylor theorem for the enlarged B2,2 is unnecessary for this sufficient test."
+why = "Known LSWY B1,2 (2.48–49),(3.4) ratio and D425 four-ray argument, local covariant reference matching lower invariant germ, exact BRST conversion numerator, full ordinary finite-q gauge decoupling at matched quantum 1PI level. Three independent hostile reviews and exact algebra/recoil checks."
+weak = "Actual charge-sector finite-q Ward, corrected vacuum/LSZ, protected elementary normalization, analytic lower germ and common continuous reduced remainder after complete light Ward matching are hypotheses; no full locality or supersymmetry proof and no general higher-point or B2,1 tilt theorem, no microscopic c_half or priority claim."
+ 
+[[result]]
+id = "R1361"
+exploration = "explorations/five-track-audit/g49-subleading/d464/README.md"
+status = "conditional"
+checked = "again"
+claim = "For the finite-momentum NSNS gauge ghost and canonical normal χ* BV primitive in the regular charge-one D3/Dinst polynomial retained slice, the unscaled extra gauge mark has explicit r≥4 (canonical r≥8) after the common ghost-pair-connected topology sum. Through the unscaled B2,2 Ward target ε^10 (canonical ε^14), r+E−1≤2 implies E≤−1, radial shell R^-8 at zero derivatives or R^-1 through j≤7, and a strictly higher power at fixed nonzero geometric exterior radius. This is a bound for the local BRST flux rather than the larger ordinary metric-mark Taylor estimate."
+why = "SWY/D457 actual NSNS gauge state and canonical closed/normal dual normalizations, D456 ghost excess topology with χ* and Λ on same hard component, D447 scaled retained odd saturation and finite-ledger exterior power. MSV quantum self-sews and Sen charge/shifted-1PI Ward mechanism retain their actual contacts. Independent hostile check and exact power fixtures."
+weak = "Conditional on the actual common geometric/BV hard source family, all retained and ordinary projectors, gauge/measure slice, no new negative source weights and uniform physical remainder. Does not prove full finite-q BRST identity or R1360 continuity, large-gauge matching, L or S."
+
+[[result]]
+id = "R1362"
+exploration = "explorations/five-track-audit/g49-subleading/d466/EXTERNAL-STUB.md"
+status = "proved"
+checked = "again"
+claim = "In the specified canonical geometrical separated finite retained mixed chart, an inward external radius dilation L multiplies W and mu primary insertions by e^(-Lh); preserving the insertion requires new coefficients e^(Lh) times old and field Jacobian e^(4Lh). Transforming both kinetic terms, quartic, Yukawa, auxiliary and finite source polynomial preserves the integrated coefficient at each real displacement, including all background derivatives by a retained superdivergence. At zero active flux the transformed fixed-prime photon derivative is e^(-2Lh)(1−2Lh) times the original current, with the analogous exact scalar/R Hessian and BV cotangent/source partners."
+why = "Actual SWY mixed NS/R weights and Gaussian normalization, opposite even/Berezin Jacobians, finite change of real and odd variables with quartic damping, rank-one Gaussian auxiliary, derived scalar and covariant matrix/Duhamel derivatives and density divergence. Independent hostile review checked actual state/weight and source signs, BV cotangent and odd measure; exact symbolic fixtures pass."
+weak = "Finite linear radius comparison in one chosen geometrical retained chart, not the actual nonlinear coincident OSFT-to-separated BCFT source or fixed-kinetic string stub deformation. Physical source/LSZ/PCO chain and global Ward/matching remain open. Known finite density change and BCFT weights; no priority or specialist claim."
+
+[[result]]
+id = "R1363"
+exploration = "explorations/five-track-audit/g49-subleading/d466/EXTERNAL-STUB.md"
+status = "false"
+claim = "The inverse external mixed radius source factor can be inserted while holding the original retained action and density fixed without spoiling the real radial moment."
+why = "Actual SWY leading lambda/mu saturation gives u^4, scalar mark u and W volume u du imply r^5 integral u^6 exp(−a u²−r²u), asymptotic 720 r^−9 up to fixed normalization. A lone e^(2Lr²) factor makes this exact positive tail divergent; complete chart substitution removes it. Independent hostile proof and symbolic radial fixtures."
+weak = "Countermodel to a frozen-coordinate source shortcut, not an actual missing physical string diagram, a physical contour anomaly or a determination of the half-order coefficient."
