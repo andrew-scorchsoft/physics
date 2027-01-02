@@ -1,0 +1,3 @@
+mirror + conj(half): 1 centre 1.6726346478334305e-11
+mirror + conj(half): 1 ring 1.148099710811472e-13
+mirror + conj(half): 2 centre 4.787048115361877e-16

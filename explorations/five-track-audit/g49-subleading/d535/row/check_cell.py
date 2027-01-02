@@ -12,6 +12,7 @@ BLESS={1:-4.41925971e-8,2:0.}                     # ../projector, sigma=-1
 PK,PV=-3.194980381e-4,-2.21468107e-7              # left poles of X0 K and X0 K_v
 REC={(1,'fill'):3.5943422e-4,(1,'collar'):-3.201601e-5,(2,'fill'):6.75051439e-3,(2,'collar'):4.7137996e-4}
 POLE={'fill':-2.9807582e-4,'collar':-2.120046e-5}
+BLIND={1:-3.2741422e-4,2:-7.22189576e-3}; BLINDPOLE=-3.1927657e-4   # ../blind, direct 3-d quadrature, one overall sign for both words
 def part(word,name):
     import cell_boundary as cb, cell_necks as cn
     ch=cb.chain; f=lambda *a,**k:[c for c in ch(*a,**k) if c[-1]==(name=='fill')]; cb.chain=f; cn.chain=f
@@ -26,6 +27,9 @@ def assemble():
         print('word',w,'boundary %.9f  -L4[X0K]+L4[X0Kv]+contact %.9f  vertical part %.3e vs %.3e'%(c,e,c+LX0K[w],LX0KV[w]+BLESS[w]))
         assert abs(c-e)<2e-8
         assert abs(c-(-LX0K[w]-LX0KV[w]-BLESS[w]))>1e-6    # sigma=+1 excluded
+        assert abs(e+BLIND[w])<2e-10                        # blind direct integral
+        if w==1: assert abs(e-BLESS[w]+BLIND[w])>4e-8       # dropping the b-less contact is excluded
+    assert abs(-PK+PV+BLINDPOLE)<2e-10
     p=POLE['fill']+POLE['collar']; print('left pole %.10f vs %.10f'%(-p,-PK+PV)); assert abs(-p-(-PK+PV))<2e-9
     print('word1-word2 = %.9f i'%(-LX0K[1]+LX0KV[1]+BLESS[1]+LX0K[2]-LX0KV[2]-BLESS[2])); print('PASS')
 if __name__=='__main__':
