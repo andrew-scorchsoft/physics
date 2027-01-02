@@ -6420,3 +6420,19 @@ searched = "2 January 2027: related.py mixed NS flux spectral connection and twi
 notes = "explorations/five-track-audit/g49-subleading/d455/README.md"
 outcome = "The changing-domain normalized free NS matter cluster gives the exact finite-angle projected connection required by D454, and the general endpoint form is the open-metric vielbein dressing. The noncentral finite-band Clifford lift is exact. Naive common periodic Fock transport instead fails the Hilbert–Schmidt criterion logarithmically. These results calibrate the relative free source and rule out one naive lift, not full interacting BRST/BPZ transport (R1342, R1343)."
 verdict = "partial"
+
+[[direction]]
+id = "D456"
+title = "Can the actual separated-boundary hard annulus and marked SUSY radial shell be controlled?"
+status = "done"
+question = "Can the D447 P=0 separated Dinst/D3 annulus's one- and two-neck corners admit a common projected uniform degree-seven bound, and does the canonical chi-antifield/global supersymmetry primitive have a vanishing radial shell?"
+why = "D449 and D451 supplied compact matter/ghost estimates but not their long-corner combination. D452 checked actual exceptional packets and D453 exposed a missing microscopic endpoint contact. D431 requires L and S independently."
+first = "Enumerate the actual P=0 annulus stable graphs with the finite marked budget, compute the exact normal momentum routing and shifted Gaussian bound, and derive the marked BV ghost/coupling shell ledger using the canonical dual normalization."
+kill = "A noncompact unsuppressed mixed/closed ground, a remaining ordinary massless contact after full subtraction, an unbounded finite projected normal row, or an extra unbalanced ghost/coupling weight would invalidate this scoped bound."
+from = ["R1328", "R1329", "R1330", "R1334", "R1337", "R1338"]
+spark = "Andrew wanted continuing native Dot attacks on the exact remaining physical hypotheses while independent source calculations progress."
+closest = "D447, D449, D451–453 and D421 PROJECTED; SWY 2602.21281v1; MSV 1907.10632v2 §§2,5; Sen 1508.02481v2, 2407.06278v2; Sen–Zwiebach 2405.19421v2."
+searched = "2 January 2027: tools/active.py and related.py, primary geometric sewing, D-instanton zero modes/ghost and supersymmetry, disk and sphere local radius bounds. No priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d456/README.md"
+outcome = "R1344: under regular common geometric sewing and projected canonical compact lower tensor inputs, actual separated P=0 annulus closed/open/compact corners obey a fixed external momentum jet and displacement envelope; strict finite projected both-short normal Gaussian from image and local-radii factors repairs a loose-stub argument. R1345: conditional canonical marked SUSY BV primitive retains r≥6 and shell R^-1 or better for j≤7, beyond epsilon^12 near fixed physical radius. Physical full source, global symmetry solution, remaining mixed sectors and matching remain open."
+verdict = "partial"

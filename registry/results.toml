@@ -11399,3 +11399,21 @@ checked = "again"
 claim = "The naive ambient-field identity comparing the periodic and twisted mixed NS fermion modules fails the full Fock-unitarity criterion: one-way cross-polarization square norm per shifted eigenvalue μ is sin²(πμ) log N/π²+O(1), or 4 sin²(πt) log N/π²+O(1) for the complexified real active rank-four cluster."
 why = "Exact Fourier coefficient and triangular multiplicity with harmonic asymptotic; two independent hostile reviews and numerical cutoff checks. Established Shale–Stinespring criterion."
 weak = "Comparison with the periodic reference at nonzero finite shift; scalar one-way convention. Different BCFT modules/renormalised BCC pairings can exist. Not a Lorentz anomaly, obstruction to all source prescriptions, or full physical string result."
+
+[[result]]
+id = "R1344"
+exploration = "explorations/five-track-audit/g49-subleading/d456/P0-ANNULUS.md"
+status = "conditional"
+checked = "read"
+claim = "For the actual D447 separated P=0 Dinst/D3 annulus topology in a regular common compact geometric sewing prescription, the one- or two-tube closed corners have precisely one independent normal six-momentum. After subtracting the complete ordinary long massless graph, shifted massive times and the exact local-radius Gaussian for finite short projector rows give a fixed external complex momentum jet and exponential normal displacement envelope. The all-mixed open cycle and compact core have respective stretched-gap and harmonic-capacity suppression under the stipulated lower tensor bounds."
+why = "Stable graph incidence, exact 10D momentum routing, canonical projected empty-hole functional, D449/D451 compact norms with internal actual-length reserves, finite projector inclusion-exclusion, UHP image and sphere nonoverlap radii bounds, and Gaussian shift estimates. Independent hostile reviewer repaired the both-short damping inference and checked exact amended proof; executable fixtures pass."
+weak = "Chosen regular common generalized section, canonical massless/retained projector and physical source normalization not derived for the full physical amplitude. No uniformity claim in all P>=1 external BCC sectors or arbitrary off-shell schemes; no numerical coefficient, complete L, priority or specialist claim."
+
+[[result]]
+id = "R1345"
+exploration = "explorations/five-track-audit/g49-subleading/d456/S-WARD.md"
+status = "conditional"
+checked = "read"
+claim = "In the regular canonical light BV chart the chi antifield inverse BPZ factor epsilon^4 and unscaled linear global supersymmetry ghost have opposite ghost excess and therefore share a connected effective component on the chosen physical gauge slice. The Ward primitive retains r>=6 and its coefficientwise radial shell is bounded by epsilon^(8+r+E-1) R^(-7+E+j), E<=-1 for j<=7 through epsilon^12, vanishing at least R^-1; at a fixed physical radius it is beyond epsilon^12."
+why = "Explicit canonical chi/dual and ghost insertion conventions, stable-moduli plus vertical ghost count, complete auxiliary quartet and retained Berezin scaling, finite-cutoff shell power check. Independent hostile readers checked the ghost and shell argument; 10,530 and 43,688 exact arithmetic cases pass."
+weak = "Requires actual regular transported marked BV density and source, unit-normalized global supersymmetry solution in the effective vacuum and uniform remainder/collar control; QME alone does not establish S or closure of the physical half-order theorem. No priority or specialist claim."

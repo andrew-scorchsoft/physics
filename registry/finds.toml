@@ -7204,3 +7204,11 @@ why = "Exact combination of known mixed NS gluing, changing-domain connection an
 [[skip]]
 result = "R1343"
 why = "Explicit application of established Shale–Stinespring implementability to the fractional-mode Fourier frame. A concrete restriction on a naive transport prescription, not a physical anomaly or priority claim."
+
+[[skip]]
+result = "R1344"
+why = "Topology-specific scoped hard annulus bound using established geometric sewing, free Gaussian radii and projected tensor methods. Common full physical source remains open; no priority claim."
+
+[[skip]]
+result = "R1345"
+why = "Conditional canonical BV source and retained shell power diagnostic, not proof of global quantum supersymmetry or a standalone priority claim."

@@ -382,6 +382,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D453 · Does the actual affine mixed strip select the covariant retained source?](#d453) | Done | Can a physical anchored D3 affine shape perturbation in mixed D3/D(-1) BCFT be related to the co-moving hard source, and what endpoint contacts must a marked gauge five-cell carry? |
 | Not yet | [D454 · What does the actual finite-angle mixed NS photon cubic say about physical source normalisation?](#d454) | Done | At fixed physical equal-magnitude active flux, does the ordinary finite-angle one-photon mixed NS disk agree with a common hard source derivative, and can its normalisation distinguish the absolute one-particle trace rows? |
 | Not yet | [D455 · Can the actual mixed-strip mode connection explain the finite-angle angular source?](#d455) | Done | Does the normalized free mixed NS strip mode cluster give the non-flat projected connection needed by D454, and can this transport be lifted to a common full Fock module? |
+| Not yet | [D456 · Can the actual separated-boundary hard annulus and marked SUSY radial shell be controlled?](#d456) | Done | Can the D447 P=0 separated Dinst/D3 annulus's one- and two-neck corners admit a common projected uniform degree-seven bound, and does the canonical chi-antifield/global supersymmetry primitive have a vanishing radial shell? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
 | Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
@@ -5921,6 +5922,22 @@ Does the normalized free mixed NS strip mode cluster give the non-flat projected
 - **What we saw:** D454's angular diagnostic asks whether another mode supplies the missing projected connection, during Andrew's parallel Dot request.
 - **Closest published work:** D345 SOURCE, D453, D454; Billo et al. hep-th/0511036v2 (3.27–33); Seiberg–Witten hep-th/9908142v3 (5.6, 5.11–13); Shale–Stinespring JMM 14 (1965), 315–322. Searched: 2 January 2027: related.py mixed NS flux spectral connection and twisted Clifford Berry frame, primary mixed gluing, interval and D-brane Berry sources, CAR implementability. Limited prior-art search, no priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d455/README.md](explorations/five-track-audit/g49-subleading/d455/README.md)
+
+<a id="d456"></a>
+### D456 · Can the actual separated-boundary hard annulus and marked SUSY radial shell be controlled?
+
+**Not scored yet · Done**
+
+Can the D447 P=0 separated Dinst/D3 annulus's one- and two-neck corners admit a common projected uniform degree-seven bound, and does the canonical chi-antifield/global supersymmetry primitive have a vanishing radial shell?
+
+- **Why it matters:** D449 and D451 supplied compact matter/ghost estimates but not their long-corner combination. D452 checked actual exceptional packets and D453 exposed a missing microscopic endpoint contact. D431 requires L and S independently.
+- **First step:** Enumerate the actual P=0 annulus stable graphs with the finite marked budget, compute the exact normal momentum routing and shifted Gaussian bound, and derive the marked BV ghost/coupling shell ledger using the canonical dual normalization.
+- **What would kill it:** A noncompact unsuppressed mixed/closed ground, a remaining ordinary massless contact after full subtraction, an unbounded finite projected normal row, or an extra unbalanced ghost/coupling weight would invalidate this scoped bound.
+- **How it ended:** R1344: under regular common geometric sewing and projected canonical compact lower tensor inputs, actual separated P=0 annulus closed/open/compact corners obey a fixed external momentum jet and displacement envelope; strict finite projected both-short normal Gaussian from image and local-radii factors repairs a loose-stub argument. R1345: conditional canonical marked SUSY BV primitive retains r≥6 and shell R^-1 or better for j≤7, beyond epsilon^12 near fixed physical radius. Physical full source, global symmetry solution, remaining mixed sectors and matching remain open.
+- **Grows from:** [R1328](RESULTS.md#r1328), [R1329](RESULTS.md#r1329), [R1330](RESULTS.md#r1330), [R1334](RESULTS.md#r1334), [R1337](RESULTS.md#r1337), [R1338](RESULTS.md#r1338)
+- **What we saw:** Andrew wanted continuing native Dot attacks on the exact remaining physical hypotheses while independent source calculations progress.
+- **Closest published work:** D447, D449, D451–453 and D421 PROJECTED; SWY 2602.21281v1; MSV 1907.10632v2 §§2,5; Sen 1508.02481v2, 2407.06278v2; Sen–Zwiebach 2405.19421v2. Searched: 2 January 2027: tools/active.py and related.py, primary geometric sewing, D-instanton zero modes/ghost and supersymmetry, disk and sphere local radius bounds. No priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d456/README.md](explorations/five-track-audit/g49-subleading/d456/README.md)
 
 <a id="d47"></a>
 ### D47 · Do the B and C contributions agree exactly at finite rank?

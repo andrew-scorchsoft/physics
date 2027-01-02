@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (137 records)
+- [R1201-1400](RESULTS-1201-1400.md) (139 records)
 
 ## Index
 
@@ -1312,6 +1312,8 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1341"></a> [R1341](RESULTS-1201-1400.md#r1341) | If the rephased finite-angle mixed cubic equals a covariant derivative of the Cartesian spectral matrix T=arctan|f| n·σ/π, its angular comparison… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d454/README.md) |
 | <a id="r1342"></a> [R1342](RESULTS-1201-1400.md#r1342) | The normalized near-zero mixed NS folded-strip cluster at finite active flux has A=i{1−sin(2πt)/(2πt)}(n×dn)·S/2, t=arctan|f|/π. Its changing-domain Green form equals dM+[A,M]=df·S/[π(1+f²)], matching D454's relative local cubic. For any real skew flux F, the endpoint form is i(1−F²)^−1/2 dF (1−F²)^−1/2/π. The finite symmetric-band noncentral Clifford lift gives the same connection. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d455/README.md) |
 | <a id="r1343"></a> [R1343](RESULTS-1201-1400.md#r1343) | The naive ambient-field identity comparing the periodic and twisted mixed NS fermion modules fails the full Fock-unitarity criterion: one-way… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d455/README.md) |
+| <a id="r1344"></a> [R1344](RESULTS-1201-1400.md#r1344) | For the actual D447 separated P=0 Dinst/D3 annulus topology in a regular common compact geometric sewing prescription, the one- or two-tube closed… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d456/P0-ANNULUS.md) |
+| <a id="r1345"></a> [R1345](RESULTS-1201-1400.md#r1345) | In the regular canonical light BV chart the chi antifield inverse BPZ factor epsilon^4 and unscaled linear global supersymmetry ghost have opposite… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d456/S-WARD.md) |
 
 ## Details
 
