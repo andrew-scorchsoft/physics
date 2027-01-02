@@ -7110,3 +7110,17 @@ searched = "2 January 2027: actual ordered ghost and reflected canonical chain i
 notes = "explorations/five-track-audit/g49-subleading/d498/README.md"
 outcome = "R1430: exact opposite finite projected ghost words −P,0. R1431: both actual marked ratios −4P match the conditional a=b probe and sum to earlier vector ratio; full quantum gauge map/Haar density undetermined."
 verdict = "partial"
+
+[[direction]]
+id = "D511"
+title = "Does the actual common dotted two-current supercharge supply the second-order BV premise?"
+status = "active"
+question = "Normalize the current anticommutator, exact canonical-picture homotopy, and the actual second-order sewn source contact; separate free closure from nonlinear quantum Ward."
+why = "The conditional scalar cohomology theorem requires the extended master equation through two supersymmetry ghosts, not just the one-current on-shell identity."
+first = "Read actual SWY common charges and spin OPE, derive canonical NS/R double charge and picture-zero current including BRST ghost contact, then test short/long sewing and retained-state boundary."
+kill = "Wrong spin/gluing phase, treating a picture-changed current as equal off shell without its homotopy, or claiming a nonlinear quantum Ward from free contour algebra."
+from = ["R1344", "R1345", "R1347", "R1348"]
+spark = "Actual primary two-current identity behind the conditional scalar Ward theorem."
+closest = "D370,D451,D456,D457,D459; SWY 2602.21281v1 (2.21),A.25–44; MSV 1907.10632v2; Sen 1508.02481v2."
+searched = "2 January 2027: prior affine supersymmetry and parity tests, actual primary current/BRST and sewing conventions. No priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d511/README.md"
