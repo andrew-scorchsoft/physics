@@ -164,7 +164,7 @@ The geometric KK convention in section 1 gives, for \(k\ne0\),
 (-\textstyle\sum\log m^2)_k=2\sigma_{-1}(|k|)e^{-2\pi|k|y},\qquad
 (\textstyle\sum m^{-2})_k=\frac{V}{2\pi}\sigma_{-1}(|k|)e^{-2\pi|k|y}.
 \]
-The second identity follows from the same Poisson integral with \(t^0\) instead of \(t^{-1}\), i.e. the ratio \(V/(4\pi)\) for the two integral kernels at a fixed divisor pair. The next/leading ratio of the *full fixed-area bubble Taylor coefficients* is therefore \(V/(24\pi)\). Equivalently, using \(ds/s^2=\beta\,d\beta/(2m^2)\), the full-to-one-scalar ratio at the next derivative is \(30(1/3)/(1/7)=70\), not 30. Fixed-area numerics independently reproduce these expressions (see reproducibility below).
+The second identity follows from the same Poisson integral with \(t^0\) instead of \(t^{-1}\), giving the ratio \(V|d|/(4\pi|b|)\) for an individual pair. Summing over \(db=k\) interchanges the two divisors \(d,b\), so the ratio of the two charge coefficients is \(V/(4\pi)\). The next/leading ratio of the *full fixed-area bubble Taylor coefficients* is therefore \(V/(24\pi)\). Equivalently, using \(ds/s^2=\beta\,d\beta/(2m^2)\), the full-to-one-scalar ratio at the next derivative is \(30(1/3)/(1/7)=70\), not 30. Fixed-area numerics independently reproduce these expressions (see reproducibility below).
 
 For an IIB Einstein-frame comparison, write \(\rho=R_B/\ell_s\), \(g_A=g_B/\rho\), \(R_A=\ell_s/\rho\), \(R_{11}=g_A\ell_s\), and \(V=(2\pi)^2R_AR_{11}\). The metric rescaling yields \(V_E=g_B^{-1/2}V\), and \(V_E/\alpha'=(2\pi)^2\sqrt{g_B}/\rho^2\) at fixed \(g_B=1/y\). In the dimensionless Einstein variable \(t_E=\alpha' s_E/2\) the naive ratio inherited purely from this bubble is
 \[
