@@ -7784,3 +7784,11 @@ why = "Actual chosen lower tree for a particular attached source primitive, not 
 [[skip]]
 result = "R1493"
 why = "Explicit local collar and required relative-projector ghost boundary with uncomputed paired normalization and remaining source cells."
+
+[[skip]]
+result = "R1498"
+why = "Specified actual active chart gauge/source vertex and normalized retained factorization, independent mass-stub comparison; not a priority or physical H2 claim."
+
+[[skip]]
+result = "R1499"
+why = "Explicit signed correction of earlier raw-to-action conversions and conditional determinant comparison; no physical gauge-period, half-order or priority claim."
