@@ -137,9 +137,11 @@ At a selected colour $\ell$ the weight is
 $\prod_{j\ne\ell}R(x_\ell-x_j)$, and the characteristic polynomial of the heavy holomorphic insertion is the polynomial part at infinity of $P(z)R(x_\ell-z)$. This is not a contour shift of the unmodified determinant. Normal-ordering coefficients remain those of the free Gaussian model.
 
 Let $D_\ell$ be the holomorphic normal-ordered determinant evaluated using the dressed character, with the same normal-ordering coefficients as $D$. Define $w_\ell=\prod_{j\ne\ell}R(x_\ell-x_j)$ and, for $U(N)$, explicitly
-$
- J_N(A,B;y)=\frac{\langle D(x)\sum_\ell w_\ell D_\ell(x)\rangle_N}{\langle D(x)^2\rangle_N}-\left\langle\sum_\ell w_\ell\right\rangle_N.
-$
+
+```math
+J_N(A,B;y)=\frac{\langle D(x)\sum_\ell w_\ell D_\ell(x)\rangle_N}{\langle D(x)^2\rangle_N}-\left\langle\sum_\ell w_\ell\right\rangle_N.
+```
+
 The traceless prescription uses its own determinant and Gaussian measure, treated in section 6. The connected sum, interpreted through its regular continuation at coincident eigenvalues, is symmetric in $A,B$. Equations (3.1)–(3.4) yield
 
 ```math
