@@ -5573,7 +5573,7 @@ At charge one, calculated directly from strings, is there a first correction of 
 - **Why it matters:** Duality says there is none, and no direct calculation has tested it. D419, D425 and D390 tie the four-photon term to this one, so the answer fixes both. A non-zero value would contradict a duality prediction used since 1999.
 - **First step:** Take two closed-string discs on the D(-1) with no photons. At first relative order add the D(-1)-D3 cylinder, the disc carrying both gravitons, and the measure, all with the fixed-Einstein-scale subtraction of D379. Start from D381 GG-ABSOLUTE for the leading term. Use shear polarisations along the brane with momenta off it, so the tensor doesn't vanish.
 - **What would kill it:** A finite number with no matching partner from the same string vertices is not an answer. Nor is agreement obtained by dropping a boundary term.
-- **How it ended:** No full string calculation. Three limits without light stretched strings each give zero for the R² √g_B term, if string vertices are analytic across the crossover between them (MICRO-CURVATURE). Separately, charged locality and gauge invariance exclude any power series (R1313). A direct calculation at the joint collision is still missing.
+- **How it ended:** No full string calculation. Three limits without light stretched strings each give zero for the R² √g_B term, if string vertices are analytic across the crossover between them (MICRO-CURVATURE). Separately, charged locality and gauge invariance exclude any power series (R1314). A direct calculation at the joint collision is still missing.
 - **Grows from:** [R1295](RESULTS.md#r1295), [R1000](RESULTS.md#r1000)
 - **What we saw:** The photon calculation in D390 stalled on how picture changers sit beside photons. This coefficient has no photons, and the graviton test says it holds the same number.
 - **Closest published work:** Green and Gutperle hep-th/0002011 §7 give the leading term only. Bachas, Bain and Green hep-th/9903210 §4 and Compagnin et al. 2612.27028 get the full function from an M5 loop. Searched: 2 January 2027: D390 REVIEW-TRANSFER and PRIOR-TRANSFER. No direct calculation of the first correction found.
@@ -5589,7 +5589,7 @@ Wrap a D3-brane on K3, or on a divisor in a flat six-torus. Does the exact super
 - **Why it matters:** It would test the graviton-photon tie at both ends, without soft particles, S-duality or an M5 loop, and decide whether the charge-two weight is 1 or 3/2.
 - **First step:** Check that the disk operator equals the Chern density that the D-instanton zero modes give, then compare the logarithm of the known K3 and T⁶ indices with the charged local action at large volume.
 - **What would kill it:** A charged local term that the index sees but scattering does not, or the reverse, with no symmetry reason to exclude it. Or an index that depends on the coupling.
-- **How it ended:** Yes, given one identification. The disk density is c₂(T)−c₂(N), and counts on K3, a T⁶ divisor and a rigid ℙ² all agree with σ₋₁(k), so 3/2 at charge two. K3 and T⁶ alone are not enough. That the log of the count is the local scattering action is assumed, not derived (R1315, R1316).
+- **How it ended:** Yes, given one identification. The disk density is c₂(T)−c₂(N), and counts on K3, a T⁶ divisor and a rigid ℙ² all agree with σ₋₁(k), so 3/2 at charge two. K3 and T⁶ alone are not enough. That the log of the count is the local scattering action is assumed, not derived (R1316, R1317).
 - **Grows from:** [R1295](RESULTS.md#r1295), [R1256](RESULTS.md#r1256), [R748](RESULTS.md#r748)
 - **What we saw:** D399 stopped because the Hilbert-scheme count does not vanish on a product of curves. The D-instanton zero modes also see the normal bundle, and the corrected density does vanish there.
 - **Closest published work:** Bachas, Bain and Green hep-th/9903210 §2 use a K3-wrapped brane to fix the disk term only. Maldacena, Moore and Strominger hep-th/9903163 give the T⁶ index. D399 MACRO-SCOUT is ours. Searched: 2 January 2027: related.py with six phrasings. Full prior-art search under way.
@@ -5605,7 +5605,7 @@ Once linear supersymmetry, broken translations and tilts, and locality are impos
 - **Why it matters:** A BPS count on a wrapped brane cannot tell such terms apart from the physical ones. Excluding them turns the count into a statement about scattering.
 - **First step:** Classify the one-bulk four-open amplitude and the three-bulk amplitude at this order, then try to build a consistent counterexample.
 - **What would kill it:** An explicit tower of amplitudes that passes every symmetry and changes one coefficient alone.
-- **How it ended:** Under charged locality, yes for R² by gauge invariance, and for D⁴F⁴ through the tilt transfer. Linear supersymmetry alone, or translations alone, do not do it. At two more derivatives the stu term stays free. Charged locality is the assumption we could not remove (R1313, R1314, R1320).
+- **How it ended:** Under charged locality, yes for R² by gauge invariance, and for D⁴F⁴ through the tilt transfer. Linear supersymmetry alone, or translations alone, do not do it. At two more derivatives the stu term stays free. Charged locality is the assumption we could not remove (R1314, R1315, R1321).
 - **Grows from:** [R1295](RESULTS.md#r1295)
 - **What we saw:** D399 found that an Euler term can hide a change in the four-open term on a curved brane. A charged Euler term has an axiodilaton leg, so scattering should see it.
 - **Closest published work:** D425 TRANSFER, D390 BLIND-TRANSFER and REVIEW-TRANSFER. Lin, Shao, Wang and Yin 1503.02077 §§2-3. Searched: 2 January 2027: related.py. Full prior-art search under way.
@@ -5700,7 +5700,7 @@ After massless graphs are removed, is the charge-one amplitude with one bulk sca
 - **Why it matters:** This is the assumption under the whole D3 protection argument. If it holds, leading-order values are exact and the fault in the charge-two disagreement lies elsewhere. If it fails, Scheinpflug, Wang and Yin's disagreement with S-duality could be physical.
 - **First step:** Bound the stretched-string region of the amplitude with one w, w̄ pair at generic momenta, keeping massless exchange explicit. Look for a term that vanishes at both soft orders, such as (stu)^(2/3).
 - **What would kill it:** A non-analytic charged term with a definite coefficient, or a proof that none can occur.
-- **Grows from:** [R1313](RESULTS.md#r1313), [R1314](RESULTS.md#r1314), [R1317](RESULTS.md#r1317)
+- **Grows from:** [R1314](RESULTS.md#r1314), [R1315](RESULTS.md#r1315), [R1318](RESULTS.md#r1318)
 - **What we saw:** Every route in D431 and D432 ended at this same assumption.
 - **Closest published work:** Scheinpflug, Wang and Yin 2602.21281v1 §3, leading order only. D425 TRANSFER and D431 TRANSFER-ATTACK state the loophole. Searched: 2 January 2027: D431 PRIOR-AND-USES. No calculation beyond leading order found.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d431/NOTE.md](explorations/five-track-audit/g49-subleading/d431/NOTE.md)
@@ -5715,7 +5715,7 @@ At order D⁶F⁴, is the coefficient of stu the same modular function E_{3/2} t
 - **Why it matters:** The symmetries that protect D⁴F⁴ leave this coefficient free, yet on the disk the two are tied by a factor of exactly four. Either another principle is at work or quantum effects break the tie.
 - **First step:** Compute the neutral one-loop and two-loop local terms, or the leading one-instanton stu term, and compare with E_{3/2} at the disk ratio.
 - **What would kill it:** A first charged or loop coefficient that breaks the disk ratio.
-- **Grows from:** [R1314](RESULTS.md#r1314)
+- **Grows from:** [R1315](RESULTS.md#r1315)
 - **What we saw:** Translation and tilt fix every D⁶F⁴ structure except stu, and the disk still gives ζ(3) against ζ(3)/4.
 - **Closest published work:** LSWY 1503.02077v3 (3.14) for D⁴RF². D367 D6F4 has the leading charge-one stu term. Searched: 2 January 2027: related.py and D431 TRANSFER-ATTACK §4. No prediction for the stu function found.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d431/TRANSFER-ATTACK.md](explorations/five-track-audit/g49-subleading/d431/TRANSFER-ATTACK.md)

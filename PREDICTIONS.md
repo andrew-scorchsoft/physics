@@ -24,8 +24,8 @@ What we'd expect to see if our results are right. We write these down before loo
 | [P21](#p21) | Three logical records can pass an endpoint test that rules out a comparably reliable sealed witness | ⏳ Waiting | R413, R414 |
 | [P24](#p24) | An eight-qubit record stays about 90% readable at a hidden moment while a phase test sees the superposition of all its words | ⏳ Waiting | R444, R445 |
 | [P76](#p76) | If proton decay hides in SO(10), a neutron decay gives it away | ⏳ Waiting | R733, R734 |
-| [P80](#p80) | A theory test: eight photons on a D3-brane with one D-instanton get a first correction of exactly −1/(2πy) | ⏳ Waiting | R1318 |
-| [P81](#p81) | A theory test: four photons on a D3-brane get no order g_B² correction at eight derivatives | ⏳ Waiting | R1314 |
+| [P80](#p80) | A theory test: eight photons on a D3-brane with one D-instanton get a first correction of exactly −1/(2πy) | ⏳ Waiting | R1319 |
+| [P81](#p81) | A theory test: four photons on a D3-brane get no order g_B² correction at eight derivatives | ⏳ Waiting | R1315 |
 | [P05](#p05) | If older Sloan redshifts read low for old galaxies, DESI should show the same gap | ✅ Came true | A03 |
 | [P17](#p17) | The first claimed gravity signal in galaxy clustering isn't a redshift fault | ✅ Came true | A03 |
 | [P19](#p19) | A large outer speed excess survives even an optimally chosen local average in SPARC | ✅ Came true | R50, A08 |
@@ -1154,8 +1154,8 @@ These need two or more of our results together, so neither gives them alone.
 **⏳ Waiting** · written down 2027-01-02
 
 - **What we'd expect:** For two minus and six plus helicities at order D⁴F⁸, the charge-one amplitude relative to its leading term is 1 − 1/(2πy), y = 1/g_B, with no √g_B term. For six photons the same correction is zero.
-- **Why:** R1318. It assumes charged locality, supersymmetry with no boundary term, and the tilt theorem for exact charged amplitudes.
-- **Follows from:** [R1318](RESULTS.md#r1318)
+- **Why:** R1319. It assumes charged locality, supersymmetry with no boundary term, and the tilt theorem for exact charged amplitudes.
+- **Follows from:** [R1319](RESULTS.md#r1319)
 - **Where to look:** A string calculation at first order beyond SWY 2602.21281v1. Not an experiment: nothing here can be observed.
 - **We'd be wrong if:** Any other coefficient at relative order g_B, or a √g_B term, in a calculation with matched external states.
 - **Who else would predict it:** Green and Gutperle's 2000 conjecture gives the same number once a missing π in their (6.13) is restored.
@@ -1166,8 +1166,8 @@ These need two or more of our results together, so neither gives them alone.
 **⏳ Waiting** · written down 2027-01-02
 
 - **What we'd expect:** The local D⁴F⁴ four-photon term at order g_B² relative to the disk is zero (three boundaries, or one boundary and a handle).
-- **Why:** If S-duality holds and every charged D⁴F⁴ coefficient is LSWY's (R1314), the difference from log(y|η|⁴) depends on y alone and is modular invariant, so it is constant.
-- **Follows from:** [R1314](RESULTS.md#r1314)
+- **Why:** If S-duality holds and every charged D⁴F⁴ coefficient is LSWY's (R1315), the difference from log(y|η|⁴) depends on y alone and is modular invariant, so it is constant.
+- **Follows from:** [R1315](RESULTS.md#r1315)
 - **Where to look:** A standard perturbative string amplitude on one D3-brane. It needs no instanton contour. Not an experiment.
 - **We'd be wrong if:** A non-zero local coefficient after massless graphs are subtracted.
 - **Who else would predict it:** Green and Gutperle's conjecture says the same. SWY's charged terms would need a different neutral part.

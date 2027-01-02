@@ -7073,7 +7073,7 @@ why = "Scoped geometric assignment of an already known equivariant character to 
 id = "N330"
 title = "One D3-brane's charged curvature term is holomorphic without S-duality"
 size = "useful"
-results = ["R1313", "R1314"]
+results = ["R1314", "R1315"]
 use = "Anyone calculating D-instanton corrections on a D3-brane. A leading-order value becomes exact, and a failure would point to a named assumption."
 closest = "LSWY 1503.02077v3 §§3.2–3.3 (f₁ and R² harmonic, R² using S-duality), Green and Gutperle hep-th/0002011, Scheinpflug, Wang and Yin 2602.21281v1 §5, Butter, Ciceri and Sahoo 1910.11874v2 §3.4."
 ours = "We found no earlier example of the argument that removes S-duality for the charged R² term, or of its use with a tilt argument to carry LSWY's function to D⁴F⁴."
@@ -7087,7 +7087,7 @@ tell = "Bears on Scheinpflug, Wang and Yin 2602.21281v1 (W09). Andrew has not wr
 id = "N331"
 title = "Counting bound D0-branes to fix D-instanton terms on a D3-brane"
 size = "small"
-results = ["R1315", "R1316"]
+results = ["R1316", "R1317"]
 use = "A quick exact test of any proposed multi-instanton coefficient on a D3-brane."
 closest = "Bachas, Bain and Green hep-th/9903210 §3 (K3), Dorey, Hollowood and Khoze hep-th/0105090 §4 (flat D3), Shih, Strominger and Yin hep-th/0506151, Carlsson and Okounkov 0801.2565, Compagnin and Schachner 2612.31208 (5.12)."
 ours = "We found no earlier example of a divisor in flat T⁶ used to isolate the four-open term, or of the full disk density written as c₂(T)−c₂(N)."
@@ -7100,7 +7100,7 @@ paper_note = "It could be a section of a G49 successor. The identification with 
 id = "N332"
 title = "A closed form for the charged photon tower on one D3-brane"
 size = "small"
-results = ["R1318"]
+results = ["R1319"]
 use = "It gives a microscopic calculation a non-zero target: −1/(2πy) for eight photons at charge one."
 closest = "Green and Gutperle hep-th/0002011 §6 (six and eight photons, as a conjecture), Bianchi, Morales and Wen 1508.00554 (4.14)–(4.17), Green and Wen 1904.13394."
 ours = "We found no earlier example of the closed form, of the rule from ten photons, or of its match with the energy of a dissolved instanton."
@@ -7110,13 +7110,13 @@ paper = "no"
 paper_note = "Two of its entries were conjectured in 2000. It is a target for a calculation, not a paper."
 
 [[skip]]
-result = "R1317"
+result = "R1318"
 why = "A conditional selection-rule check with one computed disk, whose repaired form has had no separate referee. Useful as evidence, no priority claim."
 
 [[skip]]
-result = "R1319"
+result = "R1320"
 why = "A consistency check of values that modular invariance already predicts. No separate check."
 
 [[skip]]
-result = "R1321"
+result = "R1322"
 why = "A conditional consistency check that supersymmetry already implies. No priority claim."

@@ -6102,7 +6102,7 @@ spark = "The photon calculation in D390 stalled on how picture changers sit besi
 closest = "Green and Gutperle hep-th/0002011 §7 give the leading term only. Bachas, Bain and Green hep-th/9903210 §4 and Compagnin et al. 2612.27028 get the full function from an M5 loop."
 searched = "2 January 2027: D390 REVIEW-TRANSFER and PRIOR-TRANSFER. No direct calculation of the first correction found."
 notes = "explorations/five-track-audit/g49-subleading/d390/REVIEW-TRANSFER.md"
-outcome = "No full string calculation. Three limits without light stretched strings each give zero for the R² √g_B term, if string vertices are analytic across the crossover between them (MICRO-CURVATURE). Separately, charged locality and gauge invariance exclude any power series (R1313). A direct calculation at the joint collision is still missing."
+outcome = "No full string calculation. Three limits without light stretched strings each give zero for the R² √g_B term, if string vertices are analytic across the crossover between them (MICRO-CURVATURE). Separately, charged locality and gauge invariance exclude any power series (R1314). A direct calculation at the joint collision is still missing."
 verdict = "partial"
 
 [[direction]]
@@ -6198,7 +6198,7 @@ spark = "D399 stopped because the Hilbert-scheme count does not vanish on a prod
 closest = "Bachas, Bain and Green hep-th/9903210 §2 use a K3-wrapped brane to fix the disk term only. Maldacena, Moore and Strominger hep-th/9903163 give the T⁶ index. D399 MACRO-SCOUT is ours."
 searched = "2 January 2027: related.py with six phrasings. Full prior-art search under way."
 notes = "explorations/five-track-audit/g49-subleading/d431/CLAIM.md"
-outcome = "Yes, given one identification. The disk density is c₂(T)−c₂(N), and counts on K3, a T⁶ divisor and a rigid ℙ² all agree with σ₋₁(k), so 3/2 at charge two. K3 and T⁶ alone are not enough. That the log of the count is the local scattering action is assumed, not derived (R1315, R1316)."
+outcome = "Yes, given one identification. The disk density is c₂(T)−c₂(N), and counts on K3, a T⁶ divisor and a rigid ℙ² all agree with σ₋₁(k), so 3/2 at charge two. K3 and T⁶ alone are not enough. That the log of the count is the local scattering action is assumed, not derived (R1316, R1317)."
 verdict = "partial"
 
 [[direction]]
@@ -6214,7 +6214,7 @@ spark = "D399 found that an Euler term can hide a change in the four-open term o
 closest = "D425 TRANSFER, D390 BLIND-TRANSFER and REVIEW-TRANSFER. Lin, Shao, Wang and Yin 1503.02077 §§2-3."
 searched = "2 January 2027: related.py. Full prior-art search under way."
 notes = "explorations/five-track-audit/g49-subleading/d431/CLAIM.md"
-outcome = "Under charged locality, yes for R² by gauge invariance, and for D⁴F⁴ through the tilt transfer. Linear supersymmetry alone, or translations alone, do not do it. At two more derivatives the stu term stays free. Charged locality is the assumption we could not remove (R1313, R1314, R1320)."
+outcome = "Under charged locality, yes for R² by gauge invariance, and for D⁴F⁴ through the tilt transfer. Linear supersymmetry alone, or translations alone, do not do it. At two more derivatives the stu term stays free. Charged locality is the assumption we could not remove (R1314, R1315, R1321)."
 verdict = "partial"
 
 [[direction]]
@@ -6225,7 +6225,7 @@ question = "After massless graphs are removed, is the charge-one amplitude with 
 why = "This is the assumption under the whole D3 protection argument. If it holds, leading-order values are exact and the fault in the charge-two disagreement lies elsewhere. If it fails, Scheinpflug, Wang and Yin's disagreement with S-duality could be physical."
 first = "Bound the stretched-string region of the amplitude with one w, w̄ pair at generic momenta, keeping massless exchange explicit. Look for a term that vanishes at both soft orders, such as (stu)^(2/3)."
 kill = "A non-analytic charged term with a definite coefficient, or a proof that none can occur."
-from = ["R1313", "R1314", "R1317"]
+from = ["R1314", "R1315", "R1318"]
 spark = "Every route in D431 and D432 ended at this same assumption."
 closest = "Scheinpflug, Wang and Yin 2602.21281v1 §3, leading order only. D425 TRANSFER and D431 TRANSFER-ATTACK state the loophole."
 searched = "2 January 2027: D431 PRIOR-AND-USES. No calculation beyond leading order found."
@@ -6239,7 +6239,7 @@ question = "At order D⁶F⁴, is the coefficient of stu the same modular functi
 why = "The symmetries that protect D⁴F⁴ leave this coefficient free, yet on the disk the two are tied by a factor of exactly four. Either another principle is at work or quantum effects break the tie."
 first = "Compute the neutral one-loop and two-loop local terms, or the leading one-instanton stu term, and compare with E_{3/2} at the disk ratio."
 kill = "A first charged or loop coefficient that breaks the disk ratio."
-from = ["R1314"]
+from = ["R1315"]
 spark = "Translation and tilt fix every D⁶F⁴ structure except stu, and the disk still gives ζ(3) against ζ(3)/4."
 closest = "LSWY 1503.02077v3 (3.14) for D⁴RF². D367 D6F4 has the leading charge-one stu term."
 searched = "2 January 2027: related.py and D431 TRANSFER-ATTACK §4. No prediction for the stu function found."

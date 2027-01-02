@@ -4754,7 +4754,7 @@ The strongest case comes first. None of these is ready yet.
 - **What we searched:** 2 January 2027. INSPIRE citing lists for the closest papers, arXiv, GitHub and Zenodo. Two pages of the public OpenRSI-Foundation/openrsi-physics project matched and could not be opened, so they may overlap. See PRIOR-AND-USES.
 - **Paper:** Worth writing only if charged locality can be argued from the strings, or as a short section beside LSWY's argument.
 - **Who might want to know:** Bears on Scheinpflug, Wang and Yin 2602.21281v1 (W09). Andrew has not written to them. No email suggested before a specialist-level check of charged locality.
-- **The full record:** [R1313](RESULTS.md#r1313), [R1314](RESULTS.md#r1314)
+- **The full record:** [R1314](RESULTS.md#r1314), [R1315](RESULTS.md#r1315)
 
 <a id="n331"></a>
 ### N331 · Counting bound D0-branes to fix D-instanton terms on a D3-brane
@@ -4766,7 +4766,7 @@ The strongest case comes first. None of these is ready yet.
 - **What we add:** We found no earlier example of a divisor in flat T⁶ used to isolate the four-open term, or of the full disk density written as c₂(T)−c₂(N).
 - **What we searched:** 2 January 2027. As for N330.
 - **Paper:** It could be a section of a G49 successor. The identification with scattering needs a derivation first.
-- **The full record:** [R1315](RESULTS.md#r1315), [R1316](RESULTS.md#r1316)
+- **The full record:** [R1316](RESULTS.md#r1316), [R1317](RESULTS.md#r1317)
 
 <a id="n332"></a>
 ### N332 · A closed form for the charged photon tower on one D3-brane
@@ -4779,7 +4779,7 @@ The strongest case comes first. None of these is ready yet.
 - **What we searched:** 2 January 2027. arXiv, web, 87 papers citing Green and Gutperle by title, and the closest papers opened.
 - **Weak point:** Green and Gutperle conjectured the six- and eight-photon functions. Linear supersymmetry alone does not give the rule: extra superspace terms exist, and from eight photons only the tilt theorem removes the one we found. No microscopic calculation beyond leading order.
 - **Paper:** Two of its entries were conjectured in 2000. It is a target for a calculation, not a paper.
-- **The full record:** [R1318](RESULTS.md#r1318)
+- **The full record:** [R1319](RESULTS.md#r1319)
 
 ## What we left out, and why
 
@@ -5081,9 +5081,9 @@ Every result that still stands is either above or here.
 | [R1310](RESULTS.md#r1310) | Known sharp Hermitian inequality (Monnier 2005, Alekseev–Petrov 2003); independent elementary cut proof and complex extension are useful checks, no priority claim. |
 | [R1311](RESULTS.md#r1311) | Conditional all-fixed-rank extension of actual regulator continuity, relying on earlier H1/B1 estimates; the JK arithmetic is known, physical cycle and source transport are open, and the final application has no exhaustive priority check. |
 | [R1312](RESULTS.md#r1312) | Scoped geometric assignment of an already known equivariant character to rank-three quotient ends, extending D435. Useful as a regulator test, but no complete novelty search or physical matching; credit Carron, Carlsson–Okounkov, DHK and R748. |
-| [R1317](RESULTS.md#r1317) | A conditional selection-rule check with one computed disk, whose repaired form has had no separate referee. Useful as evidence, no priority claim. |
-| [R1319](RESULTS.md#r1319) | A consistency check of values that modular invariance already predicts. No separate check. |
-| [R1321](RESULTS.md#r1321) | A conditional consistency check that supersymmetry already implies. No priority claim. |
+| [R1318](RESULTS.md#r1318) | A conditional selection-rule check with one computed disk, whose repaired form has had no separate referee. Useful as evidence, no priority claim. |
+| [R1320](RESULTS.md#r1320) | A consistency check of values that modular invariance already predicts. No separate check. |
+| [R1322](RESULTS.md#r1322) | A conditional consistency check that supersymmetry already implies. No priority claim. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |
