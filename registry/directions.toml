@@ -6966,3 +6966,51 @@ searched = "2 January 2027: canonical Ramond output BV bracket and physical X0 l
 notes = "explorations/five-track-audit/g49-subleading/d489/README.md"
 outcome = "R1412: direct normalized compact physical NS rows and canonical interacting Ramond zero; explicit detached asymmetric end kernels and exact return contact. R1413: retained diagonal canonical trace not zero by itself, locally compensated with co-moving normal Gaussian and translation source plus D484 quartet; full physical source and quantum measure not decided."
 verdict = "partial"
+
+[[direction]]
+id = "D490"
+title = "Does the neutral mixed-spectator gauge probe fix the active relative phase once the actual NN continuum is included?"
+status = "done"
+question = "Evaluate the actual neutral aligned and orthogonal four-BCC gauge mark with full noncompact continuum, then test the previous common point-map condition."
+why = "The raw active spectator coefficients leave the D3 relative block c unknown; this actual independently normalized neutral probe tests it without assuming a physical Haar density."
+first = "Derive the signed four-twist/spin tensor and CP extraction, evaluate exact compact and sewn orbit axes with continuous NN control, and compare the two polarizations in the restricted reduced EOM map."
+kill = "Missed finite 33 continuum, wrong mixed matter/BPZ or action sign, unmatched retained/corner term, or treating the restricted EOM relation as the actual full physical map."
+from = ["R1394", "R1395", "R1398", "R1399", "R1410", "R1411"]
+spark = "Direct independent neutral-gauge block probe of the common raw relative phase."
+closest = "D469,D476,D480,D482,D488; SWY 2602.21281v1 (2.14–16),B.1; Mattiello–Sachs 1803.07500; HSS 0911.5168."
+searched = "2 January 2027: prior repository orbit, normalized mixed BPZ and continuum identities, primary SWY and four-twist/spin conventions. No priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d490/README.md"
+outcome = "R1414: aligned −P(3) and orthogonal zero in explicit α3 tree, full noncompact NN continuum included. R1415: conditional reduced point-map relative-phase correction zero; actual quantum/Haar map stays open."
+verdict = "partial"
+
+[[direction]]
+id = "D491"
+title = "How does an explicit off-shell PCO deformation change the exceptional gauge probe and its BV source companions?"
+status = "done"
+question = "Vary the actual ξ¹ raw auxiliary quartic with fixed sewn boundaries, identify its BRST/EOM generator and quantum auxiliary-source compensation."
+why = "D487's actual nonzero raw ratio is chart dependent; a concrete deforming family tests the companion required by D485 and D486."
+first = "Differentiate the complete compact cyclic ghost determinant, check all endpoints unchanged, derive the corresponding quartic generator and normalized shifted Gaussian/canonical source Ward."
+kill = "Incorrect literal Schiffer or ghost ordering, incorrectly treating the auxiliary probe as BRST closed, or dropping the induced quantum Δ/source term."
+from = ["R1401", "R1402", "R1403", "R1404", "R1408", "R1409"]
+spark = "Actual auxiliary gauge comparison and source-coordinate compensation."
+closest = "D452,D461,D463,D469,D481,D484–D487; SWY 2602.21281v1 A.28,B.1–4; Sen 1408.0571; MSV 1907.10632v2."
+searched = "2 January 2027: prior actual quartic, canonical generator and shifted auxiliary identities, primary SWY and PCO deformation conventions. No priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d491/README.md"
+outcome = "R1416: exact actual compact PCO deformation and EOM generator. R1417: exact specified auxiliary BV/Δ and shifted Gaussian companion, conditional physical scalar chart; other quantum and heavy ghost terms uncomputed."
+verdict = "partial"
+
+[[direction]]
+id = "D492"
+title = "Can the full preserved reflected horizontal massive-ghost lower domain be integrated with explicit geometric puncture contacts?"
+status = "done"
+question = "Fix the actual two-descent reflection sign, integrate the complete fixed-Pco horizontal upper-half-plane component and compare circular to B.1 Möbius-shaped cut subtractions."
+why = "D486's actual all-descendant heavy ghost source couples to a nonzero fixed horizontal lower component; its full coordinate-domain finite part and genuine cut contact are needed for a subsequent transported Ward."
+first = "Derive the generic reflected rational kernel and tensor partial fractions, check every circular self/cross term, construct explicit Möbius plumbing-shaped local cuts and evaluate finite shape and scale shifts."
+kill = "Incorrect reflected descent/Koszul sign, unmatched round-cut conditional integral, incorrect local germ shape term, or equating the fixed reference power divergence with a physical canonical oscillator pole."
+from = ["R1404", "R1405", "R1406", "R1407"]
+spark = "Explicit massive-ghost lower horizontal domain and source/cut transport."
+closest = "D350 PARAMETER; D459; D486; SWY 2602.21281v1 (2.21–22),A.24–29,B.1; MSV 1907.10632v2; circular Cauchy PV distribution identities."
+searched = "2 January 2027: prior current reflection and heavy ghost ray, primary SWY/Möbius sewing and graded source conventions. No priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d492/README.md"
+outcome = "R1418: exact reflected fixed-horizontal upper-half-plane finite part and circular-hole correction series. R1419: explicit nonzero B.1 geometric shape contacts and scale comparison. Full inherited PCO/source/physical retained subtraction remains uncomputed."
+verdict = "partial"

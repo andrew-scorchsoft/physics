@@ -5174,6 +5174,12 @@ Every result that still stands is either above or here.
 | [R1411](RESULTS.md#r1411) | Conditional map/strict-centre compatibility diagnostic, not the complete physical quantum gauge map. |
 | [R1412](RESULTS.md#r1412) | Explicit local canonical-picture refinement using established BV machinery, D474 and prior D390 spin kernels; not a full physical R amplitude or priority claim. |
 | [R1413](RESULTS.md#r1413) | A finite co-moving collective-map/source diagnostic and correction to naked trace inference; full physical source remains unproved. |
+| [R1414](RESULTS.md#r1414) | Explicit actual noncompact marked-tree polarization comparison in a specified chart, standard four-twist and sewing machinery; no physical Haar or priority claim. |
+| [R1415](RESULTS.md#r1415) | Conditional reduced point-map comparison, actual full gauge/source transport outside its hypotheses. |
+| [R1416](RESULTS.md#r1416) | Actual off-shell PCO chart variation and EOM generator using established BRST descent, not physical anomaly. |
+| [R1417](RESULTS.md#r1417) | Exact conditional auxiliary canonical/Schwinger-Dyson companion of the chart variation; full quantum density unestablished. |
+| [R1418](RESULTS.md#r1418) | Exact fixed horizontal reference-domain Cauchy integral using standard distribution machinery; no physical glued-source claim. |
+| [R1419](RESULTS.md#r1419) | Explicit geometric puncture contact and scale comparison clarifying cutoff dependence, not an integrated physical amplitude. |
 | [R144](RESULTS.md#r144) | Short conditional consequence of the point-rate result on a separate branch. Keep with the detector work until that input is reviewed. |
 | [R157](RESULTS.md#r157) | A simulation that checks how far R155 and R156 reach. It backs up the paper, but nobody would look for it on its own. |
 | [R175](RESULTS.md#r175) | Useful application of known horizon and spherical potential results. Existing weighted design inequalities already imply the isotropic cases. |

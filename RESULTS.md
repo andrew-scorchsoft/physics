@@ -31,7 +31,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
 - [R1201-1400](RESULTS-1201-1400.md) (193 records)
-- [R1401-1600](RESULTS-1401-1600.md) (13 records)
+- [R1401-1600](RESULTS-1401-1600.md) (19 records)
 
 ## Index
 
@@ -1382,6 +1382,12 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1411"></a> [R1411](RESULTS-1401-1600.md#r1411) | Under D482's regular connected single-trace pure parameter-map hypothesis, the new D3-marked spectator probe predicts e=+4P3, while active a+b=−8P. The… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d488/README.md) |
 | <a id="r1412"></a> [R1412](RESULTS-1401-1600.md#r1412) | In the actual D483 compact pure-slot bump, normalized transverse NS map is s_perp=(1/(4C_D))∫δS I and tangent traced per-mode map… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d489/README.md) |
 | <a id="r1413"></a> [R1413](RESULTS-1401-1600.md#r1413) | The canonical diagonal retained field trace of this compact bump after the D484 quartet is u(4s_perp+4s_parallel), not zero by itself. In the co-moving… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d489/README.md) |
+| <a id="r1414"></a> [R1414](RESULTS-1401-1600.md#r1414) | At α=3 in the actual specified compatible oriented noncompact tree with neutral mixed-spectator four-BCC gauge mark, the aligned and orthogonal finite… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d490/README.md) |
+| <a id="r1415"></a> [R1415](RESULTS-1401-1600.md#r1415) | Within D482's specified reduced regular single-trace point-map class after common auxiliary elimination the two measured neutral spectator… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d490/README.md) |
+| <a id="r1416"></a> [R1416](RESULTS-1401-1600.md#r1416) | In D487's actual compact cyclic pure-DD gauge-auxiliary tree a deformation of the compact PCO seed has exact raw slope −62635/10368 at x=1/2, leaving… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d491/README.md) |
+| <a id="r1417"></a> [R1417](RESULTS-1401-1600.md#r1417) | For the specified finite scalar auxiliary BV model the generator F_R and its quantum Δ correction cancel the shifted Gaussian/tadpole contribution… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d491/README.md) |
+| <a id="r1418"></a> [R1418](RESULTS-1401-1600.md#r1418) | For D486's complete chosen fixed-horizontal PCO and mixed polarization reference, two closed descents give the preserved reflected sum T(z,y)+T(y,z),… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d492/README.md) |
+| <a id="r1419"></a> [R1419](RESULTS-1401-1600.md#r1419) | For the specified real Möbius B.1 local puncture germs the circular self mixed double/simple pole gives the exact geometric finite shape companion −π… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d492/README.md) |
 
 ## Details
 
