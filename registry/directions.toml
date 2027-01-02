@@ -6056,3 +6056,17 @@ spark = "The photon calculation in D390 stalled on how picture changers sit besi
 closest = "Green and Gutperle hep-th/0002011 §7 give the leading term only. Bachas, Bain and Green hep-th/9903210 §4 and Compagnin et al. 2612.27028 get the full function from an M5 loop."
 searched = "2 January 2027: D390 REVIEW-TRANSFER and PRIOR-TRANSFER. No direct calculation of the first correction found."
 notes = "explorations/five-track-audit/g49-subleading/d390/REVIEW-TRANSFER.md"
+
+[[direction]]
+id = "D429"
+title = "Does a D3-brane's first supersymmetric correction extend to curved space in only one way?"
+status = "idea"
+question = "For flat space, the allowed deformation of a brane's equations at this order is known to be a single one for the D9 and M5. Is it also single for the D3, and is its extension to a curved type IIB background unique?"
+why = "If both hold, one number fixes the two-graviton and four-photon terms together. That would confirm or refute D419, D425 and D390 without soft-particle theorems, and decide whether recent papers are right to call the four-photon term unprotected."
+first = "Repeat the superembedding calculation of Drummond and Kerstan, hep-th/0407145 and hep-th/0412149, for the D3 in flat space and count the deformations. Then turn on background curvature to first order and count the allowed terms that have two gravitons and no open strings."
+kill = "A second independent D3 deformation with no two-graviton part breaks the tie. So does a curvature term that can be added freely."
+from = ["R1295"]
+spark = "The search for D390 found that this method already gives one deformation for two other branes, by a route that shares nothing with the soft-graviton argument."
+closest = "Drummond and Kerstan hep-th/0407145 and hep-th/0412149 §6, which expects the same for branes of low codimension and proposes the curved extension. Drummond, Heslop, Howe and Kerstan hep-th/0305202 for the linear superspace term."
+searched = "2 January 2027: D390 PRIOR-TRANSFER. No D3 or curved-space version found."
+notes = "explorations/five-track-audit/g49-subleading/d390/PRIOR-TRANSFER.md"

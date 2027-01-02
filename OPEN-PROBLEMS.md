@@ -266,6 +266,7 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D398 · Can inertia, gravity and a universal speed limit arise from the same microscopic rule?](DIRECTIONS.md#d398) 🌱 Ours | Not linked to one yet |
 | [D409 · Does the fixed-action single D-instanton saddle admit a common position cutoff?](DIRECTIONS.md#d409) 🌱 Ours | Not linked to one yet |
 | [D428 · Does the two-graviton term of one D-instanton on a D3-brane have a √g_B correction?](DIRECTIONS.md#d428) 🌱 Ours | Not linked to one yet |
+| [D429 · Does a D3-brane's first supersymmetric correction extend to curved space in only one way?](DIRECTIONS.md#d429) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

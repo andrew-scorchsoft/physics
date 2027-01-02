@@ -356,6 +356,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D411 · Quantum overlap and soft contacts for the one-instanton annulus](#d411) | Done | Does the quantum overlap of the D(−1) normal charts transport the physical external waves and position test through first relative order? |
 | Not yet | [D42 · Bound the scalar force and inverse gauge coupling](#d42) | Done | Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas? |
 | Not yet | [D428 · Does the two-graviton term of one D-instanton on a D3-brane have a √g_B correction?](#d428) | Idea | At charge one, calculated directly from strings, is there a first correction of relative size √g_B to the curvature-squared coupling of one D3-brane? |
+| Not yet | [D429 · Does a D3-brane's first supersymmetric correction extend to curved space in only one way?](#d429) | Idea | For flat space, the allowed deformation of a brane's equations at this order is known to be a single one for the D9 and M5. Is it also single for the D3, and is its extension to a curved type IIB background unique? |
 | Not yet | [D43 · Can a finite detector average away the growth of a causal-set wave?](#d43) | Done | At fixed density, what happens to a signed sum over a sampled source and receiver as the receiver moves out along the light cone at fixed delay? |
 | Not yet | [D44 · When does a direct signal run out of links?](#d44) | Done | For two extended spacetime windows at increasing distance and density, what law governs the count of direct links, including the transition between silence and concentration? |
 | Not yet | [D45 · How much randomness do the two Bell settings need?](#d45) | Done | For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other? |
@@ -5486,6 +5487,21 @@ At charge one, calculated directly from strings, is there a first correction of 
 - **What we saw:** The photon calculation in D390 stalled on how picture changers sit beside photons. This coefficient has no photons, and the graviton test says it holds the same number.
 - **Closest published work:** Green and Gutperle hep-th/0002011 §7 give the leading term only. Bachas, Bain and Green hep-th/9903210 §4 and Compagnin et al. 2612.27028 get the full function from an M5 loop. Searched: 2 January 2027: D390 REVIEW-TRANSFER and PRIOR-TRANSFER. No direct calculation of the first correction found.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d390/REVIEW-TRANSFER.md](explorations/five-track-audit/g49-subleading/d390/REVIEW-TRANSFER.md)
+
+<a id="d429"></a>
+### D429 · Does a D3-brane's first supersymmetric correction extend to curved space in only one way?
+
+**Not scored yet · Idea**
+
+For flat space, the allowed deformation of a brane's equations at this order is known to be a single one for the D9 and M5. Is it also single for the D3, and is its extension to a curved type IIB background unique?
+
+- **Why it matters:** If both hold, one number fixes the two-graviton and four-photon terms together. That would confirm or refute D419, D425 and D390 without soft-particle theorems, and decide whether recent papers are right to call the four-photon term unprotected.
+- **First step:** Repeat the superembedding calculation of Drummond and Kerstan, hep-th/0407145 and hep-th/0412149, for the D3 in flat space and count the deformations. Then turn on background curvature to first order and count the allowed terms that have two gravitons and no open strings.
+- **What would kill it:** A second independent D3 deformation with no two-graviton part breaks the tie. So does a curvature term that can be added freely.
+- **Grows from:** [R1295](RESULTS.md#r1295)
+- **What we saw:** The search for D390 found that this method already gives one deformation for two other branes, by a route that shares nothing with the soft-graviton argument.
+- **Closest published work:** Drummond and Kerstan hep-th/0407145 and hep-th/0412149 §6, which expects the same for branes of low codimension and proposes the curved extension. Drummond, Heslop, Howe and Kerstan hep-th/0305202 for the linear superspace term. Searched: 2 January 2027: D390 PRIOR-TRANSFER. No D3 or curved-space version found.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d390/PRIOR-TRANSFER.md](explorations/five-track-audit/g49-subleading/d390/PRIOR-TRANSFER.md)
 
 <a id="d43"></a>
 ### D43 · Can a finite detector average away the growth of a causal-set wave?

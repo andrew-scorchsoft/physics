@@ -29,6 +29,8 @@ These are AI checks. No specialist has seen the argument.
 
 **It agrees with an older conjecture.** From one-loop results and duality, Green and Gutperle conjectured that this coupling is proportional to log|τ₂η(τ)⁴| (quoted in [SWY](https://arxiv.org/abs/2602.21281v1) (1.2)). The transfer gives exactly that function for every non-zero charge. SWY say their two-instanton result rules the conjecture out. They also say supersymmetry can't fix the coupling, because an independent D-term exists. The graviton test uses more than linear supersymmetry: the brane also breaks translations and rotations, and that removes the freedom.
 
+**That puts us against the usual view**, so it needs a specialist. At least three recent papers and some older ones call this coupling unprotected. We found none that discusses the tilt condition, and no earlier derivation of this tie. Green and Gutperle's conjecture already had the answer ([PRIOR-TRANSFER](PRIOR-TRANSFER.md)).
+
 **The clash is at two instantons, not one.** In units of 4π⁴Q₂ the transfer gives 3/2 and SWY (4.24) gives 1. Both can't be right. At leading order SWY's own measure would give the two-graviton coefficient the weight 1 as well, so the clash isn't special to photons. That points towards the two-instanton integration, but doesn't locate an error.
 
 ## The smallest missing physical input
@@ -75,6 +77,7 @@ Each of these would have given a wrong answer if quoted on its own. That is the 
 
 ## What this leaves open
 
-- Does the two-graviton coefficient at charge one have a √g_B correction when it's calculated directly from strings?
+- Does the two-graviton coefficient at charge one have a √g_B correction when it's calculated directly from strings ([D428](../../../../DIRECTIONS.md#d428))?
+- Does the single supersymmetric deformation known for flat branes extend to curved space in only one way? That would tie the photon and graviton coefficients without using soft particles ([D429](../../../../DIRECTIONS.md#d429)).
 - At charge two, which is right, 3/2 or SWY's 1? That needs the two-instanton integral with its sources, including the region where the two instantons separate.
 - Does any consistent set of string vertices keep a photon, its four θ and two picture changers together in every cell? If not, what is left over?
