@@ -6276,3 +6276,16 @@ searched = "2 January 2027: D443 and linked prior work, live branch scan, primar
 notes = "explorations/five-track-audit/g49-subleading/d446/README.md"
 outcome = "R1323 gives cutoff-uniform rank-one marked real continuum control and an independent Hamiltonian local normalization benchmark. R1324 controls a rank-two unbounded tangent sector with all other static coordinates bounded, using matched Gaussian determinants and a skew shear. The full joint rank-two far-center/holonomy continuum and physical string source/phase remain open."
 verdict = "partial"
+
+[[direction]]
+id = "D470"
+title = "Calibrate the separated mixed quartic curvature and the coincident position contact"
+status = "active"
+question = "Can the actual rank-one mixed W4 disk at finite normal displacement be differentiated and matched to the coincident two-normal-scalar contact, distinguishing the geometric boundary-current coordinate from the canonical quantum position/source map?"
+why = "D465 supplies a finite source-map countermodel and D466 a pure radius transport. A direct worldsheet curvature and endpoint contact can calibrate the missing nonlinear relative position map."
+first = "Calculate the attached SWY B.8 four-BCC normal branch and both projected seams, with explicit current-PCO endpoint order of limits; compare the coincident six-open interior."
+kill = "A different scalar residue or physical completed canonical endpoint term would defeat the proposed map identification; the actual density/source partners must not be omitted."
+from = ["R1362", "R1365", "R1366", "R1371"]
+spark = "Andrew asked for independent parallel progress on the actual remaining microscopic source/measure matching alongside Claude."
+closest = "SWY 2602.21281v1 Appendix B and A.22–40; Mattiello–Sachs 1803.07500; Kiermaier–Okawa 0708.3394; D450/D463/D465/D466/D468."
+searched = "2 January 2027: related.py under boundary displacement, mixed W4 twist, finite external radius, local source; primary twist and marginal current sources. No priority claim."
