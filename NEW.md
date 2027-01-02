@@ -5191,6 +5191,12 @@ Every result that still stands is either above or here.
 | [R1429](RESULTS.md#r1429) | Specific actual doubled-coordinate local trace completion using known BV algebra and earlier signed map; full quantum/physical density not computed. |
 | [R1430](RESULTS.md#r1430) | Actual opposite ghost probe by exact reflected compatible chain of existing D481 result; specified chart only. |
 | [R1431](RESULTS.md#r1431) | Conditional regular-map consistency of two actual marked ghost/vector probes, not a physical quantum Haar source. |
+| [R1432](RESULTS.md#r1432) | Actual selected neutral D3 row and shared-continuum projection, not a complete physical string coefficient or priority claim. |
+| [R1433](RESULTS.md#r1433) | Scoped reduced EOM invariant, not complete physical Haar or gauge. |
+| [R1434](RESULTS.md#r1434) | Explicit proper local sewn lower component using known B.1/BRST geometry; no priority or complete physical transport claim. |
+| [R1435](RESULTS.md#r1435) | Exact finite selected off-shell lower tree in its stated section; full all-level and physical source remain unresolved. |
+| [R1436](RESULTS.md#r1436) | Exact genuine local contour refinement of known two-BCC theta and Schottky machinery; not a complete physical oscillator amplitude or priority claim. |
+| [R1437](RESULTS.md#r1437) | Relative local generating trace and independent ground check plus numerical diagnostic with unresolved physical quantum/source completion. |
 | [R144](RESULTS.md#r144) | Short conditional consequence of the point-rate result on a separate branch. Keep with the detector work until that input is reviewed. |
 | [R157](RESULTS.md#r157) | A simulation that checks how far R155 and R156 reach. It backs up the paper, but nobody would look for it on its own. |
 | [R175](RESULTS.md#r175) | Useful application of known horizon and spherical potential results. Existing weighted design inequalities already imply the isotropic cases. |

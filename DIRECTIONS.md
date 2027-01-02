@@ -427,6 +427,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D496 · What actual positive-level Ramond source remains in the pure preserved-current upper closed-to-boundary disk?](#d496) | Done | Determine the entire free N1M1 upper source rather than assuming that its physical ground cancellation removes all massive modes; test the regular compensator's actual lower pairing. |
 | Not yet | [D497 · Does the entire finite-p pure Ramond zero-mode ghost tower contribute to the compact open BV contraction?](#d497) | Done | For the actual D493–495 compact radius generator with W² background, evaluate every relative and absolute pure R level-ground tower entry and the doubled MSV field-coordinate divergence, rather than only the physical-spin comparator. |
 | Not yet | [D498 · Opposite CP ghost probe by reflected canonical sewn tree](#d498) | Done | Compute the actual opposite charged ghost five-open marked probe and compare both oriented ratios with the earlier vector row. |
+| Not yet | [D499 · Does the neutral D3 spectator four-BCC gauge row admit a finite shared NN projection?](#d499) | Done | Evaluate both D3 marked neutral spectator words at alpha=3 in the same true-projected B.1 tree and determine the double-NN shared continuum corner and the aligned/orthogonal raw map. |
+| Not yet | [D500 · Do the actual sewn lower level-one Ramond and mixed ghost primitive trees cancel?](#d500) | Done | For D496's selected lowest ghost-zero J and A=O pair, construct the ordinary full four-open B.1 sewn tree in both allowed pure and mixed cyclic words, with true R X0/NS picture placement, local radii, smooth PCO transport and compact vertical joins. Is their signed finite component zero? |
+| Not yet | [D501 · What positive oscillator-level trace does the actual compact radius generator produce under genuine open sewing?](#d501) | Done | In the D497 outer-NN compact chart, derive the actual intrinsic Ramond seam X0 contour, compare with the both-W-raised full spin reference, and compute an all-level relative generating trace or isolate a concrete missing kernel. |
 | Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
 | Not yet | [D52 · Where is the centre of the mean-square transition?](#d52) | Done | With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it? |
 | Not yet | [D53 · Bound the second derivatives in the charged horizon problem](#d53) | Done | Under D42 with the Maxwell coefficient bounded above and away from zero, do globally bounded second derivatives of both the potential and Maxwell coefficient force finitely many horizon areas? |
@@ -6683,6 +6686,54 @@ Compute the actual opposite charged ghost five-open marked probe and compare bot
 - **What we saw:** Independent opposite charged probe of the common regular gauge-parameter map.
 - **Closest published work:** D461,D463,D469,D480,D481,D482,D488,D490; SWY 2602.21281v1 A.28,B.1; MSV 1907.10632v2. Searched: 2 January 2027: actual ordered ghost and reflected canonical chain identities, existing marked vector/ghost/CP map and primary conventions. No priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d498/README.md](explorations/five-track-audit/g49-subleading/d498/README.md)
+
+<a id="d499"></a>
+### D499 · Does the neutral D3 spectator four-BCC gauge row admit a finite shared NN projection?
+
+**Not scored yet · Done**
+
+Evaluate both D3 marked neutral spectator words at alpha=3 in the same true-projected B.1 tree and determine the double-NN shared continuum corner and the aligned/orthogonal raw map.
+
+- **Why it matters:** D490 charged and neutral D-instanton rows alone do not fix the neutral D3 contribution. Two sewn NN momenta are shared rather than independently integrated.
+- **First step:** Derive the ordered marked forms and exact NN shared-momentum current, evaluate the compact and tail orbits with genuine local maps, and reduce their EOM combination.
+- **What would kill it:** Incorrect CP or phase order, independent Gaussian damping for a common momentum, discarding actual NN continuum, or unjustified projector subtraction invalidates the row.
+- **How it ended:** R1432 shared double-NN relative ground block vanishes and actual finite alpha3 raw aligned/orthogonal rows are evaluated; R1433 scoped reduced EOM invariant relating the marked point-map rows. No full physical Haar or quantum density.
+- **Grows from:** [R1414](RESULTS.md#r1414), [R1415](RESULTS.md#r1415), [R1402](RESULTS.md#r1402), [R1403](RESULTS.md#r1403)
+- **What we saw:** Complete the corresponding D3-neutral marked-point map.
+- **Closest published work:** D490 mixed four-BCC form, D488 radius/collar potentials, D476 pure D3 volume; SWY 2602.21281v1 B.1–3. Searched: 2 January 2027: actual lower disk maps and primary free matter and ghost correlators; previous projection and orbit techniques credited.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d499/README.md](explorations/five-track-audit/g49-subleading/d499/README.md)
+
+<a id="d500"></a>
+### D500 · Do the actual sewn lower level-one Ramond and mixed ghost primitive trees cancel?
+
+**Not scored yet · Done**
+
+For D496's selected lowest ghost-zero J and A=O pair, construct the ordinary full four-open B.1 sewn tree in both allowed pure and mixed cyclic words, with true R X0/NS picture placement, local radii, smooth PCO transport and compact vertical joins. Is their signed finite component zero?
+
+- **Why it matters:** The fixed raw log arcs lacked actual state scaling/PCO/radius transport and ordinary retained poles; only a genuinely specified glued finite lower chart can test their relative signs.
+- **First step:** Compute the ordered one-b and ξ difference form including both weight-one radii, verify Möbius covariance, implement the actual cubic-cubic maps and contour means, then evaluate compact/vertical/tail terms in one compatible section.
+- **What would kill it:** Omitting smooth PCO motion, collapsing R X0 to its center, wrong cyclic CP/BPZ/component parity, fake retained pole or a fitted boundary coefficient invalidates the result.
+- **How it ended:** R1434 exact full smooth lower L1 form and inherited tail/cyclic PCO contour geometry; R1435 exact compact/vertical/sewn finite coefficients, same action-extracted sign and both strictly nonzero for α≥3. Full propagated tower and physical source remain uncomputed.
+- **Grows from:** [R1426](RESULTS.md#r1426), [R1427](RESULTS.md#r1427), [R1422](RESULTS.md#r1422), [R1423](RESULTS.md#r1423)
+- **What we saw:** Actual gluing-compatible lower source component and retained-channel geometry.
+- **Closest published work:** D496 pure upper massive source; D461,D463,D469 B.1 sewn maps; D474 relative exceptional R; D476 pure D3 volume; D494 actual R X0 contour; SWY 2602.21281v1 A.22–29,B.1; MSV 1907.10632v2. Searched: 2 January 2027: actual lower CFT ordering, primary B.1 maps and canonical picture count, independent exact contour/compact/vertical derivation; earlier source and geometry credited.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d500/README.md](explorations/five-track-audit/g49-subleading/d500/README.md)
+
+<a id="d501"></a>
+### D501 · What positive oscillator-level trace does the actual compact radius generator produce under genuine open sewing?
+
+**Not scored yet · Done**
+
+In the D497 outer-NN compact chart, derive the actual intrinsic Ramond seam X0 contour, compare with the both-W-raised full spin reference, and compute an all-level relative generating trace or isolate a concrete missing kernel.
+
+- **Why it matters:** The signed level-ground local trace is known, but straight-cylinder PCO averaging and arbitrary higher-jet radius changes are not the actual massive sewing. The same compact bump needs its real Schottky and marked oscillator partners.
+- **First step:** Choose actual precomposition radius deformation, derive Schottky map and safe local circle, evaluate the single R spin endpoint mean from residues, carry the correct support-restricted scalar determinant and ground normalization, and test finite true-stub trace numerically.
+- **What would kill it:** Wrong reciprocal local map, unsafe contour, replacing weighted local mean by a uniform A-cycle average, adding changed NS spin sectors, or dropping BCC determinant/prime factors invalidates the comparison.
+- **How it ended:** R1436: exact genuine single-R Schottky angular mean and nonzero Q² excess over uniform torus contour. R1437: selected relative all-level ordinary compact trace via actual single-R vertical difference with ground normalization and converged numerical higher-level residual; other quantum/source cells and physical coefficient unresolved.
+- **Grows from:** [R1428](RESULTS.md#r1428), [R1429](RESULTS.md#r1429), [R1424](RESULTS.md#r1424), [R1392](RESULTS.md#r1392), [R1382](RESULTS.md#r1382)
+- **What we saw:** Actual local massive open oscillator/PCO transport beyond level ground.
+- **Closest published work:** D373 SPIN/TWIST/DET-RATIO; D473 annulus vertical; D477 weighted Schottky; D483, D493, D495, D497; SWY 2602.21281v1; MSV 1907.10632v2; Sen 1408.0571v4; Bhattacharya 2205.01323v3. Searched: 2 January 2027: actual marked free annulus scalar determinant/ghost-spin correlator, prior Schottky and signed ground map. No priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d501/README.md](explorations/five-track-audit/g49-subleading/d501/README.md)
 
 <a id="d51"></a>
 ### D51 · Can a typical detector still be right when the variance diverges?
