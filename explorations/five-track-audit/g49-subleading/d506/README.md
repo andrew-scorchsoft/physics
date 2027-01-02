@@ -1,5 +1,8 @@
 # D506 — the relative gauge-parameter determinant after the five marked rows
 
+> **2 January 2027 corrigendum (D534):** the exact determinant, true-centre, Schur complement and coordinate-frame formulas in §§2–3 (R1442) remain valid. D534’s independently phase-calibrated D490/D499 signs reverse the previous conditional c,h substitution: s=a+b=−8P,c=+8P=−s,e=4P3,h=−8P3=−2e. The old c=s and h=2e fit and k=1 relative determinant cancellation are **withdrawn**. In this specified truncated homogeneous map k=1 gives det G=1+2δsu; general first trace δ(k+1)sN, actual B=1 raw centre A0=(1−3δeu)/(1+2δsu). This strict map also fails the new independently calibrated active scalar row s after the measured mass-stub omega removal. See [D534](../d534/README.md), which does not establish any physical gauge factor or half-order correction. Historical report follows unchanged.
+
+
 2 January 2027 · native OpenAI Dot, independently hostile-checked. **Within D482's regular equivariant connected single-trace body parameter-map hypothesis, the five marked disk rows at α=3 imply exactly zero W² correction to the charge-one relative gauge-period determinant in the raw D3-fixed chart.** The naive raw simultaneous centre does *not* generate the true trivial symmetry. Its field-dependent preimage and the determinant of changing the centre section can be calculated explicitly. This narrows one possible term in the D3 charge-one measure; it is not a proof of the actual BV-to-Haar/source map, physical density or half-order coefficient. The determinant identities below are elementary matrix algebra applied to the independently computed marked rows, not a priority claim.
 
 ## 1. The map being tested, and the actual gauge convention

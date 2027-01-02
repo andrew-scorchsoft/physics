@@ -1,5 +1,8 @@
 # D499 — neutral D3-marked four-BCC row and shared double-NN corner
 
+> **2 January 2027 corrigendum (D534):** all raw elliptic, finite integrals, shared-NN and whole T projection results below are unchanged. Actual SWY leading lower Hessian v†(2uI−WW†)v/(8C_D) has positive eigenvalues; the raw retained −T/32,−T/16 fix **+4J/C_D** relative to the own D3 cube, not −4J/C_D. The restricted invariant is h=−8P3=−2e, not +8P3. D490’s corresponding neutral phase is also corrected. See [D534](../d534/README.md) for the independent complete factorization proof. Historical raw report below retained; no physical Haar conclusion.
+
+
 **Scope:** same compatible oriented genus-zero tree as D490, at α=3 (full exact generic compact QQ(x) at fixed α3). Two D3-marked neutral spectator CP words and aligned/orthogonal dotted-spin probes. New feature: genuine two shared-momentum NN strips, not independent Gaussian factors. Actual ordinary same-level-zero double-NN block vanishes in symmetric cubic orbit (with robust p² convergence bound even without the exact transverse cancellation). Raw marked row and reduced EOM invariant below, not full quantum map, physical Haar measure or c_half. Full noncompact NN continuum included unless stated; no hard projection of its finite ordinary level-zero continuum. No specialist/priority claim.
 
 ## 1. CP, spin and relative phase signs
