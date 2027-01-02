@@ -268,6 +268,8 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D426 · Can the integrated maximal-giant amplitude hide a charged endpoint term?](DIRECTIONS.md#d426) 🌱 Ours | Not linked to one yet |
 | [D444 · Is the one-instanton D3 amplitude analytic in momenta beyond leading order?](DIRECTIONS.md#d444) 🌱 Ours | Not linked to one yet |
 | [D445 · Does the next four-photon term on a D3-brane share the curvature function?](DIRECTIONS.md#d445) 🌱 Ours | Not linked to one yet |
+| [D526 · What fixes the gauge period of a D-instanton when its spectator string has a field-dependent charge?](DIRECTIONS.md#d526) 🌱 Ours | Not linked to one yet |
+| [D527 · What are the three constants that fix the order-g_B correction to charge-one D⁴F⁴?](DIRECTIONS.md#d527) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

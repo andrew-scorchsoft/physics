@@ -1,6 +1,6 @@
 # G49 research bridges — connections worth revisiting
 
-**Last updated: 2 January 2027. Baseline: merged PR #313, main `689d9bfe92b05c8c72f3292ca6ceec0abe16514c`.** Four independent AI agents traced selected links through the existing reports. This is a selective cross-track index for future experiments, not new physics or specialist validation. Read [START-HERE](START-HERE.md) for the main decision. The links below distinguish actual reused calculations, mathematical correspondences and method-level analogies.
+**Last updated: 2 January 2027. Baseline: merged PR #314, main `d02b4636d4be004b16e36bed05693f79ebbdc7ce`; examples through D525.** Four independent AI agents traced selected links through the existing reports. This is a selective cross-track index for future experiments, not new physics or specialist validation. Read [START-HERE](START-HERE.md) for the main decision. The links below distinguish actual reused calculations, mathematical correspondences and method-level analogies.
 
 | Connection | What actually carries across | Falsifiable next use / limit |
 | --- | --- | --- |

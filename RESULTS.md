@@ -31,7 +31,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
 - [R1201-1400](RESULTS-1201-1400.md) (193 records)
-- [R1401-1600](RESULTS-1401-1600.md) (80 records)
+- [R1401-1600](RESULTS-1401-1600.md) (84 records)
 
 ## Index
 
@@ -1449,6 +1449,10 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1479"></a> [R1479](RESULTS-1401-1600.md#r1479) | The actual pure Dinst bosonic massless disk residue with even l≤8 retained dotted Goldstino marks has momentum degree l/2 (Green–Gutperle Eq51). After… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d524/README.md) |
 | <a id="r1480"></a> [R1480](RESULTS-1401-1600.md#r1480) | In the planar D3 flat-target photon-only probe with fixed nonzero active dotted common supersymmetry parameter, the actual linearized IIB κ projector… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d525/README.md) |
 | <a id="r1481"></a> [R1481](RESULTS-1401-1600.md#r1481) | Every such coherent fixed-active-charge finite-momentum photon family has zero polarized bottom (F·F)^2 tensor: all wave spinors share the same dotted line, giving all [ij]=0; at fixed nonnull constant background the wave-amplitude polynomial has degree at most two, so four-wave polarization remains zero. With no zero mode a bounded exact scoped null-line profile cannot approach a nonnull constant active flux. An explicit generic analytic four-null-momentum conserving fixture gives bottom polarization48 in the chosen spinor normalization, hence the restricted coherent BPS family cannot test the generic nonzero tensor. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d525/README.md) |
+| <a id="r1482"></a> [R1482](RESULTS-1401-1600.md#r1482) | In the constant-source BV complex of the one D(-1)/one D3 light modes at relative order √g_B, with the whole D3 vector multiplet as sources, two nontrivial classes exist for free supersymmetry ghosts and four on the rank-one cone. One is (F·F/4)[Pf χ − (3/2) w̄w], with F⁴ response 3√(2/π) relative to leading per unit at g=1. So supersymmetry, the linear symmetries and the master equation alone do not force the relative √g_B correction to charge-one D⁴F⁴ to vanish. | ✅ Proved | ♻️ Rerunnable | [notes](explorations/five-track-audit/g49-subleading/d502/README.md) |
+| <a id="r1483"></a> [R1483](RESULTS-1401-1600.md#r1483) | In the same complex, a weight-six term that obeys the one-boundary rule (at order 1/g_B a D3 source appears only with a D(-1)–D3 string, in absolute… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d502/README.md) |
+| <a id="r1484"></a> [R1484](RESULTS-1401-1600.md#r1484) | For one D(-1) on one D3 at relative order √g_B, the spectator's raw charge rate does not fix the gauge volume: the allowed generator c z*z̄* shifts it… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d502/README.md) |
+| <a id="r1485"></a> [R1485](RESULTS-1401-1600.md#r1485) | The pure mixed-boundary Ramond source for one preserved supersymmetry ghost is ¼[cJ(iκ)−cJ(−iκ)]|0>, with only odd levels, in agreement with D496. For the mixed disk with its picture-changing operator attached to one open string, the source closed by its two Ramond seams equals a charge residue minus Q_B K, with K nonzero and dependent on the filling section. The row it feeds, γ c c*(μ̄w, w̄μ), is moved by exactly two of 92 invariant generators, and both have zero net response. | ✅ Proved | ⚪ No separate check | [notes](explorations/five-track-audit/g49-subleading/d503/README.md) |
 
 ## Details
 

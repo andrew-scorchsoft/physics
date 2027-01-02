@@ -5242,6 +5242,10 @@ Every result that still stands is either above or here.
 | [R1479](RESULTS.md#r1479) | Uses known Dinst supersymmetry ladder and elementary Green bound in the D514 exterior scaling, one scoped connected component rather than a full physical remainder theorem. |
 | [R1480](RESULTS.md#r1480) | Application of established kappa projector and spinor algebra to restricted source test; no priority or general physical theorem. |
 | [R1481](RESULTS.md#r1481) | Exact polarization diagnostic and scoped no-go for a BPS-background shortcut, not a new physical scattering result. |
+| [R1482](RESULTS.md#r1482) | The method is known. A finite-algebra warning inside a conditional argument, useful to the G49 work and not a priority claim. |
+| [R1483](RESULTS.md#r1483) | Conditional on six physical hypotheses, and the cohomology method is known. Revisit if the hypotheses are proved. |
+| [R1484](RESULTS.md#r1484) | Extends a known rule of Sen and SWY with a condition we have not derived. Revisit if the next-order period is settled. |
+| [R1485](RESULTS.md#r1485) | Current-algebra calculation that agrees with D496. It is not a physical coefficient. |
 | [R157](RESULTS.md#r157) | A simulation that checks how far R155 and R156 reach. It backs up the paper, but nobody would look for it on its own. |
 | [R175](RESULTS.md#r175) | Useful application of known horizon and spherical potential results. Existing weighted design inequalities already imply the isotropic cases. |
 | [R200](RESULTS.md#r200) | The phase distinction follows from a standard oscillator kick. The mass substitution is specific to R197. Useful illustration, insufficient reason for a separate find. |

@@ -1,6 +1,6 @@
 # G49 research map — start here
 
-**Snapshot: 2 January 2027, merged PR #313 (`689d9bfe92b05c8c72f3292ca6ceec0abe16514c`) plus this cross-track index.** This is the maintained, selective entry point for the D(-1)/D3 follow-up, not a new proof. All results are AI-derived/AI-checked; no specialist validation. See the linked manuscripts for exact assumptions, signs, formulas and executable tests. Do not read the entire exploration or the global generated registries.
+**Snapshot: 2 January 2027, merged PR #314 (`d02b4636d4be004b16e36bed05693f79ebbdc7ce`) plus this cross-track index.** This is the maintained, selective entry point for the D(-1)/D3 follow-up, not a new proof. All results are AI-derived/AI-checked; no specialist validation. See the linked manuscripts for exact assumptions, signs, formulas and executable tests. Do not read the entire exploration or the global generated registries.
 
 **[Lessons worth keeping](LESSONS.md):** the 80/20 lessons, failed shortcuts and what to test first.
 
@@ -32,14 +32,14 @@ Read in this order (one page per row, not every subfolder):
 | Integrated remainder | Conditional uniform sufficient bounds and explicit failure examples distinguish a finite formal jet from its integral | Uniformity for the actual global physical measure | [D514](d514/README.md), [D524](d524/README.md) |
 | Independent dual probes | Wrapped M5 restricted seed cancellation and finite-volume localisation results | Full nonlinear M5 amplitude or flat D3 dynamics | [D518](d518/README.md), [D425](d425/README.md) |
 
-The latest [D502 working write-up, §7](https://github.com/andrew-scorchsoft/physics/blob/70b0554cf83b4afec7d7a52a905cc4cfbd488f02/explorations/five-track-audit/g49-subleading/d502/README.md) lists six conditions: extended master equation, locality, spectator period, full source multiplet, constant-flux amplitude match, uniform integration. [PR #314](https://github.com/andrew-scorchsoft/physics/pull/314) is **unmerged and under review**. D520 checks the pinned finite algebra, not these physical claims. For detailed H-labels see the earlier [PREMISE](https://github.com/andrew-scorchsoft/physics/blob/86f32144fa8b4f8c30317ba4b4a0b0f166c6fa03/explorations/five-track-audit/g49-subleading/d502/premise/PREMISE.md).
+The physical-premise checklist is [D502](d502/README.md), section 7, with the longer working note [PREMISE](d502/premise/PREMISE.md) and its dated corrections. The early inert-flux result is superseded by the full source multiplet. D520 audits the algebra, not the physical claims. [D503](d503/README.md) derives the massive Ramond source independently and shows that the row it feeds is not a physical correction on its own. Check current live claims and the latest merged result before using any of these.
 
 ## 3. The blocking proof obligations
 
 Use the stable H-labels from that checklist, with the following distinctions:
 
 - **H1/H5/H6:** actual open-closed SFT master equation, exact symmetries and leading normalization. Standard ingredients, not permission to assume a physical reduced action.
-- **H2:** physical BV cycle, compact U(1) period and normalised Haar density, with the gauge-ghost normalization and collective-coordinate frame. An exact BV change can alter the body density; its compensation matters. D502 §5 proposes the coincident spectator period modulo trivial symmetries of all modes; raw spectator rates differ, and the proposed repair is unrefereed.
+- **H2:** physical BV cycle, compact U(1) period and normalised Haar density, with the gauge-ghost normalization and collective-coordinate frame. An exact BV change can alter the body density; its compensation matters. The raw spectator charge rate does not fix the period: [D502](d502/README.md) §5 gives a counterexample and the one assumption that remains, and the live claim D528 tests it.
 - **H3:** genuine quantum BV integration over complement and frozen source/bulk modes. Include canonical and auxiliary sectors, closed exceptional Ramond modes, correct graded pairing and field-dependent source transport.
 - **H4:** common massless-continuum subtraction, all exceptional delta-supported packets and sewn boundaries. Positive ordinary chain degrees do not dispose of distributions at zero momentum.
 - **H7:** physically calibrated, finite-momentum on-shell photon source equals the reduced constant-flux source for this local coefficient, with endpoint/contact terms, closed compensator and normalised collective-coordinate frame. A coordinate or soft Ward identity in a model is not the microscopic match.

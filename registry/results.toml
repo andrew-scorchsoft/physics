@@ -6615,3 +6615,39 @@ checked = "again"
 claim = "Every such coherent fixed-active-charge finite-momentum photon family has zero polarized bottom (F·F)^2 tensor: all wave spinors share the same dotted line, giving all [ij]=0; at fixed nonnull constant background the wave-amplitude polynomial has degree at most two, so four-wave polarization remains zero. With no zero mode a bounded exact scoped null-line profile cannot approach a nonnull constant active flux. An explicit generic analytic four-null-momentum conserving fixture gives bottom polarization48 in the chosen spinor normalization, hence the restricted coherent BPS family cannot test the generic nonzero tensor."
 why = "Exact chiral nilpotent line and polarization algebra, real-vs-complex continuation distinction, four-spinor nonzero conserving fixture and independent hostile review."
 weak = "Limitation of one coherent background shortcut, not an obstruction to full matched source Ward/H7 or a physical anomaly; D521 finite-null co-varying contact separate. No background independence or quantum mixed measure proof."
+
+[[result]]
+id = "R1482"
+exploration = "explorations/five-track-audit/g49-subleading/d502/README.md"
+status = "proved"
+checked = "rerun"
+claim = "In the constant-source BV complex of the one D(-1)/one D3 light modes at relative order √g_B, with the whole D3 vector multiplet as sources, two nontrivial classes exist for free supersymmetry ghosts and four on the rank-one cone. One is (F·F/4)[Pf χ − (3/2) w̄w], with F⁴ response 3√(2/π) relative to leading per unit at g=1. So supersymmetry, the linear symmetries and the master equation alone do not force the relative √g_B correction to charge-one D⁴F⁴ to vanish."
+why = "Exact linear algebra in the finite complex, repeated by a second agent in a separately written engine with the same counts and explicit representatives. Treating F as inert is invalid at nonzero photon momentum, where the D3 gaugino is switched on."
+weak = "A statement about the finite algebraic complex. It does not say that string theory produces these terms. In fact worldsheet topology forbids them at order 1/g_B."
+
+[[result]]
+id = "R1483"
+exploration = "explorations/five-track-audit/g49-subleading/d502/README.md"
+status = "conditional"
+checked = "again"
+claim = "In the same complex, a weight-six term that obeys the one-boundary rule (at order 1/g_B a D3 source appears only with a D(-1)–D3 string, in absolute fields) and the master equation is always a change of variables. Together with R1484 this gives a vanishing relative √g_B correction to charge-one D⁴F⁴, if the six stated hypotheses on the string effective action hold."
+why = "Exact ranks for free ghosts and for the cone, certified over the rationals without compression by D520. D519 proves the one-boundary rule for connected tree sewing. A hostile referee allowed corrections to the D3 supersymmetry law and still found no class."
+weak = "Needs the extended master equation for the light modes with γ₊=0, locality and a smooth zero-momentum limit, the spectator definition of the gauge period, constant-flux extraction and uniform integration. None is proved for the string. Not an unconditional value of the coefficient."
+
+[[result]]
+id = "R1484"
+exploration = "explorations/five-track-audit/g49-subleading/d502/README.md"
+status = "conditional"
+checked = "again"
+claim = "For one D(-1) on one D3 at relative order √g_B, the spectator's raw charge rate does not fix the gauge volume: the allowed generator c z*z̄* shifts it by 2 Pf χ plus an auxiliary term, with averages at F⁰, F², F⁴ relative to leading in the ratio 1 : 2/3 : 8/15, without changing the instanton's own action. Rescalings of the gauge parameter and trivial symmetries change the gauge law independently, so their split is unique. If adding trivial symmetries does not change the gauge-divided integral, every BV-exact correction has zero net response, and a coincident D(-1) and a second D3 agree."
+why = "Exact responses in two engines, and exact ranks 23 + 2 + 5 for the 30 ghost-free generators, with joint rank 7 for the gauge-law changes. A toy model shows that the assumption is needed: there an allowed map changes the integral while every string keeps its exact rigid phase rotation."
+weak = "The invariance under trivial symmetries is assumed, not derived from string field theory. First order in the correction, inert F, charge one. Separated D(-1) spectators are not covered."
+
+[[result]]
+id = "R1485"
+exploration = "explorations/five-track-audit/g49-subleading/d503/README.md"
+status = "proved"
+checked = "author"
+claim = "The pure mixed-boundary Ramond source for one preserved supersymmetry ghost is ¼[cJ(iκ)−cJ(−iκ)]|0>, with only odd levels, in agreement with D496. For the mixed disk with its picture-changing operator attached to one open string, the source closed by its two Ramond seams equals a charge residue minus Q_B K, with K nonzero and dependent on the filling section. The row it feeds, γ c c*(μ̄w, w̄μ), is moved by exactly two of 92 invariant generators, and both have zero net response."
+why = "Derived from SWY and MSV before D496 was opened. Exact checks against every test state of matter level 0 to 6, and exact linear algebra for the row."
+weak = "The integrated four-open lower disk and its vertical seam term are not evaluated. One sub-agent did the mixed-disk part and nobody has refereed it."

@@ -7510,3 +7510,63 @@ searched = "2 January 2027: primary kappa IIB projector and fixed Killing spinor
 notes = "explorations/five-track-audit/g49-subleading/d525/README.md"
 outcome = "R1480: fixed nonzero active dotted charge forces pure varying planar probe flux onto an affine complex null line (linearized exact Fourier condition; full derivative-free DBI Cayley proof). R1481: zero four-wave quartic polarization even around fixed nonnull constant flux, explicit generic nonzero momentum-conserving counterconfiguration. No actual H7/H3 source map from existing κ/SFT results, compensated D521 Ward remains distinct."
 verdict = "partial"
+
+[[direction]]
+id = "D502"
+title = "Does the full extended BV deformation complex of the D3/D(-1) zero modes allow any consistent relative half-order correction?"
+status = "done"
+question = "In the finite light BV complex with all eight common supersymmetry ghosts, the rigid gauge ghost, every antifield and the constant dotted D3 flux F, compute the degree-six quantum cohomology at ghost number zero and its value on the integrated four-flux coefficient."
+why = "D478 is conditional on a common rectified scalar charge; D485, D486 and D491 show that massive ghosts spoil that assumption. A computation with all antifields and ghosts needs no rectified charge: any consistent massive source, map or measure must be one of its classes."
+first = "Build the leading extended master action, verify its master equation exactly, enumerate invariant cochains of weight six with g_B of weight four, and compute kernel, image and integrated functional by exact linear algebra; repeat blind with independent code."
+kill = "A surviving class with a nonzero integrated four-flux response, a failure of the leading quantum master equation, or a boundary term in the canonical-transformation invariance."
+from = ["R1404", "R1416"]
+spark = "D369 BV-CHARGE asked for the full field, antifield and ghost complex in place of the field-only homotopy."
+closest = "D312, D369, D471, D475, D478, D485; SWY 2602.21281v1; MSV 1907.10632v2; Sen 1508.02481."
+searched = "2 January 2027: repository cohomology, BV, Ward and localisation notes; full external search by a separate agent (PRIOR.md), and two web searches on the final claim. No earlier relative correction or vanishing proof found."
+notes = "explorations/five-track-audit/g49-subleading/d502/README.md"
+outcome = "R1482: supersymmetry and the master equation alone allow consistent deformations once the photon's superpartners are kept. R1483: worldsheet topology leaves only changes of variables. R1484: those have no net response if trivial symmetries do not change the gauge-divided integral. So the relative half-order correction vanishes if six stated hypotheses hold. None is proved for the string."
+verdict = "partial"
+
+[[direction]]
+id = "D503"
+title = "What is the complete positive-level upper Ramond source, derived independently from SWY and MSV?"
+status = "done"
+question = "Derive every positive-level Ramond partner in the upper disk of the D486 mixed gauge-ghost ray, its picture, phase and normalization, and pair it with the lower cells, seam and contacts of D494."
+why = "The running OpenAI work (D496, D500, D501) reports a nonzero odd positive-level upper source. It needs an independent derivation before anything rests on it."
+first = "Work from SWY and MSV without using D496, then compare once D496 is public."
+kill = "Disagreement with the ground-state cancellation, a wrong X0 or BPZ rule, or a source that is BRST trivial together with its endpoints."
+from = ["R1404", "R1405"]
+spark = "Independent hostile check of the massive Ramond source."
+closest = "D474, D486, D489, D492, D494; SWY 2602.21281v1; MSV 1907.10632v2."
+searched = "2 January 2027: repository record, SWY and MSV opened; D496 opened only after the derivation."
+notes = "explorations/five-track-audit/g49-subleading/d503/README.md"
+outcome = "R1485: the pure source agrees with D496. The mixed-disk source is a charge residue minus Q_B K, and K depends on the filling section. The effective-action row it feeds can be moved by two changes of variables with no net response. The integrated four-open lower disk is not evaluated."
+verdict = "partial"
+
+[[direction]]
+id = "D526"
+title = "What fixes the gauge period of a D-instanton when its spectator string has a field-dependent charge?"
+status = "idea"
+question = "Sen and SWY divide by the gauge volume, with the period read from a string ending on a spectator brane. At the next order that string's charge depends on the other fields, and the raw rate changes under c z*z̄*. Does adding a trivial symmetry to the gauge law leave the gauge-divided integral unchanged, as independence of the string vertices would require?"
+why = "Every next-order D-instanton amplitude with charged zero modes needs this rule. In charge-one D⁴F⁴ it is one of the six conditions for the relative half-order correction to vanish."
+first = "Compute the disk coupling c D z z* (and its partner on w). If it vanishes for some choice of vertices, Sen's own argument applies. Also compare the c(Fw)w* row with the D506 rows, where a trivial symmetry requires a fixed ratio."
+kill = "A published rule at next order, or an explicit amplitude in which two coincident spectators give different answers after trivial symmetries are removed."
+from = ["R1484"]
+spark = "Andrew asked whether the second D3 used in D502 measures the same higher-order period as SWY's second D(-1). A referee then showed that the raw rate is not invariant."
+closest = "Sen 2012.11624 §6.4 and 2101.08566; SWY 2602.21281 §2; D506."
+searched = "2 January 2027: the papers citing Sen 2012.11624 (54) and 2101.08566 (61) on INSPIRE by title, about twenty opened, and the repository. None treats a nonzero trivial part."
+notes = "explorations/five-track-audit/g49-subleading/d502/README.md"
+
+[[direction]]
+id = "D527"
+title = "What are the three constants that fix the order-g_B correction to charge-one D⁴F⁴?"
+status = "idea"
+question = "At relative order g_B the finite algebra leaves eight classes, so symmetry does not force zero. What are the disk (F·F)² coefficient, the one-loop F·F coefficient and the order-g_B normalisation for one D(-1) on one D3?"
+why = "It is the first relative order at which this method allows a nonzero correction, so it would test S-duality proposals for D⁴F⁴ against a microscopic calculation."
+first = "Check the eight-class count with the full D3 source multiplet and the one-boundary rule, then match the disk term to the constant-flux Born–Infeld force between the D(-1) and the D3."
+kill = "The one-boundary rule or a published result already fixes all three constants."
+from = ["R1483"]
+spark = "The relative half-order classification was repeated two weights higher and did not come out empty."
+closest = "D310 and D431 in the repository; Green and Gutperle hep-th/0002011; SWY 2602.21281 §5."
+searched = "2 January 2027: PRIOR.md in the D502 folder; no computed relative correction found."
+notes = "explorations/five-track-audit/g49-subleading/d502/referees/superspace/REPORT.md"
