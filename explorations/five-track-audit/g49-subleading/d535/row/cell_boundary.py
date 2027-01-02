@@ -51,6 +51,9 @@ def K3(P,vels,to,fr):
     C=ghost(P,vels,[],K5c)[()]; z,x,r=P['Z'],P['X'],P['R']
     return C*(1/(P['D']-to)-1/(P['D']-fr))/((z-x)*(z-r)*(x-r))
 KAP=0.137+0.291j
+X0PTS=[0.]   # X0 points in the node frame; set by circle(radius,n)
+def circle(r,n):
+    X0PTS[:]=[r*np.exp(2j*np.pi*(k+.31)/n) for k in range(n)]
 def lower(part,v):
     """frame mu=oo: returns t-data, map A as matrix, PCO list. All functions of v only (float/array)."""
     r0=1/(4*al*al);t0=4*r0/(1+r0)**2;CR=(1+r0)/(al*(1-r0));de=1/(al*(4*al*al-1))
@@ -73,7 +76,7 @@ def conf(part,v,word,zl,bl,xl,ul,lam=1.):
     D,Y,aD=(p0,pt,a0) if word==1 else (pt,p0,a1)
     g=lambda z:z/(1+KAP*z)
     P=dict(Z=g(f(lam*zl)),B=g(f(lam*bl)),X=g(f(lam*xl)),D=g(D),Y=g(Y))
-    return P,np.log(aD+0j)-2*np.log(1+KAP*D),g(f(lam*ul)),g(f(0*lam)),[g(p) for p in ps]
+    return P,np.log(aD+0j)-2*np.log(1+KAP*D),g(f(lam*ul)),[g(f(lam*c)) for c in X0PTS],[g(p) for p in ps]
 def form(part,v,word,S,dirs,lam=1.,attached=True):
     """beta contracted with two directions. S=(z,b,x,u) local; dirs: each (dv, dz,db,dx, dlam)"""
     h=2e-4; vel=[]
@@ -85,11 +88,13 @@ def form(part,v,word,S,dirs,lam=1.,attached=True):
         q=[at(e) for e in (h,-h,2*h,-2*h)]
         der=lambda F:(8*(F(q[0])-F(q[1]))-(F(q[2])-F(q[3])))/(12*h)
         w={k:np.broadcast_to(der(lambda t:t[0][k]),sh.shape) for k in 'ZBXDY'}; w['R']=np.zeros(sh.shape); w['L']=np.broadcast_to(der(lambda t:t[1]),sh.shape); vel.append(w)
-    tot=-.0625*K3(P,vel,P['X'],a)
-    for p in ps:
-        t=-.25*K5(P,vel,P['Y'],p,a)
-        if not attached: t=t+K7(P,vel,P['B'],u,a,p)
-        tot=tot+t/len(ps)
+    tot=0
+    for a1 in a:
+        tot=tot-.0625*K3(P,vel,P['X'],a1)/len(a)
+        for p in ps:
+            t=-.25*K5(P,vel,P['Y'],p,a1)
+            if not attached: t=t+K7(P,vel,P['B'],u,a1,p)
+            tot=tot+t/len(ps)/len(a)
     return tot
 def gl(lo,hi,n):
     g,w=leggauss(n);return (lo+hi)/2+(hi-lo)/2*g,(hi-lo)/2*w
