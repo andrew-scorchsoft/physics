@@ -27,7 +27,7 @@ python .claude/skills/physics-research-paper/scripts/render.py path/to/draft.md 
   --date "2 January 2027" --version 1
 ```
 
-Add `--repo-path` and `--ref` together when resolving relative repository links to an immutable GitHub commit for a portable PDF. The renderer uses Pandoc and XeLaTeX; Poppler previews are optional with `--preview`. For an existing LaTeX paper use its normal build, not this converter.
+Add `--repo-path` and `--ref` together when resolving relative repository links to an immutable GitHub commit for a portable PDF. The renderer uses Pandoc and XeLaTeX (including the fvextra package for wrapping long code lines); Poppler previews are optional with `--preview`. It recognizes GitHub fenced math blocks as display equations instead of code, and keeps ordinary code fences distinct. If a generated equation is overwide or an AMS tag is inside a split/aligned environment, repair the line wrapping or tag placement in a rendering copy without changing the mathematical content. For an existing LaTeX paper use its normal build, not this converter.
 
 ## Quality gate
 
