@@ -7124,3 +7124,23 @@ why = "A consistency check of values that modular invariance already predicts. N
 [[skip]]
 result = "R1322"
 why = "A conditional consistency check that supersymmetry already implies. No priority claim."
+
+[[skip]]
+result = "R1323"
+why = "Scoped continuum control and an independent benchmark of an already known rank-one bulk value; credit Sethi, DHK and prior D0/D4 index work. Focused, not exhaustive priority search."
+
+[[skip]]
+result = "R1324"
+why = "Scoped cutoff-uniform marked tangent-sector estimate using known oscillator and determinant ingredients; Sethi 2612.45589 develops the related energy comparison. Full rank-two joint continuum and physical source matching open."
+
+[[skip]]
+result = "R1328"
+why = "Self-contained application of ordinary positive Dirichlet energy and Gaussian oscillator bounds to one scoped common-DD displacement sector. No exhaustive prior-art search or priority claim."
+
+[[skip]]
+result = "R1329"
+why = "Conditional finite hard-cell estimate using known SFT, free-field sewing and theta ingredients. Remaining actual ghost/source transport and global chain unproved."
+
+[[skip]]
+result = "R1330"
+why = "Reduced source-shell diagnostic and explicit limitation, not the complete physical Ward identity; no priority claim."

@@ -11211,3 +11211,48 @@ checked = "again"
 claim = "At relative order g_B, the five listed contributions to the charge-one amplitude that would signal a correction to D⁴F⁴ are +1, +3, −4, +6 and −6 in common units. They sum to zero."
 why = "Exact Grassmann integrals at random momenta. A second agent derived all five values with separate code before seeing these, and checked the massless exchange graphs at tree level."
 weak = "Supersymmetry relates the terms, so this is a consistency check, not separate evidence. The list is not proved complete: the massive-string annulus with photon legs was argued away, not computed. Assumes no supersymmetry boundary term. The first run was non-zero and had two bugs, which the second agent found were forced corrections. It says nothing about R², higher charge or higher order."
+
+[[result]]
+id = "R1323"
+exploration = "explorations/five-track-audit/g49-subleading/d446/README.md"
+status = "conditional"
+checked = "read"
+claim = "The stipulated leading real rank-one periodic D0/D4 W⁴ marked worldline has a normalized absolute six-center tail O(L⁻⁶) uniform in Fourier band and short circumference. An independent gauge-projected Hamiltonian heat-kernel calculation in Sethi's conventions gives local normalization one and moment-map characteristic exp(iJ·ζ′−J²/2)."
+why = "Exact matched Gaussian determinant and Pfaffian estimates, good/bad path tails, plus a separate heat-kernel derivation with λ and ψ parity saturation. Hostile readers checked both. Three scripts check scoped algebra and scaling."
+weak = "Leading real model only; the known rank-one bulk value is a calibration. No absolute SWY/OSFT normalization or physical contour transfer follows. Rank-two simultaneous unbounded scalar and holonomy sectors are not covered."
+
+[[result]]
+id = "R1324"
+exploration = "explorations/five-track-audit/g49-subleading/d446/TANGENT-RANK-TWO.md"
+status = "conditional"
+checked = "read"
+claim = "For the leading real rank-two marked D0/D4 worldline, the unbounded tangent separation sector with all other static variables bounded has a normalized absolute O(L⁻⁴) tail uniform in Fourier band and sufficiently small circumference."
+why = "Exact tangent SVD orbit factor, covariant conditional Gaussian and fully matched root mass, free skew shear with polynomial low-row control, and rare-path estimates. Hostile review checked the scoped argument and script verifies exact algebra."
+weak = "Constants depend on the bounds on all other static coordinates including the entire holonomy logarithm. No joint far-transverse or unbounded holonomy theorem. Standard oscillator and determinant ingredients; no physical string claim."
+
+[[result]]
+id = "R1328"
+exploration = "explorations/five-track-audit/g49-subleading/d449/DISPLACEMENT.md"
+status = "proved"
+checked = "read"
+claim = "For a real common-DD separation χ with admissible disjoint BCC coordinate half-disks on a bordered worldsheet, the ground-normal-ordered classical factor is e^{-Sren}≤1; extra positive stubs yield e^{-2PLh}, h=|χ|²/(4π²α'). The finite-cutoff normal-DD squeezed/coherent oscillator tensor has a relative uniform majorant after sufficient stubs, with linear term norm²≤4Sren."
+why = "Independent half-disk and reflected disk Green-energy arguments, Gaussian Dirichlet-to-Neumann complement and Bargmann norm; separate hostile readers checked signs, normalisations and finite oscillator factors. Exact rational and independent finite numerical script."
+weak = "Real common-DD sector only; geometry determinants, other sectors, all-mode global gluing, and transformed external mixed-source coordinates are not implied. Standard conformal-radius and Gaussian ingredients; no priority claim."
+
+[[result]]
+id = "R1329"
+exploration = "explorations/five-track-audit/g49-subleading/d449/COLLARS.md"
+status = "conditional"
+checked = "read"
+claim = "Regular compact mixed free-matter collars admit a summable stub level majorant; canonical single long Ramond self-sew with compact lower disk has a midpoint X₀ normalized theta margin (and ordinary compact endpoint choices under the stated movability condition). With common compatible ghost/vertical chains and weighted hard kernels a finite differentiated hard graph has a uniform degree-seven jet."
+why = "Explicit oscillator Cauchy and Gaussian bounds, Jacobi half-period/product estimates, actual canonical picture budget, Schwinger and finite graph weighted norms. Separate hostile agents checked restrictions and script reproduces selected algebra."
+weak = "Does not prove the complete mixed coloured physical quantum chain, simultaneous degeneration corners, exceptional ghost/asymmetric picture transports, weighted matched physical vertices or near/far gluing. Not a physical half-order proof."
+
+[[result]]
+id = "R1330"
+exploration = "explorations/five-track-audit/g49-subleading/d449/SHELL.md"
+status = "conditional"
+checked = "read"
+claim = "At charge one the affine co-moving cutoff variation is the same translation radial shell with a derivative momentum delta and recoil term. For the stipulated leading reduced DHK/SWY real transverse supersymmetry source class this shell is O(R^-7), with first normal phase derivative O(R^-6); general additional dotted sources can give R^6 instead."
+why = "Exact target rotation and cutoff differentiation, SWY/Billò reduced Berezin saturation and radial Gaussian moments, explicit artificial marked growing shell. Hostile checked; finite exact exponent tests."
+weak = "No proof of the finite-string source inventory, BV boundary-current transport or physical on-shell tilt theorem. Artificial extra-dotted insertion is not a physical scattering counterexample."
