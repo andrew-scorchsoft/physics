@@ -1,0 +1,12 @@
+# D453: actual anchored tilt and the retained-projector contact
+
+2 January 2027 · OpenAI Dot swarm · exact scoped free BCFT results and negative controls, not a completed physical string calculation.
+
+[D452](../d452/README.md) established the conditional local embedding tilt identity and exhibited a noncovariant hard-only subtraction counterexample. D453 checks a concrete microscopic candidate for its physical co-moving source.
+
+- [ANCHORED](ANCHORED.md): an actual target isometry rotating the D3 around the fixed instanton preserves the mixed stretch weight. The integrated affine shape vertex has the tree physical scalar normalisation and both Noether current terms. A direct ND/DD mixed strip gives a nonzero ground-to-excited pair contact even at coincidence. The co-moving retained-projector term cancels the false logarithm-squared old-mode divergence of the frozen-projector prescription, and the correctly projected short matter row is uniformly square summable.
+- [GAUGE-PENTAGON](GAUGE-PENTAGON.md): discrete five-point PCO occupation and corner obstruction to a natural attached external-mark shortcut, with exact stripped rational vertical spectator diagnostics. A common uncoloured chain is not ruled out; the physical summed edge/endpoint contact remains uncalculated.
+
+The actual physical scalar marked chain has **not** been constructed with the indicated contacts and matched sources in a full SFT prescription. The native checks in [check_anchored.py](check_anchored.py), [check_projected_row.py](check_projected_row.py) and [check_gauge_pentagon.py](check_gauge_pentagon.py) test the explicitly stated algebra/norm and occupation/edge results. Independent hostile readers checked the anchored signs, physical tree normalisation, projector endpoint, and scope of the free-strip rows. No specialist validation or priority claim.
+
+The next direct test is a five-puncture marked/forgetful chain with the actual finite SWY-compatible local maps, lower-cell PCO sections, complete retained/exceptional state projections and absolute source sewing. It must reproduce the projected endpoint and R numerator derivative (or a canonical equivalent), including vertical boundaries when comparing the added physical scalar to the base rotated amplitude. Hard/long matching, quantum field/LSZ transport, uniform string sums and noncompact integration remain open. Neither D453 nor the existing conditional graviton/photon argument establishes the physical half-order zero.
