@@ -6276,3 +6276,17 @@ searched = "2 January 2027: D443 and linked prior work, live branch scan, primar
 notes = "explorations/five-track-audit/g49-subleading/d446/README.md"
 outcome = "R1323 gives cutoff-uniform rank-one marked real continuum control and an independent Hamiltonian local normalization benchmark. R1324 controls a rank-two unbounded tangent sector with all other static coordinates bounded, using matched Gaussian determinants and a skew shear. The full joint rank-two far-center/holonomy continuum and physical string source/phase remain open."
 verdict = "partial"
+
+[[direction]]
+id = "D450"
+title = "Do the missed scalar disk and neutral logarithm checks survive common sewing and independent normalization?"
+status = "active"
+question = "Does the D431 half-order repair's two-scalar mixed disk remain momentum independent when its physical D3 and mixed collars and PCO transition are retained, and do the three neutral logarithms have the stated open/bulk normalization?"
+why = "A compact disk alone can carry a spurious slope; a common sewn on-shell result can test one specific assumption of the charged amplitude argument without invoking duality. Independently checking neutral logarithms tests a different necessary consistency relation."
+first = "Rebuild the mixed disk from SWY free matter, spin and twist fields and both gluing-compatible PCO sections. Independently derive the neutral EFT cut coefficients."
+kill = "Nonzero surviving linear momentum term in the matched scalar singlet or a mismatch of any of the six neutral coefficients."
+from = ["R1318", "R1320"]
+spark = "D431's referee found a missing half-order sector and left its own repair without a second reader. D449 isolates the need for actual common collar transport."
+closest = "D431 REFEREE-MICRO, MICRO-CURVATURE and NEUTRAL-LOGS; D449 COLLARS; D315; SWY 2602.21281v1, Sen/Witten 1504.00609, LSWY 1503.02077v3."
+searched = "2 January 2027: related.py with alternate names, primary mixed disk/twist, OSFT vertical integration, Born–Infeld and neutral EFT sources."
+notes = "explorations/five-track-audit/g49-subleading/d450/README.md"
