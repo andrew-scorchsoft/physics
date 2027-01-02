@@ -7264,3 +7264,11 @@ why = "Exact finite graph incidence and labelled boundary restriction useful to 
 [[skip]]
 result = "R1359"
 why = "Compact canonical higher-genus ghost/geometry application of established bosonization, line bundle and elliptic/Abel identities. Actual common source and inherited PCO section remain open; no priority or full locality claim."
+
+[[skip]]
+result = "R1360"
+why = "Scoped q-first continuity refinement of D425's existing four-ray Ward using known LSWY 3pt and Sen local gauge algebra. No standalone physical transfer or priority claim."
+
+[[skip]]
+result = "R1361"
+why = "Finite-momentum canonical NSNS ghost/antifield shell adaptation of D456 and D447, useful for a weaker T criterion. No complete physical gauge-source proof or standalone novelty claim."

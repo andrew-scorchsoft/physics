@@ -6532,3 +6532,20 @@ searched = "2 January 2027: related.py under Euler momentum incidence and compac
 notes = "explorations/five-track-audit/g49-subleading/d462/README.md"
 outcome = "R1358: exact graph Euler/incidence ranks include P2 annulus q14, planar source-free chi=-1 q20 and one-handle pure Dinst q10. R1359: general-genus normalized canonical ghost kernel and compact genus2 local theta/contour margin, residual source/real moment ledger under stated geometric chart. Actual inherited coloured PCO/gluing compatibility, external mixed off-shell source and retained BV measure preserving the real displacement envelope, uniform weak-coupling expansion and full Ward theorem remain open."
 verdict = "partial"
+
+
+[[direction]]
+id = "D464"
+title = "Can finite-momentum graviton decoupling fix the displacement soft jets without a large affine Ward?"
+status = "done"
+question = "In the D425 B1,3 comparison, can the actual finite-q BRST Ward and a single continuous reduced B2,2 soft remainder replace a separately normalized quantum affine scalar source and full Taylor expansion of B2,2?"
+why = "D457 and D459 exposed difficult nonlinear and large-Killing-source limits; a q-first finite-momentum criterion would directly narrow the remaining physical half-order test."
+first = "Derive finite-q charge/ghost flux and the full local Ward mechanism, construct a covariant tree reference matching the lower germ, then verify all moving poles and four-ray constraints."
+kill = "A surviving moving pole, discontinuous common soft remainder in a matched physical sector, additional massless residue or uncompensated local BRST boundary invalidates the proposed physical use."
+from = ["R1315", "R1345", "R1346", "R1347", "R1351"]
+spark = "Andrew asked for successive native Dot swarms directed at the physical light–gravity protection gap."
+closest = "D425 TRANSFER, D431 TRANSFER-ATTACK/NOTE, D447, D456, D457, D459; LSWY 1503.02077v3 (2.24–30),(2.48–49); Sen 1508.02481v2 §4.2; MSV 1907.10632v2 §5 and Sen 2407.06278v2."
+searched = "2 January 2027: related.py under soft graviton and gauge Ward, primary finite-momentum SFT and D3 superamplitude sources. No separate priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d464/README.md"
+outcome = "R1360: at fixed generic hard K, finite-q physical BRST decoupling, S, canonical conversion/LSZ and a jointly continuous moving-pole-subtracted B2,2 remainder suffice for the B1,3 two soft jets; local covariant reference matches f(s0),f-prime and D425 four rays force difference zero. R1361: unscaled finite-q gauge/χ* primitive r≥4, E≤−1 gives radial shell R^-8 at j=0 and R^-1 through j≤7. Physical complete Ward and common continuity, L/S and other tilt sectors remain open."
+verdict = "partial"
