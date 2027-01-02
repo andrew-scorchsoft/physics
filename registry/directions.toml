@@ -7634,3 +7634,16 @@ searched = "2 January 2027: current merged D503 and actual B.1/ghost/seam source
 notes = "explorations/five-track-audit/g49-subleading/d531/README.md"
 outcome = "R1492 complete selected attached-upper K lower four-open tree in explicit common chart, full bilocal and exact retained Y/C projection, moving PCO and finite joins. R1493 actual upper collar ξ primitive and relative b0 correction, explicit b-less retained NS parent kernel and finite raw check; raw full K_vert lower, absolute paired normalization and other master partners remain."
 verdict = "partial"
+
+[[direction]]
+id = "D534"
+title = "The vertical upper Ramond source in the charge-one four-open disk, and its master-equation partners"
+status = "active"
+question = "In one compatible chart, what does the vertical upper collar source K_vert contribute to the γ c c* μbar W row, and does the finished row agree with the partner terms that the extended open–closed master equation dictates?"
+why = "D531 integrated only the attached-upper source and left the collar source, its relative-projector contact and the signed partner sum open. A mismatch would refute the first of D502's six physical hypotheses; agreement would validate it in one row only."
+first = "Reconstruct the upper collar and its sign against D503's residue minus QK identity; derive the six-column bc and three-row eta/xi integrand for both cyclic words independently; test it by exact BRST descent before integrating anything."
+kill = "If the integrand fails exact closure or SL(2) fixtures, or the finished sum still depends on an arbitrary filling radius after every partner is included, the chart is incomplete and no physical statement follows."
+from = ["R1492", "R1493"]
+closest = "D503 sections 2–5, D531 sections 5–7, D502 section 7; SWY 2602.21281v1 A.22–44 and B.1, MSV 1907.10632v2, Sen 1408.0571v4."
+searched = "2 January 2027: start-here map, routes, D503, D531, D502; live claims D532 and D533 concern the gauge period and are not repeated. No priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d534/README.md"
