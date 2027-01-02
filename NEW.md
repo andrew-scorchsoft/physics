@@ -5137,6 +5137,16 @@ Every result that still stands is either above or here.
 | [R1375](RESULTS.md#r1375) | Standard regular projected inverse and BV pushforward condition with actual inherited charged shell estimates. Quantum background equivalence and physical gauge/source still need proof; no priority claim. |
 | [R1376](RESULTS.md#r1376) | Exact relative coordinate/stub-family transport in a chosen off-shell marked tree; standard sewing, no physical gauge-density or priority claim. |
 | [R1377](RESULTS.md#r1377) | Absolute coefficient of one prescribed normal-spectator cyclic word only, with exact corner control. The physical completed observable remains open; not a standalone physical claim. |
+| [R1378](RESULTS.md#r1378) | Scoped application of established common ADHM supersymmetry and canonical picture sewing to the specific W-pair mass. The quantum hard annulus and boundary remain open; no standalone priority or physical amplitude claim. |
+| [R1379](RESULTS.md#r1379) | Specific common-Q quantum density equivalence using established BV cotangent and Berezinian identities, tied to D465/D471. This does not calculate the actual physical W² mass or a priority result. |
+| [R1380](RESULTS.md#r1380) | Exact finite use of known representation decompositions and the rank-one SWY Grassmann kernel; physical string coefficient and full marked class not calculated. No standalone priority or physical amplitude claim. |
+| [R1381](RESULTS.md#r1381) | Explicit finite nilpotent coordinate and saturated divergence quotient using standard Berezin/Gamma moment ingredients. Actual physical quantum matching and full marked sectors remain open; no priority claim. |
+| [R1382](RESULTS.md#r1382) | Scoped exact unmarked torus ghost contour and separating auxiliary calculation; standard theta and sewing machinery, no physical integrated priority claim. |
+| [R1383](RESULTS.md#r1383) | Canonical contraction of known leading SWY quartic; a useful subtraction benchmark, not a new physical coefficient. |
+| [R1384](RESULTS.md#r1384) | Explicit local exceptional Ramond ghost images with established picture machinery; no full physical anomaly. |
+| [R1385](RESULTS.md#r1385) | Actual ordered B.1 relative contact diagnostics; incomplete graded and continuum Ward sum, no priority claim. |
+| [R1386](RESULTS.md#r1386) | Finite-volume canonical BPZ and heat-trace normalization benchmark, not a new continuum theorem. |
+| [R1387](RESULTS.md#r1387) | Leading local pure-33 separating companion in a specified matched chart, physical finite seam remains uncomputed. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |
 | [R144](RESULTS.md#r144) | Short conditional consequence of the point-rate result on a separate branch. Keep with the detector work until that input is reviewed. |

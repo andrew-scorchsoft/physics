@@ -7328,3 +7328,43 @@ why = "Exact relative coordinate/stub-family transport in a chosen off-shell mar
 [[skip]]
 result = "R1377"
 why = "Absolute coefficient of one prescribed normal-spectator cyclic word only, with exact corner control. The physical completed observable remains open; not a standalone physical claim."
+
+[[skip]]
+result = "R1379"
+why = "Specific common-Q quantum density equivalence using established BV cotangent and Berezinian identities, tied to D465/D471. This does not calculate the actual physical W² mass or a priority result."
+
+[[skip]]
+result = "R1378"
+why = "Scoped application of established common ADHM supersymmetry and canonical picture sewing to the specific W-pair mass. The quantum hard annulus and boundary remain open; no standalone priority or physical amplitude claim."
+
+[[skip]]
+result = "R1380"
+why = "Exact finite use of known representation decompositions and the rank-one SWY Grassmann kernel; physical string coefficient and full marked class not calculated. No standalone priority or physical amplitude claim."
+
+[[skip]]
+result = "R1381"
+why = "Explicit finite nilpotent coordinate and saturated divergence quotient using standard Berezin/Gamma moment ingredients. Actual physical quantum matching and full marked sectors remain open; no priority claim."
+
+[[skip]]
+result = "R1382"
+why = "Scoped exact unmarked torus ghost contour and separating auxiliary calculation; standard theta and sewing machinery, no physical integrated priority claim."
+
+[[skip]]
+result = "R1383"
+why = "Canonical contraction of known leading SWY quartic; a useful subtraction benchmark, not a new physical coefficient."
+
+[[skip]]
+result = "R1384"
+why = "Explicit local exceptional Ramond ghost images with established picture machinery; no full physical anomaly."
+
+[[skip]]
+result = "R1385"
+why = "Actual ordered B.1 relative contact diagnostics; incomplete graded and continuum Ward sum, no priority claim."
+
+[[skip]]
+result = "R1386"
+why = "Finite-volume canonical BPZ and heat-trace normalization benchmark, not a new continuum theorem."
+
+[[skip]]
+result = "R1387"
+why = "Leading local pure-33 separating companion in a specified matched chart, physical finite seam remains uncomputed."

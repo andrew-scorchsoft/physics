@@ -399,6 +399,11 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
 | Not yet | [D470 · Calibrate the separated mixed quartic curvature and the coincident position contact](#d470) | Done | Can the actual rank-one mixed W4 disk at finite normal displacement be differentiated and matched to the coincident two-normal-scalar contact, distinguishing the geometric boundary-current coordinate from the canonical quantum position/source map? |
 | Not yet | [D471 · Can a regular collective-position equivalence bypass explicit calculation of its unknown coordinate coefficient?](#d471) | Done | Does a true projected massive gap near coincident Dinst/D3 establish the marked finite-chi background equivalence, and which exact scalar jet combination survives cubic coordinate/density transport? |
+| Not yet | [D472 · Does the common eight-charge Ward exclude the coincident annulus W-pair mass?](#d472) | Done | Can the actual D(-1)/D3 common Q and mixed representations exclude a target-order source-free quadratic W-pair contribution, distinguishing a homogeneous physical action/on-shell Ward from quantum density and hard subtraction? |
+| Not yet | [D473 · Can the ordinary W-pair annulus's separating ghost and retained mixed contacts be computed in the inherited PCO chart?](#d473) | Done | Does the exact zero-flux horizontal W-pair annulus extend to the inherited vertical, pure auxiliary separating and retained mixed open contacts, rather than merely its two-attached reference? |
+| Not yet | [D474 · What are the actual zero-level no-b0 Ramond seam contacts in the asymmetric annulus Ward?](#d474) | Done | Does X0 annihilation of the asymmetric physical mixed R primary remove all retained and vertical Ramond boundary terms? |
+| Not yet | [D475 · Which source-free odd scalar half-order terms survive rank-one representation selection and Berezin saturation?](#d475) | Done | Can the possible inverse radial scalar terms from homogeneous weight-six λ/μ vertices be classified and the D471 saturated scalar coordinate quotient extended without admitting a false logarithmic tail? |
+| Not yet | [D476 · Can the leading ordinary pure D3 separating auxiliary contact be matched with its true 33 momentum normalization?](#d476) | Done | Does the D473 local separating ghost/auxiliary identity survive the NN zero-momentum channel, before decompactifying the pure D3 annulus? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
 | Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
 | Not yet | [D52 · Where is the centre of the mean-square transition?](#d52) | Done | With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it? |
@@ -6208,6 +6213,86 @@ Does a true projected massive gap near coincident Dinst/D3 establish the marked 
 - **What we saw:** Andrew requested successive independent native Dot work on the genuinely remaining protection assumptions and stronger cross-checks rather than repeating a conditional claim.
 - **Closest published work:** D465 SOURCE-CHART, D466 EXTERNAL-STUB, D468, D470; SWY 2602.21281v1 (2.23),(2.26),(3.3),(3.7), B.11; existing D311 gauge moment; Sen–Zwiebach 2405.19421v2 §§5.5–6,6.7; MSV 1907.10632v2 §1; Kiermaier–Okawa 0708.3394 and Kishimoto–Takahashi hep-th/0506240. Searched: 2 January 2027: related.py under background independence, homological transfer and finite displacement field redefinition; primary classical marginal and quantum background/measure sources. Standard change-of-variables and Gaussian moment ingredients credited; no priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d471/README.md](explorations/five-track-audit/g49-subleading/d471/README.md)
+
+<a id="d472"></a>
+### D472 · Does the common eight-charge Ward exclude the coincident annulus W-pair mass?
+
+**Not scored yet · Done**
+
+Can the actual D(-1)/D3 common Q and mixed representations exclude a target-order source-free quadratic W-pair contribution, distinguishing a homogeneous physical action/on-shell Ward from quantum density and hard subtraction?
+
+- **Why it matters:** D467 removes one ordinary long massless source in a common chart but not the compact/massive P1 annulus. A precise common-charge and PCO test is needed before inferring a full zero.
+- **First step:** Use the actual primary common-charge transformations and mixed vertex OPE, classify invariant body quadratic terms, test a proper quantum coordinate equivalence and identify the inherited asymmetric Ramond sewing obstruction.
+- **What would kill it:** A source/retained Ward boundary, quantum divergence, shifted Goldstino or allowed central/FI spurion defeats the standalone homogeneous mass inference.
+- **How it ended:** R1378: actual common eight-charge homogeneous stationary local action/on-shell Ward excludes an independent coincident scalar W mass; asymmetric mixed R picture and genuine double-R annulus corner expose the missing PCO/retained/source boundary. R1379: proper equivariant finite position-coordinate/density transform generates arbitrary masslike W² at target order while pushed Q and quantum density remain invariant; no physical hard P1 or half-order conclusion.
+- **Grows from:** [R1362](RESULTS.md#r1362), [R1365](RESULTS.md#r1365), [R1368](RESULTS.md#r1368), [R1369](RESULTS.md#r1369), [R1370](RESULTS.md#r1370), [R1372](RESULTS.md#r1372), [R1373](RESULTS.md#r1373), [R1374](RESULTS.md#r1374), [R1375](RESULTS.md#r1375)
+- **What we saw:** Direct microscopic source-matching research: distinguish the actual common supersymmetry constraint from a bare masslike quantum density.
+- **Closest published work:** Green–Gutperle hep-th/0002011v2 (3.13–16),(3.20); Billo et al hep-th/0211250v1 (2.28–38) and footnote to (2.32); Hollowood–Khoze hep-th/9908035v2 §3.2; SWY 2602.21281v1 (2.14–26), A.28,A.44,(4.11); D465/D467/D468/D470/D471. Searched: 2 January 2027: primary common ADHM supersymmetry, mixed chiral hypermultiplet, D0/D4 and D5/D9 reduction, canonical zero-momentum RNS vertex and quantum BV source. Established facts credited, no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d472/README.md](explorations/five-track-audit/g49-subleading/d472/README.md)
+
+<a id="d473"></a>
+### D473 · Can the ordinary W-pair annulus's separating ghost and retained mixed contacts be computed in the inherited PCO chart?
+
+**Not scored yet · Done**
+
+Does the exact zero-flux horizontal W-pair annulus extend to the inherited vertical, pure auxiliary separating and retained mixed open contacts, rather than merely its two-attached reference?
+
+- **Why it matters:** D467 isolated the ordinary long massless closed source. The actual annulus still needs the unmarked massive and retained PCO seams.
+- **First step:** Compute the genus-one one-vertical ghost kernel with its joint theta factors, derive both A-cycle primitives and the pure auxiliary elliptic relation; independently calibrate the retained mixed NS contraction.
+- **What would kill it:** A missed theta divisor, incorrect ghost sign/orientation, or incompatible lower chart defeats the asserted primitive or local cancellation.
+- **How it ended:** R1382: exact unmarked vertical theta kernel, safe A-cycle contour difference and primitive; leading local pure-Dinst separating ghost/auxiliary cancels with its oriented counterpart by an elliptic identity. R1383: retained mixed NS contraction of the canonical full quartic is +3(T−L)u/(8C_D), not zero. Complete finite sewn annulus, NN and Ramond/ghost/measure compensation and physical source remain open.
+- **Grows from:** [R1368](RESULTS.md#r1368), [R1369](RESULTS.md#r1369), [R1366](RESULTS.md#r1366)
+- **What we saw:** Andrew asked successive native Dot work on the completion of the physical half-order source.
+- **Closest published work:** D373 SPIN/TWIST, D372 PRIOR-DENSITY, D403 XI2-MIXED, D451/D462/D465, D467; SWY 2602.21281v1 A.28–40 B.1–11; Bhattacharya 2205.01323v3 (11); Sen 1408.0571v4 (3.18),(3.44–45); MSV 1907.10632v2. Searched: 2 January 2027: related.py under annulus, tadpole, mixed mass and Schiffer; primary torus ghost, twist and boundary-state papers. D373 horizontal result explicitly credited; no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d473/README.md](explorations/five-track-audit/g49-subleading/d473/README.md)
+
+<a id="d474"></a>
+### D474 · What are the actual zero-level no-b0 Ramond seam contacts in the asymmetric annulus Ward?
+
+**Not scored yet · Done**
+
+Does X0 annihilation of the asymmetric physical mixed R primary remove all retained and vertical Ramond boundary terms?
+
+- **Why it matters:** The D472 common-Q transfer needs the actual nonseparating R and mixed two-cubic contacts rather than assuming ordinary physical on-shell closure.
+- **First step:** Compute raw X0 images of absolute dual R ground towers, enumerate actual ghost/picture and CP rows, and average the two rational B.1 PCO primitives.
+- **What would kill it:** Wrong literal ordering, missing tower levels or incompatible CP/picture assignment would invalidate the local seam diagnosis.
+- **How it ended:** R1384: literal R absolute ghost images t0,t1 survive X0 at coincidence, whereas ordinary relative tower vanishes. R1385: exactly two actual ordered R/NS ghost rows, rational B.1 vertical means 1 and −1/2 and unequal raw magnitudes. Full oriented sum, continuum and Ward contact partners remain open.
+- **Grows from:** [R1335](RESULTS.md#r1335), [R1338](RESULTS.md#r1338), [R1368](RESULTS.md#r1368)
+- **What we saw:** Andrew requested independent scrutiny of the physical annulus and matched supersymmetry.
+- **Closest published work:** D451, D452, D459, D465, D467, D472; SWY 2602.21281v1 A.22–29 A.40–44 B.1; MSV 1907.10632v2 A.9–13; Sen 1508.02481v2 (2.34–38). Searched: 2 January 2027: primary open-closed gauge/sewing and exceptional ghost picture source, SWY local operators and prior gauge/marked reports. Established ghost-picture partners credited; no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d474/README.md](explorations/five-track-audit/g49-subleading/d474/README.md)
+
+<a id="d475"></a>
+### D475 · Which source-free odd scalar half-order terms survive rank-one representation selection and Berezin saturation?
+
+**Not scored yet · Done**
+
+Can the possible inverse radial scalar terms from homogeneous weight-six λ/μ vertices be classified and the D471 saturated scalar coordinate quotient extended without admitting a false logarithmic tail?
+
+- **Why it matters:** D471 proved a pure even codimension-one quotient but power counting alone allowed more singular odd-induced inverse radial rows. Actual Spin(6)/dotted SU(2)/phase symmetry and the exact rank-one SWY odd kernel test whether they occur and which integrated scalar obstruction remains.
+- **First step:** Use SWY Table 1 and A.6–9 spin conventions to classify the pure source-free scalar weight-six monomials by CP charge and representation. Compute allowed odd saturation independently by full exact Grassmann polynomial and inverted skew covariance; test a regular odd-polynomial field change and its radial boundary.
+- **What would kill it:** An allowed λ²χ³ or λ⁴ scalar invariant, a missed CP-neutral contraction, failed exact Berezin coefficient or surviving reduced boundary would invalidate the proposed extended scalar quotient.
+- **How it ended:** R1380: exact pure source-free homogeneous weight-six scalar odd classification excludes λ²χ³ and λ⁴ and their potentially logarithmic m=0 powers. The unique CP-neutral λ²μbarμ contraction has nonzero normalized saturation −20/u; other surviving two-fermion rows reduce to h or u. R1381: one regular raw nilpotent odd-mixed coordinate change generates the 1/u reduced scalar direction; extended six-row quotient still codim1 with a single exact moment invariant and common radial mark constraints. Actual SFT coefficients, full physical source marks/odd/angular terms, quantum measure and Ward remain open.
+- **Grows from:** [R1374](RESULTS.md#r1374), [R1375](RESULTS.md#r1375), [R1372](RESULTS.md#r1372), [R1373](RESULTS.md#r1373)
+- **What we saw:** Andrew requested successive independent native Dot attacks on the actual physical source and broader exact mathematical checks before claiming a protection result.
+- **Closest published work:** SWY 2602.21281v1 (2.21–26), Table 1 (A.4–9); D447, D456, D465, D470, D471; standard skew Cauchy and rank-one Gaussian moment identities. Searched: 2 January 2027: actual SWY representations and Clifford matrices, earlier charged cutoff and scalar-quotient notes; standard representation/Gaussian/coordinate ingredients credited, no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d475/README.md](explorations/five-track-audit/g49-subleading/d475/README.md)
+
+<a id="d476"></a>
+### D476 · Can the leading ordinary pure D3 separating auxiliary contact be matched with its true 33 momentum normalization?
+
+**Not scored yet · Done**
+
+Does the D473 local separating ghost/auxiliary identity survive the NN zero-momentum channel, before decompactifying the pure D3 annulus?
+
+- **Why it matters:** The outside NN BCC OPE and continuous 33 propagator cannot be substituted by the DD identity coefficient. A finite-volume canonical comparison isolates the genuine zero-mode tadpole projection.
+- **First step:** Compactify the tangent directions periodically, use cyclic BCC BPZ projection against the NN identity, compute the pure ξ¹ volume/heat factor and retained zero-momentum propagator, then match the orientation.
+- **What would kill it:** Missing volume factors, wrong CP reversal, a hidden continuum inverse pole or incompatible source/Schiffer chart invalidates the proposed cancellation.
+- **How it ended:** R1386: exact finite torus NN zero-momentum projection and heat/volume factor. R1387: conditional common-chart leading local pure-33 auxiliary and vertical cancel before decompactification. No full finite seam, ordinary continuum sum, or physical gauge/measure theorem.
+- **Grows from:** [R1366](RESULTS.md#r1366), [R1368](RESULTS.md#r1368), [R1382](RESULTS.md#r1382)
+- **What we saw:** Andrew asked continued actual annulus source closure by separate independent routes.
+- **Closest published work:** D473, D474, D470, D463; SWY 2602.21281v1 (2.14–16), A.31–40, B.1–4; MSV 1907.10632v2; Sen 1408.0571v4. Searched: 2 January 2027: primary canonical compact NN/DD normalization, cyclic disk BPZ and continuum tadpole; previous local separating contact credited. No priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d476/README.md](explorations/five-track-audit/g49-subleading/d476/README.md)
 
 <a id="d48"></a>
 ### D48 · Can we bound the signed point growth rate tightly at fixed smearing?
