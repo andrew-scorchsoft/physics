@@ -57,4 +57,5 @@ for f in files:
                 if frag not in known: bad.append(f"{rel}: broken anchor {link}")
 if subprocess.run([sys.executable, str(ROOT / "tools/build.py"), "--check"]).returncode: bad.append("generated pages are out of date")
 if subprocess.run([sys.executable, str(ROOT / "tools/checks/check_registry_shards.py")]).returncode: bad.append("result registry shard regression failed")
+if subprocess.run([sys.executable, str(ROOT / "tools/checks/check_direction_pages.py")]).returncode: bad.append("direction detail pagination regression failed")
 print("\n".join(bad) or f"All good: {len(files)} files checked."); sys.exit(bool(bad))

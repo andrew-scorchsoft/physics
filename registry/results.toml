@@ -6327,3 +6327,111 @@ checked = "again"
 claim = "The selected mixed-end primitive in the actual D483 pure-slot germs tends P_inf=−M² J/(2(1+x)), x=4v/(1+v)^2, v=Q/(4α²), p=2v/(1+v), M=π/(2K(1−x)), J=1−2x/(1−x)+4p²/(1−p²). Periodic-image energy-dual rank-one estimates show relative determinant and P/P_inf=1+O(exp(−g/2)) uniformly even Q→0. The raw mixed side is finite nonzero, and subtracting both specified endpoint primitives commonly leaves vanishing joint side and long-stub flux."
 why = "Actual Schottky and theta limits, D490 exact first-D four-bottom strip normalization, positive image energy with uniform relative trace norm, oriented moving-band boundary and complementary covariance on middle interval. Independent hostile derivation and direct Fredholm, joint-length and side numerical fixtures passed."
 weak = "Selected relative-form subtraction in the stated PCO continuation, not full physical mixed h0 projector or actual global inherited lower PCO/exceptional auxiliary and source matching. No complete quantum action or half-order result."
+
+[[result]]
+id = "R1450"
+exploration = "explorations/five-track-audit/g49-subleading/d510/README.md"
+status = "proved"
+checked = "again"
+claim = "Actual SWY/MSV closed two-common-ghost sphere projections detect the LL/RR NSNS vector gauge states with opposite c0^- BPZ signs; their common combination is the bare antisymmetric B-gauge sum by finite-k BRST. LR has a nonzero bare RR tilde ghost ground detectable even on rank-one γ=s⊗t, but G=X0 Xbar0 annihilates the whole p=0 semirelative RR ground. The closed NSNS ghost1 census has only vector cohomology, killed by the aligned cone; the canonical positive-level free bracket is regularly Qexact. The active dotted Cayley compensator preserves rank-one factorization but generates the actual retained broken upper Goldstino shift with even positive tower."
+why = "Primary SWY/MSV actual sphere ghost, picture, semirelative and BPZ signs; finite-k vector BRST calibration, exact R tower boundary projection and NSNS census, rank-one spin mismatch/Cayley algebra, D474/D496 broken reflection parity and explicit X0 ground. Independently hostile reviewed; known Erler classical momentum homotopy credited."
+weak = "Free canonical closed and actual local upper source only. Bare doubled RR reducibility, frozen integration/source plane, retained Goldstino and physical phase map require actual quantum reduction. Does not prove interacting extended BV γ² identity or half-order."
+
+[[result]]
+id = "R1451"
+exploration = "explorations/five-track-audit/g49-subleading/d510/README.md"
+status = "proved"
+checked = "again"
+claim = "D507 ordinary double-ray N1M4 term belongs to the γc mixed ghost row of S1, feeding the actual N2M5 γ² ghost Ward boundary through S1 antibrackets rather than directly the N2M4 scalar γ² c*χu vertex. The relative grade-six rank-one higher-antifield source γ² λ*λ*u is allowed in actual MSV N2M4 with λ* lifted canonical G2/P−1/2 R duals; one fixed two-closed horizontal +2,+2,c∂ξ,c∂ξ allocation has exact nonzero stripped determinant 2333189027810075/75882503424−184410814151800825 i/2048827592448. Normal/tangent spin charges balance even on cone."
+why = "Actual dual antifield lift and Grassmann/CP/ghost/picture/weight ledger, exact open-closed moduli and graded source incidence, independently reproduced split ghost determinant via inverse logarithmic derivatives rather than dual jets."
+weak = "One allowed local horizontal Wick allocation and actual source incidence only. No full PCO sum, integrated/symmetrized vertex, quantum restricted master identity or physical nonzero half-order."
+
+[[result]]
+id = "R1452"
+exploration = "explorations/five-track-audit/g49-subleading/d511/README.md"
+status = "proved"
+checked = "again"
+claim = "Actual free common dotted canonical and doubled square X0P^-1=P0+{Q_B,K} with small-Hilbert K; explicit retained NS scalar/ghost/auxiliary map and mixed R EOM rank2 defect, matching leading phase normalization and whole-level free sewing. Rank-one γ kills v·K."
+why = "Actual SWY current OPE and phase, BRST picture-zero momentum homotopy, retained graded canonical field and gauge map, exact independent algebraic checks."
+weak = "Free current and actual specified retained projections; not full nonlinear γ² source, PCO/H4/H7/H8, quantum measure or physical half-order."
+
+[[result]]
+id = "R1453"
+exploration = "explorations/five-track-audit/g49-subleading/d511/README.md"
+status = "proved"
+checked = "again"
+claim = "Actual unrestricted LL c*γ²χ and relative W² single/two-vertical local numerators nonzero, but both marked tensors vanish on rank-one cone by normal antisymmetry/SU4 covariance. Fixed tangent F Cayley preserves rank-one factor; regular five-fermion finite separation current survives."
+why = "Actual local worldsheet ghost/spin/PCO derivatives, canonical vertex and representation selection, independent exact fixtures and finite-angle spin lift."
+weak = "Specified local components only; no full nonlinear γ² source, H4/H7/H8 closure, quantum measure or physical half-order."
+
+[[result]]
+id = "R1454"
+exploration = "explorations/five-track-audit/g49-subleading/d512/README.md"
+status = "proved"
+checked = "again"
+claim = "In the ordinary massless relative simple-chain class joining localized smooth sources, true Lambda ghost/φ budgets and matter parity give strict positive shared-momentum IR degrees. Open d4 minima k=1,2 are 2,1; bulk d6 minima k=1..4 are 4,3,3,2. Conservative one-hole and single no-b0 contact enumerations are also positive."
+why = "Actual D497 relative Ramond X0 numerator, canonical BPZ ghost pairing, MSV/SWY PCO matter number and Gaussian inversion, exact conservative finite-state enumeration including special hole and enlarged absolute boundary states."
+weak = "Regular local valence-two chain tensors and ordinary ground/pure Gaussian chart, not all branching/dressed/δ sources, complete PCO section or constant-F/LSZ identification."
+
+[[result]]
+id = "R1455"
+exploration = "explorations/five-track-audit/g49-subleading/d512/README.md"
+status = "conditional"
+checked = "again"
+claim = "D502 retained raw weights imply W≥2P+k for k supersymmetry marks and ghost balance: at relative power2 an ordinary γ-bearing disk has P≤2 and annulus P=0. This restricts continuous two-leaf chains as stated but does not remove δ-supported one-point branches. D476 exhibits a real target-order contractible pure-33 exceptional δ tadpole that cannot be multiplied by p^-2 despite absence of ordinary cohomology obstruction."
+why = "Exact retained antifield debt bound, actual topology of 33 strip versus closed tube, joint p,q ordinary three-leaf power count, known finite-volume zero-packet and no-b0 auxiliary partner normalization."
+weak = "Uses stipulated retained inventory and vacuum subtraction, selected simple-chain/graph scope only. D476 local packet pairing and D509 selected endpoint do not prove complete physical H4, uniform source or coefficient."
+
+[[result]]
+id = "R1456"
+exploration = "explorations/five-track-audit/g49-subleading/d513/README.md"
+status = "proved"
+checked = "again"
+claim = "For the actual leading dipole tensor source SWY(3.7) represented as M:F/2 on the brane, the free-space Maxwell dipole against affine constant F has finite ball kinetic cross −M:F/4. A fixed-potential regulated flux fluctuation instead has the regular harmonic compensation −g_YM² Mx/(2π²R⁴), whose field-strength cross is +M:F/4; the direct amputated source is restored exactly."
+why = "Exact conserved dipole Green field, S³ second moment and Dirichlet harmonic solution, generalized localized first moment and Gaussian enclosed-mass check. Independent hostile review and symbolic fixture pass."
+weak = "Actual leading tensor source with specified Maxwell boundary condition. Does not prove the full constant-flux BCFT and physical source/LSZ family use that boundary ensemble at target relative order; not a physical nonzero amplitude or half-order."
+
+[[result]]
+id = "R1457"
+exploration = "explorations/five-track-audit/g49-subleading/d513/README.md"
+status = "proved"
+checked = "again"
+claim = "Even with rank-one gamma=s⊗t and constant-flux compensator gamma+=M(F)s⊗t, at a generic null nonzero photon k the canonical chiral QY(k)=sqrt(α'/8) k_a V^a(k) is nonzero; the RNS compensator has nonzero independent (1,1) ghost-split BRST component. The condition that t t annihilate a quadratic antisymmetric bracket does not give a finite-momentum Killing parameter. A matched broken-shift/source Ward before θ integration plus continuous bottom four-F coefficient and common affine-source boundary suffice for D367's degree-eight extraction."
+why = "SWY A.25 canonical free packet and chiral ghost grading, rank-one spinor contraction, exact NS nilpotency and generic momentum exterior quotient. Independent hostile review of state/flux and sufficient Ward scopes."
+weak = "Free canonical source check and conditional sufficient extraction only, not physical finite-k anomaly. Full compensator source/LSZ, θ,x and measure transport, regular contacts, matched soft continuity and weak-coupling uniformity remain separate."
+
+[[result]]
+id = "R1458"
+exploration = "explorations/five-track-audit/g49-subleading/d514/README.md"
+status = "conditional"
+checked = "again"
+claim = "For the actual rank-one SWY leading measure, if the normalized disk body/source has the charged quadratic ideal and uniformly bounded finite weighted jet remainder with no relative epsilon or epsilon³ terms in the transported action/density/source, the complex source polydisk is holomorphic (or its uniform derivative remainder is controlled), the local even cycle is uniformly coercive, and the true common hard/source coefficients obey those bounds, anisotropic scaling gives radial weight rho^-7+E with E≤omega−2n (omega relative epsilon power, n scaled F derivatives). The full local remainder after degree two is O(epsilon^4), including all four source derivatives. The intermediate shells cannot feed relative epsilon^2. The exterior physical chi≥delta contributes absolutely O(epsilon^14) unmarked or O(epsilon^22) with four marks under the specified normalized integrable exterior envelope."
+why = "Explicit actual SWY raw and physical Jacobians, finite Grassmann saturation/coefficient bounds, weighted Taylor remainder with charged factors, small source Cauchy radius and coercive exponential interpolation, independent intermediate and fixed-chi region estimates, exact integer ledger."
+weak = "Sufficient local/exterior analytic and contour hypotheses not proved for the complete physical BV/source map, actual continuum hard remainder, or global real W cycle; Claude H8 remains open physically."
+
+[[result]]
+id = "R1459"
+exploration = "explorations/five-track-audit/g49-subleading/d514/README.md"
+status = "proved"
+checked = "again"
+claim = "An illustrative uncharged raw chi^8/g disk linear Taylor insertion has formal relative epsilon^4 but its unmarked leading-measure integral on 1≤rho≤delta/epsilon is relative epsilon^2 with limit coefficient 60 delta^2 times the common positive radial constants. A charged chi^6 u_W/g alternative instead has integrable rho^-3 at epsilon^4. The nonnegative toy body chi²u_W+c u_W²(1−(u_W/u_*)²)² agrees through degree six yet has an extra raw W saddle contributing at least order g in the unmarked toy measure, demonstrating the need for global real-cycle control."
+why = "Exact saturated Gaussian radial scaling and dominated convergence; explicit local volume and Grassmann Pfaffian lower bound near the additional saddle; independent finite power checks."
+weak = "Illustrative mathematical necessity tests only: linear insertion is not the resummed positive potential; actual flat Dinst body excludes the uncharged monomial, and the toy extra saddle is not established to satisfy the physical QME or occur in SWY. No physical H8 counterexample inferred."
+
+[[result]]
+id = "R1460"
+exploration = "explorations/five-track-audit/g49-subleading/d515/README.md"
+status = "proved"
+checked = "again"
+claim = "At fixed p=0 the open absolute R picture cohomologies do match via X0, but closed semirelative RR ordinary cohomology is the quotient by γL²+γR² and tilde cohomology consists of c0+ harmonic β polynomials. G=X0L X0R kills the tilde ground. For the actual selected rank-one cross LR bare gh1 sphere packet c0+βLβR S, S of normal form degree 3, B=c0+/(72i²)[β+³ x_aD−^a−β−³ x_aD+^a]S with a normal, β±=βL±iβR, D±=ψL±iψR, after GSO projection satisfies QB=the packet in BZ's rescaled x0 complex. G kills this primitive for all momenta before derivative-δ, while a single-picture lift can produce a finite delta and the unmarked hole requires gh2."
+why = "Established BZ primary fixed-picture semirelative cohomology, MSV explicit x0 EOM repair, actual D474/D497 finite momentum X0 pole counts, harmonic-polynomial and exterior Clifford proof; independent check plus exact 160 basis primitives."
+weak = "Selected bare RR sphere packet, not a full gauge-source or distributional BV pushforward; polynomial x0 admits derivative-δ beyond fixed-momentum states. No physical anomaly, no global source/asymptotic claim."
+
+[[result]]
+id = "R1461"
+exploration = "explorations/five-track-audit/g49-subleading/d515/README.md"
+status = "proved"
+checked = "again"
+claim = "Freezing external BV pairs Y leaves exact retained QME defect −[½(S,S)_Y−gΔ_Y S] on the slice. Even an invariant frozen plane need not have zero normal Δ. Finite S=γ² z*(x*x−y*y) solves full QME but after y=y*=0 Δ_red=−γ²z*. The analogous one-ghost polynomial a(ΣW_r*W_r−4y*y), a=εdot γΣλ χ of weight2, is scalar-cone/weight-compatible and gives nonzero frozen −4a in the stated left-derivative convention."
+why = "Exact BV restriction identity and finite odd-divergence controls; CP/spin/weight check and independent hostile review. The representation-compatible countermodel is at one ghost, not an unverified two-ghost physical tensor."
+weak = "Logical countermodel to automatic inference only, not an actual deformation of S4 or MSV vertex. a may be exact under the leading supersymmetry; no irreparable or physical anomaly. Complete physical BV pushforward of external and retained source pairs remains open."

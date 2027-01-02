@@ -110,18 +110,33 @@ def page_claims():
         o.append("")
     return "\n".join(o)
 
-def direction_rows(n=None, page=""):
-    return "\n".join(["| Score | Direction | Status | The question |", "| ---: | --- | --- | --- |"] + [f'| {shown(d)} | [{d["id"]} · {d["title"]}]({page}#{d["id"].lower()}) | {DST[d["status"]]} | {d["question"]} |' for d in (rank if n is None else [d for d in rank if d["status"] not in ("done", "dropped")][:n])])
+def direction_page(d):
+    # Stable numeric ranges keep public index anchors valid after any ranking change.
+    lo = ((int(d["id"][1:]) - 1) // 100) * 100 + 1
+    return f"DIRECTIONS-{lo:04d}-{lo + 99:04d}.md"
+
+def direction_rows(n=None, page="", detail_index=False):
+    rows = rank if n is None else [d for d in rank if d["status"] not in ("done", "dropped")][:n]
+    out = ["| Score | Direction | Status | The question |", "| ---: | --- | --- | --- |"]
+    for d in rows:
+        target = direction_page(d) if detail_index else page
+        stable = anchor(d["id"]) + " " if detail_index else ""
+        out.append(f'| {shown(d)} | {stable}[{d["id"]} · {d["title"]}]({target}#{d["id"].lower()}) | {DST[d["status"]]} | {d["question"]} |')
+    return "\n".join(out)
 
 def page_directions():
+    groups = {}
+    for d in dirs: groups.setdefault(direction_page(d), []).append(d)
+    links = [f'- [{name.removesuffix(".md").replace("DIRECTIONS-", "D")}]({name}) ({len(rows)} directions)' for name, rows in sorted(groups.items())]
     o = [NOTE.format("directions") + "# Questions our own work raised\n", "Good papers end by saying what they leave open. These are the questions that came up while we did our own work. Anyone is welcome to take one.\n",
          f"> [!NOTE]\n> {problems.OURS} **means the question came from us, not from a published paper.** So there's less reason to think anyone else is waiting for the answer. The problems that physicists name themselves are in [OPEN-PROBLEMS.md](OPEN-PROBLEMS.md).\n",
          "Scores are judgement calls, so argue with them. **Not yet** means no separate agent has scored it.\n",
          "## Next to explore\n",
          "These questions are marked **Next** in the registry, in score order. Each link includes a first step and a test that could stop the project.\n",
-         "\n".join(f'- [{d["id"]} · {d["title"]}](#{d["id"].lower()})' for d in rank if d["status"] == "next") + "\n",
+         "\n".join(f'- [{d["id"]} · {d["title"]}]({direction_page(d)}#{d["id"].lower()})' for d in rank if d["status"] == "next") + "\n",
+         "## Full direction pages\n", "See the numeric pages for every unabridged record. Existing links to this index still land on the matching row.\n", *links,
          "## All candidates\n",
-         direction_rows(), "\n## How scoring works\n", "Each question gets 1 to 5. Importance counts twice, so the maximum is 35.\n",
+         direction_rows(detail_index=True), "\n## How scoring works\n", "Each question gets 1 to 5. Importance counts twice, so the maximum is 35.\n",
          "| Question | 1 | 3 | 5 |", "| --- | --- | --- | --- |",
          "| **Importance:** if it works, who cares? | A footnote | Specialists | People across physics |",
          "| **Tractable:** can we do it? | No idea how to start | A plausible route | We can start today |",
@@ -132,18 +147,27 @@ def page_directions():
          "\n**A high score never overrides the kill test.** Each direction says what would end it. Look for that first, because finding it early saves the most time.\n",
          "## Scores\n", "| ID | Importance ×2 | Tractable | Checkable | Data | Novel | Fit | Total |", "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |"]
     o += [f'| {ref(d["id"]).replace("DIRECTIONS.md","")} | ' + " | ".join(str(d[a]) for a in AXES) + f" | **{score(d)}** |" for d in rank if score(d)]
-    o.append("\n## Details\n")
-    for d in rank:
-        o += [anchor(d["id"]), f'### {d["id"]} · {d["title"]}\n', f'**{f"{score(d)} out of 35" if score(d) else "Not scored yet"} · {DST[d["status"]]}**\n', f'{d["question"]}\n', f'- **Why it matters:** {d["why"]}', f'- **First step:** {d["first"]}', f'- **What would kill it:** {d["kill"]}']
-        if d.get("outcome"): o.append(f'- **How it ended:** {d["outcome"]}')
-        if d["from"]: o.append(f'- **Grows from:** {refs(d["from"])}')
-        if "spark" in d: o.append(f'- **What we saw:** {d["spark"]}')
-        if "closest" in d: o.append(f'- **Closest published work:** {d["closest"]} Searched: {d["searched"]}')
-        if d.get("helps"): o.append("- **Published problems it would move:** " + "; ".join(f'{problems.link(problems.BY[h["id"]])} ({problems.HOW[h["how"]].lower()}: {h["why"]})' for h in d["helps"]))
-        if "notes" in d: o.append(f'- **Working notes:** [{d["notes"]}]({d["notes"]})')
-        o.append("")
+    o += ["\n## Details\n", "The full unabridged records are on the linked numeric pages above."]
     o += ["## Add a direction\n", "Copy this into `registry/directions.toml`, fill it in and run `python tools/build.py`. You can also [open an issue](../../issues/new/choose).\n", "```toml", '[[direction]]', 'id = "D99"         # tools/active.py shows the next free number', 'title = ""', 'status = "idea"', 'question = ""', 'why = ""', 'first = ""', 'kill = ""', 'from = []          # the papers, results or claims it grew from', 'spark = ""         # exactly what you saw that raised it, and where', 'closest = ""       # closest published work, and what it lacks', 'searched = ""      # where and when', 'helps = []         # published problems it would move: { id = "Q0001", how = "settles", why = "" }. how is settles, narrows or tool', "```", "\nLeave the scores out. A separate agent adds them.", ""]
     return "\n".join(o)
+
+def direction_detail_pages():
+    groups = {}
+    for d in dirs: groups.setdefault(direction_page(d), []).append(d)
+    pages = {}
+    for name, rows in sorted(groups.items()):
+        o = [NOTE.format("directions") + f"# Directions {name.removesuffix('.md').removeprefix('DIRECTIONS-')}\n", "[Return to the full direction index](DIRECTIONS.md).\n", "## Details\n"]
+        for d in sorted(rows, key=lambda d: int(d["id"][1:])):
+            o += [anchor(d["id"]), f'### {d["id"]} · {d["title"]}\n', f'**{f"{score(d)} out of 35" if score(d) else "Not scored yet"} · {DST[d["status"]]}**\n', f'{d["question"]}\n', f'- **Why it matters:** {d["why"]}', f'- **First step:** {d["first"]}', f'- **What would kill it:** {d["kill"]}']
+            if d.get("outcome"): o.append(f'- **How it ended:** {d["outcome"]}')
+            if d["from"]: o.append(f'- **Grows from:** {refs(d["from"])}')
+            if "spark" in d: o.append(f'- **What we saw:** {d["spark"]}')
+            if "closest" in d: o.append(f'- **Closest published work:** {d["closest"]} Searched: {d["searched"]}')
+            if d.get("helps"): o.append("- **Published problems it would move:** " + "; ".join(f'{problems.link(problems.BY[h["id"]])} ({problems.HOW[h["how"]].lower()}: {h["why"]})' for h in d["helps"]))
+            if "notes" in d: o.append(f'- **Working notes:** [{d["notes"]}]({d["notes"]})')
+            o.append("")
+        pages[name] = "\n".join(o)
+    return pages
 
 def page_map():
     short = {"ORIGINAL": "2024 experiment", "DS09": "v9 entanglement field", "DS10": "v10 audit", "DS11": "v11 sky tests", "DS12": "v12 quantum model", "G01": "Spheres and gravity", "G02": "Energy of a signal",
@@ -225,7 +249,7 @@ def readme():
 if __name__ == "__main__":
     pages = {"PAPERS.md": page_papers(), "CLAIMS.md": page_claims(), "DIRECTIONS.md": page_directions(), "MAP.md": page_map(), "DATA.md": page_data(), "README.md": readme(), **ideas.pages(), **problems.pages()}
     stale = []
-    import contacts, finds, readiness; pages |= contacts.pages() | finds.pages() | readiness.pages() | result_pages()
+    import contacts, finds, readiness; pages |= contacts.pages() | finds.pages() | readiness.pages() | result_pages() | direction_detail_pages()
     for name, text in pages.items():
         text = text.rstrip() + "\n"; f = ROOT / name
         if not f.exists() or f.read_text() != text:
