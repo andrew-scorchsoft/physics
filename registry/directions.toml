@@ -6404,3 +6404,17 @@ searched = "2 January 2027: related.py with alternative names; primary mixed twi
 notes = "explorations/five-track-audit/g49-subleading/d454/README.md"
 outcome = "Actual equal-magnitude finite-angle mixed NS local primary current has orbital cancellation of the twist-shifted trace and the full chiral matrix scales by 1/(1+f²), up to a ladder rephase. Canonical hard waves scale by 1/sqrt(1+f²). If identified with the Cartesian spectral covariant derivative, angular current requires a non-flat projected connection. Tree data cannot fix absolute quantum normalisation (R1340, R1341)."
 verdict = "partial"
+
+[[direction]]
+id = "D455"
+title = "Can the actual mixed-strip mode connection explain the finite-angle angular source?"
+status = "active"
+question = "Does the normalized free mixed NS strip mode cluster give the non-flat projected connection needed by D454, and can this transport be lifted to a common full Fock module?"
+why = "D454's finite-angle local current and ordinary Cartesian spectral derivative disagree transversely. A genuine strip calculation can settle the relative source frame and expose any obstruction to extending it to all modes, without assuming the physical instanton measure."
+first = "Construct the folded self-adjoint operator with changing flux domain, compute its whole light-cluster projection and endpoint Green form, then test the finite-band spin lift and naive full Fock implementation."
+kill = "The normalized cluster connection yields a different current, the active spin lift changes its coefficient, or the claimed Fock criterion is contradicted by the actual cross-polarization modes."
+from = ["R1340", "R1341"]
+spark = "D454's angular diagnostic asks whether another mode supplies the missing projected connection, during Andrew's parallel Dot request."
+closest = "D345 SOURCE, D453, D454; Billo et al. hep-th/0511036v2 (3.27–33); Seiberg–Witten hep-th/9908142v3 (5.6, 5.11–13); Shale–Stinespring JMM 14 (1965), 315–322."
+searched = "2 January 2027: related.py mixed NS flux spectral connection and twisted Clifford Berry frame, primary mixed gluing, interval and D-brane Berry sources, CAR implementability. Limited prior-art search, no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d455/README.md"
