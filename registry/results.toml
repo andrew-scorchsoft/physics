@@ -11738,3 +11738,57 @@ checked = "again"
 claim = "For rho_m=u^(4+m)exp(−hu−cu²), the regular weighted polynomial nilpotent shift δw=i epsilon λμ and δbarw=−i epsilon λbarμ induces saturated mean 4w/u,4barw/u in the stated conventions. Its normalized reduced divergence is (10+2m)/u−2h−4cu, with vanishing small-u and large-u boundaries for m>=0. Together with D471's four cubic radial divergences this spans the rank-five kernel in six rows (h,u,h²u,hu²,u³,1/u). The one-dimensional integrated invariant is D471 I_m plus 2c t/(m+2) for the inverse-u coefficient t; three-parameter common mark-independent pattern survives, and a shared normalized nilpotent map E imposes t(m)−t(0)=2mE."
 why = "Exact polynomial Yukawa variation −2V4, explicit general pair covariance and normalized δu=8, original finite complexified nilpotent derivative identity, absolute radial boundary and Gamma moment ratio, rank-five minor 192c(m+2)(m+5). Executable exact exterior and covariance fixtures; independent hostile review."
 weak = "Formal finite complexified polynomial field divergence on the unchanged real body, not the actual physical reality-preserving quantum BV map. Restricted saturated source-free scalar rows only; no coefficient of actual SFT λ²μbarμ, gauge/measure or source proof. Mark-dependent fermion/angle/θ and additional string corrections not classified; no half-order, priority or specialist claim."
+
+[[result]]
+id = "R1382"
+exploration = "explorations/five-track-audit/g49-subleading/d473/README.md"
+status = "proved"
+checked = "again"
+claim = "In the stated flat coincident ordinary two-BCC annulus, the actual unmarked one-vertical genus-one spin/ghost primitive has a nonzero safe A-cycle contour difference +2πi θ₂(0)^3θ₂(z/2)^2/θ₂(z). Its separating DD ghost limit D=Σδν θν(0)^4 θν′/θν obeys P₁″ E²Σδν θν(0)^6/θν²=−2D. In the local leading pure-Dinst SWY B.2 separating chart the algebraic ξ¹ tadpole, cubic and opposite physical vertical orientation cancel exactly."
+why = "Primary joint ηξφ theta correlator, direct bc zero-mode Wick signs, actual local B.3 ghost branch and half-period contour residues, elliptic pole proof, canonical B.2 amplitude/propagator and fiber-first Schiffer boundary orientation; independent hostile read and exact symbolic/45-digit numerical fixtures pass."
+weak = "Local named chart and leading separating auxiliary component only, not full finite quantum seam or ordinary annulus, NN continuum or R self-sew, physical source and measure transport. No specialist or priority claim."
+
+[[result]]
+id = "R1383"
+exploration = "explorations/five-track-audit/g49-subleading/d473/README.md"
+status = "proved"
+checked = "again"
+claim = "For SWY canonical two-complex-mode W with h u kinetic term and full lower quartic u²/(16C_D), the single retained ordinary NS self-sew contributes +3D u/(8C_D) in the action, D=∫_L^T exp(−ℓh)dℓ; at coincidence D=T−L. Thus the isolated all-attached horizontal spin cancellation cannot by itself equal a correctly retained/subtracted annulus."
+why = "SWY (2.14–18),(B.11), independently calibrated lower quartic D463, exact complex Gaussian contraction and independently checked real-four-component Laplacian and symmetry factor."
+weak = "One explicit retained ordinary channel, not sum over massive, ghost, auxiliary and other sewing partners. No physical nonzero mass or anomaly claim."
+
+[[result]]
+id = "R1384"
+exploration = "explorations/five-track-audit/g49-subleading/d474/README.md"
+status = "proved"
+checked = "again"
+claim = "At discrete coincidence and zero momentum, literal absolute dual Ramond tower t0,t1 has X0 images −cηe^{φ/2}S/4 and +ce^{−φ/2}S/4, while t_p for p≥2 and all relative c tower images vanish. Therefore the ordinary b0 ground projection vanishes but the no-b0 X0 boundary projector is nonzero."
+why = "Actual SWY A.22–29 free ghost pole and derivative coefficients, standard Ramond zero-mode picture towers with GSO parity, independent literal sign, ghost count and symbolic tests."
+weak = "Discrete local zero modes only; no complete graded orientation or continuum Ramond claim, physical source or full Ward proof."
+
+[[result]]
+id = "R1385"
+exploration = "explorations/five-track-audit/g49-subleading/d474/README.md"
+status = "proved"
+checked = "again"
+claim = "In the stated ordered R/NS double-cubic vertical boundary two actual ghost-number/picture assignments survive, giving rational endpoint primitives p and p/(1−p) and exact inherited B.1 contour means 1 and −1/2. Per labelled discrete rows the raw Clifford/ghost magnitudes are 3/4,1/8 and 1/2, and the separating C/B and closed exceptional ghost partners are allowed."
+why = "Canonical CP and ghost/picture enumeration, SWY A.41–44 local matter and spin pairs, literal B.1 residue, independent Clifford/CP tests and hostile local sign/magnitude audit."
+weak = "Magnitudes not full signed seam: additional phases, corners, continuum, other orderings and physical Ward/source transport remain open."
+
+[[result]]
+id = "R1386"
+exploration = "explorations/five-track-audit/g49-subleading/d476/README.md"
+status = "proved"
+checked = "again"
+claim = "In the finite periodic tangent four-torus of volume V, NN zero-momentum BCC identity projection is C_D/(C3 V) by cyclic mixed BPZ normalization, with C_D/C3=(2π√α′)^4. The pure D3 annulus one-point selects ordinary tangent zero momentum and supplies the exact V N_V heat factor, while the raw algebraic ξ¹ zero-mode inverse is −2/(C3 V)."
+why = "Primary SWY A.31–40 disk normalization, canonical cyclic two-BCC projection and finite-volume Fourier trace, independent hostile CP/volume calculation and exact fixtures."
+weak = "The actual selected zero-momentum source, not entire 33 propagating continuum, arbitrary noncompact inverse-pole manipulation or full physical annulus."
+
+[[result]]
+id = "R1387"
+exploration = "explorations/five-track-audit/g49-subleading/d476/README.md"
+status = "conditional"
+checked = "again"
+claim = "In the named finite-volume matched pure-33 leading local separating chart, the raw vertical ghost factor and algebraic ξ¹ source equal −M33 N_V B0 D/(4C3) with common CP-reversed tensor; the physical fiber-first Schiffer boundary orientation makes their contributions cancel before decompactification."
+why = "D473 exact elliptic auxiliary identity and canonical B.2 local coupling, finite-volume cyclic BPZ ratio and actual ordinary 33 zero-momentum tadpole, independently verified orientation and volume bookkeeping."
+weak = "Leading local matching only; complete finite seam, ordinary massless/continuum and quantum gauge/measure transport remain open. No specialist or priority claim."

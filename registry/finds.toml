@@ -7344,3 +7344,27 @@ why = "Exact finite use of known representation decompositions and the rank-one 
 [[skip]]
 result = "R1381"
 why = "Explicit finite nilpotent coordinate and saturated divergence quotient using standard Berezin/Gamma moment ingredients. Actual physical quantum matching and full marked sectors remain open; no priority claim."
+
+[[skip]]
+result = "R1382"
+why = "Scoped exact unmarked torus ghost contour and separating auxiliary calculation; standard theta and sewing machinery, no physical integrated priority claim."
+
+[[skip]]
+result = "R1383"
+why = "Canonical contraction of known leading SWY quartic; a useful subtraction benchmark, not a new physical coefficient."
+
+[[skip]]
+result = "R1384"
+why = "Explicit local exceptional Ramond ghost images with established picture machinery; no full physical anomaly."
+
+[[skip]]
+result = "R1385"
+why = "Actual ordered B.1 relative contact diagnostics; incomplete graded and continuum Ward sum, no priority claim."
+
+[[skip]]
+result = "R1386"
+why = "Finite-volume canonical BPZ and heat-trace normalization benchmark, not a new continuum theorem."
+
+[[skip]]
+result = "R1387"
+why = "Leading local pure-33 separating companion in a specified matched chart, physical finite seam remains uncomputed."
