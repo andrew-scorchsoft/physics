@@ -5886,3 +5886,39 @@ checked = "again"
 claim = "Actual reviewed D480 vector correction −8P and D481 negative-charge ghost correction −4P in the same chart are consistent with the predicted common unitary single-trace parameter map a=b=−4P. The opposite charge remains a prediction. The physical active W relative phase has independent D3 coefficient c, a+b−c; e,h are other free rows. Pure active versus D3 phase lift, actual EOM directions and quantum Haar density are not fixed by the two measurements."
 why = "Prior predicted map relation, separately computed two marked rows, exact reality/CP normalization, full coefficient row rank and true center check; actual remaining e,c cyclic words and neutral EOM Hessian independently audited."
 weak = "A fit is not an existence proof or independent physical gauge coefficient; unrestricted complex a,b can fit trivially, nontrivial factor-two test is for the common reality-preserving map. No physical density/amplitude or specialist claim."
+
+[[result]]
+id = "R1400"
+exploration = "explorations/five-track-audit/g49-subleading/d483/README.md"
+status = "proved"
+checked = "again"
+claim = "The specified SWY B.1 ordinary ξ¹ξ¹W Wbar tree has s0=4α², 16v_N=(5/2)log[(s0+3)/(s0−3)]−(11/2)log[(s0+1)/(s0−1)], 16v_C=2log[(s0−1)³/(8s0^(3/2))] and prior D403 16v_M=16s0/(s0²−1)+2log(1−1/s0). The total v_ord=(3/8)logα+3/(16α²)+O(α^-4) after the actual mixed retained subtraction."
+why = "Exact neutral and mixed B.1 Möbius compositions, inherited cyclic orbit, neutral orientation, no neutral discrete pole, disjoint central local germs and elementary integrals. Independent hostile symbolic and numerical reproduction passed."
+weak = "The ordinary off-shell four-open coefficient in the explicitly given germ/PCO section, not a complete quantum measure or physical loop. Prior D403 mixed result acknowledged; no priority claim."
+
+[[result]]
+id = "R1401"
+exploration = "explorations/five-track-audit/g49-subleading/d483/README.md"
+status = "proved"
+checked = "again"
+claim = "At all fixed neutral/mixed sewing endpoints a compact equal auxiliary log-radius bump δS gives Δv=(1/32)∫csch²(τ/2)δS dτ, generically nonzero despite the bare vertical form being identically zero by φ charge. The untransported ordinary two-sew diagnostic Fξ/2−2v_ord varies with α and even changes sign."
+why = "Both-attached exact ghost action one-form, compact integration by parts, explicit admissible germs and D477 finite tadpole. Independent hostile read and reproducible elementary quadrature."
+weak = "This is actual off-shell chart dependence, not a physical nonzero mass or half-order correction. ξ¹ is not Qclosed; quantum canonical generator, gauge-volume, source and other annulus partners still needed."
+
+[[result]]
+id = "R1402"
+exploration = "explorations/five-track-audit/g49-subleading/d484/README.md"
+status = "conditional"
+checked = "again"
+claim = "D483's compact equal log-radius bump δv induces opposite normalized quartet map coefficients s_B=−2δv/C_D, s_A=+2δv/C_D in x_old=(1+s_Bu)x_new and raw ghost/parameter old=(1+s_Au)new. In the co-transported retained five-probe tree the relative raw spectator gauge row changes by s_Au; the other rigid CP slot actions cancel."
+why = "Two actual Schiffer antighost rows C,W_m,Wbar_m,B and D,W_m,Wbar_m,A share the same reduced Wick kernel and crossing sign but opposite canonical BPZ pairings. QB=−C/2 and the actual quadratic action fix magnitude through descent. Independent hostile CP/ghost ledger and exact kernel reproduction."
+weak = "Assumes the specified finite effective family and all induced higher cells are transported. Does not calculate an absolute gauge constant or assert an independent full string measure/source. D390 already derived the pure-radius relation."
+
+[[result]]
+id = "R1403"
+exploration = "explorations/five-track-audit/g49-subleading/d484/README.md"
+status = "conditional"
+checked = "again"
+claim = "In that transported exceptional quartet the log semidensity variation −4δv u/C_D, inverse raw gauge volume +2δv u/C_D, shifted ξ² Gaussian +2δv u/C_D−4κ²δv u³/C_D² and induced classical quintic +4κ²δv u³/C_D² sum exactly to zero. The quintic arises from the actual SWY cubic κxu and is of the same relative half-order."
+why = "Odd cotangent canonical Jacobian of the derived even auxiliary and odd raw parameter map, normalized imaginary-contour Gaussian with mean 2κu/C_D and variance −2/C_D, and first-order action variation. Independent exact hostile reproduction."
+weak = "An explicit compact-variation companion within the projected quartet, not a direct evaluation of the actual full quantum vertex or the section-independent mass/source. Other physical collective maps and higher families not established."

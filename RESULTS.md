@@ -30,7 +30,8 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (192 records)
+- [R1201-1400](RESULTS-1201-1400.md) (193 records)
+- [R1401-1600](RESULTS-1401-1600.md) (3 records)
 
 ## Index
 
@@ -1367,6 +1368,10 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1397"></a> [R1397](RESULTS-1201-1400.md#r1397) | For the conjugate spectator orientation D=E0s,Ys=Es0 the completed ordinary projected ghost words obey J_g1(α)=−P(α), J_g2(α)=0, with… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d481/README.md) |
 | <a id="r1398"></a> [R1398](RESULTS-1201-1400.md#r1398) | For a regular CP-equivariant field-dependent linear parameter map F, the raw bracket is exactly [F(X),Y]+[X,F(Y)]−F⁻¹[F(X),F(Y)]. For F=1+εL the first-order correction is L([X,Y]); connected single-trace W,V quadratic maps have the stated five block coefficients. In this class the two oriented ghost relative coefficients a,b sum to the spectator-vector coefficient a+b. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d482/README.md) |
 | <a id="r1399"></a> [R1399](RESULTS-1201-1400.md#r1399) | Actual reviewed D480 vector correction −8P and D481 negative-charge ghost correction −4P in the same chart are consistent with the predicted common… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d482/README.md) |
+| <a id="r1400"></a> [R1400](RESULTS-1201-1400.md#r1400) | The specified SWY B.1 ordinary ξ¹ξ¹W Wbar tree has s0=4α², 16v_N=(5/2)log[(s0+3)/(s0−3)]−(11/2)log[(s0+1)/(s0−1)], 16v_C=2log[(s0−1)³/(8s0^(3/2))] and prior D403 16v_M=16s0/(s0²−1)+2log(1−1/s0). The total v_ord=(3/8)logα+3/(16α²)+O(α^-4) after the actual mixed retained subtraction. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d483/README.md) |
+| <a id="r1401"></a> [R1401](RESULTS-1401-1600.md#r1401) | At all fixed neutral/mixed sewing endpoints a compact equal auxiliary log-radius bump δS gives Δv=(1/32)∫csch²(τ/2)δS dτ, generically nonzero despite… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d483/README.md) |
+| <a id="r1402"></a> [R1402](RESULTS-1401-1600.md#r1402) | D483's compact equal log-radius bump δv induces opposite normalized quartet map coefficients s_B=−2δv/C_D, s_A=+2δv/C_D in x_old=(1+s_Bu)x_new and raw… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d484/README.md) |
+| <a id="r1403"></a> [R1403](RESULTS-1401-1600.md#r1403) | In that transported exceptional quartet the log semidensity variation −4δv u/C_D, inverse raw gauge volume +2δv u/C_D, shifted ξ² Gaussian +2δv… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d484/README.md) |
 
 ## Details
 

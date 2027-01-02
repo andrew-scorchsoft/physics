@@ -411,6 +411,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D480 · Do both actual spectator-vector CP words have the same finite parallel coefficient?](#d480) | Done | Complete the second normal and both parallel five-open gauge rows in the D469 chart and decide any retained logarithm by actual uniform source and sewn boundary calculation. |
 | Not yet | [D481 · Compute the actual ghost spectator five-open gauge row in the same B.1 cyclic chart](#d481) | Done | Does the ordinary projected ghost-algebra row with D,Ys,Yg,W,Wbar equal the vector probe or instead require a separate physical gauge-parameter map? |
 | Not yet | [D482 · Can an actual common gauge-parameter map explain vector and ghost spectator coefficients and fix the physical relative D3 phase?](#d482) | Done | Test the field-dependent covariant parameter bracket and connected tree CP inventory against the two separately calculated probes without assuming a physical Haar Jacobian. |
+| Not yet | [D483 · Can the ordinary auxiliary four-open coefficient be completed in one exact B.1 chart?](#d483) | Done | Evaluate the missing neutral sewing and central four-open cells of the ξ¹ξ¹W Wbar tree in the same lower chart as D403 and D477. Is its finite coefficient invariant under a compact radius variation? |
+| Not yet | [D484 · What actual BV and gauge-source companion does the compact auxiliary-radius bump induce?](#d484) | Done | For D483's actual compact equal-radius deformation, derive the normalized quartet canonical generator and its induced five-leg gauge and auxiliary-cubic source terms. Does the shifted Gaussian leave a residual variation at the half-order? |
 | Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
 | Not yet | [D52 · Where is the centre of the mean-square transition?](#d52) | Done | With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it? |
 | Not yet | [D53 · Bound the second derivatives in the charged horizon problem](#d53) | Done | Under D42 with the Maxwell coefficient bounded above and away from zero, do globally bounded second derivatives of both the potential and Maxwell coefficient force finitely many horizon areas? |
@@ -6411,6 +6413,38 @@ Test the field-dependent covariant parameter bracket and connected tree CP inven
 - **What we saw:** Independent reconciliation of the two distinct marked probes before using them in the physical density.
 - **Closest published work:** SWY 2602.21281v1 (2.8–2.14),(4.10–13); Sen 2012.11624 §6.4; D311,D468,D469,D480,D481. Searched: 2 January 2027: standard field-dependent gauge parameter bracket, CP completeness and actual normalizations separately checked. No priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d482/README.md](explorations/five-track-audit/g49-subleading/d482/README.md)
+
+<a id="d483"></a>
+### D483 · Can the ordinary auxiliary four-open coefficient be completed in one exact B.1 chart?
+
+**Not scored yet · Done**
+
+Evaluate the missing neutral sewing and central four-open cells of the ξ¹ξ¹W Wbar tree in the same lower chart as D403 and D477. Is its finite coefficient invariant under a compact radius variation?
+
+- **Why it matters:** D403 supplied the actual finite mixed tail and D477 the ordinary mixed tadpole. A complete specified tree, including neutral and central regions, is required before isolating the genuine quantum source companions.
+- **First step:** Derive exact neutral B.1 maps and cyclic PCO orbit, construct disjoint central Möbius germs joining both boundary data, integrate the literal auxiliary horizontal form and check all zero-mode subtractions and gauge-source limitations.
+- **What would kill it:** Incorrect cyclic orientation, a missed neutral retained pole, overlap of local disks, unmatched endpoint data, incorrect sign or assertion of BRST closure for ξ¹ invalidates the comparison.
+- **How it ended:** R1400: exact neutral, central and mixed ordinary tree in a fully specified admissible chart. R1401: an explicit compact radius bump changes the completed ordinary coefficient with all sewing data fixed and no bare vertical wall. Full physical transport not computed.
+- **Grows from:** [R1392](RESULTS.md#r1392), [R1393](RESULTS.md#r1393), [R1388](RESULTS.md#r1388)
+- **What we saw:** Microscopic ordinary annulus and auxiliary-sector completion.
+- **Closest published work:** D390 XI-WALL; D403 XI2-MIXED; D477; SWY 2602.21281v1 (2.4–6),(2.14–18), A.28,B.1–4; Sen 1408.0571. Searched: 2 January 2027: prior repository sewing and auxiliary kernels, primary SWY and geometric descent. No priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d483/README.md](explorations/five-track-audit/g49-subleading/d483/README.md)
+
+<a id="d484"></a>
+### D484 · What actual BV and gauge-source companion does the compact auxiliary-radius bump induce?
+
+**Not scored yet · Done**
+
+For D483's actual compact equal-radius deformation, derive the normalized quartet canonical generator and its induced five-leg gauge and auxiliary-cubic source terms. Does the shifted Gaussian leave a residual variation at the half-order?
+
+- **Why it matters:** The complete ordinary bubble depends on the chosen central local radii even when bare verticals and endpoint changes vanish. A gauge/source compensation needs actual ghost/BPZ and cubic normalization rather than a presumed section-invariance sign.
+- **First step:** Calculate the two-Schiffer quartet rows in the given D483 chart, compare exact BPZ signs, extract the auxiliary map from QB and the normalized SWY quadratic, account for projected five-probe CP sewings, and evaluate the induced semidensity and shifted auxiliary Gaussian.
+- **What would kill it:** Incorrect BPZ sign, omitted mixed CP action in the gauge probe, or treating the auxiliary integral as a free centered Gaussian would spoil the companion calculation. Do not infer a full quantum measure from the local canonical variation.
+- **How it ended:** R1402: actual relative normalized quartet map and its projected co-transported five-leg gauge row. R1403: exceptional-sector semidensity and inverse-volume/shifted Gaussian cancellation with an induced same-order quintic. Physical full measure, other maps and constant not decided.
+- **Grows from:** [R1400](RESULTS.md#r1400), [R1401](RESULTS.md#r1401), [R1393](RESULTS.md#r1393), [R1388](RESULTS.md#r1388)
+- **What we saw:** Microscopic auxiliary and actual transported source completion.
+- **Closest published work:** D390 XI-WALL/BLIND-GAUGE; D394 EXCEPTIONAL-SIGN; D452 EXCEPTIONAL; D469; D477; SWY 2602.21281v1 (2.4–6),A.28,B.2–4; Sen 1408.0571v4; MSV 1907.10632v2 §2; Sen–Zwiebach hep-th/9301097v2. Searched: 2 January 2027: local geometric BRST/BV deformation and earlier explicit quartet/radius/gauge-source calculations. Prior pure-radius relation credited, no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d484/README.md](explorations/five-track-audit/g49-subleading/d484/README.md)
 
 <a id="d51"></a>
 ### D51 · Can a typical detector still be right when the variance diverges?

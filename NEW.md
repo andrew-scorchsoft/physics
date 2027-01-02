@@ -5159,6 +5159,10 @@ Every result that still stands is either above or here.
 | [R1398](RESULTS.md#r1398) | Standard equivariant parameter-map and CP algebra specialized to these probes; stated mathematical hypotheses only. |
 | [R1399](RESULTS.md#r1399) | Conditional compatibility diagnostic of two independently reviewed marked rows, with unresolved D3 phase and quantum map. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
+| [R1400](RESULTS.md#r1400) | Specific ordinary off-shell sewing benchmark based on established SFT/ghost machinery and D403; no physical priority claim. |
+| [R1401](RESULTS.md#r1401) | Explicit chart dependence of the specified off-shell action clarifies the required source/measure transport, not a physical invariant finding. |
+| [R1402](RESULTS.md#r1402) | Explicit local generator realization in D483's chart with D390's known radius map relation and conditional higher-cell transport; no novel physical source claim. |
+| [R1403](RESULTS.md#r1403) | Exact shifted Gaussian and canonical companion check of an existing finite off-shell deformation; other physical source/density terms remain. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |
 | [R144](RESULTS.md#r144) | Short conditional consequence of the point-rate result on a separate branch. Keep with the detector work until that input is reviewed. |
 | [R157](RESULTS.md#r157) | A simulation that checks how far R155 and R156 reach. It backs up the paper, but nobody would look for it on its own. |

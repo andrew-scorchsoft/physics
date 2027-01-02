@@ -6854,3 +6854,35 @@ searched = "2 January 2027: standard field-dependent gauge parameter bracket, CP
 notes = "explorations/five-track-audit/g49-subleading/d482/README.md"
 outcome = "R1398: exact conditional-map bracket and sum of two oriented ghost coefficients. R1399: real/unitary-map compatibility of actual vector −8P and ghost −4P, independent uncomputed D3 block and opposite ghost prediction. Actual quantum gauge-source map and Haar measure remain unproved."
 verdict = "partial"
+
+[[direction]]
+id = "D483"
+title = "Can the ordinary auxiliary four-open coefficient be completed in one exact B.1 chart?"
+status = "done"
+question = "Evaluate the missing neutral sewing and central four-open cells of the ξ¹ξ¹W Wbar tree in the same lower chart as D403 and D477. Is its finite coefficient invariant under a compact radius variation?"
+why = "D403 supplied the actual finite mixed tail and D477 the ordinary mixed tadpole. A complete specified tree, including neutral and central regions, is required before isolating the genuine quantum source companions."
+first = "Derive exact neutral B.1 maps and cyclic PCO orbit, construct disjoint central Möbius germs joining both boundary data, integrate the literal auxiliary horizontal form and check all zero-mode subtractions and gauge-source limitations."
+kill = "Incorrect cyclic orientation, a missed neutral retained pole, overlap of local disks, unmatched endpoint data, incorrect sign or assertion of BRST closure for ξ¹ invalidates the comparison."
+from = ["R1392", "R1393", "R1388"]
+spark = "Microscopic ordinary annulus and auxiliary-sector completion."
+closest = "D390 XI-WALL; D403 XI2-MIXED; D477; SWY 2602.21281v1 (2.4–6),(2.14–18), A.28,B.1–4; Sen 1408.0571."
+searched = "2 January 2027: prior repository sewing and auxiliary kernels, primary SWY and geometric descent. No priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d483/README.md"
+outcome = "R1400: exact neutral, central and mixed ordinary tree in a fully specified admissible chart. R1401: an explicit compact radius bump changes the completed ordinary coefficient with all sewing data fixed and no bare vertical wall. Full physical transport not computed."
+verdict = "partial"
+
+[[direction]]
+id = "D484"
+title = "What actual BV and gauge-source companion does the compact auxiliary-radius bump induce?"
+status = "done"
+question = "For D483's actual compact equal-radius deformation, derive the normalized quartet canonical generator and its induced five-leg gauge and auxiliary-cubic source terms. Does the shifted Gaussian leave a residual variation at the half-order?"
+why = "The complete ordinary bubble depends on the chosen central local radii even when bare verticals and endpoint changes vanish. A gauge/source compensation needs actual ghost/BPZ and cubic normalization rather than a presumed section-invariance sign."
+first = "Calculate the two-Schiffer quartet rows in the given D483 chart, compare exact BPZ signs, extract the auxiliary map from QB and the normalized SWY quadratic, account for projected five-probe CP sewings, and evaluate the induced semidensity and shifted auxiliary Gaussian."
+kill = "Incorrect BPZ sign, omitted mixed CP action in the gauge probe, or treating the auxiliary integral as a free centered Gaussian would spoil the companion calculation. Do not infer a full quantum measure from the local canonical variation."
+from = ["R1400", "R1401", "R1393", "R1388"]
+spark = "Microscopic auxiliary and actual transported source completion."
+closest = "D390 XI-WALL/BLIND-GAUGE; D394 EXCEPTIONAL-SIGN; D452 EXCEPTIONAL; D469; D477; SWY 2602.21281v1 (2.4–6),A.28,B.2–4; Sen 1408.0571v4; MSV 1907.10632v2 §2; Sen–Zwiebach hep-th/9301097v2."
+searched = "2 January 2027: local geometric BRST/BV deformation and earlier explicit quartet/radius/gauge-source calculations. Prior pure-radius relation credited, no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d484/README.md"
+outcome = "R1402: actual relative normalized quartet map and its projected co-transported five-leg gauge row. R1403: exceptional-sector semidensity and inverse-volume/shifted Gaussian cancellation with an induced same-order quintic. Physical full measure, other maps and constant not decided."
+verdict = "partial"

@@ -7412,3 +7412,19 @@ why = "Standard equivariant parameter-map and CP algebra specialized to these pr
 [[skip]]
 result = "R1399"
 why = "Conditional compatibility diagnostic of two independently reviewed marked rows, with unresolved D3 phase and quantum map."
+
+[[skip]]
+result = "R1400"
+why = "Specific ordinary off-shell sewing benchmark based on established SFT/ghost machinery and D403; no physical priority claim."
+
+[[skip]]
+result = "R1401"
+why = "Explicit chart dependence of the specified off-shell action clarifies the required source/measure transport, not a physical invariant finding."
+
+[[skip]]
+result = "R1402"
+why = "Explicit local generator realization in D483's chart with D390's known radius map relation and conditional higher-cell transport; no novel physical source claim."
+
+[[skip]]
+result = "R1403"
+why = "Exact shifted Gaussian and canonical companion check of an existing finite off-shell deformation; other physical source/density terms remain."
