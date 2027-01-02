@@ -6549,3 +6549,16 @@ searched = "2 January 2027: related.py under soft graviton and gauge Ward, prima
 notes = "explorations/five-track-audit/g49-subleading/d464/README.md"
 outcome = "R1360: at fixed generic hard K, finite-q physical BRST decoupling, S, canonical conversion/LSZ and a jointly continuous moving-pole-subtracted B2,2 remainder suffice for the B1,3 two soft jets; local covariant reference matches f(s0),f-prime and D425 four rays force difference zero. R1361: unscaled finite-q gauge/χ* primitive r≥4, E≤−1 gives radial shell R^-8 at j=0 and R^-1 through j≤7. Physical complete Ward and common continuity, L/S and other tilt sectors remain open."
 verdict = "partial"
+
+[[direction]]
+id = "D468"
+title = "Can a direct rigid Chan–Paton Haar quotient bypass the finite gauge ghost normalization?"
+status = "active"
+question = "At charge one, does exact linear CP conjugation with known compact phase period determine the same quantum reduced gauge density in a fixed canonical geometric SFT chart, without the nonlinear marked gauge-row map?"
+why = "D463 and D466 isolate a difficult interacting source/measure comparison. A genuinely canonical direct gauge quotient would be a shortcut to the physical half-order test; a precise obstruction prevents skipping the finite measure."
+first = "Compare the actual CP/BV generator and period, construct or falsify a direct Haar quantum density, verify the actual separated mixed cubic radius dependence and prior SFT spectator normalization."
+kill = "An equivariant proper quantum BV model with the same genuine CP gauge orbits but different induced Haar density, or a finite-stub off-shell gauge normalization requiring source transport, defeats inference from the rigid symmetry alone."
+from = ["R1346", "R1356", "R1357"]
+spark = "Andrew asked for serious parallel progress toward the physical protection result; use the established compact phase to test whether the remaining microscopic gauge calculation can be bypassed."
+closest = "D311 GHOST, D345 NEUTRAL, D394 EXCEPTIONAL-SIGN, D453 GAUGE-PENTAGON, D463 and D466; SWY 2602.21281v1; Sen 2002.04043v2 §§3.1–3.3, 2012.11624v2 §6.4; Agmon et al. 2205.00609v1 Appendix C.1; MSV 1907.10632v2."
+searched = "2 January 2027: related.py under gauge normalization and ghost Jacobian synonyms, active check and coordinated branch IDs, primary spectator and geometric SFT sources; no priority claim."
