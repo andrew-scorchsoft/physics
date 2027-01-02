@@ -7350,3 +7350,15 @@ searched = "2 January 2027: actual primary PDF and HTML equation numbering, fixe
 notes = "explorations/five-track-audit/g49-subleading/d515/README.md"
 outcome = "R1460: correct open absolute cohomology, inequivalent fixed-p0 semirelative closed RR and explicit normal x0 primitive for selected actual cone-surviving cross packet, G kills it at all p. R1461: exact frozen-slice QME restriction defect and symmetry/weight-compatible one-ghost countermodel to automatic inference; full source/Δ pushforward open."
 verdict = "partial"
+
+[[direction]]
+id = "D522"
+title = "Pure D3 quadratic photon source and complete Ramond ground projection"
+status = "active"
+question = "Does the actual finite-momentum two-photon pure D3 gaugino source require a quadratic flux compensator or leave an additional ground contact?"
+why = "D521 fixed the linear compensator and a nonzero cancelled inverse; the first nonlinear photon order needs the full paired tree and bare ground census."
+first = "Audit the D3 discrete charge action and Spin6 irreps, canonical and bare tilde Ramond ground at finite tangential momentum, and common reflected MSV sewing/vertical contacts."
+kill = "A wrong CP/ghost eigenphase, an allowed opposite-chirality ground, non-equivariant source chart, or unmatched propagator contact invalidates the claimed scope."
+from = ["R1472", "R1473"]
+spark = "Extend D521 actual pure D3 H7 source to two photon marks without assuming the constant flux result."
+closest = "D370 discrete T, D465 common relative geometry, D474/D497 R zero modes, D510 and D521; Klebanov-Witten hep-th/9807080v3 (22-23); SWY 2602.21281v1 (2.21); MSV 1907.10632v2 secs 2,6."
