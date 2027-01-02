@@ -101,3 +101,7 @@ H2, not the algebra. The argument assumes that charged amplitudes at this order 
 **Not established here:** the constants, their common ratio, S-duality, or sectors with worldvolume flux.
 
 **Requested edits to UNIQUENESS:** replace the "without choosing $X$" sentence with the primitive argument; add $B_1$ to the grade count; derive rather than assume the missing charged anomaly.
+
+## Correction added later the same day (lead author of D431, not this referee)
+
+"Shift invariance needs two on each" is right for tilts and FALSE for constant translations. The quartic primitive of $p_1(T)-p_1(N)$ has one derivative on its barest leg, so it survives translations. Tilts exclude it. So holomorphy of $D^4F^4$ by the primitive argument needs the rotation soft theorem, which the $R^2$ case does not. See [check_primitive.py](check_primitive.py). The translation test on the explicit superspace volume still stands.

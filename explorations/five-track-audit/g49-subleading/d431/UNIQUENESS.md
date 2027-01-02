@@ -4,7 +4,7 @@
 
 **Verdicts.**
 - **(E) Intrinsic Euler term: EXCLUDED.** PROVED under H1-H4.
-- **(D) Superspace volume: HARMLESS, given broken translations.** PROVED under H1-H4. From linear supersymmetry alone the claim is FALSE. It cannot hide from a supersymmetric surface, and it is allowed only if its coefficient is harmonic.
+- **(D) Superspace volume: HARMLESS, given broken translations.** (The separate bosonic loophole in §3 needs tilts.) PROVED under H1-H4. From linear supersymmetry alone the claim is FALSE. It cannot hide from a supersymmetric surface, and it is allowed only if its coefficient is harmonic.
 - **Unexpected consequence.** The same argument makes every charged curvature and four-open mode exactly $a_k e^{2\pi ik\tau}$, with no powers of $y$. This uses neither the graviton-photon tie nor S-duality.
 
 ## Hypotheses
@@ -63,7 +63,7 @@ On these surfaces $V^+=0$ pointwise (orientation fixed by supersymmetry). For ho
 
 - The odd part is $V^--V^+\propto p_1(T)-p_1(N)=dK$. For **any** function $A(\tau,\bar\tau)$, the local functional $\int A\,E_{\rm even}-\int{*dA}\wedge K$ gives both one-axiodilaton amplitudes. So the mixed derivative is free unless no allowed $K$ exists.
 - For $R^2$, $K$ must be a Chern-Simons form, which is not invariant under graviton gauge transformations. Hence $\partial\bar\partial A=0$.
-- For $D^4F^4$, $K$ would have seven derivatives on four displacements. Broken translations need eight. Hence $\partial\bar\partial A=0$.
+- For $D^4F^4$ there *is* a $K$ that survives broken translations: $K\propto\partial\phi\cdot d\partial\phi\wedge d\partial\phi\wedge d\partial\phi$, with $1+2+2+2$ derivatives. A linear tilt $\phi\to\phi+b\cdot x$ changes it by a closed, non-zero form, so $\int{*dA}\wedge K$ is tilt-invariant only if $d{*dA}=0$, that is $\partial\bar\partial A=0$. **The tilt is needed.** An earlier wording here and in the referee's report, that translations alone do it, is FALSE for this bosonic term ([check_primitive.py](check_primitive.py), exact). Translations do exclude the superspace volume of §4. Whether $K$ has a supersymmetric completion was not decided.
 - At degree six an invariant $K$ exists, so $E_{3/2}$-type functions are allowed there. That is the right place for the argument to stop.
 
 For $R^2$ this also derives the absence of a charged frame anomaly from H2 and graviton decoupling, so that part of H3 need not be assumed.
