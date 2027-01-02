@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (118 records)
+- [R1201-1400](RESULTS-1201-1400.md) (121 records)
 
 ## Index
 
@@ -1293,6 +1293,9 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1322"></a> [R1322](RESULTS-1201-1400.md#r1322) | At relative order g_B, the five listed contributions to the charge-one amplitude that would signal a correction to D⁴F⁴ are +1, +3, −4, +6 and −6 in… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d431/ORDER-G-SUM.md) |
 | <a id="r1323"></a> [R1323](RESULTS-1201-1400.md#r1323) | The stipulated leading real rank-one periodic D0/D4 W⁴ marked worldline has a normalized absolute six-center tail O(L⁻⁶) uniform in Fourier band and… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d446/README.md) |
 | <a id="r1324"></a> [R1324](RESULTS-1201-1400.md#r1324) | For the leading real rank-two marked D0/D4 worldline, the unbounded tangent separation sector with all other static variables bounded has a normalized… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d446/TANGENT-RANK-TWO.md) |
+| <a id="r1325"></a> [R1325](RESULTS-1201-1400.md#r1325) | In the charge-one corrected rank-one polynomial zero-mode measure, every retained monomial at the one-bulk/three-open half-order has radial density… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d447/README.md) |
+| <a id="r1326"></a> [R1326](RESULTS-1201-1400.md#r1326) | Within the standard equal-flux IIA D4 Clifford projector, the compressed anti-D0 charge has eigenvalues −M0 and M0(1−f²)/(1+f²), each eightfold, and… | ✅ Proved | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d448/README.md) |
+| <a id="r1327"></a> [R1327](RESULTS-1201-1400.md#r1327) | In the common analytic hard-source family with BPS exponent a u/(1+u), leading prefactor 1+h u, and a=4πy, the order-1/a coefficient relative to the four-photon row is [−(n−2)(n−3)+(h−4)(n−2)]/a for 2n marks. The isolated-state h=4 gives the known conjectured eight-photon −2/a, but two moving particle trace prescriptions give opposite nonzero absolute four-photon corrections ±4/a while agreeing on these relative ratios. | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d448/README.md) |
 
 ## Details
 

@@ -5087,6 +5087,9 @@ Every result that still stands is either above or here.
 | [R1322](RESULTS.md#r1322) | A conditional consistency check that supersymmetry already implies. No priority claim. |
 | [R1323](RESULTS.md#r1323) | Scoped continuum control and an independent benchmark of an already known rank-one bulk value; credit Sethi, DHK and prior D0/D4 index work. Focused, not exhaustive priority search. |
 | [R1324](RESULTS.md#r1324) | Scoped cutoff-uniform marked tangent-sector estimate using known oscillator and determinant ingredients; Sethi 2612.45589 develops the related energy comparison. Full rank-two joint continuum and physical source matching open. |
+| [R1325](RESULTS.md#r1325) | A scoped local momentum-jet and ordinary threshold bound built from prior ingredients. The physical hard uniformity and source matching remain open; no priority claim. |
+| [R1326](RESULTS.md#r1326) | Independent elementary reconstruction of the known fluxed D4 projector and related prior D391/D431 collective normalization. No priority claim. |
+| [R1327](RESULTS.md#r1327) | Conditional calibration of the already known Green–Gutperle conjecture, with a concrete absolute-source normalization obstruction. Not a physical eight-photon calculation and no priority claim. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |
