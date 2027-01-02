@@ -6662,3 +6662,17 @@ searched = "2 January 2027: related.py under background independence, homologica
 notes = "explorations/five-track-audit/g49-subleading/d471/README.md"
 outcome = "R1374: exact five-dimensional scalar correction jet modulo rank-four cubic equivariant divergences has one-dimensional invariant equal to normalized integrated moment I_m; explicit same-chart D470/D468 two-row diagnostic and common mark constraints. R1375: regular finite separated heavy jet and conditional BV transport erase unknown coordinate coefficients under the inherited shell ledger only if an actual common regular equivalence is established; gap/QME alone leaves a projected density class. Actual complete canonical six-open and gauge/source partners, nonlinear physical measure, odd/angular classes and local Ward remain open."
 verdict = "partial"
+
+[[direction]]
+id = "D478"
+title = "Can the genuine off-shell scalar ADHM Q test close the neutral auxiliary primitive boundary loophole?"
+status = "active"
+question = "In the centred rank-one actual leading equivariant ADHM model, can manifest scalar off-shell auxiliary selection exclude D369's borderline homotopy primitive and establish an absolute finite polynomial Ward theorem including auxiliary source marks?"
+why = "D369 proved the pair homotopy but its own audit left neutral auxiliary primitivization at the borderline. D475 eliminated dangerous pure scalar odd powers; a direct off-shell neutral Q census tests whether the previously conditional polynomial argument can be made strict without assuming the actual physical source is already rectified."
+first = "Use actual DHK/SWY pair action and Billo normal supercharge, enumerate all pure neutral manifest scalar off-shell weight-six terms, test their exact Qχ variation, apply the fundamental-ideal shell bound and derive the exact auxiliary source Gaussian contacts."
+kill = "A missed neutral scalar invariant, vanishing Dλ³ test, unpaired auxiliary or nonzero boundary in the claimed finite class defeats the corresponding conditional theorem; untransported W mark must not be identified with an auxiliary-source Ward."
+from = ["R1374", "R1375", "R1380", "R1381"]
+spark = "Andrew asked independent Dot research to attack the remaining physical protection premises and use exact checks; revisit earlier D369's neutral boundary gap using the new scalar classification."
+closest = "D369 COHOMOLOGY/AUDIT-INTEGRATED, D370 EFFECTIVE-TRACE/AUDIT, D425 CHARGE, D367, D466, D470, D475; DHK hep-th/0011247v2 §4 (4.1–7); SWY 2602.21281v1 (2.26),(4.10–19), C.7/C.10–13; Billo hep-th/0211250v1 (2.28)."
+searched = "2 January 2027: related.py and previous D367/D369/D370/D425 reports under equivariant Q and neutral auxiliary boundary, direct primary DHK/SWY/Billo pair conventions and prior Gaussian sign; existing localization and Gaussian algebra credited."
+notes = "explorations/five-track-audit/g49-subleading/d478/README.md"
