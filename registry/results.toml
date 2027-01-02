@@ -11069,3 +11069,48 @@ checked = "read"
 claim = "For a Ricci-flat flux-free ambient metric with constant axiodilaton and a minimal D3 embedding, the independently normalized bosonic induced Weyl multiplet sources give the BBG metric invariant C_T² − R_N² + 2 S_0², including extrinsic-curvature terms. If the physical curvature coefficient is entirely the pure Weyl action, its charged holomorphic mode has no algebraic half-order prefactor."
 why = "Gauss and Jacobi trace identities, chiral SU(4) connection normalization and auxiliary mass source from the primary actions; exact noncommuting trace-free geometry check and independent hostile source review."
 weak = "A pointwise on-shell linear normal-jet discriminator is invisible to the induced linear Weyl sources. Independence modulo Codazzi, field redefinitions or integrations by parts is not established and no supersymmetric counterexample is claimed. Nonlinear induced source dictionary, flux completion, uniqueness and the relative cohomology remain open."
+
+[[result]]
+id = "R1301"
+exploration = "explorations/five-track-audit/g49-subleading/d435/ACTUAL-REGULATOR.md"
+status = "conditional"
+checked = "read"
+claim = "For the corrected H1 fixed-C rank-two real contour with the B1 shell hypotheses, the actual SWY C.15 deformation is uniformly removable. Its unmarked limit is 3/2, whereas C.24 in the stated JK chamber gives 3/2+c/2. For c≠0 the C.15-to-C.16 step therefore cannot be a boundary-free equality on that real-cycle completion."
+why = "Direct C.11/C.14 variation gives cubic even perturbation and only chi and fundamental mass terms. A rank-two SU(2) triple-product inequality, uniform even bound, negative modified B1 shell exponents and dominated convergence; independent hostile primary-source and row-count review."
+weak = "Assumes the corrected H1 action, its real Hermitian cycle, normalised auxiliary variables and B1 bounds; no claim for the uncorrected printed C.8 action, varying C or higher rank. The physical marked sources and matched string cuts are unresolved."
+
+[[result]]
+id = "R1302"
+exploration = "explorations/five-track-audit/g49-subleading/d435/ANISOTROPIC-EH.md"
+status = "conditional"
+checked = "read"
+claim = "For the explicit equivariant Chern-Weil representative on the resolved charge-two quotient at generic nonzero torus weights and positive FI, its integral minus the same representative on the flat cone is exactly 3/2. The cone has mass c/2 and an anisotropic finite-radius Gaussian profile with controlled ALE error."
+why = "Cartan transgression, matched Gaussian normalisation, fixed-point contributions, exact anisotropic convolution and quantitative ALE cutoff bounds. Independent hostile reader checked signs, exponents and generic weight assumptions."
+weak = "The bulk 3/2 and zero-mass half are already known. Finite-C pushforward with its radial boundary current, marked source transport and arbitrary complex contour are not established."
+
+[[result]]
+id = "R1303"
+exploration = "explorations/five-track-audit/g49-subleading/d435/MARKED-GAUSSIAN.md"
+status = "conditional"
+checked = "read"
+claim = "The actual C.17 equivariant trace Gaussian permits only opposite tangent-spin pairings at generic weights. For Cartan-aligned extremal insertions, each single degree-four wave integrates to zero and the paired waves remove the Pfaffian. A genuinely factorised identical source completion cancels against its marked disconnected product."
+why = "Source spin-weight enumeration from SWY C.5-C.17, exact exterior arithmetic and independent review of projections and opposite-spin pairing."
+weak = "The trace Gaussian and formal source insertions do not establish transport through C.15 to C.16 or the physical hard and reducible cuts. The local factorisation is an explicit sufficient hypothesis, not a computed marked boundary."
+
+[[result]]
+id = "R1310"
+exploration = "explorations/five-track-audit/g49-subleading/d440/README.md"
+status = "proved"
+checked = "read"
+claim = "KNOWN sharp Hermitian trace inequality: |Tr A[B,D]| ≤ [k(k²−1)/12]^(1/4)(||[A,B]||_F ||[A,D]||_F ||[B,D]||_F)^(1/2). An elementary correlated spectral-cut proof also holds for Hermitian A and arbitrary complex B,D. The irreducible angular momentum triple saturates it."
+why = "Alekseev–Petrov (2003), as reported in Monnier (2005) eq. 3.2, already gives the equivalent Hermitian sharp sum-of-squares inequality; positive rescaling proves the product version. The independent direct Cauchy–Schwarz proof and exact Gaussian-integer and irreducible SU(2) checks establish the stated extension."
+weak = "Not a novelty claim about the inequality or elementary proof, nor an equality-classification claim. The broader complex version was not located in the limited search; original 2003 chapter unavailable. No fixed-rank estimate is asserted uniform in k; Pauli block copies obstruct that."
+
+[[result]]
+id = "R1311"
+exploration = "explorations/five-track-audit/g49-subleading/d440/README.md"
+status = "conditional"
+checked = "read"
+claim = "On the corrected H1 real Hermitian matrix cycle with B1 bounds and fixed positive C, actual SWY C.15 weights, complex bilinear FI and Fourier source give a jointly entire integral at every fixed rank. Relative trace masses preserve strict negative dyadic shell exponents. The undeformed limit is compact-uniform when C^(1/4)δ→0 and scaled FI/source stay compact. It disagrees with the known C.24 JK polynomial F_k(c)/c for real c>0 and k≥2."
+why = "Exact cubic even damping via the sharp trace bound, orthogonal hierarchical colour decomposition, full Pfaffian mass-edge expansion with actual χ and fundamental row deletions, and homogeneous ordinary/Berezin rescaling. Independently hostile-read and exact arithmetic checked. D308's already known JK polynomial yields the comparison."
+weak = "Assumes corrected H1/B1 action, cohomological source match and fixed normalised auxiliary orientation, not literal printed mixed coupling. No C→∞-first comparison, uniform rank claim, physical marked source, OSFT cycle, complete boundary current or half-order decision. No novelty or specialist validation claim."

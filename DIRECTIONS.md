@@ -358,12 +358,12 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D42 · Bound the scalar force and inverse gauge coupling](#d42) | Done | Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas? |
 | Not yet | [D425 · Where would the charge-two discrepancy enter the graviton conversion test?](#d425) | Done | At charge two can the SWY v1 four-photon coefficient factorise with the protected curvature coefficient in the same nonsoft two-form and soft graviton experiment? |
 | Not yet | [D426 · Can the integrated maximal-giant amplitude hide a charged endpoint term?](#d426) | Idea | At fixed positive instanton charge can the large-radius expansion be integrated through the light-light collision and the two heavy-light endpoints at order N⁰ in the connected giant observable? |
-| Not yet | [D429 · Does a D3-brane's first supersymmetric correction extend to curved space in only one way?](#d429) | Active | For flat space, the allowed deformation of a brane's equations at this order is known to be a single one for the D9 and M5. Is it also single for the D3, and is its extension to a curved type IIB background unique? |
+| Not yet | [D429 · Does a D3-brane's first supersymmetric correction extend to curved space in only one way?](#d429) | Idea | For flat space, the allowed deformation of a brane's equations at this order is known to be a single one for the D9 and M5. Is it also single for the D3, and is its extension to a curved type IIB background unique? |
 | Not yet | [D43 · Can a finite detector average away the growth of a causal-set wave?](#d43) | Done | At fixed density, what happens to a signed sum over a sampled source and receiver as the receiver moves out along the light cone at fixed delay? |
-| Not yet | [D430 · Does the two-graviton term of one D-instanton on a D3-brane have a √g_B correction?](#d430) | Active | At charge one, calculated directly from strings, is there a first correction of relative size √g_B to the curvature-squared coupling of one D3-brane? |
-| Not yet | [D431 · Do exact D4-D0 bound-state counts fix the D3-brane's D-instanton coefficients?](#d431) | Active | Wrap a D3-brane on K3, or on a divisor in a flat six-torus. Does the exact supersymmetric count of bound D0-branes fix the charged curvature and four-open coefficients at every value of the coupling? |
-| Not yet | [D432 · Is there exactly one charged four-derivative supersymmetric deformation of a D3-brane coupled to gravity?](#d432) | Active | Once linear supersymmetry, broken translations and tilts, and locality are imposed on every amplitude with bulk and open legs, can an intrinsic Euler term or a full-superspace D-term carry its own charged coefficient? |
+| Not yet | [D430 · Does the two-graviton term of one D-instanton on a D3-brane have a √g_B correction?](#d430) | Idea | At charge one, calculated directly from strings, is there a first correction of relative size √g_B to the curvature-squared coupling of one D3-brane? |
+| Not yet | [D435 · Does the actual pre-localisation regulator cross a charge-two boundary?](#d435) | Done | Can one identify, without replacing the marked physical scattering contour, the exact real-matrix-to-equivariant boundary term that differs by half at charge two in SWY Appendix C? |
 | Not yet | [D44 · When does a direct signal run out of links?](#d44) | Done | For two extended spacetime windows at increasing distance and density, what law governs the count of direct links, including the transition between silence and concentration? |
+| Not yet | [D440 · Does the actual C.15 real-contour regulator commute with removal at every fixed charge?](#d440) | Done | Can the rank-two C.15 continuity argument of D435 be extended to every fixed rank, with the actual odd masses and a controlled combined limit of the coupling and regulator? |
 | Not yet | [D45 · How much randomness do the two Bell settings need?](#d45) | Done | For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
@@ -5528,7 +5528,7 @@ At fixed positive instanton charge can the large-radius expansion be integrated 
 <a id="d429"></a>
 ### D429 · Does a D3-brane's first supersymmetric correction extend to curved space in only one way?
 
-**Not scored yet · Active**
+**Not scored yet · Idea**
 
 For flat space, the allowed deformation of a brane's equations at this order is known to be a single one for the D9 and M5. Is it also single for the D3, and is its extension to a curved type IIB background unique?
 
@@ -5559,7 +5559,7 @@ At fixed density, what happens to a signed sum over a sampled source and receive
 <a id="d430"></a>
 ### D430 · Does the two-graviton term of one D-instanton on a D3-brane have a √g_B correction?
 
-**Not scored yet · Active**
+**Not scored yet · Idea**
 
 At charge one, calculated directly from strings, is there a first correction of relative size √g_B to the curvature-squared coupling of one D3-brane?
 
@@ -5571,35 +5571,21 @@ At charge one, calculated directly from strings, is there a first correction of 
 - **Closest published work:** Green and Gutperle hep-th/0002011 §7 give the leading term only. Bachas, Bain and Green hep-th/9903210 §4 and Compagnin et al. 2612.27028 get the full function from an M5 loop. Searched: 2 January 2027: D390 REVIEW-TRANSFER and PRIOR-TRANSFER. No direct calculation of the first correction found.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d390/REVIEW-TRANSFER.md](explorations/five-track-audit/g49-subleading/d390/REVIEW-TRANSFER.md)
 
-<a id="d431"></a>
-### D431 · Do exact D4-D0 bound-state counts fix the D3-brane's D-instanton coefficients?
+<a id="d435"></a>
+### D435 · Does the actual pre-localisation regulator cross a charge-two boundary?
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
-Wrap a D3-brane on K3, or on a divisor in a flat six-torus. Does the exact supersymmetric count of bound D0-branes fix the charged curvature and four-open coefficients at every value of the coupling?
+Can one identify, without replacing the marked physical scattering contour, the exact real-matrix-to-equivariant boundary term that differs by half at charge two in SWY Appendix C?
 
-- **Why it matters:** It would test the graviton-photon tie at both ends, without soft particles, S-duality or an M5 loop, and decide whether the charge-two weight is 1 or 3/2.
-- **First step:** Check that the disk operator equals the Chern density that the D-instanton zero modes give, then compare the logarithm of the known K3 and T⁶ indices with the charged local action at large volume.
-- **What would kill it:** A charged local term that the index sees but scattering does not, or the reverse, with no symmetry reason to exclude it. Or an index that depends on the coupling.
-- **Grows from:** [R1295](RESULTS.md#r1295), [R1256](RESULTS.md#r1256), [R748](RESULTS.md#r748)
-- **What we saw:** D399 stopped because the Hilbert-scheme count does not vanish on a product of curves. The D-instanton zero modes also see the normal bundle, and the corrected density does vanish there.
-- **Closest published work:** Bachas, Bain and Green hep-th/9903210 §2 use a K3-wrapped brane to fix the disk term only. Maldacena, Moore and Strominger hep-th/9903163 give the T⁶ index. D399 MACRO-SCOUT is ours. Searched: 2 January 2027: related.py with six phrasings. Full prior-art search under way.
-- **Working notes:** [explorations/five-track-audit/g49-subleading/d431/CLAIM.md](explorations/five-track-audit/g49-subleading/d431/CLAIM.md)
-
-<a id="d432"></a>
-### D432 · Is there exactly one charged four-derivative supersymmetric deformation of a D3-brane coupled to gravity?
-
-**Not scored yet · Active**
-
-Once linear supersymmetry, broken translations and tilts, and locality are imposed on every amplitude with bulk and open legs, can an intrinsic Euler term or a full-superspace D-term carry its own charged coefficient?
-
-- **Why it matters:** A BPS count on a wrapped brane cannot tell such terms apart from the physical ones. Excluding them turns the count into a statement about scattering.
-- **First step:** Classify the one-bulk four-open amplitude and the three-bulk amplitude at this order, then try to build a consistent counterexample.
-- **What would kill it:** An explicit tower of amplitudes that passes every symmetry and changes one coefficient alone.
-- **Grows from:** [R1295](RESULTS.md#r1295)
-- **What we saw:** D399 found that an Euler term can hide a change in the four-open term on a curved brane. A charged Euler term has an axiodilaton leg, so scattering should see it.
-- **Closest published work:** D425 TRANSFER, D390 BLIND-TRANSFER and REVIEW-TRANSFER. Lin, Shao, Wang and Yin 1503.02077 §§2-3. Searched: 2 January 2027: related.py. Full prior-art search under way.
-- **Working notes:** [explorations/five-track-audit/g49-subleading/d431/CLAIM.md](explorations/five-track-audit/g49-subleading/d431/CLAIM.md)
+- **Why it matters:** The authors' charge-two localisation discrepancy may be traced to the gauge-fermion change rather than the formal order of limits. Distinguish a controlled unmarked real cycle from a physical marked amplitude.
+- **First step:** Compare C.15 on a fixed corrected H1 Hermitian cycle against C.16 and the C.24 residues; independently build the generic equivariant Eguchi-Hanson relative representative and check the actual extremal trace completion.
+- **What would kill it:** A nonintegrable deleted Pfaffian row or omitted transport could defeat the real-contour continuity, and an unmatched marked source can change the full physical conclusion.
+- **How it ended:** D435 compares the actual rank-two C.15 perturbation on the fixed corrected H1 real cycle against C.24 JK, constructs the generic quotient boundary profile and checks the marked trace selection. The finite-C matrix-to-quotient boundary current and actual physical source transport remain open.
+- **Grows from:** [G49](PAPERS.md#g49), [R1293](RESULTS.md#r1293), [R1294](RESULTS.md#r1294)
+- **What we saw:** Andrew asked to return independently to the original charge-two boundary question while Claude pursued the larger theorem.
+- **Closest published work:** SWY 2602.21281v1 Appendix C; Dorey, Hollowood and Khoze hep-th/0105090; Carlsson and Okounkov 0801.2565. D308 and the earlier G49 radial profile isolate the known discrepancy, not this fixed-C comparison. Searched: 2 January 2027. Native agents opened the actual SWY weights and integrand, DHK quotient calculation, earlier G49/D308/D381 and D425 ledgers. Not a priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d435/README.md](explorations/five-track-audit/g49-subleading/d435/README.md)
 
 <a id="d44"></a>
 ### D44 · When does a direct signal run out of links?
@@ -5616,6 +5602,22 @@ For two extended spacetime windows at increasing distance and density, what law 
 - **What we saw:** G13 distinguishes direct from repeated propagation. An outgoing signal only samples a thin neighbourhood of the light cone.
 - **Closest published work:** Dowker, Henson and Sorkin (1009.3058, sections 3 and 4) already anticipate signal loss for a worldline source. Searched: 27 December 2026. Direct links, detector fluctuations and critical Poisson limits on arXiv and the web.
 - **Working notes:** [explorations/finite-detectors](explorations/finite-detectors)
+
+<a id="d440"></a>
+### D440 · Does the actual C.15 real-contour regulator commute with removal at every fixed charge?
+
+**Not scored yet · Done**
+
+Can the rank-two C.15 continuity argument of D435 be extended to every fixed rank, with the actual odd masses and a controlled combined limit of the coupling and regulator?
+
+- **Why it matters:** An all-rank distinction between real-cycle and JK limits would locate the scope of the original charge-two discrepancy and constrain future localisation calculations, rather than simply reproduce the same residue.
+- **First step:** Apply an exact Hermitian trace-commutator inequality to the corrected action, construct orthogonal hierarchical colour traces and count deleted Pfaffian rows before taking the scaled small-regulator limit.
+- **What would kill it:** A non-integrable deleted row, wrong auxiliary orientation, noncompact source envelope, or a physical-cycle change would invalidate the corresponding claim.
+- **How it ended:** The sharp known matrix inequality admits a direct spectral-cut proof also for arbitrary complex second and third matrices. The actual C.15 deformation is uniformly removable for each fixed rank on the corrected H1 cycle, with jointly entire fixed-C integral, controlled scaled limit and the known all-charge JK discrepancy. Marked physical OSFT cycle, sources and boundary transport remain open.
+- **Grows from:** [R1301](RESULTS.md#r1301), [G49](PAPERS.md#g49)
+- **What we saw:** Andrew asked whether the original discrepancy could lead to a more generally useful method or result instead of a single-charge correction.
+- **Closest published work:** SWY 2602.21281v1 Appendix C; D435 actual regulator; G49 all-charge H1 proof; D308 JK polynomial; Monnier JHEP 08 (2005) 062, eq. 3.2, citing Alekseev–Petrov (2003). Searched: 2 January 2027. Related-work tool with equivariant regulator and Pfaffian boundary synonyms; primary-source review, G49/D308/D435 links, and independent hostile reviewers.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d440/README.md](explorations/five-track-audit/g49-subleading/d440/README.md)
 
 <a id="d45"></a>
 ### D45 · How much randomness do the two Bell settings need?

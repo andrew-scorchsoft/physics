@@ -268,8 +268,6 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D426 · Can the integrated maximal-giant amplitude hide a charged endpoint term?](DIRECTIONS.md#d426) 🌱 Ours | Not linked to one yet |
 | [D430 · Does the two-graviton term of one D-instanton on a D3-brane have a √g_B correction?](DIRECTIONS.md#d430) 🌱 Ours | Not linked to one yet |
 | [D429 · Does a D3-brane's first supersymmetric correction extend to curved space in only one way?](DIRECTIONS.md#d429) 🌱 Ours | Not linked to one yet |
-| [D431 · Do exact D4-D0 bound-state counts fix the D3-brane's D-instanton coefficients?](DIRECTIONS.md#d431) 🌱 Ours | Not linked to one yet |
-| [D432 · Is there exactly one charged four-derivative supersymmetric deformation of a D3-brane coupled to gravity?](DIRECTIONS.md#d432) 🌱 Ours | Not linked to one yet |
 
 ## By area
 
