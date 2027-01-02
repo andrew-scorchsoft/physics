@@ -6260,3 +6260,19 @@ spark = "Translation and tilt fix every D⁶F⁴ structure except stu, and the d
 closest = "LSWY 1503.02077v3 (3.14) for D⁴RF². D367 D6F4 has the leading charge-one stu term."
 searched = "2 January 2027: related.py and D431 TRANSFER-ATTACK §4. No prediction for the stu function found."
 notes = "explorations/five-track-audit/g49-subleading/d431/TRANSFER-ATTACK.md"
+
+[[direction]]
+id = "D447"
+title = "Which charge-one half-order D3 amplitudes can have nonlocal momentum thresholds?"
+status = "done"
+question = "Can the one-bulk-scalar/three-open degree-seven amplitude at the first relative square-root order be shown analytic after ordinary massless and retained mixed-ground subtraction?"
+why = "D431/D444 identify the locality premise as the principal open gap in the conditional graviton/photon transfer. A precise nonanalyticity exclusion would sharpen that premise without assuming the disputed physical contour."
+first = "Identify finite-topology channel thresholds and charge-one lambda/mu saturation constraints, establish a weighted chi-moment bound through degree seven, and distinguish the Wilsonian hard coefficient from the physical subtracted amplitude."
+kill = "A surviving threshold or nonuniform hard/moduli limit at this order, or a source term with additional inverse coupling or momentum factors, defeats the relevant analytic claim."
+from = ["R1295"]
+spark = "D431 NOTE §7 and D444 direct locality bottleneck; complementary independent native assessment, not the continuum T-dual bound or graviton calculation."
+closest = "SWY 2602.21281v1 §§2–4, Sen 1609.00459 and 2002.04043, D425 TRANSFER, D431 NOTE and REFEREE-MICRO, D351/D354/D372 retained cut and seam work."
+searched = "2 January 2027: live branch scan; prior repository and primary sources; independent hostile reread of the exact final text and script."
+notes = "explorations/five-track-audit/g49-subleading/d447/README.md"
+outcome = "R1325: the retained rank-one polynomial class has an absolute degree-seven moment margin. Ordinary topology and EFT counting restrict thresholds under explicit assumptions. Full hard uniformity and physical source/contour matching remain open."
+verdict = "partial"
