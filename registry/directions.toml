@@ -7510,3 +7510,15 @@ searched = "2 January 2027: primary kappa IIB projector and fixed Killing spinor
 notes = "explorations/five-track-audit/g49-subleading/d525/README.md"
 outcome = "R1480: fixed nonzero active dotted charge forces pure varying planar probe flux onto an affine complex null line (linearized exact Fourier condition; full derivative-free DBI Cayley proof). R1481: zero four-wave quartic polarization even around fixed nonnull constant flux, explicit generic nonzero momentum-conserving counterconfiguration. No actual H7/H3 source map from existing κ/SFT results, compensated D521 Ward remains distinct."
 verdict = "partial"
+
+[[direction]]
+id = "D528"
+title = "Spectator ghost-frame covariance and the true compact period"
+status = "active"
+question = "Can an actual equivariant BV transformation change the raw coincident-reference spectator ghost algebra rate without changing the physical compact phase, and what source/measure transport is required?"
+why = "D502 final flags H2 and its added spectator-trivial-symmetry hypothesis. The Sen/SWY leading comparison must distinguish the true CP action from structure coefficients in a field-dependent ghost frame."
+first = "Read Sen 2012.11624 §6.4 and 2101.08566, SWY 2.9–10; test actual U(2) diagonal and offdiagonal gauge ghost frame with the complete cotangent and quantum density transformation."
+kill = "A missing CP or BV parity condition, an actual physical change of diagonal group period, or a proof the raw spectator structure coefficient is invariant invalidates the proposed scope."
+from = ["R1460", "R1461", "R1462", "R1463"]
+spark = "D502 final §5/7 D526 open period modulo trivial symmetry, distinct from the c(Fw) row."
+closest = "D468, D481, D485, D491, D506, D502 final §5, SWY 2602.21281v1 2.8–10 and (4.9); Sen 2012.11624v2 §6.4, 2101.08566v2 §3."
