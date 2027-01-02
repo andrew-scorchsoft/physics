@@ -28,14 +28,14 @@ id = "W01"
 work = "D-instantons and String Field Theory (Harvard thesis, 2023)"
 authors = "Agmon"
 url = "https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763"
-about = "Chapter 2 compares two ways of finding one number, and they come out as 17/128 plus an unwanted term against 1/8. Does a picture-changing seam, left out of the sum, explain the difference?"
+about = "Chapter 2 compares two ways of finding one number, and they come out as 17/128 plus an unwanted term against 1/8. Would a left-out picture-changing seam, together with a few smaller corrections, bring it to 1/8?"
 why = "The thesis says it's unclear whether the difference is a mistake or a missing idea. This would answer a question left open in print."
 sure = "medium"
 stage = "watching"
-before = "Have the complete chain reviewed together, especially the hard Ward projection, the ordered coincident spectator and the local annulus signs."
-against = "The two dilaton representatives and the independent protected constraint now agree. The formal argument uses a particular physical projection and rigid quotient. The target was known and no specialist has checked the joint calculation."
+before = "A short question about page 116 alone looks ready: does it hold for Ramond strings? Merge the d392 page first, so the link works. Say nothing about the total until the whole argument, D411 included, has been reviewed together. OpenAI's D407 and D411 would rather wait for that review before sending anything. Andrew decides."
+against = "For the wall: every check is by AI, and OpenAI's first blind answer had the opposite sign. For the total: the target was known, a test with a second vertex failed before it was explained, and D411's argument uses a particular way of removing the instanton's leftover symmetry. No specialist has looked at any of it."
 from = ["D392", "D407", "D411"]
-notes = "explorations/five-track-audit/g49-subleading/d407/README.md"
+notes = "explorations/five-track-audit/g49-subleading/d392/README.md"
 history = [
   "2027-01-01: logged at low. One agent closed the gap, knowing the target.",
   "2027-01-01: low to medium. A second agent, not shown our numbers, got the same answer on three of the five pieces, signs included.",
@@ -47,6 +47,19 @@ history = [
   "2027-01-01: still medium. The blind repeat agrees exactly. The position map has not been repeated blind, and nobody has tried to break both versions together.",
   "2027-01-01: still medium. A second blind repeat matched every other entry for the thesis's own vertex. With the second vertex one entry, the Ramond wall, differs from ours by 4 pi. Unresolved.",
   "2027-01-01: still medium. A direct blind calculation of the disputed Ramond wall agrees with ours, so every entry now has a blind match with both vertices. It also warns that all entries must use the same picture choice, which nobody has checked.",
+  "2027-01-01: still medium. A fresh agent told to break both versions together could not, and the sum stays put under other picture choices. It did correct our summary: the seam alone does not explain the gap, because several smaller entries change too.",
+  "2027-01-01: still medium. D401 found that one of our two blind checks of the theta entries used a vertex that was not properly closed, so it no longer counts. They are being redone.",
+  "2027-01-01: still medium. W08, read in full, does not contain the answer. Its formulas agree with two of our smaller entries, and with the seam itself after one substitution of ours.",
+  "2027-01-01: still medium. The theta entries were redone with properly closed vertices and didn't change. This check wasn't blind.",
+  "2027-01-01: still medium. The axion's share, 8 pi, held up two ways. But one test failed as first written, and passes only when two sides are averaged. That needs explaining.",
+  "2027-01-01: still medium. Explained. The test had moved an operator in a way the thesis's own symmetry rule forbids, and a legal version passes.",
+  "2027-01-01: still medium. The thesis's rule for the theta entries, (2.26), passed a test with two thetas instead of one: predicted minus 4, found minus 4. Not blind, and one step was argued after seeing its number.",
+  "2027-01-01: still medium. A referee could not break that step. But it found an arrangement of the axion that gives 20 pi instead of 8 pi. Our sum needs the other entries to change by minus 12 pi there. Prediction logged, not yet tested.",
+  "2027-01-01: still medium. The rules for the position and theta entries, (2.15) and (2.26), turn out not to be needed for 1/8. It follows from simpler diagrams and momentum conservation.",
+  "2027-01-01: still medium, and closer. The prediction came true: the other axion entries change by exactly minus 12 pi, so the axion's share is 8 pi both ways.",
+  "2027-01-01: still medium for the total, higher for the wall. A fresh agent checked every fact on our page, corrected two, and got the wall again from the thesis's own equations. It also found the sentence where we disagree, on page 116.",
+  "2027-01-01: OpenAI worked blind in D404 and found the same wall with the same size, but the opposite sign. It then traced the sign to an error of its own. So the question is well supported, and the total is still conditional.",
+  "2027-01-01: a fresh Claude agent worked out the sign blind, two ways, and agrees with ours. D406 supports the wall with both vertices, but can't rule out an extra constant in the total.",
   "2027-01-01: still medium. D404 reconciled the sign. D405–6 matched the regular cutoff changes. D407 resolves the divergent two-vertex test and gets 1/8 from physical spinors under a common position integral. The protected check fixes the total only.",
   "2027-01-01: still medium. D411 constructs the marked formal overlap using a single translation Ward identity. The local strip and the rigid quotient were checked separately. The result is scoped to the stated scattering prescription.",
 ]
@@ -144,12 +157,13 @@ about = "In ten dimensions, does the annulus need an extra picture-changing wall
 why = "The abstract calls this work a first step toward the ten-dimensional type IIB case, where the collective coordinates still have to be understood. That's the case we've been working on."
 sure = "low"
 stage = "watching"
-before = "The same checks as W01, then a fresh agent reads this paper in full and says whether it already contains our answer. Decide then whether to write about W01, this or neither."
-against = "Our answer rests on the thesis's set-up, and one sign is still disputed between our own calculations. The authors may well be doing this already. No specialist has looked at it."
+before = "The same checks as W01. Then decide whether to write about W01, this or neither."
+against = "Our answer rests on the thesis's set-up, and parts of it have only been checked by our own agents. The authors may well be doing this already. No specialist has looked at it."
 from = ["D392"]
-notes = "explorations/five-track-audit/g49-subleading/d392/LITERATURE-2.md"
+notes = "explorations/five-track-audit/g49-subleading/d392/READ-2606-06596.md"
 history = [
   "2027-01-01: logged at low, after a full search found that it cites the thesis and names our problem as the next step.",
+  "2027-01-01: stays at low. Read in full. It works in a simpler model where the seam in question is absent, so it neither has our answer nor contradicts it. The pieces we share agree.",
 ]
 
 [[contact]]

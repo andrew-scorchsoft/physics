@@ -335,9 +335,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D388 · Compute the physical ordered opposite-scalar mixed W² disk contact](#d388) | Done | Do two on-shell opposite-chiral soft axiodilatons on a disk with two mixed NS BCC ground states give exactly the constant-background mark at the W² enhanced grade after all RR potential, PCO, vertical and open/closed exceptional contacts? |
 | Not yet | [D389 · Complete one common-ray finite mixed two-wave source and its background Hessian](#d389) | Done | Does the physical opposite-chiral mixed two-soft W² disk, after the full retained, massive, closed and exceptional subtraction in one common finite ray prescription, equal the constant fixed-Einstein-scale background Hessian? |
 | Not yet | [D39 · How fast does a typical signed point response grow?](#d39) | Done | Can repeated changes of direction improve the polynomial lower scale in R123, even when the weights change sign? |
-| Not yet | [D390 · Match the actual marked real-dilaton source and finish the physical fixed-charge axion Ward](#d390) | Active | Does the physical charge-one amputated real axion derivative current vanish beyond the calibrated charge and known external connection poles, and does the averaged real-dilaton double-minus-single mark equal y² F_yy after the same actual finite sewn subtraction? |
+| Not yet | [D390 · Match the actual marked real-dilaton source and finish the physical fixed-charge axion Ward](#d390) | Done | Does the physical charge-one amputated real axion derivative current vanish beyond the calibrated charge and known external connection poles, and does the averaged real-dilaton double-minus-single mark equal y² F_yy after the same actual finite sewn subtraction? |
 | Not yet | [D391 · Independent background-variation and duality routes to the physical D3 instanton source defect](#d391) | Done | Can an independent Ward, effective-action or dual description resolve the D379 background-source defect or give an invariant obstruction, without assuming D390's physical marked-disk gluing? |
-| Not yet | [D392 · Independent hostile audit of the D389 source algebra, and a reverse attack on the two real marks](#d392) | Active | Do the D389 source inversion, j² cancellation, connected real-dilaton calibration and averaged double-minus-single reduction survive blind rederivation from the primary papers, and does any independent exact calculation fix the same two real marks? |
+| Not yet | [D392 · Independent hostile audit of the D389 source algebra, and a reverse attack on the two real marks](#d392) | Done | Do the D389 source inversion, j² cancellation, connected real-dilaton calibration and averaged double-minus-single reduction survive blind rederivation from the primary papers, and does any independent exact calculation fix the same two real marks? |
 | Not yet | [D393 · Independent physical endpoint, massless factorisation and compact-radius tests of the D3 source theorem](#d393) | Done | Can the exceptional long-distance channels, fixed-charge soft Ward and physical modulus variation be closed independently of the live D390 marked open-closed string gluing, or can the missing physical data be isolated? |
 | Not yet | [D394 · Independent physical soft-source consistency and exceptional-channel tests](#d394) | Done | Can the live D390/D392 physical-source ledger be completed or falsified through common tangent gauge, invariant mixed-field rescaling, exceptional recoil and uniform soft-limit control? |
 | Not yet | [D395 · Independent common-density transfer and uniformity audit](#d395) | Done | Does the physical sewn light density transfer between R², D²RF² and D⁴F⁴, and which physical exceptions can survive the polynomial half-order expansion? |
@@ -358,7 +358,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D42 · Bound the scalar force and inverse gauge coupling](#d42) | Done | Under D37 assumptions with a potential floor, do uniform real-line bounds on both the potential derivative and the inverse gauge coupling force a finite list of areas? |
 | Not yet | [D425 · Where would the charge-two discrepancy enter the graviton conversion test?](#d425) | Done | At charge two can the SWY v1 four-photon coefficient factorise with the protected curvature coefficient in the same nonsoft two-form and soft graviton experiment? |
 | Not yet | [D426 · Can the integrated maximal-giant amplitude hide a charged endpoint term?](#d426) | Idea | At fixed positive instanton charge can the large-radius expansion be integrated through the light-light collision and the two heavy-light endpoints at order N⁰ in the connected giant observable? |
+| Not yet | [D429 · Does a D3-brane's first supersymmetric correction extend to curved space in only one way?](#d429) | Idea | For flat space, the allowed deformation of a brane's equations at this order is known to be a single one for the D9 and M5. Is it also single for the D3, and is its extension to a curved type IIB background unique? |
 | Not yet | [D43 · Can a finite detector average away the growth of a causal-set wave?](#d43) | Done | At fixed density, what happens to a signed sum over a sampled source and receiver as the receiver moves out along the light cone at fixed delay? |
+| Not yet | [D430 · Does the two-graviton term of one D-instanton on a D3-brane have a √g_B correction?](#d430) | Idea | At charge one, calculated directly from strings, is there a first correction of relative size √g_B to the curvature-squared coupling of one D3-brane? |
 | Not yet | [D44 · When does a direct signal run out of links?](#d44) | Done | For two extended spacetime windows at increasing distance and density, what law governs the count of direct links, including the transition between silence and concentration? |
 | Not yet | [D45 · How much randomness do the two Bell settings need?](#d45) | Done | For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
@@ -5161,17 +5163,18 @@ Can repeated changes of direction improve the polynomial lower scale in R123, ev
 <a id="d390"></a>
 ### D390 · Match the actual marked real-dilaton source and finish the physical fixed-charge axion Ward
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 Does the physical charge-one amputated real axion derivative current vanish beyond the calibrated charge and known external connection poles, and does the averaged real-dilaton double-minus-single mark equal y² F_yy after the same actual finite sewn subtraction?
 
 - **Why it matters:** D389 supplies an exact nonzero-mode nonlinear scalar potential/source representation, pure connected real-dilaton normalisation, a conditional averaged defect reduction and the precise central free-PCO/hard radius gluing problem. A matched physical identity would decide D379's proposed harmonic theorem, not just another compact finite piece.
 - **First step:** Start with D389 RR-DUALIZATION, RR-LSZ, AXION-POLES, DILATON and GLUING. Derive actual exceptional/retained source current and cut-relative transport at generic fixed second momentum; compare genuine marked six-BCC disk SFT chain (central three-seam free PCO plus all vertical faces, offshell primary scale and exceptional projectors) with product shifted ghost relative fibre. Calculate absolute matched R_d and C_d deficits, averaging chiral orders. Recheck full marked tails, relative determinant/measure and fixed-Einstein physical metric wave, never strip canceled finite quotients. A fresh independent derivation and hostile audit must precede any physical claim.
 - **What would kill it:** Either an actual finite invariant defect with absolute normalisation or a complete matched source-identity proof. Conditional axion current representation, pure vacuum cancellation, regular ghost Euler weight, or an unproved assumption of the common dynamical family is insufficient.
+- **How it ended:** The physical coefficient is zero if charged terms are local after massless matching and the two-graviton coefficient has the form duality predicts. That follows from OpenAI's graviton test in D419 and D425, which a hostile reviewer could not break and a fresh agent derived from the question alone. The direct string calculation is unfinished. What it lacks is one off-shell vertex joining a photon, its θ modes and an open string, where the picture changers might separate. Long-strip numbers can't decide it at lengths we can reach.
 - **Grows from:** [R1187](RESULTS.md#r1187), [R1188](RESULTS.md#r1188), [R1190](RESULTS.md#r1190), [R1192](RESULTS.md#r1192), [R1193](RESULTS.md#r1193), [R1194](RESULTS.md#r1194)
 - **What we saw:** D389 narrows the half-order to actual source gluing and the averaged real-dilaton deficit. The fixed attached PCO scheme cannot cover a central three-internal-seam disk; the allowed vertical ghost kernels provide explicit tests.
 - **Closest published work:** D389 reports; SWY 2602.21281v1, MZ 2506.00120v2, MSV 1907.10632v2, Agmon 2205.00609v1, Mamade 2612.39804v1, Fırat 2612.39791v1. D379, D383, D385, D386, D388. Searched: 1 January 2027: parallel source, soft Ward, cut, marked fibre and hostile review; no complete physical identity found.
-- **Working notes:** [explorations/five-track-audit/g49-subleading/d389/README.md](explorations/five-track-audit/g49-subleading/d389/README.md)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d390/README.md](explorations/five-track-audit/g49-subleading/d390/README.md)
 
 <a id="d391"></a>
 ### D391 · Independent background-variation and duality routes to the physical D3 instanton source defect
@@ -5192,16 +5195,18 @@ Can an independent Ward, effective-action or dual description resolve the D379 b
 <a id="d392"></a>
 ### D392 · Independent hostile audit of the D389 source algebra, and a reverse attack on the two real marks
 
-**Not scored yet · Active**
+**Not scored yet · Done**
 
 Do the D389 source inversion, j² cancellation, connected real-dilaton calibration and averaged double-minus-single reduction survive blind rederivation from the primary papers, and does any independent exact calculation fix the same two real marks?
 
 - **Why it matters:** D390 rests on these identities. If one is wrong, or its premise fails for the actual sources, D390 has the wrong target. An independent route to the same coefficient would decide the half-order without the gluing.
 - **First step:** Blind derivations from MZ 2506.00120v2, Agmon 2205.00609v1 and SWY 2602.21281v1 without our answers. Then look for a source or contact the action allows that breaks an identity. Separately, test whether an exact background-variation, field-redefinition or dual-current identity fixes the same marks with cut limits under control.
 - **What would kill it:** An actual allowed source term that breaks a D389 identity, or a reverse route that only restates an assumption already in D379.
+- **How it ended:** D389's source algebra survived blind rederivation. In a published thesis, a picture-changing wall left out on the Ramond open strip, with a few smaller corrections, removes an unwanted parameter and gives the expected 1/8 in place of 17/128. The wall and its size were found twice without sharing answers. Whether the list of diagrams is complete is open, and OpenAI has taken that on in D411 and later work.
 - **Grows from:** [R1187](RESULTS.md#r1187), [R1188](RESULTS.md#r1188), [R1190](RESULTS.md#r1190), [R1192](RESULTS.md#r1192), [R1193](RESULTS.md#r1193), [R1194](RESULTS.md#r1194)
 - **What we saw:** D389 asks for independent hostile checks before its identities carry physical weight. Andrew asked for an independent reverse attack alongside D390, and for both to run in parallel.
 - **Closest published work:** D389 RR-DUALIZATION, RR-LSZ, DILATON and DUAL-CUT; D379 COMPARISON; D383 HOSTILE-BACKGROUND. Searched: 1 January 2027: tools/related.py and the D379 to D389 reports; literature search running with this round.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d392/README.md](explorations/five-track-audit/g49-subleading/d392/README.md)
 
 <a id="d393"></a>
 ### D393 · Independent physical endpoint, massless factorisation and compact-radius tests of the D3 source theorem
@@ -5518,6 +5523,21 @@ At fixed positive instanton charge can the large-radius expansion be integrated 
 - **Closest published work:** Brown, Dorigoni and Wen 2603.20083v2, Chen, Jiang and Zhou 2602.13570v1 §5, Alday, Virally and Zhou 2611.06679v1 §4 and Chen, Du, Paul and Zhou 2607.25054v2. Searched: 2 January 2027. Giant graviton integrated correlator, instanton, contact ambiguity, defect expansion and the citing sets in D425 PRIOR. We found no uniform charged endpoint calculation.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d425/HOLOGRAPHY.md](explorations/five-track-audit/g49-subleading/d425/HOLOGRAPHY.md)
 
+<a id="d429"></a>
+### D429 · Does a D3-brane's first supersymmetric correction extend to curved space in only one way?
+
+**Not scored yet · Idea**
+
+For flat space, the allowed deformation of a brane's equations at this order is known to be a single one for the D9 and M5. Is it also single for the D3, and is its extension to a curved type IIB background unique?
+
+- **Why it matters:** If both hold, one number fixes the two-graviton and four-photon terms together. That would confirm or refute D419, D425 and D390 without soft-particle theorems, and decide whether recent papers are right to call the four-photon term unprotected.
+- **First step:** Repeat the superembedding calculation of Drummond and Kerstan, hep-th/0407145 and hep-th/0412149, for the D3 in flat space and count the deformations. Then turn on background curvature to first order and count the allowed terms that have two gravitons and no open strings.
+- **What would kill it:** A second independent D3 deformation with no two-graviton part breaks the tie. So does a curvature term that can be added freely.
+- **Grows from:** [R1295](RESULTS.md#r1295)
+- **What we saw:** The search for D390 found that this method already gives one deformation for two other branes, by a route that shares nothing with the soft-graviton argument.
+- **Closest published work:** Drummond and Kerstan hep-th/0407145 and hep-th/0412149 §6, which expects the same for branes of low codimension and proposes the curved extension. Drummond, Heslop, Howe and Kerstan hep-th/0305202 for the linear superspace term. Searched: 2 January 2027: D390 PRIOR-TRANSFER. No D3 or curved-space version found.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d390/PRIOR-TRANSFER.md](explorations/five-track-audit/g49-subleading/d390/PRIOR-TRANSFER.md)
+
 <a id="d43"></a>
 ### D43 · Can a finite detector average away the growth of a causal-set wave?
 
@@ -5533,6 +5553,21 @@ At fixed density, what happens to a signed sum over a sampled source and receive
 - **What we saw:** G13 Appendix F.9 treats a sampled source but a single receiver. The boost no longer tends to the identity for an outgoing signal.
 - **Closest published work:** Sorkin (gr-qc/0703099, p. 10) raises coarse graining. Dowker, Henson and Sorkin (1009.3058) use direct links. Searched: 27 December 2026. Causal-set wave propagation, coarse graining and detectors on arXiv and the web.
 - **Working notes:** [explorations/finite-detectors](explorations/finite-detectors)
+
+<a id="d430"></a>
+### D430 · Does the two-graviton term of one D-instanton on a D3-brane have a √g_B correction?
+
+**Not scored yet · Idea**
+
+At charge one, calculated directly from strings, is there a first correction of relative size √g_B to the curvature-squared coupling of one D3-brane?
+
+- **Why it matters:** Duality says there is none, and no direct calculation has tested it. D419, D425 and D390 tie the four-photon term to this one, so the answer fixes both. A non-zero value would contradict a duality prediction used since 1999.
+- **First step:** Take two closed-string discs on the D(-1) with no photons. At first relative order add the D(-1)-D3 cylinder, the disc carrying both gravitons, and the measure, all with the fixed-Einstein-scale subtraction of D379. Start from D381 GG-ABSOLUTE for the leading term. Use shear polarisations along the brane with momenta off it, so the tensor doesn't vanish.
+- **What would kill it:** A finite number with no matching partner from the same string vertices is not an answer. Nor is agreement obtained by dropping a boundary term.
+- **Grows from:** [R1295](RESULTS.md#r1295), [R1000](RESULTS.md#r1000)
+- **What we saw:** The photon calculation in D390 stalled on how picture changers sit beside photons. This coefficient has no photons, and the graviton test says it holds the same number.
+- **Closest published work:** Green and Gutperle hep-th/0002011 §7 give the leading term only. Bachas, Bain and Green hep-th/9903210 §4 and Compagnin et al. 2612.27028 get the full function from an M5 loop. Searched: 2 January 2027: D390 REVIEW-TRANSFER and PRIOR-TRANSFER. No direct calculation of the first correction found.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d390/REVIEW-TRANSFER.md](explorations/five-track-audit/g49-subleading/d390/REVIEW-TRANSFER.md)
 
 <a id="d44"></a>
 ### D44 · When does a direct signal run out of links?
