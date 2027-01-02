@@ -6276,3 +6276,17 @@ searched = "2 January 2027: D443 and linked prior work, live branch scan, primar
 notes = "explorations/five-track-audit/g49-subleading/d446/README.md"
 outcome = "R1323 gives cutoff-uniform rank-one marked real continuum control and an independent Hamiltonian local normalization benchmark. R1324 controls a rank-two unbounded tangent sector with all other static coordinates bounded, using matched Gaussian determinants and a skew shear. The full joint rank-two far-center/holonomy continuum and physical string source/phase remain open."
 verdict = "partial"
+
+[[direction]]
+id = "D454"
+title = "What does the actual finite-angle mixed NS photon cubic say about physical source normalisation?"
+status = "active"
+question = "At fixed physical equal-magnitude active flux, does the ordinary finite-angle one-photon mixed NS disk agree with a common hard source derivative, and can its normalisation distinguish the absolute one-particle trace rows?"
+why = "D448 obtains the same relative photon tower from two different absolute normalisations. An actual mixed disk can test a source-frame assumption without inferring a quantum density from tree data."
+first = "Derive both diagonal and off-diagonal finite-angle mixed NS cubic currents including normal-order orbital terms, open metric and canonical hard-wave normalisation, then challenge the source-frame comparison."
+kill = "An unpaired trace current, a finite-angle orbital/kinetic mismatch or failure of the local frame comparison."
+from = ["R1315", "R1319"]
+spark = "D448's contradictory absolute rows and D451's angular source transport show why a derivative of eigenvalues cannot replace the actual mixed current."
+closest = "D345 SOURCE, D355 FLUX, D448, D450 DISK-AUDIT and D451 SOURCE; SWY 2602.21281v1; Pesando 1101.5898; Billo et al. hep-th/0511036."
+searched = "2 January 2027: related.py with alternative names; primary mixed twist, electromagnetic form factor and constant-background DBI sources."
+notes = "explorations/five-track-audit/g49-subleading/d454/README.md"
