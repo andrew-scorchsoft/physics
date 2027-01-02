@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (155 records)
+- [R1201-1400](RESULTS-1201-1400.md) (159 records)
 
 ## Index
 
@@ -1330,6 +1330,10 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1359"></a> [R1359](RESULTS-1201-1400.md#r1359) | On compact regular canonical doubled genus-two cells with two independent movable Abel sites per denominator (including the small-Hilbert reference… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d462/GHOST-GENUS2.md) |
 | <a id="r1360"></a> [R1360](RESULTS-1201-1400.md#r1360) | In the D425 B1,3 comparison, finite-q physical BRST decoupling, actual preserved 16-supercharge B1,2 amplitude line with fixed leading normalization,… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d464/README.md) |
 | <a id="r1361"></a> [R1361](RESULTS-1201-1400.md#r1361) | For the finite-momentum NSNS gauge ghost and canonical normal χ* BV primitive in the regular charge-one D3/Dinst polynomial retained slice, the… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d464/README.md) |
+| <a id="r1362"></a> [R1362](RESULTS-1201-1400.md#r1362) | In the specified canonical geometrical separated finite retained mixed chart, an inward external radius dilation L multiplies W and mu primary… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d466/EXTERNAL-STUB.md) |
+| <a id="r1363"></a> [R1363](RESULTS-1201-1400.md#r1363) | The inverse external mixed radius source factor can be inserted while holding the original retained action and density fixed without spoiling the real… | ❌ False |  | [notes](explorations/five-track-audit/g49-subleading/d466/EXTERNAL-STUB.md) |
+| <a id="r1364"></a> [R1364](RESULTS-1201-1400.md#r1364) | For the finite canonical charge-one topology/mark inventory at fixed real separated BCFT with standard MSV compatible base plumbing and geometric cell… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d465/GEOMETRY.md) |
+| <a id="r1365"></a> [R1365](RESULTS-1201-1400.md#r1365) | Leading SWY collective normalization and a tame identity-linear transverse field map suffice to identify the relative epsilon-squared physical density… | ❌ False |  | [notes](explorations/five-track-audit/g49-subleading/d465/SOURCE-CHART.md) |
 
 ## Details
 

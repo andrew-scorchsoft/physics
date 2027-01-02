@@ -5123,6 +5123,8 @@ Every result that still stands is either above or here.
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R1360](RESULTS.md#r1360) | Scoped q-first continuity refinement of D425's existing four-ray Ward using known LSWY 3pt and Sen local gauge algebra. No standalone physical transfer or priority claim. |
 | [R1361](RESULTS.md#r1361) | Finite-momentum canonical NSNS ghost/antifield shell adaptation of D456 and D447, useful for a weaker T criterion. No complete physical gauge-source proof or standalone novelty claim. |
+| [R1362](RESULTS.md#r1362) | Exact finite mixed radius density comparison using known BCFT weights, finite change-of-coordinate and Gaussian/Berezin integration. Useful to separate a source-envelope chart objection from the unresolved physical nonlinear map, not a standalone priority or physical coefficient claim. |
+| [R1364](RESULTS.md#r1364) | Explicit finite canonical application of known convergent CFT sewing, MSV compatible quantum geometry and Sen–Witten relative endpoint vertical algebra. Physical integrated source chart still conditional; no standalone priority or physical coefficient claim. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |
 | [R144](RESULTS.md#r144) | Short conditional consequence of the point-rate result on a separate branch. Keep with the detector work until that input is reviewed. |
