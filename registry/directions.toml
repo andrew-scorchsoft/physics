@@ -6662,3 +6662,17 @@ searched = "2 January 2027: related.py under background independence, homologica
 notes = "explorations/five-track-audit/g49-subleading/d471/README.md"
 outcome = "R1374: exact five-dimensional scalar correction jet modulo rank-four cubic equivariant divergences has one-dimensional invariant equal to normalized integrated moment I_m; explicit same-chart D470/D468 two-row diagnostic and common mark constraints. R1375: regular finite separated heavy jet and conditional BV transport erase unknown coordinate coefficients under the inherited shell ledger only if an actual common regular equivalence is established; gap/QME alone leaves a projected density class. Actual complete canonical six-open and gauge/source partners, nonlinear physical measure, odd/angular classes and local Ward remain open."
 verdict = "partial"
+
+[[direction]]
+id = "D475"
+title = "Which source-free odd scalar half-order terms survive rank-one representation selection and Berezin saturation?"
+status = "active"
+question = "Can the possible inverse radial scalar terms from homogeneous weight-six λ/μ vertices be classified and the D471 saturated scalar coordinate quotient extended without admitting a false logarithmic tail?"
+why = "D471 proved a pure even codimension-one quotient but power counting alone allowed more singular odd-induced inverse radial rows. Actual Spin(6)/dotted SU(2)/phase symmetry and the exact rank-one SWY odd kernel test whether they occur and which integrated scalar obstruction remains."
+first = "Use SWY Table 1 and A.6–9 spin conventions to classify the pure source-free scalar weight-six monomials by CP charge and representation. Compute allowed odd saturation independently by full exact Grassmann polynomial and inverted skew covariance; test a regular odd-polynomial field change and its radial boundary."
+kill = "An allowed λ²χ³ or λ⁴ scalar invariant, a missed CP-neutral contraction, failed exact Berezin coefficient or surviving reduced boundary would invalidate the proposed extended scalar quotient."
+from = ["R1374", "R1375", "R1372", "R1373"]
+spark = "Andrew requested successive independent native Dot attacks on the actual physical source and broader exact mathematical checks before claiming a protection result."
+closest = "SWY 2602.21281v1 (2.21–26), Table 1 (A.4–9); D447, D456, D465, D470, D471; standard skew Cauchy and rank-one Gaussian moment identities."
+searched = "2 January 2027: actual SWY representations and Clifford matrices, earlier charged cutoff and scalar-quotient notes; standard representation/Gaussian/coordinate ingredients credited, no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d475/README.md"
