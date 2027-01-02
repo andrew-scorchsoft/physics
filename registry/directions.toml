@@ -6260,3 +6260,17 @@ spark = "Translation and tilt fix every D⁶F⁴ structure except stu, and the d
 closest = "LSWY 1503.02077v3 (3.14) for D⁴RF². D367 D6F4 has the leading charge-one stu term."
 searched = "2 January 2027: related.py and D431 TRANSFER-ATTACK §4. No prediction for the stu function found."
 notes = "explorations/five-track-audit/g49-subleading/d431/TRANSFER-ATTACK.md"
+
+[[direction]]
+id = "D448"
+title = "Does the finite-flux one-particle source fix the eight-photon correction?"
+status = "active"
+question = "Can the charge-one constant-flux BPS state independently calibrate the proposed relative order-g eight-photon coefficient without assuming the four-hard-photon marked transport?"
+why = "The D431 tower has a nonzero target; separating the exponent, collective measure and hard-source normalization gives a concrete falsifier of the broader protection proposal."
+first = "Reconstruct the D0/D4 fluxed projector and zero-mode metric directly, compute the one-particle power correction, and compare the Gaussian source-marked ratios against absolute four-photon normalization."
+kill = "An extra flux-dependent hard-source factor, annulus prefactor, or failure of the one-particle trace to represent the hard amplitude invalidates the corresponding physical inference."
+from = ["R1319", "R1322", "G49"]
+spark = "Andrew wanted a broadly useful, independently checked result rather than another zero; the D431 nonzero eight-photon prediction makes a useful stress test."
+closest = "SWY 2602.21281v1 (3.7–3.16); Green–Gutperle hep-th/0002011v2 §6; D391 REVERSE and REVIEW-COUNT; D431 TOWER and MICRO-CURVATURE; D0/D4 projector JHEP03(2009)009 (2.14)."
+searched = "2 January 2027: related-work searches, source and prior conjectures; no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d448/README.md"
