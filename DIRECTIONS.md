@@ -371,6 +371,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D443 · Can the T-dual marked worldline control both scalar and angular tails?](#d443) | Done | Does the actual leading four-photon marked finite Fourier-band T-dual quantum mechanics admit a joint scalar and holonomy bound beyond the bounded-light result of D442? |
 | Not yet | [D444 · Is the one-instanton D3 amplitude analytic in momenta beyond leading order?](#d444) | Idea | After massless graphs are removed, is the charge-one amplitude with one bulk scalar and three open strings a polynomial through degree seven at the first correction in the coupling? |
 | Not yet | [D445 · Does the next four-photon term on a D3-brane share the curvature function?](#d445) | Idea | At order D⁶F⁴, is the coefficient of stu the same modular function E_{3/2} that LSWY find for D⁴RF²? |
+| Not yet | [D447 · Which charge-one half-order D3 amplitudes can have nonlocal momentum thresholds?](#d447) | Done | Can the one-bulk-scalar/three-open degree-seven amplitude at the first relative square-root order be shown analytic after ordinary massless and retained mixed-ground subtraction? |
 | Not yet | [D45 · How much randomness do the two Bell settings need?](#d45) | Done | For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
@@ -5735,6 +5736,22 @@ At order D⁶F⁴, is the coefficient of stu the same modular function E_{3/2} t
 - **What we saw:** Translation and tilt fix every D⁶F⁴ structure except stu, and the disk still gives ζ(3) against ζ(3)/4.
 - **Closest published work:** LSWY 1503.02077v3 (3.14) for D⁴RF². D367 D6F4 has the leading charge-one stu term. Searched: 2 January 2027: related.py and D431 TRANSFER-ATTACK §4. No prediction for the stu function found.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d431/TRANSFER-ATTACK.md](explorations/five-track-audit/g49-subleading/d431/TRANSFER-ATTACK.md)
+
+<a id="d447"></a>
+### D447 · Which charge-one half-order D3 amplitudes can have nonlocal momentum thresholds?
+
+**Not scored yet · Done**
+
+Can the one-bulk-scalar/three-open degree-seven amplitude at the first relative square-root order be shown analytic after ordinary massless and retained mixed-ground subtraction?
+
+- **Why it matters:** D431/D444 identify the locality premise as the principal open gap in the conditional graviton/photon transfer. A precise nonanalyticity exclusion would sharpen that premise without assuming the disputed physical contour.
+- **First step:** Identify finite-topology channel thresholds and charge-one lambda/mu saturation constraints, establish a weighted chi-moment bound through degree seven, and distinguish the Wilsonian hard coefficient from the physical subtracted amplitude.
+- **What would kill it:** A surviving threshold or nonuniform hard/moduli limit at this order, or a source term with additional inverse coupling or momentum factors, defeats the relevant analytic claim.
+- **How it ended:** R1325: the retained rank-one polynomial class has an absolute degree-seven moment margin. Ordinary topology and EFT counting restrict thresholds under explicit assumptions. Full hard uniformity and physical source/contour matching remain open.
+- **Grows from:** [R1295](RESULTS.md#r1295)
+- **What we saw:** D431 NOTE §7 and D444 direct locality bottleneck; complementary independent native assessment, not the continuum T-dual bound or graviton calculation.
+- **Closest published work:** SWY 2602.21281v1 §§2–4, Sen 1609.00459 and 2002.04043, D425 TRANSFER, D431 NOTE and REFEREE-MICRO, D351/D354/D372 retained cut and seam work. Searched: 2 January 2027: live branch scan; prior repository and primary sources; independent hostile reread of the exact final text and script.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d447/README.md](explorations/five-track-audit/g49-subleading/d447/README.md)
 
 <a id="d45"></a>
 ### D45 · How much randomness do the two Bell settings need?
