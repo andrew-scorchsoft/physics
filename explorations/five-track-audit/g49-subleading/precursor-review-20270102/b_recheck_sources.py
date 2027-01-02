@@ -39,8 +39,7 @@ def sew(beta, al, L, f, q, h=0):
     a, b, c = N[1, 0], N[1, 1]-N[0, 0], -N[0, 1]; r = m.sqrt(b*b-4*a*c); zs = sorted([(-b+r)/2/a, (-b-r)/2/a])
     return T, m.re(-1j*m.log((1j-zs[1])/(1j-zs[0])))
 fp = lambda b: m.mpf(1)/2*(1-b*b)/(1+b*b)                    # bounded, reflection-odd
-al, lam = m.mpf(10)**5, m.mpf(40); LL = al*lam
-LL = m.mpf(40); # ordered limit: alpha large at fixed L
+al, LL = m.mpf(10)**5, m.mpf(40)                             # ordered limit: alpha large at fixed L
 mn = min(2*sew(b, al, LL, fp(b), q)[0] for b in (1/(2*LL), m.mpf('.1'), m.mpf(1), 2*LL) for q in (1, m.mpf('.1')))
 us = [sew(b, al, LL, fp(b), 1)[1] for b in (1/(2*LL), 2*LL)]
 print('     C(OO): min 2 pi t = %s against log alpha^2 = %s ; u from %s to %s (1/L = %s)' % tuple(m.nstr(q, 6) for q in (mn, m.log(al**2), us[0], us[1], 1/LL)))
@@ -56,7 +55,7 @@ def wallint(eps, L, al):
     y0 = m.log(2*L); return m.quad(F, [-y0, -3, -1, 0, 1, 3, y0], maxdegree=5)
 for LL in (40, 160):
     a = m.mpf(10)**7; w0 = wallint(0, LL, a); eps = m.mpf('.3'); w1 = wallint(eps, LL, a)
-    u0 = 2*m.atan(1/(2*m.mpf(LL))); pred = 4*eps*(m.pi-2*u0)+8*eps*m.sin(u0)*m.cos(u0)*(-1)
+    u0 = 2*m.atan(1/(2*m.mpf(LL)))
     pred = 4*(m.quad(lambda u: m.cot(u)*eps*2*m.sin(u)*m.cos(u), [u0, m.pi-u0]))
     J = 2*LL-m.mpf(1)/(2*LL)-m.pi+4*m.atan(1/(2*m.mpf(LL)))
     print('     L=%d: 8J error %s ; shift %s, exact %s, 4 pi eps = %s' % (LL, m.nstr(w0-8*J, 3), m.nstr(w1-w0, 9), m.nstr(pred, 9), m.nstr(4*m.pi*eps, 9)))

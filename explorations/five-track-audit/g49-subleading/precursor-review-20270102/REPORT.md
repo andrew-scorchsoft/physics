@@ -1,0 +1,208 @@
+# Adversarial review of three precursor manuscripts
+
+2 January 2027. Commissioned by Andrew Ward, done by Claude agents on branch `claude/wizardly-newton-ufrpuq`. OpenAI agents wrote the three manuscripts. **No specialist has checked any of this.** An AI panel isn't peer review.
+
+## Verdicts
+
+| Manuscript | As received | After correction | May the D3 theorem cite it? |
+|---|---|---|---|
+| [Giant-graviton localisation](../d425/GIANT-PAPER-DRAFT.md) | **PASS WITHIN STATED SCOPE**, seven edits | @@A_AFTER@@ | Yes, for one statement about the sphere-integrated correlator. Not for a flat-brane coefficient |
+| [Ramond sewing face in the IIB annulus](../thesis-synthesis-20270101/PAPER-DRAFT.md) | **REPAIRABLE** | @@B_AFTER@@ | Only for the local term and its sign. Never for a₁ = 1/8. The D3 argument doesn't need it |
+| [Mixed cut of the wrapped M5](../d414/M5-MIXED-CUT-PAPER-DRAFT.md) | **REPAIRABLE** | @@C_AFTER@@ | Only as a fixed-area cut in the leading effective theory, or as an example of the method failing at the next order |
+
+**The main points**
+
+- We broke no central calculation. Separate derivations by agents who hadn't seen our work reached the same three results.
+- All three papers said more than they showed, or credited less than they should. The worst case was the annulus table adding up to 1/8. **We removed it.**
+- **None of them supplies the missing step of the D3 theorem.** That step is the first √g_B correction to the two-graviton coefficient on a flat brane, plus the matching assumptions behind the transfer.
+- None of the three is a breakthrough. The giant-graviton paper is the strongest: a direct derivation of numbers that modular symmetry had already predicted.
+
+## How it was done
+
+| | Blind derivation | Hostile referee | Recheck after edits |
+|---|---|---|---|
+| Giant | [A-BLIND](A-BLIND.md) | [A-HOSTILE](A-HOSTILE.md) | [A-RECHECK](A-RECHECK.md) |
+| Annulus | [B-BLIND](B-BLIND.md) | [B-HOSTILE](B-HOSTILE.md) | [B-RECHECK](B-RECHECK.md) |
+| M5 | [C-BLIND](C-BLIND.md) | [C-HOSTILE](C-HOSTILE.md) | [C-RECHECK](C-RECHECK.md), [C-FINAL-READ](C-FINAL-READ.md) |
+
+One agent checked [what depends on what](D-DEPENDENCY.md). Another did the [prior-art search](D-PRIOR-ART.md) and checked the citations.
+
+**How blind was blind?**
+
+- Each blind agent got source papers and a question, with no manuscript, notes or target value of ours. It worked outside the repository.
+- The repository's rules file is shown to every agent. It names two of our projects, G49 and D358, but gives no result.
+- The annulus question pointed at the interface and asked whether a term belongs there. So that test is blind to the size and sign, but **not** to the idea that something might be missing. Its brief also quoted the predicted value of a₁.
+- The hostile referees and rechecking agents had read the manuscripts. They are not blind.
+- All reviewers are from one AI family. They could share a mistake.
+
+## 1. Giant-graviton localisation
+
+**Claim.** At fixed charge k and coupling y > 0, the charge-k part of the integrated correlator tends to −2σ₋₁(k) e^{2πikτ} as N → ∞, for U(N) and SU(N).
+
+**Confirmed**
+
+| What | How |
+|---|---|
+| The limit −2σ₋₁(k) | Derived again blind by a different route: round sphere, with the source's derivative multiplying a pole. The manuscript works off the round sphere |
+| Every numbered equation | Hostile re-derivation. None failed |
+| Finite-rank values | 120 blind values, U(N) and SU(N), N = 2 to 4, k = 1 to 4, y = 0.1 to 5, agree with the manuscript's formula to 5×10⁻⁹. NUMERICAL, [a_blind_compare.py](a_blind_compare.py) |
+| The published spectral formula | Agrees at charges the source paper didn't test, once multiplied by −2 (see below). NUMERICAL |
+| Exact weak-coupling fractions, such as −32440/19683 | Found blind. Same fractions |
+| Next order, proportional to N^(−1/2) | Matches the known E(3/2) term in size and dependence on k and y. NUMERICAL, with no error bound |
+
+**Where the manuscript does better than the blind derivation.** For composite k the blind agent checked its rectangle coefficients by computer only, to k = 14. The manuscript's off-round path derives them.
+
+**What was wrong, now corrected**
+
+- It didn't credit reference [3] (1912.13365) for the same sum without heavy operators, which [3] evaluates at every charge.
+- It cited web-page equation numbers that don't match the PDF.
+- It didn't say that the papers defining the correlator print the instanton weight at charge one only. Above that, the weight is an **input** from another paper.
+- It didn't say that σ₋₁ comes from the rectangle weights, which were known. The new content is that the dressed determinant factor tends to 1.
+- The finite-rank comparison was missing, and four quoted numbers had no script.
+
+**@@A_MINUS2@@**
+
+**Still unresolved**
+
+- Whether the charge ≥ 2 source weight is the physical one. Agreement with the spectral formula supports it but doesn't prove it.
+- A bound on the N^(−1/2) remainder, growing k or N together, and the sum over charges.
+- The flat-brane limit. Nothing here decides it.
+
+**Self-contained?** Yes, as a reference for the sphere statement.
+
+## 2. Ramond sewing face in the IIB annulus
+
+**Claim.** In matched symmetric disc germs, moving one picture-changing operator across the curved Ramond sewing face gives +8J, against +J for the auxiliary loop, where J = 2L − π + O(1/L) and L = λ̃.
+
+**Confirmed**
+
+| What | How |
+|---|---|
+| Size and sign: 16L − 8π + 12/L for the first representative | Derived blind from the thesis, with the same sign as the auxiliary loop. The hostile referee also rebuilt it from disc correlators and Stokes' theorem |
+| 24L − 8π + 10/L for the second, including the 4du term | Blind, and hostile with a full torus correlator. NUMERICAL to 10⁻⁶ |
+| Sewing geometry and every cutoff number | Rebuilt separately. One number was wrong at the fourth decimal |
+| The thesis prints no such term | Checked on page images. Page 116 keeps both changers on the closed puncture on both sides, for every spin structure |
+
+**What was wrong, now corrected**
+
+- **The seven-row table adding up to 1/8 has gone.** The paper derives only two of its rows. Three others quietly replaced the thesis's own values. The target was known throughout, and some rows were corrected after a first attempt missed it. [NOTE](../thesis-synthesis-20270101/NOTE.md) keeps the record.
+- **The term on its own makes the thesis worse.** It moves the printed value from 17/128 − 3L/(64π) to 9/128 + 5L/(64π), further from 1/8. The paper didn't say so.
+- **The thesis misprints one entry.** If (2.155) is used in place of (2.49), the printed sum gives exactly 1/8 − 3L/(64π) with no new term. So matching the constant proves nothing.
+- **The −8π isn't universal.** Rescaling the open punctures' local coordinates changes it. The abstract now says so.
+- **The cancellation in section 5 is an identity**, by Stokes and Jacobi. It doesn't show the list of terms is complete.
+- The sign's history is now told in full: our first locked sign was wrong.
+- The paper said the thesis couldn't be obtained. It can. Every quoted equation has been compared with its page.
+
+**A discrepancy we couldn't settle.** The blind agent found a position trace of −20L − 6π. Our old table used −20L + 4π, and the thesis prints −10L − π. If the blind trace and the new term are put in and everything else is left as printed, the sum gives a₁ = 1/32, **not** 1/8. The blind agent doesn't offer that as the answer, because it didn't check the other constants. It does show that the published 1/8 hasn't been reproduced here.
+
+**Still unresolved (irreducible blockers for a₁)**
+
+1. Does the self-sewn Ramond propagator carry the 𝒳₀ of the thesis's (2.173)?
+2. What happens to the term when the L₀ = 0 Ramond states are removed? The whole ordered term comes from them.
+3. Are there other interfaces or corners of the same size?
+4. Every measure factor and trace needs deriving in one prescription.
+
+**Self-contained?** @@B_SELF@@
+
+## 3. Mixed cut of the wrapped M5
+
+**Claim.** At fixed torus area, the projected tensor–tensor–graviton two-particle cut of the minimal (2,0) multiplet is 30 times one real scalar's at order s², and 70 times at order s³.
+
+**Confirmed**
+
+| What | How |
+|---|---|
+| 30 and 70, the sector weights, the threshold behaviour | Derived blind from component fields and again by superspace. The hostile referee used explicit Dirac, Proca and tensor polarisations |
+| The loop constant V/(24π) for one scalar | Blind and hostile |
+| The absolute coefficient | With the D3 tension restored, it reproduces the known disc correction and known charge dependence |
+| A sharp cutoff and proper time give the same nonzero-charge coefficient | Proof added, and rechecked |
+| The quantity really is a cut, not an integrand | Yes |
+
+**What was wrong, now corrected**
+
+- **A missing argument.** Nothing said why the cut fixes the s² coefficient, when a local term might change it. The paper now argues it, **assuming** loop numerators are polynomial in momenta and masses.
+- **The σ₋₁(k) is automatic.** Any torus sum with a constant logarithmic coefficient gives it, even for a single scalar. Only the 30 tests the multiplet. It isn't support for the D3 modular weight.
+- **The coupling was already known.** Lin, Shao, Wang and Yin (3.11) have its modular coefficient. The paper now credits that, and narrows its own claim.
+- One duality statement was false as written: it holds for lowered vectors, not for covectors. I checked this myself.
+- "Twice-subtracted" should have been three subtractions.
+- The regulator claim held only in one order of limits. The paper now says which.
+- Section 7 was oversold. The mismatch at the next order is what power counting predicts, not a discovery.
+- Two sentences quoted checks that no script contained. They've been removed.
+
+**Still unresolved**
+
+- The polynomial-numerator assumption, and a symmetric local regulator for a chiral tensor. Both are standard, neither is proved here.
+- Anything at V → 0, where the M5 effective theory stops applying.
+
+**Self-contained?** Yes, for the fixed-area statement.
+
+## 4. Across the three
+
+**Does one prop up another?** No. None uses a result from another, so one failing wouldn't touch the rest.
+
+**Shared factors and hidden answers**
+
+- The giant and M5 papers both show σ₋₁(k). They get it for different elementary reasons, and their signs and normalisations differ. It shouldn't be counted as two confirmations.
+- We found no fitted constant in the giant or M5 papers. In the annulus the target was known while errors were being fixed, which is why the table went.
+- "Half order" means three different things: N^(−1/2) for the giant, one power of 1/y for the annulus, and 1/√y for the M5 and the D3 theorem. Only the last is the D3 question.
+
+**What the D3 theorem may say**
+
+| Source | Safe wording |
+|---|---|
+| Giant | "In the round-sphere prescription of 2403.17263 and 2603.20083, with the source character of 1507.05426 above charge one, the charge-k part of the maximal-giant integrated correlator tends to −2σ₋₁(k) e^{2πikτ} as N → ∞ at fixed k and y." |
+| Annulus | "For matched symmetric disc germs, in the stated order of limits, moving one picture changer across the curved Ramond sewing face contributes +8J, against +J for the auxiliary field." |
+| M5 | "At fixed torus area the minimal (2,0) multiplet's projected mixed cut is 30 times one real scalar's at order s², and the same model fails at the next order." |
+
+**Where our own notes go too far.** [d425/README](../d425/README.md) said the D⁴F⁴ coefficient "vanishes". It now says it *would* vanish, and under what conditions. We left these closed notes alone, and this report governs how to read them:
+
+- d416 calls the M5 cut "complete". Read: every physical state, in one projected channel.
+- d417, d420 and d421 describe 1/8 as strengthened by D411. Read: a formal result within one prescription.
+
+**Prior art.** On 2 January 2027 we searched arXiv, INSPIRE, Zenodo, GitHub and the web.
+
+- **Giant:** the numbers are KNOWN. We found no earlier direct derivation above charge one.
+- **Annulus:** we found no earlier evaluation of this term. Kim's 2601.08973 is the closest.
+- **M5:** the coupling is KNOWN. We found no earlier example of this particular cut.
+
+Citing lists were mostly read by title, so an earlier example could have been missed.
+
+## 5. What changed in the manuscripts
+
+- **All three:** plain authorship and status lines, page-checked equation numbers, named open questions, working commands, a link to this report, and maths that GitHub can display.
+- **Attribution:** Andrew Ward set the direction. OpenAI agents wrote the calculations and first drafts, except D391 and D392, which are Claude's. This review, the added arguments and the edits are Claude's.
+- **Arguments added here**, so not covered by the original checks: the M5 cut and cutoff arguments; the annulus's second sign argument and its germ-dependence paragraph; the giant's rank-increment structure and N^(−1/2) remark.
+
+@@RECHECK_SUMMARY@@
+
+## 6. Checks run
+
+All from this folder unless stated. Every script exits with an error if a check fails.
+
+| Group | Scripts | Result |
+|---|---|---|
+| Giant, original | `../d425/check_giant.py`, `check_tail.py`, `check_allk.py` | @@RUN@@ |
+| Giant, review | `a_finite_rank.py`, `a_rank_limit.py`, `a_blind_compare.py`, `d_rectangle_formula.py`, `a_recheck_*.py` | @@RUN@@ |
+| Giant, blind | ten scripts in [a-blind](a-blind), which need `pip install python-flint` | @@RUN@@ |
+| Annulus, original | three in `../d404`, four in `../d405`, one in `../d406` | @@RUN@@ |
+| Annulus, review | `b_disc_ratio.py`, `b_torus_engine.py`, `b_cutoff.py`, `b_sources.py`, three `b_blind_*.py`, `b_recheck_*.py` | @@RUN@@ |
+| M5, original | `../d413/check_controls.py`, `../d414/check_supersum.py`, `../d416/check_controls.py` | @@RUN@@ |
+| M5, review | three `c_*.py`, four `c_blind_*.py`, two `c_recheck_*.py` | @@RUN@@ |
+| Limits the papers cite | `../d427/check_endpoint.py`, `../d428/check_source.py`, `check_spectral.py` | @@RUN@@ |
+| Repository | `tools/build.py`, `tools/check.py` | @@RUN@@ |
+
+To repeat the review's own:
+
+~~~sh
+cd explorations/five-track-audit/g49-subleading/precursor-review-20270102
+for s in a_*.py b_*.py c_*.py d_*.py; do python -B "$s" || echo "FAILED $s"; done
+~~~
+
+## 7. What this leaves open
+
+1. **Annulus:** does the self-sewn Ramond propagator carry 𝒳₀, and does the treatment of the L₀ = 0 states cancel the term? Someone who works on superstring field theory could probably answer the first part quickly.
+2. **Annulus:** which position trace is right: −10L − π, −20L + 4π or −20L − 6π?
+3. **Giant:** can the finite-rank formula be proved equal to the spectral formula at every charge? The numbers say yes.
+4. **Giant to D3:** does the large-radius limit commute with the integral at nonzero charge? Without that, the giant result says nothing about a flat brane.
+
+Nobody outside has been contacted, and nothing has been submitted, released or deposited.

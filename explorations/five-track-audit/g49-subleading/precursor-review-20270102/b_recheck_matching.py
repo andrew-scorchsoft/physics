@@ -19,12 +19,12 @@ def P2K(u, T, Zn):
 def sew(M1, M2, q):
     N = m.inverse(M1)*m.matrix([[0, -q], [1, 0]])*M2; T = m.acosh(abs(N[0, 0]+N[1, 1])/2/m.sqrt(m.det(N)))
     a, b, c = N[1, 0], N[1, 1]-N[0, 0], -N[0, 1]; r = m.sqrt(b*b-4*a*c); zs = sorted([(-b+r)/2/a, (-b-r)/2/a])
-    return T, 2*m.atan(m.sqrt(-zs[0]*zs[1])) if False else m.re(-1j*m.log((1j-zs[1])/(1j-zs[0]))), zs
+    return T, m.re(-1j*m.log((1j-zs[1])/(1j-zs[0]))), zs
 print('identity behind the side value')
 T = m.mpf(4)
 c = [FNS(u, m.mpf('.9'), T)*2*m.sin(u) for u in (m.mpf(10)**-4, m.mpf(10)**-6)]
 chk('2 sin u F_NS -> P4-P3 = -P2 as u -> 0', abs(c[1]+P(2, T)) < 1e-3 and abs(P(3, T)-P(4, T)-P(2, T)) < 1e-25)
-k = [(FNS(u, m.mpf('.9'), T)-P2K(u, T, m.mpf('.5')*m.exp(-T)*0+m.exp(-T)))*1 for u in (m.mpf(10)**-3, m.mpf(10)**-5)]
+k = [(FNS(u, m.mpf('.9'), T)-P2K(u, T, m.exp(-T))) for u in (m.mpf(10)**-3, m.mpf(10)**-5)]
 print('     F_NS + (-P2 K) at u=1e-3, 1e-5:', m.nstr(k[0], 8), m.nstr(k[1], 8), '(each part alone is', m.nstr(8/m.mpf(10)**-5, 4), ')')
 chk('the 1/u part cancels between Ramond and NS', abs(k[1]) < 50)
 def run(al, lam):
