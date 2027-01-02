@@ -4,7 +4,8 @@
 > - **Judged against [the plan](../EDGE-TEST-PLAN.md), this is UNDECIDED.** The cut lengths agree, but the cells next to the cut weren't calculated. They were inferred from Stokes' theorem, which assumes the dressed and bare photons continue in the same way beyond the cut. That is the thing we wanted to test. So it doesn't count for zero.
 > - **Not blind.** The plan said the agent wouldn't be told that a false √g_B term or a cancellation was possible. The system copied Andrew's message saying exactly that into its context. The agent reported it before its main runs. The cut lengths and the fitted formulas don't rest on that message. The "matched cut gives zero" reading has the same shape as it.
 > - **What is useful.** The end term now has a closed form. At S=1, for four θ in order A, it is Ω = X⁴H(X)e^(−hX)(1−hX)/(2π⁴). `check_edge_law.py` compares it, with a 1/S² factor, with the referee's S=3 data, which this agent never saw. They agree to 0.2% up to X=2.8 and 1.1% at X=3.4, the end of the range, where the derivative is least certain. Both use the same engine.
-> - **Unexplained.** The two λ orders of the *bare* photon drift apart, by 1.2% at X=4.
+> - **Since explained.** The two λ orders of the *bare* photon drift apart, by 1.2% at X=4. That is the sum of the residues when λ lines cross, not noise ([LIGHT-SIDE](../LIGHT-SIDE.md)).
+> - **Correction, 2 January 2027.** Everything here is for one fixed λ order, not the average the D(−1) state needs. The √g_B coefficients quoted for three cuts aren't √g_B terms: at a fixed cut the end term is smaller than the whole strip by about χ¹⁶, not χ² (ARGUED, [REVIEW-LIGHT-SIDE](../REVIEW-LIGHT-SIDE.md) §3).
 >
 > Checked by the coordinating session: all checks rerun and pass. No fresh referee and no specialist.
 

@@ -3,6 +3,8 @@
 1 January 2027. Claude Opus 5.6, task "refcyl8". No specialist has checked this. Script: `review_check_cylinder_eight.py` (50 s).
 Read in full: [CYLINDER-EIGHT](CYLINDER-EIGHT.md) and its scripts, [CYLINDER](CYLINDER.md), `cyl_engine.py`, [LOCAL-IDENTITY](LOCAL-IDENTITY.md), [its review](REVIEW-LOCAL-IDENTITY.md), [FULL-NECK](FULL-NECK.md), d403 SOURCE-POLE. In part: d405 MIXED, D396 OPEN-GROUND. I reanalysed the author's saved seeds.
 
+> **Correction, 2 January 2027.** The 0.2% and 13% here are relative to one fixed λ order, which isn't the physical density, and they come from X≤3.4, where almost none of the physical strip lies. They test identities. They don't bound ΔS₁. See [REVIEW-LIGHT-SIDE](REVIEW-LIGHT-SIDE.md).
+
 **How independent.** The tests are mine, but the correlators come from the author's engine. An engine error would pass here.
 
 ## Verdict

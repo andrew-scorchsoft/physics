@@ -1,6 +1,13 @@
 # D390: the light-string side of the photon comparison
 
-1 January 2027. Claude Opus 5.6, task "lightside". No specialist and no fresh agent has checked this.
+1 January 2027. Claude Opus 5.6, task "lightside". No specialist has checked this.
+
+> **Reviewed by a fresh agent told to break it ([REVIEW-LIGHT-SIDE](REVIEW-LIGHT-SIDE.md)).** ΔS₁=0 stays CONDITIONAL.
+> - **Stronger.** Light side zero: with λ positions held fixed, dressed and bare agree to 3·10⁻⁸ or better with one photon and six λ, from X=3 to 25, and to 7·10⁻⁷ with two photons and eight λ at X=3.4.
+> - **Still UNDECIDED.** Against the properly averaged density, 1 to 3% is left with an error of 4%, after fitting one coefficient.
+> - **Wrong below.** "θ never turns a light string into a light string (PROVED by symmetry)" is FALSE: one θ can't, but a term with two θ is allowed. The powers of X in Ω_av were read from X=2 only, so "0.37 XH at X=3.4" is an extrapolation.
+> - **The real gap.** The identity isn't covered, and fails point by point, when another photon sits inside the cluster of θ and picture changers. Whether that integrates to zero depends on the string field theory vertices.
+
 Script: `check_light_side.py` (1 minute; `long6` and `long8` repeat the longer seams). Builds on: SWY 2602.21281v1 §§2, 3, App. A, B; [CYLINDER-EIGHT](CYLINDER-EIGHT.md), [its review](REVIEW-CYLINDER-EIGHT.md), the [edge test](edge_test/REPORT.md), [LOCAL-IDENTITY](LOCAL-IDENTITY.md).
 
 ## Verdict
