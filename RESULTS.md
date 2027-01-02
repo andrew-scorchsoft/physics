@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (159 records)
+- [R1201-1400](RESULTS-1201-1400.md) (165 records)
 
 ## Index
 
@@ -1334,6 +1334,12 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1363"></a> [R1363](RESULTS-1201-1400.md#r1363) | The inverse external mixed radius source factor can be inserted while holding the original retained action and density fixed without spoiling the real… | ❌ False |  | [notes](explorations/five-track-audit/g49-subleading/d466/EXTERNAL-STUB.md) |
 | <a id="r1364"></a> [R1364](RESULTS-1201-1400.md#r1364) | For the finite canonical charge-one topology/mark inventory at fixed real separated BCFT with standard MSV compatible base plumbing and geometric cell… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d465/GEOMETRY.md) |
 | <a id="r1365"></a> [R1365](RESULTS-1201-1400.md#r1365) | Leading SWY collective normalization and a tame identity-linear transverse field map suffice to identify the relative epsilon-squared physical density… | ❌ False |  | [notes](explorations/five-track-audit/g49-subleading/d465/SOURCE-CHART.md) |
+| <a id="r1366"></a> [R1366](RESULTS-1201-1400.md#r1366) | In the stated D461 geometric chart and ordinary relative Siegel sewn first cyclic five-word, only the s*s ground cubic can contribute a retained seam… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d463/README.md) |
+| <a id="r1367"></a> [R1367](RESULTS-1201-1400.md#r1367) | In D463's exact chosen parent chart the unweighted lower-four residue vanishes but the cutoff-transport weighted diagnostic I_alpha=−∫(V_alpha+1/8)dlog… | 🔢 Numerical | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d463/INDEPENDENT-AUDIT.md) |
+| <a id="r1370"></a> [R1370](RESULTS-1201-1400.md#r1370) | Exact CP conjugation, equality of compact gauge orbits and even quantum-BV-exact CP generator do not determine a flat Haar-phase quotient of a fixed… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d468/README.md) |
+| <a id="r1371"></a> [R1371](RESULTS-1201-1400.md#r1371) | In a selected attached SWY B.1 mixed NS W/W* rigid gauge cubic with fixed canonical BPZ kinetic basis at common DD separation h, both W and c∂c dual… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d468/README.md) |
+| <a id="r1368"></a> [R1368](RESULTS-1201-1400.md#r1368) | In the specified coincident mixed W-pair tree disk with actual symmetric B.1 inherited PCOs, linear pure-disk germs and Möbius collar transport, the entire ordinary level-zero D3 boundary-source contribution vanishes. Its reflected NSNS matter tensor is proportional to cos(theta); its antisymmetric ghost scalar has one e^(±2i theta) matter branch and one exact −d[B_z(z−w)] Schiffer branch with equal endpoint constants 2. The normal momentum/radius factor (b_c/2)^x is constant; pure exceptional ghost partners have equal oriented finite constants and RR has an unpaired tangent twist. | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d467/README.md) |
+| <a id="r1369"></a> [R1369](RESULTS-1201-1400.md#r1369) | For the distinct all-raised horizontal TT analytic offshell continuation at constant radii, the mixed disk numerator is −4πΓ(−x)/Γ(−x/2)^2=πx+O(x³),… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d467/README.md) |
 
 ## Details
 
