@@ -11211,3 +11211,12 @@ checked = "again"
 claim = "At relative order g_B, the five listed contributions to the charge-one amplitude that would signal a correction to D⁴F⁴ are +1, +3, −4, +6 and −6 in common units. They sum to zero."
 why = "Exact Grassmann integrals at random momenta. A second agent derived all five values with separate code before seeing these, and checked the massless exchange graphs at tree level."
 weak = "Supersymmetry relates the terms, so this is a consistency check, not separate evidence. The list is not proved complete: the massive-string annulus with photon legs was argued away, not computed. Assumes no supersymmetry boundary term. The first run was non-zero and had two bugs, which the second agent found were forced corrections. It says nothing about R², higher charge or higher order."
+
+[[result]]
+id = "R1325"
+exploration = "explorations/five-track-audit/g49-subleading/d447/README.md"
+status = "conditional"
+checked = "read"
+claim = "In the charge-one corrected rank-one polynomial zero-mode measure, every retained monomial at the one-bulk/three-open half-order has radial density O(ρ^(-7+E)) with E≤−2, hence a real C⁷ external momentum jet. The ordinary topology budget allows at most one nontrivial continuous external channel."
+why = "Exact dotted/mixed saturation counts and four-real-dimensional Gaussian fundamental moments, combined with canonical external and BCC string powers. The independent hostile reader passed the complete exact manuscript and independently reproduced all finite arithmetic checks. D425 derivative counting excludes degree-seven charged ordinary thresholds provided no lower charged local vertices."
+weak = "Conditional on complete common ground/auxiliary/ghost and ordinary massless subtraction, finite regular polynomial hard vertices and a matched real source chart. Full excited-state/vertical-cell sum, physical large-distance uniformity, lower charged vertex locality and complex-momentum matching still unproved; no physical half-order decision or priority claim."
