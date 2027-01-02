@@ -4,7 +4,7 @@
 
 > **Corrected the same day. The proof of Test 1 below is FALSE as written; its conclusion survives as CONDITIONAL.** The [referee](REFEREE-MICRO.md) found that the sector table is incomplete. Since {Q⁺,Q⁻}=P⊥, one flux can put two θ on the bulk leg at no cost in y. A missing sector, where both hard photons become scalars and the bulk leg takes four θ, has exactly the y^{-3/2} that c_half needs. Its coefficient is the α′k₁·k₂ term of the disc ⟨φφw̄w⟩. That disc is an exact constant:
 >
->     ∫₀¹dr [1−x(1+r)/(2√r)](1−r)^{-2} z^x = −¼∫₀¹d(z^{x−1}+z^{x+1}) = −½  for every x=2α′k₁·k₂,  z=(1−√r)/(1+√r).
+>     ∫₀¹dr (1 − x(1+r)/(2√r))·(1−r)^{-2} z^x = −¼∫₀¹d(z^{x−1}+z^{x+1}) = −½  for every x=2α′k₁·k₂,  z=(1−√r)/(1+√r).
 >
 > So the term is zero and c_half=0 again. The lead author rederived this integral separately. The statement "no cancellation or unknown vertex coefficient enters" is withdrawn: one computed disc does enter. The (4,4,0) zero also needs the referee's pole argument. The order-g_B list below is incomplete too. The original text is kept unchanged.
 
