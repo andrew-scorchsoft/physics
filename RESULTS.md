@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (90 records)
+- [R1201-1400](RESULTS-1201-1400.md) (100 records)
 
 ## Index
 
@@ -1265,6 +1265,16 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1288"></a> [R1288](RESULTS-1201-1400.md#r1288) | At first relative order a single residual translation Ward identity with independent even and odd physical gradients makes the positive-wave… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d411/README.md) |
 | <a id="r1289"></a> [R1289](RESULTS-1201-1400.md#r1289) | Under local D3/IIB massless matching, graviton gauge invariance fixes the constant and linear displacement jets after lower matching. Physical open… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d419/README.md) |
 | <a id="r1290"></a> [R1290](RESULTS-1201-1400.md#r1290) | Two endpoint profiles give finite relative odd disk terms differing by one half per end. The geometric singleton and crossed-pair transport cancel the… | 🔗 Conditional | 🤖 Software-checked | [notes](explorations/five-track-audit/g49-subleading/d419/SOURCE.md) |
+| <a id="r1291"></a> [R1291](RESULTS-1201-1400.md#r1291) | In the stated local one-D3 scattering theory, the two-graviton, one-bulk two-open and four-photon coefficients at excess four have equal nonzero… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d425/TRANSFER.md) |
+| <a id="r1292"></a> [R1292](RESULTS-1201-1400.md#r1292) | For the connected normal-ordered maximal determinant in the specified sphere localisation prescription, the leading charged large-rank coefficient at… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d425/GIANT.md) |
+| <a id="r1293"></a> [R1293](RESULTS-1201-1400.md#r1293) | In the specified large-radius probe expansion the top transverse angular coefficient fixes the charged stress-tensor multiplet answer at this order.… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d425/HOLOGRAPHY.md) |
+| <a id="r1294"></a> [R1294](RESULTS-1201-1400.md#r1294) | In the specified shrinking mixed primary patch the second PCO vertical term cancels the finite first wall and the paired horizontal term is suppressed… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d425/CAP.md) |
+| <a id="r1295"></a> [R1295](RESULTS-1201-1400.md#r1295) | On one flat D3-brane, linear supersymmetry, locality, physical poles and the broken translations and rotations leave one free number at the first… | 🔗 Conditional | 👥 Found twice | [notes](explorations/five-track-audit/g49-subleading/d390/BLIND-TRANSFER.md) |
+| <a id="r1296"></a> [R1296](RESULTS-1201-1400.md#r1296) | On the D(-1)-D3 cylinder with one photon and six λ, a photon dressed by four θ leaves an end term when the strip is cut. Moving the picture changers… | 🔢 Numerical | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d390/LIGHT-SIDE.md) |
+| <a id="r1297"></a> [R1297](RESULTS-1201-1400.md#r1297) | The D(-1) state needs an average over 16 orders of the eight λ lines, and the massless closed level cancels in it. At g_B = 1 about 5·10⁻⁸ of the… | 🔢 Numerical | ⚪ No separate check | [notes](explorations/five-track-audit/g49-subleading/d390/REVIEW-LIGHT-SIDE.md) |
+| <a id="r1298"></a> [R1298](RESULTS-1201-1400.md#r1298) | In the one-instanton annulus of Agmon's 2023 thesis, moving the picture changer carried by the Ramond open strip to the closed string gives a wall of… | 🔢 Numerical | 👥 Found twice | [notes](explorations/five-track-audit/g49-subleading/d392/README.md) |
+| <a id="r1299"></a> [R1299](RESULTS-1201-1400.md#r1299) | In the charge-one two-graviton extremal tangent spin projection, each isolated BCC endpoint carrying m distinct equal-spin theta currents has a compact… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d430/LOCAL-GRAVITON.md) |
+| <a id="r1300"></a> [R1300](RESULTS-1201-1400.md#r1300) | For a Ricci-flat flux-free ambient metric with constant axiodilaton and a minimal D3 embedding, the independently normalized bosonic induced Weyl… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d429/INDUCED-WEYL.md) |
 
 ## Details
 

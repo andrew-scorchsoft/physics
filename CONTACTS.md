@@ -12,7 +12,8 @@ We log a paper here as soon as our work might matter to its authors, even if we'
 | --- | --- | --- | --- | --- | --- |
 | [W02](#w02) | [Black hole entropy from the Bethe–Cardy map (arXiv:2612.35637)](https://arxiv.org/abs/2612.35637) | Eghrari, Fazzi and Krawczyk | ⚪ Not rated | 🔎 Ready for the last checks | 2027-01-01 |
 | [W01](#w01) | [D-instantons and String Field Theory (Harvard thesis, 2023)](https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763) | Agmon | 🟡 Medium | 👀 Watching | 2027-01-01 |
-| [W09](#w09) | [D-instanton Effects on a D3-brane (arXiv:2602.21281v1)](https://arxiv.org/abs/2602.21281v1) | Scheinpflug, Wang and Yin | 🟡 Medium | 👀 Watching | 2027-01-01 |
+| [W09](#w09) | [D-instanton Effects on a D3-brane (arXiv:2602.21281v1)](https://arxiv.org/abs/2602.21281v1) | Scheinpflug, Wang and Yin | 🟡 Medium | 👀 Watching | 2027-01-02 |
+| [W10](#w10) | [Giant graviton integrated correlators at finite coupling and all orders in 1/N (arXiv:2603.20083v2)](https://arxiv.org/abs/2603.20083v2) | Brown, Dorigoni and Wen | 🟡 Medium | 👀 Watching | 2027-01-02 |
 | [W08](#w08) | [Instanton-Induced Closed-String Amplitudes in Minimal Superstring Theory at Subleading Order (arXiv:2606.06596)](https://arxiv.org/abs/2606.06596) | Barman, Kaushik, Mahajan, Murdia and Sen | 🔴 Low | 👀 Watching | 2027-01-01 |
 | [W03](#w03) | [Eternal inflation near inflection points: a challenge to primordial black hole models (arXiv:2507.15522)](https://arxiv.org/abs/2507.15522) | Tomberg and Dimopoulos | ⚪ Not rated | 👀 Watching | 2027-01-01 |
 | [W04](#w04) | [Scalar-Gauss-Bonnet gravity: Infrared causality and detectability of GW observations (arXiv:2410.10973)](https://arxiv.org/abs/2410.10973) | Nie, Tan, Zhang and Zhou | ⚪ Not rated | 👀 Watching | 2027-01-01 |
@@ -56,11 +57,11 @@ Agmon · [Read it](https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763)
 
 🟡 Medium · 👀 Watching
 
-- **The question:** Chapter 2 compares two ways of finding one number, and they come out as 17/128 plus an unwanted term against 1/8. Does a picture-changing seam, left out of the sum, explain the difference?
+- **The question:** Chapter 2 compares two ways of finding one number, and they come out as 17/128 plus an unwanted term against 1/8. Would a left-out picture-changing seam, together with a few smaller corrections, bring it to 1/8?
 - **Why it might matter:** The thesis says it's unclear whether the difference is a mistake or a missing idea. This would answer a question left open in print.
-- **Before writing:** Have the complete chain reviewed together, especially the hard Ward projection, the ordered coincident spectator and the local annulus signs.
-- **What could make us wrong:** The two dilaton representatives and the independent protected constraint now agree. The formal argument uses a particular physical projection and rigid quotient. The target was known and no specialist has checked the joint calculation.
-- **Comes from:** [D392](DIRECTIONS.md#d392), [D407](DIRECTIONS.md#d407), [D411](DIRECTIONS.md#d411) and [the notes](explorations/five-track-audit/g49-subleading/d407/README.md)
+- **Before writing:** A short question about page 116 alone looks ready: does it hold for Ramond strings? Merge the d392 page first, so the link works. Say nothing about the total until the whole argument, D411 included, has been reviewed together. OpenAI's D407 and D411 would rather wait for that review before sending anything. Andrew decides.
+- **What could make us wrong:** For the wall: every check is by AI, and OpenAI's first blind answer had the opposite sign. For the total: the target was known, a test with a second vertex failed before it was explained, and D411's argument uses a particular way of removing the instanton's leftover symmetry. No specialist has looked at any of it.
+- **Comes from:** [D392](DIRECTIONS.md#d392), [D407](DIRECTIONS.md#d407), [D411](DIRECTIONS.md#d411) and [the notes](explorations/five-track-audit/g49-subleading/d392/README.md)
 - **How it's changed:**
   - 2027-01-01: logged at low. One agent closed the gap, knowing the target.
   - 2027-01-01: low to medium. A second agent, not shown our numbers, got the same answer on three of the five pieces, signs included.
@@ -72,6 +73,19 @@ Agmon · [Read it](https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37375763)
   - 2027-01-01: still medium. The blind repeat agrees exactly. The position map has not been repeated blind, and nobody has tried to break both versions together.
   - 2027-01-01: still medium. A second blind repeat matched every other entry for the thesis's own vertex. With the second vertex one entry, the Ramond wall, differs from ours by 4 pi. Unresolved.
   - 2027-01-01: still medium. A direct blind calculation of the disputed Ramond wall agrees with ours, so every entry now has a blind match with both vertices. It also warns that all entries must use the same picture choice, which nobody has checked.
+  - 2027-01-01: still medium. A fresh agent told to break both versions together could not, and the sum stays put under other picture choices. It did correct our summary: the seam alone does not explain the gap, because several smaller entries change too.
+  - 2027-01-01: still medium. D401 found that one of our two blind checks of the theta entries used a vertex that was not properly closed, so it no longer counts. They are being redone.
+  - 2027-01-01: still medium. W08, read in full, does not contain the answer. Its formulas agree with two of our smaller entries, and with the seam itself after one substitution of ours.
+  - 2027-01-01: still medium. The theta entries were redone with properly closed vertices and didn't change. This check wasn't blind.
+  - 2027-01-01: still medium. The axion's share, 8 pi, held up two ways. But one test failed as first written, and passes only when two sides are averaged. That needs explaining.
+  - 2027-01-01: still medium. Explained. The test had moved an operator in a way the thesis's own symmetry rule forbids, and a legal version passes.
+  - 2027-01-01: still medium. The thesis's rule for the theta entries, (2.26), passed a test with two thetas instead of one: predicted minus 4, found minus 4. Not blind, and one step was argued after seeing its number.
+  - 2027-01-01: still medium. A referee could not break that step. But it found an arrangement of the axion that gives 20 pi instead of 8 pi. Our sum needs the other entries to change by minus 12 pi there. Prediction logged, not yet tested.
+  - 2027-01-01: still medium. The rules for the position and theta entries, (2.15) and (2.26), turn out not to be needed for 1/8. It follows from simpler diagrams and momentum conservation.
+  - 2027-01-01: still medium, and closer. The prediction came true: the other axion entries change by exactly minus 12 pi, so the axion's share is 8 pi both ways.
+  - 2027-01-01: still medium for the total, higher for the wall. A fresh agent checked every fact on our page, corrected two, and got the wall again from the thesis's own equations. It also found the sentence where we disagree, on page 116.
+  - 2027-01-01: OpenAI worked blind in D404 and found the same wall with the same size, but the opposite sign. It then traced the sign to an error of its own. So the question is well supported, and the total is still conditional.
+  - 2027-01-01: a fresh Claude agent worked out the sign blind, two ways, and agrees with ours. D406 supports the wall with both vertices, but can't rule out an extra constant in the total.
   - 2027-01-01: still medium. D404 reconciled the sign. D405–6 matched the regular cutoff changes. D407 resolves the divergent two-vertex test and gets 1/8 from physical spinors under a common position integral. The protected check fixes the total only.
   - 2027-01-01: still medium. D411 constructs the marked formal overlap using a single translation Ward identity. The local strip and the rigid quotient were checked separately. The result is scoped to the stated scattering prescription.
 
@@ -85,10 +99,26 @@ Scheinpflug, Wang and Yin · [Read it](https://arxiv.org/abs/2602.21281v1)
 - **The question:** Does the completed graviton conversion pole require the same nonzero Fourier ratio as curvature at degree eight, and how does that compare with (4.24)?
 - **Why it might matter:** The test uses physical poles at fixed vacuum. It agrees with the leading single instanton and has a different implication for charge two.
 - **Before writing:** Independent specialist review of the matched low-energy assumptions and the two physical transfers, then a comparison with the charge-two normalisation and cycle.
-- **What could make us wrong:** The proposed comparison might omit a charged nonlocal contribution or misidentify the protected curvature input. The conflict does not by itself locate a problem with any published calculation.
-- **Comes from:** [D419](DIRECTIONS.md#d419), [R1289](RESULTS.md#r1289) and [the notes](explorations/five-track-audit/g49-subleading/d419/MATCH.md)
+- **What could make us wrong:** A charged nonlocal contribution, the protected curvature identification or the integrated giant limit could change the inference. The disagreement does not by itself locate an error in a published calculation or physical amplitude.
+- **Comes from:** [D419](DIRECTIONS.md#d419), [R1289](RESULTS.md#r1289), [D425](DIRECTIONS.md#d425), [R1291](RESULTS.md#r1291) and [the notes](explorations/five-track-audit/g49-subleading/d425/README.md)
 - **How it's changed:**
   - 2027-01-01: logged for comparison after two AI derivations of the mixed transfer and a separate review of the four-photon step. No specialist review.
+  - 2027-01-02: D425 tested the four rays and the independent giant observable. The flat sourced cycle is unresolved.
+
+<a id="w10"></a>
+### W10 · Giant graviton integrated correlators at finite coupling and all orders in 1/N (arXiv:2603.20083v2)
+
+Brown, Dorigoni and Wen · [Read it](https://arxiv.org/abs/2603.20083v2)
+
+🟡 Medium · 👀 Watching
+
+- **The question:** Can the leading charged large-rank prediction be obtained at every fixed instanton number directly with determinant insertions?
+- **Why it might matter:** The proposed rank difference and projection give the stated divisor coefficient without spectral reconstruction.
+- **Before writing:** Independent review of the sphere composite source, the traceless Gaussian projection and the fixed-charge proof against the full literature.
+- **What could make us wrong:** The target value is known. The proof uses the stated connected insertion convention and covers a restricted large-rank question.
+- **Comes from:** [D425](DIRECTIONS.md#d425), [R1292](RESULTS.md#r1292), [N329](NEW.md#n329) and [the notes](explorations/five-track-audit/g49-subleading/d425/GIANT.md)
+- **How it's changed:**
+  - 2027-01-02: logged for comparison after direct low-rank tests and AI checks of the projections. No specialist review.
 
 <a id="w08"></a>
 ### W08 · Instanton-Induced Closed-String Amplitudes in Minimal Superstring Theory at Subleading Order (arXiv:2606.06596)
@@ -99,11 +129,12 @@ Barman, Kaushik, Mahajan, Murdia and Sen · [Read it](https://arxiv.org/abs/2606
 
 - **The question:** In ten dimensions, does the annulus need an extra picture-changing wall in the Ramond open-string channel, and does that close the gap left open in the thesis in W01?
 - **Why it might matter:** The abstract calls this work a first step toward the ten-dimensional type IIB case, where the collective coordinates still have to be understood. That's the case we've been working on.
-- **Before writing:** The same checks as W01, then a fresh agent reads this paper in full and says whether it already contains our answer. Decide then whether to write about W01, this or neither.
-- **What could make us wrong:** Our answer rests on the thesis's set-up, and one sign is still disputed between our own calculations. The authors may well be doing this already. No specialist has looked at it.
-- **Comes from:** [D392](DIRECTIONS.md#d392) and [the notes](explorations/five-track-audit/g49-subleading/d392/LITERATURE-2.md)
+- **Before writing:** The same checks as W01. Then decide whether to write about W01, this or neither.
+- **What could make us wrong:** Our answer rests on the thesis's set-up, and parts of it have only been checked by our own agents. The authors may well be doing this already. No specialist has looked at it.
+- **Comes from:** [D392](DIRECTIONS.md#d392) and [the notes](explorations/five-track-audit/g49-subleading/d392/READ-2606-06596.md)
 - **How it's changed:**
   - 2027-01-01: logged at low, after a full search found that it cites the thesis and names our problem as the next step.
+  - 2027-01-01: stays at low. Read in full. It works in a simpler model where the seam in question is absent, so it neither has our answer nor contradicts it. The pieces we share agree.
 
 <a id="w03"></a>
 ### W03 · Eternal inflation near inflection points: a challenge to primordial black hole models (arXiv:2507.15522)

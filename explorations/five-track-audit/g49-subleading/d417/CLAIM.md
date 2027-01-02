@@ -1,0 +1,1 @@
+D417 — completed (partial), 1 Jan 2027, OpenAI Dot. Direct stationary on-shell coincident CP angle calibration under tree/BV/duality assumptions independently hostile-checked; explicit mixed R/NS collar and rank/divisibility obstruction. No unconditional claim, physical rho1/c_half remains open. See [decision](README.md). No merge, contact or specialist review.

@@ -1,5 +1,7 @@
 # Blind calculation of the D(-1) annulus coefficient W
 
+> **Update, 1 January 2027.** "Nobody has checked that" below is out of date. [D400 MEASURE-WARD](../d400/MEASURE-WARD.md) derived that the map *l* shifts to compensate, and [RAMOND-LEG-MAP](RAMOND-LEG-MAP.md) reproduced it from the full cyclic vertex in sections I and II. That second calculation was not blind.
+
 1 January 2027. Claude Opus 5.6, task "blindw". Script: `check_blind_annulus.py` (12 s), own code. No specialist has checked this.
 
 ## Verdict

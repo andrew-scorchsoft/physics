@@ -1,4 +1,4 @@
-# D426 narrow primary-source question (draft, unsent)
+# Thesis synthesis: narrow primary-source question (draft, unsent)
 
 Separate independent review of the complete note. Actual thesis printed p.115 (PDF p.128) follows its Möbius map (2.90) by replacing the NS disk with the Ramond vertex and applying the same sewing. Use the actual (2.86),(2.90) maps, not the apparently transposed approximate printed domain (2.91). At attracting fixed point β the derivatives are αL/(1+β²); the image multiplier is q2(1+β²)^2/(4α²L²β²) to the retained order. The closed point maps by cross ratio to u=2 atan β, so e^(−2πt)=q2/(α²L² sin²u) plus higher terms. The q2=1 seam has the tangent πt′=cot u rather than zero.
 

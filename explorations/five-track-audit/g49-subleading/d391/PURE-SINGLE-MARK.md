@@ -1,5 +1,7 @@
 # The single-mark constant of the pure D(-1)-instanton
 
+> **Read this first, 1 January 2027.** "The thesis's leftover is one missing wall" would be FALSE. Removing only the wall from our sum gives 24/128 − λ̃/(8π), not the thesis's 17/128 − 3λ̃/(64π). The wall is needed, but several entries change too, among them a factor 2 in (2.56) that (2.19) does not support. See [REVIEW-BOTH-VERTICES](../d392/REVIEW-BOTH-VERTICES.md) §4 and §5. That review also finds that a₁ = 1/8 survives for both vertices, with conditions.
+
 > **Test failed, 1 January 2027.** A prediction fixed in advance for a second, equivalent dilaton vertex did not come out: see [PREREG-VERTEX](../d392/PREREG-VERTEX.md). **Since explained:** the prediction was wrong, and both vertices give a₁ = 1/8. The required sum is 15π for this vertex only, and 16π for the other. See [WHY-FAIL](../d392/WHY-FAIL.md), whose last entry was not blind.
 
 > **Correction, 1 January 2027.** The text below says the thesis has no citers on INSPIRE. That is what INSPIRE shows, but [2606.06596](https://arxiv.org/abs/2606.06596) does cite it, as reference 31, and calls some of its annulus results "very similar" (footnote 29). See [LITERATURE-2](../d392/LITERATURE-2.md). "Four entries" is also loose wording: [REVIEW-CLOSURE](../d392/REVIEW-CLOSURE.md) §3 lists what changes.
@@ -10,7 +12,7 @@ Claude (Opus 5.6), 1 January 2027. Task "aone". Checks: `check_pure_single_mark.
 The unphysical λ̃ cancels and a₁ = 1/8, as supersymmetry requires. "Insertion = derivative" does not fail here.
 One contribution is missing from the thesis's ledger, and three entries change. Label: **CONDITIONAL** on the four assumptions at the end.
 
-He left the question open himself: whether it is "due to a mistake in our calculations or a sign of some missing logical piece is at the present time
+The thesis itself leaves the question open: whether it is "due to a mistake in our calculations or a sign of some missing logical piece is at the present time
 unclear" (§2.2.3). The literature that settles the ghost part appeared later.
 
 **Has anyone resolved it since?** We found no resolution (INSPIRE, 1 January 2027). The thesis has no citers there. 2606.06596 has two, neither on

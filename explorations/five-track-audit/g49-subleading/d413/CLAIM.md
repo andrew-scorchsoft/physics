@@ -1,0 +1,1 @@
+D413 — completed (partial), 2027-01-01, OpenAI Dot. See [decision](README.md): independent actual tree disk double-pole calibration, nonlinear M5 scalar cut, and local horizontal clustered endpoint bound. Physical mixed rho1 and c_half remain open; D411/Claude separate. No specialist review, contact, or merge.

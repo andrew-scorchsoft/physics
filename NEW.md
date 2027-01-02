@@ -244,6 +244,7 @@ Things we've worked out and couldn't find anywhere else, big or small, and who m
 | [N326](#n326) | A transverse brane scalar tests the mixed D⁴F⁴ D-term after a physical pole comparison | 🔗 Conditional | 🔍 Light search | Maybe a paper |
 | [N327](#n327) | The marked one-D3 integral from an undeformed pure D-instanton boundary | 🔗 Conditional | 🔎 Full search | Worth a paper |
 | [N328](#n328) | A graviton pole tests whether the D3 four-photon term can vary independently of curvature | 🔗 Conditional | 🔎 Full search | Maybe a paper |
+| [N329](#n329) | Fixed instanton number in the maximal-giant sphere correlator | 🔗 Conditional | 🔎 Full search | Maybe a paper |
 
 ## Small, but we found nobody who'd done it
 
@@ -4724,6 +4725,21 @@ The strongest case comes first. None of these is ready yet.
 - **The full record:** [R1289](RESULTS.md#r1289)
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d419/README.md](explorations/five-track-audit/g49-subleading/d419/README.md)
 
+<a id="n329"></a>
+### N329 · Fixed instanton number in the maximal-giant sphere correlator
+
+🔗 Conditional · 🔎 Full search · Maybe a paper
+
+- **Who could use it:** Researchers testing integrated giant correlators can compare the large-rank Fourier coefficient directly with the instanton sum, without a modular spectral ansatz.
+- **Closest earlier work:** Brown, Galvagno and Wen 2403.17263v2 §6, Brown, Dorigoni and Wen 2603.20083v2 (25–28), (33–34) and conclusion, Chester et al. 1912.13365 §3.3 and Appendix B, Fucito, Morales and Poghossian 1507.05426 (2.30–31).
+- **What we add:** The divisor coefficients were predicted. We found no earlier example of this direct derivation using the polynomially inserted rectangle sum, rank difference and Hermite projection, including the traceless determinant at every fixed positive charge.
+- **What we searched:** 1–2 January 2027. INSPIRE citing sets, arXiv papers and references, repository and indexed GitHub and Zenodo searches. D425 PRIOR lists the scope and the Zenodo API limitation.
+- **Weak point:** Depends on the composite sphere insertion and its subtraction. No uniform-in-charge or finite-rank modular theorem. A proposed polynomial contour shift was invalid and replaced.
+- **Paper:** Check the composite derivative prescription and the traceless projection independently before relying on this as a stand-alone proof. It covers only the leading charged large-rank term.
+- **Who might want to know:** Relevant to the all-instanton question of Brown, Dorigoni and Wen. Watching only. No specialist review or outreach in this work.
+- **The full record:** [R1292](RESULTS.md#r1292)
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d425/GIANT.md](explorations/five-track-audit/g49-subleading/d425/GIANT.md)
+
 ## What we left out, and why
 
 Every result that still stands is either above or here.
@@ -5009,6 +5025,15 @@ Every result that still stands is either above or here.
 | [R1287](RESULTS.md#r1287) | Known physical prediction. The proposed microscopic derivation depends on a global scattering hypothesis and needs specialist review. No priority claim. |
 | [R1288](RESULTS.md#r1288) | The target is known. The formal overlap argument uses the graded Koszul contraction and Sen’s global Ward method with an open residual space. The physical application needs joint specialist review. No priority claim. |
 | [R1290](RESULTS.md#r1290) | Regulator-dependent ingredient of a restricted tree comparison. No independent observable or priority claim. |
+| [R1291](RESULTS.md#r1291) | Independent reconstruction and quantitative falsifier of the D419 proposal, with a separate protected physical input. No separate priority claim. |
+| [R1293](RESULTS.md#r1293) | Conditional physical interpretation of a known modular prediction. The endpoint hypothesis still needs a separate test. |
+| [R1294](RESULTS.md#r1294) | Local check of a primary patch. The full cyclic integral remains open. |
+| [R1295](RESULTS.md#r1295) | The same tie was derived first in our own D419 and D425, and the modular function was conjectured by Green and Gutperle in 2000. This is an independent check of it. The find is logged with those results. |
+| [R1296](RESULTS.md#r1296) | A check inside one string-field prescription. It supports the method and has no use on its own. |
+| [R1297](RESULTS.md#r1297) | A limit on what our own numbers can show. |
+| [R1298](RESULTS.md#r1298) | The total 1/8 was already predicted. The wall may be worth a question to the author (contact W01) but rests on a list of diagrams nobody has shown to be complete. |
+| [R1299](RESULTS.md#r1299) | Restricted direct-curvature compact-cell and representation checks, with conditional scalar transfer. The full coefficient and finite joint boundary are not calculated; no priority claim. |
+| [R1300](RESULTS.md#r1300) | Metric-sector source normalization and a pointwise diagnostic, not a complete nonlinear supersymmetric classification or independent physical coefficient. No priority claim. |
 | [R136](RESULTS.md#r136) | A numerical qualification to the interpretation of Figure 4 (C22), included with N74. It is not a separate analytic result. |
 | [R14](RESULTS.md#r14) | The authors of the graphene work already discuss this limit of the simple model, and our numbers are approximate readings from their graphs. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |
