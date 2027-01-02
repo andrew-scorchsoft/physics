@@ -6500,3 +6500,17 @@ searched = "2 January 2027: tools/active.py and related.py, primary SWY mixed sp
 notes = "explorations/five-track-audit/g49-subleading/d460/README.md"
 outcome = "R1354: exact tangent rank 4(C−1)≤4(P−1) by mixed forest incidence, maximal-rank two-BCC lower disks, P2 one-path case. R1355: every D447-admitted P0–4 disk class has a joint projected tangent Gaussian and degree-seven real retained jet in the specified regular common geometric hard-section/tame source chart, with explicit exterior moment margin. Other topologies and actual physical source matching remain."
 verdict = "partial"
+
+[[direction]]
+id = "D464"
+title = "Can finite-momentum graviton decoupling fix the displacement soft jets without a large affine Ward?"
+status = "active"
+question = "In the D425 B1,3 comparison, can the actual finite-q BRST Ward and a single continuous reduced B2,2 soft remainder replace a separately normalized quantum affine scalar source and full Taylor expansion of B2,2?"
+why = "D457 and D459 exposed difficult nonlinear and large-Killing-source limits; a q-first finite-momentum criterion would directly narrow the remaining physical half-order test."
+first = "Derive finite-q charge/ghost flux and the full local Ward mechanism, construct a covariant tree reference matching the lower germ, then verify all moving poles and four-ray constraints."
+kill = "A surviving moving pole, discontinuous common soft remainder in a matched physical sector, additional massless residue or uncompensated local BRST boundary invalidates the proposed physical use."
+from = ["R1315", "R1345", "R1346", "R1347", "R1351"]
+spark = "Andrew asked for successive native Dot swarms directed at the physical light–gravity protection gap."
+closest = "D425 TRANSFER, D431 TRANSFER-ATTACK/NOTE, D447, D456, D457, D459; LSWY 1503.02077v3 (2.24–30),(2.48–49); Sen 1508.02481v2 §4.2; MSV 1907.10632v2 §5 and Sen 2407.06278v2."
+searched = "2 January 2027: related.py under soft graviton and gauge Ward, primary finite-momentum SFT and D3 superamplitude sources. No separate priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d464/README.md"
