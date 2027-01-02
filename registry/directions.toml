@@ -6260,3 +6260,17 @@ spark = "Translation and tilt fix every D⁶F⁴ structure except stu, and the d
 closest = "LSWY 1503.02077v3 (3.14) for D⁴RF². D367 D6F4 has the leading charge-one stu term."
 searched = "2 January 2027: related.py and D431 TRANSFER-ATTACK §4. No prediction for the stu function found."
 notes = "explorations/five-track-audit/g49-subleading/d431/TRANSFER-ATTACK.md"
+
+[[direction]]
+id = "D449"
+title = "Can compact mixed string cells and the far displacement shell be uniformly matched?"
+status = "active"
+question = "At charge one and relative square-root order, can the hard B1,3 degree-seven momentum jet and its translation/tilt source be controlled in one finite-stub prescription?"
+why = "The charged-locality and no-source-boundary assumptions limit the D425/D431 protection argument. Establishing either with microscopic control would sharpen a physical test of the graviton/photon tie."
+first = "Bound regular mixed BCFT collar oscillator sums, derive a common-DD displacement envelope on the actual mixed disk, check the far cluster and reduced Ward shell independently."
+kill = "An excited-state sum, ghost or vertical seam, noncompact displacement tail or source-shell term that is not controlled by the proposed common subtraction."
+from = ["R1314", "R1315", "R1318"]
+spark = "Successive native Dot swarms under Andrew's standing steering. D447 narrowed the hard locality problem to uniformity before the light integral and the far displacement complement."
+closest = "D447, D425 TRANSFER, D431 REFEREE-MICRO; SWY 2602.21281v1 Appendix A.3/B; Moosavian–Sen–Verma 1907.10632v2 §§2,5; Sen 1609.00459 §4 and 2002.04043 §§3,5."
+searched = "2 January 2027: related.py under mixed sewing and conformal-radius/tilt vocabulary; primary arXiv and broader web search. Standard BCFT ingredients are not novelty claims."
+notes = "explorations/five-track-audit/g49-subleading/d449/README.md"
