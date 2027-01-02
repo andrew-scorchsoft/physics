@@ -7158,3 +7158,15 @@ searched = "2 January 2027: actual marked free annulus scalar determinant/ghost-
 notes = "explorations/five-track-audit/g49-subleading/d501/README.md"
 outcome = "R1436: exact genuine single-R Schottky angular mean and nonzero Q² excess over uniform torus contour. R1437: selected relative all-level ordinary compact trace via actual single-R vertical difference with ground normalization and converged numerical higher-level residual; other quantum/source cells and physical coefficient unresolved."
 verdict = "partial"
+
+[[direction]]
+id = "D509"
+title = "Does the actual mixed-end annulus radius-band flux vanish?"
+status = "active"
+question = "Extend D501/D505 selected contour and determinant to the actual D483 mixed degeneration, isolate its projected boundary flux and compare retained subtraction."
+why = "Compact quantum-cell matching excludes degeneration ends where a physical contact can remain."
+first = "Evaluate the exact Schottky, theta and infinite-strip four-BCC determinant limit, prove uniformity on compact remaining stubs and compute the oriented endpoint behavior."
+kill = "Wrong boundary word, improper projected mixed state or PCO continuation, invalid joint infrared limit, or claiming physical matching from the selected relative form invalidates the conclusion."
+from = ["R1436", "R1437", "R1440", "R1441"]
+spark = "Actual degeneration endpoint of compact radius transport."
+closest = "D483 mixed sewn germs, D490 four-bottom twist, D373 determinant, D501 Schottky and D505 band; SWY 2602.21281v1 and MSV 1907.10632v2."
