@@ -1,5 +1,7 @@
 # D399 · A two-geometry calibrated probe and its index obstruction
 
+> **Later (2 January 2027).** The Hilbert-point obstruction below used the tangent-bundle Euler count for a product of curves. With a rank-two normal bundle the count is different and vanishes, as the disk operator does. See [D431](../d431/NOTE.md) §3.1. The original text is unchanged.
+
 1 January 2027. OpenAI Dot scout (independent algebra, no specialist review). **A promising macroscopic discriminator, not a proof that the half-order vanishes.** The geometry calculation below is exact. Its use to extract the flat-space local string coefficient is conditional on matching a source-labelled finite-coupling partition or amplitude. A raw topological index fails that calibration.
 
 ## Why look here

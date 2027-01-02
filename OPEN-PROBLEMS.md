@@ -266,8 +266,8 @@ These came up in our own work, not from a published paper, so they're kept out o
 | [D398 · Can inertia, gravity and a universal speed limit arise from the same microscopic rule?](DIRECTIONS.md#d398) 🌱 Ours | Not linked to one yet |
 | [D409 · Does the fixed-action single D-instanton saddle admit a common position cutoff?](DIRECTIONS.md#d409) 🌱 Ours | Not linked to one yet |
 | [D426 · Can the integrated maximal-giant amplitude hide a charged endpoint term?](DIRECTIONS.md#d426) 🌱 Ours | Not linked to one yet |
-| [D430 · Does the two-graviton term of one D-instanton on a D3-brane have a √g_B correction?](DIRECTIONS.md#d430) 🌱 Ours | Not linked to one yet |
-| [D429 · Does a D3-brane's first supersymmetric correction extend to curved space in only one way?](DIRECTIONS.md#d429) 🌱 Ours | Not linked to one yet |
+| [D444 · Is the one-instanton D3 amplitude analytic in momenta beyond leading order?](DIRECTIONS.md#d444) 🌱 Ours | Not linked to one yet |
+| [D445 · Does the next four-photon term on a D3-brane share the curvature function?](DIRECTIONS.md#d445) 🌱 Ours | Not linked to one yet |
 
 ## By area
 

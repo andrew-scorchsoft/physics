@@ -106,6 +106,7 @@ Scheinpflug, Wang and Yin · [Read it](https://arxiv.org/abs/2602.21281v1)
   - 2027-01-01: logged for comparison after two AI derivations of the mixed transfer and a separate review of the four-photon step. No specialist review.
   - 2027-01-02: D425 tested the four rays and the independent giant observable. The flat sourced cycle is unresolved.
   - 2027-01-02: D435 identified the specific C.15 versus C.16 comparison on corrected H1, an exact generic quotient cone profile, and a conditional marked trace check. Physical marked transport and cut matching are still open; no outreach.
+  - 2027-01-02: D431 and D432 find that, with S-duality, LSWY (3.11) and the tilt argument give 3/2 without a matrix integral. Charged locality is still assumed. Stays at watching; no outreach.
 
 <a id="w10"></a>
 ### W10 · Giant graviton integrated correlators at finite coupling and all orders in 1/N (arXiv:2603.20083v2)
