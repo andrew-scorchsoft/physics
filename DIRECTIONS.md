@@ -364,6 +364,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D435 · Does the actual pre-localisation regulator cross a charge-two boundary?](#d435) | Done | Can one identify, without replacing the marked physical scattering contour, the exact real-matrix-to-equivariant boundary term that differs by half at charge two in SWY Appendix C? |
 | Not yet | [D44 · When does a direct signal run out of links?](#d44) | Done | For two extended spacetime windows at increasing distance and density, what law governs the count of direct links, including the transition between silence and concentration? |
 | Not yet | [D440 · Does the actual C.15 real-contour regulator commute with removal at every fixed charge?](#d440) | Done | Can the rank-two C.15 continuity argument of D435 be extended to every fixed rank, with the actual odd masses and a controlled combined limit of the coupling and regulator? |
+| Not yet | [D441 · Can generic-mass equivariant escape be assigned to individual quotient strata?](#d441) | Done | For the positive-FI centred rank-one Hilbert scheme, can the collapsing generic-mass Euler representative be decomposed geometrically into separate cluster contributions rather than merely expanded as a partition polynomial? |
+| Not yet | [D442 · Does the transverse T-dual real worldline exclude additional marked holonomy sectors?](#d442) | Done | Can the physical leading four-photon source select the real D(-1)/D3 matrix contour by reduction from the D0/D4 canonical holonomy integral? |
 | Not yet | [D45 · How much randomness do the two Bell settings need?](#d45) | Done | For a fixed pure state and a prescribed statistical strength, how much information must the two settings share, and how much must each keep unpredictable from the other? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
@@ -5618,6 +5620,37 @@ Can the rank-two C.15 continuity argument of D435 be extended to every fixed ran
 - **What we saw:** Andrew asked whether the original discrepancy could lead to a more generally useful method or result instead of a single-charge correction.
 - **Closest published work:** SWY 2602.21281v1 Appendix C; D435 actual regulator; G49 all-charge H1 proof; D308 JK polynomial; Monnier JHEP 08 (2005) 062, eq. 3.2, citing Alekseev–Petrov (2003). Searched: 2 January 2027. Related-work tool with equivariant regulator and Pfaffian boundary synonyms; primary-source review, G49/D308/D435 links, and independent hostile reviewers.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d440/README.md](explorations/five-track-audit/g49-subleading/d440/README.md)
+
+<a id="d441"></a>
+### D441 · Can generic-mass equivariant escape be assigned to individual quotient strata?
+
+**Not scored yet · Done**
+
+For the positive-FI centred rank-one Hilbert scheme, can the collapsing generic-mass Euler representative be decomposed geometrically into separate cluster contributions rather than merely expanded as a partition polynomial?
+
+- **Why it matters:** The known total equivariant character does not identify where its mass escapes. Resolving the boundary representative would give a sharp quotient-side test for any proposed matching of the microscopic regulator.
+- **First step:** Use the actual Nakajima metric product charts, the explicit rank-two boundary calculation and common equivariant Chern-Weil transgression to calculate the rank-three 2+1 and fully separated channels, then test equal-size clusters.
+- **What would kill it:** A finite signed remainder from a hierarchical region, an unaccounted mass in the transgression, or an overlap-counting error would defeat the claimed decomposition.
+- **How it ended:** The actual rank-three QALE metric admits a signed generic-mass boundary replacement in one common representative. The 2+1 contribution is 3c/2 and the fully separated cone c²/6; the remaining core 4/3 agrees with the already known R748. Fixed separated rank-four tubes give 9c/8 and 3c²/4. A recursive all-stratum extension is a roadmap only.
+- **Grows from:** [R748](RESULTS.md#r748)
+- **What we saw:** D435 resolves the anisotropic rank-two escape on the quotient. R748 gives the bulk Euler integral independently; Carlsson–Okounkov gives the whole equivariant character. Neither assigns its generic-mass escape to actual rank-three ends.
+- **Closest published work:** Carron 0811.3870 Theorem B and §3, Carlsson–Okounkov 0801.2565 Corollary 1, Dorey–Hollowood–Khoze hep-th/0105090 (4.8–4.10), and repository g49-all-k/PROOF.md, D308 and D435. Searched: 2 January 2027: repository related searches for Hilbert scheme, boundary clusters, Gauss–Bonnet and divisor sums; primary-source readback and public search of QALE, Hilbert schemes, bulk Euler density and asymptotic strata.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d441/README.md](explorations/five-track-audit/g49-subleading/d441/README.md)
+
+<a id="d442"></a>
+### D442 · Does the transverse T-dual real worldline exclude additional marked holonomy sectors?
+
+**Not scored yet · Done**
+
+Can the physical leading four-photon source select the real D(-1)/D3 matrix contour by reduction from the D0/D4 canonical holonomy integral?
+
+- **Why it matters:** This is independent of the expected divisor sum and would strengthen the physical contour premise shared by G49 and the charge-two graviton/photon comparison.
+- **First step:** Use the transverse T-dual small scaled circle window and the actual marked dotted-gaugino saturation to test angular sectors in a real finite-mode quantum mechanics.
+- **What would kill it:** A leading angular contribution on the bounded light chart despite all retained trace rows, or an unbounded-field, string-mode or compactification contribution, defeats the respective reduction claim.
+- **How it ended:** At each fixed rank, finite Fourier band and bounded remaining light coordinates, orthogonal hierarchical dotted trace rows and the actual leading bosonic marking give a normalized absolute angular tail O_k(L^-11). A canonical T-dual overlap window and local real zero-mode limit are identified. No uniformity over all scalar fields, infinite modes, full string oscillators or physical compactification/source matching; the global physical contour and half-order remain open.
+- **What we saw:** Andrew asked for parallel Dot routes to the strongest defensible result while Claude tackles the direct half-order and superembedding questions; D307/D308 distinguish real H1 from the actual physical contour.
+- **Closest published work:** D307 REAL-THIMBLE and ALL-K-REGULATOR, D308 CYCLE-REFEREE and NORMAL-FORM; Hwang–Yi 1704.08285v2 §§4,6; Dorey–Hollowood–Khoze hep-th/0105090 §4 and Appendix A; SWY 2602.21281v1 §4. Searched: 2 January 2027: repository D0/D4 and holonomy searches, primary arXiv, GitHub and Zenodo searches for ADHM holonomy saddles and marked saturation. Scoped known-mechanism diagnostic, not novelty claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d442/README.md](explorations/five-track-audit/g49-subleading/d442/README.md)
 
 <a id="d45"></a>
 ### D45 · How much randomness do the two Bell settings need?

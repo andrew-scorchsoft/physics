@@ -7064,3 +7064,7 @@ why = "Known sharp Hermitian inequality (Monnier 2005, Alekseev–Petrov 2003); 
 [[skip]]
 result = "R1311"
 why = "Conditional all-fixed-rank extension of actual regulator continuity, relying on earlier H1/B1 estimates; the JK arithmetic is known, physical cycle and source transport are open, and the final application has no exhaustive priority check."
+
+[[skip]]
+result = "R1312"
+why = "Scoped geometric assignment of an already known equivariant character to rank-three quotient ends, extending D435. Useful as a regulator test, but no complete novelty search or physical matching; credit Carron, Carlsson–Okounkov, DHK and R748."
