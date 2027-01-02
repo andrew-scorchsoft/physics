@@ -31,7 +31,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
 - [R1201-1400](RESULTS-1201-1400.md) (193 records)
-- [R1401-1600](RESULTS-1401-1600.md) (100 records)
+- [R1401-1600](RESULTS-1401-1600.md) (108 records)
 
 ## Index
 
@@ -1469,6 +1469,14 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1499"></a> [R1499](RESULTS-1401-1600.md#r1499) | D499 actual neutral mixed retained logs −T/32 and −T/16 with positive SWY cross Hessian eigenvalues u/(8C_D),u/(4C_D) force corrected action ratio… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d534/README.md) |
 | <a id="r1502"></a> [R1502](RESULTS-1401-1600.md#r1502) | In D482’s specified full rectangular field map U=(W;τv),V=(Wbar,τvbar), the derivative of (aMA0+bA0M)U−Uc tr(VA0U) in the neutral spectator row is… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d536/README.md) |
 | <a id="r1503"></a> [R1503](RESULTS-1401-1600.md#r1503) | The actual D508 all-closed Fourier ghost-five output and SWY leading B.1 mixed cubic sample c_loc(V)=4C_D/(C3 V)Σ_p P3(α′p²)(4α)^(-α′p²). At α3 every… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d536/README.md) |
+| <a id="r1504"></a> [R1504](RESULTS-1401-1600.md#r1504) | In the actual D508 finite-p compatible B.1 four-open word [C3(p),Wbar,Y0,W], C=cη, the Y-attached scalar form is +B∞ L^h d(t/P)/4 in the same no-explicit-xiref convention as the vector. Actual orbit means and sewn radii give I_C(att)=+h B∞ F_att(h)/8. The cyclic section homotopy moves only the Y-containing cubic; its opposite C/W ordinary gh0 mixed endpoint is absent, and the other permitted C/W vertical endpoint is unchanged. QC=−hD and QU*=kD give exact I_C(cyc)=+4h B∞P3(h)=−2k·I_U(cyc), including actual vertical transgression. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d537/README.md) |
+| <a id="r1505"></a> [R1505](RESULTS-1401-1600.md#r1505) | In the same specified D508 attached/cyclic packet, C+2k·U*=−2QB is an independent exact tester. Both actual fixed-length mixed endpoints factor the… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d537/README.md) |
+| <a id="r1506"></a> [R1506](RESULTS-1401-1600.md#r1506) | In the actual B.1 mixed cubic the direct longitudinal vector coefficient is B∞K kμ(1−2/P)/2 and B auxiliary B∞K(1−2/P)/4 by literal ordered… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d538/README.md) |
+| <a id="r1507"></a> [R1507](RESULTS-1401-1600.md#r1507) | In the existing shared literal cyclic BPZ/extraction chart D508/D537 independently give λ_S=−c_g. The signed canceled inverse sample is −(c_loc−c0) on… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d538/README.md) |
+| <a id="r1508"></a> [R1508](RESULTS-1401-1600.md#r1508) | For the actual D535 specified mixed separating face with lower D=0,W=1,mu=2,Y=t and bulk z=2+q(cot theta+i), the positive projective chart g(x)=[Re z−|z|²/x]/Im z has Jacobian (1+cot² theta)|z|⁴/(2q³t²) and outward orientation −dtheta∧dt. The referee's literal −leading cubic∧T2 becomes +T2 relative to the leading oriented cube before Darboux conversion. Regrading the surrogate bottom O=e^-phi Delta S to physical even parity and extracting actual components changes both literal amplitudes by equal signs. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d539/README.md) |
+| <a id="r1509"></a> [R1509](RESULTS-1401-1600.md#r1509) | MSV (4.5) canonical NS antifield insertion has opposite parity sign for literal D=c∂cη (odd) and N*=c∂c e^-phi Delta S (even), whose SWY… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d539/README.md) |
+| <a id="r1510"></a> [R1510](RESULTS-1401-1600.md#r1510) | For the omitted D535 W,mu face, take the actual mixed R collar, with x,r approaching the same node and the true seam normalized contour. Move seam PCO… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d540/README.md) |
+| <a id="r1511"></a> [R1511](RESULTS-1401-1600.md#r1511) | SWY B.1 reflections 1-f1(-w)=f2(w), 1-f3(-w)=f3(w), the cyclic PCO cloud, D461 reflected quartic and D496 affine N1M1 seed support a relative D465… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d540/README.md) |
 
 ## Details
 

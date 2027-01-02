@@ -7699,3 +7699,69 @@ searched = "2 January 2027: exact published D508 ghost/Fourier and B.1 sampling,
 notes = "explorations/five-track-audit/g49-subleading/d536/README.md"
 outcome = "R1502: exact full U2 mixed matrix derivative supplies the overlooked spectator offdiagonal term; corrected signed scalar rows fit c=h=0 (the distinct frozen probe gives historical D534 fit). R1503: measured all-closed localized D3 ghost kernel sampled by actual mixed cubic is strictly positive, contradicting either strict joint fit; co-transported localized ghost-only reframe preserves defect. No physical Haar or c_half decision."
 verdict = "partial"
+
+[[direction]]
+id = "D537"
+title = "Does the actual finite-momentum C3 auxiliary tester complete D508's longitudinal gauge source?"
+status = "done"
+question = "Evaluate the actual canonical C3 relative ghost-two tester on the same four-open finite-momentum D508 mixed source, including Y-attached and cyclic PCO sections, and determine its signed relation to the actual pure D3 vector source."
+why = "D536's strict localized map obstruction leaves the exceptional D3 gauge/source partner as a concrete possible missing term. Its canonical state and BRST momentum coefficients are known, but its actual disk source should be measured and co-transported rather than assumed."
+first = "Derive literal C and U* attached Wick phases in the same small-Hilbert convention, exact cyclic transgression using QC and QU*, actual fixed-length mixed boundary census and B cubic orbit, and check BPZ output momentum signs."
+kill = "Mismatched explicit xi reference, nonclosed tester contact omitted, false absence of absolute mixed boundary, or treating a free Q-exact source packet as a full physical gauge quotient."
+from = ["R1446", "R1447", "R1488", "R1498", "R1499"]
+spark = "D508 actual localized top ghost and longitudinal vector source plus D536 strict localized map audit."
+closest = "SWY 2602.21281v1 (A.22–29),(2.14–16),B.1; MSV 1907.10632v2 (1.13–14),§2.6,App A; D452,D463,D489,D508 VECTOR."
+searched = "2 January 2027: actual finite momentum D3 pure NS packet, inherited cyclic four-open geometry and exception cubic, primary SWY and MSV. Standard BRST descent applied to specified source, no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d537/README.md"
+outcome = "R1504: exact actual Y-attached and cyclic finite-p C3 source, including surviving literal vertical form and fixed-cut homotopy, gives I_C=−2k·I_U in D508's common convention. R1505: opposite literal BPZ pair signs and output momentum reversal yield the full specified auxiliary/vector response QY(−p)λ_S; independent QB exact-tester check vanishes at both actual b0-less B-cubic seams. λ_S chart dependent; no physical gauge-map or half-order proof."
+verdict = "partial"
+
+
+[[direction]]
+id = "D538"
+title = "Actual longitudinal NS source inverse and co-transported localized gauge sampling"
+status = "done"
+question = "Does the actual D537 QY vector/auxiliary packet give an independent correction to D536's localized mixed anchor upon ordinary NS sewing?"
+why = "The relative vector alone is killed by b0, whereas the actual non-Siegel auxiliary completes QY and supplies a canceled inverse contact."
+first = "Derive actual pointwise mixed cube and NS projected inverse, finite-volume source normalization, and matching source-fixed gauge reframe."
+kill = "Missing auxiliary or zero packet, wrong actual BPZ sign, double counting or a physical period inference from an off-shell contact."
+from = ["R1504","R1505","R1502","R1503"]
+spark = "D537 actual longitudinal vector/auxiliary packet and D536 localized strict-map anchor."
+closest = "MSV 1907.10632 App A; SWY A.25–29,B.1; D508,D536,D537,D521."
+searched = "2 January 2027; primary NS BRST/propagator, actual D508/D537 momentum sources and localized strict-map comparison; no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d538/README.md"
+outcome = "R1506 exact actual mixed cubic longitudinal auxiliary cancellation and full QY ordinary inverse with actual Y mixed gauge sample and zero packet. R1507 actual signed raw cyclic source comparison, finite-volume/continuum long-contact scalar and common source-fixed reframe preserving D536 strict defect. No physical gauge period."
+verdict = "partial"
+
+[[direction]]
+id = "D539"
+title = "Can the actual D535 mixed Ramond source face be signed without assuming the master equation?"
+status = "done"
+question = "Calibrate the surviving mixed N1M4 separating face against its leading source cubic in the actual common SWY/MSV chart."
+why = "D535's referee reports matching magnitudes but leaves the absolute action sign open."
+first = "Derive the outward moduli orientation and canonical graded BPZ/Darboux coefficient conversion independently of the predicted Ward relation."
+kill = "Unsupported parity/cocycle bridge, uncalibrated BPZ or defining the sign by the desired relation."
+from = ["R1492", "R1493", "R1498"]
+spark = "D535 exact referee report at a5eaf0acecc86c363a88949145d7e35ca90c39fe."
+closest = "MSV 1907.10632v2 (4.3–6); SWY 2602.21281v1 A.23–40; D461,D481,D534,D535."
+searched = "2 January 2027: primary orientation, BPZ and graded component extraction."
+notes = "explorations/five-track-audit/g49-subleading/d539/README.md"
+outcome = "R1508: independent exact outward face orientation and fixed literal graded extraction, including the needed common NS cocycle regrading. R1509: opposite Darboux sign of the actual ghost and mixed antifield basis with equal kinetic-normalized literal BPZ norms fixes the surviving D535 source coefficient to minus its lower T2 integral over C_D; conditional on D535's chart and face completeness, this gives +8P/C_D. No new physical H1, H2 or half-order theorem."
+verdict = "partial"
+
+
+[[direction]]
+id = "D540"
+title = "Exact reflected pure upper face of the massive mixed Ramond row"
+status = "done"
+question = "Construct reflection-compatible inherited pure upper cells and test exact limiting W,mu-face exchange parity with matched cutoffs."
+why = "D535 referee condition B found this face nonzero and sampled exchange-even, but had not constructed a reflection-symmetric pure section."
+first = "Use actual B.1 lower maps, MSV relative PCO geometry and the literal rational D535 beta kernel to derive compact-face fusion and compare reflected orientations."
+kill = "An unpaired lower product, wrong literal cyclic coefficient or reflection orientation, or a claim about joint corners based only on a compact-face limit."
+from = ["R1492", "R1493"]
+spark = "D535 interim a5eaf0a referee condition B, the omitted W,mu pure upper face."
+closest = "D461 D465 D496 D531 D535 referee; SWY B.1; MSV section 2; Sen-Witten vertical integration."
+searched = "2 January 2027: exact D535 kernel and raw signs, actual B.1 and D461/D496 reflected lower cells, MSV relative decorated disk construction; no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d540/README.md"
+outcome = "R1510 exact compact pure-daughter face fusion shows exchange-even kernel with nonzero rational fixture. R1511 explicit inherited reflected generalized-section pair, native ordered orientation and mirror signs yield cancellation of the matched limiting face difference at each compact daughter cutoff; no full simultaneous corner or relative absolute action sign."
+verdict = "partial"
