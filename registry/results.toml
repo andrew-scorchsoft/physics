@@ -11417,3 +11417,29 @@ checked = "read"
 claim = "In the regular canonical light BV chart the chi antifield inverse BPZ factor epsilon^4 and unscaled linear global supersymmetry ghost have opposite ghost excess and therefore share a connected effective component on the chosen physical gauge slice. The Ward primitive retains r>=6 and its coefficientwise radial shell is bounded by epsilon^(8+r+E-1) R^(-7+E+j), E<=-1 for j<=7 through epsilon^12, vanishing at least R^-1; at a fixed physical radius it is beyond epsilon^12."
 why = "Explicit canonical chi/dual and ghost insertion conventions, stable-moduli plus vertical ghost count, complete auxiliary quartet and retained Berezin scaling, finite-cutoff shell power check. Independent hostile readers checked the ghost and shell argument; 10,530 and 43,688 exact arithmetic cases pass."
 weak = "Requires actual regular transported marked BV density and source, unit-normalized global supersymmetry solution in the effective vacuum and uniform remainder/collar control; QME alone does not establish S or closure of the physical half-order theorem. No priority or specialist claim."
+
+[[result]]
+id = "R1346"
+exploration = "explorations/five-track-audit/g49-subleading/d457/KILLING.md"
+status = "proved"
+checked = "again"
+claim = "In the canonical real free RNS/MSV pictures, the closed ghost-number-one affine Killing jet is BRST closed as a distribution. The tree one-open disk shifts only the normal D3 scalar with absolute relative length C=π√(α'/2)/2 per unit parameter, equal to its closed translation descent. The descended affine one-form gives exactly the anchored D3 scalar boundary action insertion including its fermion partner, while it vanishes on the fixed D(-1)."
+why = "Actual SWY BRST and PCO OPE, MSV dimension-zero disk and relative BPZ contraction, exact contour, reflection and distribution algebra. Separate hostile reader independently rederived every sign/normalisation, affine source projection and boundary current. Exact arithmetic fixtures."
+weak = "Free canonical BCFT and leading tree source only, distributional large gauge parameter. The nonlinear physical MSV source, marked PCO and retained endpoint chain, quantum normalization/LSZ and regularity at noncompact boundaries remain unresolved; no priority or physical half-order claim."
+
+[[result]]
+id = "R1347"
+exploration = "explorations/five-track-audit/g49-subleading/d457/PUSHFORWARD.md"
+status = "false"
+claim = "An exact unmarked quantum BV measure with a correctly calibrated tree scalar shift suffices to fix its complete nonlinear effective gauge-source transformation after eliminating heavy modes."
+why = "Boundary-free finite Gaussian heavy BV gauge toy obeys QME exactly, tree/empty shift one, but quantum pushforward gives δy=1+ησ²x². Exact BV measure pushforward relates the effective generator to the heavy conditional gauge insertion; independent hostile degree/sign/Gaussian calculation and symbolic fixture."
+weak = "Counterexample to a logical inference, not a physical string term or Lorentz anomaly. A geometrically matched source and complete nonlinear contact transport could restore the desired physical identity."
+
+[[result]]
+id = "R1348"
+exploration = "explorations/five-track-audit/g49-subleading/d457/S-CONTACT.md"
+status = "conditional"
+checked = "again"
+claim = "In the regular real zero-momentum symmetry-equivariant chart, the stipulated preserved-supercharge affine vacuum cohomology slots vanish; the surviving nonlinear m=2 ordinary cubic U contacts at relative half order all obey E≤−2 in the stated power ledger and are canceled massless quotients to be included in a common matched Ward scheme."
+why = "Actual canonical Ramond ghost contact, central T and GSO/Spin4×SU4 semirelative representation count; independent canonical antifield power ledger, exact four cubic channel enumeration and short/long homotopy partition. Two hostile readers checked affine and nonlinear scope."
+weak = "Requires actual regular preserved parameter and T-equivariant measure, no omitted negative marked sectors, common hard analyticity, no-boundary integration and matched vacuum/tadpole/LSZ. This is the unbroken-S Ward contact ledger, not a proof of the broken tilt or full quantum self-sew. No physical coefficient or priority claim."

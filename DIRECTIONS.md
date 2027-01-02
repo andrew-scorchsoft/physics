@@ -383,6 +383,7 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D454 · What does the actual finite-angle mixed NS photon cubic say about physical source normalisation?](#d454) | Done | At fixed physical equal-magnitude active flux, does the ordinary finite-angle one-photon mixed NS disk agree with a common hard source derivative, and can its normalisation distinguish the absolute one-particle trace rows? |
 | Not yet | [D455 · Can the actual mixed-strip mode connection explain the finite-angle angular source?](#d455) | Done | Does the normalized free mixed NS strip mode cluster give the non-flat projected connection needed by D454, and can this transport be lifted to a common full Fock module? |
 | Not yet | [D456 · Can the actual separated-boundary hard annulus and marked SUSY radial shell be controlled?](#d456) | Done | Can the D447 P=0 separated Dinst/D3 annulus's one- and two-neck corners admit a common projected uniform degree-seven bound, and does the canonical chi-antifield/global supersymmetry primitive have a vanishing radial shell? |
+| Not yet | [D457 · Does the closed Killing gauge parameter identify the physical anchored scalar source?](#d457) | Done | Can the actual RNS open-closed gauge law and descended Killing current derive the anchored D3 affine scalar, and does quantum BV light integration preserve the full source transformation? |
 | Not yet | [D47 · Do the B and C contributions agree exactly at finite rank?](#d47) | Idea | For the orbit reaching the origin, do the B and C series give the same contribution at the same finite rank on their common analytic branch? |
 | Not yet | [D48 · Can we bound the signed point growth rate tightly at fixed smearing?](#d48) | Next | For the six-layer count rule at ε = 0.03, can finite calculations give upper and lower bounds for g in units of inverse nonlocality length with a gap below 0.1? |
 | Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
@@ -5938,6 +5939,22 @@ Can the D447 P=0 separated Dinst/D3 annulus's one- and two-neck corners admit a 
 - **What we saw:** Andrew wanted continuing native Dot attacks on the exact remaining physical hypotheses while independent source calculations progress.
 - **Closest published work:** D447, D449, D451–453 and D421 PROJECTED; SWY 2602.21281v1; MSV 1907.10632v2 §§2,5; Sen 1508.02481v2, 2407.06278v2; Sen–Zwiebach 2405.19421v2. Searched: 2 January 2027: tools/active.py and related.py, primary geometric sewing, D-instanton zero modes/ghost and supersymmetry, disk and sphere local radius bounds. No priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d456/README.md](explorations/five-track-audit/g49-subleading/d456/README.md)
+
+<a id="d457"></a>
+### D457 · Does the closed Killing gauge parameter identify the physical anchored scalar source?
+
+**Not scored yet · Done**
+
+Can the actual RNS open-closed gauge law and descended Killing current derive the anchored D3 affine scalar, and does quantum BV light integration preserve the full source transformation?
+
+- **Why it matters:** D453 established a free mixed-strip contact but not the physical marked scalar. A closed NSNS Killing parameter supplies a direct physical source and tests whether tree normalisation suffices at quantum order.
+- **First step:** Read the scope of actual background-independence and MSV gauge theorems; reconstruct the Killing state, stripped canonical disk, descended affine boundary current and effective BV source. Independently check the preserved-supercharge affine cohomology and nonlinear massless cubic ledger.
+- **What would kill it:** A BRST, GSO, disk orientation or scalar normalization mismatch, a nontransported effective gauge insertion, or an uncanceled regular Ward quotient would limit the physical inference.
+- **How it ended:** R1346: actual canonical closed Killing parameter is BRST closed as a first affine distributional jet and its tree one-open disk and closed descent have the same scalar translation normalization, including full anchored boundary shape+spin current. R1347: quantum BV pushforward exact conditional identity with an explicit countermodel to fixing the nonlinear gauge source by its tree shift. R1348: conditional preserved-S affine cohomology and regular cubic contact ledger. Complete physical marked chain, quantum LSZ/vacuum, large gauge and instanton boundaries remain open.
+- **Grows from:** [R1338](RESULTS.md#r1338), [R1339](RESULTS.md#r1339), [R1344](RESULTS.md#r1344), [R1345](RESULTS.md#r1345)
+- **What we saw:** Andrew requested successive native Dot attacks on the remaining microscopic source behind the conditional graviton/photon protection argument.
+- **Closest published work:** SWY 2602.21281v1 §§2–3, A.22–29, A.33–35; MSV 1907.10632v2 §1 points 6–9, (1.14), §2, §5; Sen 1711.08468 §3, Sen–Zwiebach hep-th/9311009 §8, Sen 1508.02481v2 §4.3; D370, D425, D451–456. Searched: 2 January 2027: primary published sources and related.py under Killing parameter and affine ghost vocabulary. No exhaustive priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d457/README.md](explorations/five-track-audit/g49-subleading/d457/README.md)
 
 <a id="d47"></a>
 ### D47 · Do the B and C contributions agree exactly at finite rank?

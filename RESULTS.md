@@ -30,7 +30,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0601-0800](RESULTS-0601-0800.md) (187 records)
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
-- [R1201-1400](RESULTS-1201-1400.md) (139 records)
+- [R1201-1400](RESULTS-1201-1400.md) (142 records)
 
 ## Index
 
@@ -1314,6 +1314,9 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1343"></a> [R1343](RESULTS-1201-1400.md#r1343) | The naive ambient-field identity comparing the periodic and twisted mixed NS fermion modules fails the full Fock-unitarity criterion: one-way… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d455/README.md) |
 | <a id="r1344"></a> [R1344](RESULTS-1201-1400.md#r1344) | For the actual D447 separated P=0 Dinst/D3 annulus topology in a regular common compact geometric sewing prescription, the one- or two-tube closed… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d456/P0-ANNULUS.md) |
 | <a id="r1345"></a> [R1345](RESULTS-1201-1400.md#r1345) | In the regular canonical light BV chart the chi antifield inverse BPZ factor epsilon^4 and unscaled linear global supersymmetry ghost have opposite… | 🔗 Conditional | 👀 Read only | [notes](explorations/five-track-audit/g49-subleading/d456/S-WARD.md) |
+| <a id="r1346"></a> [R1346](RESULTS-1201-1400.md#r1346) | In the canonical real free RNS/MSV pictures, the closed ghost-number-one affine Killing jet is BRST closed as a distribution. The tree one-open disk… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d457/KILLING.md) |
+| <a id="r1347"></a> [R1347](RESULTS-1201-1400.md#r1347) | An exact unmarked quantum BV measure with a correctly calibrated tree scalar shift suffices to fix its complete nonlinear effective gauge-source… | ❌ False |  | [notes](explorations/five-track-audit/g49-subleading/d457/PUSHFORWARD.md) |
+| <a id="r1348"></a> [R1348](RESULTS-1201-1400.md#r1348) | In the regular real zero-momentum symmetry-equivariant chart, the stipulated preserved-supercharge affine vacuum cohomology slots vanish; the surviving… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d457/S-CONTACT.md) |
 
 ## Details
 
