@@ -416,6 +416,8 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D485 · Does the mixed rigid-ghost and supersymmetry Ward determine the reduced physical gauge density?](#d485) | Done | Relate the actual normalized rigid gauge ghost to the common scalar Weil/BV charge and its heavy-mode pushforward; find the independent mixed source contact. |
 | Not yet | [D486 · Can the actual mixed positive-level ghost fibre be made independent of the retained gauge and supersymmetry ghosts?](#d486) | Done | Find actual canonical mixed ghost body couplings and their propagated/current companions rather than presuming D485's ghost-independent heavy hypothesis. |
 | Not yet | [D487 · What is the actual exceptional ξ¹ dependence of the raw spectator ghost generator?](#d487) | Done | Calculate D400's missing gauge-angle auxiliary slope as an explicit canonical pure-DD marked quartic in the common B.1 tree chart. |
+| Not yet | [D488 · D3-marked spectator word and strict raw-centre map test](#d488) | Done | Compute the unique D3 gauge insertion on the mixed spectator boundary in the same chart; does it satisfy the naive raw centre lift of the D482 conditional parameter map? |
+| Not yet | [D489 · What is the actual compact pure NS/R radius-map trace after the exceptional quartet?](#d489) | Done | For the D483 compact radius bump, compute the retained NS physical maps and actual MSV canonical Ramond tester. Does the asymmetric PCO relocation preserve the normalized map, and what diagonal source/action compensation is induced? |
 | Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
 | Not yet | [D52 · Where is the centre of the mean-square transition?](#d52) | Done | With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it? |
 | Not yet | [D53 · Bound the second derivatives in the charged horizon problem](#d53) | Done | Under D42 with the Maxwell coefficient bounded above and away from zero, do globally bounded second derivatives of both the potential and Maxwell coefficient force finitely many horizon areas? |
@@ -6496,6 +6498,38 @@ Calculate D400's missing gauge-angle auxiliary slope as an explicit canonical pu
 - **What we saw:** Microscopic exceptional and gauge-source completion.
 - **Closest published work:** D400 MEASURE-WARD §4; D452; D461,D463,D469,D481,D485; SWY 2602.21281v1 (2.4–14), A.28,B.1–4; Sen 2104.11109,2012.11624; MSV 1907.10632v2. Searched: 2 January 2027: prior pure-DD quartet and cyclic ghost calculations plus primary SWY/Sen/MSV conventions. No priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d487/README.md](explorations/five-track-audit/g49-subleading/d487/README.md)
+
+<a id="d488"></a>
+### D488 · D3-marked spectator word and strict raw-centre map test
+
+**Not scored yet · Done**
+
+Compute the unique D3 gauge insertion on the mixed spectator boundary in the same chart; does it satisfy the naive raw centre lift of the D482 conditional parameter map?
+
+- **Why it matters:** D482 exposed an independent D3 block coefficient e. Actual D480/D481 active rows cannot determine it or justify a strict raw total centre; the two-BCC third word is a tractable independent test.
+- **First step:** Use the actual third cyclic word, ordered free ghost and spin factors, compatible B.1 lower maps and explicit projector subtraction, then test the separately derived parameter-map centre relation.
+- **What would kill it:** Incorrect odd-c-number extraction or CP orientation, nonuniform common corner or omitted retained exceptional term invalidates the new marked coefficient.
+- **How it ended:** R1410: exact third-word finite P3(α) and raw relative ratio +4P3 u/C_D in specified chart. R1411: this and active rows disfavor the naive strict raw centre lift under the conditional regular connected pure map. Actual field-dependent centre/source map, c,h and Haar density remain open.
+- **Grows from:** [R1376](RESULTS.md#r1376), [R1377](RESULTS.md#r1377), [R1394](RESULTS.md#r1394), [R1397](RESULTS.md#r1397), [R1398](RESULTS.md#r1398), [R1399](RESULTS.md#r1399)
+- **What we saw:** Independent explicit gauge-parameter-map discriminator in the ongoing half-order investigation.
+- **Closest published work:** SWY 2602.21281v1 (2.8–14),A.28,A.40,B.1–4; Sen 1408.0571v4 and 2012.11624v2; MSV 1907.10632v2 §1.2; D469,D480,D481,D482. Searched: 2 January 2027: actual marked CFT and compatible boundaries, graded coefficient extraction and conditional CP map. Known prior framework credited.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d488/README.md](explorations/five-track-audit/g49-subleading/d488/README.md)
+
+<a id="d489"></a>
+### D489 · What is the actual compact pure NS/R radius-map trace after the exceptional quartet?
+
+**Not scored yet · Done**
+
+For the D483 compact radius bump, compute the retained NS physical maps and actual MSV canonical Ramond tester. Does the asymmetric PCO relocation preserve the normalized map, and what diagonal source/action compensation is induced?
+
+- **Why it matters:** D484 fixes the exceptional quartet but the full diagonal retained trace also has physical pure-DD scalar and Ramond rows. A both-W-raised asymmetric Ramond tester must not be substituted for an interacting X0-projected output.
+- **First step:** Derive normalized NS BPZ/radius rows for both end orientations, use MSV's actual physical BV contraction and D474's tester image, compute the literal asymmetric ξ relocation kernel including both end signs, and carry the normal Gaussian and unstripped translation source with the same local field maps.
+- **What would kill it:** A wrong parity in the tester lifting or exterior coefficient extraction, a missing PCO return contact, or identifying a raw asymmetric trace with the physical projection invalidates the claimed comparison.
+- **How it ended:** R1412: direct normalized compact physical NS rows and canonical interacting Ramond zero; explicit detached asymmetric end kernels and exact return contact. R1413: retained diagonal canonical trace not zero by itself, locally compensated with co-moving normal Gaussian and translation source plus D484 quartet; full physical source and quantum measure not decided.
+- **Grows from:** [R1402](RESULTS.md#r1402), [R1403](RESULTS.md#r1403), [R1384](RESULTS.md#r1384), [R1401](RESULTS.md#r1401)
+- **What we saw:** Microscopic compact canonical transport and actual retained projection.
+- **Closest published work:** D390 XI-WALL/COLLECTIVE-MAPS; D373 SPIN; D394/D480 tangent spin; D452 quartet; D474 R X0; D483/D484; SWY 2602.21281v1 A.28,A.36–43,B.3; MSV 1907.10632v2 (1.12),(4.7–8). Searched: 2 January 2027: canonical Ramond output BV bracket and physical X0 lift, exact compact free ghost/spin relocation, prior collective map/cylinder trace. No priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d489/README.md](explorations/five-track-audit/g49-subleading/d489/README.md)
 
 <a id="d51"></a>
 ### D51 · Can a typical detector still be right when the variance diverges?

@@ -5170,6 +5170,10 @@ Every result that still stands is either above or here.
 | [R1408](RESULTS.md#r1408) | Actual specified pure-DD off-shell ghost quartic and cut benchmark, using known ghost/BRST framework. |
 | [R1409](RESULTS.md#r1409) | Raw auxiliary gauge-proxy ratio in one specified scheme, no physical Haar or half-order claim. |
 | [R141](RESULTS.md#r141) | A diagnostic reanalysis of Kaneko’s published data. No claim of priority for the statistic or evidence of an asymptotic rate. |
+| [R1410](RESULTS.md#r1410) | Actual third D3-marked two-BCC spectator word in a specific complete chart; standard string-field sewing and earlier D480/D469 credited, no universal gauge-density claim. |
+| [R1411](RESULTS.md#r1411) | Conditional map/strict-centre compatibility diagnostic, not the complete physical quantum gauge map. |
+| [R1412](RESULTS.md#r1412) | Explicit local canonical-picture refinement using established BV machinery, D474 and prior D390 spin kernels; not a full physical R amplitude or priority claim. |
+| [R1413](RESULTS.md#r1413) | A finite co-moving collective-map/source diagnostic and correction to naked trace inference; full physical source remains unproved. |
 | [R144](RESULTS.md#r144) | Short conditional consequence of the point-rate result on a separate branch. Keep with the detector work until that input is reviewed. |
 | [R157](RESULTS.md#r157) | A simulation that checks how far R155 and R156 reach. It backs up the paper, but nobody would look for it on its own. |
 | [R175](RESULTS.md#r175) | Useful application of known horizon and spherical potential results. Existing weighted design inequalities already imply the isotropic cases. |

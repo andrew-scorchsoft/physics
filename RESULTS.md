@@ -31,7 +31,7 @@ None of this says whether a result matters, or whether specialists already know 
 - [R0801-1000](RESULTS-0801-1000.md) (157 records)
 - [R1001-1200](RESULTS-1001-1200.md) (200 records)
 - [R1201-1400](RESULTS-1201-1400.md) (193 records)
-- [R1401-1600](RESULTS-1401-1600.md) (9 records)
+- [R1401-1600](RESULTS-1401-1600.md) (13 records)
 
 ## Index
 
@@ -1378,6 +1378,10 @@ None of this says whether a result matters, or whether specialists already know 
 | <a id="r1407"></a> [R1407](RESULTS-1401-1600.md#r1407) | For the stated fixed lower-disk polarization and PCO positions, the complete horizontal ghost/matter allocation sum is proportional to [−3(4+i)x²/5+(22+8i)x−44−28i]/[(x−2)(x−3−i)(x−3+i)^2]. Its exact elementary ray primitive is nonzero on the sample B.1-shaped germ, and reflected halves have distinct nonzero second-order poles, preventing an identically zero fixed-horizontal pair for any constant relative phase. | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d486/README.md) |
 | <a id="r1408"></a> [R1408](RESULTS-1401-1600.md#r1408) | In the actual specified pure-DD canonical D,Ys,Yg,ξ¹ ordered quartic ghost chart both PCOs must use their X+2 branches; explicit vertical correlators… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d487/README.md) |
 | <a id="r1409"></a> [R1409](RESULTS-1401-1600.md#r1409) | The specified first pure-DD raw spectator ghost-generator quartic finite auxiliary ratio is a_z*=4A4=−32.40338514311608775375... at α=3; the reverse… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d487/README.md) |
+| <a id="r1410"></a> [R1410](RESULTS-1401-1600.md#r1410) | The third D3-marked spectator word with gauge Y3 on the D3 segment has finite ordinary normal and parallel coefficients P3(α) in the same compatible… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d488/README.md) |
+| <a id="r1411"></a> [R1411](RESULTS-1401-1600.md#r1411) | Under D482's regular connected single-trace pure parameter-map hypothesis, the new D3-marked spectator probe predicts e=+4P3, while active a+b=−8P. The… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d488/README.md) |
+| <a id="r1412"></a> [R1412](RESULTS-1401-1600.md#r1412) | In the actual D483 compact pure-slot bump, normalized transverse NS map is s_perp=(1/(4C_D))∫δS I and tangent traced per-mode map… | ✅ Proved | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d489/README.md) |
+| <a id="r1413"></a> [R1413](RESULTS-1401-1600.md#r1413) | The canonical diagonal retained field trace of this compact bump after the D484 quartet is u(4s_perp+4s_parallel), not zero by itself. In the co-moving… | 🔗 Conditional | ✍️ Worked out again | [notes](explorations/five-track-audit/g49-subleading/d489/README.md) |
 
 ## Details
 

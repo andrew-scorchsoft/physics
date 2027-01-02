@@ -6934,3 +6934,35 @@ searched = "2 January 2027: prior pure-DD quartet and cyclic ghost calculations 
 notes = "explorations/five-track-audit/g49-subleading/d487/README.md"
 outcome = "R1408: exact actual pure-DD ghost auxiliary chart and cut control. R1409: nonzero raw ratio a_z*=4A4, strongly stub-dependent, not a physical gauge period or Haar correction."
 verdict = "partial"
+
+[[direction]]
+id = "D488"
+title = "D3-marked spectator word and strict raw-centre map test"
+status = "done"
+question = "Compute the unique D3 gauge insertion on the mixed spectator boundary in the same chart; does it satisfy the naive raw centre lift of the D482 conditional parameter map?"
+why = "D482 exposed an independent D3 block coefficient e. Actual D480/D481 active rows cannot determine it or justify a strict raw total centre; the two-BCC third word is a tractable independent test."
+first = "Use the actual third cyclic word, ordered free ghost and spin factors, compatible B.1 lower maps and explicit projector subtraction, then test the separately derived parameter-map centre relation."
+kill = "Incorrect odd-c-number extraction or CP orientation, nonuniform common corner or omitted retained exceptional term invalidates the new marked coefficient."
+from = ["R1376", "R1377", "R1394", "R1397", "R1398", "R1399"]
+spark = "Independent explicit gauge-parameter-map discriminator in the ongoing half-order investigation."
+closest = "SWY 2602.21281v1 (2.8–14),A.28,A.40,B.1–4; Sen 1408.0571v4 and 2012.11624v2; MSV 1907.10632v2 §1.2; D469,D480,D481,D482."
+searched = "2 January 2027: actual marked CFT and compatible boundaries, graded coefficient extraction and conditional CP map. Known prior framework credited."
+notes = "explorations/five-track-audit/g49-subleading/d488/README.md"
+outcome = "R1410: exact third-word finite P3(α) and raw relative ratio +4P3 u/C_D in specified chart. R1411: this and active rows disfavor the naive strict raw centre lift under the conditional regular connected pure map. Actual field-dependent centre/source map, c,h and Haar density remain open."
+verdict = "partial"
+
+[[direction]]
+id = "D489"
+title = "What is the actual compact pure NS/R radius-map trace after the exceptional quartet?"
+status = "done"
+question = "For the D483 compact radius bump, compute the retained NS physical maps and actual MSV canonical Ramond tester. Does the asymmetric PCO relocation preserve the normalized map, and what diagonal source/action compensation is induced?"
+why = "D484 fixes the exceptional quartet but the full diagonal retained trace also has physical pure-DD scalar and Ramond rows. A both-W-raised asymmetric Ramond tester must not be substituted for an interacting X0-projected output."
+first = "Derive normalized NS BPZ/radius rows for both end orientations, use MSV's actual physical BV contraction and D474's tester image, compute the literal asymmetric ξ relocation kernel including both end signs, and carry the normal Gaussian and unstripped translation source with the same local field maps."
+kill = "A wrong parity in the tester lifting or exterior coefficient extraction, a missing PCO return contact, or identifying a raw asymmetric trace with the physical projection invalidates the claimed comparison."
+from = ["R1402", "R1403", "R1384", "R1401"]
+spark = "Microscopic compact canonical transport and actual retained projection."
+closest = "D390 XI-WALL/COLLECTIVE-MAPS; D373 SPIN; D394/D480 tangent spin; D452 quartet; D474 R X0; D483/D484; SWY 2602.21281v1 A.28,A.36–43,B.3; MSV 1907.10632v2 (1.12),(4.7–8)."
+searched = "2 January 2027: canonical Ramond output BV bracket and physical X0 lift, exact compact free ghost/spin relocation, prior collective map/cylinder trace. No priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d489/README.md"
+outcome = "R1412: direct normalized compact physical NS rows and canonical interacting Ramond zero; explicit detached asymmetric end kernels and exact return contact. R1413: retained diagonal canonical trace not zero by itself, locally compensated with co-moving normal Gaussian and translation source plus D484 quartet; full physical source and quantum measure not decided."
+verdict = "partial"
