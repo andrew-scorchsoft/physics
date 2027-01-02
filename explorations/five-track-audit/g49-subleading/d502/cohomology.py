@@ -50,8 +50,8 @@ def rais():
         return img
     def su2(n):
         k=n[0]
-        if k in('w','wb'): return [((k,0),1)] if n[1]==1 else []
-        if k in('la','g'): return [((k,0,n[2]),1)] if n[1]==1 else []
+        if k in('w','wb','z','zb'): return [((k,0),1)] if n[1]==1 else []
+        if k in('la','g','ps'): return [((k,0,n[2]),1)] if n[1]==1 else []
         if k in('D','F'):
             return {(0,0):[],(0,1):[((k,0,0),1)],(1,1):[((k,0,1),2)]}[n[1:]]
         return []
@@ -59,9 +59,9 @@ def rais():
     for i in range(3):
         def su4(n,i=i):
             k=n[0]
-            if k in('mu','mub'): return [((k,i),1)] if n[1]==i+1 else []
-            if k in('la','g'): return [((k,n[1],i+1),-1)] if n[2]==i else []
-            if k=='X':
+            if k in('mu','mub','nu','nub'): return [((k,i),1)] if n[1]==i+1 else []
+            if k in('la','g','ps'): return [((k,n[1],i+1),-1)] if n[2]==i else []
+            if k in('X','ph'):
                 r=[]
                 for pos in (1,2):
                     if n[pos]==i+1:
@@ -69,7 +69,7 @@ def rais():
                         if m[0]!=m[1]:
                             s=1
                             if m[0]>m[1]: m=m[::-1]; s=-1
-                            r.append((('X',)+tuple(m),s))
+                            r.append(((k,)+tuple(m),s))
                 return r
             return []
         ops.append(lin(su4))

@@ -36,12 +36,22 @@ for A in range(4): fld(('mub',A),1,3,0,-1,0,e(A))
 for a in range(2):
     for A in range(4): fld(('la',a,A),1,3,0,0,1-2*a,e(A,-1))
 fld(('c',),1,0,1,0,0,z4)
+if os.environ.get("SPECTATOR"):   # a second, coincident D3 used only as an external probe; charge 1000 is its own brane charge
+    for a in range(2): fld(('z',a),0,2,0,1001,1-2*a,z4)
+    for a in range(2): fld(('zb',a),0,2,0,-1001,1-2*a,z4)
+    for A in range(4): fld(('nu',A),1,3,0,1001,0,e(A))
+    for A in range(4): fld(('nub',A),1,3,0,-1001,0,e(A))
 for f in list(fields):
     par,w2,gh,ch,m,v=info[f]
     add(('*',)+f,1-par,8-w2,-1-gh,-ch,-m,neg(v)); anti[f]=('*',)+f
 for a in range(2):
     for A in range(4): add(('g',a,A),0,-1,1,0,1-2*a,e(A,-1))      # gamma_{aA}
 for ab in [(0,0),(0,1),(1,1)]: add(('F',)+ab,0,4,0,0,2-2*(ab[0]+ab[1]),z4)
+if os.environ.get("D3MULT"):      # constant D3 scalar and gaugino sources, partners of the photon flux F
+    for (A,C) in pairs: add(('ph',A,C),0,2,0,0,0,addv(e(A),e(C)))
+    for a in range(2):
+        for A in range(4): add(('ps',a,A),1,3,0,0,1-2*a,e(A,-1))
+    if os.environ["D3MULT"]=="2": add(('c3',),1,0,1,0,0,z4)       # its constant gauge ghost
 add(('gs',),0,8,0,0,0,z4)
 bi={n:i for i,n in enumerate(B)}; fi={n:i for i,n in enumerate(F)}
 nB=len(B)
