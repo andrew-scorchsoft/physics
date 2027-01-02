@@ -418,6 +418,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D487 · What is the actual exceptional ξ¹ dependence of the raw spectator ghost generator?](#d487) | Done | Calculate D400's missing gauge-angle auxiliary slope as an explicit canonical pure-DD marked quartic in the common B.1 tree chart. |
 | Not yet | [D488 · D3-marked spectator word and strict raw-centre map test](#d488) | Done | Compute the unique D3 gauge insertion on the mixed spectator boundary in the same chart; does it satisfy the naive raw centre lift of the D482 conditional parameter map? |
 | Not yet | [D489 · What is the actual compact pure NS/R radius-map trace after the exceptional quartet?](#d489) | Done | For the D483 compact radius bump, compute the retained NS physical maps and actual MSV canonical Ramond tester. Does the asymmetric PCO relocation preserve the normalized map, and what diagonal source/action compensation is induced? |
+| Not yet | [D490 · Does the neutral mixed-spectator gauge probe fix the active relative phase once the actual NN continuum is included?](#d490) | Done | Evaluate the actual neutral aligned and orthogonal four-BCC gauge mark with full noncompact continuum, then test the previous common point-map condition. |
+| Not yet | [D491 · How does an explicit off-shell PCO deformation change the exceptional gauge probe and its BV source companions?](#d491) | Done | Vary the actual ξ¹ raw auxiliary quartic with fixed sewn boundaries, identify its BRST/EOM generator and quantum auxiliary-source compensation. |
+| Not yet | [D492 · Can the full preserved reflected horizontal massive-ghost lower domain be integrated with explicit geometric puncture contacts?](#d492) | Done | Fix the actual two-descent reflection sign, integrate the complete fixed-Pco horizontal upper-half-plane component and compare circular to B.1 Möbius-shaped cut subtractions. |
 | Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
 | Not yet | [D52 · Where is the centre of the mean-square transition?](#d52) | Done | With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it? |
 | Not yet | [D53 · Bound the second derivatives in the charged horizon problem](#d53) | Done | Under D42 with the Maxwell coefficient bounded above and away from zero, do globally bounded second derivatives of both the potential and Maxwell coefficient force finitely many horizon areas? |
@@ -6530,6 +6533,54 @@ For the D483 compact radius bump, compute the retained NS physical maps and actu
 - **What we saw:** Microscopic compact canonical transport and actual retained projection.
 - **Closest published work:** D390 XI-WALL/COLLECTIVE-MAPS; D373 SPIN; D394/D480 tangent spin; D452 quartet; D474 R X0; D483/D484; SWY 2602.21281v1 A.28,A.36–43,B.3; MSV 1907.10632v2 (1.12),(4.7–8). Searched: 2 January 2027: canonical Ramond output BV bracket and physical X0 lift, exact compact free ghost/spin relocation, prior collective map/cylinder trace. No priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d489/README.md](explorations/five-track-audit/g49-subleading/d489/README.md)
+
+<a id="d490"></a>
+### D490 · Does the neutral mixed-spectator gauge probe fix the active relative phase once the actual NN continuum is included?
+
+**Not scored yet · Done**
+
+Evaluate the actual neutral aligned and orthogonal four-BCC gauge mark with full noncompact continuum, then test the previous common point-map condition.
+
+- **Why it matters:** The raw active spectator coefficients leave the D3 relative block c unknown; this actual independently normalized neutral probe tests it without assuming a physical Haar density.
+- **First step:** Derive the signed four-twist/spin tensor and CP extraction, evaluate exact compact and sewn orbit axes with continuous NN control, and compare the two polarizations in the restricted reduced EOM map.
+- **What would kill it:** Missed finite 33 continuum, wrong mixed matter/BPZ or action sign, unmatched retained/corner term, or treating the restricted EOM relation as the actual full physical map.
+- **How it ended:** R1414: aligned −P(3) and orthogonal zero in explicit α3 tree, full noncompact NN continuum included. R1415: conditional reduced point-map relative-phase correction zero; actual quantum/Haar map stays open.
+- **Grows from:** [R1394](RESULTS.md#r1394), [R1395](RESULTS.md#r1395), [R1398](RESULTS.md#r1398), [R1399](RESULTS.md#r1399), [R1410](RESULTS.md#r1410), [R1411](RESULTS.md#r1411)
+- **What we saw:** Direct independent neutral-gauge block probe of the common raw relative phase.
+- **Closest published work:** D469,D476,D480,D482,D488; SWY 2602.21281v1 (2.14–16),B.1; Mattiello–Sachs 1803.07500; HSS 0911.5168. Searched: 2 January 2027: prior repository orbit, normalized mixed BPZ and continuum identities, primary SWY and four-twist/spin conventions. No priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d490/README.md](explorations/five-track-audit/g49-subleading/d490/README.md)
+
+<a id="d491"></a>
+### D491 · How does an explicit off-shell PCO deformation change the exceptional gauge probe and its BV source companions?
+
+**Not scored yet · Done**
+
+Vary the actual ξ¹ raw auxiliary quartic with fixed sewn boundaries, identify its BRST/EOM generator and quantum auxiliary-source compensation.
+
+- **Why it matters:** D487's actual nonzero raw ratio is chart dependent; a concrete deforming family tests the companion required by D485 and D486.
+- **First step:** Differentiate the complete compact cyclic ghost determinant, check all endpoints unchanged, derive the corresponding quartic generator and normalized shifted Gaussian/canonical source Ward.
+- **What would kill it:** Incorrect literal Schiffer or ghost ordering, incorrectly treating the auxiliary probe as BRST closed, or dropping the induced quantum Δ/source term.
+- **How it ended:** R1416: exact actual compact PCO deformation and EOM generator. R1417: exact specified auxiliary BV/Δ and shifted Gaussian companion, conditional physical scalar chart; other quantum and heavy ghost terms uncomputed.
+- **Grows from:** [R1401](RESULTS.md#r1401), [R1402](RESULTS.md#r1402), [R1403](RESULTS.md#r1403), [R1404](RESULTS.md#r1404), [R1408](RESULTS.md#r1408), [R1409](RESULTS.md#r1409)
+- **What we saw:** Actual auxiliary gauge comparison and source-coordinate compensation.
+- **Closest published work:** D452,D461,D463,D469,D481,D484–D487; SWY 2602.21281v1 A.28,B.1–4; Sen 1408.0571; MSV 1907.10632v2. Searched: 2 January 2027: prior actual quartic, canonical generator and shifted auxiliary identities, primary SWY and PCO deformation conventions. No priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d491/README.md](explorations/five-track-audit/g49-subleading/d491/README.md)
+
+<a id="d492"></a>
+### D492 · Can the full preserved reflected horizontal massive-ghost lower domain be integrated with explicit geometric puncture contacts?
+
+**Not scored yet · Done**
+
+Fix the actual two-descent reflection sign, integrate the complete fixed-Pco horizontal upper-half-plane component and compare circular to B.1 Möbius-shaped cut subtractions.
+
+- **Why it matters:** D486's actual all-descendant heavy ghost source couples to a nonzero fixed horizontal lower component; its full coordinate-domain finite part and genuine cut contact are needed for a subsequent transported Ward.
+- **First step:** Derive the generic reflected rational kernel and tensor partial fractions, check every circular self/cross term, construct explicit Möbius plumbing-shaped local cuts and evaluate finite shape and scale shifts.
+- **What would kill it:** Incorrect reflected descent/Koszul sign, unmatched round-cut conditional integral, incorrect local germ shape term, or equating the fixed reference power divergence with a physical canonical oscillator pole.
+- **How it ended:** R1418: exact reflected fixed-horizontal upper-half-plane finite part and circular-hole correction series. R1419: explicit nonzero B.1 geometric shape contacts and scale comparison. Full inherited PCO/source/physical retained subtraction remains uncomputed.
+- **Grows from:** [R1404](RESULTS.md#r1404), [R1405](RESULTS.md#r1405), [R1406](RESULTS.md#r1406), [R1407](RESULTS.md#r1407)
+- **What we saw:** Explicit massive-ghost lower horizontal domain and source/cut transport.
+- **Closest published work:** D350 PARAMETER; D459; D486; SWY 2602.21281v1 (2.21–22),A.24–29,B.1; MSV 1907.10632v2; circular Cauchy PV distribution identities. Searched: 2 January 2027: prior current reflection and heavy ghost ray, primary SWY/Möbius sewing and graded source conventions. No priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d492/README.md](explorations/five-track-audit/g49-subleading/d492/README.md)
 
 <a id="d51"></a>
 ### D51 · Can a typical detector still be right when the variance diverges?

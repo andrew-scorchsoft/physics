@@ -6012,3 +6012,57 @@ checked = "again"
 claim = "The canonical diagonal retained field trace of this compact bump after the D484 quartet is u(4s_perp+4s_parallel), not zero by itself. In the co-moving leading λ/μ-saturated source class the normal χ Jacobian cancels the induced Gaussian action (mean Sχ=3), and the tangent Jacobian cancels det L δ⁴(LᵀK)=δ⁴(K) before stripping the momentum distribution. With the D484 quartet this accounts for these particular diagonal map responses."
 why = "Direct normalized physical NS and canonical R map checks, six-real-dimensional Gaussian and exact translation-source distribution under the same linear map, shifted quartet companions from D484. Independently checked."
 weak = "Assumes actual co-moving collective/source normalization and corresponding geometric quantum transport; not a proof of a global physical LSZ map, off-diagonal/marked or D3-continuum response, or section-independent annulus/half-order coefficient."
+
+[[result]]
+id = "R1414"
+exploration = "explorations/five-track-audit/g49-subleading/d490/README.md"
+status = "proved"
+checked = "again"
+claim = "At α=3 in the actual specified compatible oriented noncompact tree with neutral mixed-spectator four-BCC gauge mark, the aligned and orthogonal finite coefficients are J_al=−P(3)=0.68817320556176549... and J_orth=0; their relative signed gauge-proxy ratios are +4J/C_D. The discrete ordinary retained projectors are controlled; the full finite integrated 33 momentum continuum is included, not hard-projected."
+why = "Actual four-ND-twist elliptic matter and signed spin/BPZ normalisation, CP/cocycle extraction, canonical zero-level census, continuous NN/discrete corner bound, full compact and tail rational orbits and exact endpoint potentials independently hostile-checked."
+weak = "One fixed chart noncompact tree, not physical normalized gauge source/Haar density or fully hard-subtracted 33 amplitude. Generic α and full quantum/source partners not established."
+
+[[result]]
+id = "R1415"
+exploration = "explorations/five-track-audit/g49-subleading/d490/README.md"
+status = "conditional"
+checked = "again"
+claim = "Within D482's specified reduced regular single-trace point-map class after common auxiliary elimination the two measured neutral spectator polarizations give EOM-invariant c=2r_al−r_orth=−8P(3)=a+b, hence the active mixed relative-phase correction a+b−c is zero at that order."
+why = "Actual separately calculated aligned/orthogonal rows, earlier D480 vector row, reduced Hessian aligned:orthogonal EOM eigenvalues 1:2, CP and dotted equivariance restrictions; independent hostile read."
+weak = "Not an identification of the actual gauge/parameter map, its quantum Haar density, source transfer or c_half. Uneliminated auxiliary, other gauge blocks, higher antifield and ordinary-source EOM directions not excluded."
+
+[[result]]
+id = "R1416"
+exploration = "explorations/five-track-audit/g49-subleading/d491/README.md"
+status = "proved"
+checked = "again"
+claim = "In D487's actual compact cyclic pure-DD gauge-auxiliary tree a deformation of the compact PCO seed has exact raw slope −62635/10368 at x=1/2, leaving cubic and sewn endpoints fixed. Its off-shell BRST descent gives the actual degree-two EOM generator F4, with induced source and enlarged spectator trace."
+why = "Explicit ordered rational split-ghost determinant and differentiated complete cyclic orbit, regular compact bump with unchanged collars, canonical BRST substitution and independent hostile reconstruction."
+weak = "Actual raw auxiliary ghost-proxy chart dependence and source companion, not a physically unmatched correction or complete quantum map. No specialist claim."
+
+[[result]]
+id = "R1417"
+exploration = "explorations/five-track-audit/g49-subleading/d491/README.md"
+status = "proved"
+checked = "again"
+claim = "For the specified finite scalar auxiliary BV model the generator F_R and its quantum Δ correction cancel the shifted Gaussian/tadpole contribution exactly, including the source partner; this holds with the stated scalar gauge coefficient and kinetic convention."
+why = "Exact odd-cotangent canonical signs, actual SWY normalized imaginary Gaussian and shifted mean, independent finite symbolic and hostile checks."
+weak = "Conditional application to the physical scalar a/k chart. D486 actual ghost-dependent heavy body and other quantum source terms remain; not a physical Haar density or half-order proof."
+
+[[result]]
+id = "R1418"
+exploration = "explorations/five-track-audit/g49-subleading/d492/README.md"
+status = "proved"
+checked = "again"
+claim = "For D486's complete chosen fixed-horizontal PCO and mixed polarization reference, two closed descents give the preserved reflected sum T(z,y)+T(y,z), with mirror pole canceled. Its exact circular-punctured upper-half-plane finite part is the stated rational-plus-three-log function F(x), F(1)=200+88log2 in d²z/π convention."
+why = "Actual common dotted reflection with two odd descent reordering, generic full PCO rational numerator, exact symmetric tensor partial fractions, Cauchy-distribution cross kernels and independent circular-hole integration and regular angular correction series."
+weak = "Fixed coordinate horizontal reference-domain integral, not actual complete inherited open/closed moduli, vertical/source contact, absolute physical phase or retained hard subtraction."
+
+[[result]]
+id = "R1419"
+exploration = "explorations/five-track-audit/g49-subleading/d492/README.md"
+status = "proved"
+checked = "again"
+claim = "For the specified real Möbius B.1 local puncture germs the circular self mixed double/simple pole gives the exact geometric finite shape companion −π sum C_(a2;a1) μ_a/λ_a², with separate logarithmic radius shift. At x=1 the mapped shape shift /π is −150, even though the leading radius-matched double/double shape has no finite constant."
+why = "Exact inversion disk argument, generic local radial expansion, actual Möbius compositions and independent symbolic scales/jet checks; explicit closed-ray integral comparison."
+weak = "Geometric horizontal reference cutoff/shape diagnostic only, not identification of actual inherited PCO/ordinary string-field retained projectors. The fixed-section power is not a physical negative-level state; full source and vertical/corner completion needed."
