@@ -121,6 +121,7 @@ Brown, Dorigoni and Wen · [Read it](https://arxiv.org/abs/2603.20083v2)
 - **Comes from:** [D425](DIRECTIONS.md#d425), [R1292](RESULTS.md#r1292), [N329](NEW.md#n329) and [the notes](explorations/five-track-audit/g49-subleading/d425/GIANT.md)
 - **How it's changed:**
   - 2027-01-02: logged for comparison after direct low-rank tests and AI checks of the projections. No specialist review.
+  - 2027-01-02: still medium. A separate blind derivation agrees, and 120 finite-rank values match. Two agents also find that the overlap printed in arXiv v1 and v2 seems to lack an overall factor of minus 2, though the stated results are right. Check the published version, PRL 137, 101601, before raising that.
 
 <a id="w08"></a>
 ### W08 · Instanton-Induced Closed-String Amplitudes in Minimal Superstring Theory at Subleading Order (arXiv:2606.06596)

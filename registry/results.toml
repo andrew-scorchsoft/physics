@@ -10993,10 +10993,10 @@ weak = "Requires complete light states, normalised sources and local hard matchi
 id = "R1292"
 exploration = "explorations/five-track-audit/g49-subleading/d425/GIANT.md"
 status = "conditional"
-checked = "read"
+checked = "blind"
 claim = "For the connected normal-ordered maximal determinant in the specified sphere localisation prescription, the leading charged large-rank coefficient at any fixed y > 0 and positive charge k is −2 σ₋₁(k) after stripping the exponential, in both the full and traceless Gaussian ensembles."
-why = "A proper equivariant pushforward controls the summed mass derivative. Rectangles retain the derivative of the determinant. A rank difference and two Hermite projections vanish. Direct coloured sums, exact weak coefficients and quadratures check the reductions."
-weak = "Depends on the composite sphere insertion and its subtraction. No uniform-in-charge or finite-rank modular theorem. A proposed polynomial contour shift was invalid and replaced."
+why = "A proper equivariant pushforward controls the summed mass derivative. Rectangles retain the derivative of the determinant. A rank difference and two Hermite projections vanish. Direct coloured sums, exact weak coefficients and quadratures check the reductions. The 2 January precursor review derived the limit again without sight of this work, and 120 finite-rank values from it match the formula to 5e-9."
+weak = "For composite k the blind derivation checked the rectangle weights by computer only, up to k = 14. Above charge one the source weight is an input from the instanton-counting literature. Depends on the composite sphere insertion and its subtraction. No uniform-in-charge or finite-rank modular theorem. A proposed polynomial contour shift was invalid and replaced."
 
 [[result]]
 id = "R1293"

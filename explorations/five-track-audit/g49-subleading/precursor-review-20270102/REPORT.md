@@ -6,7 +6,7 @@
 
 | Manuscript | As received | After correction | May the D3 theorem cite it? |
 |---|---|---|---|
-| [Giant-graviton localisation](../d425/GIANT-PAPER-DRAFT.md) | **PASS WITHIN STATED SCOPE**, seven edits | @@A_AFTER@@ | Yes, for one statement about the sphere-integrated correlator. Not for a flat-brane coefficient |
+| [Giant-graviton localisation](../d425/GIANT-PAPER-DRAFT.md) | **PASS WITHIN STATED SCOPE**, seven edits | **PASS WITHIN STATED SCOPE** | Yes, for one statement about the sphere-integrated correlator. Not for a flat-brane coefficient |
 | [Ramond sewing face in the IIB annulus](../thesis-synthesis-20270101/PAPER-DRAFT.md) | **REPAIRABLE** | **PASS WITHIN STATED SCOPE** for the local term only | Only for the local term and its sign. Never for a₁ = 1/8. The D3 argument doesn't need it |
 | [Mixed cut of the wrapped M5](../d414/M5-MIXED-CUT-PAPER-DRAFT.md) | **REPAIRABLE** | **PASS WITHIN STATED SCOPE**, with one stated assumption | Only as a fixed-area cut in the leading effective theory, or as an example of the method failing at the next order |
 
@@ -54,13 +54,18 @@ One agent checked [what depends on what](D-DEPENDENCY.md). Another did the [prio
 
 **What was wrong, now corrected**
 
-- It didn't credit reference [3] (1912.13365) for the same sum without heavy operators, which [3] evaluates at every charge.
+- It didn't credit reference [3] (1912.13365) for the same sum without heavy operators. Our first correction then overstated [3], whose rectangle formula is proved only for 1×k and checked to k = 20. That's fixed too.
 - It cited web-page equation numbers that don't match the PDF.
 - It didn't say that the papers defining the correlator print the instanton weight at charge one only. Above that, the weight is an **input** from another paper.
 - It didn't say that σ₋₁ comes from the rectangle weights, which were known. The new content is that the dressed determinant factor tends to 1.
 - The finite-rank comparison was missing, and four quoted numbers had no script.
 
-**@@A_MINUS2@@**
+**A likely slip in a source paper.** The finite-rank formula printed in arXiv v1 and v2 of 2603.20083, (10) with (14)–(15) or (33), seems to lack an overall factor of −2.
+
+- Two of our agents found this separately. The second confirmed it from that paper's own definition, one-loop term and large-rank results.
+- That paper's stated results, (12), (25) and (28), are right, and so is ours, which uses them.
+- We haven't seen the published journal version, which may already have it fixed.
+- For SU(N) the factor is exact only for the part that is rational in N.
 
 **Still unresolved**
 
@@ -177,11 +182,19 @@ Citing lists were mostly read by title, so an earlier example could have been mi
 
 ## 5. What changed in the manuscripts
 
-- **All three:** plain authorship and status lines, page-checked equation numbers, named open questions, working commands, a link to this report, and maths that GitHub can display.
+- **All three:** plain authorship and status lines, page-checked equation numbers, named open questions, working commands, a link to this report, and maths in the format GitHub expects.
 - **Attribution:** Andrew Ward set the direction. OpenAI agents wrote the calculations and first drafts, except D391 and D392, which are Claude's. This review, the added arguments and the edits are Claude's.
 - **Arguments added here**, so not covered by the original checks: the M5 cut and cutoff arguments; the annulus's second sign argument and its germ-dependence paragraph; the giant's rank-increment structure and N^(−1/2) remark.
 
-@@RECHECK_SUMMARY@@
+**What the rechecks caught in our own edits.** Every added argument went to an agent who hadn't written it. They found these, all now corrected:
+
+- **Annulus, second sign argument.** It claimed to fix the whole term. It fixes only one component, and it needs an input from the paper's section 4. One sentence was false as written.
+- **Annulus, zero-mode states.** The first recheck argued that removing these states can't cancel the new term. A third agent found the conclusion right but the reason wrong. It also limited the conclusion: the states come back as external legs, where a compensating shift is allowed.
+- **Annulus, thesis phases.** We had said unfairly that the thesis's entries cancel. With its own labels they add up.
+- **M5.** One sentence credited a check with testing more than it did. A new script fills most of that gap.
+- **Giant.** The −2 was described too loosely, and two of the terms that vanish at large rank fall off exponentially in √N, not in N.
+
+**What nobody else has read.** The last round of fixes uses wording proposed by the rechecking agents, and I applied it. No further agent has read those sentences. They're listed as replacement text in [A-RECHECK](A-RECHECK.md), [B-ZERO-MODE-READ](B-ZERO-MODE-READ.md) and [C-FINAL-READ](C-FINAL-READ.md).
 
 ## 6. Checks run
 
@@ -193,12 +206,14 @@ All run on 2 January 2027, several at a time on four cores, about two minutes in
 | Annulus, original | three in `../d404`, four in `../d405`, one in `../d406` | 8 of 8 pass |
 | M5, original | `../d413/check_controls.py`, `../d414/check_supersum.py`, `../d416/check_controls.py` | 3 of 3 pass |
 | Limits the papers cite | `../d427/check_endpoint.py`, `../d428/check_source.py`, `../d428/check_spectral.py` | 3 of 3 pass |
-| This review | every `a_`, `b_`, `c_` and `d_` script in this folder | @@NREV@@ pass |
+| This review | every `a_`, `b_`, `c_` and `d_` script in this folder | 29 of 29 pass |
 | Blind giant work | 11 in [a-blind](a-blind), which need `pip install python-flint` | 11 of 11 run without error |
-| Formulas | all 1,061 in the three manuscripts, parsed with KaTeX | no errors |
+| Formulas | all 1,085 in the three manuscripts, parsed with KaTeX | no errors |
 | Repository | `tools/build.py`, `tools/check.py` | pass |
 
 **What "pass" means.** The original scripts and the review's own stop with an error if a check fails. The blind giant scripts, and five of the blind annulus and M5 ones, only print numbers. Their reports quote those numbers, and [a_blind_compare.py](a_blind_compare.py) tests the giant ones properly.
+
+**Links.** All 41 other outside links open. The Harvard record page refuses automated requests, so test that one in a browser.
 
 **Not done.** No house-style PDF was made, because XeLaTeX isn't installed here. We haven't looked at the pages as GitHub shows them.
 

@@ -195,4 +195,4 @@ before = "Independent review of the sphere composite source, the traceless Gauss
 against = "The target value is known. The proof uses the stated connected insertion convention and covers a restricted large-rank question."
 from = ["D425", "R1292", "N329"]
 notes = "explorations/five-track-audit/g49-subleading/d425/GIANT.md"
-history = ["2027-01-02: logged for comparison after direct low-rank tests and AI checks of the projections. No specialist review."]
+history = ["2027-01-02: logged for comparison after direct low-rank tests and AI checks of the projections. No specialist review.", "2027-01-02: still medium. A separate blind derivation agrees, and 120 finite-rank values match. Two agents also find that the overlap printed in arXiv v1 and v2 seems to lack an overall factor of minus 2, though the stated results are right. Check the published version, PRL 137, 101601, before raising that."]
