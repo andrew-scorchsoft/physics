@@ -7254,3 +7254,17 @@ searched = "2 January 2027: actual prior B.1 germs, primary four-twist normaliza
 notes = "explorations/five-track-audit/g49-subleading/d509/README.md"
 outcome = "R1448 exact complementary covariance/neutral collision and uniform projected remainder; R1449 exact selected mixed boundary elliptic value and uniform joint image trace-norm bound, both raw sides nonzero and common selected subtraction removes corner. Actual physical PCO/projector/sources still unpaired."
 verdict = "partial"
+
+[[direction]]
+id = "D519"
+title = "Does the source-bearing disk charged ideal survive BV pushforward and finite source transport?"
+status = "active"
+question = "Establish the scope of the absolute CP disk ideal used in the new D502 full-source cohomology, including auxiliary and gauge coordinates and the role of compensated closed supersymmetry."
+why = "CF topology is crucial to excluding the newly surviving formal F^4 cohomology class; a source coefficient is not always an ordinary D3 open puncture."
+first = "Prove mixed-edge forest and Euler charge topology, test classical BV/quantum canonical maps and actual finite-flux closed-parameter pullback, derive the exact even-weight center symmetry."
+kill = "A physical disk contribution at fixed genuine source independent of all mixed letters defeats the literal disk predicate; coordinate-only violations require an admissible representative and exact source map."
+from = ["R1388","R1458"]
+spark = "D502 commit bad55bf1 includes the constant D3 gaugino and scalar multiplet; the new disk rule needs a true-source topology proof."
+closest = "D447,D460,D462,D465,D466,D478,D510,D514; SWY 2602.21281v1 and MSV 1907.10632v2; Claude D502 check_flux_multiplet.py."
+searched = "2 January 2027: D502 full-source and spectator scripts, existing CP-tree and BV transport analyses; exact algebra/topology, no novelty claim."
+notes = "explorations/five-track-audit/g49-subleading/d519/README.md"
