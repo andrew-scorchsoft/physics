@@ -7430,3 +7430,17 @@ searched = "2 January 2027: exact code, existing D502 source complex and D519 au
 notes = "explorations/five-track-audit/g49-subleading/d520/README.md"
 outcome = "R1470: exact free-ghost full-source finite cohomology and restricted kernel inclusion, all 113 image certificates; R1471: exact rank-one cone full-source finite cohomology and restricted kernel inclusion, all 212 lifted preimages, 114 independent. Both Fraction Q and original prime agree; physical source and QME remain open."
 verdict = "partial"
+
+[[direction]]
+id = "D524"
+title = "Can the actual separated P0 massless annulus pole spoil the marked exterior H8 remainder?"
+status = "active"
+question = "Determine the actual large-normal-separation massless closed exchange of a D-instanton and flat D3 with constant active ASD flux, with all retained dotted Goldstino marks, and test its coefficient in the D514 exterior shell."
+why = "H8 needs a physical exterior bound beyond finite-weight cohomology. The pure connected P0 cylinder is a specific unresolved source sector, independently of global raw-W saddle questions."
+first = "Use the exact bosonic constant-flux disk source and linear massless Dinst supersymmetry ladder; derive the six-normal Green derivative, finite heat split, and leading mixed-Gaussian shell powers."
+kill = "A source with inverse soft momenta or unmatched analytic/contact and source frame cannot be identified with the physical massless pole; do not infer the entire annulus or exact exterior measure."
+from = ["R1458", "R1459"]
+spark = "D514 H8 exterior envelope and D519 absolute CP disk ideal; actual separated mixed topology with no external BCC."
+closest = "Green–Gutperle hep-th/9701093 (30),(35),(48–50), hep-th/9604091 (50),(51), Gutperle hep-th/9712156 (12); SWY 2602.21281v1; D456, D514, D519."
+searched = "2 January 2027: Dinst massless disk supermultiplet Goldstino derivative ladder, constant flux boundary state and separated D3 cylinder. Application to fixed H8 shell, no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d524/README.md"
