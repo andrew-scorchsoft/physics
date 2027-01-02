@@ -7062,3 +7062,51 @@ searched = "2 January 2027: primary free supercurrent and picture-cocycle conven
 notes = "explorations/five-track-audit/g49-subleading/d495/README.md"
 outcome = "R1424: exact relative pure R spin-tester sign in both comparable pure-end assignments from same-state picture-return composition; selected physical-spin coordinate trace subtracts h, not a full quantum trace or density."
 verdict = "partial"
+
+[[direction]]
+id = "D496"
+title = "What actual positive-level Ramond source remains in the pure preserved-current upper closed-to-boundary disk?"
+status = "done"
+question = "Determine the entire free N1M1 upper source rather than assuming that its physical ground cancellation removes all massive modes; test the regular compensator's actual lower pairing."
+why = "In D492/D494 the closed-to-boundary upper disk has no ordinary PCO and an intrinsic Ramond X0 seam. Moving that PCO to the inverse-picture reference requires the actual upper state and source companions."
+first = "Derive the exact left/right BPZ bilocal from the free preserved gauge parameter, compute all-level selected X0/b0 projection and finite homotopy, then evaluate the actual lower canonical level-one and full fixed horizontal all-tower pairing."
+kill = "Wrong reflection phase, an omitted physical ground, a vanishing positive-level projection, incorrect picture/ghost signs or mistaking a bare lower coordinate log for a canonical retained pole."
+from = ["R1404", "R1406", "R1407", "R1418", "R1419", "R1422", "R1423"]
+spark = "Actual massive upper closed-to-boundary Ramond source and regular common-current gauge repair."
+closest = "D350 PARAMETER; D354,D459,D474,D476,D486,D492,D494; SWY 2602.21281v1 A.22–44; MSV 1907.10632v2 (1.14); Billò et al hep-th/0211250."
+searched = "2 January 2027: prior free reflection and actual relative R tower/ghost raising, primary SWY and MSV conventions. Established BRST homotopy credited, no priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d496/README.md"
+outcome = "R1426: exact actual positive odd-level preserved upper source and compensator. R1427: complete fixed lower all-tower horizontal pairing nonzero, with actual level-one ghost/CP and retained caveats. Fully inherited lower/source quantum transport remains open."
+verdict = "partial"
+
+[[direction]]
+id = "D497"
+title = "Does the entire finite-p pure Ramond zero-mode ghost tower contribute to the compact open BV contraction?"
+status = "done"
+question = "For the actual D493–495 compact radius generator with W² background, evaluate every relative and absolute pure R level-ground tower entry and the doubled MSV field-coordinate divergence, rather than only the physical-spin comparator."
+why = "The physical R map alone is not a full BV contraction. Infinite β0/γ0 ghost towers, nonrelative images and the half G in MSV Darboux coordinates could change the signed trace if counted incorrectly."
+first = "Derive the bosonized tower weights and zero-mode residues, bound every X0 term on relative tilde ground states, inspect full canonical ghost occupancy and both actual MSV Darboux halves, and compare the NS ghost-number split with the ordinary relative comparator."
+kill = "Any additional higher relative lift, allowed nonrelative diagonal term, factorial/tower multiplicity or spurious half/double factor invalidates the selected complete level-ground trace. Do not infer full massive or physical quantum density from it."
+from = ["R1420", "R1421", "R1424", "R1412", "R1413"]
+spark = "Microscopic selected-level BV trace closure and ghost tower check."
+closest = "D474 exact R X0; D489 canonical tester; D493 finite-p NN Gaussian; D495 relative signed phase; SWY 2602.21281v1 A.22–29; MSV 1907.10632v2 (4.5),(4.7–8),(5.3–4)."
+searched = "2 January 2027: primary canonical open BV split and quantum contraction, actual R zero-mode βγ representatives and finite-p picture lift. No priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d497/README.md"
+outcome = "R1428: all higher finite-p relative tilde R picture lifts and pure-radius diagonal rows vanish, with exact ground sewing occupancy. R1429: actual doubled Darboux field map gives full selected level-ground NS/R trace without an arbitrary ghost truncation or extra half; physical gauge-fixed/source and massive terms remain open."
+verdict = "partial"
+
+[[direction]]
+id = "D498"
+title = "Opposite CP ghost probe by reflected canonical sewn tree"
+status = "done"
+question = "Compute the actual opposite charged ghost five-open marked probe and compare both oriented ratios with the earlier vector row."
+why = "D482's regular-map compatibility predicts equality of the two oriented ghost probe ratios, but D481 previously measured only one orientation."
+first = "Reflect the actual ordered CP chain, compact and product-tail Möbius germs and PCO orbits; inspect raw Schiffer/orientation and coefficient extraction relative to the distinct cube. Check the projected limit without a target fit."
+kill = "A changed PCO/local-radius family, incorrect mirror homogeneity or graded charge/cubic sign, unmatched retained cutoff or extra finite auxiliary pole invalidates the comparison."
+from = ["R1394", "R1396", "R1397", "R1398", "R1399", "R1414", "R1415"]
+spark = "Independent opposite charged probe of the common regular gauge-parameter map."
+closest = "D461,D463,D469,D480,D481,D482,D488,D490; SWY 2602.21281v1 A.28,B.1; MSV 1907.10632v2."
+searched = "2 January 2027: actual ordered ghost and reflected canonical chain identities, existing marked vector/ghost/CP map and primary conventions. No priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d498/README.md"
+outcome = "R1430: exact opposite finite projected ghost words −P,0. R1431: both actual marked ratios −4P match the conditional a=b probe and sum to earlier vector ratio; full quantum gauge map/Haar density undetermined."
+verdict = "partial"

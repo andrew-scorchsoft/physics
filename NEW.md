@@ -5185,6 +5185,12 @@ Every result that still stands is either above or here.
 | [R1422](RESULTS.md#r1422) | Exact explicit transport of one mixed source reference using standard BRST vertical/Stokes geometry; no independent novelty or physical complete Ward claim. |
 | [R1423](RESULTS.md#r1423) | Exact B.1 geometric collar and local picture-assignment component; remaining canonical projected state family and physical source not determined. |
 | [R1424](RESULTS.md#r1424) | Specific pure-spin sign calibration using standard local supercurrent/BV picture algebra, tied to the earlier finite-q magnitude; no full quantum or priority claim. |
+| [R1426](RESULTS.md#r1426) | Specific actual pure upper free source and positive-level BRST homotopy using established CFT/BRST principles, not a physical amplitude or priority claim. |
+| [R1427](RESULTS.md#r1427) | Complete fixed horizontal lower pairing and exact local integral using standard ghost/matter CFT; no fully glued physical source claim. |
+| [R1428](RESULTS.md#r1428) | Exact finite-p extension of the known relative picture-zero pole argument and selected level-ground occupancy, not a new physical amplitude or priority claim. |
+| [R1429](RESULTS.md#r1429) | Specific actual doubled-coordinate local trace completion using known BV algebra and earlier signed map; full quantum/physical density not computed. |
+| [R1430](RESULTS.md#r1430) | Actual opposite ghost probe by exact reflected compatible chain of existing D481 result; specified chart only. |
+| [R1431](RESULTS.md#r1431) | Conditional regular-map consistency of two actual marked ghost/vector probes, not a physical quantum Haar source. |
 | [R144](RESULTS.md#r144) | Short conditional consequence of the point-rate result on a separate branch. Keep with the detector work until that input is reviewed. |
 | [R157](RESULTS.md#r157) | A simulation that checks how far R155 and R156 reach. It backs up the paper, but nobody would look for it on its own. |
 | [R175](RESULTS.md#r175) | Useful application of known horizon and spherical potential results. Existing weighted design inequalities already imply the isotropic cases. |

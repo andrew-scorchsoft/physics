@@ -424,6 +424,9 @@ These questions are marked **Next** in the registry, in score order. Each link i
 | Not yet | [D493 · What finite-momentum D3-side canonical radius trace survives the actual two-BCC chart?](#d493) | Done | Extend the D483 compact radius deformation to the distinct outer-NN D3 word with neutral momenta p and −p. Compute the actual Gaussian, excited-twist polynomial and normalized continuum map; does the canonical coincidence R zero persist? |
 | Not yet | [D494 · What actual vertical and moving collar contact transports the reflected mixed ghost ray?](#d494) | Done | Can the generic D492 horizontal reference be compared to a co-moving closed NS-picture attachment and to the actual B.1 local collar cut, including the x-ray endpoints, the remaining Ramond X0/NS lower PCO placements and their vertical contacts? |
 | Not yet | [D495 · Can the pure canonical Ramond finite-q map phase be fixed without mixed-spin phase conventions?](#d495) | Done | Resolve the signed physical-spin tester contribution left as a magnitude in D493 by composing the actual picture lift and local mixed matter OPE, in one common pure BPZ orientation. |
+| Not yet | [D496 · What actual positive-level Ramond source remains in the pure preserved-current upper closed-to-boundary disk?](#d496) | Done | Determine the entire free N1M1 upper source rather than assuming that its physical ground cancellation removes all massive modes; test the regular compensator's actual lower pairing. |
+| Not yet | [D497 · Does the entire finite-p pure Ramond zero-mode ghost tower contribute to the compact open BV contraction?](#d497) | Done | For the actual D493–495 compact radius generator with W² background, evaluate every relative and absolute pure R level-ground tower entry and the doubled MSV field-coordinate divergence, rather than only the physical-spin comparator. |
+| Not yet | [D498 · Opposite CP ghost probe by reflected canonical sewn tree](#d498) | Done | Compute the actual opposite charged ghost five-open marked probe and compare both oriented ratios with the earlier vector row. |
 | Not yet | [D51 · Can a typical detector still be right when the variance diverges?](#d51) | Done | For the D49 pulse at h = ℓ^(3/4) in window units, does the signed reading converge in probability to the continuum value? More generally, where does typical failure start for 2/3 < α < 79/80? |
 | Not yet | [D52 · Where is the centre of the mean-square transition?](#d52) | Done | With the D49 pulses and D equal to the full window time span, let x₀(T) be the value of x = Dℓ²/h³ at variance one, T = D/h. Does x₀(T)/log T have a limit, and what fixes it? |
 | Not yet | [D53 · Bound the second derivatives in the charged horizon problem](#d53) | Done | Under D42 with the Maxwell coefficient bounded above and away from zero, do globally bounded second derivatives of both the potential and Maxwell coefficient force finitely many horizon areas? |
@@ -6632,6 +6635,54 @@ Resolve the signed physical-spin tester contribution left as a magnitude in D493
 - **What we saw:** Resolve actual pure R sign in the same compact NN generator.
 - **Closest published work:** D493 finite-q magnitude; D489 asymmetric/canonical and exterior parity; SWY 2602.21281v1 A.24,A.26–28,A.36–44,B.3; MSV 1907.10632v2 (4.7–8). Searched: 2 January 2027: primary free supercurrent and picture-cocycle conventions, actual BV tester and earlier spin magnitude. No priority claim.
 - **Working notes:** [explorations/five-track-audit/g49-subleading/d495/README.md](explorations/five-track-audit/g49-subleading/d495/README.md)
+
+<a id="d496"></a>
+### D496 · What actual positive-level Ramond source remains in the pure preserved-current upper closed-to-boundary disk?
+
+**Not scored yet · Done**
+
+Determine the entire free N1M1 upper source rather than assuming that its physical ground cancellation removes all massive modes; test the regular compensator's actual lower pairing.
+
+- **Why it matters:** In D492/D494 the closed-to-boundary upper disk has no ordinary PCO and an intrinsic Ramond X0 seam. Moving that PCO to the inverse-picture reference requires the actual upper state and source companions.
+- **First step:** Derive the exact left/right BPZ bilocal from the free preserved gauge parameter, compute all-level selected X0/b0 projection and finite homotopy, then evaluate the actual lower canonical level-one and full fixed horizontal all-tower pairing.
+- **What would kill it:** Wrong reflection phase, an omitted physical ground, a vanishing positive-level projection, incorrect picture/ghost signs or mistaking a bare lower coordinate log for a canonical retained pole.
+- **How it ended:** R1426: exact actual positive odd-level preserved upper source and compensator. R1427: complete fixed lower all-tower horizontal pairing nonzero, with actual level-one ghost/CP and retained caveats. Fully inherited lower/source quantum transport remains open.
+- **Grows from:** [R1404](RESULTS.md#r1404), [R1406](RESULTS.md#r1406), [R1407](RESULTS.md#r1407), [R1418](RESULTS.md#r1418), [R1419](RESULTS.md#r1419), [R1422](RESULTS.md#r1422), [R1423](RESULTS.md#r1423)
+- **What we saw:** Actual massive upper closed-to-boundary Ramond source and regular common-current gauge repair.
+- **Closest published work:** D350 PARAMETER; D354,D459,D474,D476,D486,D492,D494; SWY 2602.21281v1 A.22–44; MSV 1907.10632v2 (1.14); Billò et al hep-th/0211250. Searched: 2 January 2027: prior free reflection and actual relative R tower/ghost raising, primary SWY and MSV conventions. Established BRST homotopy credited, no priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d496/README.md](explorations/five-track-audit/g49-subleading/d496/README.md)
+
+<a id="d497"></a>
+### D497 · Does the entire finite-p pure Ramond zero-mode ghost tower contribute to the compact open BV contraction?
+
+**Not scored yet · Done**
+
+For the actual D493–495 compact radius generator with W² background, evaluate every relative and absolute pure R level-ground tower entry and the doubled MSV field-coordinate divergence, rather than only the physical-spin comparator.
+
+- **Why it matters:** The physical R map alone is not a full BV contraction. Infinite β0/γ0 ghost towers, nonrelative images and the half G in MSV Darboux coordinates could change the signed trace if counted incorrectly.
+- **First step:** Derive the bosonized tower weights and zero-mode residues, bound every X0 term on relative tilde ground states, inspect full canonical ghost occupancy and both actual MSV Darboux halves, and compare the NS ghost-number split with the ordinary relative comparator.
+- **What would kill it:** Any additional higher relative lift, allowed nonrelative diagonal term, factorial/tower multiplicity or spurious half/double factor invalidates the selected complete level-ground trace. Do not infer full massive or physical quantum density from it.
+- **How it ended:** R1428: all higher finite-p relative tilde R picture lifts and pure-radius diagonal rows vanish, with exact ground sewing occupancy. R1429: actual doubled Darboux field map gives full selected level-ground NS/R trace without an arbitrary ghost truncation or extra half; physical gauge-fixed/source and massive terms remain open.
+- **Grows from:** [R1420](RESULTS.md#r1420), [R1421](RESULTS.md#r1421), [R1424](RESULTS.md#r1424), [R1412](RESULTS.md#r1412), [R1413](RESULTS.md#r1413)
+- **What we saw:** Microscopic selected-level BV trace closure and ghost tower check.
+- **Closest published work:** D474 exact R X0; D489 canonical tester; D493 finite-p NN Gaussian; D495 relative signed phase; SWY 2602.21281v1 A.22–29; MSV 1907.10632v2 (4.5),(4.7–8),(5.3–4). Searched: 2 January 2027: primary canonical open BV split and quantum contraction, actual R zero-mode βγ representatives and finite-p picture lift. No priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d497/README.md](explorations/five-track-audit/g49-subleading/d497/README.md)
+
+<a id="d498"></a>
+### D498 · Opposite CP ghost probe by reflected canonical sewn tree
+
+**Not scored yet · Done**
+
+Compute the actual opposite charged ghost five-open marked probe and compare both oriented ratios with the earlier vector row.
+
+- **Why it matters:** D482's regular-map compatibility predicts equality of the two oriented ghost probe ratios, but D481 previously measured only one orientation.
+- **First step:** Reflect the actual ordered CP chain, compact and product-tail Möbius germs and PCO orbits; inspect raw Schiffer/orientation and coefficient extraction relative to the distinct cube. Check the projected limit without a target fit.
+- **What would kill it:** A changed PCO/local-radius family, incorrect mirror homogeneity or graded charge/cubic sign, unmatched retained cutoff or extra finite auxiliary pole invalidates the comparison.
+- **How it ended:** R1430: exact opposite finite projected ghost words −P,0. R1431: both actual marked ratios −4P match the conditional a=b probe and sum to earlier vector ratio; full quantum gauge map/Haar density undetermined.
+- **Grows from:** [R1394](RESULTS.md#r1394), [R1396](RESULTS.md#r1396), [R1397](RESULTS.md#r1397), [R1398](RESULTS.md#r1398), [R1399](RESULTS.md#r1399), [R1414](RESULTS.md#r1414), [R1415](RESULTS.md#r1415)
+- **What we saw:** Independent opposite charged probe of the common regular gauge-parameter map.
+- **Closest published work:** D461,D463,D469,D480,D481,D482,D488,D490; SWY 2602.21281v1 A.28,B.1; MSV 1907.10632v2. Searched: 2 January 2027: actual ordered ghost and reflected canonical chain identities, existing marked vector/ghost/CP map and primary conventions. No priority claim.
+- **Working notes:** [explorations/five-track-audit/g49-subleading/d498/README.md](explorations/five-track-audit/g49-subleading/d498/README.md)
 
 <a id="d51"></a>
 ### D51 · Can a typical detector still be right when the variance diverges?
