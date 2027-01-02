@@ -6116,3 +6116,35 @@ spark = "The search for D390 found that this method already gives one deformatio
 closest = "Drummond and Kerstan hep-th/0407145 and hep-th/0412149 §6, which expects the same for branes of low codimension and proposes the curved extension. Drummond, Heslop, Howe and Kerstan hep-th/0305202 for the linear superspace term."
 searched = "2 January 2027: D390 PRIOR-TRANSFER. No D3 or curved-space version found."
 notes = "explorations/five-track-audit/g49-subleading/d390/PRIOR-TRANSFER.md"
+
+[[direction]]
+id = "D435"
+title = "Does the actual pre-localisation regulator cross a charge-two boundary?"
+status = "done"
+question = "Can one identify, without replacing the marked physical scattering contour, the exact real-matrix-to-equivariant boundary term that differs by half at charge two in SWY Appendix C?"
+why = "The authors' charge-two localisation discrepancy may be traced to the gauge-fermion change rather than the formal order of limits. Distinguish a controlled unmarked real cycle from a physical marked amplitude."
+first = "Compare C.15 on a fixed corrected H1 Hermitian cycle against C.16 and the C.24 residues; independently build the generic equivariant Eguchi-Hanson relative representative and check the actual extremal trace completion."
+kill = "A nonintegrable deleted Pfaffian row or omitted transport could defeat the real-contour continuity, and an unmatched marked source can change the full physical conclusion."
+from = ["G49", "R1293", "R1294"]
+spark = "Andrew asked to return independently to the original charge-two boundary question while Claude pursued the larger theorem."
+closest = "SWY 2602.21281v1 Appendix C; Dorey, Hollowood and Khoze hep-th/0105090; Carlsson and Okounkov 0801.2565. D308 and the earlier G49 radial profile isolate the known discrepancy, not this fixed-C comparison."
+searched = "2 January 2027. Native agents opened the actual SWY weights and integrand, DHK quotient calculation, earlier G49/D308/D381 and D425 ledgers. Not a priority claim."
+notes = "explorations/five-track-audit/g49-subleading/d435/README.md"
+outcome = "D435 compares the actual rank-two C.15 perturbation on the fixed corrected H1 real cycle against C.24 JK, constructs the generic quotient boundary profile and checks the marked trace selection. The finite-C matrix-to-quotient boundary current and actual physical source transport remain open."
+verdict = "partial"
+
+[[direction]]
+id = "D440"
+title = "Does the actual C.15 real-contour regulator commute with removal at every fixed charge?"
+status = "done"
+question = "Can the rank-two C.15 continuity argument of D435 be extended to every fixed rank, with the actual odd masses and a controlled combined limit of the coupling and regulator?"
+why = "An all-rank distinction between real-cycle and JK limits would locate the scope of the original charge-two discrepancy and constrain future localisation calculations, rather than simply reproduce the same residue."
+first = "Apply an exact Hermitian trace-commutator inequality to the corrected action, construct orthogonal hierarchical colour traces and count deleted Pfaffian rows before taking the scaled small-regulator limit."
+kill = "A non-integrable deleted row, wrong auxiliary orientation, noncompact source envelope, or a physical-cycle change would invalidate the corresponding claim."
+from = ["R1301", "G49"]
+spark = "Andrew asked whether the original discrepancy could lead to a more generally useful method or result instead of a single-charge correction."
+closest = "SWY 2602.21281v1 Appendix C; D435 actual regulator; G49 all-charge H1 proof; D308 JK polynomial; Monnier JHEP 08 (2005) 062, eq. 3.2, citing Alekseev–Petrov (2003)."
+searched = "2 January 2027. Related-work tool with equivariant regulator and Pfaffian boundary synonyms; primary-source review, G49/D308/D435 links, and independent hostile reviewers."
+notes = "explorations/five-track-audit/g49-subleading/d440/README.md"
+outcome = "The sharp known matrix inequality admits a direct spectral-cut proof also for arbitrary complex second and third matrices. The actual C.15 deformation is uniformly removable for each fixed rank on the corrected H1 cycle, with jointly entire fixed-C integral, controlled scaled limit and the known all-charge JK discrepancy. Marked physical OSFT cycle, sources and boundary transport remain open."
+verdict = "partial"
